@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 112" width="560" height="112"><defs>
+    <radialGradient id="spg" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#F18D93"/>
+      <stop offset="60%" stop-color="#E5232F"/>
+      <stop offset="100%" stop-color="#C0202A"/>
+    </radialGradient>
+    <filter id="spsh" x="-5%" y="-15%" width="110%" height="145%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#2D201E" flood-opacity="0.06"/></filter>
+    </defs>
+    <rect x="20" y="18" width="520" height="76" rx="38" fill="#FFFFFF" fill-opacity="0.95" stroke="#FD7F07" stroke-opacity="0.40" stroke-width="1.1" filter="url(#spsh)"/>
+    <circle cx="58" cy="56" r="19" fill="url(#spg)"/>
+    <path d="M48 47 L67 66" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="98" y1="38" x2="98" y2="74" stroke="#FD7F07" stroke-opacity="0.26" stroke-width="0.9"/>
+    <text x="118" y="62" font-family="'Constantia', Georgia, serif" font-size="21" fill="#FD7F07" letter-spacing="1.4" style="font-variant-numeric:lining-nums">01</text>
+    <text x="172" y="61" font-family="'Noto Sans', 'Be Vietnam Pro', sans-serif" font-size="17.5" font-weight="400" fill="#000000" letter-spacing="1.2">KINGSBERRY</text>
+    </svg>

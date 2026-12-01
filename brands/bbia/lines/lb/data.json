@@ -1,0 +1,1388 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "lb",
+ "name": "BBIA Last Blush",
+ "product_type": "powder blush / highlighter / contour (compact)",
+ "catalog": "BBIA/bbia_last_blush",
+ "use_when": "Thiết kế ảnh/video cho BBIA Last Blush (phấn má nén trong compact tròn trắng, 15 màu gồm phấn bắt sáng 01, má hồng 02–11 và tạo khối 12–15); nếu nội dung nói về việc đổi mới bao bì/bảng màu (RENEWAL) thì đọc thêm collection Re-new Version.",
+ "aliases": [
+  "BBIA Last Blush",
+  "Last Blush",
+  "last blush",
+  "LastBlush",
+  "LAST BLUSH",
+  "Last Blusher",
+  "BBIA Last Blusher",
+  "phấn má Last Blush",
+  "phấn má BBIA",
+  "phấn má hồng BBIA",
+  "má hồng Last Blush",
+  "má phấn BBIA",
+  "phấn tạo khối BBIA",
+  "phấn bắt sáng BBIA",
+  "highlight Last Blush",
+  "contour Last Blush",
+  "Love in Bloom",
+  "LB",
+  "01 Forget Me Not",
+  "02 Camellia",
+  "03 Pink Mully",
+  "04 Mute Dahlia",
+  "05 Lavender",
+  "06 Sweet Pea",
+  "07 Lisianthus",
+  "08 Fionia",
+  "09 Cherish",
+  "10 Juliet Rose",
+  "11 Lily Coral",
+  "12 Grayish",
+  "13 Toffee",
+  "14 Cappuccino",
+  "15 Cinnamon Rose",
+  "Forget Me Not",
+  "Camellia",
+  "Pink Mully",
+  "Mute Dahlia",
+  "Lavender",
+  "Sweet Pea",
+  "Lisianthus",
+  "Fionia",
+  "Cherish",
+  "Juliet Rose",
+  "Lily Coral",
+  "Grayish",
+  "Toffee",
+  "Cappuccino",
+  "Cinnamon Rose",
+  "01 FORGET ME NOT",
+  "02 CAMELLIA"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Forget Me Not",
+   "hex": "#DFE3E7",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[01] (catalog)",
+   "tone": "Cool",
+   "sub_category": "Highlight",
+   "vn_tone_label": "Phấn bắt sáng",
+   "vn_desc": "Highlight ánh trắng ngọc trai nhẹ"
+  },
+  {
+   "code": "02",
+   "name": "Camellia",
+   "hex": "#E18A93",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[02] (catalog); khớp panel Short_05 (700,1100) #E08A93",
+   "tone": "Neutral",
+   "sub_category": "Powder Cheek",
+   "vn_tone_label": "Tông trung tính",
+   "vn_desc": "Hồng tươi rạng rỡ (Neutral Tone)"
+  },
+  {
+   "code": "03",
+   "name": "Pink Mully",
+   "hex": "#E39FAA",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[03] (catalog)",
+   "tone": "Neutral",
+   "sub_category": "Powder Cheek",
+   "vn_tone_label": "Tông trung tính",
+   "vn_desc": "Hồng pastel nhũ nhẹ (Neutral)"
+  },
+  {
+   "code": "04",
+   "name": "Mute Dahlia",
+   "hex": "#DFA8AF",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[04] (catalog)",
+   "tone": "Neutral",
+   "sub_category": "Powder Cheek",
+   "vn_tone_label": "Tông trung tính",
+   "vn_desc": "Hồng tro trầm (Neutral)"
+  },
+  {
+   "code": "05",
+   "name": "Lavender",
+   "hex": "#EED0E5",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[05] (catalog)",
+   "tone": "Cool",
+   "sub_category": "Powder Cheek",
+   "vn_tone_label": "Tông da lạnh",
+   "vn_desc": "Tím pastel lavender (Cool)"
+  },
+  {
+   "code": "06",
+   "name": "Sweet Pea",
+   "hex": "#F1C8D3",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[06] (catalog)",
+   "tone": "Cool",
+   "sub_category": "Powder Cheek",
+   "vn_tone_label": "Tông da lạnh",
+   "vn_desc": "Hồng pastel mơ màng (Cool)"
+  },
+  {
+   "code": "07",
+   "name": "Lisianthus",
+   "hex": "#F6B9CD",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[07] (catalog)",
+   "tone": "Cool",
+   "sub_category": "Powder Cheek",
+   "vn_tone_label": "Tông da lạnh",
+   "vn_desc": "Hồng berry tươi (Cool)"
+  },
+  {
+   "code": "08",
+   "name": "Fionia",
+   "hex": "#EEB7D3",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[08] (catalog)",
+   "tone": "Cool",
+   "sub_category": "Powder Cheek",
+   "vn_tone_label": "Tông da lạnh",
+   "vn_desc": "Hồng tím pastel (Cool)"
+  },
+  {
+   "code": "09",
+   "name": "Cherish",
+   "hex": "#F7CAD5",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[09] (catalog)",
+   "tone": "Neutral",
+   "sub_category": "Powder Cheek",
+   "vn_tone_label": "Tông trung tính",
+   "vn_desc": "Hồng baby sữa (Neutral)"
+  },
+  {
+   "code": "10",
+   "name": "Juliet Rose",
+   "hex": "#EEBFB9",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[10] (catalog)",
+   "tone": "Warm",
+   "sub_category": "Powder Cheek",
+   "vn_tone_label": "Tông da ấm",
+   "vn_desc": "Hồng đất ấm áp tự nhiên (Warm)"
+  },
+  {
+   "code": "11",
+   "name": "Lily Coral",
+   "hex": "#EEB0B0",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[11] (catalog)",
+   "tone": "Warm",
+   "sub_category": "Powder Cheek",
+   "vn_tone_label": "Tông da ấm",
+   "vn_desc": "San hô tươi tắn dễ dùng (Warm)"
+  },
+  {
+   "code": "12",
+   "name": "Grayish",
+   "hex": "#C0B3AF",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[12] (catalog)",
+   "tone": "Cool",
+   "sub_category": "Contour",
+   "vn_tone_label": "Tông da lạnh",
+   "vn_desc": "Nâu xám lạnh – giúp tạo khối mềm mại và sắc nét"
+  },
+  {
+   "code": "13",
+   "name": "Toffee",
+   "hex": "#BDA89D",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[13] (catalog)",
+   "tone": "Warm",
+   "sub_category": "Contour",
+   "vn_tone_label": "Tông da lạnh",
+   "vn_desc": "Nâu caramel nhạt – tạo đường nét tự nhiên, nhẹ nhàng"
+  },
+  {
+   "code": "14",
+   "name": "Cappuccino",
+   "hex": "#BBA198",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[14] (catalog)",
+   "tone": "Neutral",
+   "sub_category": "Contour",
+   "vn_tone_label": "Tông da lạnh",
+   "vn_desc": "Nâu trung tính – tạo hiệu ứng đổ bóng tự nhiên như da thật"
+  },
+  {
+   "code": "15",
+   "name": "Cinnamon Rose",
+   "hex": "#C09C8D",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[15] (catalog)",
+   "tone": "Warm",
+   "sub_category": "Contour",
+   "vn_tone_label": "Tông da ấm",
+   "vn_desc": "Nâu cam đất – tone ấm rõ nét, tạo khối nổi bật và sắc sảo"
+  }
+ ],
+ "story": "Last Blush – Love in Bloom: 15 màu phấn má nén lấy cảm hứng từ các loài hoa (hoa trà, đậu ngọt, cát tường, hồng Juliet…), chia ba nhóm Phấn bắt sáng, Má hồng và Tạo khối, cho nhiều tone da và phong cách. Kết cấu nhẹ và mềm mại, chất lì hoặc lì ánh ngọc trai, đựng trong compact tròn trắng có cửa sổ trong.",
+ "mood_keywords": [
+  "Love in Bloom",
+  "hoa nở",
+  "pastel phấn",
+  "trời xanh nhạt",
+  "serif thanh mảnh",
+  "lãng mạn",
+  "sạch, trắng, nhẹ"
+ ],
+ "signature": [
+  "Lockup 'LAST BLUSH' serif thanh mảnh tương phản cao viết hoa + 'Love in Bloom' serif nghiêng nhỏ bên dưới, màu than ấm #46433F trên nền sáng (hoặc trắng trên ảnh).",
+  "Ảnh mood hoa đậu ngọt (sweet pea) hồng #F77BA3 trên nền trời xanh rất nhạt #E7ECF6→#C9E5F4; ảnh sản phẩm compact tròn trắng nắp trong + vệt phấn dài cùng màu.",
+  "Thanh tiêu đề hồng #F9ABC5 hai đầu mờ dần sang trắng, kẻ chỉ trắng trên/dưới, chữ serif hoa trắng (COLOR CHART, Layering Guide); tiêu đề nhóm dạng '/ HIGHLIGHTER /', '/ BLUSHER /', '/ SHADING /' serif xám #4F4F4F.",
+  "Thẻ màu ngang 2,15:1 = ảnh crop má/mắt bên trái + panel mặt phấn đúng màu shade bên phải (mép trên trái có vụn phấn), tên '02 Camellia' serif, pill tông có quầng sáng (trung tính #DC8E82 / lạnh #F670A8 / ấm #E77A66), mô tả VN Light tông tối cùng họ màu shade.",
+  "Bảng chấm tròn theo nhóm COOL TONE / WARM TONE / Neutral Tone / HIGHLIGHTER: tiêu đề serif + đường kẻ xám #E4E4E4, chấm tròn màu shade số trắng condensed; tiêu đề 'Point 03.' serif hồng #E6769B.",
+  "Chữ VN thân bài Pretendard (thay Be Vietnam Pro) xám #5E5F5D, căn giữa; không khung, không viền đậm, nhiều khoảng trắng."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Blush/Description/BBIA_Last_Blush_Re_new_Version_Description_VIE_Short__0_15__RENEWAL__VN__01…12.jpg",
+   "what": "trang Short 875 wide: 01 hero ảnh hoa, 04 bản đồ 15 tông, 05–08 thẻ màu theo nhóm, 09 kết cấu, 10 chấm tròn theo tông, 11 Layering Guide, 12 bảng kiểm nghiệm (claim, bỏ)"
+  },
+  {
+   "file": "research/_psd/BBIA/BIA_Last_Blush_Re_new_Version_Description_VIE_Short_0_15_RENEWAL_VN_04_78171b / _05_f5aac7 / _06_f79f64 / _07_b61b0a / _08_07661a / _09_49029b / _11_29ad1e",
+   "what": "chữ sống Pretendard (cỡ, tracking, màu) của các trang Short; serif chỉ có dạng raster"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Blush/Description/BBIA_Last_Blush_Re_new_Version_Description_VIE_01…05.jpg + _03.jpg",
+   "what": "ô SNS 1000²: hero LAST BLUSH/Love in Bloom (cắt lettering), lưới mặt 15 màu, bảng chấm tròn, kết cấu + Notice"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Blush_Re_new_Version_SKU_FILE_RENEWAL_01_15_892492",
+   "what": "SKU 800²: nhãn official store RobotoCondensed, thanh tên shade"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Blush/Nukki/",
+   "what": "cut-out compact mở + texture 01–15 → assets lb__product__*"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Blush/Concept Shot/",
+   "what": "concept: compact + vệt phấn dài trên nền trời nhạt, hoa đậu ngọt, hoa trà"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "Short_05.jpg (20,20); VIE_04.jpg (20,20)",
+   "use": "nền chính các trang thẻ màu, bảng chấm tròn"
+  },
+  {
+   "role": "nền",
+   "hex": "#EBEBE9",
+   "from": "VIE_01.jpg (20,20) (nền xám rất nhạt sau lockup)",
+   "use": "nền hero sản phẩm SNS"
+  },
+  {
+   "role": "nền",
+   "hex": "#E7ECF6",
+   "from": "Short_01.jpg (40,200)",
+   "use": "trời xanh nhạt phía trên ảnh hoa (gradient bắt đầu)"
+  },
+  {
+   "role": "nền",
+   "hex": "#C9E5F4",
+   "from": "Short_01.jpg (800,150)",
+   "use": "trời xanh nhạt (gradient kết thúc)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F77BA3",
+   "from": "Short_01.jpg (60,700) cánh hoa đậu ngọt",
+   "use": "màu hoa trong ảnh mood; không làm nền chữ"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C55376",
+   "from": "Short_01.jpg (450,1150) cánh hoa phần tối",
+   "use": "bóng hoa trong ảnh mood"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#46433F",
+   "from": "VIE_01.jpg lettering 'LAST BLUSH' box (150,178,850,282) (key nền #EEEEEC)",
+   "use": "lockup LAST BLUSH, Love in Bloom trên nền sáng"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F9ABC5",
+   "from": "Short_05.jpg thanh COLOR CHART (crop 160,70,720,190)",
+   "use": "thanh tiêu đề hồng"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#4F4F4F",
+   "from": "Short_05.jpg '/ HIGHLIGHTER /' bbox 300,311–581,341",
+   "use": "tiêu đề nhóm dạng slash"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#4D4D4D",
+   "from": "Short_10.jpg 'COOL TONE' bbox 85,326–301,353",
+   "use": "tiêu đề nhóm tông trên bảng chấm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E6769B",
+   "from": "Short_10.jpg 'Point 03.' bbox 375,57–503,86",
+   "use": "nhãn Point 0n serif"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5E5F5D",
+   "from": "…_04_78171b '15 tông màu' Pretendard-Medium 51.4; …_11_29ad1e hashtag",
+   "use": "Tiêu đề chính + nội dung tiếng Việt"
+  },
+  {
+   "role": "chữ",
+   "hex": "#474544",
+   "from": "…_03_52084f thân bài Pretendard 22",
+   "use": "body VN tối hơn"
+  },
+  {
+   "role": "chữ",
+   "hex": "#423834",
+   "from": "Short_05.jpg tên '02 Camellia' (raster, mực tối nhất)",
+   "use": "tên shade serif trên panel"
+  },
+  {
+   "role": "đường kẻ",
+   "hex": "#E4E4E4",
+   "from": "Short_10.jpg đường kẻ y 381 (58–817)",
+   "use": "kẻ dưới tiêu đề nhóm tông"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#DC8E82",
+   "from": "Short_05.jpg (444,1390); Short_06 (444,162); Short_07 (444,164) cạnh text 'Tông trung tính'",
+   "use": "pill Tông trung tính"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F670A8",
+   "from": "Short_06.jpg (443,475),(443,792); Short_08 (443,309)",
+   "use": "pill Tông da lạnh"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#E77A66",
+   "from": "Short_07.jpg (443,477),(445,793); Short_08 (443,1254)",
+   "use": "pill Tông da ấm"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F6FAFD",
+   "from": "Short_05.jpg (444,549) pill 'Phấn bắt sáng' (chữ #414141)",
+   "use": "pill nhóm phấn bắt sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#935555",
+   "from": "…_05_f5aac7 mô tả 02/03 Pretendard-Light 16",
+   "use": "mô tả trên panel 02–03"
+  },
+  {
+   "role": "chữ",
+   "hex": "#7D7D7D",
+   "from": "…_05_f5aac7 mô tả 01",
+   "use": "mô tả trên panel 01"
+  },
+  {
+   "role": "chữ",
+   "hex": "#7C625B",
+   "from": "…_07_b61b0a mô tả 10/11",
+   "use": "mô tả trên panel shade ấm"
+  },
+  {
+   "role": "chữ",
+   "hex": "#6A6160",
+   "from": "…_08_07661a mô tả 12–14",
+   "use": "mô tả trên panel tạo khối"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#EED1E7",
+   "from": "Short_10.jpg chấm 05 (120–130,440–450)",
+   "use": "chấm tròn 05 (đo từ ảnh)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F8BDD1",
+   "from": "Short_10.jpg chấm 07",
+   "use": "chấm tròn 07 (đo từ ảnh)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "sky_soft",
+   "stops": [
+    [
+     "#E7ECF6",
+     0
+    ],
+    [
+     "#C9E5F4",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Short_01.jpg pixel (40,200) → (800,150); nền trời nhạt cho hero/story khi không có ảnh hoa"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Cụm chữ dòng sản phẩm (serif dạng raster)",
+   "font_original": "serif tương phản cao không rõ tên (chỉ có raster)",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 100,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#46433F",
+   "effects": "ưu tiên PNG lettering last_blush_serif; chỉ gõ khi cần chữ khác",
+   "sample": "LAST BLUSH",
+   "from": "VIE_01.jpg box (150,178,850,282): chữ hoa cao ~64 px @1000"
+  },
+  {
+   "role": "Phụ đề lockup (chữ nghiêng)",
+   "font_original": "serif nghiêng (raster)",
+   "font_kit": "SFU Baskerville Book Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#474340",
+   "effects": "ưu tiên PNG love_in_bloom_italic",
+   "sample": "Love in Bloom",
+   "from": "VIE_01.jpg box (300,284,700,334)"
+  },
+  {
+   "role": "Chữ trên thanh tiêu đề",
+   "font_original": "serif (raster)",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 64,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trên element title_bar_pink",
+   "sample": "COLOR CHART",
+   "from": "Short_05.jpg bbox 264,111–614,147 (cao chữ hoa 36 px @875)"
+  },
+  {
+   "role": "Tiêu đề nhóm (gạch chéo)",
+   "font_original": "serif (raster)",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 53,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#4F4F4F",
+   "effects": "hai gạch '/' mảnh hai bên, cách chữ 1 khoảng trắng",
+   "sample": "/ BLUSHER /",
+   "from": "Short_05.jpg '/ HIGHLIGHTER /' bbox 300,311–581,341 (cao ~30 px @875)"
+  },
+  {
+   "role": "Tên màu (thẻ màu)",
+   "font_original": "serif (raster)",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 47,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#423834",
+   "effects": "mã + tên một dòng; 01 dùng #353436",
+   "sample": "02 Camellia",
+   "from": "Short_05.jpg chữ hoa C cao ~27 px @875 (y 991–1018), x 437"
+  },
+  {
+   "role": "Chữ trong thẻ pill tông màu",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": -30,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "trong pill tông; nhóm phấn bắt sáng chữ #414141",
+   "sample": "Tông trung tính",
+   "from": "…_05_f5aac7 [450,1069,550,1086] Pretendard-Light 16.5 px @875"
+  },
+  {
+   "role": "Mô tả màu (thẻ màu)",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": -30,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#935555",
+   "effects": "template: feed 24 px / story 28 px Be Vietnam Pro Regular màu #423834 để đủ tương phản trên panel (luật cỡ chữ kit 26/11); nguồn: màu đổi theo shade (xem palette: #7D7D7D, #935555, #7C625B, #6A6160 …)",
+   "sample": "Tông hồng tươi rạng rỡ",
+   "from": "…_05_f5aac7 [438,1141,738,1207] Pretendard-Light 16 px ld24 @875"
+  },
+  {
+   "role": "Tiêu đề chính của mục (tiếng Việt)",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 63,
+   "tracking": -30,
+   "leading": 0.96,
+   "case": "sentence",
+   "color": "#5E5F5D",
+   "effects": "dòng 2 nhỏ hơn 0.8×",
+   "sample": "15 tông màu",
+   "from": "…_04_78171b [61,223,814,321] Pretendard-Medium 51.4 / 41.1 px ld49.4 @875"
+  },
+  {
+   "role": "Tiêu đề chính dạng hashtag",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 55,
+   "tracking": -30,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#5E5F5D",
+   "effects": "căn giữa",
+   "sample": "#Má hồng #Tạo khối #Phấn bắt sáng",
+   "from": "…_11_29ad1e [95,239,778,340] Pretendard-Regular 44.8 px ld53.7 @875"
+  },
+  {
+   "role": "Nội dung tiếng Việt",
+   "font_original": "Pretendard-Medium + Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Medium + Light",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -30,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#474544",
+   "effects": "dòng đầu Medium, các dòng sau Light",
+   "sample": "Kết cấu phấn mịn hơn, bám màu tốt hơn",
+   "from": "…_03_52084f [324,701,713,772] Pretendard-Medium/Light 22 px @875"
+  },
+  {
+   "role": "Tiêu đề chất sản phẩm + nhãn",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 67,
+   "tracking": -30,
+   "leading": 0.96,
+   "case": "sentence",
+   "color": "#5E5F5D",
+   "effects": "nhãn trên ảnh texture 'Chất lì' 52 px trắng, mô tả 29 px trắng",
+   "sample": "Kết cấu nhẹ và mềm mại",
+   "from": "…_09_49029b [153,165,845,301] Pretendard-Medium 61.6 px @1000; 'Chất lì' 48 px #FFFFFF"
+  },
+  {
+   "role": "Nhãn Point",
+   "font_original": "serif (raster)",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 50,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#E6769B",
+   "effects": "có dấu chấm cuối",
+   "sample": "Point 03.",
+   "from": "Short_10.jpg bbox 375,57–503,86 (cao 29 px @875)"
+  },
+  {
+   "role": "Tiêu đề nhóm tông màu",
+   "font_original": "serif (raster)",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 48,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#4D4D4D",
+   "effects": "canh trái, kẻ #E4E4E4 1 px bên dưới cách ~35 px",
+   "sample": "COOL TONE",
+   "from": "Short_10.jpg bbox 85,326–301,353 (cao chữ hoa 27 px @875)"
+  },
+  {
+   "role": "Số trên chấm tông màu",
+   "font_original": "sans condensed (raster)",
+   "font_kit": "Roboto Condensed",
+   "font_kit_file": "fonts/Roboto-Condensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 45,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trắng hơi trong (≈80%) căn giữa chấm",
+   "sample": "05",
+   "from": "Short_10.jpg số '05' cao ~26 px @875 trong chấm Ø149"
+  },
+  {
+   "role": "Nhãn phụ phối lớp (layering)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -30,
+   "leading": 1.35,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "trên panel màu, số shade canh phải cùng cỡ",
+   "sample": "#Màu nền",
+   "from": "…_11_29ad1e [468,599,543,615] Pretendard-Regular 18 px @875"
+  },
+  {
+   "role": "Nhãn cửa hàng SKU",
+   "font_original": "RobotoCondensed-Bold + RobotoCondensed-Regular",
+   "font_kit": "Roboto Condensed Bold + Regular",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf; fonts/Roboto-Condensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "dòng 2 Regular 23 px tracking 20; thanh tên shade Bold 29 px trắng viết hoa",
+   "sample": "OFFICIAL STORE",
+   "from": "…892492 RobotoCondensed-Bold 30 px @800; 'chính hãng từ Hàn Quốc' 17 px; '01 FORGET ME NOT' 21.4 px #FFFFFF"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "last_blush_serif",
+   "text": "LAST BLUSH",
+   "desc": "Lockup tên dòng serif thanh mảnh tương phản cao, chữ hoa giãn đều, màu than ấm. Cắt (key nền) từ ô SNS VIE_01; chỉ 597 px rộng nên không phóng quá ~1,2×.",
+   "asset": "assets/lb__lettering__last_blush_serif.webp",
+   "variants": [],
+   "font_original": "serif raster không rõ tên",
+   "recipe": "Khi cần cỡ lớn hơn: gõ SFU Baskerville Book Regular viết hoa, tracking -20, #46433F (hoặc #FFFFFF trên ảnh) — ghi rõ là bản thay thế.",
+   "ai_prompt": "Elegant high-contrast thin didone-style serif uppercase wordmark 'LAST BLUSH', warm charcoal (#46433F), flat, generous spacing, transparent background.",
+   "when": "hero, đầu trang, mở video",
+   "dont": [
+    "không tô màu hồng",
+    "không thêm bóng/viền",
+    "không phóng PNG quá 720 px rộng"
+   ],
+   "svg": "assets/lb__lettering__last_blush_serif.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#46433F), 11 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  },
+  {
+   "id": "love_in_bloom_italic",
+   "text": "Love in Bloom",
+   "desc": "Dòng phụ serif nghiêng nhỏ, đặt ngay dưới LAST BLUSH, căn giữa.",
+   "asset": "assets/lb__lettering__love_in_bloom_italic.webp",
+   "variants": [],
+   "font_original": "serif nghiêng raster",
+   "recipe": "SFU Baskerville Book Italic 40 px @1080, #474340.",
+   "ai_prompt": "Small refined italic serif text 'Love in Bloom', warm charcoal, transparent background.",
+   "when": "luôn đi cùng LAST BLUSH ở hero",
+   "dont": [
+    "không dùng một mình làm tiêu đề lớn"
+   ],
+   "svg": "assets/lb__lettering__love_in_bloom_italic.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#474340), 7 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "shade_card",
+   "name": "Thẻ màu ngang (crop mặt + panel phấn)",
+   "type": "card",
+   "asset": "assets/lb__element__photo_cheek_02_camellia.webp",
+   "desc": "Trái: ảnh crop má/mắt (350×292 @875, có cho 01–03). Phải: panel mặt phấn đúng màu shade, mép trên trái có vụn phấn; trên panel: tên serif, pill tông, mô tả VN 2–3 dòng.",
+   "spec": "@1080: thẻ 950×359 (2,65:1), ảnh 432 + panel 518; trong panel lề trái 43; tên y+66, pill y+164 cao 33, mô tả y+260; thẻ cách nhau 30 px; không bo góc, không viền",
+   "when": "COLOR CHART, giới thiệu từng shade",
+   "placement": "xếp dọc căn giữa, dưới tiêu đề slash của nhóm",
+   "from": "Short_05.jpg card x52–822, hàng 402–692 / 930–1221 / 1245–1536; …_05_f5aac7 text bbox",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tone_pill",
+   "name": "Pill tông có quầng sáng",
+   "type": "pill",
+   "asset": "assets/lb__element__spec_tone_pill.webp",
+   "desc": "Pill bo tròn nhỏ có quầng sáng mờ, màu theo tông: trung tính #DC8E82, lạnh #F670A8, ấm #E77A66, phấn bắt sáng #F6FAFD (chữ #414141).",
+   "spec": "@1080: 157×33, radius 17, chữ Be Vietnam Pro Light 20 #FFFFFF căn giữa, box-shadow 0 0 10px rgba(255,255,255,.45)",
+   "when": "dưới tên shade trên panel",
+   "placement": "canh trái theo tên shade",
+   "from": "Short_05.jpg Rectangle 1 copy [437,1063,564,1090]; mẫu màu cạnh text Short_05–08",
+   "svg": "assets/lb__element__spec_tone_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "title_bar_pink",
+   "name": "Thanh tiêu đề hồng",
+   "type": "badge",
+   "asset": "assets/lb__element__title_bar_pink.webp",
+   "desc": "Thanh hồng #F9ABC5 hai đầu mờ sang trắng, kẻ chỉ trắng trên/dưới, không chữ; gõ chữ serif hoa trắng lên trên.",
+   "spec": "@1080: 691×128 (PNG 560×104 ×1.234), chữ SFU Baskerville 64 px #FFFFFF căn giữa; chỉ đặt trên nền trắng",
+   "when": "COLOR CHART, Hướng dẫn Layering",
+   "placement": "căn giữa đầu section",
+   "from": "Short_05.jpg crop (160,70,720,190); Short_11 'Layering Guide'",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "slash_header",
+   "name": "Tiêu đề nhóm dạng / … /",
+   "type": "divider",
+   "asset": "assets/lb__element__spec_slash_header.webp",
+   "desc": "Chữ serif hoa xám giữa hai gạch chéo mảnh: / HIGHLIGHTER /, / BLUSHER /, / SHADING /.",
+   "spec": "@1080: SFU Baskerville 53 px #4F4F4F, gạch '/' cùng font, cách chữ 1 space; cách thẻ đầu ~75 px",
+   "when": "đầu mỗi nhóm thẻ màu",
+   "placement": "căn giữa",
+   "from": "Short_05.jpg bbox 300,311–581,341; Short_08 '/ SHADING /'",
+   "svg": "assets/lb__element__spec_slash_header.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tone_dot",
+   "name": "Chấm tròn màu shade",
+   "type": "shape",
+   "asset": "assets/lb__element__spec_tone_dot.webp",
+   "desc": "Chấm tròn phẳng màu shade, số trắng condensed ở giữa; xếp hàng 4 dưới tiêu đề nhóm COOL TONE / WARM TONE / Neutral Tone / HIGHLIGHTER.",
+   "spec": "@1080: Ø184, bước ngang 229, số Roboto Condensed 45 #FFFFFF; tiêu đề nhóm 48 px #4D4D4D + kẻ #E4E4E4 1 px",
+   "when": "tổng hợp 15 màu theo tông",
+   "placement": "lưới 4 cột căn giữa",
+   "from": "Short_10.jpg chấm x 87–236 y 425–575; đường kẻ y 381",
+   "svg": "assets/lb__element__spec_tone_dot.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "layering_card",
+   "name": "Thẻ Layering Guide",
+   "type": "card",
+   "asset": "assets/lb__element__spec_layering_card.webp",
+   "desc": "Ảnh crop má lớn bên trái + 2 panel phấn chồng dọc bên phải (#Màu nền / #Màu nhấn + số shade), tiêu đề '1) PINK FLOWER' serif + mô tả VN phía trên.",
+   "spec": "@1080: thẻ ~916×311 (742×252 @875), panel phải 46%; nhãn Be Vietnam Pro Regular 22 #FFFFFF",
+   "when": "hướng dẫn phối 2 màu",
+   "placement": "xếp dọc, 3 công thức",
+   "from": "…_11_29ad1e preview (65–810, 545–797)",
+   "svg": "assets/lb__element__spec_layering_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "compact_open",
+   "name": "Compact tròn mở nắp",
+   "type": "card",
+   "asset": "assets/lb__product__02_camellia.webp",
+   "desc": "Compact tròn trắng, nắp trong có logo BBIA, mở nghiêng để thấy mặt phấn; có PNG 01–15 + vệt phấn (_texture).",
+   "spec": "dùng PNG; vệt phấn đặt sau/dưới compact, chéo nhẹ",
+   "when": "hero, sản phẩm",
+   "placement": "giữa khung hoặc lệch phải ảnh",
+   "from": "Nukki 01–15",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "powder_swipe",
+   "name": "Vệt phấn",
+   "type": "texture",
+   "asset": "assets/lb__product__02_camellia_texture.webp",
+   "desc": "Vệt phấn quét ngang cùng màu shade, mép vụn; có cho 01–15.",
+   "spec": "rộng 50–90% khung, xoay -10…10°",
+   "when": "nền sau compact, dải trang trí",
+   "placement": "sau compact hoặc tràn mép",
+   "from": "Nukki texture 01–15",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_liner_taper",
+   "name": "Thước mô phỏng độ mảnh nét (LAST BLUSH)",
+   "type": "shape",
+   "asset": "assets/lb__element__kit_liner_taper.webp",
+   "svg": "assets/lb__element__kit_liner_taper.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đồ họa 2 đường vuốt nhọn sạch gọn minh hoạ độ mảnh đầu bút/chì.",
+   "spec": "Nền trắng 1 px, tương phản cao.",
+   "when": "Giải thích kích cỡ đầu nét trên ảnh thông số kỹ thuật",
+   "placement": "Vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (LAST BLUSH)",
+   "type": "bar",
+   "asset": "assets/lb__element__kit_shade_index_bar.webp",
+   "svg": "assets/lb__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu chuẩn BBIA kèm viên swatch giúp phân biệt rõ từng sắc độ.",
+   "spec": "Khung mảnh 1.2 px góc vuông 0 px.",
+   "when": "Chú thích mã màu trên ảnh swatch tay / mắt",
+   "placement": "Chân ảnh swatch ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "color_chart_page",
+   "name": "Trang COLOR CHART (Short_05 875×1559)",
+   "format": "detail_875w",
+   "ref": "refs/lb__ref__color_chart_01_03.webp",
+   "zones": [
+    {
+     "name": "Thanh tiêu đề COLOR CHART",
+     "x": 0.1778,
+     "y": 0.0458,
+     "w": 0.6444,
+     "h": 0.075,
+     "px": [
+      192,
+      88,
+      696,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "title_bar_pink + chữ serif trắng"
+    },
+    {
+     "name": "/ HIGHLIGHTER /",
+     "x": 0.2963,
+     "y": 0.1958,
+     "w": 0.4037,
+     "h": 0.0292,
+     "px": [
+      320,
+      376,
+      436,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "slash_header"
+    },
+    {
+     "name": "thẻ 01",
+     "x": 0.0593,
+     "y": 0.2583,
+     "w": 0.8815,
+     "h": 0.1875,
+     "px": [
+      64,
+      496,
+      952,
+      360
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "shade_card 01"
+    },
+    {
+     "name": "/ BLUSHER /",
+     "x": 0.3556,
+     "y": 0.5333,
+     "w": 0.2963,
+     "h": 0.0292,
+     "px": [
+      384,
+      1024,
+      320,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "slash_header"
+    },
+    {
+     "name": "thẻ 02–03",
+     "x": 0.0593,
+     "y": 0.5958,
+     "w": 0.8815,
+     "h": 0.3875,
+     "px": [
+      64,
+      1144,
+      952,
+      744
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "shade_card 02, 03 cách 24 px"
+    }
+   ],
+   "rules": [
+    "nền trắng tuyệt đối",
+    "thẻ chạm sát hai mép lề 6%",
+    "mọi chữ nằm trên panel, không đè lên mặt"
+   ],
+   "target_format": "detail_875w",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    875,
+    1559
+   ]
+  },
+  {
+   "id": "hero_flower",
+   "name": "Hero ảnh hoa (Short_01 875×1197)",
+   "format": "detail_875w",
+   "ref": "refs/lb__ref__hero_short_01.webp",
+   "zones": [
+    {
+     "name": "ảnh hoa",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1440
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh macro hoa hồng tràn lề"
+    },
+    {
+     "name": "cụm lockup",
+     "x": 0.0444,
+     "y": 0.0556,
+     "w": 0.9111,
+     "h": 0.15,
+     "px": [
+      48,
+      80,
+      984,
+      216
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Cụm chữ serif trắng 'LAST BLUSH' + 'Love in Bloom'",
+     "layer_note": "L3 đặt trên: ảnh hoa (L0)"
+    }
+   ],
+   "rules": [
+    "chữ trắng chỉ trên vùng trời đủ tối/ảnh; trên nền sáng dùng #46433F"
+   ],
+   "target_format": "detail_875w",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    875,
+    1197
+   ]
+  },
+  {
+   "id": "tone_circles",
+   "name": "Bảng chấm tròn theo tông (Short_10)",
+   "format": "detail_875w",
+   "ref": "refs/lb__ref__tone_circles.webp",
+   "zones": [
+    {
+     "name": "Điểm nhấn + Tiêu đề chính",
+     "x": 0.102,
+     "y": 0.032,
+     "w": 0.796,
+     "h": 0.096,
+     "px": [
+      102,
+      64,
+      796,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Point 03. hồng + headline xám"
+    },
+    {
+     "name": "nhóm tông",
+     "x": 0.072,
+     "y": 0.18,
+     "w": 0.856,
+     "h": 0.8,
+     "px": [
+      72,
+      360,
+      856,
+      1600
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "tiêu đề nhóm + kẻ + hàng tone_dot"
+    }
+   ],
+   "rules": [
+    "nhóm theo COOL/WARM/Neutral/HIGHLIGHTER như nguồn"
+   ],
+   "target_format": "detail_875w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2000
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1960
+    ]
+   },
+   "ref_size": [
+    800,
+    1600
+   ]
+  },
+  {
+   "id": "sku_single",
+   "name": "Ảnh SKU vuông (e-com)",
+   "format": "1x1",
+   "ref": "refs/lb__ref__sku_single_01.webp",
+   "zones": [
+    {
+     "name": "cụm lockup cửa hàng",
+     "x": 0.2,
+     "y": 0.0519,
+     "w": 0.6,
+     "h": 0.0667,
+     "px": [
+      216,
+      56,
+      648,
+      72
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Mã QR + cụm logo BBIA OFFICIAL STORE"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.1778,
+     "y": 0.1778,
+     "w": 0.7,
+     "h": 0.6296,
+     "px": [
+      192,
+      192,
+      756,
+      680
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hộp phấn má trong suốt đặt trên vệt phấn màu pastel"
+    }
+   ],
+   "rules": [
+    "nền trắng"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "compact tròn trắng nắp trong logo BBIA, mở nghiêng; vệt phấn dài cùng màu, mép vụn; concept xếp nhiều compact trên nền trời nhạt hoặc kèm hoa",
+  "model": "nữ trẻ châu Á, da trong, crop sát má/gò má cho thẻ màu (thấy cánh mũi/mi mắt), không thấy cả mặt",
+  "background": "trắng #FFFFFF; xám rất nhạt #EBEBE9 cho hero SNS; trời xanh nhạt #E7ECF6→#C9E5F4 cho mood",
+  "light": "ánh sáng mềm, sáng trong, bóng rất nhẹ",
+  "props": "hoa thật (đậu ngọt, hoa trà) trong ảnh concept; không hoa minh họa"
+ },
+ "copy_voice": "VN nhẹ, lãng mạn, gắn với hình ảnh hoa ('như những cánh hoa trà bung nở'); tên shade giữ EN, mã 2 chữ số đứng trước ('02 Camellia'); nhãn tông VN (Tông trung tính / Tông da lạnh / Tông da ấm). Không số liệu kiểm nghiệm.",
+ "do": [
+  "Dùng PNG lettering LAST BLUSH + Love in Bloom cho hero",
+  "Giữ nền trắng/trời nhạt và nhiều khoảng trắng",
+  "Panel thẻ màu đúng hex shade, mô tả dùng tông tối cùng họ màu",
+  "Nhóm shade theo Phấn bắt sáng / Má hồng / Tạo khối",
+  "Tên shade dạng '02 Camellia'"
+ ],
+ "dont": [
+  "Không dùng lại bảng kiểm nghiệm Short_12 ('không gây kích ứng', điểm số) — là claim",
+  "Không dùng compact vuông đen đời cũ (chỉ xuất hiện ở trang so sánh RENEWAL)",
+  "Không dùng chữ sans đậm cho lockup",
+  "Không đặt thanh tiêu đề hồng trên nền màu (hai đầu mờ sang trắng)",
+  "Không đổi tên shade ngoài catalog"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lb__ref__hero_short_01.webp",
+   "shows": "hero ảnh hoa đậu ngọt trên trời nhạt + LAST BLUSH trắng"
+  },
+  {
+   "file": "refs/lb__ref__sns_hero_01.webp",
+   "shows": "ô SNS: RENEWAL + LAST BLUSH + Love in Bloom + compact"
+  },
+  {
+   "file": "refs/lb__ref__face_grid_15.webp",
+   "shows": "lưới mặt 15 màu"
+  },
+  {
+   "file": "refs/lb__ref__tone_map_15.webp",
+   "shows": "bản đồ 15 tông Sáng/Tối/Ấm/Lạnh"
+  },
+  {
+   "file": "refs/lb__ref__color_chart_01_03.webp",
+   "shows": "COLOR CHART + thẻ 01–03"
+  },
+  {
+   "file": "refs/lb__ref__shade_cards_04_08.webp",
+   "shows": "thẻ 04–08"
+  },
+  {
+   "file": "refs/lb__ref__shade_cards_09_11.webp",
+   "shows": "thẻ 09–11 lớn"
+  },
+  {
+   "file": "refs/lb__ref__shading_12_15.webp",
+   "shows": "/ SHADING / thẻ 12–15"
+  },
+  {
+   "file": "refs/lb__ref__texture_matte_pearl.webp",
+   "shows": "kết cấu chất lì / lì ánh ngọc trai"
+  },
+  {
+   "file": "refs/lb__ref__tone_circles.webp",
+   "shows": "Point 03 + chấm tròn theo tông"
+  },
+  {
+   "file": "refs/lb__ref__layering_guide.webp",
+   "shows": "Layering Guide 3 công thức"
+  },
+  {
+   "file": "refs/lb__ref__sns_palette.webp",
+   "shows": "ô SNS bảng chấm tròn"
+  },
+  {
+   "file": "refs/lb__ref__sns_texture_notice.webp",
+   "shows": "ô SNS kết cấu + Notice"
+  },
+  {
+   "file": "refs/lb__ref__concept_product_01.webp",
+   "shows": "Ảnh concept hộp phấn"
+  },
+  {
+   "file": "refs/lb__ref__concept_smear_bars.webp",
+   "shows": "concept vệt phấn dài + compact"
+  },
+  {
+   "file": "refs/lb__ref__concept_sweet_pea.webp",
+   "shows": "concept compact + hoa đậu ngọt"
+  },
+  {
+   "file": "refs/lb__ref__concept_camellia.webp",
+   "shows": "concept compact + hoa trà"
+  },
+  {
+   "file": "refs/lb__ref__sku_single_01.webp",
+   "shows": "SKU vuông 01"
+  },
+  {
+   "file": "refs/lb__ref__korea_swatch_02.webp",
+   "shows": "Swatch bản Hàn 02"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering last_blush_serif + love_in_bloom_italic",
+    "product 02 + texture",
+    "element title_bar_pink",
+    "element shade_card 02 + tone_pill",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient sky_soft",
+    "lettering last_blush_serif + love_in_bloom_italic",
+    "product 03 + texture",
+    "element slash_header",
+    "element shade_card 03 + tone_pill",
+    "texture 05–07 (decor dưới)",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Serif của LAST BLUSH / COLOR CHART / tên shade chỉ có dạng raster, không rõ tên font: đang thay bằng SFU Baskerville (font brand BBIA) — cần font gốc hoặc duyệt bản thay.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Số trong chấm tròn tông là sans condensed raster: đang thay Roboto Condensed.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Mọi nguồn hiện có đều là bản Re-new Version: chưa có tài liệu Last Blush đời trước (compact vuông đen) để tách hệ thống cũ/mới.",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Short_08 ghi pill 12 Grayish, 13 Toffee, 14 Cappuccino đều 'Tông da lạnh' trong khi catalog ghi 13 Warm, 14 Neutral — nhãn nào đúng? (template không dùng 12–15)",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Ảnh crop mặt cho thẻ màu chỉ cắt được 01–03 (Short_05); 04–15 cần cắt thêm từ Short_06–08 nếu dùng.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Chưa có cut-out hoa đậu ngọt/hoa trà: template chỉ dùng gradient trời nhạt, không có ảnh hoa.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Lettering PNG LAST BLUSH chỉ 597 px rộng (cắt từ JPG 1000²) — cần file vector gốc cho cỡ lớn.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Last Blush): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Lockup 'LAST BLUSH' serif thanh mảnh tương phản cao viết hoa + 'Love in Bloom' serif nghiêng nhỏ bên dưới, màu.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #C55376 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Last Blush): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Last Blush): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Last Blush): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

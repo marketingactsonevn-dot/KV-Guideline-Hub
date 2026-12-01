@@ -1,0 +1,2558 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "brand",
+ "id": "bbia",
+ "name": "BBIA",
+ "aliases": [
+  "BBIA",
+  "bbia",
+  "Bi A",
+  "삐아",
+  "BBIA Vietnam",
+  "BBIA COSMETICS",
+  "BE BRAVE AS I AM",
+  "bbia.official"
+ ],
+ "applies_to_lines": [],
+ "shades": [],
+ "story": "BBIA là thương hiệu makeup Hàn Quốc ra đời ngày 17/03/2004, làm mới nhận diện (BI) năm 2022 với slogan BE BRAVE AS I AM: tự tin là chính mình. Thương hiệu sống bằng màu son: Brave Red là màu chữ ký, hai tông hồng Mood Pink và Salmon Pink làm nền dịu. Trang thiết kế của BBIA sáng, nhiều khoảng trắng, chữ Univers mở rộng đậm và ảnh cận mặt rạng rỡ.",
+ "mood_keywords": [
+  "Táo bạo",
+  "tự tin",
+  "Trắng sáng",
+  "Môi đỏ",
+  "Hồng phấn nhẹ",
+  "Bố cục lưới gọn gàng",
+  "Kiểu chữ đậm kéo ngang",
+  "Cận mặt phong cách idol Hàn"
+ ],
+ "signature": [
+  "Logo chữ BBIA vẽ riêng (wordmark 4 chữ in hoa, khoảng chữ rộng 0.23–0.29H, tỉ lệ 3.612:1), không biểu tượng; luôn dùng PNG/vector, đen hoặc trắng",
+  "Chữ Univers mở rộng (Univers LT Std Extended; bản tiếng Việt SVN-Univers Extended) cho tiêu đề dòng, nhãn shade, eyebrow, hashtag; tiêu đề in hoa tracking −25…−30",
+  "Nền trắng chiếm phần lớn (54.8% điểm ảnh guidebook); Brave Red #E44B55 là điểm nhấn mạnh (≈4%), Mood Pink #D6C9CA và Salmon #EAA09C là nền dịu",
+  "Dải salmon mảnh trên đầu trang + tab cắt chéo 45° bên phải chứa logo trắng; số mục italic đỏ + tên mục IN HOA bold italic đỏ",
+  "Logo marker nhỏ (0.085–0.10W) ở giữa phía trên, ngay trên tiêu đề dòng, cách ≈ 1H",
+  "Ảnh cận mặt mẫu châu Á da sáng căng, môi đỏ/hồng rõ, sản phẩm cầm sát mặt; cắt thành dải dọc, nửa trang hoặc hình tròn",
+  "Sàn TMĐT: lockup QR | BBIA | OFFICIAL STORE · CHÍNH HÃNG TỪ HÀN QUỐC ở giữa trên ảnh chính"
+ ],
+ "sources": [
+  {
+   "file": "/Users/nguyenle/Downloads/BBIA - Brand Identity Guidebook.pdf",
+   "what": "Guidebook 26 trang (842×595 pt): BI 2022, slogan, 3 màu thương hiệu (p25), lockup p01/p03/p05, mẫu trang (header band p19–p23, product grid p10–p18, side mark, circles p07/p09). Ảnh trang: research/_brand_deck/bbia_p01…p26.jpg (1348×953)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/BBIA/BBIA logo - Black.png",
+   "what": "Logo đen 5423×1501, #000000, ratio 3.612"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/BBIA/BBIA logo - White.png",
+   "what": "Logo trắng 5423×1501"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/BBIA/BBIA logo - Color.png",
+   "what": "Logo đỏ Brave Red #E44B55"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/BBIA/AI,PSD File/BBIA logo.ai",
+   "what": "Vector gốc: 4 path fill #231F20; đo độ rộng chữ, khoảng chữ → wordmark vẽ riêng"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/BBIA/AI,PSD File/BBIA Logo (Old version 1).ai",
+   "what": "Logo cũ chữ ký 'BbiA' — không dùng"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/BBIA/AI,PSD File/BBIA Logo (Old version 2).ai",
+   "what": "Logo cũ script 'Bbi@' 2004 — không dùng"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Caramel_Edition_Description_SHORT_VER_Caramel_ce9e7e",
+   "what": "Bài 1:1 (1000): logo giữa trên [459,47,544,71], tiêu đề dòng ngay dưới; hashtag, sub VN"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Caramel_Edition_Extra_BN_CARAMEL_EDITION_595ecb",
+   "what": "Banner 1200: logo canh giữa trên tiêu đề [316,51,433,84]; lockup BBIA | Shopee Mall [2762,49,3068,82]"
+  },
+  {
+   "file": "research/_psd/BBIA/e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48",
+   "what": "Banner mở bán 1200×1200 ×4: logo góc trên trái [50,49,158,80] (0.09W), pill MỞ BÁN CHÍNH THỨC; danh sách sản phẩm SVN-Univers-Regular"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1",
+   "what": "Dải logo '띠' [-2,1844,1002,1917] + logo trắng [445,1864,555,1896]; display UniversLTStd-BlackEx; body Pretendard; chữ KR 삐아"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041",
+   "what": "Vai trò chữ VN: BẢNG MÀU, POINT 01, OVER GLAZE, shade, spec, notice"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1",
+   "what": "Headline VN 'Táo hồng / tươi mới' SVN-UniversExtended-Bold"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72",
+   "what": "Tiêu đề Over Glaze, bảng màu, hashtag, sub VN, emblem NEW"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Description_VIE_06_08_VN_FW2025_05_9bb258",
+   "what": "Headline dài Pretendard-ExtraBold"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_SKU_01_05_x_jaymee4u_59a92b",
+   "what": "Ảnh chính sàn 1080: group 'offficial store label' (QR, logo, vạch, chữ RobotoCondensed)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/SKU/",
+   "what": "318 ảnh SKU: vị trí lockup theo sàn (Shopee/Lazada/Tiki 1080, TikTok Shop 1688, WEB, Sky007 800), badge VEGAN"
+  },
+  {
+   "file": "research/_web/bbia_official.md",
+   "what": "bbia.co.kr: Cabin + Noto Sans KR (tracking −0.05em), #e44b55 header/footer, #d74a53 BEST, ô logo 144×41"
+  },
+  {
+   "file": "research/_ig/instagram_notes.md",
+   "what": "IG chính hãng: graphic nhiều ngang ảnh, sổ lò xo, note, băng dính, kẹp, sticker viền trắng, khung UI, polaroid; sản phẩm cạnh đồ ăn cùng tên shade"
+  },
+  {
+   "file": "src2/_shared/FORMATS.json",
+   "what": "Canvas, safe zone TikTok/Meta/Shorts, grid crop, thumbnail YouTube, ảnh chính sàn"
+  },
+  {
+   "file": "src/BBIA/brand.json",
+   "what": "v1: màu KV tháng 12 OWNER (#FFE5E5, #A55451, #763C3A), font viết tay FC DK Cool Crayon OWNER duyệt"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#E44B55",
+   "from": "guidebook p25 (Brave Red 4058C, RGB 228/75/85); BBIA logo - Color.png",
+   "use": "màu chữ ký: bìa, số mục, eyebrow, nút, chấm BEST, logo bản đỏ trên nền trắng"
+  },
+  {
+   "role": "nền",
+   "hex": "#D6C9CA",
+   "from": "guidebook p25 (Mood Pink 7632C, RGB 214/201/202)",
+   "use": "nền dịu, khối phụ; chữ/logo đen trên nền này"
+  },
+  {
+   "role": "nền",
+   "hex": "#EAA09C",
+   "from": "guidebook p25 (Inspiration Salmon Pink 4066C, RGB 234/160/156); đo dải header p19 #EDA09D",
+   "use": "dải header + tab, nhãn; không làm nền chữ trắng cỡ nhỏ"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "guidebook p01–p26 (54.8% điểm ảnh)",
+   "use": "nền chính của mọi trang"
+  },
+  {
+   "role": "chữ",
+   "hex": "#231F20",
+   "from": "guidebook PDF text spans; BBIA logo.ai fill",
+   "use": "chữ đen chính"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2D2D2D",
+   "from": "2d1041 / 애플에디션_오버글레이즈2 / 컬러차트 / 발색_all / #01 / txt; 3689f1 / CAFEIN_Over_Glaze / 제품소구 / 상단_txt",
+   "use": "chữ đen trong file VN của HQ (#2B2B2B cũng dùng)"
+  },
+  {
+   "role": "nền",
+   "hex": "#8A8B93",
+   "from": "guidebook p01, p26 (bìa xám)",
+   "use": "bìa phụ/bìa sau với logo trắng; chữ xám phụ ≥ 20 px"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4D7D8",
+   "from": "guidebook p24 (Official channel)",
+   "use": "trang hồng nhạt, chữ đen"
+  },
+  {
+   "role": "nền",
+   "hex": "#EBDED6",
+   "from": "guidebook p04 (mục lục trên ảnh)",
+   "use": "nền be ấm sau ảnh"
+  },
+  {
+   "role": "nền",
+   "hex": "#FAFAFA",
+   "from": "guidebook p08 (thẻ Safety)",
+   "use": "nền trang có thẻ trắng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E54954",
+   "from": "guidebook p10–p18 chấm BEST (đo)",
+   "use": "chấm BEST = Brave Red khi in"
+  },
+  {
+   "role": "chữ",
+   "hex": "#C0C0C0",
+   "from": "guidebook p25 (vạch kẻ)",
+   "use": "hairline chia ô"
+  },
+  {
+   "role": "chữ",
+   "hex": "#E9E5E6",
+   "from": "guidebook p10–p18 (viền ô sản phẩm)",
+   "use": "viền ô sản phẩm 1 px"
+  },
+  {
+   "role": "chữ",
+   "hex": "#E4DFDF",
+   "from": "guidebook p05, p07, p11 (tên mục dọc)",
+   "use": "tên mục dọc mép trái"
+  }
+ ],
+ "gradients": [],
+ "typography": [
+  {
+   "role": "logo",
+   "font_original": "custom wordmark (vector 4 path, BBIA logo.ai)",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "upper",
+   "color": "#231815 / #FFFFFF / #E44B55",
+   "effects": "none",
+   "sample": "BBIA",
+   "from": "/Volumes/…/BBIA/AI,PSD File/BBIA logo.ai; BBIA logo - Black/White/Color.png"
+  },
+  {
+   "role": "line title (tên dòng EN)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 72,
+   "size_range": [
+    63,
+    76
+   ],
+   "tracking": -25,
+   "leading": 0.92,
+   "case": "upper",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Over Glaze",
+   "from": "ce9e7e / Short_caramel_01 / top (63.4 px, −25, 0.79, #2B2B2B, caps all); 3689f1 / CAFEIN_Over_Glaze / 제품소구 / 상단_txt (70.2, −25, 0.92); 7d0e72 / OG_CARAMEL_05 (73.9, −25, 0.93, #A05452); 2d1041 / 애플에디션_오버글레이즈1 / 제품컷 (75.6, −30, 1.0)"
+  },
+  {
+   "role": "display / số lớn",
+   "font_original": "UniversLTStd-BlackEx",
+   "font_kit": "SVN-Univers Extended Black",
+   "font_kit_file": "fonts/SVN-Univers Extended Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 252,
+   "size_range": [
+    155,
+    252
+   ],
+   "tracking": -50,
+   "leading": 0.77,
+   "case": "upper",
+   "color": "#804C3B",
+   "effects": "none",
+   "sample": "CAFÉ;IN EDITION",
+   "from": "3689f1 / CAFEIN_Over_Glaze / 인트로 / txt (252.2 px, −50, 0.77, #804C3B); 3689f1 / 아웃트로 (155.2, −25, 0.75); 7d0e72 / OG_CARAMEL_02 / 영업소구 / 100만 (155.6, −35 — con số doanh số, không dùng làm mẫu)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 60,
+   "size_range": [
+    54,
+    67
+   ],
+   "tracking": -30,
+   "leading": 1.13,
+   "case": "sentence",
+   "color": "#B73623",
+   "effects": "none",
+   "sample": "Táo hồng / tươi mới",
+   "from": "46dfb1 / text 'Táo hồng tươi mới' (54.0, −30, 1.1, #E59A9D); 2d1041 / 애플에디션_오버글레이즈2 / 컬러차트 'BẢNG MÀU' (64.8, −30, 1.17, #B73623, caps all); 7d0e72 / OG_CARAMEL_04 'bảng màu' (67.0, −30, 1.13, #A56562, caps all). Màu = màu nhấn của từng edition"
+  },
+  {
+   "role": "headline VN dài",
+   "font_original": "Pretendard-ExtraBold",
+   "font_kit": "Be Vietnam Pro ExtraBold",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#FFF9F6",
+   "effects": "none",
+   "sample": "Makeup với gam hạt ấm áp",
+   "from": "9bb258 / text 'Makeup với gam hạt ấm áp' (64.8, −25, #FFF9F6); leading 1.2 là đề xuất (file ghi 1.67 cho đoạn 2 dòng)"
+  },
+  {
+   "role": "Tiêu đề phụ (tiếng Việt)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "size_range": [
+    35,
+    43
+   ],
+   "tracking": -30,
+   "leading": 1.38,
+   "case": "sentence",
+   "color": "#2B2B2B",
+   "effects": "none",
+   "sample": "Series mới của Over Glaze!",
+   "from": "7d0e72 / OG_CARAMEL_01 / 01 (43.2, −30, #FFFFFF); 7d0e72 / OG_CARAMEL_02 / 시리즈 비교 (34.6, −30, #2B2B2B); 7d0e72 / OG_CARAMEL_02 / 제품컷+배경 / 카라멜시리즈 / Group 1 (37.8, −35, #A05452); leading từ 2d1041 / 컬러차트 / 발색_all / #01 / txt (1.38)"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "size_range": [
+    30,
+    38
+   ],
+   "tracking": -25,
+   "leading": 1.29,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Café;in Edition Thu - Đông",
+   "from": "3689f1 / CAFEIN_Over_Glaze / 제품소구 / 상단_txt / 상단_txt (Pretendard-Regular 37.8, −25, 1.29, #2D2D2D). Thay thế: SVN-Univers Extended Regular/Bold 32 px −30 1.33 như 2d1041 / 애플에디션_오버글레이즈2 / POINT 02"
+  },
+  {
+   "role": "Mô tả màu (shade)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "size_range": [
+    18,
+    26
+   ],
+   "tracking": -30,
+   "leading": 1.38,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Hồng đào trung tính",
+   "from": "2d1041 / 애플에디션_오버글레이즈2 / 컬러차트 / 발색_all / #01 / txt (25.9, −30, 1.38; dòng mô tả 18.4, −25, 1.29)"
+  },
+  {
+   "role": "Dòng dẫn trên tiêu đề (eyebrow)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "size_range": [
+    38,
+    49
+   ],
+   "tracking": -30,
+   "leading": null,
+   "case": "upper",
+   "color": "#B73623",
+   "effects": "none",
+   "sample": "POINT 01",
+   "from": "2d1041 / 애플에디션_오버글레이즈2 / 포인트01 (37.8, −30, #B73623, caps all); 3689f1 / CAFEIN_Over_Glaze / POINT 01 (37.8, −25, #804C3B); 3689f1 / 컬러차트 / COLOR CHART / color chart (48.6, −25, #2D2D2D). Màu = màu nhấn edition; cấp brand dùng #E44B55"
+  },
+  {
+   "role": "Mã màu + tên màu",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "size_range": [
+    22,
+    58
+   ],
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "#15 Espresso Syrup",
+   "from": "3689f1 / 컬러차트 / COLOR CHART / 발색_all / #15 / txt (27.0, −25, 1.2); hero: 3689f1 / 에스프레소당 / 인트로 (57.6, −25, 0.78, #804C3B); nhỏ EN: 3689f1 / POINT 02 UniversLTStd-Ex 18.3 → SVN-Univers Extended Regular"
+  },
+  {
+   "role": "thông số",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35,
+   "tracking": 10,
+   "leading": null,
+   "case": "sentence",
+   "color": "#2B2B2B",
+   "effects": "none",
+   "sample": "17 màu / 4.5g",
+   "from": "2d1041 / 애플에디션_오버글레이즈1 / 제품컷 (34.6, +10, #2B2B2B)"
+  },
+  {
+   "role": "lưu ý",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -25,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Do đặc tính của kết cấu sản phẩm…",
+   "from": "2d1041 / 애플에디션_오버글레이즈_푸터 / Notice (21.6, −25, 1.4); tiêu đề 'lưu ý' SVN-UniversExtended-Bold 54.0 −25 caps #B73623"
+  },
+  {
+   "role": "Hashtag",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -35,
+   "leading": 1.25,
+   "case": "title",
+   "color": "#A05452",
+   "effects": "none",
+   "sample": "#BóngCaramel",
+   "from": "7d0e72 / OG_CARAMEL_02 / 제품컷+배경 / 해시태그 (43.2, −35, 1.25, #A05452); ce9e7e / Short_caramel_01 (15.0 trên ảnh, #FFFFFF)"
+  },
+  {
+   "role": "Biểu tượng NEW",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "size_range": [
+    22,
+    64
+   ],
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "NEW",
+   "from": "2d1041 / 컬러차트 / 발색_all / #16 / new_엠블럼 (21.6, 0, #FFFFFF); hero 7d0e72 / OG_CARAMEL_01 / new_엠블럼 (63.5, 0)"
+  },
+  {
+   "role": "caption / danh sách",
+   "font_original": "SVN-Univers-Regular",
+   "font_kit": "SVN-Univers Regular",
+   "font_kit_file": "fonts/SVN-Univers Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 18,
+   "tracking": 0,
+   "leading": null,
+   "case": "title",
+   "color": "#565F4C",
+   "effects": "none",
+   "sample": "Over Glaze | Nudy Slim Eyeliner",
+   "from": "b92b48 / BN LAUCHING_APPLE EDITION / Group 5 (SVN-Univers-Regular ≈ 17.8 px khi quy panel 1200 → 1080, 0, #565F4C)"
+  },
+  {
+   "role": "Slogan",
+   "font_original": "outlined in guidebook PDF (đo w/capH 14.5 ≈ SVN-Univers Extended Regular tracking 0)",
+   "font_kit": "PNG only (nếu buộc gõ: SVN-Univers Extended Regular)",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#231815",
+   "effects": "none",
+   "sample": "BE BRAVE AS I AM",
+   "from": "guidebook p03, p05 vector lockup: cap height 0.24H logo, rộng đúng bằng logo, cách logo 0.20H"
+  },
+  {
+   "role": "Nhãn dán chữ viết tay",
+   "font_original": "FC DK Cool Crayon (OWNER duyệt, v1)",
+   "font_kit": "FC DK Cool Crayon",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": 0,
+   "leading": null,
+   "case": "sentence",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "Hôm nay tô màu gì nhỉ?",
+   "from": "src/BBIA/brand.json (v1, OWNER); thiếu glyph % – · → ₫"
+  },
+  {
+   "role": "Chữ tiếng Hàn",
+   "font_original": "Noto Sans KR (bbia.co.kr)",
+   "font_kit": "không có trong kit — hệ thống: Apple SD Gothic Neo / Malgun Gothic (chỉ cho chữ KR)",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": null,
+   "tracking": -50,
+   "leading": null,
+   "case": "sentence",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "삐아",
+   "from": "research/_web/bbia_official.md (Noto Sans KR, −0.05em); 3689f1 / CAFEIN_Over_Glaze / 컬러차트 / 하단_txt / 삐아"
+  },
+  {
+   "role": "Chữ lockup cửa hàng chính hãng",
+   "font_original": "RobotoCondensed-Bold / RobotoCondensed-Regular",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": true,
+   "size_px_at_1080": 55,
+   "tracking": 0,
+   "leading": 1.16,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "official store / chính hãng từ Hàn Quốc",
+   "from": "59a92b / offficial store label / official store (Bold 54.7, 0, caps all; Regular 31.1, +20, caps all)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "bbia_wordmark",
+   "text": "BBIA",
+   "desc": "Wordmark 4 chữ in hoa, nét đậm đều kiểu grotesque gần Univers Bold nhưng rộng hơn ≈ 7%, khoảng chữ thoáng và đều: B rộng 0.826H, I 0.209H, A 0.950H; khoảng B–B 0.294H, B–I 0.277H, I–A 0.231H (H = chiều cao chữ). Không biểu tượng, không đường viền, màu đặc. Tỉ lệ khung 3.612:1.",
+   "asset": "assets/bbia__logo__black.webp",
+   "variants": [
+    "assets/bbia__logo__white.webp",
+    "assets/bbia__logo__red.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng",
+   "recipe": "Không dựng lại bằng font. Nếu chỉ có vector: mở BBIA logo.ai (4 path) và xuất PNG; giữ tỉ lệ 3.612:1, màu đặc đen/trắng/Brave Red.",
+   "ai_prompt": "The BBIA cosmetics wordmark: four uppercase letters B B I A in a heavy, slightly extended geometric grotesque (like Univers Bold widened 7%), very open even letter spacing about 0.25 of the cap height, flat solid black, no symbol, no outline, no shadow, aspect ratio 3.6:1, centred on plain white.",
+   "when": "mọi thiết kế; logo marker nhỏ ở giữa trên hoặc góc trên trái",
+   "dont": [
+    "không gõ lại bằng font (khoảng chữ logo 0.23–0.29H, Univers Bold chỉ 0.15H)",
+    "không dùng logo cũ 'BbiA' chữ ký hoặc 'Bbi@' 2004"
+   ],
+   "svg": "assets/bbia__logo__black.svg",
+   "svg_source": "original_vector",
+   "svg_note": "Trích trực tiếp từ vector gốc BBIA logo.ai (màu đen chuẩn guidebook #231815)",
+   "svg_variants": [
+    "assets/bbia__logo__white.svg",
+    "assets/bbia__logo__red.svg"
+   ],
+   "ink_tone": "dark",
+   "dark_stage_asset": "assets/bbia__logo__white.webp"
+  },
+  {
+   "id": "lockup_slogan",
+   "text": "BBIA / BE BRAVE AS I AM",
+   "desc": "Logo trên, slogan IN HOA mở rộng tracking 0 bên dưới, rộng đúng bằng logo; cap height slogan 0.24H, khoảng logo → slogan 0.20H.",
+   "asset": "assets/bbia__logo__lockup_slogan_black.webp",
+   "variants": [
+    "assets/bbia__logo__lockup_slogan_white.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng + slogan đã chuyển nét outline (gần giống Univers Extended Regular)",
+   "recipe": "Dùng PNG. Dựng lại: logo PNG rộng W; dưới 0.20H đặt 'BE BRAVE AS I AM' SVN-Univers Extended Regular, IN HOA, tracking 0, cap height 0.24H, căn để dòng rộng đúng W.",
+   "ai_prompt": "BBIA wordmark in heavy extended uppercase with a second line 'BE BRAVE AS I AM' in a wide light-regular extended sans, all caps, exactly the same width as the wordmark, small gap, flat single colour, centred.",
+   "when": "bìa, end card video, trang giới thiệu; tối thiểu 240 px rộng @1080 (suy ra)",
+   "dont": [
+    "không đổi khoảng cách hay độ rộng dòng slogan",
+    "không dịch slogan"
+   ],
+   "svg": "assets/bbia__logo__lockup_slogan_black.svg",
+   "svg_source": "original_vector",
+   "svg_note": "Trích trực tiếp từ vector gốc BBIA - Brand Identity Guidebook.pdf tr.5 (#231815)",
+   "svg_variants": [
+    "assets/bbia__logo__lockup_slogan_white.svg"
+   ],
+   "ink_tone": "dark",
+   "dark_stage_asset": "assets/bbia__logo__lockup_slogan_white.webp"
+  },
+  {
+   "id": "lockup_cosmetics",
+   "text": "BBIA / BBIA COSMETICS",
+   "desc": "Logo trên, dòng 'BBIA COSMETICS' IN HOA giãn chữ rộng bằng logo; cap height 0.20H; bản trắng trên bìa xám #8A8B93.",
+   "asset": "assets/bbia__logo__lockup_cosmetics_white.webp",
+   "variants": [],
+   "font_original": "custom lettering + sub-line outlined (font chưa xác định)",
+   "recipe": "Dùng PNG; chỉ có bản trắng.",
+   "ai_prompt": "BBIA wordmark with a thin second line 'BBIA COSMETICS' in widely letter-spaced uppercase sans, same width as the wordmark, white on cool grey #8A8B93.",
+   "when": "bìa phụ/bìa sau tài liệu công ty",
+   "dont": [
+    "không dùng cho bài SNS khách hàng"
+   ],
+   "svg": "assets/bbia__logo__lockup_cosmetics_white.svg",
+   "svg_source": "original_vector",
+   "svg_note": "Trích trực tiếp từ vector gốc BBIA - Brand Identity Guidebook.pdf tr.1 (#FFFFFF)",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "official_store_lockup",
+   "name": "Cụm nhận diện QR | BBIA | OFFICIAL STORE",
+   "type": "badge",
+   "asset": "assets/bbia__logo__lockup_official_store_black.webp",
+   "desc": "Nhãn chính hãng trên ảnh chính sàn: QR vuông, logo đen, vạch dọc, 2 dòng chữ OFFICIAL STORE / CHÍNH HÃNG TỪ HÀN QUỐC.",
+   "spec": "@1080: QR [236,54,304,122] 68×68; logo [324,59,518,114] 194×55; vạch [537,58,543,115] 6×57 đen; chữ x 562–831: 'OFFICIAL STORE' Roboto Condensed Bold 54.7 px caps, 'CHÍNH HÃNG TỪ HÀN QUỐC' Regular 31.1 px caps tracking +20. PNG chỉ gồm logo+vạch+chữ (507×58), QR đặt riêng.",
+   "when": "ảnh chính Shopee/Lazada/Tiki; TikTok Shop bỏ QR",
+   "placement": "giữa phía trên, mép trên 54 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "logo_band",
+   "name": "Dải logo ngang",
+   "type": "divider",
+   "asset": "assets/bbia__element__spec_logo_band.webp",
+   "desc": "Dải màu full-width cao 0.073W chứa logo trắng 0.11W ở giữa, đệm trên/dưới 0.63H.",
+   "spec": "@1080: cao 79 px, logo trắng 119 px rộng căn giữa; màu dải = màu edition (Café;in, chưa đo).",
+   "when": "chia đoạn trong trang chi tiết dài",
+   "placement": "giữa hai khối nội dung, full-width",
+   "svg": "assets/bbia__element__spec_logo_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "best_circle",
+   "name": "Chấm BEST",
+   "type": "badge",
+   "asset": "assets/bbia__element__spec_best_circle.webp",
+   "desc": "Hình tròn đỏ với chữ BEST trắng, đè lên góc trên trái ô sản phẩm.",
+   "spec": "đường kính ≈ 24% cạnh ô (44 px trên trang 1348), fill #E54954 (≈ Brave Red), chữ trắng IN HOA; tâm nằm ngoài góc ô ≈ 1/3 đường kính.",
+   "when": "chỉ khi sản phẩm được HQ gắn BEST",
+   "placement": "góc trên trái ô sản phẩm",
+   "svg": "assets/bbia__element__spec_best_circle.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "product_tile",
+   "name": "Ô sản phẩm viền mảnh",
+   "type": "card",
+   "asset": "assets/bbia__element__spec_product_tile.webp",
+   "desc": "Ô vuông nền trắng, viền 1 px #E9E5E6, ảnh sản phẩm ở giữa; tên dòng IN HOA đậm + thông số bên dưới.",
+   "spec": "trang 1348: ô 186×186, 3 ô/hàng cách 108 px; tên dòng bold caps ≈ 15 px dưới ô 25 px.",
+   "when": "trang danh mục sản phẩm",
+   "placement": "lưới 3 cột, canh trên",
+   "svg": "assets/bbia__element__spec_product_tile.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "vegan_badge",
+   "name": "Badge VEGAN",
+   "type": "badge",
+   "asset": "assets/bbia__element__spec_vegan_badge.webp",
+   "desc": "Badge chứng nhận VEGAN trên ảnh SKU.",
+   "spec": "@1080: [827,174,1029,235] (202×61), lề phải 50 px.",
+   "when": "chỉ khi catalog ghi Vegan certified cho SKU đó",
+   "placement": "góc trên phải, dưới lockup",
+   "svg": "assets/bbia__element__spec_vegan_badge.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "red_highlight",
+   "name": "Highlight đỏ sau chữ",
+   "type": "shape",
+   "asset": "assets/bbia__element__spec_red_highlight.webp",
+   "desc": "Khối Brave Red chữ nhật sau vài chữ trong câu trích, chữ trên đó trắng.",
+   "spec": "cao ≈ 1.15× cỡ chữ, sát chữ, không bo góc, fill #E44B55 (guidebook p07).",
+   "when": "nhấn 2–4 chữ trong câu dẫn",
+   "placement": "nội dòng",
+   "svg": "assets/bbia__element__spec_red_highlight.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_diagonal_header_tab",
+   "name": "Dải đỉnh & Tab chéo 45° chuẩn Guidebook",
+   "type": "header",
+   "asset": "assets/bbia__element__kit_diagonal_header_tab.webp",
+   "svg": "assets/bbia__element__kit_diagonal_header_tab.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Dấu ấn nhận diện đặc trưng nhất của BBIA Guidebook (p19–23): dải ngang Salmon mảnh 10 px + tab vát 45° gắn logo BBIA trắng vector.",
+   "spec": "Dải Salmon #EAA09C + tab chéo Brave Red #E44B55, nhúng đúng vector logo BBIA HQ.",
+   "when": "Đỉnh trang lookbook, slide, poster chiến dịch hoặc banner thương hiệu BBIA",
+   "placement": "Sát mép trên canvas ở lớp L4, tab bám góc trên phải"
+  },
+  {
+   "id": "kit_diagonal_accent",
+   "name": "Đường chia vát chéo 45° tối giản",
+   "type": "divider",
+   "asset": "assets/bbia__element__kit_diagonal_accent.webp",
+   "svg": "assets/bbia__element__kit_diagonal_accent.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chia mảnh 1 px điểm cụm vạch vát 45° thanh gọn theo tinh thần Swiss-Modern hiện đại của BBIA.",
+   "spec": "Thanh ngang 1 px kèm 6 gạch chéo 45° mảnh 1.8 px màu nhấn.",
+   "when": "Ngăn cách đầu mục, khối thông số hoặc chân bố cục poster",
+   "placement": "Full-width hoặc bám cột chính ở lớp L3"
+  },
+  {
+   "id": "kit_new_stamp",
+   "name": "Tem vuông NEW tối giản sắc cạnh",
+   "type": "badge",
+   "asset": "assets/bbia__element__kit_new_stamp.webp",
+   "svg": "assets/bbia__element__kit_new_stamp.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Tem góc vuông 0 px nền đen mực #231815 với đường nhấn mảnh 6 px Brave Red bên trái.",
+   "spec": "Góc vuông tuyệt đối 0 px, chữ trắng giãn chữ rộng sang trọng.",
+   "when": "Gắn nhãn SKU mới ra mắt hoặc phiên bản giới hạn",
+   "placement": "Góc trên trái/phải thẻ sản phẩm ở lớp L4"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu Swiss kèm viên swatch 45°",
+   "type": "bar",
+   "asset": "assets/bbia__element__kit_shade_index_bar.webp",
+   "svg": "assets/bbia__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn 3 phần siêu sạch chuẩn BBIA Hàn: mã số nền mực + tên màu thoáng + viên swatch bóng 45°.",
+   "spec": "Khung mảnh 1.2 px #231815, góc vuông 0 px, đọc rõ trên màn hình di động.",
+   "when": "Chú thích mã màu trên Feed swatch, Story thử son hoặc ảnh sàn TMĐT",
+   "placement": "Dưới chân ảnh swatch hoặc ngang sản phẩm ở lớp L3"
+  },
+  {
+   "id": "kit_tone_axis_cross",
+   "name": "Bản đồ tông màu 4 góc (Color Chart chuẩn HQ)",
+   "type": "chart",
+   "asset": "assets/bbia__element__kit_tone_axis_cross.webp",
+   "svg": "assets/bbia__element__kit_tone_axis_cross.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục siêu mảnh 0.8 px SÁNG / TỐI / ẤM / LẠNH kèm các viên màu bóng chéo 45° đúng chuẩn Color Chart BBIA HQ.",
+   "spec": "Nền trắng sạch thoáng, trục mảnh 22% opacity.",
+   "when": "Trang tổng hợp màu sắc giúp khách chọn đúng undertone",
+   "placement": "Vùng chính giữa bố cục 4:5 hoặc 1:1 ở lớp L1/L2"
+  },
+  {
+   "id": "kit_glass_slider",
+   "name": "Thanh trượt kính mờ chuẩn Eau HQ",
+   "type": "shape",
+   "asset": "assets/bbia__element__kit_glass_slider.webp",
+   "svg": "assets/bbia__element__kit_glass_slider.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh trượt kính mờ bán trong suốt có vạch tâm 1 px và chấm trắng — lấy trực tiếp từ detail page Eau Glow Cushion HQ.",
+   "spec": "Viền mảnh 1 px, đặt đẹp trên cả ảnh mẫu lẫn nền sáng/xám bạc.",
+   "when": "Minh hoạ thang sáng tối, độ ẩm hoặc độ bóng/lì của sản phẩm BBIA",
+   "placement": "Chân ảnh người mẫu hoặc vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (Design Point HQ)",
+   "type": "label",
+   "asset": "assets/bbia__element__kit_callout_pointer.webp",
+   "svg": "assets/bbia__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng phân cách đúng phong cách trang Design Point của BBIA Hàn.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng nề.",
+   "when": "Trỏ vào chi tiết vỏ hộp, đầu cọ, chất son/phấn trên ảnh cận cảnh",
+   "placement": "Trỏ trực tiếp từ chi tiết sản phẩm sang chú thích ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "sns_top_centre",
+   "name": "Bài SNS logo giữa trên",
+   "format": "1x1",
+   "ref": "refs/bbia__ref__social_1x1_logo_top_centre.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4593,
+     "y": 0.0444,
+     "w": 0.0815,
+     "h": 0.0296,
+     "px": [
+      496,
+      48,
+      88,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "bbia__logo__black.png"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.2556,
+     "y": 0.0963,
+     "w": 0.4889,
+     "h": 0.0519,
+     "px": [
+      276,
+      104,
+      528,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tiêu đề dòng IN HOA SVN-Univers Extended Bold"
+    },
+    {
+     "name": "hình ảnh chủ đạo (visual)",
+     "x": 0.0,
+     "y": 0.1704,
+     "w": 1.0,
+     "h": 0.8296,
+     "px": [
+      0,
+      184,
+      1080,
+      896
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh sản phẩm / mẫu"
+    }
+   ],
+   "rules": [
+    "logo → tiêu đề ≈ 1H",
+    "không đặt logo ở góc (lưới 3:4 cắt 135 px mỗi bên)"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "ecom_main",
+   "name": "Ảnh chính sàn",
+   "format": "1x1",
+   "ref": "refs/bbia__ref__ecom_shopee_main_lockup.webp",
+   "zones": [
+    {
+     "name": "Mã QR",
+     "x": 0.2,
+     "y": 0.0519,
+     "w": 0.0778,
+     "h": 0.0593,
+     "px": [
+      216,
+      56,
+      84,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "QR shop"
+    },
+    {
+     "name": "cụm lockup",
+     "x": 0.2963,
+     "y": 0.0519,
+     "w": 0.4741,
+     "h": 0.0593,
+     "px": [
+      320,
+      56,
+      512,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "bbia__logo__lockup_official_store_black.png"
+    },
+    {
+     "name": "huy hiệu (badge)",
+     "x": 0.763,
+     "y": 0.163,
+     "w": 0.1926,
+     "h": 0.0519,
+     "px": [
+      824,
+      176,
+      208,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "VEGAN nếu có",
+     "layer_note": "L4 đặt trên: product (L2)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.0741,
+     "y": 0.1407,
+     "w": 0.8519,
+     "h": 0.8296,
+     "px": [
+      80,
+      152,
+      920,
+      896
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "sản phẩm ≥ 70% ảnh"
+    }
+   ],
+   "rules": [
+    "Shopee: sản phẩm ≥ 70%; TikTok Shop ≥ 60%, không dán gì lên sản phẩm",
+    "lockup chiếm 3.5% diện tích (< 10% giới hạn Shopee Mall)"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1080,
+    1080
+   ]
+  },
+  {
+   "id": "banner_top_left",
+   "name": "Banner mở bán logo góc trái",
+   "format": "1x1",
+   "ref": "refs/bbia__ref__banner_logo_top_left_single.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.0444,
+     "y": 0.037,
+     "w": 0.1333,
+     "h": 0.0519,
+     "px": [
+      48,
+      40,
+      144,
+      56
+     ],
+     "grid_cols": "col 1–2",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA góc trên trái (4.2% lề trái)"
+    },
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.3333,
+     "y": 0.037,
+     "w": 0.3111,
+     "h": 0.0519,
+     "px": [
+      360,
+      40,
+      336,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pill MỞ BÁN CHÍNH THỨC căn giữa trên"
+    },
+    {
+     "name": "huy hiệu (badge)",
+     "x": 0.7222,
+     "y": 0.0519,
+     "w": 0.2333,
+     "h": 0.1259,
+     "px": [
+      780,
+      56,
+      252,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Huy hiệu tròn DEAL CHỈ 3 NGÀY góc trên phải"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1222,
+     "y": 0.1185,
+     "w": 0.5444,
+     "h": 0.1778,
+     "px": [
+      132,
+      128,
+      588,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering tiêu đề chiến dịch (vd Apple EDITION)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.0444,
+     "y": 0.3111,
+     "w": 0.6,
+     "h": 0.5111,
+     "px": [
+      48,
+      336,
+      648,
+      552
+     ],
+     "grid_cols": "col 1–8",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Cụm sản phẩm chủ lực bên trái"
+    },
+    {
+     "name": "quà tặng",
+     "x": 0.6667,
+     "y": 0.2222,
+     "w": 0.2889,
+     "h": 0.6444,
+     "px": [
+      720,
+      240,
+      312,
+      696
+     ],
+     "grid_cols": "col 9–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "2 thẻ quà tặng MUA 1 TẶNG 1 xếp dọc bên phải"
+    },
+    {
+     "name": "CTA",
+     "x": 0.2,
+     "y": 0.9037,
+     "w": 0.3111,
+     "h": 0.0593,
+     "px": [
+      216,
+      976,
+      336,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nút CTA CHỐT ĐƠN NGAY"
+    }
+   ],
+   "rules": [
+    "logo cách mép trái/trên 4.2% / 4.1%",
+    "chỉ dùng ở 1:1 hoặc 3:4 (không bị lưới cắt góc)"
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    235,
+    235
+   ]
+  },
+  {
+   "id": "book_page",
+   "name": "Trang guidebook có header band",
+   "format": "16x9",
+   "ref": "refs/bbia__ref__page_header_band_salmon.webp",
+   "zones": [
+    {
+     "name": "dải màu (band)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.0355,
+     "px": [
+      0,
+      0,
+      1600,
+      40
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "dải header Salmon #EAA09C toàn chiều rộng"
+    },
+    {
+     "name": "thẻ tab",
+     "x": 0.7325,
+     "y": 0.0,
+     "w": 0.2675,
+     "h": 0.0993,
+     "px": [
+      1172,
+      0,
+      428,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "tab salmon cắt chéo 45° cạnh trái",
+     "layer_note": "Tab cắt chéo 45° nối liền dải header (L1 trên L0 band)"
+    },
+    {
+     "name": "logo",
+     "x": 0.845,
+     "y": 0.0284,
+     "w": 0.09,
+     "h": 0.0355,
+     "px": [
+      1352,
+      32,
+      144,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "bbia__logo__white",
+     "layer_note": "Logo trắng đặt trong tab salmon (L4 trên L1 tab)"
+    },
+    {
+     "name": "Phân mục",
+     "x": 0.06,
+     "y": 0.0709,
+     "w": 0.405,
+     "h": 0.0496,
+     "px": [
+      96,
+      80,
+      648,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "số mục italic đỏ + tên mục IN HOA bold italic đỏ"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.06,
+     "y": 0.1418,
+     "w": 0.5925,
+     "h": 0.0709,
+     "px": [
+      96,
+      160,
+      948,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tiêu đề + phụ đề trang"
+    }
+   ],
+   "rules": [
+    "đo trên trang 1348×953 (p19); bản 16:9 giữ góc chéo 45°"
+   ],
+   "target_format": "16x9",
+   "grid": {
+    "id": "detail_wide",
+    "canvas": [
+     1600,
+     1128
+    ],
+    "columns": 12,
+    "col_width": 104,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 44,
+     "bottom": 48,
+     "left": 44
+    },
+    "baseline": 8,
+    "safe_zone": [
+     44,
+     48,
+     1556,
+     1080
+    ]
+   },
+   "ref_size": [
+    1348,
+    953
+   ]
+  },
+  {
+   "id": "short_cover_tiktok_ig_9x16",
+   "name": "Universal 1-Size Cover TikTok & IG (4 dạng bìa · BBIA)",
+   "format": "9:16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "rules": [
+    "Xuất duy nhất 1 ảnh 1080×1920 dùng chung TikTok & Instagram Reels.",
+    "Chọn 1 trong 4 dạng bìa chính thức của hãng tùy mục đích video (không ép 1 kiểu cho mọi video)."
+   ],
+   "zones": [
+    {
+     "name": "hero_photo_bleed",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full bleed",
+     "content": "Ảnh mẫu/sản phẩm tràn viền 1080×1920; dải trên & dưới 240 px không đặt chữ"
+    },
+    {
+     "name": "profile_grid_3x4",
+     "layer": 1,
+     "x": 0.0,
+     "y": 0.125,
+     "w": 1.0,
+     "h": 0.75,
+     "px": [
+      0,
+      240,
+      1080,
+      1440
+     ],
+     "grid_cols": "3:4 crop",
+     "content": "Khung lưới profile 3:4 chung giữa TikTok & Instagram (y 240–1680): đặt trọn mặt mẫu & sản phẩm"
+    },
+    {
+     "name": "universal_title_box",
+     "layer": 3,
+     "x": 0.1111,
+     "y": 0.2208,
+     "w": 0.7111,
+     "h": 0.4292,
+     "px": [
+      120,
+      424,
+      768,
+      824
+     ],
+     "grid_cols": "cols 1–6",
+     "content": "Vùng lõi chữ & logo an toàn mọi nền tảng (x 120–888, y 424–1248): tránh UI TikTok/Reels & khớp cắt 1:1"
+    }
+   ]
+  },
+  {
+   "id": "giveaway_announce_3x4",
+   "name": "SNS Giveaway Phát động 3:4 (Visual-First · BBIA)",
+   "format": "3:4",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "rules": [
+    "Giveaway là bài SNS ưu tiên hình ảnh, tuyệt đối không dàn chữ dài như detail page hay website.",
+    "Toàn bộ thể lệ 3 bước, điều kiện và ngày kết thúc đặt trong caption Instagram/Facebook."
+   ],
+   "zones": [
+    {
+     "name": "visual_hero",
+     "layer": 0,
+     "x": 0.0444,
+     "y": 0.0333,
+     "w": 0.9111,
+     "h": 0.9333,
+     "px": [
+      48,
+      48,
+      984,
+      1344
+     ],
+     "grid_cols": "cols 1–12",
+     "content": "Ảnh studio sản phẩm / swatch chiếm 75–90% diện tích bài đăng SNS"
+    },
+    {
+     "name": "title_anchor",
+     "layer": 3,
+     "x": 0.0889,
+     "y": 0.0556,
+     "w": 0.8222,
+     "h": 0.1944,
+     "px": [
+      96,
+      80,
+      888,
+      280
+     ],
+     "grid_cols": "cols 2–11",
+     "content": "Tối đa 3 điểm neo chữ gọn: Logo + GIVEAWAY + tên quà/thời gian (thể lệ 3 bước ghi trong caption)"
+    }
+   ]
+  },
+  {
+   "id": "giveaway_winner_3x4",
+   "name": "SNS Giveaway Công bố kết quả 3:4 (BBIA)",
+   "format": "3:4",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "rules": [
+    "Giữ không gian thở tối thiểu 40%, không vẽ bảng kẻ dày hay đóng nhiều lớp hộp quanh tên người trúng giải."
+   ],
+   "zones": [
+    {
+     "name": "product_visual_strip",
+     "layer": 2,
+     "x": 0.0444,
+     "y": 0.0333,
+     "w": 0.9111,
+     "h": 0.2917,
+     "px": [
+      48,
+      48,
+      984,
+      420
+     ],
+     "grid_cols": "cols 1–12",
+     "content": "Dải ảnh sản phẩm đồng bộ bài phát động để giữ nhận diện chiến dịch"
+    },
+    {
+     "name": "winner_typo_list",
+     "layer": 3,
+     "x": 0.0889,
+     "y": 0.3556,
+     "w": 0.8222,
+     "h": 0.5278,
+     "px": [
+      96,
+      512,
+      888,
+      760
+     ],
+     "grid_cols": "cols 2–11",
+     "content": "Tiêu đề Congratulations + danh sách @username thưa thoáng, 1 dòng DM nhận giải"
+    }
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Sản phẩm thật, sạch, lấy nét sắc, cầm trên tay hoặc sát môi/mặt; nhóm cùng dòng xếp đứng hàng (guidebook p10–p18, p05)",
+  "model": "Mẫu nữ châu Á (Hàn), da sáng căng bóng, makeup K-idol kiểu búp bê, môi đỏ/hồng rõ; khung cận mặt, ánh mắt nhìn thẳng (guidebook p02, p05; research/_ig/instagram_notes.md)",
+  "background": "Trắng, kem, hồng nhạt hoặc màu lấy từ shade; không nền rối (guidebook p02, p04 #EBDED6, p24 #F4D7D8)",
+  "light": "Ánh sáng beauty mềm, chính diện, high-key, bóng nhẹ; không lọc màu, không viền, không đổ bóng giả",
+  "props": "IG: sổ lò xo, giấy note, băng dính, kẹp, sticker viền trắng, khung UI, tag, polaroid; đồ ăn trùng tên shade (đào, táo, latte…) (research/_ig/instagram_notes.md)",
+  "allowed_sources": "Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp; giữ ánh sáng high-key, ảnh cận mặt rạng rỡ và tinh thần BE BRAVE AS I AM (quyết định B5)."
+ },
+ "copy_voice": "Câu ngắn, tự tin, vui; headline 1–2 dòng, chữ thường kiểu câu, có thể IN HOA vài chữ nhấn. Giữ tiếng Anh cho tên dòng và shade (#15 Espresso Syrup, kèm tên màu VN 'Nâu Espresso'); BBIA luôn IN HOA; slogan BE BRAVE AS I AM không dịch; hashtag CamelCase có dấu (#BóngCaramel). VO đọc BBIA là 'Bi A'.",
+ "do": [
+  "Dùng logo PNG/vector, đen trên nền sáng, trắng trên Brave Red/xám/ảnh tối",
+  "Đặt logo marker giữa phía trên, rộng 0.085–0.10W, ngay trên tiêu đề dòng",
+  "Tiêu đề dòng IN HOA SVN-Univers Extended Bold tracking −25",
+  "Để nền trắng là chủ đạo; Brave Red chỉ làm điểm nhấn",
+  "Ảnh cận mặt sáng, sản phẩm sát mặt",
+  "[Q04] Logo BBIA mặc định đen #231815 / trắng #FFFFFF; bản đỏ Brave Red #E44B55 chỉ nhấn đặc biệt trên nền trắng; ảnh SKU Shopee Mall giữ lockup OFFICIAL STORE giữa trên theo bộ đang chạy.",
+  "[Q05] Áp dụng chính thức vị trí logo 9:16 (giữa trên y=306), 16:9 (trên trái x=148, y=98) và clearspace 0.6H / min 90 px @1080.",
+  "[Q03] Ảnh chính Lazada 1:1 áp dụng chung luật ảnh chính 1:1 của Shopee.",
+  "[Q11] Bài evergreen bỏ tag 'MỚI'/mùa cũ/số màu cũ; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại; giữ badge BEST nếu có trong nguồn HQ gốc.",
+  "[Q12] Sửa toàn bộ lỗi chính tả rõ ràng từ file gốc và thống nhất nhãn mô tả tiếng Việt (TRƯỚC/SAU, Da sáng/Trung bình/Tối màu), giữ tiếng Anh tên dòng/shade/POINT theo catalog."
+ ],
+ "dont": [
+  "Gõ lại logo bằng font hoặc dùng logo cũ",
+  "Chữ/logo trắng trên Mood Pink (1.61:1) hoặc chữ đỏ trên nền hồng (2.40 / 1.84:1)",
+  "Dùng Arial/Calibri/Verdana/Lucida/Trebuchet (font tài liệu của PDF) cho thiết kế",
+  "Đặt logo trong vùng UI TikTok/Reels hoặc ở góc ảnh feed 1:1/4:5",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3)."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/bbia__ref__cover_red_lockup_slogan.webp",
+   "shows": "p03 bìa Brave Red, lockup slogan trắng giữa, rộng 16% W"
+  },
+  {
+   "file": "refs/bbia__ref__cover_grey_lockup_cosmetics.webp",
+   "shows": "p01 bìa xám #8A8B93, lockup BBIA COSMETICS trắng"
+  },
+  {
+   "file": "refs/bbia__ref__page_contents_photo_strips.webp",
+   "shows": "p02 4 dải ảnh dọc so le + cột mục lục"
+  },
+  {
+   "file": "refs/bbia__ref__page_about_sidemark_quote.webp",
+   "shows": "p05 side mark dọc, nhãn mục, lockup đen, câu trích italic đỏ, ảnh nửa phải"
+  },
+  {
+   "file": "refs/bbia__ref__page_value_circles.webp",
+   "shows": "p07 hàng 7 hình tròn chồng mép, nhãn trên/dưới với đường dẫn mảnh, highlight đỏ"
+  },
+  {
+   "file": "refs/bbia__ref__page_cards_safety.webp",
+   "shows": "p08 4 thẻ trắng trên nền #FAFAFA"
+  },
+  {
+   "file": "refs/bbia__ref__page_products_circles.webp",
+   "shows": "p09 collage ảnh tròn sản phẩm"
+  },
+  {
+   "file": "refs/bbia__ref__page_product_grid_banner.webp",
+   "shows": "p11 lưới ô sản phẩm + chấm BEST + dải ảnh đáy 22% với tiêu đề bold italic trắng"
+  },
+  {
+   "file": "refs/bbia__ref__crop_photo_banner_strip.webp",
+   "shows": "p11 cắt riêng dải ảnh đáy"
+  },
+  {
+   "file": "refs/bbia__ref__page_header_band_salmon.webp",
+   "shows": "p19 dải salmon + tab chéo + logo trắng, nhãn mục"
+  },
+  {
+   "file": "refs/bbia__ref__crop_header_tab.webp",
+   "shows": "cận tab chéo 45° và logo trắng"
+  },
+  {
+   "file": "refs/bbia__ref__crop_section_label_title.webp",
+   "shows": "cận số mục italic đỏ, tên mục, tiêu đề trang"
+  },
+  {
+   "file": "refs/bbia__ref__page_official_channel_pink.webp",
+   "shows": "p24 trang hồng nhạt #F4D7D8"
+  },
+  {
+   "file": "refs/bbia__ref__page_brand_identity.webp",
+   "shows": "p25 BI / slogan / 3 màu, vạch #C0C0C0"
+  },
+  {
+   "file": "refs/bbia__ref__crop_bi_logo_rule.webp",
+   "shows": "cận logo 22.7% W trên vạch kẻ p25"
+  },
+  {
+   "file": "refs/bbia__ref__old_logos_dont.webp",
+   "shows": "2 logo cũ bị gạch: KHÔNG DÙNG"
+  },
+  {
+   "file": "refs/bbia__ref__social_1x1_logo_top_centre.webp",
+   "shows": "ce9e7e bài 1:1 logo giữa trên, tiêu đề dưới"
+  },
+  {
+   "file": "refs/bbia__ref__banner_logo_over_title.webp",
+   "shows": "595ecb banner logo canh giữa trên tiêu đề"
+  },
+  {
+   "file": "refs/bbia__ref__banner_logo_top_left.webp",
+   "shows": "b92b48 banner logo góc trên trái + pill"
+  },
+  {
+   "file": "refs/bbia__ref__detail_logo_band.webp",
+   "shows": "3689f1 dải logo ngang trong trang chi tiết"
+  },
+  {
+   "file": "refs/bbia__ref__ecom_shopee_main_lockup.webp",
+   "shows": "ảnh chính Shopee: QR + lockup giữa trên"
+  },
+  {
+   "file": "refs/bbia__ref__ecom_tiktokshop_main_lockup.webp",
+   "shows": "ảnh chính TikTok Shop: lockup không QR"
+  },
+  {
+   "file": "refs/bbia__ref__ecom_web_main_logo.webp",
+   "shows": "ảnh WEB: chỉ logo"
+  },
+  {
+   "file": "refs/bbia__ref__ecom_model_white_lockup.webp",
+   "shows": "ảnh mẫu: lockup trắng trên ảnh"
+  },
+  {
+   "file": "refs/bbia__ref__ecom_edition_logo_only.webp",
+   "shows": "SKU edition: chỉ logo giữa trên"
+  }
+ ],
+ "templates": [
+  {
+   "id": "logo_1x1",
+   "format": "1x1",
+   "html": "templates/logo_1x1.html",
+   "uses": [
+    "logo black",
+    "grid crop 1:1"
+   ]
+  },
+  {
+   "id": "logo_4x5",
+   "format": "4x5",
+   "html": "templates/logo_4x5.html",
+   "uses": [
+    "logo black",
+    "grid crop 4:5"
+   ]
+  },
+  {
+   "id": "logo_3x4",
+   "format": "3x4",
+   "html": "templates/logo_3x4.html",
+   "uses": [
+    "logo black"
+   ]
+  },
+  {
+   "id": "logo_9x16",
+   "format": "9x16",
+   "html": "templates/logo_9x16.html",
+   "uses": [
+    "logo black",
+    "lockup_slogan",
+    "safe zones TikTok/Meta/Shorts"
+   ]
+  },
+  {
+   "id": "logo_16x9",
+   "format": "16x9",
+   "html": "templates/logo_16x9.html",
+   "uses": [
+    "logo black",
+    "youtube thumbnail keep-clear"
+   ]
+  },
+  {
+   "id": "logo_ecom_1x1",
+   "format": "ecom_1x1",
+   "html": "templates/logo_ecom_1x1.html",
+   "uses": [
+    "element official_store_lockup",
+    "element vegan_badge"
+   ]
+  },
+  {
+   "id": "type_specimen",
+   "format": "16x9",
+   "html": "templates/type_specimen.html",
+   "uses": [
+    "book_theme header band",
+    "typography all roles"
+   ]
+  },
+  {
+   "id": "short_cover_minimal_hook_9x16",
+   "format": "9:16",
+   "html": "templates/short_cover_minimal_hook_9x16.html",
+   "uses": [
+    "Center-Axis Minimal Hook",
+    "1-Size TikTok & IG Cover"
+   ],
+   "note": "Bìa 9:16 dạng Minimal Hook (chuẩn @bbia.official): 95% ảnh cận mẫu/lifestyle + 1 cụm hook 2–3 chữ SVN-Univers Extended giữa trục."
+  },
+  {
+   "id": "short_cover_split_swatch_9x16",
+   "format": "9:16",
+   "html": "templates/short_cover_split_swatch_9x16.html",
+   "uses": [
+    "KOL + Lip Swatch Inset",
+    "1-Size TikTok & IG Cover"
+   ],
+   "note": "Bìa 9:16 dạng Split Swatch (chuẩn @bbia.vietnam.official): ảnh KOL + ô cận môi + 1 pill mã màu Brave Red #E44B55."
+  },
+  {
+   "id": "short_cover_arm_ladder_9x16",
+   "format": "9:16",
+   "html": "templates/short_cover_arm_ladder_9x16.html",
+   "uses": [
+    "Multi-Shade Swatch Stack",
+    "1-Size TikTok & IG Cover"
+   ],
+   "note": "Bìa 9:16 dạng Multi-Shade Stack: chồng sản phẩm/swatch 5 màu kèm nhãn mã màu rõ nét ngay trên lưới 3 cột."
+  },
+  {
+   "id": "short_cover_edition_frame_9x16",
+   "format": "9:16",
+   "html": "templates/short_cover_edition_frame_9x16.html",
+   "uses": [
+    "Edition UI Card",
+    "1-Size TikTok & IG Cover"
+   ],
+   "note": "Bìa 9:16 dạng Edition UI Card (chuẩn @bbia.official): khung thẻ trắng bo góc tinh tế ôm ảnh sản phẩm tràn khung."
+  },
+  {
+   "id": "giveaway_announce_3x4",
+   "format": "3:4",
+   "html": "templates/giveaway_announce_3x4.html",
+   "uses": [
+    "SNS Giveaway Feed 3:4",
+    "Visual-First UI Card"
+   ],
+   "note": "Bài phát động Giveaway SNS 3:4 (lấy cảm hứng @bbia.official Beauty Tester): thanh header gọn + 2 khung ảnh sản phẩm/môi lớn chiếm 75%+ diện tích; thể lệ ở caption."
+  },
+  {
+   "id": "giveaway_announce_9x16",
+   "format": "9:16",
+   "html": "templates/giveaway_announce_9x16.html",
+   "uses": [
+    "SNS Giveaway Story 9:16",
+    "Visual-First UI Card"
+   ],
+   "note": "Story/Reels phát động Giveaway 9:16: cấu trúc thẻ SNS bo góc + 2 khung ảnh lớn sắc nét, không nhồi đoạn chữ dài."
+  },
+  {
+   "id": "giveaway_winner_3x4",
+   "format": "3:4",
+   "html": "templates/giveaway_winner_3x4.html",
+   "uses": [
+    "SNS Winner Feed 3:4",
+    "Clean Pill List"
+   ],
+   "note": "Công bố kết quả Giveaway SNS 3:4: ảnh hero đầu thẻ + CONGRATULATIONS! + pill @username thoáng sạch."
+  },
+  {
+   "id": "giveaway_winner_9x16",
+   "format": "9:16",
+   "html": "templates/giveaway_winner_9x16.html",
+   "uses": [
+    "SNS Winner Story 9:16",
+    "Clean Pill List"
+   ],
+   "note": "Story/Reels công bố trúng giải 9:16 gọn trong vùng an toàn, dễ đọc trong 2 giây lướt Story."
+  }
+ ],
+ "logo": {
+  "desc": "Wordmark BBIA vẽ riêng (không phải font gõ): 4 chữ in hoa đậm, rộng, khoảng chữ thoáng; không có biểu tượng. BI làm mới năm 2022. Tỉ lệ 3.612:1.",
+  "versions": [
+   {
+    "file": "assets/bbia__logo__black.webp",
+    "colour": "#231815",
+    "background": "trắng, Mood Pink #D6C9CA, hồng nhạt #F4D7D8, be #EBDED6, ảnh sáng",
+    "use": "mặc định",
+    "from": "/Volumes/…/BBIA logo - Black.png (5423×1501)",
+    "colour_note": "Mã đen chuẩn theo HQ Guidebook p05 (#231815 ưu tiên trước #000000 của PNG và #231F20 của AI — quyết định B6).",
+    "svg": "assets/bbia__logo__black.svg"
+   },
+   {
+    "file": "assets/bbia__logo__white.webp",
+    "colour": "#FFFFFF",
+    "background": "Brave Red #E44B55, xám #8A8B93, dải header Salmon (chỉ ở header), ảnh tối, cocoa #763C3A",
+    "use": "trên nền đậm/ảnh",
+    "from": "/Volumes/…/BBIA logo - White.png",
+    "svg": "assets/bbia__logo__white.svg"
+   },
+   {
+    "file": "assets/bbia__logo__red.webp",
+    "colour": "#E44B55",
+    "background": "chỉ nền trắng",
+    "use": "chưa thấy HQ dùng — xem open",
+    "from": "/Volumes/…/BBIA logo - Color.png",
+    "svg": "assets/bbia__logo__red.svg"
+   },
+   {
+    "file": "assets/bbia__logo__lockup_slogan_black.webp",
+    "colour": "#231815",
+    "background": "trắng",
+    "use": "trang giới thiệu, end card",
+    "from": "guidebook p05 vector (2600×1043)",
+    "svg": "assets/bbia__logo__lockup_slogan_black.svg"
+   },
+   {
+    "file": "assets/bbia__logo__lockup_slogan_white.webp",
+    "colour": "#FFFFFF",
+    "background": "Brave Red",
+    "use": "bìa, end card nền đỏ",
+    "from": "guidebook p03 vector (2602×1044)",
+    "svg": "assets/bbia__logo__lockup_slogan_white.svg"
+   },
+   {
+    "file": "assets/bbia__logo__lockup_cosmetics_white.webp",
+    "colour": "#FFFFFF",
+    "background": "xám #8A8B93",
+    "use": "bìa tài liệu công ty",
+    "from": "guidebook p01 vector (2601×1007)",
+    "svg": "assets/bbia__logo__lockup_cosmetics_white.svg"
+   },
+   {
+    "file": "assets/bbia__logo__lockup_official_store_black.webp",
+    "colour": "#000000",
+    "background": "trắng",
+    "use": "ảnh chính sàn TMĐT",
+    "from": "59a92b / offficial store label (export 002, 507×58)"
+   }
+  ],
+  "clearspace": {
+   "rule": "X = H (chiều cao logo). Khoảng trống tối thiểu 0.6H mọi phía; logo → tiêu đề 1H; cách mép canvas ≥ 1.5–2H",
+   "derived": true,
+   "from": "3689f1 / CAFEIN_Over_Glaze / 인트로 / 띠 (đệm 0.63H); 595ecb logo → tiêu đề 0.85H; ce9e7e logo → tiêu đề 1.04H; guidebook không có quy tắc"
+  },
+  "min_size": {
+   "digital_px_at_1080": 90,
+   "print_mm": 7,
+   "slogan_lockup_px_at_1080": 240,
+   "derived": true,
+   "from": "nhỏ nhất HQ dùng: ce9e7e 85/1000, Sky007 76/800; guidebook side mark ≈ 7 mm; lockup slogan suy ra để slogan cap ≥ 16 px"
+  },
+  "ratio": 3.612,
+  "symbol": "không có",
+  "colour_matrix": [
+   {
+    "logo": "black #231815",
+    "background": "#FFFFFF",
+    "contrast": 17.3,
+    "ok": true
+   },
+   {
+    "logo": "black",
+    "background": "Mood Pink #D6C9CA",
+    "contrast": 10.8,
+    "ok": true
+   },
+   {
+    "logo": "black",
+    "background": "Salmon #EAA09C",
+    "contrast": 8.25,
+    "ok": true
+   },
+   {
+    "logo": "black",
+    "background": "#F4D7D8",
+    "contrast": 12.8,
+    "ok": true
+   },
+   {
+    "logo": "black",
+    "background": "Brave Red #E44B55",
+    "contrast": 4.48,
+    "ok": false,
+    "note": "HQ dùng logo trắng trên đỏ (p03)"
+   },
+   {
+    "logo": "white",
+    "background": "Brave Red #E44B55",
+    "contrast": 3.86,
+    "ok": true,
+    "note": "guidebook p03"
+   },
+   {
+    "logo": "white",
+    "background": "#8A8B93",
+    "contrast": 3.39,
+    "ok": true,
+    "note": "guidebook p01"
+   },
+   {
+    "logo": "white",
+    "background": "Salmon #EAA09C",
+    "contrast": 2.1,
+    "ok": "header only",
+    "note": "chỉ trong tab header (p19); logo lớn, không chữ nhỏ"
+   },
+   {
+    "logo": "white",
+    "background": "Mood Pink #D6C9CA",
+    "contrast": 1.61,
+    "ok": false
+   },
+   {
+    "logo": "white",
+    "background": "cocoa #763C3A",
+    "contrast": 8.48,
+    "ok": true
+   },
+   {
+    "logo": "red #E44B55",
+    "background": "#FFFFFF",
+    "contrast": 3.86,
+    "ok": true,
+    "note": "chưa có mẫu HQ"
+   },
+   {
+    "logo": "red",
+    "background": "Mood Pink",
+    "contrast": 2.4,
+    "ok": false
+   },
+   {
+    "logo": "red",
+    "background": "Salmon",
+    "contrast": 1.84,
+    "ok": false
+   }
+  ],
+  "dont": [
+   {
+    "rule": "Không gõ lại BBIA bằng font",
+    "why": "wordmark vẽ riêng; khoảng chữ 0.23–0.29H, font Univers Bold chỉ ≈ 0.15H nên trông chật và sai"
+   },
+   {
+    "rule": "Không dùng logo cũ 'BbiA' (chữ ký) và 'Bbi@' (2004)",
+    "why": "BI đã làm mới năm 2022 (refs/bbia__ref__old_logos_dont.jpg)"
+   },
+   {
+    "rule": "Không kéo giãn, viền, đổ bóng, gradient, xoay",
+    "why": "guidebook chỉ dùng màu đặc; ngoại lệ duy nhất là side mark dọc 90° ở mép trái trang guidebook"
+   },
+   {
+    "rule": "Không đặt logo trắng trên Mood Pink, logo đỏ trên nền hồng",
+    "why": "tương phản 1.61 / 2.40 / 1.84:1, logo mất"
+   },
+   {
+    "rule": "Không đổi độ rộng dòng slogan/COSMETICS trong lockup",
+    "why": "dòng phụ luôn rộng đúng bằng logo (đo p01/p03/p05)"
+   },
+   {
+    "rule": "Không đặt logo ở góc feed 1:1 / 4:5 hoặc trong vùng UI 9:16",
+    "why": "lưới profile cắt cạnh; UI TikTok/Reels che"
+   },
+   {
+    "rule": "Không dùng màu edition (vd cam #EB7635 của Aricot) cho logo",
+    "why": "đó là màu tên sản phẩm (Products Title), không phải màu logo"
+   }
+  ]
+ },
+ "logo_placement": [
+  {
+   "format": "1x1",
+   "position": "giữa trên",
+   "width_frac": 0.085,
+   "margin_frac": 0.047,
+   "px": {
+    "canvas": [
+     1080,
+     1080
+    ],
+    "logo": [
+     494,
+     51,
+     92,
+     25.5
+    ]
+   },
+   "platform_note": "Feed IG/FB vuông; không đặt góc vì lưới profile 3:4 cắt x 0–135 và 945–1080",
+   "from": "ce9e7e / Short_caramel_01 / top [459,47,544,71] @1000; 595ecb logo [316,51,433,84] @1200 (0.0975W)"
+  },
+  {
+   "format": "4x5",
+   "position": "giữa trên (biến thể: trên trái x 84, y 51)",
+   "width_frac": 0.085,
+   "margin_frac": 0.038,
+   "px": {
+    "canvas": [
+     1080,
+     1350
+    ],
+    "logo": [
+     494,
+     51,
+     92,
+     25.5
+    ],
+    "variant_top_left": [
+     84,
+     51,
+     92,
+     25.5
+    ]
+   },
+   "platform_note": "Lưới 3:4 cắt 34 px mỗi bên; biến thể trái = 34 + lề 50",
+   "from": "suy ra từ 1x1 + b92b48 lề trái 50/1200 + FORMATS.json grid_crops"
+  },
+  {
+   "format": "3x4",
+   "position": "giữa trên (biến thể: trên trái)",
+   "width_frac": 0.085,
+   "margin_frac": 0.035,
+   "px": {
+    "canvas": [
+     1080,
+     1440
+    ],
+    "logo": [
+     494,
+     51,
+     92,
+     25.5
+    ],
+    "variant_top_left": [
+     45,
+     44,
+     97,
+     26.8
+    ]
+   },
+   "platform_note": "Không bị lưới cắt; ảnh phụ Shopee 3:4 dùng lockup như ecom_1x1",
+   "from": "b92b48 / BN LAUCHING_APPLE EDITION / Group 5 [50,49,158,80] @1200 (0.09W, lề 4.2%/4.1%)"
+  },
+  {
+   "format": "9x16",
+   "position": "giữa trên trong content box",
+   "width_frac": 0.1,
+   "margin_frac": 0.159,
+   "px": {
+    "canvas": [
+     1080,
+     1920
+    ],
+    "logo": [
+     486,
+     306,
+     108,
+     29.9
+    ],
+    "end_card_lockup_slogan": [
+     324,
+     682,
+     432,
+     173.3
+    ]
+   },
+   "platform_note": "Trong content box x 120–888, y 288–1248; tránh cột nút TikTok (180 px phải), 672 px dưới; chữ chính trên y 1108 (Đã duyệt chuẩn chính thức [Q05], 26/11/2026)",
+   "derived": true,
+   "from": "suy ra: FORMATS.json safe_zones_9x16 + kích thước 0.085–0.11W của HQ (ce9e7e, 3689f1 띠); không có mẫu HQ 9:16"
+  },
+  {
+   "format": "16x9",
+   "position": "trên trái",
+   "width_frac": 0.09,
+   "margin_frac": 0.077,
+   "px": {
+    "canvas": [
+     1920,
+     1080
+    ],
+    "logo": [
+     148,
+     98,
+     173,
+     47.9
+    ]
+   },
+   "platform_note": "Lề an toàn 6% (115 × 65 px, vạch 4 px) + khoảng trống 0.6H (29 px) → logo tại x 148, y 98. Thumbnail YouTube: giữ trống góc dưới phải [1550,900,1920,1080] (thời lượng) (Đã duyệt chuẩn chính thức [Q05], 26/11/2026)",
+   "derived": true,
+   "from": "b92b48 0.09W góc trên trái + FORMATS.json youtube_thumbnail_16x9 lề 6%"
+  },
+  {
+   "format": "ecom_1x1",
+   "position": "lockup giữa trên",
+   "width_frac": 0.18,
+   "margin_frac": 0.05,
+   "px": {
+    "canvas": [
+     1080,
+     1080
+    ],
+    "qr": [
+     236,
+     54,
+     68,
+     68
+    ],
+    "lockup_png": [
+     324,
+     58,
+     507,
+     58
+    ],
+    "vegan_badge": [
+     827,
+     174,
+     202,
+     61
+    ],
+    "tiktok_shop_lockup": [
+     322,
+     64,
+     436,
+     50
+    ],
+    "web_logo": [
+     468,
+     49,
+     144,
+     40
+    ]
+   },
+   "platform_note": "Shopee/Lazada/Tiki có QR; TikTok Shop bỏ QR, lockup 0.404W, logo 0.138W, top 6.1%; WEB chỉ logo 0.133W. Shopee: sản phẩm ≥ 70%; TikTok Shop ≥ 60%",
+   "from": "59a92b / offficial store label; SKU folder (refs ecom_shopee/tiktokshop/web)"
+  }
+ ],
+ "type_system": {
+  "summary": "Font thương hiệu là Univers LT Std Extended (bản VN: SVN-Univers Extended Black/Bold/Regular). Univers mở rộng dùng cho tiêu đề, nhãn shade, eyebrow, hashtag, spec; Be Vietnam Pro (thay Pretendard) cho đoạn văn dài và headline dài; SVN-Univers (độ rộng thường) cho caption/danh sách. Logo, slogan và lockup sàn là PNG.",
+  "roles": [
+   "logo: PNG",
+   "line title: SVN-Univers Extended Bold caps 63–76 −25 0.92",
+   "display: SVN-Univers Extended Black 155–252 −35…−50 0.77",
+   "headline VN: SVN-Univers Extended Bold 54–67 −30 1.13",
+   "headline dài: Be Vietnam Pro ExtraBold 65 −25",
+   "subtitle: SVN-Univers Extended Regular 35–43 −30 1.38",
+   "body: Be Vietnam Pro Regular 30–38 −25 1.29",
+   "eyebrow: SVN-Univers Extended Bold caps 38 −30 màu nhấn",
+   "shade: SVN-Univers Extended Bold 27 (hero 58) −25",
+   "spec: SVN-Univers Extended Regular 35 +10",
+   "notice: SVN-Univers Extended Regular 22 −25 1.4",
+   "hashtag: SVN-Univers Extended Bold 43 −35",
+   "NEW: SVN-Univers Extended Bold 22 tracking 0 trắng",
+   "caption: SVN-Univers Regular 18 tracking 0",
+   "slogan: PNG",
+   "sticker viết tay: FC DK Cool Crayon"
+  ],
+  "fallback": {
+   "display": [
+    "SVN-Univers Extended (Black/Bold/Regular)",
+    "Be Vietnam Pro Bold/ExtraBold",
+    "Arial Black (chỉ khẩn cấp)"
+   ],
+   "body": [
+    "Be Vietnam Pro",
+    "SVN-Univers Extended Regular",
+    "system sans"
+   ],
+   "en": [
+    "SVN-Univers Extended (cùng VN; HQ gốc: Univers LT Std Extended)"
+   ],
+   "kr": [
+    "Noto Sans KR",
+    "Apple SD Gothic Neo",
+    "Malgun Gothic"
+   ]
+  },
+  "vn_rules": [
+   "Chữ VN và EN cùng dùng SVN-Univers để khối chữ đồng đều (HQ gốc dùng UniversLTStd cho EN, SVN cho VN)",
+   "Tiêu đề VN IN HOA có dấu chồng (Ẩ, Ễ, Ộ): leading ≥ 1.1; leading 0.79–0.92 chỉ cho chữ EN không dấu (suy ra)",
+   "Univers thiếu ₫ và →: viết 'đ', vẽ mũi tên bằng hình; Be Vietnam Pro có ₫",
+   "Tracking −25…−35 cho Univers mở rộng; không dưới −50",
+   "Dòng/sản phẩm/shade giữ tiếng Anh theo catalog; tên màu VN đặt dòng dưới"
+  ],
+  "pdf_document_fonts": "Arial, Calibri, Verdana, Lucida, Trebuchet, MS Sans Serif trong PDF guidebook là font tài liệu, không phải font thương hiệu (tiêu đề guidebook đã outline).",
+  "collection_fonts_note": "Font script/serif của edition (Birthstone ở Café;in, Miller Display ở Apple 'Best', Paperlogy) thuộc đơn vị collection, không dùng ở cấp brand.",
+  "dont": [
+   "Không gõ logo/slogan",
+   "Không dùng font PDF guidebook",
+   "Không dùng Univers mở rộng cho đoạn dài > 3 dòng (dùng Be Vietnam Pro)",
+   "Không trộn quá 2 họ chữ trong một thiết kế (Univers + Be Vietnam Pro), không kể sticker viết tay",
+   "Không dùng FC DK Cool Crayon cho giá hay %"
+  ],
+  "specimen": "templates/type_specimen.html",
+  "owner_approved_vn_fonts": "Đã duyệt bộ font thay thế tiếng Việt trong kit (SVN-Univers Extended, SVN-Univers, Be Vietnam Pro, FC DK Cool Crayon, DFVN Pecita, Nunito ExtraBold, Comfortaa Bold…) cho mọi dòng (quyết định B1, 26/11/2026)."
+ },
+ "colors": {
+  "brand": [
+   {
+    "name": "Brave Red",
+    "pantone": "4058 C",
+    "rgb": [
+     228,
+     75,
+     85
+    ],
+    "hex": "#E44B55",
+    "cmyk": [
+     12,
+     84,
+     58,
+     0
+    ],
+    "usage": "màu chữ ký: bìa, nhấn, nút, số mục, BEST",
+    "share": "3.9% điểm ảnh guidebook (chủ yếu bìa p03 + chữ)",
+    "from": "guidebook p25; BBIA logo - Color.png"
+   },
+   {
+    "name": "Mood Pink",
+    "pantone": "7632 C",
+    "rgb": [
+     214,
+     201,
+     202
+    ],
+    "hex": "#D6C9CA",
+    "cmyk": [
+     19,
+     22,
+     17,
+     0
+    ],
+    "usage": "nền dịu, khối phụ; chữ đen",
+    "share": "1.8%",
+    "from": "guidebook p25"
+   },
+   {
+    "name": "Inspiration Salmon Pink",
+    "pantone": "4066 C",
+    "rgb": [
+     234,
+     160,
+     156
+    ],
+    "hex": "#EAA09C",
+    "cmyk": [
+     10,
+     48,
+     31,
+     0
+    ],
+    "usage": "dải header + tab, nhãn",
+    "share": "1.6% (≈ 5% ở các trang marketing)",
+    "from": "guidebook p25; dải p19 đo #EDA09D"
+   }
+  ],
+  "neutrals": [
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "share": "54.8%",
+    "from": "guidebook p01–p26"
+   },
+   {
+    "name": "Ink",
+    "hex": "#231F20",
+    "from": "PDF text spans; BBIA logo.ai"
+   },
+   {
+    "name": "Logo black (guidebook)",
+    "hex": "#231815",
+    "from": "guidebook p05 vector"
+   },
+   {
+    "name": "Cool grey",
+    "hex": "#8A8B93",
+    "share": "8.0% (bìa p01/p26)",
+    "from": "guidebook p01"
+   },
+   {
+    "name": "Blush page",
+    "hex": "#F4D7D8",
+    "from": "guidebook p24"
+   },
+   {
+    "name": "Warm beige",
+    "hex": "#EBDED6",
+    "from": "guidebook p04"
+   },
+   {
+    "name": "Card bg",
+    "hex": "#FAFAFA",
+    "from": "guidebook p08"
+   },
+   {
+    "name": "Rule",
+    "hex": "#C0C0C0",
+    "from": "guidebook p25"
+   },
+   {
+    "name": "Tile line",
+    "hex": "#E9E5E6",
+    "from": "guidebook p10–p18"
+   }
+  ],
+  "web": [
+   {
+    "hex": "#E44B55",
+    "use": "Dải header, chân trang bbia.co.kr",
+    "from": "research/_web/bbia_official.md"
+   },
+   {
+    "hex": "#D74A53",
+    "use": "commerce / BEST trên web",
+    "from": "research/_web/bbia_official.md"
+   },
+   {
+    "hex": "#222222",
+    "use": "nút vuông",
+    "from": "research/_web/bbia_official.md"
+   },
+   {
+    "hex": "#333333",
+    "use": "chữ web",
+    "from": "research/_web/bbia_official.md"
+   }
+  ],
+  "owner_kv_december": [
+   {
+    "hex": "#FFE5E5",
+    "name": "blush",
+    "from": "src/BBIA/brand.json (OWNER, KV tháng 12)"
+   },
+   {
+    "hex": "#A55451",
+    "name": "rose",
+    "from": "src/BBIA/brand.json (OWNER, KV tháng 12)"
+   },
+   {
+    "hex": "#763C3A",
+    "name": "cocoa",
+    "from": "src/BBIA/brand.json (OWNER, KV tháng 12)"
+   }
+  ],
+  "rule": "Trắng là nền chính; Brave Red ≤ 10% diện tích (trừ bìa); Mood Pink/Salmon là nền phụ. Màu nhấn edition (#B73623 Apple, #A05452 Caramel, #804C3B Café;in) thuộc collection."
+ },
+ "formats": {
+  "ref": "../../_shared/FORMATS.json",
+  "keys": [
+   "formats",
+   "safe_zones_9x16",
+   "grid_crops",
+   "youtube_thumbnail_16x9",
+   "ecommerce_main_1x1"
+  ],
+  "note": "Vị trí logo theo từng format ở logo_placement; sơ đồ ở templates/logo_*.html"
+ },
+ "voice": {
+  "tone": "tự tin, vui, gần gũi; tinh thần BE BRAVE AS I AM",
+  "headline": "1–2 dòng ngắn, chữ thường kiểu câu, có thể IN HOA vài chữ nhấn (vd 'Táo hồng / tươi mới' — 46dfb1)",
+  "keep_english": [
+   "tên dòng (Over Glaze)",
+   "tên shade (#15 Espresso Syrup)",
+   "slogan BE BRAVE AS I AM",
+   "POINT 01 / COLOR CHART / NEW"
+  ],
+  "hashtag": "CamelCase có dấu: #BóngCaramel (7d0e72 / OG_CARAMEL_02 / 제품컷+배경 / 해시태그)",
+  "brand_name": "BBIA luôn IN HOA; VO đọc 'Bi A' (OWNER 24/11); tiếng Hàn 삐아",
+  "dont": [
+   "không tự bịa/thêm claim không có trong nguồn HQ (claim có trong thiết kế HQ gốc được dùng và dịch sang tiếng Việt theo B3)",
+   "không dịch slogan BE BRAVE AS I AM"
+  ]
+ },
+ "book_theme": {
+  "fonts": {
+   "display": "../fonts/SVN-Univers Extended Bold.ttf",
+   "display_italic": "../fonts/BeVietnamPro-BoldItalic.ttf",
+   "display_bold": "../fonts/SVN-Univers Extended Black.ttf",
+   "body": "../fonts/BeVietnamPro-Regular.ttf",
+   "body_bold": "../fonts/BeVietnamPro-SemiBold.ttf"
+  },
+  "colors": {
+   "bg": "#FFFFFF",
+   "ink": "#231F20",
+   "muted": "#8A8B93",
+   "accent": "#E44B55",
+   "panel": "#EAA09C",
+   "panel_ink": "#FFFFFF",
+   "rule": "#C0C0C0"
+  },
+  "title_style": "Như guidebook p19–p23 (refs/bbia__ref__crop_header_tab.jpg, refs/bbia__ref__crop_section_label_title.jpg). Ở trang 1920×1080: dải panel #EAA09C full-width cao 39 px + tab bên phải cao 101 px, cạnh trái tab cắt chéo 45° từ x 1418 (đáy dải) tới x 1480 (đáy tab): CSS clip-path polygon(0 0,100% 0,100% 101px,1480px 101px,1418px 39px,0 39px). Logo trắng assets/bbia__logo__white.png rộng 165 px tại x 1627, y 28 (căn giữa dọc tab, lề phải 129 px). Dưới dải, canh trái x 130: số mục display_italic 24 px màu accent (vd '05') tại y 72; ngay dưới tên mục IN HOA display_italic 24 px accent (vd 'MARKETING') tại y 100; tiêu đề trang body_bold 34 px ink tại y 146; phụ đề body 23 px muted tại y 198. Số trang body 18 px muted tại x 65, y 1015. Ví dụ: dải salmon cắt chéo + '01' / 'TYPOGRAPHY' italic đỏ + 'Hệ chữ thương hiệu' (templates/type_specimen.html).",
+  "cover": {
+   "image": "refs/bbia__ref__cover_red_lockup_slogan.webp",
+   "logo": "assets/bbia__logo__lockup_slogan_white.webp",
+   "layout": "Ảnh là mẫu tham chiếu (đã có lockup), không đặt làm nền. Bìa dựng: nền accent #E44B55 full-bleed, không ảnh, không chữ khác; lockup trắng BBIA / BE BRAVE AS I AM rộng 16% chiều ngang (307 px @1920) căn giữa hai chiều (guidebook p03). Bìa sau: nền #8A8B93 + assets/bbia__logo__lockup_cosmetics_white.png cùng kích thước (p01, p26)."
+  },
+  "section_divider": {
+   "image": "refs/bbia__ref__crop_photo_banner_strip.webp",
+   "recipe": "Trang mở chương nền bg: dải ảnh full-bleed ở đáy cao 22% trang (238 px @1080), ảnh sản phẩm/mẫu tông đỏ–hồng; trên dải căn giữa: tên chương IN HOA display_italic 44 px trắng, dưới là 1–2 dòng body 24 px trắng, giãn dòng 1.5. Nửa trên: số chương display_italic 96 px accent + tên chương body_bold 40 px ink, canh trái x 225; side mark dọc ở mép trái. Số trang trắng trong dải, góc trái. Phỏng theo dải ảnh đáy p10–p18 (guidebook không có trang mở chương riêng)."
+  },
+  "patterns": [
+   {
+    "name": "header_band_tab",
+    "ref": "refs/bbia__ref__crop_header_tab.webp",
+    "recipe": "Dải panel cao 3.6% trang + tab bên phải cao 9.4% bắt đầu ở 73.9% chiều ngang, cạnh trái chéo 45°; logo trắng 8.6% W căn giữa dọc trong tab, lề phải 6.7% (p19–p23)"
+   },
+   {
+    "name": "section_label",
+    "ref": "refs/bbia__ref__crop_section_label_title.webp",
+    "recipe": "Số mục italic accent ('05') trên tên mục IN HOA bold italic accent ('MARKETING'), cap height ≈ 1.6% chiều cao trang; tiêu đề trang semibold ink bên dưới cách ≈ 3 dòng; trang có side mark thì lề trái 11.7% W (x 158/1348), trang header band thì 6.8% (x 91)"
+   },
+   {
+    "name": "side_mark",
+    "ref": "refs/bbia__ref__page_about_sidemark_quote.webp",
+    "recipe": "Logo đen nhỏ xoay 90° đọc từ dưới lên ở mép trái (x 3.5–4.1% W, y 7.7–11% H, dài ≈ 3.4% H); tên mục dọc cùng cột màu #E4DFDF ở giữa chiều cao (y 45–52%); số trang ở x 3.4% W đáy trang (p05, p07, p11)"
+   },
+   {
+    "name": "half_photo",
+    "ref": "refs/bbia__ref__page_about_sidemark_quote.webp",
+    "recipe": "Ảnh chân dung full-bleed nửa phải (từ x 49.8% W); nửa trái: nhãn mục, lockup slogan đen rộng ≈ 17% W căn giữa nửa trái, câu trích italic accent 2 dòng, đoạn giới thiệu body căn giữa, dòng ngày muted (p05)"
+   },
+   {
+    "name": "photo_strips",
+    "ref": "refs/bbia__ref__page_contents_photo_strips.webp",
+    "recipe": "4 dải ảnh dọc, mỗi dải 15.4% W × 67% H, cách nhau 0.8% W, bắt đầu x 4.7% W, đỉnh so le 17% / 10% / 15% / 23% H; cột chữ bên phải từ x 74% W: 'CONTENTS' bold caps, số mục lớn trên hairline rule, tên mục bold, mục con + số trang (p02). Chỉ dùng ảnh BBIA (dải 4 của nguồn là EDIT.B)"
+   },
+   {
+    "name": "circle_row",
+    "ref": "refs/bbia__ref__page_value_circles.webp",
+    "recipe": "7 ảnh tròn đường kính 12.6% W, chồng mép ≈ 0.8% W, viền 1 px ink, hàng ngang ở y 54–72% H; nhãn xen kẽ trên/dưới nối bằng đường dọc 1 px ink: tiêu đề body_bold ≈ 1.9% H, mô tả body ≈ 1.4% H căn giữa (p07; p09 dùng collage tròn)"
+   },
+   {
+    "name": "product_tile_grid",
+    "ref": "refs/bbia__ref__page_product_grid_banner.webp",
+    "recipe": "Lưới 3 ô vuông 13.8% W viền 1 px #E9E5E6, cách 8% W; chấm BEST accent đường kính 24% cạnh ô đè góc trên trái; dưới ô: tên dòng IN HOA bold, giá, thông số, mô tả body nhỏ căn giữa (p10–p18)"
+   },
+   {
+    "name": "photo_banner_strip",
+    "ref": "refs/bbia__ref__crop_photo_banner_strip.webp",
+    "recipe": "Dải ảnh full-bleed đáy trang cao 21.5% H; tiêu đề IN HOA bold italic trắng căn giữa, 2 dòng phụ trắng regular bên dưới (p10–p18)"
+   },
+   {
+    "name": "red_highlight_quote",
+    "ref": "refs/bbia__ref__page_value_circles.webp",
+    "recipe": "Câu trích body ink căn giữa; 3–4 chữ cuối đặt trên khối accent chữ nhật, chữ trắng, không bo góc (p07)"
+   },
+   {
+    "name": "cards_on_grey",
+    "ref": "refs/bbia__ref__page_cards_safety.webp",
+    "recipe": "Nền #FAFAFA, 4 thẻ trắng đều nhau hàng ngang, không bóng, chữ ink căn giữa trong thẻ (p08)"
+   },
+   {
+    "name": "blush_page",
+    "ref": "refs/bbia__ref__page_official_channel_pink.webp",
+    "recipe": "Cả trang nền #F4D7D8, chữ và logo đen (tương phản 12.8:1) (p24)"
+   },
+   {
+    "name": "spec_rules",
+    "ref": "refs/bbia__ref__page_brand_identity.webp",
+    "recipe": "Bố cục ô thông tin chia bằng hairline rule #C0C0C0 1 px; logo đen 22.7% W đặt trên một rule; ô màu thương hiệu kèm Pantone/RGB/CMYK (p25)"
+   }
+  ],
+  "photo_treatment": "Ảnh beauty cận mặt mẫu châu Á, da sáng căng, môi đỏ/hồng rõ, sản phẩm cầm sát mặt; ánh sáng mềm chính diện high-key; nền trắng/kem/hồng hoặc màu shade. Cắt ảnh thành dải dọc, nửa trang, hình tròn hoặc dải ngang đáy; full-bleed hoặc cạnh vuông, không viền, không bóng, không lọc màu. Chỉ dùng ảnh BBIA chính hãng."
+ },
+ "hex_priority_rule": "Ưu tiên mã màu theo thứ tự: (1) HQ Brand Identity Guidebook (đen logo #231815, Brave Red #E44B55, Mood Pink #D6C9CA, Salmon #EAA09C) → (2) file thiết kế HQ mới nhất → (3) bảng màu LINE.md (quyết định B6).",
+ "resolved_decisions": [
+  {
+   "topic": "B6_HEX",
+   "question": "Màu đen logo: PNG #000000, AI #231F20, guidebook #231815 — bản nào là chuẩn in/digital?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "BLOCKER_Q04",
+   "question": "Logo đỏ (file Color) có sẵn nhưng không trang HQ nào dùng: được dùng không, trên nền nào?",
+   "decision": "Đã chốt (26/11/2026): Logo BBIA mặc định đen #231815 / trắng #FFFFFF, bản đỏ Brave Red #E44B55 chỉ nhấn đặc biệt trên nền trắng; ảnh SKU Shopee Mall giữ lockup OFFICIAL STORE giữa trên theo bộ đang chạy.",
+   "source": "Chủ duyệt 26/11/2026 (Q04)"
+  },
+  {
+   "topic": "BLOCKER_Q05",
+   "question": "Guidebook không có quy tắc clearspace/min size; giá trị 0.6H / 1H / 90 px là suy ra từ file HQ — cần duyệt",
+   "decision": "Đã chốt (26/11/2026): Duyệt chính thức vị trí logo BBIA suy ra cho 9:16 (giữa trên y=306 trong content box), 16:9 (trên trái x=148, y=98) và clearspace 0.6H / min 90 px @1080.",
+   "source": "Chủ duyệt 26/11/2026 (Q05)"
+  },
+  {
+   "topic": "BLOCKER_Q05",
+   "question": "Không có mẫu HQ 9:16 (TikTok/Reels/Shorts) và thumbnail YouTube có logo: vị trí 9x16 và 16x9 là suy ra",
+   "decision": "Đã chốt (26/11/2026): Duyệt chính thức vị trí logo BBIA suy ra cho 9:16 (giữa trên y=306 trong content box), 16:9 (trên trái x=148, y=98) và clearspace 0.6H / min 90 px @1080.",
+   "source": "Chủ duyệt 26/11/2026 (Q05)"
+  },
+  {
+   "topic": "BLOCKER_Q03",
+   "question": "Shopee Mall quy định logo góc trên trái/phải; BBIA đặt giữa trên — cần xác nhận với Shopee. Lazada: chưa có quy định chính thức",
+   "decision": "Đã chốt (26/11/2026): Áp dụng chung luật ảnh chính 1:1 của Shopee cho sàn Lazada (cả hince và BBIA) cho tới khi có quy chuẩn riêng từ Lazada.",
+   "source": "Chủ duyệt 26/11/2026 (Q03)"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font dòng 'BBIA COSMETICS' và chữ BEST trong guidebook đã outline, chưa xác định",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Pretendard (body, headline FW), Noto Sans KR, Roboto Condensed, Univers LT Std không có trong kit: đã thay bằng Be Vietnam Pro / SVN-Univers / PNG — Đại ca duyệt? (v1 còn mở: Pretendard hay Be Vietnam Pro)",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Mọi SVN Univers thiếu ₫ và →; Be Vietnam Pro thiếu →: giá viết 'đ' hay đặt giá bằng Be Vietnam Pro?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "BLOCKER_Q04",
+   "question": "Lockup OFFICIAL STORE chỉ có bản đen; bản trắng cho ảnh mẫu (ref ecom_model_white_lockup) cần xuất từ PSD SKU",
+   "decision": "Đã chốt (26/11/2026): Logo BBIA mặc định đen #231815 / trắng #FFFFFF, bản đỏ Brave Red #E44B55 chỉ nhấn đặc biệt trên nền trắng; ảnh SKU Shopee Mall giữ lockup OFFICIAL STORE giữa trên theo bộ đang chạy.",
+   "source": "Chủ duyệt 26/11/2026 (Q04)"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Màu dải logo Café;in chưa đo; dải này là của edition hay dùng cấp brand?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Màu nhấn #B73623 / #A05452 / #804C3B là của edition (Apple / Caramel / Café;in); cấp brand chỉ dùng #E44B55?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Badge VEGAN: SKU nào được catalog xác nhận?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Dải header đo #EDA09D, Pantone Salmon #EAA09C: dùng #EAA09C",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Trang mục lục guidebook p02: dải ảnh thứ 4 là EDIT.B (thương hiệu khác) — không dùng ảnh đó",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "APPROVED_Q04",
+   "question": "[Q04] Logo BBIA bản đỏ Brave Red (#E44B55, có file HQ nhưng guidebook chưa dùng trên trang nào) và logo xám #5F6065 (teaser Black Edition): được dùng trong ấn phẩm mới không, và lockup OFFICIAL STORE trên Shopee Mall giữ giữa trên theo SKU hiện tại hay đổi sang góc trên trái theo quy định Shopee Mall? (Đề xuất mặc định: Logo mặc định đen #231815 / trắng #FFFFFF, đỏ chỉ nhấn đặc biệt trên nền trắng; ảnh SKU giữ lockup giữa trên theo bộ SKU đang chạy.)",
+   "decision": "Đã chốt (26/11/2026): Logo BBIA mặc định đen #231815 / trắng #FFFFFF, bản đỏ Brave Red #E44B55 chỉ nhấn đặc biệt trên nền trắng; ảnh SKU Shopee Mall giữ lockup OFFICIAL STORE giữa trên theo bộ đang chạy.",
+   "source": "Chủ duyệt 26/11/2026 (Q04)"
+  },
+  {
+   "topic": "APPROVED_Q05",
+   "question": "[Q05] Vị trí logo BBIA suy ra cho 9:16 (giữa trên y=306 trong content box), 16:9 (trên trái x=148, y=98) và clearspace 0.6H / min 90 px @1080: duyệt làm chuẩn chính thức? (Đề xuất mặc định: Duyệt — đã đối chiếu PSD HQ và safe zone mọi nền tảng.)",
+   "decision": "Đã chốt (26/11/2026): Duyệt chính thức vị trí logo BBIA suy ra cho 9:16 (giữa trên y=306 trong content box), 16:9 (trên trái x=148, y=98) và clearspace 0.6H / min 90 px @1080.",
+   "source": "Chủ duyệt 26/11/2026 (Q05)"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Logo chữ BBIA vẽ riêng (wordmark 4 chữ in hoa, khoảng chữ rộng 0.23–0.29H, tỉ lệ 3.612:1), không biểu tượng; l.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #E54954 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

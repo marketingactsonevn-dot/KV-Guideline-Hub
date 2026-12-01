@@ -1,0 +1,896 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "egc",
+ "name": "BBIA Eau Glow Cushion",
+ "catalog": "BBIA/bbia_eau_glow_cushion",
+ "product_type": "cushion foundation (semi-glow)",
+ "use_when": "Thiết kế ảnh/video cho BBIA Eau Glow Cushion 15g (cushion căng bóng, vỏ bạc), màu 17 Fair / 21 Light / 23 Natural; bản Mini 4g dùng unit egcm, bộ Eau Edition nhiều dòng dùng ed_eau.",
+ "aliases": [
+  "BBIA Eau Glow Cushion",
+  "Eau Glow Cushion",
+  "Eau Glow",
+  "eau glow cushion",
+  "eauglow",
+  "eau-glow",
+  "o glow cushion",
+  "ô glow",
+  "Cushion Eau Glow",
+  "BBIA cushion bóng",
+  "phấn nước BBIA",
+  "phấn nước căng bóng BBIA",
+  "cushion căng bóng BBIA",
+  "cushion BBIA vỏ bạc",
+  "BBIA Eau Edition cushion",
+  "Eau Edition",
+  "17",
+  "17 Fair",
+  "Fair",
+  "No.17 Pink Beige",
+  "21",
+  "21 Light",
+  "Light",
+  "No. 21 Beige",
+  "23",
+  "23 Natural",
+  "Natural",
+  "No. 23 Medium Beige",
+  "egc"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "17",
+   "name": "Fair",
+   "hex": "#F9E3D6",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_glow_cushion/facts.json (preview smear in Color Chart samples #F8E2D6)",
+   "label_on_chart": "FAIR — No.17 Pink Beige — Da sáng"
+  },
+  {
+   "code": "21",
+   "name": "Light",
+   "hex": "#F0D9C8",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_glow_cushion/facts.json (preview smear #F0D9C6)",
+   "label_on_chart": "LIGHT — No. 21 Beige — Da tự nhiên"
+  },
+  {
+   "code": "23",
+   "name": "Natural",
+   "hex": "#E7CEBE",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_glow_cushion/facts.json (preview smear #E8CEBF)",
+   "label_on_chart": "NATURAL — No. 23 Medium Beige — Da khỏe khoắn"
+  }
+ ],
+ "story": "Eau là 'nước' trong tiếng Pháp: BBIA kể Eau Glow Cushion là lớp nền trong veo như làn nước, căng bóng tự nhiên và tăng độ bóng dần theo thời gian. Trang chi tiết mở bằng chữ 'Eau / Glow' serif mảnh ôm lấy chiếc compact bạc, câu 'Pureness found in the water, Natural glow cushion' và nền trắng sạch như studio. Ba tông da 17/21/23 được trình bày như một thang Bright → Dark.",
+ "mood_keywords": [
+  "trong veo như nước",
+  "căng bóng tự nhiên",
+  "trắng studio",
+  "bạc satin",
+  "serif mảnh thanh lịch",
+  "tối giản",
+  "da thật"
+ ],
+ "signature": [
+  "Chữ 'Eau' và 'Glow' vẽ serif mảnh tương phản cao (E và w có nét đuôi dài), màu than #313234: 'Eau' góc trên trái, 'Glow' góc dưới phải, compact bạc nằm giữa và đè lên khoảng giữa hai chữ.",
+  "Nền trắng #FFFFFF / xám rất nhạt #F0F0F0, ánh sáng studio mềm; compact vỏ bạc satin có vạch chéo đặc trưng.",
+  "Tagline EN 2 dòng 'Pureness found in the water, / Natural glow cushion' chữ extended nhỏ, căn giữa, ngay trên wordmark BBIA.",
+  "Pill viền xám đậm bo tròn hết cỡ có dấu ✓ ở đầu, câu ngắn + hashtag in đậm (#Căng Bóng Mọng Nước).",
+  "Thang màu 'Color Chart': ba vệt kem 17/21/23, dưới là đường kẻ mảnh BRIGHT → DARK với chấm tròn màu da đánh số trắng.",
+  "Khối ưu điểm: eyebrow 'ƯU ĐIỂM N' giãn chữ + tiêu đề in hoa mảnh + dòng #hashtag đậm."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703",
+   "what": "Description PSB 1000×31754: hero 'Eau/Glow', pills, Dark-Bright slider, ưu điểm 1–4, Color Chart, Design Point, puff, kết Eau Edition. Hầu hết là smart object JPG (chữ đã phẳng); chữ sống duy nhất là Group 1 / txt (Roboto)."
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Eau_Glow_Cushion_Eau_Edition_SKU_SKU_Offical_Page_Puff_Finger_63193d",
+   "what": "SKU 1080² — chỉ có logo, không có chữ sống."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Eau Glow Cushion/Nukki/",
+   "what": "11 cut-out: compact mở, refill, texture cho 17/21/23 + 2 cut-out chưa ghi màu (compact đóng, compact mở kèm bông)."
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Eau_Matte_Cushion_Eau_Edition_Description_VIE_VN_4906a7",
+   "what": "Dòng chị em emc: cùng slot tagline/hero có chữ sống, dùng để đọc font tagline (UniversLTStd-Ex 27px)."
+  },
+  {
+   "file": "research/BBIA/bbia_eau_glow_cushion/facts.json",
+   "what": "Tên dòng, mã/tên màu, hex, collection Eau Edition, 15g."
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview bands y0–13500 (lề trái/phải)",
+   "use": "nền chính mọi trang"
+  },
+  {
+   "role": "nền",
+   "hex": "#F0F0F0",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview bands y14400–18000",
+   "use": "nền xám nhạt cho khối ưu điểm / sàn studio"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#313234",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / export 000 hero (mực chữ Eau/Glow sau key)",
+   "use": "lettering Eau/Glow, tiêu đề serif"
+  },
+  {
+   "role": "chữ",
+   "hex": "#000000",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / Group 1 / txt",
+   "use": "tên sản phẩm, body, hashtag"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#404040",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview pill viền (x86–94, y4250–4270)",
+   "use": "viền pill ✓ và dấu ✓"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F8E2D6",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview Color Chart vệt 17 (x220–240, y23820–23840)",
+   "use": "chip/vệt 17 Fair"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F0D9C6",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview Color Chart vệt 21",
+   "use": "chip/vệt 21 Light"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E8CEBF",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview Color Chart vệt 23",
+   "use": "chip/vệt 23 Natural"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EFE5DF",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview Color Chart đường kẻ (y24030)",
+   "use": "đường thang BRIGHT–DARK"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "sàn studio xám",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#ECECED",
+     55
+    ],
+    [
+     "#CACACC",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview bands y27900–30600 (trang kết)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "tên dòng sản phẩm",
+   "font_original": "Roboto-Medium",
+   "font_kit": "Roboto Medium",
+   "font_kit_file": "fonts/Roboto-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 81,
+   "tracking": -75,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#000000",
+   "effects": "none; leading nguồn để auto",
+   "sample": "Eau Glow Cushion",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / Group 1 / txt"
+  },
+  {
+   "role": "tiêu đề phụ",
+   "font_original": "Roboto-Light",
+   "font_kit": "Roboto Light",
+   "font_kit_file": "fonts/Roboto-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -75,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "Căng bóng tự nhiên, độ bóng tăng dần theo thời gian",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / Group 1 / txt"
+  },
+  {
+   "role": "Hàng hashtag",
+   "font_original": "Roboto-Medium",
+   "font_kit": "Roboto Medium",
+   "font_kit_file": "fonts/Roboto-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 39,
+   "tracking": -75,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "các hashtag cách nhau bằng tab",
+   "sample": "#Cushion mọng nước  #Siêu căng bóng  #Hiệu chỉnh tone da",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / Group 1 / txt"
+  },
+  {
+   "role": "Tagline tiếng Anh",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#313234",
+   "effects": "căn giữa, 2 dòng; màu tối trên nền trắng (egc), trắng trên ảnh (emc/epp)",
+   "sample": "Pureness found in the water, / Natural glow cushion",
+   "from": "BBIA_Eau_Matte_Cushion_Eau_Edition_Description_VIE_VN_4906a7 / Eau_Matte_Cushion / 인트로 (cùng slot; ở egc slot này đã phẳng trong export 000)"
+  },
+  {
+   "role": "Tiêu đề phân mục (font serif)",
+   "font_original": "Analogist-Regular (đo bằng mắt; ở egc đã phẳng)",
+   "font_kit": "DFVN Berfilem",
+   "font_kit_file": "fonts/DFVN Berfilem.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#313234",
+   "effects": "cỡ đo từ preview ±10%",
+   "sample": "Color Chart",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview y23560–23620 (Color Chart), y24540 (Design Point)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (chữ in hoa)",
+   "font_original": "Pretendard Bold (đo bằng mắt; đã phẳng)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#282828",
+   "effects": "căn giữa, 3 dòng; cỡ đo từ preview ±10%",
+   "sample": "MỘT SẢN PHẨM CUSHION HOÀN TOÀN MỚI",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview y3600–3740"
+  },
+  {
+   "role": "Dòng dẫn trên tiêu đề (eyebrow)",
+   "font_original": "Pretendard Medium (đo bằng mắt; đã phẳng)",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 200,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#282828",
+   "effects": "giãn chữ rộng, đặt trên tiêu đề ưu điểm",
+   "sample": "ƯU ĐIỂM 1",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview y10850 (ref usp_hashtag_headline)"
+  },
+  {
+   "role": "Tiêu đề chính in hoa nét mảnh + hashtag",
+   "font_original": "Pretendard Light / SemiBold (đo bằng mắt; đã phẳng)",
+   "font_kit": "Be Vietnam Pro Light; Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 47,
+   "tracking": -25,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#282828",
+   "effects": "dòng 1 in hoa Light, dòng 2 '#hashtag' SemiBold cùng cỡ",
+   "sample": "CẤP ẨM SIÊU THƯ GIÃN / #Căng bóng mọng nước",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview y10900–10990"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "eau_glow_serif",
+   "text": "Eau / Glow",
+   "desc": "Hai chữ vẽ serif display tương phản cao, nét mảnh như sợi tóc, E có thanh ngang dài vươn trái, w có đuôi dài; màu than #313234 phẳng, không bóng/viền. Bố cục nguồn: 'Eau' x5–494 y145–411, 'Glow' x220–1000 y910–1212 trên canvas 1000×1530; compact bạc nằm giữa chồng lên.",
+   "asset": "assets/egc__lettering__eau_charcoal.webp",
+   "variants": [
+    "assets/egc__lettering__glow_charcoal.webp"
+   ],
+   "font_original": "custom lettering (glyph giống Analogist-Regular)",
+   "recipe": "Nếu không dùng PNG: DFVN Berfilem, 'Eau' cao ≈ 0.26 chiều rộng khung, 'Glow' ≈ 0.30; màu #313234; Eau sát mép trái trên, Glow tràn mép phải dưới; sản phẩm đặt giữa đè 15–20% vào hai chữ.",
+   "ai_prompt": "Ultra-thin high-contrast didone display serif words 'Eau' and 'Glow' in charcoal #313234 on white, elegant hairline serifs, long swash bar on E, long tail on w, flat ink, no shadow, fashion magazine cover typography",
+   "when": "Hero/cover, KV mở đầu, story slide đầu.",
+   "dont": [
+    "không gõ lại bằng font khác khi PNG dùng được",
+    "không đổi màu sang bạc/gradient",
+    "không đặt hai chữ cùng hàng"
+   ],
+   "svg": "assets/egc__lettering__eau_charcoal.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#313234), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/egc__lettering__glow_charcoal.svg"
+   ],
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "check_pill",
+   "name": "Pill ✓ viền xám",
+   "type": "pill",
+   "asset": "assets/egc__element__spec_check_pill.webp",
+   "desc": "Pill trắng viền xám đậm, dấu ✓ ở đầu, câu ngắn + hashtag in đậm.",
+   "spec": "Rộng 0.78–0.84 khung, cao 86px @1080, bo tròn 43px, viền 2px #404040, nền #FFFFFF; ✓ 28px #404040 cách mép trái 34px; chữ Be Vietnam Pro Regular 27px #282828, hashtag SemiBold; xếp dọc cách nhau 22px, lệch tâm xen kẽ nhẹ.",
+   "when": "Liệt kê 2–4 điểm bán hàng.",
+   "placement": "Dưới headline in hoa, trên ảnh model/sản phẩm.",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview y4160–4520 (ref problem_pills)",
+   "svg": "assets/egc__element__spec_check_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "dark_bright_slider",
+   "name": "Thanh DARK—BRIGHT",
+   "type": "shape",
+   "asset": "assets/egc__element__spec_dark_bright_slider.webp",
+   "desc": "Thanh trượt trắng mờ trên ảnh model, núm tròn trắng ở đầu BRIGHT, nhãn DARK trái / BRIGHT phải, tên dòng in hoa trắng phía trên.",
+   "spec": "Thanh rộng 0.60 khung, cao 22px, bo 11px, #FFFFFF 70%; núm Ø16px #FFFFFF; nhãn SVN-Univers Extended Regular 22px #FFFFFF in hoa; tên 'EAU GLOW CUSHION' cùng font 24px, giãn chữ 0, cách thanh 26px.",
+   "when": "Nói về độ sáng/tông nền trên ảnh model.",
+   "placement": "Vùng ngực/cổ model, giữa ngang.",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview y2900–3500 (ref dark_bright_slider)",
+   "svg": "assets/egc__element__spec_dark_bright_slider.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "color_chart",
+   "name": "Color Chart BRIGHT→DARK",
+   "type": "card",
+   "asset": "assets/egc__element__spec_color_chart.webp",
+   "desc": "Tiêu đề serif 'Color Chart', ba vệt kem 17/21/23 nghiêng lên phải, đường kẻ mảnh có chấm màu da đánh số trắng, nhãn BRIGHT trái / DARK phải, dưới mỗi chấm tên màu in hoa serif nhỏ + mô tả 2 dòng.",
+   "spec": "Vệt rộng 0.15 khung, cách đều tâm 0.26/0.50/0.76; đường kẻ 2px #EFE5DF từ 0.09 đến 0.96; chấm Ø40px màu shade (#F8E2D6/#F0D9C6/#E8CEBF đậm hơn 1 bậc khi cần tương phản), số trắng 18px; nhãn BRIGHT/DARK serif 15px #8A8A8A; tên FAIR/LIGHT/NATURAL serif 17px #313234; mô tả Be Vietnam Pro 15px #555555.",
+   "when": "Giới thiệu bảng màu, so sánh tông.",
+   "placement": "Nửa trên khung, nền trắng.",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview y23550–24300 (ref color_chart)",
+   "svg": "assets/egc__element__spec_color_chart.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "usp_block",
+   "name": "Khối ƯU ĐIỂM N",
+   "type": "divider",
+   "asset": "assets/egc__element__spec_usp_block.webp",
+   "desc": "Eyebrow 'ƯU ĐIỂM N' giãn chữ, tiêu đề in hoa nét mảnh, dòng #hashtag đậm cùng cỡ, câu mô tả nhỏ.",
+   "spec": "Căn giữa; eyebrow 22px tracking 200; tiêu đề 47px Light caps; hashtag 47px SemiBold; mô tả 30px Light #444444; khoảng cách 18/8/22px.",
+   "when": "Mỗi lợi ích một khối.",
+   "placement": "Đầu khung, trên ảnh cận da.",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview y10750–11300 (ref usp_hashtag_headline)",
+   "svg": "assets/egc__element__spec_usp_block.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "design_callout",
+   "name": "Callout thiết kế",
+   "type": "divider",
+   "asset": "assets/egc__element__spec_design_callout.webp",
+   "desc": "Tên chi tiết serif ('Case Design', 'Puff Design') bên trái, gạch dọc mảnh, mô tả bên phải; trên ảnh compact cận.",
+   "spec": "Tên serif 27px #313234; gạch dọc 1px #313234 cao 50px; mô tả Be Vietnam Pro Light 19px #444444, 2 dòng; tiêu đề trang 'Design Point' serif 54px + phụ đề 24px.",
+   "when": "Giới thiệu thiết kế vỏ/bông.",
+   "placement": "Nửa trên, ảnh sản phẩm cận dưới.",
+   "from": "w_Cushion_Eau_Edition_Description_VIE_Model_Update_2026_EAU_EDITION_VN_5f2703 / preview y24500–25300 (ref design_point), y26100–27100 (ref puff_design)",
+   "svg": "assets/egc__element__spec_design_callout.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_glass_slider",
+   "name": "Thanh trượt kính mờ Dark → Bright (Chuẩn Eau HQ)",
+   "type": "shape",
+   "asset": "assets/egc__element__kit_glass_slider.webp",
+   "svg": "assets/egc__element__kit_glass_slider.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Tái dựng trực tiếp thanh trượt kính mờ biểu tượng từ detail page BBIA Eau Glow Cushion HQ: viền 1 px, vạch tâm mảnh và chấm trắng.",
+   "spec": "Nền bán trong suốt đặt sạch đẹp trực tiếp lên ảnh da hoặc nền sáng/xám bạc.",
+   "when": "Minh hoạ độ sáng da, độ ẩm hoặc độ mỏng nhẹ của dòng Eau",
+   "placement": "Ngang chân ảnh người mẫu hoặc vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (Design Point HQ)",
+   "type": "label",
+   "asset": "assets/egc__element__kit_callout_pointer.webp",
+   "svg": "assets/egc__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng phân cách đúng trang Design Point của Eau Glow Cushion HQ.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng nề.",
+   "when": "Trỏ vào chi tiết vỏ hộp, gương bạc hoặc đầu tán spatula",
+   "placement": "Trỏ trực tiếp từ chi tiết sản phẩm sang chú thích ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "feed_hero_eau_glow",
+   "name": "Hero Eau / Glow",
+   "format": "4x5",
+   "ref": "refs/egc__ref__hero_eau_glow.webp",
+   "zones": [
+    {
+     "name": "Chữ nghệ thuật \"Eau\"",
+     "x": 0.0,
+     "y": 0.089,
+     "w": 0.492,
+     "h": 0.1623,
+     "px": [
+      0,
+      136,
+      492,
+      248
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ serif lớn Eau góc trên trái",
+     "layer_note": "L3 đặt trên: product (L2)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.102,
+     "y": 0.178,
+     "w": 0.796,
+     "h": 0.5497,
+     "px": [
+      102,
+      272,
+      796,
+      840
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hộp cushion tròn nắp gương bạc đặt nghiêng ở giữa"
+    },
+    {
+     "name": "Chữ nghệ thuật \"Glow\"",
+     "x": 0.232,
+     "y": 0.6021,
+     "w": 0.768,
+     "h": 0.1885,
+     "px": [
+      232,
+      920,
+      768,
+      288
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ serif lớn Glow đè mép dưới phải sản phẩm",
+     "layer_note": "L3 đặt trên: product (L2)"
+    },
+    {
+     "name": "tagline",
+     "x": 0.258,
+     "y": 0.8586,
+     "w": 0.484,
+     "h": 0.0628,
+     "px": [
+      258,
+      1312,
+      484,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Pureness found in the water, Natural glow cushion"
+    },
+    {
+     "name": "logo",
+     "x": 0.414,
+     "y": 0.9424,
+     "w": 0.172,
+     "h": 0.0262,
+     "px": [
+      414,
+      1440,
+      172,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA căn giữa dưới cùng"
+    }
+   ],
+   "rules": [
+    "nền trắng, không hoạ tiết",
+    "compact chồng lên khoảng giữa Eau và Glow",
+    "chữ và sản phẩm cùng một trục chéo trái-trên → phải-dưới"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1528
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1488
+    ]
+   },
+   "ref_size": [
+    1000,
+    1530
+   ]
+  },
+  {
+   "id": "story_pills",
+   "name": "Headline + pill ✓ + sản phẩm",
+   "format": "9x16",
+   "ref": "refs/egc__ref__problem_pills.webp",
+   "zones": [
+    {
+     "name": "tiêu đề chính",
+     "x": 0.0444,
+     "y": 0.2519,
+     "w": 0.9111,
+     "h": 0.2074,
+     "px": [
+      48,
+      272,
+      984,
+      224
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề câu hỏi in đậm 3 dòng về cushion mới"
+    },
+    {
+     "name": "body",
+     "x": 0.1481,
+     "y": 0.5037,
+     "w": 0.7296,
+     "h": 0.1185,
+     "px": [
+      160,
+      544,
+      788,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề phụ 2 dòng về lớp nền trang điểm"
+    },
+    {
+     "name": "các nhãn pill",
+     "x": 0.1222,
+     "y": 0.6667,
+     "w": 0.7556,
+     "h": 0.2889,
+     "px": [
+      132,
+      720,
+      816,
+      312
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "3 nhãn pill dài kèm dấu tích lợi ích xếp chồng"
+    }
+   ],
+   "rules": [
+    "nội dung trong hộp an toàn x120–888 y288–1248",
+    "phần dưới hộp an toàn chỉ là sàn xám + vệt kem trang trí"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "color_chart",
+   "name": "Bảng màu (Color Chart)",
+   "format": "1x1",
+   "ref": "refs/egc__ref__color_chart.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.3,
+     "y": 0.06,
+     "w": 0.4,
+     "h": 0.08,
+     "px": [
+      480,
+      72,
+      640,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ 'Color Chart' kiểu serif"
+    },
+    {
+     "name": "các vệt chất (smear)",
+     "x": 0.0925,
+     "y": 0.18,
+     "w": 0.8,
+     "h": 0.3,
+     "px": [
+      148,
+      216,
+      1280,
+      360
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "3 vệt kem"
+    },
+    {
+     "name": "Thước tỷ lệ",
+     "x": 0.0925,
+     "y": 0.5467,
+     "w": 0.88,
+     "h": 0.12,
+     "px": [
+      148,
+      656,
+      1408,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "đường BRIGHT—DARK + chấm số"
+    },
+    {
+     "name": "các tên",
+     "x": 0.0925,
+     "y": 0.7,
+     "w": 0.8,
+     "h": 0.16,
+     "px": [
+      148,
+      840,
+      1280,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "FAIR / LIGHT / NATURAL + mô tả"
+    }
+   ],
+   "rules": [
+    "thứ tự luôn 17 → 21 → 23 từ trái (BRIGHT) sang phải (DARK)"
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "detail_wide",
+    "canvas": [
+     1600,
+     1200
+    ],
+    "columns": 12,
+    "col_width": 104,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 44,
+     "bottom": 48,
+     "left": 44
+    },
+    "baseline": 8,
+    "safe_zone": [
+     44,
+     48,
+     1556,
+     1152
+    ]
+   },
+   "ref_size": [
+    1000,
+    750
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Compact vỏ bạc satin có vạch chéo, chụp 3/4 trên trắng; mở nắp thấy lõi kem màu da; refill và bông trắng quai xám chữ BBIA.",
+  "model": "Model nữ châu Á, tóc đen, da căng bóng tự nhiên, nền trắng/xám, ánh sáng mềm.",
+  "background": "Trắng #FFFFFF hoặc xám rất nhạt; trang kết có sàn xám bóng phản chiếu.",
+  "light": "Studio mềm, highlight dài trên vỏ bạc, không màu.",
+  "props": "Không props; đôi khi giọt nước/kính trong."
+ },
+ "copy_voice": "VN ngắn, nhẹ; câu cảm xúc + hashtag đậm (#Căng bóng mọng nước). Giữ EN cho 'Eau Glow Cushion', 'Color Chart', 'Design Point' và tagline 'Pureness found in the water'.",
+ "do": [
+  "dùng PNG lettering Eau/Glow cho hero",
+  "giữ thang 17→21→23 BRIGHT→DARK",
+  "nền trắng, nhiều khoảng trống",
+  "tên màu đúng: 17 Fair, 21 Light, 23 Natural"
+ ],
+ "dont": [
+  "không dùng màu nhấn bão hoà",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "không đặt chữ trắng trên nền trắng",
+  "không dùng cut-out emc (vỏ đen) cho egc"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/egc__ref__hero_eau_glow.webp",
+   "shows": "Hero Eau/Glow kèm hộp phấn, tagline và logo BBIA"
+  },
+  {
+   "file": "refs/egc__ref__problem_pills.webp",
+   "shows": "Tiêu đề IN HOA + 3 thẻ pill dấu ✓"
+  },
+  {
+   "file": "refs/egc__ref__dark_bright_slider.webp",
+   "shows": "Thanh DARK—BRIGHT trên ảnh model"
+  },
+  {
+   "file": "refs/egc__ref__usp_hashtag_headline.webp",
+   "shows": "Khối ƯU ĐIỂM 1 + hashtag headline"
+  },
+  {
+   "file": "refs/egc__ref__color_chart.webp",
+   "shows": "Color Chart tông 17/21/23 sắp xếp từ BRIGHT→DARK"
+  },
+  {
+   "file": "refs/egc__ref__design_point.webp",
+   "shows": "Tiêu đề Design Point font serif + chú thích Case Design"
+  },
+  {
+   "file": "refs/egc__ref__puff_design.webp",
+   "shows": "Chú thích thiết kế bông phấn (Puff Design)"
+  },
+  {
+   "file": "refs/egc__ref__eau_edition_ending.webp",
+   "shows": "Trang kết: bông, Eau Edition lineup, LICENSED BY BBIA"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering eau_glow_serif",
+    "product 21_light_compact_open",
+    "type tagline EN"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "element check_pill",
+    "type headline VN caps",
+    "product 17/21/23 compact_open",
+    "product texture"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Font tagline/serif của egc đã phẳng trong smart object; font_original suy từ emc/epp (UniversLTStd-Ex, Analogist) — xác nhận cùng font?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Analogist-Regular không có trong kit; đang thay bằng DFVN Berfilem — duyệt hay cần PNG cho mọi tiêu đề serif?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Nhãn trên Color Chart ghi 'No.17 Pink Beige / No. 21 Beige / No. 23 Medium Beige' khác tên catalog (Fair/Light/Natural) — dùng nhãn phụ này trên ấn phẩm được không?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Hai cut-out Nukki ghi 'shade-unconfirmed' (compact đóng 4eb86b, compact mở kèm bông cd1965) — là bản 15g hay Mini?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Cỡ chữ các vai trò đã phẳng (headline caps, eyebrow, hashtag headline) đo bằng mắt ±10%.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Eau Glow Cushion): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Chữ 'Eau' và 'Glow' vẽ serif mảnh tương phản cao (E và w có nét đuôi dài), màu than #313234: 'Eau' góc trên tr.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #E8CEBF với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Eau Glow Cushion): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Eau Glow Cushion): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Eau Glow Cushion): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

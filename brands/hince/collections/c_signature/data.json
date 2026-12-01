@@ -1,0 +1,871 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "c_signature",
+ "name": "Signature Collection",
+ "product_type": "brow duo (gel chải mày Signature Brow Shaper + chì kẻ mày Signature Brow Pencil)",
+ "use_when": "Thiết kế ảnh/video cho bộ Signature Collection của hince: Shaper + Pencil dùng cùng nhau, chiến dịch SIGNATURE ME, cặp màu G00x ↔ P00x; một dòng riêng lẻ thì đọc unit sbs hoặc sbp.",
+ "aliases": [
+  "Signature Collection",
+  "hince Signature Collection",
+  "Signature",
+  "SIGNATURE ME",
+  "Signature Me",
+  "signature look",
+  "Signature Brow",
+  "bộ mày hince",
+  "combo kẻ mày hince",
+  "brow duo",
+  "시그니처 컬렉션",
+  "시그니처 룩",
+  "시그니처 브로우",
+  "Signature Brow Shaper",
+  "Signature Brow Pencil",
+  "G001",
+  "Clear",
+  "G002",
+  "Gray Brown",
+  "G003",
+  "Dark Brown",
+  "G004",
+  "Natural Brown",
+  "G006",
+  "Light Brown",
+  "P001",
+  "Cool gray",
+  "P002",
+  "Gray brown",
+  "P003",
+  "Dark brown",
+  "P004",
+  "P005",
+  "Red brown",
+  "P006",
+  "Xám nâu",
+  "Nâu đậm",
+  "Nâu tự nhiên",
+  "Nâu sáng",
+  "Xám lạnh",
+  "Nâu đỏ",
+  "Không màu"
+ ],
+ "applies_to_lines": [
+  "sbs",
+  "sbp"
+ ],
+ "shades": [
+  {
+   "line": "sbs",
+   "code": "G001",
+   "name": "Clear",
+   "hex": "#F1EFED",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "sbs",
+   "code": "G002",
+   "name": "Gray Brown",
+   "hex": "#4C4441",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "sbs",
+   "code": "G003",
+   "name": "Dark Brown",
+   "hex": "#4C3C30",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "sbs",
+   "code": "G004",
+   "name": "Natural Brown",
+   "hex": "#6C5546",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "sbs",
+   "code": "G006",
+   "name": "Light Brown",
+   "hex": "#85715C",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "sbp",
+   "code": "P001",
+   "name": "Cool gray",
+   "hex": "#5D5658",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "sbp",
+   "code": "P002",
+   "name": "Gray brown",
+   "hex": "#7A756B",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "sbp",
+   "code": "P003",
+   "name": "Dark brown",
+   "hex": "#796862",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "sbp",
+   "code": "P004",
+   "name": "Natural Brown",
+   "hex": "#8A735D",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "sbp",
+   "code": "P005",
+   "name": "Red brown",
+   "hex": "#937474",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "sbp",
+   "code": "P006",
+   "name": "Light Brown",
+   "hex": "#B4A28F",
+   "hex_from": "facts.json"
+  }
+ ],
+ "story": "Signature Collection ghép gel chải mày Signature Brow Shaper và chì kẻ mày Signature Brow Pencil thành một bộ để tạo 'đôi lông mày đặc trưng' của riêng bạn. Chiến dịch dùng câu SIGNATURE ME trong nhãn giấy khoét góc, ảnh editorial ấm và trang collage nền đen với chữ SIGNATURE ME màu vàng champagne. Mỗi màu gel đi cặp với màu chì cùng số.",
+ "mood_keywords": [
+  "phong cách makeup đặc trưng",
+  "mang chất tạp chí (editorial)",
+  "Ánh sáng ban ngày ấm",
+  "Cắt ghép nền đen",
+  "Vàng champagne",
+  "Nhãn vé",
+  "gợi ý phối hợp (pairing)",
+  "phong cách cá nhân"
+ ],
+ "signature": [
+  "Lockup 'SIGNATURE / ME' (chữ ME căn giữa dòng dưới) trong nhãn giấy trắng khoét góc lõm — lớn hơn nhãn tên dòng, đặt ở 1/4 dưới ảnh hero",
+  "Trang collage nền gần đen #130E0B: lockup SIGNATURE ME màu vàng champagne #E9C785 không nhãn, lưới 2×2 ảnh, chữ dọc 'SIGNATURE COLLECTION' giữa hai cột",
+  "Kicker 'SIGNATURE COLLECTION' Akkurat-Bold caps ivory #F2EEE7 + tagline trên đỉnh ảnh hero",
+  "Cặp màu Shaper ↔ Pencil cùng số (G002 ↔ P002 …) với câu 'Dùng kết hợp với Signature Brow Pencil để tạo nên đôi lông mày đặc trưng, rõ nét'",
+  "Ảnh đôi sản phẩm (gel + chì) bay chéo trên nền kem, tay móng nâu mận cầm cả hai"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/w_Shaper_Signature_Collection_Description_VIE_VIE_Descriptions_VN_full_ce3f5f",
+   "what": "컬렉션1 (kicker, tagline, body), 컬러 (pairing sentence), export 070 SIGNATURE ME, 041 nhãn nhỏ, 005/006 vệt gel/chì"
+  },
+  {
+   "file": "research/_psd/hince/hince_Signature_Brow_Pencil_Signature_Collection_Description_VIE_VN_a58080",
+   "what": "컬렉션1 bản Pencil (tagline, body SIGNATURE ME), 발색+조합 (Kết hợp với Signature Brow Shaper…), exports 078/084 SIGNATURE ME"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Signature Brow Shaper/Description/hince_Signature_Brow_Shaper_Signature_Collection_Description_VIE_VIE_Descriptions_1200x1500_Cut_1200__VN__01_01.jpg",
+   "what": "hero SIGNATURE ME; nhãn cắt ra (box 207,1303–995,1493, r 38 @1200)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Signature Brow Shaper/Description/hince_Signature_Brow_Shaper_Signature_Collection_Description_VIE_VIE_Descriptions_1200x1500_Cut_1200__VN__06_03.jpg",
+   "what": "collage nền đen, SIGNATURE ME vàng (keyed, box 280,44–940,192)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Signature Brow Shaper/Nukki/ + hince Signature Brow Pencil/Nukki/",
+   "what": "cut-out 11 màu"
+  },
+  {
+   "file": "research/hince/hince_signature_brow_shaper/facts.json + hince_signature_brow_pencil/facts.json",
+   "what": "collection Signature Collection, mã/tên màu"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#130E0B",
+   "from": "Cut_1200__VN__06_03.jpg median of top rows (collage ground)",
+   "use": "nền trang collage SIGNATURE ME"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#E9C785",
+   "from": "Cut_1200__VN__06_03.jpg lettering highlights (99th percentile)",
+   "use": "chữ SIGNATURE ME trên nền đen"
+  },
+  {
+   "role": "nền",
+   "hex": "#000000",
+   "from": "Shaper Cut 01_07 pixel (1150,200)",
+   "use": "Khung bo ảnh passe-partout"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCD5CD",
+   "from": "Shaper Cut 01_07 pixel (100,30)",
+   "use": "nền ảnh ấm dựng bằng CSS"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FBFBFB",
+   "from": "assets/c_signature__lettering__signature_me_label.png fill",
+   "use": "nền nhãn SIGNATURE ME"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#32312E",
+   "from": "assets/c_signature__lettering__signature_me_label.png hairline",
+   "use": "viền nhãn"
+  },
+  {
+   "role": "chữ",
+   "hex": "#F2EEE7",
+   "from": "ce3f5f + a58080 / 컬렉션1 / SIGNATURE COLLECTION (color)",
+   "use": "kicker, tagline trên ảnh/nền tối"
+  },
+  {
+   "role": "chữ",
+   "hex": "#333333",
+   "from": "a58080 / 컬렉션1 body (color)",
+   "use": "body dưới hero trên nền trắng"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Ánh sáng cửa sổ trên nền ngà (CSS)",
+   "stops": [
+    [
+     "#E9E3DA",
+     0
+    ],
+    [
+     "#DCD5CD",
+     55
+    ],
+    [
+     "#CFC6BB",
+     100
+    ]
+   ],
+   "angle": 160,
+   "from": "Shaper Cut 01_07 pixel (100,30) midpoint; end stops by eye — open"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Dòng dẫn bộ sưu tập",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": 20,
+   "leading": 1.54,
+   "case": "upper",
+   "color": "#F2EEE7",
+   "effects": "none",
+   "sample": "SIGNATURE COLLECTION",
+   "from": "ce3f5f / 컬렉션1 (26 px @780, lead 40)"
+  },
+  {
+   "role": "Tagline hero (Shaper)",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33,
+   "tracking": -20,
+   "leading": 1.67,
+   "case": "sentence",
+   "color": "#F2EEE7",
+   "effects": "none",
+   "sample": "Đánh thức vẻ đẹp tự nhiên",
+   "from": "ce3f5f / 컬렉션1 (24 px @780)"
+  },
+  {
+   "role": "Tagline hero (Pencil)",
+   "font_original": "Akkurat (VN diacritic glyphs fall back to MyriadPro-Regular)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33,
+   "tracking": -20,
+   "leading": 1.67,
+   "case": "sentence",
+   "color": "#F2EEE7",
+   "effects": "none",
+   "sample": "Làm nổi bật đường nét tự nhiên của bạn",
+   "from": "a58080 / 컬렉션1 (24 px @780)"
+  },
+  {
+   "role": "Chữ nội dung dưới SIGNATURE ME",
+   "font_original": "Akkurat + MyriadPro-Regular (VN glyphs) + KintoSans-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33,
+   "tracking": -20,
+   "leading": 1.67,
+   "case": "sentence",
+   "color": "#333333",
+   "effects": "product name in Akkurat-Bold",
+   "sample": "Tạo nên vẻ ngoài đặc trưng của riêng bạn bằng cách tạo nét cho đôi lông mày, làm nổi bật tổng thể khuôn mặt.",
+   "from": "a58080 / 컬렉션1 body (24 px @780, lead 40)"
+  },
+  {
+   "role": "Câu mô tả phối màu",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": -40,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "product name bold",
+   "sample": "Dùng kết hợp với Signature Brow Pencil để tạo nên đôi lông mày đặc trưng, rõ nét",
+   "from": "ce3f5f / 컬러 (Akkurat 26 @780)"
+  },
+  {
+   "role": "Màu phối kèm",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "02 XÁM NÂU",
+   "from": "ce3f5f / 발색+조합 (Constantia 32 @780)"
+  },
+  {
+   "role": "Nhãn dẫn dọc trên ảnh ghép",
+   "font_original": "unverified (flattened JPG; by eye bold condensed sans caps)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 18,
+   "tracking": 100,
+   "leading": 1,
+   "case": "upper",
+   "color": "#F2EEE7",
+   "effects": "rotated -90°, centred in the gutter between collage columns",
+   "sample": "SIGNATURE COLLECTION",
+   "from": "Cut_1200__VN__06_03.jpg (x≈615, by eye)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "signature_me_label",
+   "text": "SIGNATURE / ME",
+   "desc": "Câu chiến dịch trong nhãn giấy trắng khoét 4 góc lõm (r ≈ 0.2H), viền mảnh #32312E; chữ caps sans mảnh giãn rộng #1D1D1D, 'SIGNATURE' to chiếm gần hết bề ngang, 'ME' dòng dưới căn giữa.",
+   "asset": "assets/c_signature__lettering__signature_me_label.webp",
+   "variants": [
+    "assets/c_signature__lettering__signature_me_label_psd.webp",
+    "assets/c_signature__lettering__signature_me_gold_on_dark.webp"
+   ],
+   "font_original": "Lettering tùy chỉnh trong Vector Smart Object (liên kết ngoài) — nhìn trực quan thuộc kiểu sans-serif grotesque nét mảnh mở rộng ngang.",
+   "recipe": "Nhãn tỉ lệ 4.15:1, fill #FBFBFB, stroke 2 px #32312E, góc khoét r = 0.2H; 'SIGNATURE' Montserrat Light caps scaleX 1.25, cỡ 0.36H, letter-spacing 0.04em; 'ME' cùng cỡ căn giữa dòng 2, leading 0.95. Bản collage: không nhãn, chữ #E9C785 trên #130E0B.",
+   "ai_prompt": "A white paper ticket label with four concave quarter-circle cut corners and a thin dark hairline border; inside, 'SIGNATURE' on the first line and 'ME' centred below, in very thin, very wide extended sans-serif capitals, near-black; flat, transparent outside the label.",
+   "when": "Hero chiến dịch, mở đầu trang Signature (cả Shaper lẫn Pencil); bản vàng cho trang collage nền đen.",
+   "dont": [
+    "Không gõ lại",
+    "Không dùng bản vàng trên nền sáng",
+    "Không thêm tên dòng vào trong nhãn SIGNATURE ME"
+   ],
+   "svg": "assets/c_signature__lettering__signature_me_label.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 82 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/c_signature__lettering__signature_me_label_psd.svg",
+    "assets/c_signature__lettering__signature_me_gold_on_dark.svg"
+   ],
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "label_notched_small",
+   "name": "Ticket label khoét góc nhỏ",
+   "type": "paper-label",
+   "asset": "assets/c_signature__element__paper-label_notched_small.webp",
+   "desc": "Nhãn rỗng 251×93 @780 (348×129 @1080) cho chữ ngắn (BẢNG MÀU, mã màu).",
+   "spec": "Tỉ lệ 2.7:1; fill #FCFCFC; viền ≈2 px #32302D; r ≈ 0.2H; chữ Montserrat Regular caps 48–53 px.",
+   "when": "Nhãn ngắn trên trang Signature.",
+   "placement": "căn giữa trên khối",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pairing_gel_smear",
+   "name": "Vệt gel + spoolie (nửa Shaper của cặp)",
+   "type": "texture",
+   "asset": "assets/c_signature__element__texture_gel_smear_spoolie.webp",
+   "desc": "Vệt gel quét + spoolie.",
+   "spec": "468×228 @780; nền trắng gốc, mép đã feather 14% — trên nền sáng dùng mix-blend-mode: multiply, không đặt trên nền tối, không phóng quá ~1.3×; đặt cạnh vệt chì cùng số.",
+   "when": "Bố cục cặp màu.",
+   "placement": "nửa trên/trái của cặp",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pairing_pencil_stroke",
+   "name": "Vệt chì + cây chì (nửa Pencil của cặp)",
+   "type": "texture",
+   "asset": "assets/c_signature__element__texture_pencil_stroke_pencil.webp",
+   "desc": "Nét phẩy sợi + cây chì nằm chéo.",
+   "spec": "402×224 @780; nền trắng gốc, mép đã feather 14% — trên nền sáng dùng mix-blend-mode: multiply, không đặt trên nền tối, không phóng quá ~1.3×.",
+   "when": "Bố cục cặp màu.",
+   "placement": "nửa dưới/phải của cặp, cách vệt gel bằng đường kẻ mảnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "black_collage",
+   "name": "Collage nền đen 2×2",
+   "type": "frame",
+   "asset": "assets/c_signature__element__spec_black_collage.webp",
+   "desc": "Trang nền #130E0B, lưới 2×2 ảnh vuông góc nhọn, khe 24–30 px, chữ dọc SIGNATURE COLLECTION giữa hai cột, lockup vàng phía trên.",
+   "spec": "Lề trái/phải ≈5% W; khe cột ≈5% W (chứa chữ dọc); khe hàng ≈2.5% W; lockup vàng rộng 0.55W căn giữa trên lưới.",
+   "when": "Trang kết chiến dịch SIGNATURE ME, story.",
+   "placement": "toàn khung",
+   "svg": "assets/c_signature__element__spec_black_collage.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "black_passe_partout",
+   "name": "Khung ảnh viền đen",
+   "type": "frame",
+   "asset": "assets/c_signature__element__spec_black_passe_partout.webp",
+   "desc": "Như sbs/sbp.",
+   "spec": "#000000, viền ≈36 px @1080.",
+   "when": "Hero cặp sản phẩm.",
+   "placement": "toàn khung",
+   "svg": "assets/c_signature__element__spec_black_passe_partout.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_brow_taper",
+   "name": "Thước độ mảnh sợi mày (SIGNATURE COLLEC)",
+   "type": "shape",
+   "asset": "assets/c_signature__element__kit_brow_taper.webp",
+   "svg": "assets/c_signature__element__kit_brow_taper.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đồ họa 2 nét vuốt thuôn sạch sẽ so sánh đầu mảnh gẩy sợi và bản tán mềm tự nhiên.",
+   "spec": "Nền trắng 1 px, 2 nét vẽ rõ ràng.",
+   "when": "Minh hoạ kích thước đầu chì / đầu chải mày",
+   "placement": "Khu vực thông số kỹ thuật ở lớp L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn đầu cọ (SIGNATURE COLLEC)",
+   "type": "label",
+   "asset": "assets/c_signature__element__kit_callout_pointer.webp",
+   "svg": "assets/c_signature__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px chuẩn editorial Hàn.",
+   "spec": "Trỏ trực tiếp vào đầu chì hoặc đầu spoolie.",
+   "when": "Chú thích thiết kế đầu bút mày trên ảnh cận",
+   "placement": "Trỏ từ sản phẩm sang chữ ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_signature_me",
+   "name": "Hero SIGNATURE ME",
+   "format": "4x5",
+   "ref": "refs/c_signature__ref__signature_me_hero_shaper.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh model full-bleed"
+    },
+    {
+     "name": "Dòng dẫn + Tagline",
+     "x": 0.2556,
+     "y": 0.0415,
+     "w": 0.4889,
+     "h": 0.0711,
+     "px": [
+      276,
+      56,
+      528,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "SIGNATURE COLLECTION + tagline màu ngà",
+     "layer_note": "L4 đặt trên: photo (L0)"
+    },
+    {
+     "name": "Nhãn SIGNATURE ME",
+     "x": 0.1778,
+     "y": 0.8711,
+     "w": 0.6444,
+     "h": 0.1289,
+     "px": [
+      192,
+      1176,
+      696,
+      174
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering signature_me_label",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    }
+   ],
+   "rules": [
+    "Nhãn ở 1/8 dưới, căn giữa",
+    "Kicker luôn trên đỉnh, chữ ivory trên vùng ảnh tối"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1496
+   ]
+  },
+  {
+   "id": "black_collage",
+   "name": "Collage SIGNATURE ME nền đen",
+   "format": "4x5",
+   "ref": "refs/c_signature__ref__signature_me_collage.webp",
+   "zones": [
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.2,
+     "y": 0.0296,
+     "w": 0.6,
+     "h": 0.1007,
+     "px": [
+      216,
+      40,
+      648,
+      136
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "signature_me_gold_on_dark"
+    },
+    {
+     "name": "lưới (grid)",
+     "x": 0.0444,
+     "y": 0.1422,
+     "w": 0.9111,
+     "h": 0.8296,
+     "px": [
+      48,
+      192,
+      984,
+      1120
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "2×2 ảnh"
+    },
+    {
+     "name": "Dòng dẫn dọc",
+     "x": 0.4889,
+     "y": 0.1422,
+     "w": 0.0222,
+     "h": 0.2963,
+     "px": [
+      528,
+      192,
+      24,
+      400
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "SIGNATURE COLLECTION dọc",
+     "layer_note": "L3 đặt trên: grid (L1)"
+    }
+   ],
+   "rules": [
+    "Ảnh không bo góc",
+    "Không chữ nào khác ngoài lockup + chữ dọc"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1472
+   ]
+  },
+  {
+   "id": "duo_pairing",
+   "name": "Đôi sản phẩm + cặp màu",
+   "format": "4x5",
+   "ref": "refs/c_signature__ref__duo_products.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền kem ấm trơn"
+    },
+    {
+     "name": "các swatch màu",
+     "x": 0.0,
+     "y": 0.3319,
+     "w": 1.0,
+     "h": 0.4207,
+     "px": [
+      0,
+      448,
+      1080,
+      568
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Nét vẽ chì lượn sóng và vệt chải mascara mày",
+     "layer_note": "L1 đặt trên: background (L0)"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.1481,
+     "y": 0.083,
+     "w": 0.8519,
+     "h": 0.8059,
+     "px": [
+      160,
+      112,
+      920,
+      1088
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Đôi sản phẩm cọ mascara mày trên và chì kẻ mày ngang dưới",
+     "layer_note": "L2 đặt trên: background (L0), swatches (L1)"
+    }
+   ],
+   "rules": [
+    "Hai sản phẩm luôn cùng số màu",
+    "Gel bên trái, chì bên phải"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1497
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Gel Shaper + chì Pencil cùng số, Nukki; ảnh bay chéo trên nền kem",
+  "model": "Model Hàn da sáng, mày tự nhiên dày, áo trắng/kem, tay móng nâu mận",
+  "background": "Kem ấm, bóng cửa sổ; collage nền gần đen #130E0B",
+  "light": "Nắng gắt tông ấm, bóng rõ",
+  "props": "Tối giản"
+ },
+ "copy_voice": "VN ngắn, nói về 'vẻ ngoài đặc trưng', 'đôi lông mày đặc trưng, rõ nét'; SIGNATURE ME / SIGNATURE COLLECTION giữ EN caps.",
+ "do": [
+  "Luôn ghép màu gel và màu chì cùng số",
+  "Dùng lockup SIGNATURE ME PNG",
+  "Collage nền đen chỉ dùng bản chữ vàng"
+ ],
+ "dont": [
+  "Không ghép lệch số (G002 với P004)",
+  "Không gõ lại SIGNATURE ME",
+  "Không dùng màu brand hồng/tím",
+  "Chỉ dùng claim có trong thiết kế HQ gốc / APPROVED CLAIMS catalog TSV (dịch sang tiếng Việt); không tự thêm claim ngoài nguồn HQ."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/c_signature__ref__signature_me_hero_shaper.webp",
+   "shows": "hero SIGNATURE ME bản Shaper (Cut 01_01)"
+  },
+  {
+   "file": "refs/c_signature__ref__signature_me_hero_pencil.webp",
+   "shows": "hero SIGNATURE ME bản Pencil + body (CUT_VN 01_01)"
+  },
+  {
+   "file": "refs/c_signature__ref__signature_me_collage.webp",
+   "shows": "collage 2×2 nền đen, SIGNATURE ME vàng, chữ dọc (Cut 06_03)"
+  },
+  {
+   "file": "refs/c_signature__ref__duo_products.webp",
+   "shows": "đôi gel + chì bay chéo (Cut 06_01)"
+  },
+  {
+   "file": "refs/c_signature__ref__pairing_copy.webp",
+   "shows": "câu Dùng kết hợp với Signature Brow Pencil… (Cut 04_03)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout duo_pairing in black_passe_partout",
+    "lettering signature_me_label",
+    "element pairing_gel_smear",
+    "element pairing_pencil_stroke",
+    "products G002 + P002",
+    "type collection kicker / pairing shade / pairing sentence"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout black_collage",
+    "lettering signature_me_gold_on_dark",
+    "products G004 + P004",
+    "type collage vertical kicker / body / pairing shade"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "G005 Red Brown không có trong facts — cặp P005 Red brown dùng gel màu nào?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Bản vàng SIGNATURE ME được key từ JPG (màu #E9C785 lấy theo vùng sáng) — cần file vector/màu chuẩn",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Chữ dọc SIGNATURE COLLECTION trên trang collage: font chưa xác minh",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Không có ảnh model/editorial trong kit; template dựng nền bằng CSS",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (Signature Collection): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lockup 'SIGNATURE / ME' (chữ ME căn giữa dòng dưới) trong nhãn giấy trắng khoét góc lõm — lớn hơn nhãn tên dòn.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #E9C785 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (Signature Collection): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (Signature Collection): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (Signature Collection): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

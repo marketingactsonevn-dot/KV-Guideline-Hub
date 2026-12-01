@@ -1,0 +1,1018 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "ndep",
+ "name": "hince New Depth Eyeshadow Palette",
+ "catalog": "hince/hince_new_depth_eyeshadow_palette",
+ "product_type": "eye palette",
+ "use_when": "Thiết kế ảnh/video chung cho cả dòng bảng phấn mắt 10 ô hince New Depth Eyeshadow Palette (giới thiệu dòng, bảng màu nhiều bảng, bao bì); bài của một màu cụ thể đi theo collection: 01/02 → ndep_all_about_attitude, 03/04 → ndep_the_narrative, 05/06 → mewl_the_beginning.",
+ "aliases": [
+  "hince New Depth Eyeshadow Palette",
+  "New Depth Eyeshadow Palette",
+  "New Depth Palette",
+  "new depth",
+  "newdepth",
+  "NDEP",
+  "bảng phấn mắt hince",
+  "bảng mắt hince",
+  "phấn mắt hince 10 ô",
+  "bảng phấn mắt New Depth",
+  "hince palette",
+  "hince eye palette 10 màu",
+  "뉴 뎁스 아이섀도우 팔레트",
+  "뉴뎁스 팔레트",
+  "01",
+  "01 Gentle And Firm",
+  "Gentle And Firm",
+  "Gentle & Firm",
+  "02",
+  "02 Off Balance",
+  "Off Balance",
+  "03",
+  "03 Like A Scene",
+  "Like A Scene",
+  "04",
+  "04 The Narrative",
+  "The Narrative",
+  "05",
+  "05 New Beginning",
+  "New Beginning",
+  "06",
+  "06 Chance On",
+  "Chance On",
+  "All About Attitude Collection",
+  "The Narrative Collection",
+  "The Beginning Collection",
+  "new depth eye shadow palette",
+  "new dept palette",
+  "newdepth palette",
+  "new depth eyeshadow"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Gentle And Firm",
+   "collection": "All About Attitude Collection",
+   "unit": "ndep_all_about_attitude"
+  },
+  {
+   "code": "02",
+   "name": "Off Balance",
+   "collection": "All About Attitude Collection",
+   "unit": "ndep_all_about_attitude"
+  },
+  {
+   "code": "03",
+   "name": "Like A Scene",
+   "hex": "#D2B09C",
+   "hex_from": "research/hince/hince_new_depth_eyeshadow_palette/facts.json",
+   "collection": "The Narrative Collection",
+   "unit": "ndep_the_narrative"
+  },
+  {
+   "code": "04",
+   "name": "The Narrative",
+   "collection": "The Narrative Collection",
+   "unit": "ndep_the_narrative"
+  },
+  {
+   "code": "05",
+   "name": "New Beginning",
+   "collection": "The Beginning Collection",
+   "unit": "mewl_the_beginning"
+  },
+  {
+   "code": "06",
+   "name": "Chance On",
+   "collection": "The Beginning Collection",
+   "unit": "mewl_the_beginning"
+  }
+ ],
+ "story": "Bảng phấn mắt 10 ô mang 'chiều sâu mới' cho đôi mắt: mỗi bảng đi từ màu nhạt làm nền đến màu đậm làm điểm nhấn, nhiều kết cấu (velvet lì, lì pha nhũ, hạt nhũ pha lê, hạt nhũ lớn, sáp lót) trong một vỏ gương lượn sóng tông be-xám. Không có màu core: mỗi cặp màu ra mắt trong một collection riêng, nhưng cả ba đợt dùng chung một hệ trình bày.",
+ "mood_keywords": [
+  "trầm dịu",
+  "tinh tế, trau chuốt",
+  "mang chất tạp chí (editorial)",
+  "kết cấu phấn mịn",
+  "Từ tự nhiên đến đậm nét"
+ ],
+ "signature": [
+  "Vỏ bảng: hộp chữ nhật be-xám, nắp gương có cạnh trên lượn sóng (một đường cong lên ở bên phải), 2 hàng × 5 ô vuông, chữ 'hince' dập ở góc trái dưới; khi đóng là mặt hồng-be trơn với dải sóng ở đáy và chữ H trắng góc phải.",
+  "Bảng mở nắp chụp chính diện, gương trắng ở nửa trên, đặt giữa khung trên phấn nghiền thật của chính bảng — chung cho cả ba đợt (5th, 9th, 10th).",
+  "Tên dòng luôn là chữ gõ, không vẽ: 'NEW DEPTH EYESHADOW PALETTE' in hoa 2 dòng căn giữa (Constantia 43.2 px ở 5th; Noto Sans Bold 63.7 px ở 10th; Akkurat-Bold 58.2 px ở 9th), có pill mùa ra mắt nhỏ ngay trên.",
+  "Lưới ô phấn: mỗi hàng nửa trái ảnh mắt macro, nửa phải vệt phấn của ô với '[nhãn kết cấu]' + tên ô Constantia HOA + mô tả màu.",
+  "Thẻ kết cấu và hashtag tiêu đề Constantia ('#Bare_to_Bold', '#Yellow_Coral_Palette', '#Red_Pale_Palette') trên nền kem #F4F3E9; ô USP 2×2 tiêu đề serif HOA trắng trên ảnh."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/_Palette_Description_VIE_5th_VIE_Descriptions_1_Warm_en_780_p1_warm_VN_29fb60",
+   "what": "5th (All About Attitude): tên dòng Constantia 43.2, lưới 발색, nhãn kết cấu."
+  },
+  {
+   "file": "research/_psd/hince/adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904",
+   "what": "10th (The Beginning): khối giới thiệu (pill 2022 S/S #C8857A, tên dòng Noto Sans Bold 63.7, nền #F3F4EF), lưới #ABAF98, Textures gradient, ô USP, hashtag #Yellow_Coral_Palette."
+  },
+  {
+   "file": "research/_psd/hince/th_Eyeshadow_Palette_Description_VIE_9th_VIE_Descriptions_03_and_04_VN_a373a9",
+   "what": "9th (The Narrative): tên dòng Akkurat-Bold 58.2, thẻ kết cấu, hashtag #Bare_to_Bold."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince New Depth Eyeshadow Palette/Nukki/",
+   "what": "cut-out 01–06 mở nắp + bảng đóng nắp (shade-unconfirmed)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince New Depth Eyeshadow Palette/Description/ (1200x1500 CUT 10th 05)",
+   "what": "refs layout chung (lưới, thẻ kết cấu, ô USP, khối giới thiệu)."
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F3F4EF",
+   "from": "91c904 / 1 / 사각형 2",
+   "use": "nền trắng xám khối giới thiệu dòng"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4F3E9",
+   "from": "91c904 / 4 / 사각형 5 복사; 7 / 2소프트뮤티드 / 사각형 13 복사",
+   "use": "nền kem hashtag / thẻ kết cấu / ô USP"
+  },
+  {
+   "role": "nền",
+   "hex": "#EDDAC2",
+   "from": "91c904 / 7 / 1보더리스텍스쳐 / 사각형 13",
+   "use": "nền be ô USP"
+  },
+  {
+   "role": "nền",
+   "hex": "#ABAF98",
+   "from": "91c904 / 5 / 1페인트 / 사각형 4",
+   "use": "ô nền dưới ảnh mắt (lưới ô phấn)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#C8857A",
+   "from": "91c904 / 1 / 그룹 8 / 사각형 8",
+   "use": "pill mùa (ví dụ 2022 S/S); màu pill đợt khác: 9th dùng navy (xem ndep_the_narrative)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#000000",
+   "from": "91c904 / 1 / New Depth Eyeshadow Palette (NotoSans-Bold)",
+   "use": "tên dòng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#010101",
+   "from": "29fb60 / NEW DEPTH EYESHADOW PALETTE (Constantia)",
+   "use": "tên dòng serif + body"
+  },
+  {
+   "role": "chữ",
+   "hex": "#322E2C",
+   "from": "91c904 / 1 / Mang đến vẻ rực rỡ… (NotoSans 33.2)",
+   "use": "body giới thiệu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#333333",
+   "from": "29fb60 / 발색 / AMBIENT",
+   "use": "chữ trên vệt phấn sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#54534F",
+   "from": "91c904 / 6 / thẻ kết cấu",
+   "use": "tiêu đề + body thẻ kết cấu"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D2B09C",
+   "from": "facts.json 03 Like A Scene",
+   "use": "màu đại diện duy nhất có trong facts"
+  }
+ ],
+ "gradients": [],
+ "typography": [
+  {
+   "role": "Tên dòng sản phẩm (tiêu đề sans-serif)",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 63.7,
+   "tracking": -20,
+   "leading": 1.22,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none; 2 dòng NEW DEPTH / EYESHADOW PALETTE",
+   "sample": "New Depth Eyeshadow Palette",
+   "from": "91c904 / 1 / New Depth Eyeshadow Palette"
+  },
+  {
+   "role": "Tên dòng sản phẩm (mục serif)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#010101",
+   "effects": "none",
+   "sample": "NEW DEPTH EYESHADOW PALETTE",
+   "from": "29fb60 / NEW DEPTH EYESHADOW PALETTE"
+  },
+  {
+   "role": "body (giới thiệu dòng)",
+   "font_original": "NotoSans",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.2,
+   "tracking": -20,
+   "leading": 1.58,
+   "case": "sentence",
+   "color": "#322E2C",
+   "effects": "none",
+   "sample": "Hãy để sức sáng tạo bên trong của bạn tỏa sáng…",
+   "from": "91c904 / 1 / New Depth Eyeshadow Palette Hãy để sức sáng tạo… (run body)"
+  },
+  {
+   "role": "pill (mùa ra mắt)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.7,
+   "tracking": -20,
+   "leading": 1.89,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trong pill màu đợt",
+   "sample": "2022 S/S",
+   "from": "91c904 / 1 / 2022 S/S"
+  },
+  {
+   "role": "Mã màu (shade)",
+   "font_original": "Akkurat",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.5,
+   "tracking": -20,
+   "leading": 2.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "05",
+   "from": "91c904 / 2 / 05"
+  },
+  {
+   "role": "Tên màu (tiếng Anh)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 86.4,
+   "tracking": -30,
+   "leading": 0.65,
+   "case": "upper",
+   "color": "#010101",
+   "effects": "none",
+   "sample": "GENTLE & FIRM",
+   "from": "29fb60 / GENTLE & FIRM"
+  },
+  {
+   "role": "pan name (lưới ô phấn)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44.3,
+   "tracking": 0,
+   "leading": 1.12,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none; #333333 trên vệt sáng",
+   "sample": "LOW KEY",
+   "from": "29fb60 / 발색 / LOW KEY"
+  },
+  {
+   "role": "Nhãn hiệu ứng bề mặt (finish)",
+   "font_original": "Akkurat",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.7,
+   "tracking": 0,
+   "leading": 1.8,
+   "case": "lower",
+   "color": "#FFFFFF",
+   "effects": "trong ngoặc vuông",
+   "sample": "[velvet lì]",
+   "from": "29fb60 / 발색 / [velvet lì ]"
+  },
+  {
+   "role": "Tiêu đề hashtag",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 72.0,
+   "tracking": -20,
+   "leading": 0.85,
+   "case": "title",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "#Yellow_Coral_Palette",
+   "from": "91c904 / 4 / #Yellow_Coral_Palette"
+  },
+  {
+   "role": "USP title (trên ảnh)",
+   "font_original": "PalatinoLinotype-Roman (bản VN thay Constantia)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 74.8,
+   "tracking": -20,
+   "leading": 1.11,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "KẾT CẤU TRÀN VIỀN",
+   "from": "91c904 / 7 / KẾT CẤU TRÀN VIỀN"
+  },
+  {
+   "role": "Tiêu đề thẻ chất sản phẩm",
+   "font_original": "PalatinoLinotype-Roman",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44.3,
+   "tracking": -20,
+   "leading": 1.19,
+   "case": "sentence",
+   "color": "#54534F",
+   "effects": "none",
+   "sample": "Màu lì nhạt",
+   "from": "91c904 / 6 / Màu lì nhạt…"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "line_name_typed",
+   "text": "NEW DEPTH EYESHADOW PALETTE",
+   "desc": "Dòng này không có logotype vẽ dùng chung: mọi đợt gõ tên dòng bằng chữ in hoa 2 dòng căn giữa ('NEW DEPTH' / 'EYESHADOW PALETTE'). Bản vẽ duy nhất ('New Depth EYESHADOW PALETTE' serif hẹp trên ảnh) thuộc đợt All About Attitude → unit ndep_all_about_attitude.",
+   "asset": null,
+   "variants": [],
+   "font_original": "Constantia (5th) / NotoSans-Bold (10th) / Akkurat-Bold (9th) — chữ gõ",
+   "recipe": "Noto Sans Bold 63.7 px @1080, tracking -20, leading 1.22, #000000, 2 dòng căn giữa (bản 10th); hoặc Constantia Regular 43.2 px, leading 1.3, #010101 (bản 5th). Pill mùa 141×43 px phía trên 24 px.",
+   "ai_prompt": "Two centered lines of uppercase text 'NEW DEPTH' and 'EYESHADOW PALETTE' in a clean bold sans-serif, black on off-white, minimal Korean beauty brand layout.",
+   "when": "Khối giới thiệu dòng, bìa bảng màu nhiều bảng.",
+   "dont": [
+    "không vẽ thành logotype mới",
+    "không dùng font trang trí"
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "case_closed",
+   "name": "Bảng đóng nắp (bao bì)",
+   "type": "shape",
+   "asset": "assets/ndep__product__case_closed_palette.webp",
+   "desc": "Mặt nắp hồng-be trơn, dải sóng sáng ở đáy, chữ 'hince' trái dưới, chữ H trắng phải dưới.",
+   "spec": "1400×842 px cut-out; @1080 rộng 600–900 px; đặt thẳng hoặc nghiêng ≤10°.",
+   "when": "Bao bì, nền trang trí, bài nhiều bảng.",
+   "placement": "dưới hoặc sau các bảng mở",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "season_pill",
+   "name": "Pill mùa ra mắt",
+   "type": "pill",
+   "asset": "assets/ndep__element__spec_season_pill.webp",
+   "desc": "Chữ nhật nhỏ góc vuông với chữ mùa trắng in hoa.",
+   "spec": "141×43 px @1080, radius 0, fill màu đợt (#C8857A cho 2022 S/S), chữ Noto Sans Bold 27.7 px trắng tracking -20; giữa, trên tên dòng 24 px.",
+   "when": "Khối giới thiệu dòng của một đợt.",
+   "placement": "trên tên dòng",
+   "svg": "assets/ndep__element__spec_season_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "finish_tag",
+   "name": "Nhãn kết cấu [ ]",
+   "type": "badge",
+   "asset": "assets/ndep__element__spec_finish_tag.webp",
+   "desc": "Chữ trong ngoặc vuông, không khung.",
+   "spec": "Noto Sans 27.7 px, leading 1.8, trắng hoặc #333333, ngay trên tên ô phấn.",
+   "when": "Lưới ô phấn.",
+   "placement": "giữa nửa phải hàng lưới",
+   "svg": "assets/ndep__element__spec_finish_tag.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pan_grid_row",
+   "name": "Hàng lưới ô phấn",
+   "type": "card",
+   "asset": "assets/ndep__element__spec_pan_grid_row.webp",
+   "desc": "Ảnh mắt macro | vệt phấn, sát nhau.",
+   "spec": "Hàng 1080×346 @1080 (390×250 trên 780); ô phải nền #FFFFFF (5th) hoặc ô trái nền #ABAF98 dưới ảnh (10th); chữ: nhãn 27.7 / tên Constantia 44.3 / mô tả 30.5.",
+   "when": "Giới thiệu 10 ô.",
+   "placement": "xếp dọc full-width",
+   "svg": "assets/ndep__element__spec_pan_grid_row.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "texture_card_pair",
+   "name": "Thẻ kết cấu",
+   "type": "card",
+   "asset": "assets/ndep__element__spec_texture_card_pair.webp",
+   "desc": "Macro ô phấn trên, vệt trên da dưới, tiêu đề serif + body.",
+   "spec": "Cột 0.42 khung; 2 ảnh 0.42×0.28 không bo; tiêu đề Constantia 44.3 #54534F; nền #F4F3E9.",
+   "when": "Giải thích kết cấu.",
+   "placement": "2 cột dưới tiêu đề",
+   "svg": "assets/ndep__element__spec_texture_card_pair.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "usp_tile",
+   "name": "Ô USP 2×2",
+   "type": "card",
+   "asset": "assets/ndep__element__spec_usp_tile.webp",
+   "desc": "Ảnh vuông + tiêu đề serif HOA trắng góc trên trái.",
+   "spec": "540×540 @1080, tiêu đề Constantia 74.8 px trắng leading 1.11 lề 0.04; mô tả Noto Sans 27.7 px #000 dưới ô.",
+   "when": "Tóm tắt lợi ích.",
+   "placement": "cuối trang",
+   "svg": "assets/ndep__element__spec_usp_tile.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ ô phấn mắt tối giản (NEW DEPTH EYESHA)",
+   "type": "frame",
+   "asset": "assets/ndep__element__kit_pan_grid.webp",
+   "svg": "assets/ndep__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ ô phấn đánh số mảnh 01–08 giúp trình bày công thức tán màu mắt sạch đẹp chuẩn Hàn.",
+   "spec": "Viền mảnh 0.8 px, ô màu pha nhẹ theo bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) trên Feed 4:5",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (NEW DEPTH EYESHA)",
+   "type": "label",
+   "asset": "assets/ndep__element__kit_callout_pointer.webp",
+   "svg": "assets/ndep__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng chia tiêu đề và mô tả ngắn.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng.",
+   "when": "Chú thích từng ô phấn hoặc chất phấn trên ảnh macro",
+   "placement": "Trỏ trực tiếp từ ô phấn sang mô tả ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "line_intro",
+   "name": "Giới thiệu dòng",
+   "format": "4x5",
+   "ref": "refs/ndep__ref__intro_text_2022ss_pill.webp",
+   "zones": [
+    {
+     "name": "tên dòng sản phẩm",
+     "x": 0.1792,
+     "y": 0.2963,
+     "w": 0.6417,
+     "h": 0.1704,
+     "px": [
+      344,
+      320,
+      1232,
+      184
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "NEW DEPTH EYESHADOW PALETTE"
+    },
+    {
+     "name": "body",
+     "x": 0.0792,
+     "y": 0.5852,
+     "w": 0.8417,
+     "h": 0.3111,
+     "px": [
+      152,
+      632,
+      1616,
+      336
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn giới thiệu bảng phấn mắt tiếng Việt 4 dòng"
+    },
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.4333,
+     "y": 0.2074,
+     "w": 0.1333,
+     "h": 0.0593,
+     "px": [
+      832,
+      224,
+      256,
+      64
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Tag 2022 S/S màu hồng đất (dusty rose)"
+    }
+   ],
+   "rules": [
+    "nền #F3F4EF",
+    "chữ căn giữa đen"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "16x9",
+    "canvas": [
+     1920,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 112,
+    "gutter": 32,
+    "margin": {
+     "top": 64,
+     "right": 112,
+     "bottom": 64,
+     "left": 112
+    },
+    "baseline": 8,
+    "safe_zone": [
+     112,
+     64,
+     1808,
+     1016
+    ]
+   },
+   "ref_size": [
+    1200,
+    714
+   ]
+  },
+  {
+   "id": "pan_grid",
+   "name": "Lưới ô phấn",
+   "format": "4x5",
+   "ref": "refs/ndep__ref__pan_grid_05_new_beginning.webp",
+   "zones": [
+    {
+     "name": "Hàng 1: ảnh mắt",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.4889,
+     "h": 0.3333,
+     "px": [
+      0,
+      0,
+      528,
+      360
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ảnh mắt"
+    },
+    {
+     "name": "Hàng 1: vệt chất",
+     "x": 0.4889,
+     "y": 0.0,
+     "w": 0.5111,
+     "h": 0.3333,
+     "px": [
+      528,
+      0,
+      552,
+      360
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "vệt phấn + nhãn + tên"
+    },
+    {
+     "name": "hàng 2",
+     "x": 0.0,
+     "y": 0.3333,
+     "w": 1.0,
+     "h": 0.3259,
+     "px": [
+      0,
+      360,
+      1080,
+      352
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "hàng"
+    },
+    {
+     "name": "hàng 3",
+     "x": 0.0,
+     "y": 0.6593,
+     "w": 1.0,
+     "h": 0.3407,
+     "px": [
+      0,
+      712,
+      1080,
+      368
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "hàng"
+    }
+   ],
+   "rules": [
+    "không khe",
+    "chữ theo độ sáng vệt"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1200,
+    1150
+   ]
+  },
+  {
+   "id": "texture_cards",
+   "name": "Thẻ kết cấu",
+   "format": "4x5",
+   "ref": "refs/ndep__ref__texture_cards_beginning.webp",
+   "zones": [
+    {
+     "name": "Thẻ bên trái",
+     "x": 0.0667,
+     "y": 0.0074,
+     "w": 0.4222,
+     "h": 0.9037,
+     "px": [
+      72,
+      8,
+      456,
+      976
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Left texture card: pan + skin swatch + Màu lì nhạt + description"
+    },
+    {
+     "name": "Thẻ bên phải",
+     "x": 0.5111,
+     "y": 0.0074,
+     "w": 0.4222,
+     "h": 0.8444,
+     "px": [
+      552,
+      8,
+      456,
+      912
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Right texture card: pan + skin swatch + Màu lì đậm + description"
+    }
+   ],
+   "rules": [
+    "nền kem",
+    "ảnh không bo"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1200,
+    1158
+   ]
+  },
+  {
+   "id": "usp_grid",
+   "name": "Ô USP 2×2",
+   "format": "1x1",
+   "ref": "refs/ndep__ref__usp_tiles_beginning.webp",
+   "zones": [
+    {
+     "name": "ô (tile) 1",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.4925,
+     "h": 0.6803,
+     "px": [
+      0,
+      0,
+      788,
+      800
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh macro phấn mắt tán vỡ bên trái"
+    },
+    {
+     "name": "ô (tile) 2",
+     "x": 0.4925,
+     "y": 0.0,
+     "w": 0.5075,
+     "h": 0.6803,
+     "px": [
+      788,
+      0,
+      812,
+      800
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh cận cảnh trang điểm mắt bên phải"
+    },
+    {
+     "name": "Tiêu đề chính 1",
+     "x": 0.0275,
+     "y": 0.0408,
+     "w": 0.4,
+     "h": 0.2381,
+     "px": [
+      44,
+      48,
+      640,
+      280
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "KẾT CẤU TRÀN VIỀN",
+     "layer_note": "L3 đặt trên: tile 1 (L0)"
+    },
+    {
+     "name": "Tiêu đề chính 2",
+     "x": 0.5075,
+     "y": 0.0408,
+     "w": 0.465,
+     "h": 0.3469,
+     "px": [
+      812,
+      48,
+      744,
+      408
+     ],
+     "grid_cols": "col 7–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "MÀU MẮT NHẸ NHÀNG MỀM MẠI",
+     "layer_note": "L3 đặt trên: tile 2 (L0)"
+    },
+    {
+     "name": "nội dung 1 (body 1)",
+     "x": 0.0275,
+     "y": 0.7075,
+     "w": 0.4325,
+     "h": 0.1633,
+     "px": [
+      44,
+      832,
+      692,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nội dung USP tiếng Anh bên trái"
+    },
+    {
+     "name": "nội dung 2 (body 2)",
+     "x": 0.53,
+     "y": 0.7075,
+     "w": 0.3625,
+     "h": 0.1633,
+     "px": [
+      848,
+      832,
+      580,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nội dung USP tiếng Anh bên phải"
+    }
+   ],
+   "rules": [
+    "tiêu đề serif HOA trắng"
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "detail_wide",
+    "canvas": [
+     1600,
+     1176
+    ],
+    "columns": 12,
+    "col_width": 104,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 44,
+     "bottom": 48,
+     "left": 44
+    },
+    "baseline": 8,
+    "safe_zone": [
+     44,
+     48,
+     1556,
+     1128
+    ]
+   },
+   "ref_size": [
+    1200,
+    881
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Bảng mở nắp chính diện; nhiều bảng: đặt chéo 20–35° chồng nhau; bảng đóng nắp cho bao bì.",
+  "model": "Model châu Á cận mặt/mắt; chi tiết theo collection.",
+  "background": "Theo collection (cát, lavender, gradient sơn tím-be, vàng-đào); dùng chung: trắng xám #F3F4EF, kem #F4F3E9.",
+  "light": "Studio mềm, bóng ngắn dưới bảng.",
+  "props": "Chỉ phấn nghiền của bảng."
+ },
+ "copy_voice": "Câu ngắn, giọng nhẹ nhàng tự tin; tên dòng, tên màu, tên ô phấn giữ tiếng Anh in hoa; nhãn kết cấu tiếng Việt trong ngoặc vuông.",
+ "do": [
+  "Bài một màu: mở unit collection của màu đó.",
+  "Tên dòng chữ gõ in hoa 2 dòng.",
+  "Logo hince giữa trên (đen trên nền sáng)."
+ ],
+ "dont": [
+  "Không tự vẽ logotype cho dòng.",
+  "Không trộn vệt phấn của các bảng.",
+  "Chỉ dùng claim có trong thiết kế HQ gốc / APPROVED CLAIMS catalog TSV (dịch sang tiếng Việt); không tự thêm claim ngoài nguồn HQ."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ndep__ref__intro_text_2022ss_pill.webp",
+   "shows": "Khối giới thiệu dòng: pill + tên dòng + body (đợt The Beginning)"
+  },
+  {
+   "file": "refs/ndep__ref__pan_grid_05_new_beginning.webp",
+   "shows": "Lưới ô phấn (ví dụ 05)"
+  },
+  {
+   "file": "refs/ndep__ref__texture_cards_beginning.webp",
+   "shows": "Thẻ kết cấu"
+  },
+  {
+   "file": "refs/ndep__ref__usp_tiles_beginning.webp",
+   "shows": "Ô USP 2×2"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout line_intro",
+    "lettering line_name_typed",
+    "products 02 + 05 chéo + case_closed",
+    "logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "bảng màu 6 bảng 3×2",
+    "typography line name serif, shade code, shade name",
+    "element case_closed",
+    "logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Dòng không có màu core — cả 6 màu thuộc 3 collection; xác nhận cách định tuyến này.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Màu pill mùa của đợt 5th (All About Attitude) chưa thấy trong PSD (chỉ có 2022 S/S #C8857A và 'BST Thu-Đông 2021' navy ở 9th).",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Bảng đóng nắp (Nukki 'shade-unconfirmed') không rõ của màu nào — dùng như bao bì chung.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Chỉ có hex màu đại diện cho 03 trong facts.json.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince New Depth Eyeshadow Palette): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Vỏ bảng: hộp chữ nhật be-xám, nắp gương có cạnh trên lượn sóng (một đường cong lên ở bên phải), 2 hàng × 5 ô v.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #C8857A hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince New Depth Eyeshadow Palette): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince New Depth Eyeshadow Palette): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince New Depth Eyeshadow Palette): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

@@ -1,0 +1,1141 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "mdg",
+ "name": "hince Mirror Dew Gloss",
+ "product_type": "lip gloss (son bóng dưỡng môi, 4ml)",
+ "catalog": "hince/hince_mirror_dew_gloss",
+ "use_when": "Thiết kế ảnh/video cho son bóng hince Mirror Dew Gloss màu core 01–08 (Nu Dew … Unknown), ánh gương bạc + lettering chrome; màu 09 Sand Kiss / 10 Sand Pink thuộc 26' Chill Voyage, không dùng unit này.",
+ "aliases": [
+  "hince Mirror Dew Gloss",
+  "Mirror Dew Gloss",
+  "Mirror Dew",
+  "Dew Gloss",
+  "mirror gloss",
+  "MDG",
+  "mdg",
+  "son bóng hince",
+  "son bóng dưỡng môi hince",
+  "son bóng gương hince",
+  "son bóng Mirror Dew",
+  "hince mirror dew",
+  "hince gloss",
+  "mirro dew gloss",
+  "mirror dewgloss",
+  "미러 듀 글로스",
+  "미러듀글로스",
+  "01",
+  "Nu Dew",
+  "Nudew",
+  "02",
+  "Kind",
+  "03",
+  "Dew Peach",
+  "04",
+  "Youth",
+  "05",
+  "Posy",
+  "06",
+  "Dew Rose",
+  "07",
+  "Soul",
+  "08",
+  "Unknown",
+  "01 Nu Dew",
+  "02 Kind",
+  "03 Dew Peach",
+  "04 Youth",
+  "05 Posy",
+  "06 Dew Rose",
+  "07 Soul",
+  "08 Unknown",
+  "01 NU DEW",
+  "03 DEW PEACH",
+  "06 DEW ROSE",
+  "LIGHT TONE",
+  "MIDDLE TONE",
+  "DEEP TONE",
+  "Color Chart",
+  "Dew Scoop",
+  "#BóngGươngĐỉnhCao",
+  "#LướtÊmMướtMịn"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Nu Dew",
+   "hex": "#EA8A86",
+   "hex_from": "research/hince/hince_mirror_dew_gloss/facts.json",
+   "tone": "LIGHT TONE",
+   "band_hex": "#EB8B89"
+  },
+  {
+   "code": "02",
+   "name": "Kind",
+   "hex": "#EF817E",
+   "hex_from": "research/hince/hince_mirror_dew_gloss/facts.json",
+   "tone": "LIGHT TONE",
+   "band_hex": "#EE8280"
+  },
+  {
+   "code": "03",
+   "name": "Dew Peach",
+   "hex": "#E2726D",
+   "hex_from": "research/hince/hince_mirror_dew_gloss/facts.json",
+   "tone": "MIDDLE TONE",
+   "band_hex": "#E27774",
+   "tag": "BEST"
+  },
+  {
+   "code": "04",
+   "name": "Youth",
+   "hex": "#E56A6E",
+   "hex_from": "research/hince/hince_mirror_dew_gloss/facts.json",
+   "tone": "MIDDLE TONE"
+  },
+  {
+   "code": "05",
+   "name": "Posy",
+   "hex": "#EB7681",
+   "hex_from": "research/hince/hince_mirror_dew_gloss/facts.json",
+   "tone": "MIDDLE TONE"
+  },
+  {
+   "code": "06",
+   "name": "Dew Rose",
+   "hex": "#D36B74",
+   "hex_from": "research/hince/hince_mirror_dew_gloss/facts.json",
+   "tone": "MIDDLE TONE",
+   "tag": "BEST"
+  },
+  {
+   "code": "07",
+   "name": "Soul",
+   "hex": "#C96C64",
+   "hex_from": "research/hince/hince_mirror_dew_gloss/facts.json",
+   "tone": "DEEP TONE",
+   "band_hex": "#CA6E68"
+  },
+  {
+   "code": "08",
+   "name": "Unknown",
+   "hex": "#BF6D6A",
+   "hex_from": "research/hince/hince_mirror_dew_gloss/facts.json",
+   "tone": "DEEP TONE"
+  }
+ ],
+ "shades_note": "Line core = 01–08 (facts.json collection 'core'). tone + tag = nhóm và nhãn trên trang Color Chart (Description 02.png): BEST ở 03 Dew Peach và 06 Dew Rose. band_hex = màu dải tên dưới ô môi (đo 02.png). 09 Sand Kiss / 10 Sand Pink (NEW, PEARL, viền xanh) cũng in trên trang này nhưng thuộc unit 26' Chill Voyage.",
+ "story": "Son bóng 'gương': lớp bóng trong như mặt gương phủ màu hồng đào, môi căng bóng ánh nước. Hệ hình dựng trên ánh sáng lăng kính bạc (prism reflection), lettering chrome 'mirror dew gloss' chữ viết nghiêng nối liền, vỏ trắng sữa với nắp gradient hồng, đầu cọ 'Dew Scoop'.",
+ "mood_keywords": [
+  "bóng gương",
+  "ánh kim chrome",
+  "bạc",
+  "ánh lăng kính",
+  "hồng đào",
+  "trong veo",
+  "căng bóng",
+  "hiện đại"
+ ],
+ "signature": [
+  "Lettering chrome 'mirror dew gloss' (m-ir-ror nối nét serif nghiêng, 'dew' script, 'gloss' serif) ánh kim loại bạc — Main Graphic theo BX guide; bản trắng 'Simple type' cho nền màu.",
+  "Nền ánh sáng lăng kính bạc/xám trắng (light prism reflection) — chỉ crop phần trái theo guide; không dùng nền bạc đặc.",
+  "Trang Color Chart nền hồng trắng #FFF6F8: tiêu đề serif xám 'Color Chart', 3 dải tông gradient LIGHT / MIDDLE / DEEP TONE với nhãn HOA đậm + câu mô tả tông, lưới ô môi bóng có dải tên HOA trắng.",
+  "Nhãn BEST: chữ trắng đậm nghiêng trên góc cam san hô #FA8874 ở góc trên phải ô màu.",
+  "Vỏ son: thân trắng sữa trong, nắp hình trụ gradient hồng → trắng, chữ hince xám; cọ Dew Scoop cong.",
+  "SKU: lip macro bóng full + dải hồng #E98884 góc dưới trái với số nhỏ '01' và tên HOA serif 'NU DEW' trắng."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mirror Dew Gloss/Description/hince_Mirror_Dew_Gloss_Description_Short_Ver_Mirror_Dew_Gloss_01.png",
+   "what": "hero NEW + 'Bứt Phá Giới Hạn Căng Bóng' + chrome lettering + ảnh mẫu trên nền bạc (1000×1000)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mirror Dew Gloss/Description/hince_Mirror_Dew_Gloss_Description_Short_Ver_Mirror_Dew_Gloss_02.png",
+   "what": "Color Chart: 3 dải tông, ô môi, dải tên, BEST/NEW (đo màu, cỡ chữ)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mirror Dew Gloss/Description/hince_Mirror_Dew_Gloss_Description_Short_Ver_Mirror_Dew_Gloss_04.png",
+   "what": "trang điểm nổi bật: pill số 01/02, hashtag đậm, chữ nhấn san hô, thẻ trắng"
+  },
+  {
+   "file": "research/_psd/hince/hince_Mirror_Dew_Gloss_Extra_BX_da0b56",
+   "what": "BX guide HQ (PDF pages): Main Graphic chrome / Simple type, main font Georgia Regular, GRAY K20–K40, do/don't, ảnh prism"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mirror Dew Gloss/Extra/",
+   "what": "hince_Mirror_Dew_Gloss_Extra_MAIN.png (chrome), _SUB.png (trắng), Extra.png (prism reflection)"
+  },
+  {
+   "file": "research/_psd/hince/hince_Mirror_Dew_Gloss_Nukki_Box_cd7df8",
+   "what": "hộp bạc (export 001_pixel)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mirror Dew Gloss/Nukki/",
+   "what": "cut-out sản phẩm + texture"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mirror Dew Gloss/SKU/hince_Mirror_Dew_Gloss_SKU_SKU_MIRROR_DEW_GLOSS_01_NU_DEW.png",
+   "what": "SKU 01: dải tên hồng + chữ serif HOA"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFF6F8",
+   "from": "Description/…Mirror_Dew_Gloss_02.png pixel median (200–800, 20–130)",
+   "use": "nền trang Color Chart / điểm nổi bật"
+  },
+  {
+   "role": "thẻ (card)",
+   "hex": "#FFFFFF",
+   "from": "Description/…Mirror_Dew_Gloss_04.png pixel (250,520)",
+   "use": "thẻ trắng trên nền hồng"
+  },
+  {
+   "role": "nền",
+   "hex": "#DEE7EA",
+   "from": "Description/…Mirror_Dew_Gloss_01.png pixel (100,700)",
+   "use": "nền bạc xanh lạnh của hero (sàn gương)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#ABAAAF",
+   "from": "Description/…Mirror_Dew_Gloss_02.png ink median 'Color Chart' (274–726, 38–104)",
+   "use": "tiêu đề serif xám (gần GRAY K30 của BX guide)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#8C8C8D",
+   "from": "Description/…Mirror_Dew_Gloss_01.png ink 'Bứt Phá Giới Hạn Căng Bóng' (170–359, 118–149)",
+   "use": "dòng serif nhỏ trên lettering"
+  },
+  {
+   "role": "chữ",
+   "hex": "#656665",
+   "from": "Description/…Mirror_Dew_Gloss_04.png ink '#BóngGươngĐỉnhCao' (69–428, 139–174)",
+   "use": "hashtag đậm, câu dẫn"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4D4D4D",
+   "from": "Description/…Mirror_Dew_Gloss_04.png ink 'Màu sắc, Độ bóng, Cấp ẩm' (102–398, 588–614)",
+   "use": "dòng dẫn trên chữ nhấn"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EF858E",
+   "from": "Description/…Mirror_Dew_Gloss_04.png ink 'Gói trọn trong một' (81–420, 621–659)",
+   "use": "chữ nhấn san hô hồng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E07E7F",
+   "from": "Description/…Mirror_Dew_Gloss_02.png ink 'LIGHT TONE' (100–279, 156–178)",
+   "use": "nhãn + câu mô tả trên dải LIGHT TONE"
+  },
+  {
+   "role": "dải màu (band)",
+   "hex": "#FDCEC6",
+   "from": "Description/…Mirror_Dew_Gloss_02.png pixel (60,160)",
+   "use": "dải LIGHT TONE đầu trái"
+  },
+  {
+   "role": "dải màu (band)",
+   "hex": "#FFEFED",
+   "from": "Description/…Mirror_Dew_Gloss_02.png pixel (800,160)",
+   "use": "dải LIGHT TONE đầu phải"
+  },
+  {
+   "role": "dải màu (band)",
+   "hex": "#FA8874",
+   "from": "Description/…Mirror_Dew_Gloss_02.png pixel (60,430)",
+   "use": "dải MIDDLE TONE đầu trái"
+  },
+  {
+   "role": "dải màu (band)",
+   "hex": "#FDB6AC",
+   "from": "Description/…Mirror_Dew_Gloss_02.png pixel (800,430)",
+   "use": "dải MIDDLE TONE đầu phải"
+  },
+  {
+   "role": "dải màu (band)",
+   "hex": "#B04444",
+   "from": "Description/…Mirror_Dew_Gloss_02.png pixel (60,715)",
+   "use": "dải DEEP TONE đầu trái"
+  },
+  {
+   "role": "dải màu (band)",
+   "hex": "#EF9D90",
+   "from": "Description/…Mirror_Dew_Gloss_02.png pixel (800,715)",
+   "use": "dải DEEP TONE đầu phải"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FA8874",
+   "from": "Description/…Mirror_Dew_Gloss_02.png median of BEST tag on 03 (200–240, 490–515)",
+   "use": "nhãn BEST"
+  },
+  {
+   "role": "dải màu (band)",
+   "hex": "#E98884",
+   "from": "SKU/hince_Mirror_Dew_Gloss_SKU_SKU_MIRROR_DEW_GLOSS_01_NU_DEW.png pixel (100,875)",
+   "use": "dải tên SKU 01"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "band_light_tone",
+   "stops": [
+    [
+     "#FDCEC6",
+     0
+    ],
+    [
+     "#FFEFED",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "Description/…Mirror_Dew_Gloss_02.png row y 160, x 60 → 800",
+   "use": "dải LIGHT TONE, chữ #E07E7F"
+  },
+  {
+   "name": "band_middle_tone",
+   "stops": [
+    [
+     "#FA8874",
+     0
+    ],
+    [
+     "#FDB6AC",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "Description/…Mirror_Dew_Gloss_02.png row y 430, x 60 → 800",
+   "use": "dải MIDDLE TONE, chữ trắng"
+  },
+  {
+   "name": "band_deep_tone",
+   "stops": [
+    [
+     "#B04444",
+     0
+    ],
+    [
+     "#EF9D90",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "Description/…Mirror_Dew_Gloss_02.png row y 715, x 60 → 800",
+   "use": "dải DEEP TONE, chữ trắng"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề bảng màu / biểu đồ",
+   "font_original": "serif (BX guide: Georgia Regular)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 99,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#ABAAAF",
+   "effects": "bản gốc có bóng nổi nhẹ (emboss) — bỏ qua khi dựng HTML",
+   "sample": "Color Chart",
+   "from": "Description/…Mirror_Dew_Gloss_02.png 'Color Chart' bbox 274–726 × 38–104 @1000 (ascender 67 px)"
+  },
+  {
+   "role": "Dòng dẫn (font serif)",
+   "font_original": "serif (Georgia Regular)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#8C8C8D",
+   "effects": "căn giữa trên lettering chrome",
+   "sample": "Bứt Phá Giới Hạn Căng Bóng",
+   "from": "Description/…Mirror_Dew_Gloss_01.png bbox 170–359 × 118–149 @1000"
+  },
+  {
+   "role": "Nhãn dải tông màu",
+   "font_original": "sans Bold (đo ảnh)",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.5,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#E07E7F",
+   "effects": "trên LIGHT TONE màu #E07E7F; trên MIDDLE/DEEP TONE trắng #FFFFFF; lề trái 0.05 W",
+   "sample": "LIGHT TONE",
+   "from": "Description/…Mirror_Dew_Gloss_02.png 'LIGHT TONE' cap 156–178 @1000"
+  },
+  {
+   "role": "Chú thích dải tông màu",
+   "font_original": "sans Medium (đo ảnh)",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#E07E7F",
+   "effects": "căn phải trong dải; trắng trên MIDDLE/DEEP",
+   "sample": "Tông màu sáng dịu nhẹ, thanh thoát",
+   "from": "Description/…Mirror_Dew_Gloss_02.png bbox 583–905 × 161–179 @1000"
+  },
+  {
+   "role": "Dải tên màu trên ô",
+   "font_original": "sans Bold (đo ảnh)",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "căn giữa trong dải màu band_hex, cao 54 px @1080",
+   "sample": "01 NU DEW",
+   "from": "Description/…Mirror_Dew_Gloss_02.png tile bands y 335–385 @1000"
+  },
+  {
+   "role": "Thẻ nhãn (tag)",
+   "font_original": "sans Bold Italic (đo ảnh)",
+   "font_kit": "Noto Sans Bold Italic",
+   "font_kit_file": "fonts/NotoSans-BoldItalic.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trên nhãn #FA8874 góc trên phải ô, 80×30 px @1080",
+   "sample": "BEST",
+   "from": "Description/…Mirror_Dew_Gloss_02.png BEST cap 495–508 @1000"
+  },
+  {
+   "role": "Tiêu đề chính dạng hashtag",
+   "font_original": "sans Bold (đo ảnh)",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#656665",
+   "effects": "viết liền CamelCase sau dấu #",
+   "sample": "#BóngGươngĐỉnhCao",
+   "from": "Description/…Mirror_Dew_Gloss_04.png bbox 69–428 × 139–174 @1000"
+  },
+  {
+   "role": "Câu dẫn điểm nhấn",
+   "font_original": "sans Regular (đo ảnh)",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 0,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#656665",
+   "effects": "căn giữa, ngay trên hashtag",
+   "sample": "Hiệu ứng bóng gương ấn tượng, tỏa sáng nổi bật",
+   "from": "Description/…Mirror_Dew_Gloss_04.png bbox 37–462 × 102–123 @1000"
+  },
+  {
+   "role": "Chữ nhấn mạnh",
+   "font_original": "sans Bold (đo ảnh)",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#EF858E",
+   "effects": "dòng dẫn #4D4D4D 28 px phía trên",
+   "sample": "Gói trọn trong một",
+   "from": "Description/…Mirror_Dew_Gloss_04.png bbox 81–420 × 621–659 @1000"
+  },
+  {
+   "role": "Mã màu + tên màu SKU",
+   "font_original": "serif caps (Georgia)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 66,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "số '01' 44 px phía trên tên; căn trái lề 0.065 W trong dải #E98884",
+   "sample": "01\nNU DEW",
+   "from": "SKU/…_01_NU_DEW.png text rows 836–864 (số) / 896–939 (tên) @1000"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "mirror_dew_gloss_chrome",
+   "text": "mirror dew gloss",
+   "desc": "Main Graphic: 'mirror' serif chữ thường nghiêng với chữ m mở đầu calligraphic, 'dew' script nối, 'gloss' serif to dòng dưới; bề mặt chrome bạc phản chiếu (highlight trắng, bóng xám). Tỉ lệ 2.3:1.",
+   "asset": "assets/mdg__lettering__mirror_dew_gloss_chrome.webp",
+   "variants": [
+    "assets/mdg__lettering__mirror_dew_gloss_white.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Extra_MAIN.png / Extra_SUB.png)",
+   "recipe": "Không dựng lại bằng font: dùng PNG. Nếu bắt buộc: serif italic display + script cho 'dew', 3 tầng lệch phải, fill gradient bạc #FFFFFF → #ABAAAF → #FFFFFF + bóng đổ xám mềm.",
+   "ai_prompt": "The words 'mirror dew gloss' as liquid chrome lettering, elegant italic serif mixed with a flowing script for 'dew', polished silver metal reflections, soft grey shadow, beauty campaign logotype, transparent background",
+   "when": "hero, bìa, banner: chrome trên nền bạc/achromatic hoặc nền màu; bản trắng (Simple type) trên nền ảnh/màu đậm",
+   "dont": [
+    "không chồng gradient hiệu ứng cyber lên lettering (BX don't)",
+    "không đặt chrome trên nền bạc đặc (BX don't)",
+    "không tô lại màu khác"
+   ],
+   "from": "Extra/hince_Mirror_Dew_Gloss_Extra_MAIN.png + _SUB.png; BX guide page 04 (research/_psd/hince/hince_Mirror_Dew_Gloss_Extra_BX_da0b56)",
+   "svg": "assets/mdg__lettering__mirror_dew_gloss_chrome.svg",
+   "svg_source": "original_vector",
+   "svg_note": "Trích trực tiếp từ vector gốc hince_Mirror_Dew_Gloss_Extra.ai tr.1",
+   "svg_variants": [
+    "assets/mdg__lettering__mirror_dew_gloss_white.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "light_prism_reflection",
+   "name": "Ánh sáng lăng kính bạc",
+   "type": "texture",
+   "asset": "assets/mdg__element__light_prism_reflection.webp",
+   "desc": "Ảnh nền xám bạc với vệt sáng lăng kính trắng chéo, mờ mềm.",
+   "spec": "1600×1105 opaque; dùng object-fit cover, ưu tiên phần trái (BX: crop chủ yếu phía trái)",
+   "when": "nền hero, nền lettering chrome",
+   "placement": "Toàn khung hình",
+   "from": "Extra/hince_Mirror_Dew_Gloss_Extra.png; BX guide page 05",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tone_band",
+   "name": "Dải tông LIGHT / MIDDLE / DEEP",
+   "type": "band",
+   "asset": "assets/mdg__element__spec_tone_band.webp",
+   "desc": "Dải ngang gradient trái → phải, nhãn HOA đậm bên trái, câu mô tả bên phải.",
+   "spec": "rộng 0.9 W (lề 0.05 W), cao 53 px @1080; gradients band_*; nhãn 34.5 px, câu 27 px",
+   "when": "nhóm màu theo tông",
+   "placement": "trên mỗi hàng ô màu",
+   "from": "Description/…02.png y 142–191 / 425–475 / 705–755",
+   "svg": "assets/mdg__element__spec_tone_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_tile",
+   "name": "Ô môi + dải tên",
+   "type": "card",
+   "asset": "assets/mdg__element__spec_shade_tile.webp",
+   "desc": "Ô ảnh lip macro bóng, dải màu band_hex ở đáy với tên HOA trắng.",
+   "spec": "232×194 px @1080 (215×180 @1000), khe 14 px; dải tên cao 54 px",
+   "when": "lưới Color Chart",
+   "placement": "4 cột",
+   "from": "Description/…02.png tiles",
+   "svg": "assets/mdg__element__spec_shade_tile.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tag_best",
+   "name": "Nhãn BEST",
+   "type": "tag",
+   "asset": "assets/mdg__element__spec_tag_best.webp",
+   "desc": "Chữ nhật #FA8874 chữ trắng đậm nghiêng, góc trên phải ô.",
+   "spec": "≈ 80×30 px tại 1080; nền CSS #FA8874; font Noto Sans Bold Italic 21 px.",
+   "when": "03 Dew Peach, 06 Dew Rose",
+   "placement": "góc trên phải ô màu / sản phẩm",
+   "from": "Description/…02.png BEST tags",
+   "svg": "assets/mdg__element__spec_tag_best.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "package_box_silver",
+   "name": "Hộp bạc",
+   "type": "card",
+   "asset": "assets/mdg__element__package_box_silver.webp",
+   "desc": "Hộp giấy bạc đứng, cut-out.",
+   "spec": "PNG 674×1800",
+   "when": "bài packaging, unboxing",
+   "placement": "đứng cạnh sản phẩm",
+   "from": "research/_psd/hince/hince_Mirror_Dew_Gloss_Nukki_Box_cd7df8 / exports/001_pixel",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product",
+   "name": "Son + cọ Dew Scoop",
+   "type": "card",
+   "asset": "assets/mdg__product__01_nu_dew.webp",
+   "desc": "Cut-out thân son trắng sữa + nắp gradient hồng và cọ đứng.",
+   "spec": "PNG 1547×1800 (01, 03, 06)",
+   "when": "mọi bố cục sản phẩm",
+   "placement": "giữa",
+   "from": "Nukki/…__product__*.png",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_smear",
+   "name": "Giọt son bóng",
+   "type": "texture",
+   "asset": "assets/mdg__texture__smear_03_dew_peach.webp",
+   "desc": "Giọt/vệt son bóng tròn màu Dew Peach có highlight trắng.",
+   "spec": "PNG 1374×1400",
+   "when": "trang trí cạnh sản phẩm",
+   "placement": "chéo dưới",
+   "from": "Nukki/…03-dew-peach…texture__1b41…png",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_jelly_pill",
+   "name": "Pill bóng 3D chuẩn dòng (MIRROR DEW GLOSS)",
+   "type": "pill",
+   "asset": "assets/mdg__element__kit_jelly_pill.webp",
+   "svg": "assets/mdg__element__kit_jelly_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Pill bóng 3D thanh lịch chuẩn dòng Raw Glow / Water Liquid Glow HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (MIRROR DEW GLOSS)",
+   "type": "pill",
+   "asset": "assets/mdg__element__kit_shade_pill.webp",
+   "svg": "assets/mdg__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "color_chart",
+   "name": "Color Chart: tiêu đề + 3 dải tông + lưới ô",
+   "format": "1x1",
+   "ref": "refs/mdg__ref__color_chart_tones.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2778,
+     "y": 0.037,
+     "w": 0.4444,
+     "h": 0.0667,
+     "px": [
+      300,
+      40,
+      480,
+      72
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề bảng màu / biểu đồ"
+    },
+    {
+     "name": "Dải màu sáng",
+     "x": 0.0444,
+     "y": 0.1407,
+     "w": 0.9111,
+     "h": 0.0519,
+     "px": [
+      48,
+      152,
+      984,
+      56
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải sắc độ LIGHT TONE (tone_band)"
+    },
+    {
+     "name": "Ô màu sáng",
+     "x": 0.0444,
+     "y": 0.2074,
+     "w": 0.9111,
+     "h": 0.1778,
+     "px": [
+      48,
+      224,
+      984,
+      192
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "shade_tile 01, 02"
+    },
+    {
+     "name": "Dải giữa",
+     "x": 0.0444,
+     "y": 0.4222,
+     "w": 0.9111,
+     "h": 0.0519,
+     "px": [
+      48,
+      456,
+      984,
+      56
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải sắc độ MIDDLE TONE (tone_band)"
+    },
+    {
+     "name": "Các ô ở giữa",
+     "x": 0.0444,
+     "y": 0.4889,
+     "w": 0.9111,
+     "h": 0.1778,
+     "px": [
+      48,
+      528,
+      984,
+      192
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "shade_tile 03–06 (+ tag_best 03, 06)"
+    },
+    {
+     "name": "Dải màu trầm",
+     "x": 0.0444,
+     "y": 0.7037,
+     "w": 0.9111,
+     "h": 0.0519,
+     "px": [
+      48,
+      760,
+      984,
+      56
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải sắc độ DEEP TONE (tone_band)"
+    },
+    {
+     "name": "Ô màu trầm + Sản phẩm",
+     "x": 0.0444,
+     "y": 0.7704,
+     "w": 0.9111,
+     "h": 0.1778,
+     "px": [
+      48,
+      832,
+      984,
+      192
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "shade_tile 07, 08 + product góc dưới phải"
+    }
+   ],
+   "rules": [
+    "nền #FFF6F8",
+    "lưới 4 cột",
+    "09/10 trên trang gốc là Chill Voyage — bỏ khỏi bản core"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "hero_chrome",
+   "name": "Hero: kicker + chrome lettering + ảnh mẫu/sản phẩm trên nền bạc",
+   "format": "1x1",
+   "ref": "refs/mdg__ref__hero_new.webp",
+   "zones": [
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.1778,
+     "y": 0.1037,
+     "w": 0.1778,
+     "h": 0.0444,
+     "px": [
+      192,
+      112,
+      192,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng dẫn (font serif)"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.0444,
+     "y": 0.1481,
+     "w": 0.6,
+     "h": 0.2519,
+     "px": [
+      48,
+      160,
+      648,
+      272
+     ],
+     "grid_cols": "col 1–8",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "lettering mirror_dew_gloss_chrome",
+     "layer_note": "Đặt lớp L4 chồng có chủ đích trên 'subject' (L3)"
+    },
+    {
+     "name": "Chủ thể",
+     "x": 0.0,
+     "y": 0.3481,
+     "w": 1.0,
+     "h": 0.6519,
+     "px": [
+      0,
+      376,
+      1080,
+      704
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ảnh mẫu + sản phẩm trên sàn gương"
+    }
+   ],
+   "rules": [
+    "nền light_prism_reflection hoặc ảnh bạc #DEE7EA",
+    "logo color hoặc không logo"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "sku_band",
+   "name": "SKU: lip macro + dải tên",
+   "format": "1x1",
+   "ref": "refs/mdg__ref__sku_01_nu_dew.webp",
+   "zones": [
+    {
+     "name": "ảnh cận môi (macro)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.7481,
+     "px": [
+      0,
+      0,
+      1080,
+      808
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh môi bóng"
+    },
+    {
+     "name": "dải màu (band)",
+     "x": 0.0,
+     "y": 0.7481,
+     "w": 0.4889,
+     "h": 0.2519,
+     "px": [
+      0,
+      808,
+      528,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "dải #E98884 + SKU shade code + name"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.4889,
+     "y": 0.6,
+     "w": 0.5111,
+     "h": 0.4,
+     "px": [
+      528,
+      648,
+      552,
+      432
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "sản phẩm",
+     "layer_note": "L2 đặt trên: lip macro (L0)"
+    }
+   ],
+   "rules": [
+    "chữ trắng trên dải hồng"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "thân trắng sữa trong, nắp trụ gradient hồng → trắng, chữ hince xám; cọ Dew Scoop cong; chụp trên sàn gương phản chiếu",
+  "model": "mẫu châu Á, váy hồng nude, tư thế thời trang trên nền bạc; lip macro bóng gương",
+  "background": "xám bạc / trắng với ánh lăng kính; hồng trắng #FFF6F8 cho trang thông tin",
+  "light": "ánh sáng lạnh trong, vệt prism trắng, phản chiếu sàn",
+  "props": "sàn gương, giọt son"
+ },
+ "copy_voice": "Tiếng Việt ngắn, nhịp nhanh, có hashtag CamelCase ('#BóngGươngĐỉnhCao', '#LướtÊmMướtMịn'); tên màu và tên line tiếng Anh, tên màu viết HOA trên dải; tránh số liệu (trang gốc có '100% User Satisfaction' — không dùng).",
+ "do": [
+  "Lettering chrome trên nền bạc/achromatic hoặc nền màu",
+  "Nhóm màu theo LIGHT / MIDDLE / DEEP TONE",
+  "BEST chỉ cho 03 Dew Peach và 06 Dew Rose",
+  "Dùng cut-out thật + hộp bạc"
+ ],
+ "dont": [
+  "Không chồng gradient cyber lên lettering",
+  "Không đặt lettering chrome trên nền bạc đặc",
+  "Không dùng 09/10, nhãn NEW xanh, PEARL trong unit core",
+  "Không dùng '100%', 'hoàn toàn không gây bết dính' hay claim khác"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/mdg__ref__hero_new.webp",
+   "shows": "hero NEW + chrome lettering + ảnh mẫu nền bạc"
+  },
+  {
+   "file": "refs/mdg__ref__color_chart_tones.webp",
+   "shows": "Color Chart 3 tông, BEST/NEW"
+  },
+  {
+   "file": "refs/mdg__ref__lineup_points.webp",
+   "shows": "lineup + điểm nổi bật"
+  },
+  {
+   "file": "refs/mdg__ref__hashtag_points.webp",
+   "shows": "pill số, hashtag, chữ nhấn san hô"
+  },
+  {
+   "file": "refs/mdg__ref__color_map.webp",
+   "shows": "bản đồ màu"
+  },
+  {
+   "file": "refs/mdg__ref__line_compare.webp",
+   "shows": "so sánh line"
+  },
+  {
+   "file": "refs/mdg__ref__sku_01_nu_dew.webp",
+   "shows": "SKU 01 Nu Dew"
+  },
+  {
+   "file": "refs/mdg__ref__sku_main.webp",
+   "shows": "SKU chính"
+  },
+  {
+   "file": "refs/mdg__ref__bx_key_graphic_guide.webp",
+   "shows": "Hướng dẫn BX: Main Graphic / Simple type / Georgia / GRAY"
+  },
+  {
+   "file": "refs/mdg__ref__bx_artwork_source.webp",
+   "shows": "BX: nguồn artwork prism"
+  },
+  {
+   "file": "refs/mdg__ref__bx_graphic_examples.webp",
+   "shows": "BX: ví dụ ứng dụng"
+  },
+  {
+   "file": "refs/mdg__ref__bx_cover.webp",
+   "shows": "BX bìa"
+  },
+  {
+   "file": "refs/mdg__ref__bx_moodboard.webp",
+   "shows": "BX moodboard"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "element light_prism_reflection (full frame)",
+    "lettering mirror_dew_gloss_chrome",
+    "type kicker serif",
+    "product 01 Nu Dew",
+    "type tile name band (#EB8B89)",
+    "element tone_band LIGHT TONE",
+    "logo color"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "element light_prism_reflection (full frame)",
+    "lettering mirror_dew_gloss_chrome",
+    "product 03 Dew Peach",
+    "element tag_best",
+    "type tile name band (#E27774)",
+    "texture smear 03",
+    "element package_box_silver",
+    "logo color"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Không có PSD/PSB Description (chỉ PNG 1000 px): cỡ chữ/màu đo trên ảnh; font sans của trang chưa xác định (KintoSans?).",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Ảnh lip macro từng màu chưa có file riêng (chỉ nằm trong trang Color Chart/SKU) — cần ảnh swatch môi 01–08 để dựng lưới.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Chỉ có cut-out 01, 03, 06 được chọn; 02/04/05/07/08 cần cut-out nếu bài cần.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Trang Description core đã in 09 Sand Kiss / 10 Sand Pink NEW — bản Color Chart chỉ core cần làm lại?",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Main font Georgia (BX guide) thay bằng Constantia — chủ duyệt?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Mirror Dew Gloss): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lettering chrome 'mirror dew gloss' (m-ir-ror nối nét serif nghiêng, 'dew' script, 'gloss' serif) ánh kim loại.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #B04444 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Mirror Dew Gloss): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Mirror Dew Gloss): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Mirror Dew Gloss): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

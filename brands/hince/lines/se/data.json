@@ -1,0 +1,573 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "se",
+ "name": "hince Single Eyeshadow",
+ "catalog": "hince/hince_single_eyeshadow",
+ "product_type": "single eyeshadow",
+ "use_when": "Thiết kế ảnh SKU / thẻ sản phẩm trung tính cho phấn mắt 1 ô hince Single Eyeshadow (Blue Voyage, Chill Wave, Sand Vibe); mọi bài mang không khí mùa hè biển/vỏ sò thì dùng collection rgt_26ss_chill_voyage. Không dùng cho hince New Depth Single Eyeshadow (dòng khác).",
+ "aliases": [
+  "hince Single Eyeshadow",
+  "Single Eyeshadow",
+  "Single Eye Shadow",
+  "single eyeshadow hince",
+  "se",
+  "phấn mắt 1 ô hince",
+  "phấn mắt đơn hince",
+  "phấn mắt đơn 2-in-1",
+  "phấn mắt vỏ sò hince",
+  "Blue Voyage",
+  "blue voyage",
+  "Chill Wave",
+  "chill wave",
+  "Sand Vibe",
+  "sand vibe",
+  "SAND VIBE",
+  "CHILL WAVE",
+  "BLUE VOYAGE"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "",
+   "name": "Blue Voyage",
+   "hex": "#9CA7C9",
+   "hex_from": "lấy mẫu nửa vỏ sò trên cut-out Nukki 4129e3 (facts.json không có hex)",
+   "collection": "26' Chill Voyage",
+   "unit": "rgt_26ss_chill_voyage"
+  },
+  {
+   "code": "",
+   "name": "Chill Wave",
+   "hex": "#C7CDD3",
+   "hex_from": "facts.json",
+   "collection": "26' Chill Voyage",
+   "unit": "rgt_26ss_chill_voyage"
+  },
+  {
+   "code": "",
+   "name": "Sand Vibe",
+   "hex": "#DDA399",
+   "hex_from": "facts.json",
+   "collection": "26' Chill Voyage",
+   "unit": "rgt_26ss_chill_voyage"
+  }
+ ],
+ "story": "Phấn mắt 1 ô (1.7g) trong hộp acrylic trong vuông bo tròn, mặt phấn dập chữ hince. Cả 3 màu hiện có trong catalog đều là bản giới hạn 26' Chill Voyage (2-in-1: nửa trên màu nền, nửa dưới hình vỏ sò). Nguồn chỉ cho thấy phần bao bì và thẻ SKU; chưa có hệ thiết kế riêng của dòng ngoài Chill Voyage.",
+ "mood_keywords": [
+  "sạch sẽ, tinh gọn",
+  "white",
+  "Vỏ hộp trong suốt",
+  "chất phấn",
+  "ưu tiên sản phẩm làm trọng tâm"
+ ],
+ "signature": [
+  "Dòng chưa có look riêng ngoài 26' Chill Voyage: unit này chỉ giữ phần dùng chung — bao bì, thẻ SKU, cut-out; bài theo mùa dùng rgt_26ss_chill_voyage.",
+  "Bao bì: hộp acrylic trong vuông bo tròn lớn, nắp có tai nhỏ, ô phấn vuông; chữ 'hince' serif dập nổi trên mặt phấn.",
+  "Thẻ SKU nền trắng: hộp đóng nắp chính diện giữa khung, nằm trên phấn nghiền của chính 2 màu trong ô, bóng đổ mềm phía dưới.",
+  "Thẻ SKU kèm ảnh mắt: tên màu sans đậm HOA #222222 góc dưới trái, ảnh mắt trước/sau bên phải."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Single Eyeshadow/SKU/hince_Single_Eyeshadow_Chill_Voyage_SKU_SKU_SINGLE_EYESHADOW_26_CHILL_VOYAGE_*.png",
+   "what": "6 thẻ SKU 1000×1000 (3 màu × 2 kiểu): bố cục, màu chữ đo trên PNG."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Single Eyeshadow/Nukki/ (cut-out hộp: …blue-voyage…4129e3, …chill-wave…77925d, …sand-vibe…981a45; vệt quẹt: …cbe0da (Blue Voyage), …209c73 (Chill Wave), …45fc11 (Sand Vibe hồng), …8725fc (Sand Vibe nâu))",
+   "what": "cut-out hộp chính diện + vệt quẹt của 3 màu (Sand Vibe có 2 vệt: nâu + hồng)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Single Eyeshadow/Nukki/ (…shade-unconfirmed__hince-odd-spring…)",
+   "what": "8 cut-out ODD Spring (cùng hộp, mặt phấn 1 màu dập hince, sticker hoa) — chỉ dùng để xác nhận bao bì chung; không có trong facts.json"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "thẻ SKU (nền)",
+   "use": "nền thẻ SKU"
+  },
+  {
+   "role": "nền",
+   "hex": "#E5E6E6",
+   "from": "Nukki 4129e3 (thân hộp acrylic, lấy mẫu)",
+   "use": "tông hộp trong — không dùng làm nền chữ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#222222",
+   "from": "thẻ SKU _01 / SAND VIBE (lấy mẫu)",
+   "use": "tên màu sans đậm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#9CA7C9",
+   "from": "Nukki 4129e3 (vỏ sò Blue Voyage)",
+   "use": "màu Blue Voyage"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C7CDD3",
+   "from": "facts.json / Chill Wave",
+   "use": "màu Chill Wave"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DDA399",
+   "from": "facts.json / Sand Vibe",
+   "use": "màu Sand Vibe"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#888180",
+   "from": "Nukki 4129e3 / 981a45 (nửa trên ô phấn)",
+   "use": "nâu xám của nửa màu nền"
+  }
+ ],
+ "gradients": [],
+ "typography": [
+  {
+   "role": "shade name (thẻ SKU kèm ảnh mắt)",
+   "font_original": "sans đậm HOA (PNG gộp, đo bằng mắt)",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44.0,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#222222",
+   "effects": "none",
+   "sample": "SAND VIBE",
+   "from": "SKU_…_SAND_VIBE_01.png"
+  },
+  {
+   "role": "shade name (thẻ SKU trên phấn)",
+   "font_original": "serif đậm (PNG gộp, đo bằng mắt)",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65.0,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#699BC0",
+   "effects": "màu xanh này là của Chill Voyage; ngoài CV dùng #222222",
+   "sample": "Sand Vibe",
+   "from": "SKU_…_SAND_VIBE.png"
+  },
+  {
+   "role": "caption (loại sản phẩm)",
+   "font_original": "không có trong nguồn dòng (dùng cùng họ với tên màu)",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26.0,
+   "tracking": 40,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#222222",
+   "effects": "chữ từ catalog: PRODUCT TYPE + VOLUME; feed ≥ 18 px, story ≥ 20 px",
+   "sample": "PHẤN MẮT 1 Ô · 1.7G",
+   "from": "facts.json catalog"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "hince_pan_emboss",
+   "text": "hince (dập trên mặt phấn)",
+   "desc": "Chữ hince serif thường dập nổi nhẹ ngang giữa mặt phấn — là một phần của sản phẩm, chỉ xuất hiện qua cut-out.",
+   "asset": null,
+   "variants": [],
+   "font_original": "Logotype hince",
+   "recipe": "Không dựng lại; dùng cut-out sản phẩm. Logo trên ảnh dùng brand logotype.",
+   "ai_prompt": "Clear rounded-square acrylic eyeshadow compact seen from the front, square pan with the lowercase serif word 'hince' softly embossed across the middle.",
+   "when": "Mọi ảnh sản phẩm.",
+   "dont": [
+    "không vẽ lại chữ dập",
+    "không thêm lettering mùa (Chill Voyage) vào bài dòng"
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "texture_swipe_blue_voyage",
+   "name": "Vệt quẹt Blue Voyage",
+   "type": "texture",
+   "asset": "assets/se__element__texture_swipe_blue_voyage.webp",
+   "desc": "Vệt quẹt xanh lavender nhũ.",
+   "spec": "900×737 px, vệt chéo trên trái → dưới phải; rộng 400–560 @1080.",
+   "when": "Thẻ SKU Blue Voyage.",
+   "placement": "sau nửa trên/bên của hộp; không chạm chữ",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_swipe_chill_wave",
+   "name": "Vệt quẹt Chill Wave",
+   "type": "texture",
+   "asset": "assets/se__element__texture_swipe_chill_wave.webp",
+   "desc": "Vệt nhũ bạc ánh xanh.",
+   "spec": "900×767 px; vệt bạc nhạt, trên nền trắng cần bóng/viền tối của hộp để tách.",
+   "when": "Thẻ SKU Chill Wave.",
+   "placement": "sau hộp; không chạm chữ",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_swipe_sand_vibe",
+   "name": "Vệt quẹt Sand Vibe (ô hồng)",
+   "type": "texture",
+   "asset": "assets/se__element__texture_swipe_sand_vibe.webp",
+   "desc": "Vệt hồng cát của ô dưới (vỏ sò).",
+   "spec": "900×900 px.",
+   "when": "Thẻ SKU Sand Vibe.",
+   "placement": "sau hộp, lệch dưới phải; không chạm chữ",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_swipe_sand_vibe_brown",
+   "name": "Vệt quẹt Sand Vibe (ô nâu)",
+   "type": "texture",
+   "asset": "assets/se__element__texture_swipe_sand_vibe_brown.webp",
+   "desc": "Vệt nâu nhũ của ô trên; Sand Vibe là hộp 2 màu nên dùng cùng vệt hồng.",
+   "spec": "887×900 px.",
+   "when": "Thẻ SKU Sand Vibe.",
+   "placement": "sau hộp, lệch trên trái; không chạm chữ",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_on_powder",
+   "name": "Hộp trên phấn",
+   "type": "frame",
+   "asset": "assets/se__element__spec_product_on_powder.webp",
+   "desc": "Bố cục thẻ SKU: hộp chính diện giữa khung, phấn của chính màu đó lan ra hai bên chéo.",
+   "spec": "Hộp rộng ≈ 0.36 khung (thẻ 1000: 360 px), phấn tràn ≈ 0.55 khung, lệch chéo trên trái → dưới phải; nền #FFFFFF.",
+   "when": "Thẻ SKU / ảnh chính.",
+   "placement": "giữa khung",
+   "svg": "assets/se__element__spec_product_on_powder.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ ô phấn mắt tối giản (SINGLE EYESHADOW)",
+   "type": "frame",
+   "asset": "assets/se__element__kit_pan_grid.webp",
+   "svg": "assets/se__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ ô phấn đánh số mảnh 01–08 giúp trình bày công thức tán màu mắt sạch đẹp chuẩn Hàn.",
+   "spec": "Viền mảnh 0.8 px, ô màu pha nhẹ theo bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) trên Feed 4:5",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (SINGLE EYESHADOW)",
+   "type": "label",
+   "asset": "assets/se__element__kit_callout_pointer.webp",
+   "svg": "assets/se__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng chia tiêu đề và mô tả ngắn.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng.",
+   "when": "Chú thích từng ô phấn hoặc chất phấn trên ảnh macro",
+   "placement": "Trỏ trực tiếp từ ô phấn sang mô tả ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "sku_card",
+   "name": "Thẻ SKU trên phấn",
+   "format": "1x1",
+   "ref": "refs/se__ref__sku_card_on_powder.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4111,
+     "y": 0.037,
+     "w": 0.1778,
+     "h": 0.0519,
+     "px": [
+      444,
+      40,
+      192,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "hince"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.2,
+     "y": 0.1185,
+     "w": 0.6,
+     "h": 0.6519,
+     "px": [
+      216,
+      128,
+      648,
+      704
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "hộp trên phấn"
+    },
+    {
+     "name": "tên",
+     "x": 0.2963,
+     "y": 0.8593,
+     "w": 0.4,
+     "h": 0.0815,
+     "px": [
+      320,
+      928,
+      432,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tên màu"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "tên đúng facts.json",
+    "chữ (tên, caption) nằm trên nền trắng sạch: không có vệt phấn hay sản phẩm đè lên/nằm dưới",
+    "nhiều màu trong 1 khung: xếp so le (hộp một bên, tên một bên), vệt quẹt không chồng sang cột/hàng khác"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "sku_card_eye",
+   "name": "Thẻ SKU + ảnh mắt",
+   "format": "1x1",
+   "ref": "refs/se__ref__sku_card_eye_new.webp",
+   "zones": [
+    {
+     "name": "sản phẩm",
+     "x": 0.2556,
+     "y": 0.0222,
+     "w": 0.5963,
+     "h": 0.6,
+     "px": [
+      276,
+      24,
+      644,
+      648
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "hộp trên phấn"
+    },
+    {
+     "name": "tên",
+     "x": 0.0444,
+     "y": 0.837,
+     "w": 0.2667,
+     "h": 0.0593,
+     "px": [
+      48,
+      904,
+      288,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "SAND VIBE"
+    },
+    {
+     "name": "các ảnh mắt",
+     "x": 0.3556,
+     "y": 0.7333,
+     "w": 0.6,
+     "h": 0.2148,
+     "px": [
+      384,
+      792,
+      648,
+      232
+     ],
+     "grid_cols": "col 5–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ảnh mắt trước/sau"
+    }
+   ],
+   "rules": [
+    "tên sans đậm HOA #222222"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Hộp đóng nắp chính diện, acrylic trong; bóng đổ mềm.",
+  "model": "Không có trong nguồn dòng (ảnh model đều thuộc Chill Voyage / ODD Spring).",
+  "background": "Trắng.",
+  "light": "Studio đều, trung tính.",
+  "props": "Chỉ phấn nghiền / vệt quẹt của chính màu."
+ },
+ "copy_voice": "Ngắn, mô tả sản phẩm theo catalog (loại sản phẩm, khối lượng, tên màu tiếng Anh); giọng theo mùa lấy từ collection.",
+ "do": [
+  "Dùng đúng vệt quẹt của từng màu.",
+  "Tên màu đúng facts.json (Blue Voyage, Chill Wave, Sand Vibe).",
+  "Bài mùa hè / biển → rgt_26ss_chill_voyage."
+ ],
+ "dont": [
+  "Không tự dựng look riêng cho dòng.",
+  "Không dùng script 'Chill Voyage', vỏ sò minh họa, sticker ở bài dòng.",
+  "Không nhầm với hince New Depth Single Eyeshadow (V006, V007, SG001…)."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/se__ref__sku_card_on_powder.webp",
+   "shows": "Thẻ SKU Sand Vibe trên phấn (bản Chill Voyage)"
+  },
+  {
+   "file": "refs/se__ref__sku_card_eye_new.webp",
+   "shows": "Thẻ SKU + ảnh mắt, tên sans đậm"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout sku_card (3 màu, so le zigzag)",
+    "products ×3",
+    "texture_swipe blue_voyage, chill_wave, sand_vibe + sand_vibe_brown",
+    "logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout sku_card (9:16)",
+    "product sand_vibe",
+    "texture_swipe_sand_vibe + sand_vibe_brown",
+    "logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Không có Description/Extra của dòng ngoài Chill Voyage và ODD Spring → chưa có typography, bảng màu, layout riêng của dòng; cần xác nhận dòng có hệ thiết kế core hay luôn theo collection.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "ODD Spring (8 cut-out, PDF/PPTX trong Extra, ảnh concept) không có trong facts.json và plan — có cần unit collection không?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Blue Voyage không có hex trong facts.json (đã lấy mẫu #9CA7C9 trên cut-out).",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font tên màu trên thẻ SKU chỉ đo bằng mắt (PNG gộp); PSD SKU 1.76 GB là file Chill Voyage, chưa trích.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Thẻ SKU chính thức dùng logo và tên màu xanh #699BC0 của Chill Voyage — bản trung tính trong template là đề xuất từ thẻ _01 (tên #222222).",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Single Eyeshadow): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Dòng chưa có look riêng ngoài 26' Chill Voyage: unit này chỉ giữ phần dùng chung — bao bì, thẻ SKU, cut-out; b.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #DDA399 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Single Eyeshadow): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Single Eyeshadow): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Single Eyeshadow): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

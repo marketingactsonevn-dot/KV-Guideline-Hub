@@ -1,0 +1,1182 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "tdrb",
+ "name": "hince True Dimension Radiance Balm",
+ "catalog": "hince/hince_true_dimension_radiance_balm",
+ "product_type": "highlighter / blush balm stick (sáp trang điểm bắt sáng dạng thỏi, 10g)",
+ "use_when": "Thiết kế ảnh/video cho hince True Dimension Radiance Balm màu core LT003 Gleaming, TP006 Lil Mauve (look 'Shelly glow' nắp bạc); LT001/TP002/TP003 đọc collection tdrb_glow_up; TP001/TP005 đọc collection Chill Voyage.",
+ "aliases": [
+  "hince True Dimension Radiance Balm",
+  "True Dimension Radiance Balm",
+  "Radiance Balm",
+  "radiance balm hince",
+  "TDRB",
+  "Volume Glow Stick",
+  "glow stick hince",
+  "thỏi bắt sáng hince",
+  "sáp bắt sáng hince",
+  "highlighter hince",
+  "má hồng thỏi hince",
+  "sáp trang điểm hince",
+  "Shelly glow",
+  "Shelly Glow",
+  "shellyglow",
+  "New colors",
+  "NEW 3 COLORS",
+  "LT003",
+  "Gleaming",
+  "TP006",
+  "Lil Mauve",
+  "Lil mauve",
+  "LT001",
+  "Light",
+  "TP002",
+  "Dawn Ray",
+  "TP003",
+  "Tender Room",
+  "TP001",
+  "Clear",
+  "TP005",
+  "Shelly Pink",
+  "Inner Glow"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "LT003",
+   "name": "Gleaming",
+   "hex": "#DECCDC",
+   "hex_from": "facts.json (core)"
+  },
+  {
+   "code": "TP006",
+   "name": "Lil Mauve",
+   "hex": "#C84B71",
+   "hex_from": "facts.json (core)"
+  }
+ ],
+ "story": "True Dimension Radiance Balm là thỏi sáp bắt sáng (Volume Glow Stick) cho làn da rạng rỡ từ bên trong, dùng làm highlighter hoặc má hồng. Bộ màu mới 'Shelly glow' lấy cảm hứng từ ánh phản chiếu của vỏ sò ngọc trai: nền xà cừ tím-hồng, chữ script trắng có lấp lánh, thỏi nắp bạc. Mỗi màu được giới thiệu bằng dải màu gradient mang tên màu, đối tượng da và vai trò (HIGHLIGHTER / MÁ HỒNG).",
+ "mood_keywords": [
+  "ánh ngọc trai",
+  "Ánh xà cừ",
+  "tím lilac",
+  "tím mauve",
+  "Ánh xà cừ ngũ sắc",
+  "Tỏa sáng từ bên trong",
+  "lấp lánh dịu nhẹ",
+  "Tông lạnh"
+ ],
+ "signature": [
+  "Lettering script 'Shelly glow' trắng, nét hairline cực mảnh có 3 ngôi sao lấp lánh, trên nền xà cừ tím-hồng (vỏ sò ngọc trai)",
+  "Dải màu gradient ngang theo shade (từ màu shade sang hồng trắng #F8EFF0): tên màu caps sans đậm trắng + pill trắng 'cho da tông …' + nhãn vai trò HIGHLIGHTER / MÁ HỒNG căn phải",
+  "Pill POINT mauve #C279A5 bo tròn có bóng, chữ serif đậm trắng; hashtag đậm mauve #B9699C (#VolumeGlowStick, #NaturalFinish, #SlimFitTexture)",
+  "Badge oval chữ serif nghiêng: BEST (nền trắng viền lilac) / NEW, MỚI (nền mâm xôi #B00F45 chữ trắng)",
+  "Tiêu đề serif caps (NEW 3 COLORS mauve #B14B8C, HƯỚNG DẪN CHỌN MÀU xám #3C3B39) + dòng nhỏ sans caps TRUE DIMENSION RADIANCE BALM",
+  "Thỏi trắng nắp bạc, đầu sáp vát tròn; vệt sáp có hạt nhũ mịn"
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince True Dimension Radiance Balm/Description/ (34 JPG New_colors_Long_ver_Shopee_CUT_VIE___Shelly_Glow__01_01–07_04, 2000 px)",
+   "what": "toàn bộ look Shelly glow (flattened JPG — font chưa xác minh): bìa, tab 3 màu, POINT, dải màu, hướng dẫn chọn màu"
+  },
+  {
+   "file": "research/_psd/hince/hince_True_Dimension_Radiance_Balm_Description_VIE_New_colors_Long_ver_4e925a",
+   "what": "PDF Long ver (raster, không có text layer)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince True Dimension Radiance Balm/Description/hince_True_Dimension_Radiance_Balm_Description_VIE_New_colors_Long_ver_new3__VN__Full.psb",
+   "what": "PSB 3.7 GB — vượt giới hạn trích xuất 2.5 GB, chưa đọc layer"
+  },
+  {
+   "file": "research/_psd/hince/hince_True_Dimension_Radiance_Balm_SKU_nh_Ch_nh_800x800_3c9082",
+   "what": "SKU 800: Constantia 40 caps #FFF9FA (INNER GLOW / SLIM-FITTING TEXTURE / DELICATE & SHEER COLORS / MULTI-USAGE), Akkurat 20–21"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince True Dimension Radiance Balm/Nukki/",
+   "what": "cut-out LT003, TP006 (nắp bạc) + vệt sáp"
+  },
+  {
+   "file": "research/hince/hince_true_dimension_radiance_balm/facts.json",
+   "what": "core = LT003, TP006; Glow Up = LT001/TP002/TP003; 26' Chill Voyage = TP001/TP005"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#DAC6CF",
+   "from": "Shelly_Glow__01_01 pixel (20,20) — nền xà cừ",
+   "use": "nền bìa ngọc trai"
+  },
+  {
+   "role": "nền",
+   "hex": "#E0D6DC",
+   "from": "Shelly_Glow__01_01 pixel (1000,1900)",
+   "use": "phần sáng của nền xà cừ"
+  },
+  {
+   "role": "nền",
+   "hex": "#C8AFB2",
+   "from": "Shelly_Glow__01_01 pixel (1000,150)",
+   "use": "vân tối của nền xà cừ"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCF5FC",
+   "from": "Shelly_Glow__02_04 pixel (1000,2100)",
+   "use": "nền trang trắng-lilac"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#C279A5",
+   "from": "Shelly_Glow__02_04 POINT pill fill (1000,80)",
+   "use": "pill POINT"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B9699C",
+   "from": "Shelly_Glow__02_04 hashtag darkest 3%",
+   "use": "Hashtag"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#B14B8C",
+   "from": "Shelly_Glow__01_03 'NEW 3 COLORS' darkest 5%",
+   "use": "tiêu đề serif caps"
+  },
+  {
+   "role": "chữ",
+   "hex": "#BA6A9D",
+   "from": "Shelly_Glow__01_03 small caps line",
+   "use": "TRUE DIMENSION RADIANCE BALM nhỏ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#3C3B39",
+   "from": "Shelly_Glow__03_06 'HƯỚNG DẪN CHỌN MÀU'",
+   "use": "tiêu đề/body xám"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CEB5D2",
+   "from": "Shelly_Glow__04_02 pixel (20,1150) — đầu dải GLEAMING",
+   "use": "dải màu LT003"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D34B73",
+   "from": "Shelly_Glow__04_04 pixel (20,1150) — đầu dải LIL MAUVE",
+   "use": "dải màu TP006"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F8EFF0",
+   "from": "Shelly_Glow__04_02 pixel (1950,60)",
+   "use": "điểm cuối mọi dải màu"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#B00F45",
+   "from": "Shelly_Glow__04_04 NEW oval fill",
+   "use": "badge oval NEW / MỚI"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#CBB4CC",
+   "from": "Shelly_Glow__04_02 BEST oval outline/text",
+   "use": "viền + chữ badge BEST trên Gleaming"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#C2A6BF",
+   "from": "Shelly_Glow__01_04 tab GLEAMING flat fill (rows 594–759, left half)",
+   "use": "tab + pill màu Gleaming, chữ trắng"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#DF6782",
+   "from": "Shelly_Glow__01_04 tab SHELLY PINK flat fill",
+   "use": "chỉ tham khảo (TP005 thuộc Chill Voyage)"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8F6F9",
+   "from": "Shelly_Glow__01_04 descriptor box GLEAMING",
+   "use": "ô mô tả dưới tab Gleaming"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCF0F2",
+   "from": "Shelly_Glow__01_04 descriptor box (pink column)",
+   "use": "ô mô tả dưới tab hồng/mauve"
+  },
+  {
+   "role": "chữ",
+   "hex": "#685166",
+   "from": "Shelly_Glow__01_04 descriptor GLEAMING",
+   "use": "mô tả màu Gleaming"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5D1328",
+   "from": "Shelly_Glow__01_04 descriptor LIL MAUVE",
+   "use": "mô tả màu Lil Mauve"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Dải màu shade GLEAMING",
+   "stops": [
+    [
+     "#CEB5D2",
+     0
+    ],
+    [
+     "#F8EFF0",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "Shelly_Glow__04_02 pixels (20,1150) → (1950,1150)"
+  },
+  {
+   "name": "Dải màu shade LIL MAUVE",
+   "stops": [
+    [
+     "#D34B73",
+     0
+    ],
+    [
+     "#F9EFEF",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "Shelly_Glow__04_04 pixels (20,1150) → (1950,1150)"
+  },
+  {
+   "name": "Nền ngọc trai (CSS)",
+   "stops": [
+    [
+     "#DAC6CF",
+     0
+    ],
+    [
+     "#E0D6DC",
+     45
+    ],
+    [
+     "#C8AFB2",
+     75
+    ],
+    [
+     "#E0D6DC",
+     100
+    ]
+   ],
+   "angle": 160,
+   "from": "Shelly_Glow__01_01 samples; stop positions by eye"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề phân mục (serif, in hoa)",
+   "font_original": "unverified (flattened JPG; by eye Constantia-like serif caps)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 88,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#B14B8C",
+   "effects": "none",
+   "sample": "NEW 3 COLORS",
+   "from": "Shelly_Glow__01_03 (by eye)"
+  },
+  {
+   "role": "Tên dòng sản phẩm in hoa cỡ nhỏ",
+   "font_original": "unverified (by eye regular grotesk caps)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 20,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#BA6A9D",
+   "effects": "under the serif title",
+   "sample": "TRUE DIMENSION RADIANCE BALM",
+   "from": "Shelly_Glow__01_03 (by eye)"
+  },
+  {
+   "role": "Chữ trong nhãn pill POINT",
+   "font_original": "unverified (by eye bold serif caps)",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34,
+   "tracking": 0,
+   "leading": 1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "inside pill #C279A5 ≈173×65 @1080, soft drop shadow",
+   "sample": "POINT 1",
+   "from": "Shelly_Glow__02_04 (by eye)"
+  },
+  {
+   "role": "Tiêu đề chính dạng hashtag",
+   "font_original": "unverified (by eye bold geometric grotesk)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 74,
+   "tracking": -10,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#B9699C",
+   "effects": "none",
+   "sample": "#VolumeGlowStick",
+   "from": "Shelly_Glow__02_04 (by eye)"
+  },
+  {
+   "role": "body",
+   "font_original": "unverified (by eye regular grotesk)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": -10,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#3C3B39",
+   "effects": "centred",
+   "sample": "Thanh bắt sáng Volume Glow Stick mang đến làn da rạng rỡ",
+   "from": "Shelly_Glow__02_04 (by eye)"
+  },
+  {
+   "role": "Tên màu trên dải màu",
+   "font_original": "unverified (by eye bold grotesk caps)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 42,
+   "tracking": 0,
+   "leading": 1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on the dark end of the shade band",
+   "sample": "LIL MAUVE",
+   "from": "Shelly_Glow__04_04 (by eye)"
+  },
+  {
+   "role": "Nhãn viên nang trên dải màu",
+   "font_original": "unverified (by eye medium grotesk)",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1,
+   "case": "sentence",
+   "color": "#D24B71",
+   "effects": "white pill radius = height/2, padding 0 22px, text colour = band colour",
+   "sample": "cho da tông lạnh",
+   "from": "Shelly_Glow__04_04 (by eye; Gleaming pill text #CDB4D1)"
+  },
+  {
+   "role": "Nhãn vai trò trên dải màu",
+   "font_original": "unverified (by eye regular grotesk caps)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 20,
+   "leading": 1,
+   "case": "upper",
+   "color": "#D24B72",
+   "effects": "right-aligned on the pale end (HIGHLIGHTER on Gleaming #C2A6BF)",
+   "sample": "MÁ HỒNG",
+   "from": "Shelly_Glow__04_04 (by eye)"
+  },
+  {
+   "role": "Huy hiệu hình oval",
+   "font_original": "unverified (by eye italic serif)",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": 0,
+   "leading": 1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "oval ≈140×70 @1080; NEW/MỚI fill #B00F45 white text; BEST fill #FFFFFF, 2 px outline + text #CBB4CC",
+   "sample": "NEW",
+   "from": "Shelly_Glow__04_02 / 04_04 (by eye)"
+  },
+  {
+   "role": "Tiêu đề hướng dẫn (serif, in hoa)",
+   "font_original": "unverified (by eye Constantia-like)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 82,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#3C3B39",
+   "effects": "none",
+   "sample": "HƯỚNG DẪN CHỌN MÀU",
+   "from": "Shelly_Glow__03_06 (by eye)"
+  },
+  {
+   "role": "Tên màu trên tab",
+   "font_original": "unverified (by eye serif caps)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on shade-coloured tab header",
+   "sample": "GLEAMING",
+   "from": "Shelly_Glow__01_04 (by eye)"
+  },
+  {
+   "role": "Mô tả ngắn trên tab",
+   "font_original": "unverified (by eye grotesk bold + regular)",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 0,
+   "leading": 1.35,
+   "case": "sentence",
+   "color": "#685166",
+   "effects": "first line bold, second regular",
+   "sample": "Ánh nhũ ngọc trai tím lilac nhẹ nhàng",
+   "from": "Shelly_Glow__01_04 (by eye)"
+  },
+  {
+   "role": "Chữ ưu điểm in hoa (SKU)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#FFF9FA",
+   "effects": "on photo",
+   "sample": "INNER GLOW",
+   "from": "3c9082 / SKU 800 (Constantia 40 @800)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "shelly_glow_script",
+   "text": "Shelly glow",
+   "desc": "Script trang trọng nghiêng (copperplate), 'Shelly' dòng 1 và 'glow' dòng 2 lệch phải, nét hairline cực mảnh và nét nhấn dày, đuôi chữ S và g kéo dài; màu trắng #FFFFFF; 3 ngôi sao lấp lánh 4 cánh nhỏ quanh chữ. Bản chính là crop kèm nền xà cừ (mép làm mờ); bản trắng trong suốt mất một phần nét hairline.",
+   "asset": "assets/tdrb__lettering__shelly_glow_on_pearl.webp",
+   "variants": [
+    "assets/tdrb__lettering__shelly_glow_script_white.webp"
+   ],
+   "font_original": "Lettering chữ viết tay thiết kế riêng (JPG đã gộp layer)",
+   "recipe": "Script copperplate (gần DFVN Indulge Script trong kit), 'Shelly' + 'glow' 2 dòng, dòng 2 lệch phải 30%, màu #FFFFFF, thêm 3 sao 4 cánh trắng Ø 3–5% chiều rộng chữ, glow trắng 6 px 40%.",
+   "ai_prompt": "Elegant white copperplate script lettering 'Shelly' above 'glow' offset to the right, ultra-thin hairlines and swelling strokes with long swashes, three tiny four-point sparkle stars around it, on an iridescent mother-of-pearl lilac and pink shell texture; luxury Korean beauty style.",
+   "when": "Bìa, hero của bộ màu Shelly glow; đặt trên nền xà cừ.",
+   "dont": [
+    "Không đặt bản trắng trên nền sáng",
+    "Không gõ lại bằng font script bất kỳ",
+    "Không dùng cho màu Glow Up (LT001/TP002/TP003)"
+   ],
+   "svg": "assets/tdrb__lettering__shelly_glow_on_pearl.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#C6BAC2), 0 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/tdrb__lettering__shelly_glow_script_white.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "pill_point",
+   "name": "Pill POINT sắc mauve",
+   "type": "pill",
+   "asset": "assets/tdrb__element__pill_point_mauve.webp",
+   "desc": "Viên nang mauve bóng nhẹ có bóng đổ, chữ 'POINT 1' serif đậm trắng (key từ nền trắng-lilac).",
+   "spec": "≈320×120 @2000 (≈173×65 @1080); fill #C279A5, highlight trên sáng hơn; radius = H/2; chữ Constantia Bold 34 px trắng; drop shadow 0 4px 10px rgba(150,80,120,.25).",
+   "when": "Đầu mỗi khối lợi ích.",
+   "placement": "căn giữa trên, trên hashtag 30–40 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_band",
+   "name": "Dải màu theo shade",
+   "type": "tab",
+   "asset": "assets/tdrb__element__spec_shade_band.webp",
+   "desc": "Dải ngang full-bleed gradient từ màu shade sang hồng trắng: tên màu caps đậm trắng trái, pill trắng 'cho da tông …' giữa, vai trò HIGHLIGHTER/MÁ HỒNG căn phải.",
+   "spec": "Cao ≈0.085W (≈92 px @1080); gradient 90° shade-start → #F8EFF0; tên màu Be Vietnam Pro Bold 42 px #FFFFFF tại x 0.065W; pill trắng cao 54 px radius 27, chữ 30 px màu = màu band; vai trò 30 px caps căn phải lề 0.06W.",
+   "when": "Mở đầu khối giới thiệu từng màu.",
+   "placement": "full-bleed, phía trên ảnh vệt sáp + ảnh da",
+   "svg": "assets/tdrb__element__spec_shade_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "oval_badge",
+   "name": "Badge oval BEST / NEW / MỚI",
+   "type": "badge",
+   "asset": "assets/tdrb__element__spec_oval_badge.webp",
+   "desc": "Oval nằm ngang có viền đôi mảnh, chữ serif nghiêng caps.",
+   "spec": "≈140×70 @1080; NEW/MỚI: fill #B00F45, chữ #FFFFFF; BEST: fill #FFFFFF, viền 2 px + chữ #CBB4CC (Gleaming) hoặc màu shade; Constantia Italic 36 px; bóng mờ 0 3px 8px rgba(0,0,0,.12).",
+   "when": "Đánh dấu màu mới / bán chạy trên ảnh vệt sáp.",
+   "placement": "góc trên-trái ảnh vệt sáp, lề 4%",
+   "svg": "assets/tdrb__element__spec_oval_badge.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_tab_card",
+   "name": "Thẻ tab màu",
+   "type": "card",
+   "asset": "assets/tdrb__element__spec_shade_tab_card.webp",
+   "desc": "Cột 1/3 rộng: ảnh macro sáp trên, tab màu shade có tên serif caps trắng, ô hồng nhạt chứa mô tả 2 dòng.",
+   "spec": "Tab cao ≈0.06W fill phẳng màu shade (Gleaming #C2A6BF, Lil Mauve #D34B73); ô mô tả nền #F8F6F9 / #FCF0F2, chữ 24 px dòng 1 đậm màu shade đậm (#685166 / #5D1328).",
+   "when": "Giới thiệu bộ màu.",
+   "placement": "3 cột khít nhau ở nửa trái, tiêu đề NEW … COLORS ở nửa phải",
+   "svg": "assets/tdrb__element__spec_shade_tab_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "balm_swatch",
+   "name": "Vệt sáp theo màu (Nukki)",
+   "type": "texture",
+   "asset": "assets/tdrb__texture__TP006_lil_mauve_swatch.webp",
+   "desc": "Vệt sáp kéo có hạt nhũ, đúng màu LT003 / TP006 (trong assets).",
+   "spec": "PNG ≤1200 px; dùng nguyên màu.",
+   "when": "Mọi bố cục có tên màu.",
+   "placement": "sau sản phẩm hoặc nửa trái khối màu",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_gradient_transition",
+   "name": "Dải chuyển sắc hiệu ứng (TRUE DIMENSION R)",
+   "type": "bar",
+   "asset": "assets/tdrb__element__kit_gradient_transition.webp",
+   "svg": "assets/tdrb__element__kit_gradient_transition.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Dải chuyển sắc mềm kèm mũi tên trắng tinh tế — chuẩn bố cục Half-Moon Cheek HQ của hince.",
+   "spec": "Gradient ngang mượt theo màu chủ đạo dòng, chữ serif trắng.",
+   "when": "Chân ảnh cận kết cấu má hồng / sáp bắt sáng trên da",
+   "placement": "Chân khối ảnh cận ở lớp L3"
+  },
+  {
+   "id": "kit_frosted_3point",
+   "name": "Thẻ 3 chỉ số kính mờ (TRUE DIMENSION R)",
+   "type": "card",
+   "asset": "assets/tdrb__element__kit_frosted_3point.webp",
+   "svg": "assets/tdrb__element__kit_frosted_3point.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thẻ kính trắng 01 · 02 · 03 thanh lịch chuẩn detail page hince HQ.",
+   "spec": "Bo 18 px, số Constantia mảnh, vạch ngăn 0.9 px.",
+   "when": "Chân ảnh sản phẩm liệt kê 3 ưu điểm cốt lõi",
+   "placement": "Chân bố cục 4:5 hoặc 1:1 ở lớp L2/L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "cover_shelly_glow",
+   "name": "Bìa Shelly glow",
+   "format": "4x5",
+   "ref": "refs/tdrb__ref__shelly_glow_cover.webp",
+   "zones": [
+    {
+     "name": "Nền ngọc trai",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền vân xà cừ ánh ngũ sắc"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.1222,
+     "y": 0.1541,
+     "w": 0.7556,
+     "h": 0.3496,
+     "px": [
+      132,
+      208,
+      816,
+      472
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ viết tay script 'Shelly Glow' màu trắng kèm hiệu ứng lấp lánh",
+     "layer_note": "L3 đặt trên: pearl ground (L0)"
+    },
+    {
+     "name": "Nội dung câu chuyện",
+     "x": 0.0667,
+     "y": 0.5748,
+     "w": 0.8667,
+     "h": 0.3319,
+     "px": [
+      72,
+      776,
+      936,
+      448
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Câu chuyện bộ sưu tập Shelly Glow 2 đoạn",
+     "layer_note": "L3 đặt trên: pearl ground (L0)"
+    },
+    {
+     "name": "dòng mở đầu",
+     "x": 0.2556,
+     "y": 0.9422,
+     "w": 0.4889,
+     "h": 0.0356,
+     "px": [
+      276,
+      1272,
+      528,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Giới thiệu 3 màu sắc cool-tone mới",
+     "layer_note": "L3 đặt trên: pearl ground (L0)"
+    }
+   ],
+   "rules": [
+    "Không đặt sản phẩm đè lên lettering",
+    "Chữ body xám đậm trên vùng xà cừ sáng"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1399,
+    1600
+   ]
+  },
+  {
+   "id": "shade_band_block",
+   "name": "Khối dải màu",
+   "format": "4x5",
+   "ref": "refs/tdrb__ref__color_shade_bands.webp",
+   "zones": [
+    {
+     "name": "dải màu (band)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.083,
+     "px": [
+      0,
+      0,
+      1080,
+      112
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "shade_band"
+    },
+    {
+     "name": "swatch màu",
+     "x": 0.0,
+     "y": 0.083,
+     "w": 0.4889,
+     "h": 0.403,
+     "px": [
+      0,
+      112,
+      528,
+      544
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "ảnh vệt sáp + oval_badge"
+    },
+    {
+     "name": "Làn da",
+     "x": 0.4889,
+     "y": 0.083,
+     "w": 0.5111,
+     "h": 0.403,
+     "px": [
+      528,
+      112,
+      552,
+      544
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ảnh da/mắt đã đánh"
+    }
+   ],
+   "rules": [
+    "Mỗi màu một khối, xếp chồng dọc",
+    "Band luôn full-bleed"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1458,
+    1600
+   ]
+  },
+  {
+   "id": "point_hashtag",
+   "name": "Khối POINT + hashtag",
+   "format": "4x5",
+   "ref": "refs/tdrb__ref__point_pill_hashtag.webp",
+   "zones": [
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.4111,
+     "y": 0.0178,
+     "w": 0.1778,
+     "h": 0.0593,
+     "px": [
+      444,
+      24,
+      192,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "pill_point"
+    },
+    {
+     "name": "Hashtag",
+     "x": 0.1,
+     "y": 0.1007,
+     "w": 0.8,
+     "h": 0.0711,
+     "px": [
+      108,
+      136,
+      864,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Tiêu đề chính dạng hashtag"
+    },
+    {
+     "name": "body",
+     "x": 0.1,
+     "y": 0.1778,
+     "w": 0.8,
+     "h": 0.083,
+     "px": [
+      108,
+      240,
+      864,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "body 2 dòng"
+    },
+    {
+     "name": "các ảnh",
+     "x": 0.0444,
+     "y": 0.3022,
+     "w": 0.9111,
+     "h": 0.6459,
+     "px": [
+      48,
+      408,
+      984,
+      872
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh da trước/sau"
+    }
+   ],
+   "rules": [
+    "Nền #FCF5FC",
+    "Mọi chữ căn giữa"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1481,
+    1600
+   ]
+  },
+  {
+   "id": "new_colors_tabs",
+   "name": "Tab bộ màu",
+   "format": "16x9",
+   "ref": "refs/tdrb__ref__new_colors_tabs.webp",
+   "zones": [
+    {
+     "name": "Thẻ 1",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.3325,
+     "h": 0.9699,
+     "px": [
+      0,
+      0,
+      532,
+      1288
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cột GLEAMING (swatch + thanh màu + chữ + thẻ pill)"
+    },
+    {
+     "name": "Thẻ 2",
+     "x": 0.3325,
+     "y": 0.0,
+     "w": 0.335,
+     "h": 0.9699,
+     "px": [
+      532,
+      0,
+      536,
+      1288
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cột SHELLY PINK (swatch + thanh màu + chữ + nhãn viên nang)"
+    },
+    {
+     "name": "Thẻ 3",
+     "x": 0.6675,
+     "y": 0.0,
+     "w": 0.3325,
+     "h": 0.9699,
+     "px": [
+      1068,
+      0,
+      532,
+      1288
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cột LIL MAUVE (swatch + thanh màu + chữ + thẻ pill)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.0,
+     "y": 0.4337,
+     "w": 1.0,
+     "h": 0.1386,
+     "px": [
+      0,
+      576,
+      1600,
+      184
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Thanh tiêu đề màu GLEAMING | SHELLY PINK | LIL MAUVE",
+     "layer_note": "L3 đặt trên: tab 1 (L1), tab 2 (L1), tab 3 (L1)"
+    },
+    {
+     "name": "các đoạn mô tả",
+     "x": 0.0275,
+     "y": 0.6084,
+     "w": 0.945,
+     "h": 0.1687,
+     "px": [
+      44,
+      808,
+      1512,
+      224
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Shade descriptions and BẮT SÁNG / MÁ HỒNG category labels",
+     "layer_note": "L3 đặt trên: tab 1 (L1), tab 2 (L1), tab 3 (L1)"
+    },
+    {
+     "name": "Thẻ tab",
+     "x": 0.0275,
+     "y": 0.7892,
+     "w": 0.945,
+     "h": 0.1325,
+     "px": [
+      44,
+      1048,
+      1512,
+      176
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "3 nhãn pill bo tròn gợi ý phù hợp tông lạnh",
+     "layer_note": "L4 đặt trên: tab 1 (L1), tab 2 (L1), tab 3 (L1)"
+    }
+   ],
+   "rules": [
+    "Chỉ ghi số màu đúng với bố cục (core = 2 màu)"
+   ],
+   "target_format": "16x9",
+   "grid": {
+    "id": "detail_wide",
+    "canvas": [
+     1600,
+     1328
+    ],
+    "columns": 12,
+    "col_width": 104,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 44,
+     "bottom": 48,
+     "left": 44
+    },
+    "baseline": 8,
+    "safe_zone": [
+     44,
+     48,
+     1556,
+     1280
+    ]
+   },
+   "ref_size": [
+    1600,
+    1330
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Thỏi trắng, nắp kim loại bạc, đầu sáp vát tròn màu shade; Nukki đứng thẳng",
+  "model": "Model Hàn (nữ và nam) da sáng căng bóng, áo pastel hồng/lilac",
+  "background": "Xà cừ tím-hồng, trắng-lilac #FCF5FC, ảnh có vệt sáng cầu vồng",
+  "light": "Mềm, bóng da căng, highlight ngọc trai",
+  "props": "Ngọc trai, vỏ sò xà cừ"
+ },
+ "copy_voice": "VN nhẹ, lấp lánh: 'bắt sáng', 'rạng rỡ', 'ánh nhũ ngọc trai'; hashtag EN CamelCase; tên màu + vai trò EN/VN caps.",
+ "do": [
+  "Dùng dải màu gradient khi giới thiệu từng màu",
+  "Ghi rõ vai trò HIGHLIGHTER / MÁ HỒNG",
+  "Dùng nắp bạc (LT003/TP006)"
+ ],
+ "dont": [
+  "Không viết 'NEW 3 COLORS' khi chỉ có 2 màu core",
+  "Không đưa TP005 Shelly Pink vào bố cục core (facts xếp vào 26' Chill Voyage)",
+  "Không dùng nắp vàng Glow Up cho Shelly glow",
+  "Chỉ dùng claim có trong thiết kế HQ gốc / APPROVED CLAIMS catalog TSV (dịch sang tiếng Việt); không tự thêm claim ngoài nguồn HQ."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/tdrb__ref__shelly_glow_cover.webp",
+   "shows": "bìa xà cừ + lettering Shelly glow + đoạn cảm hứng (01_01)"
+  },
+  {
+   "file": "refs/tdrb__ref__new_colors_tabs.webp",
+   "shows": "3 thẻ tab màu + NEW 3 COLORS (01_04)"
+  },
+  {
+   "file": "refs/tdrb__ref__point_pill_hashtag.webp",
+   "shows": "pill POINT 1 + #VolumeGlowStick + ảnh da (02_04)"
+  },
+  {
+   "file": "refs/tdrb__ref__color_shade_bands.webp",
+   "shows": "dải màu LIGHT/GLEAMING + badge BEST/MỚI (04_02)"
+  },
+  {
+   "file": "refs/tdrb__ref__shade_guide_table.webp",
+   "shows": "HƯỚNG DẪN CHỌN MÀU (03_06)"
+  },
+  {
+   "file": "refs/tdrb__ref__shelly_glow_product_end.webp",
+   "shows": "thỏi nắp bạc + Shelly glow trên ảnh (07_04)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout cover_shelly_glow",
+    "lettering shelly_glow_script (on pearl)",
+    "element shade_tab_card",
+    "element balm_swatch",
+    "products LT003 + TP006",
+    "gradient pearl ground",
+    "type tab shade name / tab descriptor / line name small caps"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout point_hashtag + shade_band_block",
+    "element pill_point",
+    "element shade_band LIL MAUVE",
+    "element oval_badge NEW",
+    "element balm_swatch",
+    "product TP006",
+    "type hashtag headline / body / shade band name / pill / role"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Thiết kế Shelly glow giới thiệu 3 màu GLEAMING / SHELLY PINK / LIL MAUVE, nhưng facts xếp TP005 Shelly Pink vào 26' Chill Voyage — Shelly Pink thuộc look nào?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "'Shelly glow' không phải collection trong catalog — có nên tách thành collection riêng?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font gốc toàn bộ look chưa xác minh: nguồn là JPG/PDF raster; PSB New_colors 3.7 GB vượt giới hạn trích xuất",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Lettering 'Shelly glow' không key sạch được (hairline mảnh trên nền xà cừ) — cần bản vector/PNG gốc",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Không có ảnh model trong kit; template dùng Nukki + CSS",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince True Dimension Radiance Balm): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lettering script 'Shelly glow' trắng, nét hairline cực mảnh có 3 ngôi sao lấp lánh, trên nền xà cừ tím-hồng (v.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #B00F45 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince True Dimension Radiance Balm): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince True Dimension Radiance Balm): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince True Dimension Radiance Balm): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

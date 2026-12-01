@@ -1,0 +1,2202 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "ed_hearting",
+ "name": "Hearting Edition",
+ "catalog": null,
+ "product_type": "eye palette (Essential Eye Palette 03) + lip gloss stick (Over Glaze Stick 08–09) + cream blush (Ready To Wear Downy Cheek 07–08)",
+ "use_when": "Thiết kế cho BBIA Hearting Edition (24 S/S, phiên bản giới hạn 2024): Essential Eye Palette 03 Your Hearting, Over Glaze Stick 08 Berry Glaze / 09 Lychee Glaze, Ready To Wear Downy Cheek 07 Downy Angel / 08 Downy Rosy, quà GWP gương/sticker Hearting, hoặc ảnh/video chung của edition; đọc unit của dòng (eep, ogs, dc) khi chỉ cần thông tin sản phẩm.",
+ "aliases": [
+  "Hearting Edition",
+  "hearting edition",
+  "BBIA Hearting Edition",
+  "Hearting",
+  "hearting",
+  "heart ing",
+  "heart-ing",
+  "heartING",
+  "Heart ing Edition",
+  "Hearting Ediiton",
+  "Hearting Ediitonn",
+  "Heartting Edition",
+  "Hearing Edition",
+  "핫팅",
+  "핫팅 에디션",
+  "핫팅에디션",
+  "BST Hearting",
+  "phiên bản Hearting",
+  "phiên bản giới hạn 2024",
+  "24 s/s",
+  "24SS",
+  "24 S/S",
+  "Rosy Hearting",
+  "Rosy",
+  "Heart Catcher",
+  "Flutter Catcher",
+  "Love comes like magic",
+  "Full of heart throbbing",
+  "heart tin&ting",
+  "Hearting Mirror",
+  "gương Hearting",
+  "Hearting Sticker",
+  "sticker Hearting",
+  "BBIA Heart Mirror",
+  "#Heartcheek",
+  "#Heartblusher",
+  "Essential Eye Palette 03",
+  "03 Your Hearting",
+  "Your Hearting",
+  "Bảng phấn mắt 10 ô Hearting",
+  "Over Glaze Stick 08",
+  "08 Berry Glaze",
+  "Berry Glaze",
+  "Over Glaze Stick 09",
+  "09 Lychee Glaze",
+  "Lychee Glaze",
+  "Son bút dưỡng bóng Hearting",
+  "Ready To Wear Downy Cheek 07",
+  "07 Downy Angel",
+  "Downy Angel",
+  "Ready To Wear Downy Cheek 08",
+  "08 Downy Rosy",
+  "Downy Rosy",
+  "Má hồng kem Hearting",
+  "Downy Cheek Hearting",
+  "RTW Downy Cheek Hearting",
+  "eep 03",
+  "ogs 08",
+  "ogs 09",
+  "dc 07",
+  "dc 08"
+ ],
+ "applies_to_lines": [
+  "ogs",
+  "eep",
+  "dc"
+ ],
+ "shades": [
+  {
+   "line": "ogs",
+   "code": "08",
+   "name": "Berry Glaze",
+   "hex": "#E27388",
+   "hex_from": "research/BBIA/bbia_over_glaze_stick/facts.json shades[08]"
+  },
+  {
+   "line": "ogs",
+   "code": "09",
+   "name": "Lychee Glaze",
+   "hex": "#D26A74",
+   "hex_from": "research/BBIA/bbia_over_glaze_stick/facts.json shades[09]"
+  },
+  {
+   "line": "eep",
+   "code": "03",
+   "name": "Your Hearting",
+   "hex": "#DCCBCB",
+   "hex_from": "research/BBIA/bbia_essential_eye_palette/facts.json shades[03]"
+  },
+  {
+   "line": "dc",
+   "code": "07",
+   "name": "Downy Angel",
+   "hex": "#FFCDDB",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json shades[07]"
+  },
+  {
+   "line": "dc",
+   "code": "08",
+   "name": "Downy Rosy",
+   "hex": "#E9939C",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json shades[08]"
+  }
+ ],
+ "story": "Hearting Edition (24 S/S, phiên bản giới hạn 2024) gom ba dòng — Essential Eye Palette 03 Your Hearting, Over Glaze Stick 08 Berry Glaze / 09 Lychee Glaze và Ready To Wear Downy Cheek 07 Downy Angel / 08 Downy Rosy — vào một thế giới hồng một màu, nơi mỗi sản phẩm nằm trong một trái tim thủy tinh. Câu nguồn: \"Lưu lại những khoảnh khắc phấn khích làm rộn ràng trái tim\", \"Thêm sức sống và nét rạng rỡ, thêm sắc độ của màu hồng\", và tagline tiếng Anh \"Love comes like magic / Full of heart throbbing\".",
+ "mood_keywords": [
+  "Rộn ràng nhịp tim",
+  "không gian đơn sắc hồng rosy",
+  "Trái tim thủy tinh",
+  "Tình yêu đến như phép màu",
+  "lookbook dạng ảnh polaroid",
+  "hiệu ứng trái tim phát sáng mờ nhẹ",
+  "Phiên bản giới hạn 24 S/S",
+  "ngọt ngào nhưng gọn sạch",
+  "Rosy hearting",
+  "Bắt trọn trái tim"
+ ],
+ "signature": [
+  "Thế giới đơn sắc hồng: các trang hồng phấn #FAD6E2 → #FED8EA → #F8B9CE, lookbook trắng ngà #FDFDFD, trang kết gia đình sản phẩm hồng trầm #D38198 với tâm sáng #F5DEE8; màu nhấn #E78298 cho chữ nhỏ, huy hiệu và nét viền; chữ chính #222222 / #000000",
+  "Chữ vẽ 'heart ing' (serif thường độ tương phản cao, nét chữ g kết thúc bằng vòng trái tim) chuyển sắc dọc trắng→hồng kèm dòng 'Love comes like magic / Full of heart throbbing' — luôn dùng đúng file PNG gốc.",
+  "Cụm chữ 'hearting Edition': chữ viết tay vòng tim đen 'hearting' + serif 'Edition', phía trên gắn badge oval hồng '24 s/s' kèm dòng sản phẩm 'Essential Eye Palette | Over Glaze Stick / Ready to Wear Downy Cheek'.",
+  "Mọi sản phẩm (son thỏi, bảng phấn, phấn má) đều nổi bên trong trái tim thủy tinh 3D trong suốt, phía sau có quầng sáng hồng dạng trái tim và hình tròn làm mờ.",
+  "Thẻ look kiểu Polaroid trắng ('LOOK 01 : Tươi mới & phấn khởi') kèm chữ serif trắng dọc 'Heart Catcher' / 'Flutter Catcher' đặt bên cạnh.",
+  "Các cụm chữ sans-serif dáng mở rộng (extended-sans) cỡ nhỏ in hoa, độ mờ 20–25% ('LOVE, MAGIC, HEARTING', 'heart tin&ting') rải quanh cụm lettering.",
+  "Gương trái tim quà tặng GWP và bộ sticker Hearting (trái tim thủy tinh, tem bầu dục 'heart tin ing', thẻ love card) được dùng làm đạo cụ và sticker trang trí."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72",
+   "what": "Main source (1000×7764 PSB, eep Hearting Description VN): hero heart window, glass hearts section, copy block, line-cut card, 'hearting Edition' lockup, polaroid lookbook. All fonts, sizes, colours and layer paths of the edition."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Description/BBIA_Ready_To_Wear_Downy_Cheek_Hearting_Edition_Description_VIE_HEARTING_RTW_Downy_Cheek__VN_01.jpg … _15.jpg",
+   "what": "dc Hearting pages (JPG, no layers): cover, model + family, NEW Color, heart swatch, Check Point, shade cards with New ribbon, family outro on deep rose. Measured by pixel only."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Essential Eye Palette/Extra/BBIA_Essential_Eye_Palette_Hearting_Edition_Extra_ETC_Title_Title_Hearting_Edition.png",
+   "what": "'heart ing' title artwork, pink gradient version (plus _Title_Hearting_Ediitonn_W.png = white version)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP/BBIA Hearting Mirror/BBIA_Hearting_Mirror_GWP_Extra_GWP_KR_GWP.png",
+   "what": "GWP heart mirror cut-out; 0402_1.jpg = mirror photo"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP/BBIA Hearting Sticker/BBIA_Hearting_Sticker_GWP_Extra_GWP_KR_GWP_Hearting_Mirror.png",
+   "what": "sticker sheet: 7 stickers cut by component; _pack.png = pack photo"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze Stick/Nukki/*__bbia-hearting-edition__*",
+   "what": "Nukki product + texture for 08 Berry Glaze and 09 Lychee Glaze"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Essential Eye Palette/Nukki/*__03-your-hearting__bbia-hearting-edition__*",
+   "what": "Nukki palette closed/open and 4 pan textures (heart, heart tin ing, BBIA, glitter)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Nukki/*__bbia-hearting-edition__*",
+   "what": "Nukki compact + texture for 07 Downy Angel and 08 Downy Rosy"
+  },
+  {
+   "file": "research/BBIA/bbia_over_glaze_stick/facts.json; research/BBIA/bbia_essential_eye_palette/facts.json; research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json",
+   "what": "collection name 'Hearting Edition', shade codes, names and hex"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FAD6E2",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / preview.jpg pixel sample y≈1700 (glass hearts section top)",
+   "use": "Màu hồng mặc định của trang"
+  },
+  {
+   "role": "nền",
+   "hex": "#FED8EA",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / preview.jpg pixel sample y≈2600",
+   "use": "nền hồng trang, phần giữa gradient dọc"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8B9CE",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / preview.jpg pixel sample y≈3500",
+   "use": "Hồng đậm hơn ở phần đáy section"
+  },
+  {
+   "role": "nền",
+   "hex": "#F9E4ED",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / preview.jpg pixel sample hero bottom y≈1900",
+   "use": "nền hồng nhạt dưới hình trái tim hero"
+  },
+  {
+   "role": "nền",
+   "hex": "#FED5E1",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / preview.jpg pixel sample copy section y≈4000",
+   "use": "Nền khối copy"
+  },
+  {
+   "role": "thẻ (card)",
+   "hex": "#EED5DB",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / preview.jpg pixel sample line-cut card y≈4500",
+   "use": "Thẻ sản phẩm hồng phấn trầm"
+  },
+  {
+   "role": "nền",
+   "hex": "#FDDFE7",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / preview.jpg pixel sample lookbook top y≈5500",
+   "use": "phần trên lookbook"
+  },
+  {
+   "role": "nền",
+   "hex": "#FDFDFD",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / preview.jpg pixel sample lookbook mid y≈6500",
+   "use": "vùng giữa lookbook màu gần trắng"
+  },
+  {
+   "role": "nền",
+   "hex": "#FDEDF2",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / preview.jpg pixel sample lookbook bottom y≈7600",
+   "use": "phần dưới lookbook"
+  },
+  {
+   "role": "nền",
+   "hex": "#D38198",
+   "from": "dc Hearting VN_15.jpg (outro) pixel sample top-right corner",
+   "use": "Viền hồng rose đậm của vùng spotlight outro gia đình sản phẩm; cho phép đặt chữ trắng tại đây"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5DEE8",
+   "from": "dc Hearting VN_15.jpg (outro) pixel sample centre",
+   "use": "tâm sáng của spotlight phần kết phía sau sản phẩm"
+  },
+  {
+   "role": "nền",
+   "hex": "#C8829A",
+   "from": "dc Hearting VN_15.jpg (outro) pixel sample floor left edge",
+   "use": "mép sàn outro"
+  },
+  {
+   "role": "nền",
+   "hex": "#EECFD6",
+   "from": "dc Hearting VN_01.jpg (cover) pixel sample",
+   "use": "Nền hồng cover dc phía sau hộp phấn"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E78298",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / text '24 s/s' @bbox[454,4907,539,4929] + 'heart tin&ting' run + oval stroke",
+   "use": "Chữ nhấn nhỏ, viền huy hiệu, sắc độ phát sáng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E88298",
+   "from": "dc Hearting VN_08.jpg pixel sample New corner ribbon (20,100)",
+   "use": "Dải ruy băng New trên thẻ màu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F26C8B",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 'Rosy' OuterGlow Multiply #F26C8B 15 % 18 px",
+   "use": "Màu phát sáng sau chữ trắng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E9819A",
+   "from": "dc Hearting VN_06.jpg pixel sample 'Check Point' script",
+   "use": "tiêu đề section chữ serif nghiêng màu hồng"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F2B9C8",
+   "from": "dc Hearting VN_03.jpg pixel sample hashtag pill fill",
+   "use": "Màu nền thẻ pill hashtag chất gel"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F7CEDA",
+   "from": "dc Hearting VN_03.jpg pixel sample hashtag pill rim",
+   "use": "Viền / điểm sáng của pill bóng"
+  },
+  {
+   "role": "thẻ (card)",
+   "hex": "#FECCD9",
+   "from": "dc Hearting VN_08.jpg pixel sample shade card texture half",
+   "use": "Nền thẻ màu (shade card)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#222222",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 문안 copy block @bbox[61,3953,938,4077]",
+   "use": "Tiêu đề chính và chữ nội dung"
+  },
+  {
+   "role": "chữ",
+   "hex": "#000000",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / family line @bbox[243,5104,748,5174] + 'Make-up Look'",
+   "use": "Tên dòng sản phẩm, tiêu đề lookbook"
+  },
+  {
+   "role": "bóng đổ",
+   "hex": "#6F5056",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / lookbook product DropShadow Multiply 15 % dist 6 size 8",
+   "use": "Màu đổ bóng sản phẩm"
+  },
+  {
+   "role": "hiệu ứng bóng nhẹ (glow)",
+   "hex": "#FEB2CD",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / polaroid 021 OuterGlow 5 % 25 px",
+   "use": "Quầng sáng dịu quanh ảnh Polaroid"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "page_pink_vertical",
+   "stops": [
+    [
+     "#FAD6E2",
+     0
+    ],
+    [
+     "#FED8EA",
+     50
+    ],
+    [
+     "#F8B9CE",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / preview.jpg samples y 1700 / 2600 / 3500 (photographic ground, no gradient layer)"
+  },
+  {
+   "name": "lookbook_white",
+   "stops": [
+    [
+     "#FDDFE7",
+     0
+    ],
+    [
+     "#FDFDFD",
+     45
+    ],
+    [
+     "#FDEDF2",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / preview.jpg samples y 5500 / 6500 / 7600"
+  },
+  {
+   "name": "outro_spotlight (radial)",
+   "stops": [
+    [
+     "#F5DEE8",
+     0
+    ],
+    [
+     "#E1B4C1",
+     45
+    ],
+    [
+     "#D38198",
+     100
+    ]
+   ],
+   "angle": 0,
+   "from": "dc Hearting VN_15.jpg samples centre / left-mid / corner; radial, centre at ≈62 % x, 42 % y of the image"
+  },
+  {
+   "name": "lettering_heart_ing",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#FEF7F9",
+     50
+    ],
+    [
+     "#F8A5B8",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "assets/ed_hearting__lettering__heart_ing_pink.png pixel rows 15 / 50 / 85 %"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề phiên bản (lettering)",
+   "font_original": "custom lettering (raster in Extra title PNG)",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 400,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#FFFFFF",
+   "effects": "white→pink vertical gradient (see gradients.lettering_heart_ing); size = PNG width ≈ 50–60 % of canvas",
+   "sample": "heart ing",
+   "from": "BBIA_Essential_Eye_Palette_Hearting_Edition_Extra_ETC_Title_Title_Hearting_Edition.png"
+  },
+  {
+   "role": "Chữ script tên phiên bản (lettering)",
+   "font_original": "custom script 'hearting' (smart object 핫팅)",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 100,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#000000",
+   "effects": "black on light; white + OuterGlow Multiply #F26C8B 15 % 18 px on pink (assets hearting_script_white)",
+   "sample": "hearting",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 핫팅 라인소개 / 라인컷텍스트 / 핫팅에디션 / 핫팅 @bbox[150,4978,533,5070]"
+  },
+  {
+   "role": "Chữ 'Edition'",
+   "font_original": "against-Regular",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 77.8,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#222222",
+   "effects": "none; against is a high-contrast display serif — Baskerville is the nearest kit serif, use the PNG lockup when possible",
+   "sample": "Edition",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 핫팅에디션 / Edition @bbox[549,4979,846,5044]"
+  },
+  {
+   "role": "Huy hiệu '24 s/s'",
+   "font_original": "against-Regular (faux italic)",
+   "font_kit": "SFU Baskerville Book Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#E78298",
+   "effects": "inside oval stroke 1.5 px #E78298 (white on deep rose)",
+   "sample": "24 s/s",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 핫팅에디션 / 24 s/s @bbox[454,4907,539,4929]"
+  },
+  {
+   "role": "Dòng họ sản phẩm",
+   "font_original": "NTSEAWAVE(alternative)",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.4,
+   "case": "title",
+   "color": "#000000",
+   "effects": "1 px vertical divider #000000 between names",
+   "sample": "Essential Eye Palette | Over Glaze Stick / Ready to Wear Downy Cheek",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 핫팅에디션 / family line @bbox[243,5104,748,5174]"
+  },
+  {
+   "role": "Tiêu đề mục tiếng Anh (serif)",
+   "font_original": "against-Regular (faux italic on 'ake-up L')",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 67,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#000000",
+   "effects": "none; PNG lettering make_up_look exists",
+   "sample": "Make-up Look",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 에디션 룩북 / Make-up Look @bbox[238,5606,756,5678]"
+  },
+  {
+   "role": "Chữ trang trí 'Rosy'",
+   "font_original": "against-Regular (faux italic on R, y)",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 73.4,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "OuterGlow Multiply #F26C8B 15 % 18 px",
+   "sample": "Rosy",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 핫팅로지무드BG / 꾸밈텍스트 / 로지핫팅 / Rosy @bbox[646,2802,827,2878]"
+  },
+  {
+   "role": "Chữ trang trí xoay dọc",
+   "font_original": "NTSEAWAVE(alternative) faux bold + italic",
+   "font_kit": "SFU Baskerville Book Medium Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookMediumItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 101.5,
+   "tracking": 0,
+   "leading": 0.96,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "rotated 90°; OuterGlow Darken #E78298 10 % 25 px; PNGs heart_catcher_white / flutter_catcher_white",
+   "sample": "Heart Catcher",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 에디션 룩북 / Heart Catcher @bbox[69,6777,228,7208]"
+  },
+  {
+   "role": "Chữ rải tự do",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "layer opacity 20–25 % (51–64/255); one word per line, staggered left/right",
+   "sample": "LOVE, MAGIC, HEARTING",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 꾸밈텍스트 @bbox[649,2939,929,3018]; also [133,1778,448,1917] 'COMES LIKE MAGIC FULL OF HEART - THROBBING'"
+  },
+  {
+   "role": "Từ ngữ rải điểm nhấn (màu hồng)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": 0,
+   "leading": 1.08,
+   "case": "upper",
+   "color": "#E78298",
+   "effects": "opacity 20 %",
+   "sample": "heart tin&ting",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 꾸밈텍스트 @bbox[662,2175,919,2246]"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (in hoa, 2 cỡ chữ)",
+   "font_original": "Pretendard-Regular 42 + Pretendard-SemiBold 58",
+   "font_kit": "Be Vietnam Pro Regular + SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 62.6,
+   "tracking": 0,
+   "leading": 1.38,
+   "case": "upper",
+   "color": "#222222",
+   "effects": "line 1 Regular 45.4 px, line 2 SemiBold 62.6 px; centred",
+   "sample": "Thêm sức sống và nét rạng rỡ / thêm sắc độ của màu hồng",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 글라스하트 headline @bbox[74,2254,929,2386]"
+  },
+  {
+   "role": "Đoạn dẫn tiếng Việt",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": -50,
+   "leading": 2.1,
+   "case": "sentence",
+   "color": "#222222",
+   "effects": "centred; followed by 'Hearting Edition' Pretendard-SemiBold 62.6 px tracking -15",
+   "sample": "Lưu lại những khoảnh khắc phấn khích làm rộn ràng trái tim",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 문안 @bbox[61,3953,938,4077]"
+  },
+  {
+   "role": "Chú thích look makeup",
+   "font_original": "against-Regular caps ('01' faux italic) + Pretendard-Regular faux bold",
+   "font_kit": "SFU Baskerville Book Regular + Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.7,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "'LOOK 01 :' in serif caps, VN look name in sans; sits under the polaroid photo, left-aligned",
+   "sample": "LOOK 01 : Tươi mới & phấn khởi",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 에디션 룩북 / 룩1 / 01 / 사진 @bbox[48,6589,553,6648]"
+  },
+  {
+   "role": "Tiêu đề mục dc (serif)",
+   "font_original": "unknown (JPG only) — display serif like against",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 84,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#111111",
+   "effects": "glass heart icon beside the title; measured cap height ≈ 55 px at 1000",
+   "sample": "NEW Color",
+   "from": "dc Hearting VN_03.jpg pixel measure"
+  },
+  {
+   "role": "Tiêu đề viết tay \"Check Point\"",
+   "font_original": "unknown (JPG only) — pink serif italic",
+   "font_kit": "SFU Baskerville Book Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 56,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#E9819A",
+   "effects": "on a white translucent band with a glass heart icon",
+   "sample": "Check Point",
+   "from": "dc Hearting VN_06.jpg pixel measure"
+  },
+  {
+   "role": "Tên màu (thẻ DC)",
+   "font_original": "unknown (JPG only) — display serif",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#222222",
+   "effects": "none",
+   "sample": "07. Downy Angel",
+   "from": "dc Hearting VN_08.jpg pixel measure"
+  },
+  {
+   "role": "thẻ hashtag bo tròn",
+   "font_original": "unknown (JPG only) — bold sans",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "inside gel pill #F2B9C8 with rim #F7CEDA",
+   "sample": "#Heartcheek",
+   "from": "dc Hearting VN_03.jpg / VN_06.jpg pixel measure"
+  },
+  {
+   "role": "Nội dung tiếng Việt",
+   "font_original": "Pretendard (JPG measure)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.7,
+   "tracking": -30,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#222222",
+   "effects": "none",
+   "sample": "Phiên bản giới hạn 2024",
+   "from": "dc Hearting VN_06.jpg pixel measure"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "heart_ing",
+   "text": "heart ing",
+   "desc": "Hai từ chữ thường xếp chồng, 'heart' ở trên và 'ing' lệch sang phải; sử dụng font display serif độ tương phản rất cao với nét nối siêu mảnh; đuôi chữ 'g' của 'ing' uốn vòng tạo hình trái tim. Tô chuyển sắc dọc từ trắng (85% phía trên) sang hồng #F8A5B8 ở phần đáy chữ 'ing'. Bên trái chữ 'ing' có hai dòng serif nhỏ: 'Love comes like magic' / 'Full of heart throbbing' ('Full of' in nghiêng). Không viền, không đổ bóng.",
+   "asset": "assets/ed_hearting__lettering__heart_ing_pink.webp",
+   "variants": [
+    "assets/ed_hearting__lettering__heart_ing_white.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Extra title PNG)",
+   "recipe": "Font serif độ tương phản nét dày/mảnh cực đại (kiểu Didone), viết thường; chữ 'heart' cao ≈ 0.48 chiều rộng tổng; 'ing' thụt vào 45 % và chồng lên 'heart' 10 %; vẽ phần đuôi chữ g thành một vòng nét hình trái tim; tô gradient tuyến tính 180° #FFFFFF 0 % → #FEF7F9 50 % → #F8A5B8 100 %; tagline dùng book serif cỡ 14 % chiều cao chữ 'heart'.",
+   "ai_prompt": "Elegant lowercase high-contrast didone serif lettering 'heart' with 'ing' below and offset right, the tail of the letter g looping into a small heart shape, white to soft rose pink vertical gradient, thin serif tagline 'Love comes like magic / Full of heart throbbing' on the left, transparent background, K-beauty limited edition title",
+   "when": "Tiêu đề hero / cover trên nền hồng vừa, nền ảnh hoặc hồng đậm; bản hồng cần nền tối hơn #F9E4ED.",
+   "dont": [
+    "Không bao giờ gõ lại bằng font chữ.",
+    "Không đặt trên nền trắng hoặc #FDFDFD — phần trên màu trắng sẽ bị chìm mất",
+    "Không đổi màu phần chuyển sắc (gradient)",
+    "Không tách rời tagline khỏi file PNG"
+   ],
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Essential Eye Palette/Extra/BBIA_Essential_Eye_Palette_Hearting_Edition_Extra_ETC_Title_Title_Hearting_Edition.png (+ _Title_Hearting_Ediitonn_W.png)",
+   "svg": "assets/ed_hearting__lettering__heart_ing_pink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFF2F5), 35 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ed_hearting__lettering__heart_ing_white.svg"
+   ],
+   "ink_tone": "light"
+  },
+  {
+   "id": "hearting_edition_lockup",
+   "text": "24 s/s · hearting Edition · Essential Eye Palette | Over Glaze Stick / Ready to Wear Downy Cheek",
+   "desc": "Cụm chữ căn giữa: huy hiệu oval hồng nhỏ '24 s/s' (viền 1.5 px #E78298, serif nghiêng) căn giữa phía trên chữ 'n'; bên dưới là chữ viết tay vòng tim đen 'hearting' đi cùng chữ serif 'Edition' (#222222) trên cùng đường cơ sở; dưới cùng là tên dòng 2 dòng serif mảnh (#000000) kèm vạch chia dọc 1 px.",
+   "asset": "assets/ed_hearting__lettering__hearting_edition_lockup.webp",
+   "variants": [
+    "assets/ed_hearting__lettering__hearting_edition.webp",
+    "assets/ed_hearting__lettering__hearting_script_black.webp",
+    "assets/ed_hearting__lettering__hearting_script_white.webp",
+    "assets/ed_hearting__element__badge_24ss_oval.webp"
+   ],
+   "font_original": "Chữ script 'hearting': Smart Object; 'Edition': against-Regular 72 px, tracking -30; '24 s/s': against-Regular 24 px nghiêng, tracking -25, #E78298; dòng tên dòng sản phẩm: NTSEAWAVE(alternative) 30/42, #000000",
+   "recipe": "PNG chữ script rộng 55 % cụm lockup, chiều cao chữ hoa 'Edition' = 0.7 × chiều cao thân chữ thường (x-height) của script, dùng chung baseline; hình oval 131×52 px (ở khung 1000) căn giữa phía trên script 40 px; dòng tên dòng sản phẩm 32 px ở khung 1080 căn giữa bên dưới, cách 34 px.",
+   "ai_prompt": "Minimal cosmetics edition lockup: black elegant monoline script word 'hearting' whose final g loops into a heart, followed by the word 'Edition' in a high-contrast serif, a tiny pink outlined oval badge reading '24 s/s' above, two lines of small serif product names below, on transparent background",
+   "when": "End card, thẻ ảnh line-cut, layout tổng hợp dòng trên nền hồng nhạt hoặc trắng.",
+   "dont": [
+    "Không dùng bản màu đen trên nền hồng trầm (hãy dùng hearting_script_white + hình oval trắng)",
+    "Không thay đổi tên sản phẩm trong cùng dòng"
+   ],
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 핫팅 라인소개 / 라인컷텍스트 / 핫팅에디션 @bbox[150,4892,846,5174] (export 012)",
+   "svg": "assets/ed_hearting__lettering__hearting_edition_lockup.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 45 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ed_hearting__lettering__hearting_edition.svg",
+    "assets/ed_hearting__lettering__hearting_script_black.svg",
+    "assets/ed_hearting__lettering__hearting_script_white.svg",
+    "assets/ed_hearting__element__badge_24ss_oval.svg"
+   ],
+   "ink_tone": "dark",
+   "dark_stage_asset": "assets/ed_hearting__lettering__hearting_script_white.webp"
+  },
+  {
+   "id": "rosy_hearting",
+   "text": "Rosy hearting",
+   "desc": "Chữ serif trắng 'Rosy' (chữ R và y in nghiêng) đặt trên chữ viết tay móc tim 'hearting' màu trắng, mỗi phần đều có ánh tỏa hồng nhạt chế độ multiply, tiếp theo là ba dòng chữ hoa extended trắng 'LOVE, / MAGIC, / HEARTING' độ mờ 20% xếp bậc lệch sang phải.",
+   "asset": "assets/ed_hearting__lettering__rosy_hearting_white.webp",
+   "variants": [],
+   "font_original": "'Rosy' dùng against-Regular 68 tracking -10 + script smart object + UniversLTStd-BoldEx 24 viết hoa.",
+   "recipe": "Chữ 'Rosy' trắng 73 px tại 1080 + hearting_script_white bên dưới, chồng lên 10%; áp OuterGlow Multiply #F26C8B 15% 18 px cho cả hai; các từ rải xung quanh dùng SVN-Univers Extended Bold 26 px, màu trắng, opacity 0.2.",
+   "ai_prompt": "White serif word 'Rosy' above a white elegant script 'hearting' with heart loop, faint pink glow, three tiny translucent white caps words LOVE, MAGIC, HEARTING stepping to the right, transparent background",
+   "when": "Trang trí trên các mảng hồng, đặt cạnh hình trái tim kính.",
+   "dont": [
+    "Chỉ đặt trên nền #FAD6E2 hoặc hồng đậm hơn, tuyệt đối không đặt trên nền trắng."
+   ],
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 핫팅로지무드BG / 꾸밈텍스트 / 로지핫팅 @bbox[558,2802,929,3018] (export 003)",
+   "svg": "assets/ed_hearting__lettering__rosy_hearting_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 14 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "make_up_look",
+   "text": "Make-up Look",
+   "desc": "Tiêu đề serif tương phản cao màu đen, nhấn nghiêng cụm chữ 'ake-up L', dùng làm header lookbook.",
+   "asset": "assets/ed_hearting__lettering__make_up_look.webp",
+   "variants": [],
+   "font_original": "against-Regular 62 px, tracking -30, #000000",
+   "recipe": "SFU Baskerville Book 67 px ở khung 1080, tracking -30, màu đen; in nghiêng các chữ cái ở giữa.",
+   "ai_prompt": "Black high contrast serif title 'Make-up Look' with some italic letters, transparent background",
+   "when": "Header cho trang look / hướng dẫn trang điểm.",
+   "dont": [
+    "Không dùng màu nào khác ngoài màu đen."
+   ],
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 에디션 룩북 @bbox[238,5606,756,5678] (export 019)",
+   "svg": "assets/ed_hearting__lettering__make_up_look.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#000000), 11 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  },
+  {
+   "id": "catcher_words",
+   "text": "Heart Catcher / Flutter Catcher",
+   "desc": "Cụm chữ serif đậm nghiêng màu trắng đặt dọc đọc từ dưới lên trên, nằm cạnh ảnh polaroid, có ánh tỏa hồng nhạt chế độ darken.",
+   "asset": "assets/ed_hearting__lettering__heart_catcher_white.webp",
+   "variants": [
+    "assets/ed_hearting__lettering__flutter_catcher_white.webp"
+   ],
+   "font_original": "NTSEAWAVE(alternative) 94/90 faux bold + nghiêng #FFFFFF, Outer Glow (Darken) #E78298 10% 25 px",
+   "recipe": "SFU Baskerville Book Medium Italic 101 px ở khung 1080, xoay -90°, màu trắng, filter drop-shadow 0 0 25px rgba(231,130,152,.25).",
+   "ai_prompt": "Vertical white bold italic serif words 'Heart Catcher', faint pink glow, transparent background",
+   "when": "Bên cạnh các thẻ polaroid look.",
+   "dont": [
+    "không đặt nằm ngang",
+    "Chỉ đặt trên nền màu hồng."
+   ],
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 에디션 룩북 @bbox[69,6777,228,7208] (export 017) and [776,5734,935,6199] (export 018)",
+   "svg": "assets/ed_hearting__lettering__heart_catcher_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 10 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ed_hearting__lettering__flutter_catcher_white.svg"
+   ],
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "glass_heart_sticks",
+   "name": "Trái tim thủy tinh kèm Over Glaze Sticks",
+   "type": "frame",
+   "asset": "assets/ed_hearting__element__glass_heart_sticks.webp",
+   "desc": "Trái tim thủy tinh 3D màu hồng trong suốt (viền bắt sáng bóng, nền hồng nhạt) đặt hai thỏi Over Glaze Stick (08, 09) đứng bên trong",
+   "spec": "441×367 px @1000 → rộng 476 px @1080; phát sáng trong (inner glow) nhẹ; không đổ bóng.",
+   "when": "Trang hero / dòng sản phẩm son môi",
+   "placement": "Góc trên bên phải của phần, chồng lên quầng sáng hình tim",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / glass hearts @bbox[542,1622,984,1989] (export 032)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "glass_heart_palette",
+   "name": "Trái tim thủy tinh kèm Essential Eye Palette 03",
+   "type": "frame",
+   "asset": "assets/ed_hearting__element__glass_heart_palette.webp",
+   "desc": "Cùng trái tim thủy tinh chứa bảng mắt 03 Your Hearting đang mở.",
+   "spec": "452×377 at 1000 → 488 px at 1080",
+   "when": "Các trang sản phẩm mắt",
+   "placement": "phía bên phải, có thể tràn mép phải 5 %",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 @bbox[614,2424,1066,2801] (export 033)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "glass_heart_cheek",
+   "name": "Trái tim thủy tinh kèm Downy Cheek",
+   "type": "frame",
+   "asset": "assets/ed_hearting__element__glass_heart_cheek.webp",
+   "desc": "Cùng trái tim thủy tinh chứa hộp phấn Downy Cheek.",
+   "spec": "440×367 at 1000 → 475 px at 1080",
+   "when": "Trang sản phẩm má hồng",
+   "placement": "Phía trái, có thể tràn qua mép trái",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 @bbox[-19,1977,421,2344] (export 031)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "light_heart_glow",
+   "name": "Quầng sáng trái tim làm mờ",
+   "type": "light",
+   "asset": "assets/ed_hearting__element__light_heart_glow.webp",
+   "desc": "Vầng sáng hồng hình trái tim cỡ lớn mềm mại, tản biên hoàn toàn (không viền cứng)",
+   "spec": "PNG 588×464 px (file gốc 646×541 px); có thể phóng lên 700–900 px; mix-blend normal.",
+   "when": "Phía sau trái tim thủy tinh và chữ trang trí",
+   "placement": "Phía sau cụm sản phẩm chính",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 하트그라 @bbox[28,1619,674,2160] (export 001)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "light_rosy_glow",
+   "name": "Quầng sáng hồng ửng hình tròn",
+   "type": "light",
+   "asset": "assets/ed_hearting__element__light_rosy_glow.webp",
+   "desc": "Quầng sáng hồng dịu hình tròn.",
+   "spec": "452×454; scale 400–700 px",
+   "when": "Ánh sáng phụ phía sau sản phẩm hoặc chữ",
+   "placement": "phía đối diện phần hiệu ứng sáng hình trái tim",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 로지그라 @bbox[484,2033,968,2518] (export 000)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_24ss",
+   "name": "Huy hiệu oval 24 s/s",
+   "type": "badge",
+   "asset": "assets/ed_hearting__element__badge_24ss_oval.webp",
+   "desc": "Hình bầu dục viền hồng mảnh kèm chữ serif nghiêng '24 s/s'.",
+   "spec": "131×52 ở khổ 1000 → 141×56 px ở khổ 1080; viền 1.5 px #E78298; chữ 25.9 px SFU Baskerville Italic #E78298, tracking -25; trên nền hồng đậm chuyển sang màu trắng (viền + chữ #FFFFFF)",
+   "when": "Đi kèm cụm logo hoặc chữ kiểu",
+   "placement": "Căn giữa phía trên chữ script, cách khoảng 15 px",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 핫팅에디션 oval @bbox[431,4892,562,4944]; white version on dc Hearting VN_15.jpg",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "polaroid",
+   "name": "Thẻ look Polaroid màu trắng",
+   "type": "frame",
+   "asset": "assets/ed_hearting__element__frame_polaroid.webp",
+   "desc": "Giấy ảnh chụp lấy liền màu trắng, ô ảnh lồng bên trong, lề dưới rộng cho chú thích, ánh hồng tỏa nhẹ.",
+   "spec": "PNG 740×972; khung ảnh lệch (36, 30) kích thước 668×811 (tỉ lệ 4.9% / 3.1%, 90% × 83%); Outer Glow #FEB2CD 5% 25 px; góc nghiêng 0° (thẳng)",
+   "when": "Nội dung look / hướng dẫn / ảnh model",
+   "placement": "Bên trái hoặc phải, đè lên mép trang tối đa 3%; chú thích nằm trong lề dưới",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 에디션 룩북 / 룩1 / 01 @bbox[-28,5751,712,6723] (export 021, window = export 022)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "polaroid_look01",
+   "name": "Khung ảnh Polaroid LOOK 01 (đã điền)",
+   "type": "card",
+   "asset": "assets/ed_hearting__element__frame_polaroid_look01.webp",
+   "desc": "Khung ảnh polaroid kèm ảnh người mẫu và chú thích 'LOOK 01 : Tươi mới & phấn khởi'.",
+   "spec": "740×972; use as is",
+   "when": "Thẻ look dựng sẵn",
+   "placement": "as polaroid",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 룩1 / 01 (export 020)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_look01",
+   "name": "Ảnh người mẫu look 01",
+   "type": "card",
+   "asset": "assets/ed_hearting__element__photo_look01_model.webp",
+   "desc": "Ảnh người mẫu edition cho khung cửa sổ Polaroid",
+   "spec": "666×809 px; căn vừa vào ô khung ảnh Polaroid.",
+   "when": "Bên trong khung Polaroid",
+   "placement": "Ô khung ảnh polaroid",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 (export 022)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_look02",
+   "name": "Ảnh người mẫu look 02",
+   "type": "card",
+   "asset": "assets/ed_hearting__element__photo_look02_model.webp",
+   "desc": "second look photo ('Look 02 : Nhịp đập trái tim')",
+   "spec": "678×828",
+   "when": "Bên trong khung Polaroid",
+   "placement": "Ô khung ảnh polaroid",
+   "from": "BIA_Essential_Eye_Palette_Hearting_Edition_Description_VIE_HEARTING_VN_ecbe72 / 룩1 / 02 / 사진 @bbox[327,6645,1007,7475] (export 027)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gwp_heart_mirror",
+   "name": "Gương trái tim Hearting (GWP)",
+   "type": "sticker",
+   "asset": "assets/ed_hearting__element__gwp_heart_mirror.webp",
+   "desc": "Gương cầm tay hình trái tim hồng (quà tặng kèm khi mua hàng).",
+   "spec": "729×857 px tách nền.",
+   "when": "Chỉ dùng cho bài đăng quà tặng (GWP) / khuyến mãi (kèm [ƯU ĐÃI])",
+   "placement": "Bên cạnh bộ sản phẩm, kích thước không lớn hơn sản phẩm",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP/BBIA Hearting Mirror/BBIA_Hearting_Mirror_GWP_Extra_GWP_KR_GWP.png",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_glass_heart_liquid",
+   "name": "Sticker: trái tim thủy tinh",
+   "type": "sticker",
+   "asset": "assets/ed_hearting__element__sticker_glass_heart_liquid.webp",
+   "desc": "Sticker trái tim thủy tinh lỏng bóng",
+   "spec": "261×232; co giãn 150–300 px; có thể xoay ±15°.",
+   "when": "Trang trí ở các góc và 1/3 dưới khung hình",
+   "placement": "Ở các mép, không bao giờ đè lên sản phẩm hoặc chữ",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP/BBIA Hearting Sticker/BBIA_Hearting_Sticker_GWP_Extra_GWP_KR_GWP_Hearting_Mirror.png crop (336,669,588,892)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_heart_tin_ing",
+   "name": "Sticker: hình bầu dục 'heart tin ing'",
+   "type": "sticker",
+   "asset": "assets/ed_hearting__element__sticker_heart_tin_ing_oval.webp",
+   "desc": "Hình bầu dục hồng làm mờ kèm chữ serif trắng 'heart / tin / ing'.",
+   "spec": "233×156; scale 180–320 px",
+   "when": "decor",
+   "placement": "corners",
+   "from": "same sticker sheet crop (366,512,590,659)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_hearting_heart_card",
+   "name": "Sticker: thẻ trái tim hearting",
+   "type": "sticker",
+   "asset": "assets/ed_hearting__element__sticker_hearting_heart_card.webp",
+   "desc": "Thẻ sticker trái tim hình vuông trích từ bảng GWP.",
+   "spec": "334×334",
+   "when": "Trang trí / quà tặng kèm (GWP)",
+   "placement": "corners",
+   "from": "same sticker sheet crop (549,134,874,459)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_love_comes_magic",
+   "name": "Sticker: thẻ Love comes like magic",
+   "type": "sticker",
+   "asset": "assets/ed_hearting__element__sticker_love_comes_magic_card.webp",
+   "desc": "Sticker thẻ chứa tagline",
+   "spec": "392×363",
+   "when": "Trang trí / quà tặng kèm (GWP)",
+   "placement": "corners",
+   "from": "same sticker sheet crop (145,134,528,488)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_mirror_card",
+   "name": "Sticker: thẻ gương",
+   "type": "sticker",
+   "asset": "assets/ed_hearting__element__sticker_mirror_card.webp",
+   "desc": "Sticker vuông nhỏ trích từ bảng sticker.",
+   "spec": "275×275",
+   "when": "Trang trí / quà tặng kèm (GWP)",
+   "placement": "corners",
+   "from": "same sticker sheet crop (608,482,874,748)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_love_outline",
+   "name": "Sticker: thẻ viền nét love",
+   "type": "sticker",
+   "asset": "assets/ed_hearting__element__sticker_love_outline_card.webp",
+   "desc": "Thẻ nhỏ viền nét có chữ 'love'.",
+   "spec": "216×156",
+   "when": "decor",
+   "placement": "corners",
+   "from": "same sticker sheet crop (144,505,351,652)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_heart_ing_label",
+   "name": "Sticker: nhãn heart ing",
+   "type": "sticker",
+   "asset": "assets/ed_hearting__element__sticker_heart_ing_label.webp",
+   "desc": "Nhãn nhỏ có chữ 'heart ing'.",
+   "spec": "180×97",
+   "when": "decor",
+   "placement": "corners",
+   "from": "same sticker sheet crop (144,669,315,757)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "hashtag_gel_pill",
+   "name": "Thẻ hashtag hiệu ứng gel dạng viên",
+   "type": "pill",
+   "asset": "assets/ed_hearting__element__spec_hashtag_gel_pill.webp",
+   "desc": "Nhãn pill chất liệu jelly bóng với hashtag đậm màu trắng",
+   "spec": "Chiều cao 63 px ở khung 1080, bo góc 50%, padding 0 30 px, nền #F2B9C8, viền sáng chìm phía trên 0 3px 0 #F7CEDA + viền 1 px #F7CEDA, chữ Be Vietnam Pro Bold 30 px #FFFFFF; khoảng cách giữa các pill 19 px.",
+   "when": "Hàng hashtag (#Heartcheek #Heartblusher)",
+   "placement": "Hàng căn giữa dưới tiêu đề section",
+   "from": "dc Hearting VN_03.jpg pixel measure (≈58 px tall at 1000, gap 18)",
+   "svg": "assets/ed_hearting__element__spec_hashtag_gel_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "new_ribbon",
+   "name": "Ruy-băng góc NEW",
+   "type": "badge",
+   "asset": "assets/ed_hearting__element__spec_new_ribbon.webp",
+   "desc": "Tam giác ở góc trên bên trái thẻ màu, kèm chữ serif trắng 'New' xoay -45°.",
+   "spec": "Tam giác vuông cạnh góc vuông 130 px @1080, nền #E88298, chữ SFU Baskerville 30 px #FFFFFF xoay -45°",
+   "when": "Thẻ màu mới",
+   "placement": "góc trên trái của nửa chất son trên thẻ",
+   "from": "dc Hearting VN_08.jpg pixel measure",
+   "svg": "assets/ed_hearting__element__spec_new_ribbon.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_card",
+   "name": "Thẻ màu dc (chất phấn | swatch trên da)",
+   "type": "card",
+   "asset": "assets/ed_hearting__element__spec_shade_card.webp",
+   "desc": "Thẻ chia 2 phần: bên trái 57.5% kết cấu kem (PNG chất kem trên nền #FECCD9) kèm ruy băng New, bên phải 42.5% ảnh swatch trên da; tên màu font serif ở dưới kèm một dòng mô tả.",
+   "spec": "Toàn bộ chiều rộng (lề 0); chiều cao ≈ 22% trang; tên dùng SFU Baskerville 43 px #222222; mô tả dùng Be Vietnam Pro 30 px #222222.",
+   "when": "Trình bày màu của dòng DC",
+   "placement": "xếp chồng dọc, cách nhau 40 px",
+   "from": "dc Hearting VN_08.jpg pixel measure (card y 65–430 of 1684)",
+   "svg": "assets/ed_hearting__element__spec_shade_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_heart_callout",
+   "name": "Viền tim nét đứt 1.2 px + đường chỉ dẫn 45° (HQ)",
+   "type": "sticker",
+   "asset": "assets/ed_hearting__element__kit_heart_callout.webp",
+   "svg": "assets/ed_hearting__element__kit_heart_callout.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Tái dựng trực tiếp họa tiết tim nét đứt 1.2 px + chữ cong nghiêng + đường chỉ dẫn gãy khúc 45° từ trang Check Point của Hearting Edition HQ.",
+   "spec": "Nét mảnh tinh tế, nền hồng phấn mờ nhẹ — hoàn toàn không phải khung tim viền dày kiểu clipart.",
+   "when": "Nhấn chi tiết trái tim trên hộp má/bảng mắt Hearting",
+   "placement": "Trỏ trực tiếp vào chi tiết sản phẩm ở lớp L3/L4"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_heart_window",
+   "name": "Hero: người mẫu trong khung cửa sổ trái tim lớn + heart ing",
+   "format": "9x16",
+   "ref": "refs/ed_hearting__ref__eep_hero.webp",
+   "zones": [
+    {
+     "name": "Ảnh khung cửa sổ trái tim",
+     "x": 0.0,
+     "y": 0.05,
+     "w": 1.0,
+     "h": 0.7917,
+     "px": [
+      0,
+      96,
+      1080,
+      1520
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh mẫu nữ trong khung cửa sổ hình trái tim lớn"
+    },
+    {
+     "name": "logo",
+     "x": 0.7704,
+     "y": 0.0292,
+     "w": 0.1407,
+     "h": 0.0417,
+     "px": [
+      832,
+      56,
+      152,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA đen góc trên phải",
+     "layer_note": "L4 đặt trên: heart window photo (L0)"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.1111,
+     "y": 0.5917,
+     "w": 0.7556,
+     "h": 0.2,
+     "px": [
+      120,
+      1136,
+      816,
+      384
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ heart ing + Love comes like magic / Full of heart-throbbing",
+     "layer_note": "L3 đặt trên: heart window photo (L0)"
+    },
+    {
+     "name": "Trái tim thủy tinh",
+     "x": 0.5407,
+     "y": 0.8083,
+     "w": 0.4222,
+     "h": 0.1917,
+     "px": [
+      584,
+      1552,
+      456,
+      368
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Trái tim thủy tinh chứa 2 thỏi son góc dưới phải",
+     "layer_note": "L2 đặt trên: heart window photo (L0)"
+    },
+    {
+     "name": "Chữ rải tự do",
+     "x": 0.1407,
+     "y": 0.8708,
+     "w": 0.337,
+     "h": 0.0875,
+     "px": [
+      152,
+      1672,
+      364,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ chìm trang trí góc dưới trái"
+    }
+   ],
+   "rules": [
+    "Khung cửa sổ hình trái tim là dạng mask chứ không phải asset ảnh rời: dựng bằng CSS clip-path hoặc SVG",
+    "Bộ asset chưa có ảnh phiên bản cửa sổ trái tim (cần bổ sung)"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    804,
+    1600
+   ]
+  },
+  {
+   "id": "glass_hearts_float",
+   "name": "Ba trái tim thủy tinh lơ lửng trên nền hồng",
+   "format": "9x16",
+   "ref": "refs/ed_hearting__ref__eep_glass_hearts.webp",
+   "zones": [
+    {
+     "name": "Ánh sáng trái tim",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền hồng pastel ánh sáng tỏa nhẹ"
+    },
+    {
+     "name": "Chữ rải tự do",
+     "x": 0.1407,
+     "y": 0.05,
+     "w": 0.3148,
+     "h": 0.1083,
+     "px": [
+      152,
+      96,
+      340,
+      208
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ chìm LOVES LIKE MAGIC / FULL OF HEART-THROBBING",
+     "layer_note": "L3 đặt trên: heart glow (L0)"
+    },
+    {
+     "name": "Thỏi son trái tim thủy tinh",
+     "x": 0.5333,
+     "y": 0.0,
+     "w": 0.437,
+     "h": 0.1792,
+     "px": [
+      576,
+      0,
+      472,
+      344
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Trái tim thủy tinh chứa 2 thỏi son góc trên phải",
+     "layer_note": "L2 đặt trên: heart glow (L0)"
+    },
+    {
+     "name": "Má hồng trái tim thủy tinh",
+     "x": 0.0,
+     "y": 0.1708,
+     "w": 0.4,
+     "h": 0.2208,
+     "px": [
+      0,
+      328,
+      432,
+      424
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Trái tim thủy tinh chứa 2 hộp má hồng bên trái",
+     "layer_note": "L2 đặt trên: heart glow (L0)"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.0667,
+     "y": 0.3208,
+     "w": 0.8667,
+     "h": 0.0792,
+     "px": [
+      72,
+      616,
+      936,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "THÊM SỨC SỐNG VÀ NÉT RẠNG RỠ / THÊM SẮC ĐỘ CỦA MÀU HỒNG",
+     "layer_note": "L3 đặt trên: heart glow (L0), glass heart cheek (L2)"
+    },
+    {
+     "name": "Bảng phấn trái tim thủy tinh",
+     "x": 0.5778,
+     "y": 0.4083,
+     "w": 0.4222,
+     "h": 0.1917,
+     "px": [
+      624,
+      784,
+      456,
+      368
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Trái tim thủy tinh chứa bảng mắt bên phải",
+     "layer_note": "L2 đặt trên: heart glow (L0), rosy glow (L1)"
+    },
+    {
+     "name": "Hiệu ứng căng hồng",
+     "x": 0.037,
+     "y": 0.5292,
+     "w": 0.9111,
+     "h": 0.4708,
+     "px": [
+      40,
+      1016,
+      984,
+      904
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh mẫu nữ nằm tựa tay má hồng Rosy glow",
+     "layer_note": "L1 đặt trên: heart glow (L0)"
+    },
+    {
+     "name": "Họa tiết trái tim hồng",
+     "x": 0.5778,
+     "y": 0.5792,
+     "w": 0.3111,
+     "h": 0.1125,
+     "px": [
+      624,
+      1112,
+      336,
+      216
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ Rosy hearting trắng bên phải",
+     "layer_note": "L3 đặt trên: heart glow (L0), glass heart palette (L2), rosy glow (L1)"
+    }
+   ],
+   "rules": [
+    "Nền chuyển sắc dọc page_pink_vertical tràn khung",
+    "Họa tiết trái tim xếp xen kẽ phải / trái / phải từ trên xuống",
+    "Họa tiết trái tim có thể tràn mép hai bên, tuyệt đối không để bị cắt ở mép trên khung"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    821,
+    1600
+   ]
+  },
+  {
+   "id": "lockup_family",
+   "name": "Copy + thẻ line-cut + cụm lockup",
+   "format": "4x5",
+   "ref": "refs/ed_hearting__ref__eep_lockup.webp",
+   "zones": [
+    {
+     "name": "nội dung chữ (copy)",
+     "x": 0.0444,
+     "y": 0.0474,
+     "w": 0.9111,
+     "h": 0.0889,
+     "px": [
+      48,
+      64,
+      984,
+      120
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "câu dẫn tiếng Việt + 'Hearting Edition'"
+    },
+    {
+     "name": "Thẻ sản phẩm",
+     "x": 0.0815,
+     "y": 0.2311,
+     "w": 0.8519,
+     "h": 0.397,
+     "px": [
+      88,
+      312,
+      920,
+      536
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Thẻ hồng khói #EED5DB chứa trọn bộ sản phẩm"
+    },
+    {
+     "name": "cụm lockup",
+     "x": 0.1481,
+     "y": 0.7111,
+     "w": 0.6963,
+     "h": 0.2015,
+     "px": [
+      160,
+      960,
+      752,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "lettering hearting_edition_lockup"
+    }
+   ],
+   "rules": [
+    "Căn giữa, đối xứng",
+    "Nền trắng hoặc #FED5E1"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1416
+   ]
+  },
+  {
+   "id": "lookbook_polaroids",
+   "name": "Make-up Look: ảnh polaroid + chữ dọc",
+   "format": "9x16",
+   "ref": "refs/ed_hearting__ref__eep_lookbook.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.258,
+     "y": 0.0881,
+     "w": 0.484,
+     "h": 0.0305,
+     "px": [
+      258,
+      208,
+      484,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering make_up_look"
+    },
+    {
+     "name": "Ảnh Polaroid 01",
+     "x": 0.0,
+     "y": 0.1492,
+     "w": 0.726,
+     "h": 0.3864,
+     "px": [
+      0,
+      352,
+      726,
+      912
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "thành phần polaroid + photo_look01"
+    },
+    {
+     "name": "Từ dọc 1",
+     "x": 0.776,
+     "y": 0.1424,
+     "w": 0.16,
+     "h": 0.1966,
+     "px": [
+      776,
+      336,
+      160,
+      464
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Flutter Catcher"
+    },
+    {
+     "name": "Chú thích 01",
+     "x": 0.04,
+     "y": 0.5017,
+     "w": 0.53,
+     "h": 0.0271,
+     "px": [
+      40,
+      1184,
+      530,
+      64
+     ],
+     "grid_cols": "col 1–7",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "LOOK 01 : Tươi mới & phấn khởi",
+     "layer_note": "L3 đặt trên: polaroid 01 (L1)"
+    },
+    {
+     "name": "Từ dọc 2",
+     "x": 0.072,
+     "y": 0.5831,
+     "w": 0.152,
+     "h": 0.1797,
+     "px": [
+      72,
+      1376,
+      152,
+      424
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Heart Catcher"
+    },
+    {
+     "name": "Ảnh Polaroid 02",
+     "x": 0.296,
+     "y": 0.539,
+     "w": 0.704,
+     "h": 0.4136,
+     "px": [
+      296,
+      1272,
+      704,
+      976
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "thành phần polaroid + photo_look02"
+    },
+    {
+     "name": "Chú thích 02",
+     "x": 0.492,
+     "y": 0.8746,
+     "w": 0.428,
+     "h": 0.0271,
+     "px": [
+      492,
+      2064,
+      428,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Look 02 : Nhịp đập trái tim",
+     "layer_note": "L3 đặt trên: polaroid 02 (L1)"
+    }
+   ],
+   "rules": [
+    "lookbook_white gradient",
+    "Ảnh Polaroid xếp so le trái / phải; chữ dọc đặt ở khoảng trống phía đối diện"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2360
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2320
+    ]
+   },
+   "ref_size": [
+    677,
+    1600
+   ]
+  },
+  {
+   "id": "family_outro",
+   "name": "Nhóm sản phẩm trên nền spotlight hồng trầm",
+   "format": "1x1",
+   "ref": "refs/ed_hearting__ref__dc_outro.webp",
+   "zones": [
+    {
+     "name": "huy hiệu (badge)",
+     "x": 0.0593,
+     "y": 0.1,
+     "w": 0.1037,
+     "h": 0.0417,
+     "px": [
+      64,
+      192,
+      112,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Hình oval trắng 24 s/s"
+    },
+    {
+     "name": "chữ viết tay (script)",
+     "x": 0.0593,
+     "y": 0.15,
+     "w": 0.4185,
+     "h": 0.1083,
+     "px": [
+      64,
+      288,
+      452,
+      208
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chữ viết tay 'hearting' màu trắng"
+    },
+    {
+     "name": "tagline",
+     "x": 0.0593,
+     "y": 0.2708,
+     "w": 0.2963,
+     "h": 0.0708,
+     "px": [
+      64,
+      520,
+      320,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Chữ trắng 'Love comes like magic / Full of heart throbbing'"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.0593,
+     "y": 0.35,
+     "w": 0.8815,
+     "h": 0.5,
+     "px": [
+      64,
+      672,
+      952,
+      960
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hộp phấn dc 07 + dc 08, bảng mắt, hai thỏi đứng trên nền sàn sáng"
+    }
+   ],
+   "rules": [
+    "Chuyển sắc tỏa tròn outro_spotlight",
+    "Chỉ dùng chữ trắng tại vùng này (nền đủ tối)",
+    "Nhóm sản phẩm theo chiều cao: dạng thỏi ở bên phải, hộp phấn bên trái, bảng mắt ở giữa"
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    907,
+    1600
+   ]
+  },
+  {
+   "id": "dc_shade_card",
+   "name": "Thẻ màu kèm ruy-băng New",
+   "format": "9x16",
+   "ref": "refs/ed_hearting__ref__dc_shade_cards.webp",
+   "zones": [
+    {
+     "name": "Kết cấu thẻ 1",
+     "x": 0.0,
+     "y": 0.0417,
+     "w": 0.5778,
+     "h": 0.2292,
+     "px": [
+      0,
+      80,
+      624,
+      440
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh kết cấu kem thẻ 07 Downy Angel"
+    },
+    {
+     "name": "Swatch thẻ 1",
+     "x": 0.5778,
+     "y": 0.0417,
+     "w": 0.4222,
+     "h": 0.2292,
+     "px": [
+      624,
+      80,
+      456,
+      440
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh swatch trên da thẻ 07"
+    },
+    {
+     "name": "Tên thẻ 1",
+     "x": 0.0519,
+     "y": 0.1583,
+     "w": 0.6963,
+     "h": 0.0833,
+     "px": [
+      56,
+      304,
+      752,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "07 Downy Angel + mô tả",
+     "layer_note": "L3 đặt trên: card 1 texture (L1), card 1 swatch (L1)"
+    },
+    {
+     "name": "Ruy-băng thẻ 1",
+     "x": 0.0,
+     "y": 0.0417,
+     "w": 0.1111,
+     "h": 0.0667,
+     "px": [
+      0,
+      80,
+      120,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Ruy-băng New góc trên trái thẻ 1",
+     "layer_note": "L4 đặt trên: card 1 texture (L1)"
+    },
+    {
+     "name": "Kết cấu thẻ 2",
+     "x": 0.0,
+     "y": 0.2917,
+     "w": 0.5778,
+     "h": 0.2167,
+     "px": [
+      0,
+      560,
+      624,
+      416
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh kết cấu kem thẻ 08 Downy Rosy"
+    },
+    {
+     "name": "Swatch thẻ 2",
+     "x": 0.5778,
+     "y": 0.2917,
+     "w": 0.4222,
+     "h": 0.2167,
+     "px": [
+      624,
+      560,
+      456,
+      416
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh swatch trên da thẻ 08"
+    },
+    {
+     "name": "Tên thẻ 2",
+     "x": 0.0519,
+     "y": 0.4083,
+     "w": 0.7185,
+     "h": 0.0833,
+     "px": [
+      56,
+      784,
+      776,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "08 Downy Rosy + mô tả",
+     "layer_note": "L3 đặt trên: card 2 texture (L1), card 2 swatch (L1)"
+    },
+    {
+     "name": "Ruy-băng thẻ 2",
+     "x": 0.0,
+     "y": 0.2917,
+     "w": 0.1111,
+     "h": 0.0667,
+     "px": [
+      0,
+      560,
+      120,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Ruy-băng New góc trên trái thẻ 2",
+     "layer_note": "L4 đặt trên: card 2 texture (L1)"
+    },
+    {
+     "name": "Kết cấu thẻ 3",
+     "x": 0.0,
+     "y": 0.5417,
+     "w": 0.5778,
+     "h": 0.2167,
+     "px": [
+      0,
+      1040,
+      624,
+      416
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh kết cấu kem thẻ 01 Downy Pink"
+    },
+    {
+     "name": "Swatch thẻ 3",
+     "x": 0.5778,
+     "y": 0.5417,
+     "w": 0.4222,
+     "h": 0.2167,
+     "px": [
+      624,
+      1040,
+      456,
+      416
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh swatch trên da thẻ 01"
+    },
+    {
+     "name": "Tên thẻ 3",
+     "x": 0.0519,
+     "y": 0.65,
+     "w": 0.8519,
+     "h": 0.0792,
+     "px": [
+      56,
+      1248,
+      920,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "01 Downy Pink + mô tả",
+     "layer_note": "L3 đặt trên: card 3 texture (L1), card 3 swatch (L1)"
+    },
+    {
+     "name": "Kết cấu thẻ 4",
+     "x": 0.0,
+     "y": 0.7792,
+     "w": 0.5778,
+     "h": 0.2125,
+     "px": [
+      0,
+      1496,
+      624,
+      408
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh kết cấu kem thẻ 02 Downy Peach"
+    },
+    {
+     "name": "Swatch thẻ 4",
+     "x": 0.5778,
+     "y": 0.7792,
+     "w": 0.4222,
+     "h": 0.2125,
+     "px": [
+      624,
+      1496,
+      456,
+      408
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh swatch trên da thẻ 02"
+    },
+    {
+     "name": "Tên thẻ 4",
+     "x": 0.0519,
+     "y": 0.8917,
+     "w": 0.9481,
+     "h": 0.0792,
+     "px": [
+      56,
+      1712,
+      1024,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "02 Downy Peach + mô tả",
+     "layer_note": "L3 đặt trên: card 4 texture (L1), card 4 swatch (L1)"
+    }
+   ],
+   "rules": [
+    "Mỗi màu một thẻ, xếp chồng theo chiều dọc",
+    "Các vùng ước lượng gần đúng (đo từ file JPG)"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    950,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki tách nền của 5 SKU phiên bản giới hạn; sản phẩm trên lookbook thêm viền ngoài trắng 5 px + đổ bóng Multiply #6F5056 15 %, khoảng cách 6, kích thước 8",
+  "model": "Mẫu K-beauty tươi tắn, tóc đen mái thưa, má ửng hồng và môi hồng bóng, áo len hồng; nụ cười dịu",
+  "background": "Đơn sắc hồng: trang nền hồng nhạt, lookbook trắng ngà, spotlight hồng đậm ở phần outro; không dùng tông màu khác",
+  "light": "Vầng sáng hình trái tim và hình tròn làm mờ dịu (hiệu ứng ánh sáng PNG thật), điểm sáng trên thủy tinh",
+  "props": "Trái tim thủy tinh trong suốt, gương trái tim và sticker (GWP)"
+ },
+ "copy_voice": "Ngọt ngào, nhẹ, nói về cảm xúc rung động: câu ngắn 1–2 dòng ('Lưu lại những khoảnh khắc phấn khích làm rộn ràng trái tim', 'Thêm sức sống và nét rạng rỡ, thêm sắc độ của màu hồng'). Giữ tiếng Anh cho tên edition, tên màu, 'Love comes like magic', 'Make-up Look', 'LOOK 01'. Được dùng claim có trong thiết kế HQ gốc (dịch sang tiếng Việt theo catalog TSV); không tự thêm claim ngoài nguồn HQ.",
+ "do": [
+  "Giữ toàn bộ thiết kế thống nhất trong cùng một tông hồng (theo bảng màu ở trên).",
+  "Sử dụng file PNG lettering gốc và file PNG trái tim thủy tinh.",
+  "Hiển thị trọn bộ sưu tập (eep + ogs + dc) mỗi khi bài đăng nói về edition.",
+  "Chỉ dùng chữ trắng trên nền #FAD6E2 trở xuống kèm hiệu ứng phát sáng #F26C8B, hoặc trên nền hồng đậm ở trang kết.",
+  "Chép chính xác tên các shade: 03 Your Hearting, 08 Berry Glaze, 09 Lychee Glaze, 07 Downy Angel, 08 Downy Rosy"
+ ],
+ "dont": [
+  "Không dùng các tông màu nhấn khác (không dùng đỏ, tím, vàng kim).",
+  "Không gõ lại 'heart ing' hoặc 'hearting' bằng font chữ",
+  "Không dùng bóng đổ gắt; chỉ dùng bóng mềm chế độ Multiply 15%.",
+  "Không dùng chữ tiếng Hàn (nội dung gốc sử dụng tiếng Việt / tiếng Anh).",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không trộn lẫn yếu tố của Taro hoặc các edition khác"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ed_hearting__ref__eep_hero.webp",
+   "shows": "Hero eep: model trong khung cửa sổ trái tim, chữ heart ing, trái tim thủy tinh cắm các thỏi son (y 0–1990)"
+  },
+  {
+   "file": "refs/ed_hearting__ref__eep_glass_hearts.webp",
+   "shows": "ba trái tim thủy tinh, hiệu ứng glow, chữ rải rác, headline VN viết hoa 2 kích cỡ, Rosy hearting (y 1650–3600)"
+  },
+  {
+   "file": "refs/ed_hearting__ref__eep_lockup.webp",
+   "shows": "Khối nội dung, thẻ sản phẩm hồng phấn trầm và cụm chữ hearting Edition (y 3884–5300)"
+  },
+  {
+   "file": "refs/ed_hearting__ref__eep_lookbook.webp",
+   "shows": "Make-up Look, ảnh polaroid, Heart/Flutter Catcher (y 5400–7764)"
+  },
+  {
+   "file": "refs/ed_hearting__ref__dc_cover.webp",
+   "shows": "Trang bìa dc: hai hộp phấn dập nổi hình trái tim, tiêu đề serif 'Ready to Wear Downy Cheek'"
+  },
+  {
+   "file": "refs/ed_hearting__ref__dc_model_family.webp",
+   "shows": "Trang ảnh model dc và toàn bộ dòng sản phẩm"
+  },
+  {
+   "file": "refs/ed_hearting__ref__dc_new_color.webp",
+   "shows": "Tiêu đề NEW Color + các pill hashtag hiệu ứng gel"
+  },
+  {
+   "file": "refs/ed_hearting__ref__dc_heart_swatch.webp",
+   "shows": "Swatch màu hình trái tim"
+  },
+  {
+   "file": "refs/ed_hearting__ref__dc_check_point.webp",
+   "shows": "Tiêu đề Check Point chữ viết tay màu hồng trên dải trắng + nội dung"
+  },
+  {
+   "file": "refs/ed_hearting__ref__dc_shade_cards.webp",
+   "shows": "Thẻ màu kèm dải ruy-băng New (07 Downy Angel, 08 Downy Rosy)"
+  },
+  {
+   "file": "refs/ed_hearting__ref__dc_outro.webp",
+   "shows": "Outro cả dòng trên nền spotlight hồng đậm, chữ viết tay trắng 'hearting' và '24 s/s'"
+  },
+  {
+   "file": "refs/ed_hearting__ref__gwp_mirror_photo.webp",
+   "shows": "Ảnh quà tặng GWP gương hình trái tim"
+  },
+  {
+   "file": "refs/ed_hearting__ref__gwp_sticker_pack.webp",
+   "shows": "Bộ sticker quà tặng GWP"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout family_outro",
+    "gradient outro_spotlight",
+    "lettering heart_ing (white)",
+    "element badge_24ss (white build)",
+    "element light_rosy_glow",
+    "element sticker_glass_heart_liquid",
+    "product eep 03 open, ogs 08 / 09, dc 07 / 08"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout glass_hearts_float",
+    "gradient page_pink_vertical",
+    "lettering heart_ing (pink, with #F26C8B glow)",
+    "lettering hearting_edition_lockup",
+    "element glass_heart_sticks / glass_heart_palette / glass_heart_cheek",
+    "element light_heart_glow / light_rosy_glow",
+    "element sticker_glass_heart_liquid",
+    "texture dc 07 / dc 08 / eep 03 pan heart (lower third decoration)"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Font 'against-Regular' and 'NTSEAWAVE(alternative)' are not in the kit; SFU Baskerville is used as substitute. Approve, or supply a Vietnamese-safe high-contrast display serif closer to 'against'?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "The hero heart-window photo is a smart object with the frame baked in; no clean edition model photo larger than 678×828 px was found — is there a high-res Hearting model/concept shot (Concept Shot …Hearting_Edition_Model_hearting_02.jpg?) cleared for use?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "dc Hearting pages are JPG only: section titles, pills and shade cards are pixel measures, fonts unknown. Is the layered dc Hearting PSD available?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "No Over Glaze Stick Hearting Description page exists on the SSD — ogs 08/09 only appear inside the eep/dc pages and Nukki. Is there an ogs Hearting page?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Is Hearting Edition still sold (limited 2024)? Which SKUs are still active for 2026 posts?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "GWP mirror/sticker files are KR GWP: may they be shown in Vietnamese posts, and with which promotion wording?",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Shade 08 exists in two lines (ogs 08 Berry Glaze, dc 08 Downy Rosy): always write the line name with the code in copy.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Hearting Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Pink one-colour world: blush-pink pages #FAD6E2 → #FED8EA → #F8B9CE, near-white lookbook #FDFDFD, deep rose fa.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #F26C8B với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Hearting Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Hearting Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Hearting Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

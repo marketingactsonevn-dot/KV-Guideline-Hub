@@ -1,0 +1,1073 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "ndbe",
+ "name": "BBIA Never Die Brush Eyeliner",
+ "product_type": "brush pen eyeliner (kẻ mắt nước đầu cọ)",
+ "catalog": "BBIA/bbia_never_die_brush_eyeliner",
+ "use_when": "Thiết kế ảnh/video cho BBIA Never Die Brush Eyeliner (kẻ mắt nước đầu cọ 01 Matte Black, 02 Matte Brown) — sử dụng hệ thống navy/xanh cobalt 'I WILL NEVER DIE' của Never Die Series 2023.",
+ "aliases": [
+  "BBIA Never Die Brush Eyeliner",
+  "Never Die Brush Eyeliner",
+  "Never Die Brush Liner",
+  "Never Die eyeliner",
+  "NDBE",
+  "never die bbia",
+  "neverdie brush eyeliner",
+  "kẻ mắt nước BBIA",
+  "kẻ mắt nước Never Die",
+  "bút kẻ mắt nước BBIA đầu cọ",
+  "bút kẻ mắt Never Die",
+  "Never Die Series",
+  "I WILL NEVER DIE",
+  "#Perfect Eye",
+  "네버다이 브러쉬 아이라이너",
+  "삐아 네버다이 브러쉬 아이라이너",
+  "01",
+  "Matte Black",
+  "01 Matte Black",
+  "02",
+  "Matte Brown",
+  "02 Matte Brown",
+  "đen",
+  "nâu đen",
+  "never die brush eye liner",
+  "nerver die"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Matte Black",
+   "hex": "#2A2122",
+   "hex_from": "research/BBIA/bbia_never_die_brush_eyeliner/facts.json shades[01] (catalog)",
+   "vn_name": "đen"
+  },
+  {
+   "code": "02",
+   "name": "Matte Brown",
+   "hex": "#524024",
+   "hex_from": "research/BBIA/bbia_never_die_brush_eyeliner/facts.json shades[02] (catalog)",
+   "vn_name": "nâu đen"
+  }
+ ],
+ "story": "Never Die Brush Eyeliner là bút kẻ mắt nước đầu cọ thuộc Never Die Series (2023): thân bút xanh cobalt, nét mảnh sắc với thông điệp 'Tinh tế hơn, điểm nhấn mạnh mẽ hơn' và tinh thần bền bỉ 'I WILL NEVER DIE'. Trang VN phối xen kẽ nền trắng và xanh navy, dùng chữ Univers Extended bản rộng in hoa, ảnh mắt cận cảnh cùng nét kẻ thử màu đen/nâu trên nền trắng.",
+ "mood_keywords": [
+  "táo bạo, đậm nét",
+  "sắc nét",
+  "xanh navy",
+  "Xanh cobalt",
+  "sạch sẽ, tinh gọn",
+  "Bền màu lâu trôi",
+  "tự tin",
+  "tối giản"
+ ],
+ "signature": [
+  "Navy #1C2C78 (panel) + chữ navy #1C2A6E/#232F79 trên trắng; không có màu phụ nào khác ngoài đỏ đậm #7C0404 cho nhãn lưu ý",
+  "Tiêu đề 2 dòng căn giữa: 'NEVER DIE' cỡ nhỏ dùng Univers Extended Regular phía trên 'BRUSH EYELINER' cỡ lớn dùng Univers Extended Black (PNG ndbe__lettering__never_die_brush_eyeliner_navy)",
+  "Tagline 'I WILL____NEVER DIE' Univers Extended Bold với gạch dưới dài ở giữa; phiên bản trắng 'I WILL / never die' trên navy cho trang series",
+  "Thân bút xanh cobalt #253282 nổi trên nền gradient xanh navy có vệt sáng chéo (concept shot), bút đặt chéo/chéo nhau",
+  "Số mục '01.' Gotham Thin rất mảnh, tiêu đề mục in hoa, body Pretendard ExtraLight trắng trên navy",
+  "Headline lợi ích VN Pretendard SemiBold navy có dải highlight xám-lavender #DFE2EA chạy dưới nửa dưới chữ; nhãn hashtag trong khung viền mảnh",
+  "Swatch: nét kẻ đen/nâu ngoằn ngoèo trên nền trắng, cạnh ảnh mắt cận; dải navy ghi '01. MATTE BLACK' trắng + 'đen' mảnh"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Never_Die_Brush_Eyeliner_Never_Die_Series_Description_VIE_VN_2023_ca7826",
+   "what": "VN Description PSB 1000×25368, 58 text runs, 118 exports (some effects not rendered): type roles, navy, highlight bar, hashtag boxes, swatch strokes, series line-up"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Never_Die_Brush_Eyeliner_Never_Die_Series_Description_VIE_00c6bd",
+   "what": "same page as PDF (outlined text, previews)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Never Die Brush Eyeliner/Nukki",
+   "what": "2 cut-outs per shade (uncapped 264×2106, capped on 5464×8192 canvas) + box (shade-unconfirmed)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Never Die Brush Eyeliner/Concept Shot",
+   "what": "2 concept shots: pens floating on navy-blue gradient, diagonal light beam; series still-life with cushion + mascaras"
+  },
+  {
+   "file": "research/BBIA/bbia_never_die_brush_eyeliner/facts.json",
+   "what": "shades 01 Matte Black / 02 Matte Brown, 0.4g"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#1C2C78",
+   "from": "…ca7826 / exports/041_shape_back and 091_shape_Back (navy panels)",
+   "use": "panel xanh navy, dải màu shade"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#1C2A6E",
+   "from": "…ca7826 / texts 'NEVER DIE' + 'BRUSH EYELINER' (y241–387) and 'I WILL____NEVER DIE'",
+   "use": "Tiêu đề trên nền trắng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#232F79",
+   "from": "…ca7826 / texts 'BBIA NEVER DIE BRUSH EYELINER', headlines 'Không đứt nét / Không mờ nét / Không trôi'",
+   "use": "Tiêu đề chính + nội dung trên nền trắng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DFE2EA",
+   "from": "…ca7826 / preview.jpg under headline (shape 066 [204,10694,792,10738], 076 [208,9065,796,9108])",
+   "use": "Thanh highlight dưới tiêu đề chính"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "…ca7826 / preview.jpg header and headline sections",
+   "use": "các phần trắng, ô swatch"
+  },
+  {
+   "role": "chữ",
+   "hex": "#303030",
+   "from": "…ca7826 / texts 'BBIA' (M00) and 'Matte Black / Matte Brown'",
+   "use": "Chữ tối phụ"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#7C0404",
+   "from": "…ca7826 / exports/020_shape__10_copy (bar under 'rule of never die')",
+   "use": "chỉ dùng cho thanh 'LƯU Ý KHI SỬ DỤNG LÂU DÀI'"
+  },
+  {
+   "role": "nền",
+   "hex": "#212D75",
+   "from": "Concept Shot 01/02 corner samples (#212D75 / #1C2A73 / #15236A), beam #50579F",
+   "use": "Nền gradient concept"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#253282",
+   "from": "Nukki 01 uncapped body median",
+   "use": "màu thân bút (phối đạo cụ/nền đồng bộ theo màu này)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#2A2122",
+   "from": "facts.json 01 Matte Black",
+   "use": "01 swatch"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#524024",
+   "from": "facts.json 02 Matte Brown",
+   "use": "02 swatch"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nền navy concept kèm tia sáng",
+   "stops": [
+    [
+     "#212D75",
+     0
+    ],
+    [
+     "#33418C",
+     45
+    ],
+    [
+     "#15236A",
+     100
+    ]
+   ],
+   "angle": 135,
+   "from": "Concept Shot 01 samples tl #212D75, centre #33418C, br #15236A; beam band #50579F at ~20% from left, 30° up-right"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề dòng sản phẩm cỡ nhỏ",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 69,
+   "tracking": -30,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#1C2A6E",
+   "effects": "centred above the big line",
+   "sample": "NEVER DIE",
+   "from": "…ca7826 / text 'NEVER DIE' 63.7 px t-30 @1000 [305,241,694,284]"
+  },
+  {
+   "role": "Tiêu đề dòng sản phẩm cỡ lớn",
+   "font_original": "UniversLTStd-BlackEx",
+   "font_kit": "SVN-Univers Extended Black",
+   "font_kit_file": "fonts/SVN-Univers Extended Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 92,
+   "tracking": -50,
+   "leading": 1.05,
+   "case": "upper",
+   "color": "#1C2A6E",
+   "effects": "none (PNG lettering never_die_brush_eyeliner_navy for exact shape)",
+   "sample": "BRUSH EYELINER",
+   "from": "…ca7826 / text 'BRUSH EYELINER' 84.9 px t-50 @1000 [46,327,954,387]"
+  },
+  {
+   "role": "tagline",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 80,
+   "tracking": -50,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#1C2A6E",
+   "effects": "4 underscores = long rule between I WILL and NEVER DIE",
+   "sample": "I WILL____NEVER DIE",
+   "from": "…ca7826 / text 'I WILL____NEVER DIE' 74.3 px t-50 @1000 [64,2569,936,2628]"
+  },
+  {
+   "role": "Dòng dẫn hero",
+   "font_original": "Pretendard-ExtraLight",
+   "font_kit": "Be Vietnam Pro ExtraLight",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraLight.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 52,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "on navy photo",
+   "sample": "Tinh tế hơn, điểm nhấn mạnh mẽ hơn",
+   "from": "…ca7826 / key visual text 48.6 px @1000 (y≈760)"
+  },
+  {
+   "role": "Hashtag trang hero",
+   "font_original": "AppleSDGothicNeoM00",
+   "font_kit": "Be Vietnam Pro Medium (or PNG lettering perfect_eye_white)",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 126,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "#Perfect Eye",
+   "from": "…ca7826 / text '#Perfect Eye' 116.4 px @1000 [218,847,789,949]"
+  },
+  {
+   "role": "Tên sản phẩm cỡ nhỏ",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "under the hashtag",
+   "sample": "NEVER DIE BRUSH EYELINER",
+   "from": "…ca7826 / key visual text 35.1 px @1000"
+  },
+  {
+   "role": "Số thứ tự điểm nhấn",
+   "font_original": "GothamThin",
+   "font_kit": "Be Vietnam Pro Thin",
+   "font_kit_file": "fonts/BeVietnamPro-Thin.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 114,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trailing dot",
+   "sample": "01.",
+   "from": "…ca7826 / point numbers 105.9 px @1000 (y≈3300)"
+  },
+  {
+   "role": "Tiêu đề điểm nhấn",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "45 px @1000 (49 @1080) when two points share a row",
+   "sample": "ĐỘ TINH XẢO VƯỢT TRỘI",
+   "from": "…ca7826 / point titles 60 / 45 px CAPS @1000"
+  },
+  {
+   "role": "Chữ nội dung trên nền xanh navy",
+   "font_original": "Pretendard-ExtraLight",
+   "font_kit": "Be Vietnam Pro ExtraLight",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraLight.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1.35,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "38 px @1000 (41 @1080) in two-column points",
+   "sample": "Đầu cọ siêu mảnh, đàn hồi cao",
+   "from": "…ca7826 / point body 50 / 38 px @1000"
+  },
+  {
+   "role": "Khối tên sản phẩm",
+   "font_original": "AppleSDGothicNeoB00 (+ M00 for 'BBIA')",
+   "font_kit": "Be Vietnam Pro Bold + Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 115,
+   "tracking": -70,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#232F79",
+   "effects": "'BBIA' in #303030 medium",
+   "sample": "BBIA NEVER DIE BRUSH EYELINER",
+   "from": "…ca7826 / text 106.1 px t-70 @1000 (line-up section y≈6400)"
+  },
+  {
+   "role": "Danh sách màu + dung tích/khối lượng",
+   "font_original": "AppleSDGothicNeoT00 + GothamLight",
+   "font_kit": "Be Vietnam Pro ExtraLight + Light",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraLight.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 52,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#303030",
+   "effects": "'/ 0.4g' 35.5 px",
+   "sample": "Matte Black / Matte Brown / 0.4g",
+   "from": "…ca7826 / 'Matte Black / Matte Brown' 48.6 px + '/ 0.4g' 32.9 px @1000"
+  },
+  {
+   "role": "Hashtag trong khung",
+   "font_original": "AppleSDGothicNeoT00",
+   "font_kit": "Be Vietnam Pro ExtraLight",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraLight.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#232323",
+   "effects": "inside 1 px #202020 outline box",
+   "sample": "#Soft brush #Seamless #Amazing lasting",
+   "from": "…ca7826 / hashtag texts 45 px @1000 (y≈7690) + exports/085"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 106,
+   "tracking": -50,
+   "leading": 1.1,
+   "case": "sentence",
+   "color": "#232F79",
+   "effects": "highlight bar #DFE2EA behind the lower 45% of the line",
+   "sample": "Không đứt nét",
+   "from": "…ca7826 / headlines 97.7 px t-50 @1000 (y≈9000, 10650, 12350)"
+  },
+  {
+   "role": "Nội dung trên nền trắng",
+   "font_original": "Pretendard-ExtraLight",
+   "font_kit": "Be Vietnam Pro ExtraLight",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraLight.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 0,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#232F79",
+   "effects": "centred",
+   "sample": "Đầu cọ đàn hồi cao giúp hoàn thiện đường kẻ liền mạch",
+   "from": "…ca7826 / headline body 60 px L80 @1000"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "UniversLTStd-BlackEx",
+   "font_kit": "SVN-Univers Extended Black",
+   "font_kit_file": "fonts/SVN-Univers Extended Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 101,
+   "tracking": 0,
+   "leading": 1.05,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "2 lines centred",
+   "sample": "NEVER DIE COLOR",
+   "from": "…ca7826 / text 'NEVER DIE COLOR' 93.1 px @1000 [212,13229,788,13409]; 'rule of never die' same style"
+  },
+  {
+   "role": "Nhãn dải màu",
+   "font_original": "UniversLTStd-BoldEx + Pretendard-ExtraLight",
+   "font_kit": "SVN-Univers Extended Bold + Be Vietnam Pro ExtraLight",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/BeVietnamPro-ExtraLight.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on navy band; VN colour word 49 px caps after the name; one 54 px description line below",
+   "sample": "01. MATTE BLACK  ĐEN",
+   "from": "…ca7826 / texts '01. MATTE BLACK' 60.5 px, 'đen' 45 px @1000 (y≈15400)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "never_die_brush_eyeliner_navy",
+   "text": "NEVER DIE / BRUSH EYELINER",
+   "desc": "Tiêu đề 2 dòng căn giữa màu xanh navy #1C2A6E: dòng nhỏ 'NEVER DIE' (Univers Extended Regular) phía trên dòng rộng đậm 'BRUSH EYELINER' (Univers Extended Black).",
+   "asset": "assets/ndbe__lettering__never_die_brush_eyeliner_navy.webp",
+   "variants": [],
+   "font_original": "UniversLTStd-Ex 63.7 + UniversLTStd-BlackEx 84.9 px @1000",
+   "recipe": "PNG 908×146 @1000. Có thể dựng lại bằng chữ gõ đủ chuẩn: SVN-Univers Extended Regular 69 px tracking -30 đặt trên SVN-Univers Extended Black 92 px tracking -50, màu #1C2A6E, căn giữa, khoảng cách 18 px.",
+   "ai_prompt": "Centred two-line title 'NEVER DIE' small over 'BRUSH EYELINER' large, extended wide grotesque, black weight for line 2, navy on white.",
+   "when": "Header trên nền trắng.",
+   "dont": [
+    "Không đặt trên nền xanh navy (hãy dùng phiên bản chữ màu trắng)."
+   ],
+   "svg": "assets/ndbe__lettering__never_die_brush_eyeliner_navy.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#1C2A6E), 13 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "deep_color"
+  },
+  {
+   "id": "i_will_never_die",
+   "text": "I WILL____NEVER DIE",
+   "desc": "Tagline dùng chữ hoa Univers Extended Bold, có gạch ngang dài phía dưới ngăn giữa hai vế; chữ navy trên nền trắng. Biến thể màu trắng xếp 'I WILL' cỡ nhỏ phía trên 'NEVER DIE' cỡ lớn (trang series).",
+   "asset": "assets/ndbe__lettering__i_will_never_die_navy.webp",
+   "variants": [
+    "assets/ndbe__lettering__i_will_never_die_white.webp"
+   ],
+   "font_original": "UniversLTStd-BoldEx 74.3 px; cụm series 'I WILL' + 'never die' 123.9 px",
+   "recipe": "SVN-Univers Extended Bold 80 px, tracking -50, gạch ngang = 4 dấu gạch dưới; bản màu trắng chỉ dùng trên nền xanh navy.",
+   "ai_prompt": "Tagline 'I WILL____NEVER DIE' in a bold extended sans, navy, with a long underline gap in the middle.",
+   "when": "Dưới header, phần kết dòng sản phẩm",
+   "dont": [
+    "Không dịch tagline"
+   ],
+   "svg": "assets/ndbe__lettering__i_will_never_die_navy.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#1C2A6E), 7 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ndbe__lettering__i_will_never_die_white.svg"
+   ],
+   "ink_tone": "deep_color",
+   "dark_stage_asset": "assets/ndbe__lettering__i_will_never_die_white.webp"
+  },
+  {
+   "id": "perfect_eye_white",
+   "text": "#Perfect Eye",
+   "desc": "Tiêu đề hashtag dùng chữ grotesque nét vừa, màu trắng trên ảnh key visual nền xanh navy.",
+   "asset": "assets/ndbe__lettering__perfect_eye_white.webp",
+   "variants": [],
+   "font_original": "AppleSDGothicNeoM00 116.4 px @1000",
+   "recipe": "PNG 571×102 hoặc Be Vietnam Pro Medium 126 px màu trắng.",
+   "ai_prompt": "White text '#Perfect Eye' in a clean medium sans on deep navy.",
+   "when": "Key visual trên nền navy hoặc nền ảnh.",
+   "dont": [
+    "Tuyệt đối không đặt trên nền trắng."
+   ],
+   "svg": "assets/ndbe__lettering__perfect_eye_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "never_die_color_black",
+   "text": "NEVER DIE / COLOR",
+   "desc": "Tiêu đề mục 2 dòng căn giữa dùng Univers Extended Black, màu đen.",
+   "asset": "assets/ndbe__lettering__never_die_color_black.webp",
+   "variants": [],
+   "font_original": "UniversLTStd-BlackEx 93.1 px @1000",
+   "recipe": "SVN-Univers Extended Black 101 px, #000, căn giữa.",
+   "ai_prompt": "Bold extended black caps 'NEVER DIE COLOR' stacked, centred, on white.",
+   "when": "Tiêu đề mở đầu mục màu sắc.",
+   "dont": [],
+   "svg": "assets/ndbe__lettering__never_die_color_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#000000), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "navy_panel",
+   "name": "Panel xanh navy",
+   "type": "shape",
+   "asset": "assets/ndbe__element__spec_navy_panel.webp",
+   "desc": "Khối phẳng toàn chiều rộng màu xanh navy chứa ảnh và chữ trắng.",
+   "spec": "@1080: toàn chiều rộng, nền #1C2C78, không bo góc, không đổ bóng; chữ trắng cách mép 120 px",
+   "when": "Key visual, các điểm nhấn, dải màu",
+   "placement": "Xen kẽ với các phân vùng trắng",
+   "from": "…ca7826 / exports/041, 091",
+   "svg": "assets/ndbe__element__spec_navy_panel.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "concept_ground",
+   "name": "Nền gradient xanh navy kèm tia sáng",
+   "type": "light",
+   "asset": "assets/ndbe__element__spec_concept_ground.webp",
+   "desc": "Nền chuyển sắc xanh navy đậm với một dải sáng chéo mềm, giống các ảnh concept.",
+   "spec": "CSS: linear-gradient(135deg,#212D75 0%,#33418C 45%,#15236A 100%) kèm một dải linear-gradient(120deg, transparent 30%, rgba(80,87,159,.55) 38%, transparent 46%).",
+   "when": "Ảnh hero sản phẩm, ấn phẩm quảng cáo",
+   "placement": "Tràn lề toàn phần phía sau các cây bút nổi",
+   "from": "Concept Shot 01 (beam) / 02",
+   "svg": "assets/ndbe__element__spec_concept_ground.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "headline_highlight",
+   "name": "Thanh tô sáng tiêu đề chính",
+   "type": "divider",
+   "asset": "assets/ndbe__element__spec_headline_highlight.webp",
+   "desc": "Thanh màu xám lavender nhạt lót phía sau nửa dưới của tiêu đề.",
+   "spec": "@1080: 635×48, nền #DFE2EA, căn giữa theo tiêu đề chính, mép trên đặt tại 55% chiều cao chữ in hoa",
+   "when": "Tiêu đề ưu điểm trên nền trắng",
+   "placement": "behind 'Không đứt nét'-type headlines",
+   "from": "…ca7826 / shapes 066 [204,10694,792,10738], 076 [208,9065,796,9108] (colour from preview)",
+   "svg": "assets/ndbe__element__spec_headline_highlight.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "hashtag_boxes",
+   "name": "Hộp viền nét hashtag",
+   "type": "pill",
+   "asset": "assets/ndbe__element__hashtag_boxes.webp",
+   "desc": "Ba khung chữ nhật viền mảnh chứa các hashtag bằng chữ sans-serif mảnh màu xám.",
+   "spec": "@1080: mỗi hộp 237×60, viền 1 px #202020, không nền, khoảng cách 22 px; chữ 49 px ExtraLight #232323",
+   "when": "Dưới dãy sản phẩm",
+   "placement": "Hàng căn giữa dưới các cây bút",
+   "from": "…ca7826 / exports/085_group + 086_shape__39 [125,7684,344,7740]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_band",
+   "name": "Dải màu shade",
+   "type": "card",
+   "asset": "assets/ndbe__element__spec_shade_band.webp",
+   "desc": "Dải màu xanh navy kèm tên màu đặt dưới ảnh cận mắt.",
+   "spec": "@1080: toàn chiều rộng × 170 px, nền #1C2C78; '01. MATTE BLACK' SVN-Univers Extended Bold 65 px trắng tại x 65; 'ĐEN' Be Vietnam Pro ExtraLight 49 px; mô tả 54 px trắng bên dưới",
+   "when": "Phần giới thiệu màu sắc",
+   "placement": "Ngay dưới mỗi ảnh mắt",
+   "from": "…ca7826 / colour section y14817–16417",
+   "svg": "assets/ndbe__element__spec_shade_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "swatch_strokes",
+   "name": "Vệt swatch trên nền trắng",
+   "type": "texture",
+   "asset": "assets/ndbe__texture__swatch_stroke_black_onwhite.webp",
+   "desc": "Nét vẽ eyeliner hình zigzag (đen / nâu) giữ nguyên trên nền xám nhạt #F4F4F4 gốc.",
+   "spec": "@1080: bản đen 369×550, bản nâu 834×550; chỉ đặt trên hoặc crop trong ô nền #F4F4F4 (không đặt trực tiếp trên nền trắng/xanh navy)",
+   "when": "Phần màu sắc, các ô swatch",
+   "placement": "bên phải ảnh cận cảnh mắt",
+   "from": "…ca7826 / exports/052 (black), 043 (brown)",
+   "variants": [
+    "assets/ndbe__texture__swatch_stroke_brown_onwhite.webp"
+   ],
+   "origin": "hq_psd"
+  },
+  {
+   "id": "caution_bar",
+   "name": "Thanh lưu ý",
+   "type": "paper-label",
+   "asset": "assets/ndbe__element__spec_caution_bar.webp",
+   "desc": "Thanh đỏ đậm với chữ IN HOA trắng bên dưới dòng 'rule of never die'.",
+   "spec": "@1080: 717×91, nền #7C0404, chữ trắng viết hoa ~40 px (không có thông tin font trong metadata)",
+   "when": "Chỉ dùng ở phần hướng dẫn sử dụng / lưu ý",
+   "placement": "Dưới tiêu đề mục",
+   "from": "…ca7826 / exports/020_shape__10_copy [169,20719,833,20803]",
+   "svg": "assets/ndbe__element__spec_caution_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_navy_shard_panel",
+   "name": "Khung nền Navy cắt vệt sáng chéo (Never Die HQ)",
+   "type": "frame",
+   "asset": "assets/ndbe__element__kit_navy_shard_panel.webp",
+   "svg": "assets/ndbe__element__kit_navy_shard_panel.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Khung chữ nhật góc 0 px nền xanh đặc trưng bị cắt bởi vệt sáng trắng chéo mảnh — bám sát KV gốc Never Die Series HQ.",
+   "spec": "Không bo góc, độ tương phản cực cao, sẵn khoảng trống đặt packshot hoặc tiêu đề.",
+   "when": "Banner mở đầu, Story hoặc khối tiêu đề tính năng dòng Never Die",
+   "placement": "Lớp L1/L2 theo lưới cột chuẩn"
+  },
+  {
+   "id": "kit_rule_bar",
+   "name": "Thanh tiêu đề sắc cạnh 0 px (Rule Strip HQ)",
+   "type": "bar",
+   "asset": "assets/ndbe__element__kit_rule_bar.webp",
+   "svg": "assets/ndbe__element__kit_rule_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh ngang góc vuông 0 px chữ trắng sắc gọn — bám đúng thanh phụ đề trang RULE OF NEVER DIE HQ.",
+   "spec": "Góc vuông tuyệt đối 0 px, đặt ngay dưới tiêu đề extended đen đậm trên nền trắng.",
+   "when": "Nhấn dòng phụ đề công dụng trên trang trắng tối giản của Never Die",
+   "placement": "Ngay dưới headline chính, căn giữa ở lớp L3"
+  },
+  {
+   "id": "kit_waterproof_seal",
+   "name": "Con dấu kỹ thuật WATERPROOF nét mảnh",
+   "type": "badge",
+   "asset": "assets/ndbe__element__kit_waterproof_seal.webp",
+   "svg": "assets/ndbe__element__kit_waterproof_seal.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Vòng tròn nét mảnh 1.2 px hiện đại kèm biểu tượng giọt nước gạch chéo sắc sảo.",
+   "spec": "Đường kính 116–136 px @1080, màu xanh navy tương phản cao.",
+   "when": "Gắn khi nhấn công dụng chống nước / chống lem trôi",
+   "placement": "Góc trên phải khung thông số ở lớp L4"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "header_key_visual",
+   "name": "Header + key visual nền xanh navy",
+   "format": "detail_1000w",
+   "ref": "refs/ndbe__ref__title_hero.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.04,
+     "y": 0.0997,
+     "w": 0.92,
+     "h": 0.0687,
+     "px": [
+      40,
+      232,
+      920,
+      160
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering never_die_brush_eyeliner_navy trên nền trắng"
+    },
+    {
+     "name": "Key visual",
+     "x": 0.0,
+     "y": 0.2715,
+     "w": 1.0,
+     "h": 0.7285,
+     "px": [
+      0,
+      632,
+      1000,
+      1696
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh nền xanh navy; kicker, #Perfect Eye và tên sản phẩm căn giữa phía trên; hai cây bút đặt chéo nhau; logo BBIA ở dưới cùng"
+    }
+   ],
+   "rules": [
+    "Phần đầu nền trắng, ảnh tông xanh navy ở phía dưới",
+    "Thân bút luôn đặt nghiêng chéo"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2328
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2288
+    ]
+   },
+   "ref_size": [
+    687,
+    1600
+   ]
+  },
+  {
+   "id": "benefit_headline",
+   "name": "Macro mắt + tiêu đề công dụng",
+   "format": "detail_1000w",
+   "ref": "refs/ndbe__ref__headline_khong_dut_net.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0389,
+     "w": 1.0,
+     "h": 0.5611,
+     "px": [
+      0,
+      56,
+      1080,
+      808
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh cận mắt hoặc swatch macro toàn chiều ngang"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.2,
+     "y": 0.6611,
+     "w": 0.6,
+     "h": 0.0778,
+     "px": [
+      216,
+      952,
+      648,
+      112
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "headline VN + headline_highlight"
+    },
+    {
+     "name": "body",
+     "x": 0.1481,
+     "y": 0.7889,
+     "w": 0.7037,
+     "h": 0.1222,
+     "px": [
+      160,
+      1136,
+      760,
+      176
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ nội dung trên nền trắng, căn giữa"
+    }
+   ],
+   "rules": [
+    "Mỗi khối chỉ nêu một lợi ích chính"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1450
+   ]
+  },
+  {
+   "id": "color_bands",
+   "name": "NEVER DIE COLOR",
+   "format": "detail_1000w",
+   "ref": "refs/ndbe__ref__never_die_color.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.196,
+     "y": 0.0193,
+     "w": 0.608,
+     "h": 0.0602,
+     "px": [
+      196,
+      64,
+      608,
+      200
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering never_die_color_black"
+    },
+    {
+     "name": "vùng chủ đạo (hero)",
+     "x": 0.04,
+     "y": 0.1012,
+     "w": 0.92,
+     "h": 0.2988,
+     "px": [
+      40,
+      336,
+      920,
+      992
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Hai cây bút đặt trên vệt swatch, nửa dưới nền xanh navy"
+    },
+    {
+     "name": "Màu 01",
+     "x": 0.0,
+     "y": 0.4193,
+     "w": 1.0,
+     "h": 0.2795,
+     "px": [
+      0,
+      1392,
+      1000,
+      928
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ảnh cận mắt macro + ô viền nét + shade_band"
+    },
+    {
+     "name": "Màu 02",
+     "x": 0.0,
+     "y": 0.6988,
+     "w": 1.0,
+     "h": 0.2819,
+     "px": [
+      0,
+      2320,
+      1000,
+      936
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tương tự cho màu 02"
+    }
+   ],
+   "rules": [
+    "01 đen nằm trên 02 nâu"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     3320
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     3280
+    ]
+   },
+   "ref_size": [
+    482,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki bút kẻ: thân xanh coban #253282, chữ BBIA trắng chạy dọc, đầu cọ đen (01) hoặc nâu (02); xếp cặp mở nắp đặt chéo nhau",
+  "model": "Chỉ dùng ảnh cận mắt (kẻ mắt đuôi cánh), không dùng ảnh toàn mặt",
+  "background": "các phần nền trắng và xanh navy phẳng #1C2C78; concept: gradient navy với luồng sáng chéo",
+  "light": "Ánh sáng studio sạch sẽ; một luồng sáng dịu trên nền concept",
+  "props": "Không; ảnh series bổ sung cushion và mascara Never Die"
+ },
+ "copy_voice": "VN ngắn, chắc, tự tin ('Tinh tế hơn, điểm nhấn mạnh mẽ hơn'); giữ EN cho tagline 'I WILL NEVER DIE', '#Perfect Eye', tên shade; tiêu đề mục in hoa.",
+ "do": [
+  "Chỉ dùng navy + trắng (+ đỏ đậm cho nhãn lưu ý)",
+  "Chữ Univers Extended rộng cho title/tên shade",
+  "Bút đặt chéo, nổi trên nền navy có vệt sáng",
+  "Tên shade đúng catalog: Matte Black, Matte Brown"
+ ],
+ "dont": [
+  "Không dùng trang kiểm nghiệm/lâm sàng, 'không gây kích ứng', 'chống nước chống dầu' như claim",
+  "Không dùng huy hiệu Vegan nếu chưa được duyệt",
+  "Không thêm màu pastel",
+  "Không dùng chữ tiếng Hàn",
+  "Không làm mờ ảnh sản phẩm làm bokeh"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ndbe__ref__title_hero.webp",
+   "shows": "tiêu đề header trắng + key visual nền navy với hai cây bút bắt chéo"
+  },
+  {
+   "file": "refs/ndbe__ref__tagline_i_will.webp",
+   "shows": "Tagline I WILL____NEVER DIE trên nền trắng"
+  },
+  {
+   "file": "refs/ndbe__ref__point_01.webp",
+   "shows": "Trang điểm nhấn nền navy: số mảnh '01.', tiêu đề viết hoa toàn bộ, sản phẩm trên nền trắng xám"
+  },
+  {
+   "file": "refs/ndbe__ref__points_02_03.webp",
+   "shows": "hai điểm đặt cạnh nhau trên nền xanh navy"
+  },
+  {
+   "file": "refs/ndbe__ref__lineup_hashtags.webp",
+   "shows": "Khối tên sản phẩm, 3 cây bút và khung viền hashtag"
+  },
+  {
+   "file": "refs/ndbe__ref__headline_khong_dut_net.webp",
+   "shows": "Ảnh macro mắt kèm tiêu đề có thanh tô sáng"
+  },
+  {
+   "file": "refs/ndbe__ref__never_die_color.webp",
+   "shows": "NEVER DIE COLOR, nét swatch màu, các dải màu shade"
+  },
+  {
+   "file": "refs/ndbe__ref__rule_of_never_die.webp",
+   "shows": "Mục Rule of Never Die + thanh lưu ý màu đỏ"
+  },
+  {
+   "file": "refs/ndbe__ref__series_lineup.webp",
+   "shows": "Ảnh tĩnh bộ I WILL never die: Mascara Slim, Mascara, Brush eyeliner, cushion"
+  },
+  {
+   "file": "refs/ndbe__ref__concept_01.webp",
+   "shows": "Ảnh concept: cả dòng sản phẩm lơ lửng trên nền xanh navy cùng luồng sáng"
+  },
+  {
+   "file": "refs/ndbe__ref__concept_02.webp",
+   "shows": "Ảnh concept: hai cây bút bắt chéo trên nền chuyển sắc xanh navy"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout header_key_visual (key visual part)",
+    "element concept_ground",
+    "lettering perfect_eye_white",
+    "lettering i_will_never_die (white)",
+    "product 01 + 02 uncapped",
+    "brand logo white"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout header_key_visual",
+    "lettering never_die_brush_eyeliner_navy",
+    "lettering i_will_never_die (navy)",
+    "element headline_highlight",
+    "element concept_ground",
+    "element swatch_strokes",
+    "product 01 + 02 uncapped",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Font gốc Pretendard / AppleSDGothicNeo / Gotham không có trong kit — đang thay Be Vietnam Pro; ổn không?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Nhãn đỏ 'LƯU Ý KHI SỬ DỤNG LÂU DÀI' không có font trong metadata",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Box Nukki tên 'shade-unconfirmed' — hộp chung 2 màu?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Huy hiệu Eve Vegan trên trang: được dùng trên thiết kế mới không?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Không có SKU/Swatch/Extra cho line này trên SSD",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Never Die Brush Eyeliner): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Navy #1C2C78 (panel) + chữ navy #1C2A6E/#232F79 trên trắng; không có màu phụ nào khác ngoài đỏ đậm #7C0404 cho.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #1C2C78 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Never Die Brush Eyeliner): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Never Die Brush Eyeliner): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Never Die Brush Eyeliner): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

@@ -1,0 +1,1027 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "lcpe",
+ "name": "BBIA Last Contour Pen Eyeliner",
+ "product_type": "aegyo-sal contour pen (bút kẻ bọng mắt)",
+ "catalog": "BBIA/bbia_last_contour_pen_eyeliner",
+ "use_when": "Thiết kế ảnh/video cho BBIA Last Contour Pen Eyeliner (bút kẻ bóng bọng mắt màu 01 Cafe Au Lait) theo hệ 'Aegyo Series 2 / Milk Aegyo' 2022, cùng hệ với Last Powder Pencil nhưng icon cà phê và chữ 'transparent color'.",
+ "aliases": [
+  "BBIA Last Contour Pen Eyeliner",
+  "Last Contour Pen Eyeliner",
+  "Last Contour Pen",
+  "Contour Pen Eyeliner",
+  "contour pen BBIA",
+  "LCPE",
+  "bút kẻ bọng mắt BBIA",
+  "bút tạo khối bọng mắt BBIA",
+  "bút đổ bóng bọng mắt BBIA",
+  "kẻ bóng aegyo-sal BBIA",
+  "Milk Aegyo",
+  "Milk Aekyo",
+  "Aegyo Series 2",
+  "AEKYO-SAL SHADOW",
+  "MELLOW EYELINE",
+  "라스트 컨투어 펜 아이라이너",
+  "삐아 라스트 컨투어 펜 아이라이너",
+  "01",
+  "Cafe Au Lait",
+  "01 Cafe Au Lait",
+  "Café au lait",
+  "cafe au lait",
+  "Màu nâu sữa nhạt",
+  "last contour pen eye liner",
+  "contour pen eyeliner bbia"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Cafe Au Lait",
+   "hex": "#997A74",
+   "hex_from": "research/BBIA/bbia_last_contour_pen_eyeliner/facts.json shades[01] (catalog)",
+   "label_hex": "#B08460",
+   "label_from": "BBIA_Last_Contour_Pen_Eyeliner_Description_VIE_VN_220527_1a31cb / colour chart '01' + 'Café au lait' (y13758 @1000)",
+   "vn_name": "Màu nâu sữa nhạt",
+   "icon": "assets/lcpe__element__icon_coffee_bean.png"
+  }
+ ],
+ "story": "Last Contour Pen Eyeliner là cây bút cọ của 'Aegyo Series 2' (2022): một màu nâu sữa trong (Cafe Au Lait) để vẽ đường bóng dưới bọng mắt, càng chồng lớp càng đậm. Trang VN dùng chung bộ 'Milk Aegyo' với Last Powder Pencil (panel hồng, khung gợn sóng xanh trời, nét cọ vàng) và đổi icon trái cây thành hạt/cốc cà phê.",
+ "mood_keywords": [
+  "café au lait",
+  "Trắng sữa",
+  "pastel dịu nhẹ",
+  "Dễ thương",
+  "trong trẻo",
+  "Album sticker",
+  "Phấn tạo bọng mắt cười"
+ ],
+ "signature": [
+  "Cùng bộ màu pop với Last Powder Pencil: hồng #FF77B8, xanh trời #8EC5E4, vàng bơ #F9D375, xanh lá #22DD7A cho pill 'Milk Aegyo' và cột so sánh của chính line này",
+  "Title 'Last Contour / Pen Eyeliner' chữ tròn hình học vàng bơ trên panel hồng (PNG lcpe__lettering__last_contour_pen_eyeliner_yellow)",
+  "Icon riêng: hạt cà phê nâu #B08460 (nguyên / bổ đôi) và cốc cà phê vẽ phẳng; màu nhãn shade #B08460",
+  "Nhãn 'transparent color' (Broadacre xanh trời + Thin đen) trên blob swatch vẽ nét zigzag, chú thích tay '1 lớp / 2 lớp'",
+  "Bút thân hồng nhạt, đầu cọ nâu, nắp nâu đậm; tab chuỗi hạt xanh 'AEKYO-SAL SHADOW' / 'MELLOW EYELINE' trên ảnh mắt"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Contour_Pen_Eyeliner_Description_VIE_VN_220527_1a31cb",
+   "what": "VN Description PSB 1000×19136, 57 text runs, 140 exports: title, palette, type roles, frames, tabs, coffee icons, swatch blob"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Contour_Pen_Eyeliner_Description_VIE_2dd664",
+   "what": "same page as PDF (outlined text)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Contour Pen Eyeliner/Nukki",
+   "what": "3 cut-outs: pen capped, pen uncapped, box (all named shade-unconfirmed; only one shade exists)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Contour Pen Eyeliner/Concept Shot",
+   "what": "3 concept shots shared with Last Powder Pencil (pink tray, sky blue, clay props)"
+  },
+  {
+   "file": "research/BBIA/bbia_last_contour_pen_eyeliner/facts.json",
+   "what": "shade 01 Cafe Au Lait, 0.6g, product type"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FF77B8",
+   "from": "…1a31cb / pink hero panel (y1330–3000), 'new arrival' text colour, BEST tag 073",
+   "use": "Khung hero, tab BEFORE/AFTER, nhãn BEST"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#8EC5E4",
+   "from": "…1a31cb / exports/089 scallop frame, 133/134 chain tab, text 'transparent color'",
+   "use": "Khung viền sò, tab dây xích, nhãn 'transparent color'"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#F9D375",
+   "from": "…1a31cb / texts 'Last Contour' / 'Pen Eyeliner'; exports/092 yellow frame, 111–114 brush labels",
+   "use": "Tiêu đề trên nền hồng, khung vàng, nhãn cọ"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#22DD7A",
+   "from": "…1a31cb / exports/063–065 Milk Aegyo pill, 075 NEW badge, compare title 'LAST CONTOUR PEN EYELINER'",
+   "use": "Nhãn pill Milk Aegyo, huy hiệu NEW, cột so sánh của dòng sản phẩm này"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#B08460",
+   "from": "…1a31cb / colour chart '01' and 'Café au lait' text colour; coffee icons 031/115",
+   "use": "Nhãn màu, biểu tượng cà phê"
+  },
+  {
+   "role": "họa tiết",
+   "hex": "#92FDC4",
+   "from": "…1a31cb / exports/000 grid",
+   "use": "Lưới sau bút trên nền trắng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F575B2",
+   "from": "…1a31cb / exports/023 asterisk",
+   "use": "Sticker góc"
+  },
+  {
+   "role": "chữ",
+   "hex": "#000000",
+   "from": "…1a31cb / spec block, captions #010101",
+   "use": "Chữ tối màu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#858585",
+   "from": "…1a31cb / 'Màu nâu sữa nhạt'",
+   "use": "Mô tả màu sắc tiếng Việt"
+  }
+ ],
+ "gradients": [],
+ "typography": [
+  {
+   "role": "Tên dòng sản phẩm",
+   "font_original": "Broadacre-Medium1",
+   "font_kit": "PNG only (lettering last_contour_pen_eyeliner_yellow); fallback Comfortaa Bold",
+   "font_kit_file": "fonts/Comfortaa-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 120,
+   "tracking": -60,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#F9D375",
+   "effects": "none",
+   "sample": "Last Contour / Pen Eyeliner",
+   "from": "…1a31cb / texts 'Last Contour' 109.9 px t-30, 'Pen Eyeliner' 112.6 px t-90 @1000 (y1444–1667)"
+  },
+  {
+   "role": "kicker (dòng dẫn trên)",
+   "font_original": "Broadacre-Hairline2",
+   "font_kit": "PNG only (lettering new_arrival_pink); fallback Comfortaa Light",
+   "font_kit_file": "fonts/Comfortaa-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 128,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#FF77B8",
+   "effects": "faux bold",
+   "sample": "new arrival",
+   "from": "…1a31cb / text 'new arrival' 118.4 px @1000 (y221)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "font_original": "NanumSquareEB",
+   "font_kit": "Nunito ExtraBold",
+   "font_kit_file": "fonts/Nunito-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 97,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "on green chain pill",
+   "sample": "Milk Aegyo",
+   "from": "…1a31cb / text 'Milk Aegyo' 90.2 px @1000 (y3280)"
+  },
+  {
+   "role": "Chú thích viết tay",
+   "font_original": "000ChitChatTB",
+   "font_kit": "FC DK Cool Crayon",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": -10,
+   "leading": 2.0,
+   "case": "sentence",
+   "color": "#010101",
+   "effects": "tilted, beside the pen",
+   "sample": "Tạo hiệu ứng khối aekyo-sal tinh tế và dịu nhẹ",
+   "from": "…1a31cb / handwritten captions 38 px @1000 (y3931); '1 lớp / 2 lớp' 40 px (y10601)"
+  },
+  {
+   "role": "Nhãn trên đầu cọ",
+   "font_original": "NanumSquare_acR",
+   "font_kit": "Nunito Regular",
+   "font_kit_file": "fonts/Nunito-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -50,
+   "leading": 1.05,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on yellow brush stroke (source white; templates #1A1A1A)",
+   "sample": "LAST CONTOUR PEN EYELINER",
+   "from": "…1a31cb / text 'LAST CONTOUR / PEN EYELINER' 40 px t-50 @1000 (y4068)"
+  },
+  {
+   "role": "Nhãn ảnh swatch màu",
+   "font_original": "Broadacre-Medium1 + Broadacre-Thin",
+   "font_kit": "Comfortaa Bold + Comfortaa Light",
+   "font_kit_file": "fonts/Comfortaa-Bold.ttf; fonts/Comfortaa-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 51,
+   "tracking": 10,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#8EC5E4",
+   "effects": "'transparent' medium sky blue + 'color' thin black, set on a slight arc; on white the templates use a deeper #5FA8D3 for 'transparent' (source #8EC5E4 is too light for text)",
+   "sample": "transparent color",
+   "from": "…1a31cb / text 'transparent color' 47.3 px @1000 (y10120)"
+  },
+  {
+   "role": "Nhãn tab nối chuỗi",
+   "font_original": "000-Akbar-[TeddyBear]",
+   "font_kit": "FC DK Cool Crayon",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 47,
+   "tracking": 10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on blue chain tab (low contrast; prefer #1A1A1A on light grounds)",
+   "sample": "AEKYO-SAL SHADOW",
+   "from": "…1a31cb / texts 'AEKYO-SAL SHADOW' 40 px, 'MELLOW EYELINE' 43.2 px @1000"
+  },
+  {
+   "role": "Khối tên sản phẩm",
+   "font_original": "NotoSansCJKkr-Black",
+   "font_kit": "Be Vietnam Pro Black",
+   "font_kit_file": "fonts/BeVietnamPro-Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 72,
+   "tracking": 130,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "BBIA / LAST / CONTOUR / PEN EYELINER",
+   "from": "…1a31cb / spec 66.7 px t130 @1000 (y8006)"
+  },
+  {
+   "role": "Tên sản phẩm EN + dung tích",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 55,
+   "tracking": 30,
+   "leading": 1.2,
+   "case": "lower",
+   "color": "#000000",
+   "effects": "'/ 0.6g' 69.3 px @1000",
+   "sample": "last / contour / pen eyeliner / 0.6g",
+   "from": "…1a31cb / texts 'last', 'contour pen eyeliner' 50.6 px, '/ 0.6g' 69.3 px @1000"
+  },
+  {
+   "role": "Nội dung thông số",
+   "font_original": "NotoSansCJKkr-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 10,
+   "leading": 1.9,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "3 short columns",
+   "sample": "Tạo bóng tự nhiên, càng layer sâu càng đậm",
+   "from": "…1a31cb / spec columns 30 px @1000 (y8408)"
+  },
+  {
+   "role": "mã số màu (shade)",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 67,
+   "tracking": -100,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#B08460",
+   "effects": "coffee-bean icon before it",
+   "sample": "01",
+   "from": "…1a31cb / '01' 62.4 px @1000 (y13758)"
+  },
+  {
+   "role": "Tên màu (shade)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 39,
+   "tracking": 30,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#B08460",
+   "effects": "source spells 'Café au lait'; catalog name is 'Cafe Au Lait'",
+   "sample": "Cafe Au Lait",
+   "from": "…1a31cb / 'Café au lait' 36 px t30 @1000"
+  },
+  {
+   "role": "Tiêu đề cột so sánh",
+   "font_original": "NanumSquare_acR",
+   "font_kit": "Nunito Bold",
+   "font_kit_file": "fonts/Nunito-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": -10,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#22DD7A",
+   "effects": "Last Auto Gel Eyeliner column in #FF77B8",
+   "sample": "LAST CONTOUR PEN EYELINER",
+   "from": "…1a31cb / compare titles 42.2 px @1000 (y15834)"
+  },
+  {
+   "role": "Danh sách hướng dẫn sử dụng",
+   "font_original": "NotoSansCJKkr-Black (head) + UniversLTStd-Ex (list)",
+   "font_kit": "Be Vietnam Pro Black + Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Black.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": 10,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "list items 35 px with '01　' numbers (Univers Ex in source; its VN marks need SVN-Univers)",
+   "sample": "Cách sử dụng",
+   "from": "…1a31cb / 'Cách sử dụng' 33.3 px, list 32.7 px t30 @1000 (y16554–17076)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "last_contour_pen_eyeliner_yellow",
+   "text": "Last Contour / Pen Eyeliner",
+   "desc": "Tên dòng 2 hàng bằng font geometric sans bo tròn, màu vàng bơ #F9D375, căn trái.",
+   "asset": "assets/lcpe__lettering__last_contour_pen_eyeliner_yellow.webp",
+   "variants": [],
+   "font_original": "Broadacre-Medium1 109.9 / 112.6 px @1000",
+   "recipe": "PNG 747×223 @1000 → rộng 807 px @1080. Thay thế: Comfortaa Bold 120 px, tracking -60, #F9D375.",
+   "ai_prompt": "Two-line title 'Last Contour' / 'Pen Eyeliner' in a rounded geometric sans, butter-yellow, flush left, on hot pink.",
+   "when": "Chỉ dùng cho hero trên nền #FF77B8.",
+   "dont": [
+    "không đặt trên nền trắng hoặc xanh dương nhạt"
+   ],
+   "svg": "assets/lcpe__lettering__last_contour_pen_eyeliner_yellow.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#F9D375), 23 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "new_arrival_pink",
+   "text": "new arrival",
+   "desc": "Chữ sans bo tròn nét mảnh giả đậm (faux bold), màu hồng neon, phía trên có nét lượn sóng vàng.",
+   "asset": "assets/lcpe__lettering__new_arrival_pink.webp",
+   "variants": [],
+   "font_original": "Broadacre-Hairline2 118.4 px @1000",
+   "recipe": "PNG 688×94. Thay thế: Comfortaa Light 128 px #FF77B8.",
+   "ai_prompt": "Lowercase 'new arrival' in a thin rounded sans, hot pink, on white.",
+   "when": "Mở đầu ra mắt trên nền trắng",
+   "dont": [
+    "Không đặt trên nền hồng."
+   ],
+   "svg": "assets/lcpe__lettering__new_arrival_pink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FF77B8), 11 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "milk_aekyo_white",
+   "text": "MILK / Aekyo",
+   "desc": "Chữ 'MILK' viết hoa trên 'Aekyo' lệch phải; font sans bo tròn màu trắng. Phiên bản thứ hai xếp chồng căn giữa 'Milk / Aekyo' (cho thẻ kết).",
+   "asset": "assets/lcpe__lettering__milk_aekyo_white.webp",
+   "variants": [
+    "assets/lcpe__lettering__milk_aekyo_stacked_white.webp"
+   ],
+   "font_original": "Broadacre-Medium1 132.7 / 114.2 px; phần kết 99.1 px, tracking 90 @1000",
+   "recipe": "PNG. Thay thế: Comfortaa Bold, màu trắng.",
+   "ai_prompt": "White word mark 'MILK' over 'Aekyo', rounded geometric sans, on pink tray photo.",
+   "when": "Mục khay màu, ending card trên ảnh concept xanh da trời",
+   "dont": [
+    "Tuyệt đối không đặt trên nền trắng."
+   ],
+   "svg": "assets/lcpe__lettering__milk_aekyo_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 12 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/lcpe__lettering__milk_aekyo_stacked_white.svg"
+   ],
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "frame_scallop_blue",
+   "name": "Khung viền sò (xanh da trời)",
+   "type": "frame",
+   "asset": "assets/lcpe__element__frame_scallop_blue.webp",
+   "desc": "Khung vuông viền lượn sóng màu #8EC5E4.",
+   "spec": "@1080: 896×895, border ≈24 px",
+   "when": "Ảnh model / ảnh mắt",
+   "placement": "centred",
+   "from": "…1a31cb / exports/089_shape__8_65",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "frame_scallop_yellow",
+   "name": "Khung viền sò (vàng)",
+   "type": "frame",
+   "asset": "assets/lcpe__element__frame_scallop_yellow.webp",
+   "desc": "Cùng khung đó màu #F9D375 (shape layer sắc nét).",
+   "spec": "@1080: 896×895",
+   "when": "Ảnh cận mắt before/after",
+   "placement": "Xen kẽ với màu xanh dương",
+   "from": "…1a31cb / exports/092_shape__8_66",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tab_chain_blue",
+   "name": "Tab dây xích",
+   "type": "tab",
+   "asset": "assets/lcpe__element__tab_chain_blue.webp",
+   "desc": "Hàng các hình tròn màu xanh da trời xếp chồng lên nhau.",
+   "spec": "@1080: 586×109; nhãn căn giữa",
+   "when": "Nhãn ở mép trên ảnh mắt",
+   "placement": "Đè nửa lên mép ảnh",
+   "from": "…1a31cb / exports/133 + 134",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_milk_aegyo_green",
+   "name": "Nhãn pill Milk Aegyo",
+   "type": "pill",
+   "asset": "assets/lcpe__element__pill_milk_aegyo_green.webp",
+   "desc": "Nhãn pill chuỗi hạt xanh lá với chữ trắng 'Milk Aegyo'.",
+   "spec": "@1080: 644×164",
+   "when": "Giới thiệu dòng sản phẩm",
+   "placement": "Căn giữa dưới tiêu đề series",
+   "from": "…1a31cb / exports/063 + 064 + 065",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "label_brush_yellow",
+   "name": "Nhãn nét cọ vàng",
+   "type": "paper-label",
+   "asset": "assets/lcpe__element__label_brush_yellow.webp",
+   "desc": "Vệt cọ khô #F9D375 phía sau các nhãn chữ IN HOA.",
+   "spec": "@1080: kéo giãn theo độ rộng chữ + 40 px; chữ tối màu #1A1A1A",
+   "when": "Tên sản phẩm cạnh bút, 'COLOR', tên dòng",
+   "placement": "Cạnh cây bút, nghiêng -3°",
+   "from": "…1a31cb / exports/112, 113 (COLOR), 114 (series)",
+   "variants": [
+    "assets/lcpe__element__label_brush_yellow_color.webp",
+    "assets/lcpe__element__label_brush_yellow_wide.webp"
+   ],
+   "origin": "hq_psd"
+  },
+  {
+   "id": "icons_coffee",
+   "name": "Bộ biểu tượng cà phê",
+   "type": "icon",
+   "asset": "assets/lcpe__element__icon_coffee_bean.webp",
+   "desc": "Icon phẳng: hạt cà phê nguyên (nâu #B08460 có rãnh tối), hạt tách đôi nét trắng, cốc nâu.",
+   "spec": "@1080: 60–200 px; đặt hình hạt cà phê trước số màu",
+   "when": "Bảng màu, sticker (thay thế icon trái cây lpp)",
+   "placement": "Bên trái số '01', rải trên khay/ảnh hero",
+   "from": "…1a31cb / exports/031 (bean), 115 (split bean), 124 (mug)",
+   "variants": [
+    "assets/lcpe__element__icon_coffee_bean_split.webp",
+    "assets/lcpe__element__icon_coffee_cup.webp"
+   ],
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_bbia_oval",
+   "name": "Logo BBIA trong hình oval vàng",
+   "type": "sticker",
+   "asset": "assets/lcpe__element__badge_bbia_oval_yellow.webp",
+   "desc": "Hình elip vàng nét mảnh đặt nghiêng, bên trong có chữ 'BBIA' nét đậm xoay góc.",
+   "spec": "@1080: 221×98",
+   "when": "Sticker ở phần hero",
+   "placement": "Cạnh tiêu đề; tuyệt đối không đặt tại vị trí logo",
+   "from": "…1a31cb / exports/087 + 088",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "transparent_swatch",
+   "name": "Mẫu màu trong suốt",
+   "type": "texture",
+   "asset": "assets/lcpe__texture__transparent_color_swatch.webp",
+   "desc": "Vệt màu be da với hai nét bút zigzag (1 lớp / 2 lớp).",
+   "spec": "@1080: 605×518; handwritten '1 lớp' / '2 lớp' under each stroke",
+   "when": "Phần chất sản phẩm / hiệu ứng chồng lớp",
+   "placement": "Bên trái, cây bút đặt chéo hướng sang phải",
+   "from": "…1a31cb / exports/093_shape__2 [102,10183,765,10855]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "asterisk_pink",
+   "name": "Dấu sao hồng",
+   "type": "sticker",
+   "asset": "assets/lcpe__element__icon_asterisk_pink.webp",
+   "desc": "Biểu tượng hoa thị 8 tia màu #F575B2.",
+   "spec": "@1080: 188×188",
+   "when": "Trang trí góc",
+   "placement": "các góc trang",
+   "from": "…1a31cb / exports/023",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "blob_blue",
+   "name": "Giọt hạt ngọc trang trí",
+   "type": "shape",
+   "asset": "assets/lcpe__element__shape_blob_blue.webp",
+   "desc": "Ba hình tròn màu xanh da trời.",
+   "spec": "@1080: 120×156",
+   "when": "Trang trí mép ảnh",
+   "placement": "Tràn khỏi một mép khung",
+   "from": "…1a31cb / exports/056",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "grid_mint",
+   "name": "Nền lưới màu bạc hà",
+   "type": "pattern",
+   "asset": "assets/lcpe__element__pattern_grid_mint.webp",
+   "desc": "Lưới ô kẻ đồ thị mảnh màu xanh bạc hà.",
+   "spec": "@1080: 919×919",
+   "when": "Giới thiệu dòng trên nền trắng",
+   "placement": "Phía sau các cây bút",
+   "from": "…1a31cb / exports/000",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tag_best_pink",
+   "name": "Thẻ tag BEST",
+   "type": "badge",
+   "asset": "assets/lcpe__element__tag_best_pink.webp",
+   "desc": "Khung chữ nhật màu hồng, chữ 'BEST' trắng.",
+   "spec": "@1080: 205×71",
+   "when": "So sánh các dòng",
+   "placement": "Phía trên cột best-seller",
+   "from": "…1a31cb / exports/073 + 074",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_new_green",
+   "name": "Huy hiệu NEW",
+   "type": "badge",
+   "asset": "assets/lcpe__element__badge_new_green.webp",
+   "desc": "Hình tròn xanh lá, chữ trắng 'NEW', vòng trong nét đứt màu trắng.",
+   "spec": "@1080: 208 px",
+   "when": "Cột sản phẩm mới",
+   "placement": "giữa phía trên của cột",
+   "from": "…1a31cb / exports/075_group__5",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "label_brush_yellow_wide_hq",
+   "name": "Nhãn nét cọ vàng bản rộng (HQ)",
+   "type": "paper-label",
+   "asset": "assets/lcpe__element__label_brush_yellow_wide.webp",
+   "desc": "Vệt cọ màu vàng bơ bản rộng từ PSD Last Contour Pen Eyeliner — sẵn chỗ đặt chữ Việt.",
+   "spec": "Đặt lớp L1 sau tiêu đề phụ, chữ đen #231815 tương phản cao.",
+   "when": "Nền nhấn cho cụm từ ngắn (2–5 chữ)",
+   "placement": "Phía sau tiêu đề phụ / số bước",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu Việt hóa sẵn dùng (LAST CONTOUR PEN)",
+   "type": "bar",
+   "asset": "assets/lcpe__element__kit_shade_index_bar.webp",
+   "svg": "assets/lcpe__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh mã màu Swiss 1.2 px kèm viên swatch 45° (SVG sẵn dùng) bổ trợ kho element HQ khi cần xuất nhanh bài swatch tiếng Việt.",
+   "spec": "Góc vuông 0 px, đọc rõ trên màn hình di động.",
+   "when": "Gắn mã màu trên Feed swatch hoặc ảnh SKU mà không cần sửa chữ Hàn",
+   "placement": "Chân khung ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_pink_panel",
+   "name": "Hero: tiêu đề trên khung hồng neon + người mẫu",
+   "format": "detail_1000w",
+   "ref": "refs/lcpe__ref__pink_panel_model.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.0889,
+     "y": 0.0708,
+     "w": 0.7333,
+     "h": 0.1333,
+     "px": [
+      96,
+      136,
+      792,
+      256
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering last_contour_pen_eyeliner_yellow",
+     "layer_note": "L3 đặt trên: model (L0)"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.0296,
+     "y": 0.2,
+     "w": 0.9407,
+     "h": 0.8,
+     "px": [
+      32,
+      384,
+      1016,
+      1536
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh tách nền người mẫu trên #FF77B8, hai cây bút đặt chéo bên phải"
+    }
+   ],
+   "rules": [
+    "Không dùng lại huy hiệu chứng nhận ở góc dưới bên phải ('no.1 BBIA EYE PENCIL')"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    958,
+    1600
+   ]
+  },
+  {
+   "id": "transparent_color",
+   "name": "Khối swatch tán chồng lớp",
+   "format": "detail_1000w",
+   "ref": "refs/lcpe__ref__transparent_color.webp",
+   "zones": [
+    {
+     "name": "nhãn",
+     "x": 0.2556,
+     "y": 0.0593,
+     "w": 0.4889,
+     "h": 0.0815,
+     "px": [
+      276,
+      64,
+      528,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nhãn swatch chữ 'transparent color'",
+     "layer_note": "L3 đặt trên: swatch (L1)"
+    },
+    {
+     "name": "swatch màu",
+     "x": 0.1,
+     "y": 0.1333,
+     "w": 0.6444,
+     "h": 0.637,
+     "px": [
+      108,
+      144,
+      696,
+      688
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "element transparent_swatch + '1 lớp / 2 lớp' captions"
+    },
+    {
+     "name": "Bút",
+     "x": 0.5889,
+     "y": 0.3481,
+     "w": 0.4111,
+     "h": 0.5556,
+     "px": [
+      636,
+      376,
+      444,
+      600
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bút mở nắp đặt chéo, đầu bút chạm vào vệt thứ hai",
+     "layer_note": "L2 đặt trên: swatch (L1)"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "Đầu bút hướng thẳng về phía vệt màu"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1050
+   ]
+  },
+  {
+   "id": "color_chart",
+   "name": "Bảng màu (đơn sắc)",
+   "format": "detail_1000w",
+   "ref": "refs/lcpe__ref__color_chart.webp",
+   "zones": [
+    {
+     "name": "nhãn COLOR",
+     "x": 0.2778,
+     "y": 0.0296,
+     "w": 0.4444,
+     "h": 0.1007,
+     "px": [
+      300,
+      40,
+      480,
+      136
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "label_brush_yellow_color + 'COLOR'"
+    },
+    {
+     "name": "Dải màu",
+     "x": 0.0444,
+     "y": 0.2015,
+     "w": 0.9111,
+     "h": 0.0593,
+     "px": [
+      48,
+      272,
+      984,
+      80
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Hạt cà phê + '01' + 'Cafe Au Lait' #B08460 bên trái; 'Màu nâu sữa nhạt' #858585 bên phải"
+    },
+    {
+     "name": "các ảnh",
+     "x": 0.0444,
+     "y": 0.2726,
+     "w": 0.9111,
+     "h": 0.6993,
+     "px": [
+      48,
+      368,
+      984,
+      944
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh cận cảnh đầu bút bên trái, ảnh cận cảnh mắt BEFORE/AFTER bên phải"
+    }
+   ],
+   "rules": [
+    "nền trắng"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1150
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki bút kẻ: thân hồng nhạt, đầu cọ nâu, nắp nâu đậm; mở nắp khi minh họa chất mực, đóng nắp khi xếp line-up",
+  "model": "Cùng người mẫu/bối cảnh như Last Powder Pencil; ảnh macro dưới mắt thể hiện đường viền tán nâu mềm",
+  "background": "Nền phẳng hồng đậm, xanh da trời, trắng kèm lưới kẻ ô mint",
+  "light": "Ánh sáng studio phẳng, sáng",
+  "props": "Hạt cà phê, cốc mug (dạng icon); hoa và trái cây đất sét trên khay hồng ở ảnh concept"
+ },
+ "copy_voice": "Như Last Powder Pencil: VN ngắn, dễ thương; giữ EN 'Milk Aegyo', 'transparent color', 'AEKYO-SAL SHADOW'; nói về tạo khối/đổ bóng bọng mắt tự nhiên, chồng lớp.",
+ "do": [
+  "Dùng icon cà phê cho line này (không dùng icon trái cây của Powder Pencil)",
+  "Màu nhãn shade #B08460",
+  "Tên shade đúng catalog 'Cafe Au Lait'",
+  "Cột so sánh của line này màu xanh lá #22DD7A"
+ ],
+ "dont": [
+  "Không dùng huy hiệu 'no.1 BBIA EYE PENCIL'",
+  "Không gọi là kẻ mắt nước thông thường — đây là bút tạo bóng bọng mắt",
+  "Không đặt title vàng trên nền trắng",
+  "Không dùng chữ tiếng Hàn"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lcpe__ref__hero.webp",
+   "shows": "Nhãn hàng mới (New arrival) + ảnh người mẫu trong khung vỏ sò xanh dương"
+  },
+  {
+   "file": "refs/lcpe__ref__pink_panel_model.webp",
+   "shows": "tiêu đề vàng trên khung hồng (huy hiệu claim: không dùng lại)"
+  },
+  {
+   "file": "refs/lcpe__ref__series_intro.webp",
+   "shows": "Phần mở đầu Aegyo Series 2 giới thiệu cả hai sản phẩm"
+  },
+  {
+   "file": "refs/lcpe__ref__yellow_frame_before_after.webp",
+   "shows": "khung viền sò màu vàng + BEFORE/AFTER"
+  },
+  {
+   "file": "refs/lcpe__ref__milk_edition_arch.webp",
+   "shows": "Ảnh khung vòm BBIA MILK EDITION"
+  },
+  {
+   "file": "refs/lcpe__ref__spec.webp",
+   "shows": "Khối thông số kèm 3 cột ưu điểm ngắn"
+  },
+  {
+   "file": "refs/lcpe__ref__milk_aekyo_tray.webp",
+   "shows": "MILK Aekyo trên khay hồng kèm icon cà phê"
+  },
+  {
+   "file": "refs/lcpe__ref__transparent_color.webp",
+   "shows": "transparent color swatch, 1 lớp / 2 lớp"
+  },
+  {
+   "file": "refs/lcpe__ref__blue_frame_tabs.webp",
+   "shows": "Ảnh model khung xanh dương kèm tab nối AEKYO-SAL SHADOW / MELLOW EYELINE"
+  },
+  {
+   "file": "refs/lcpe__ref__color_chart.webp",
+   "shows": "COLOR label, 01 Café au lait row, before/after"
+  },
+  {
+   "file": "refs/lcpe__ref__series_compare.webp",
+   "shows": "So sánh AEKYO LINER SERIES: BEST Last Auto Gel Eyeliner và NEW Last Contour Pen Eyeliner"
+  },
+  {
+   "file": "refs/lcpe__ref__ending_concept.webp",
+   "shows": "Ảnh kết: chữ Milk Aekyo trên ảnh concept xanh da trời"
+  },
+  {
+   "file": "refs/lcpe__ref__concept_props.webp",
+   "shows": "Ảnh concept: bút kẻ kèm trái cây/hoa đất sét trên nền xanh da trời"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout hero_pink_panel",
+    "lettering last_contour_pen_eyeliner_yellow",
+    "element frame_scallop_yellow",
+    "element icons_coffee",
+    "element pill_milk_aegyo_green",
+    "product 01 capped + uncapped",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout transparent_color",
+    "lettering new_arrival_pink",
+    "element transparent_swatch",
+    "element label_brush_yellow",
+    "element icons_coffee",
+    "element blob_blue",
+    "type swatch label",
+    "type caption handwritten",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Nguồn ghi 'Café au lait', catalog ghi 'Cafe Au Lait' — template theo catalog; xác nhận cách viết trên thiết kế?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "3 file Nukki tên 'shade-unconfirmed' — line chỉ có 01 Cafe Au Lait nên em gán 01; xác nhận?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Chữ trắng trên nhãn cọ vàng / tab xanh trời trong nguồn có tương phản thấp; template dùng #1A1A1A",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Không có SKU/Swatch/Extra trên SSD; concept shot dùng chung với Last Powder Pencil",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Last Contour Pen Eyeliner): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Cùng bộ màu pop với Last Powder Pencil: hồng #FF77B8, xanh trời #8EC5E4, vàng bơ #F9D375, xanh lá #22DD7A cho .",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #22DD7A với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Last Contour Pen Eyeliner): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Last Contour Pen Eyeliner): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Last Contour Pen Eyeliner): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

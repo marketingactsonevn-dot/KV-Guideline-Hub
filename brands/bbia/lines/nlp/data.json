@@ -1,0 +1,1615 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "nlp",
+ "name": "BBIA Nudy Lip Pencil",
+ "product_type": "lip pencil",
+ "catalog": "BBIA/bbia_nudy_lip_pencil",
+ "use_when": "Thiết kế ảnh/video cho chì kẻ viền môi BBIA Nudy Lip Pencil (7 màu 01–07 Nudy Series); thiết kế chung cả series Nudy (chì môi + kẻ mắt Nudy Slim Eyeliner) thì đọc thêm collection ser_nudy.",
+ "aliases": [
+  "BBIA Nudy Lip Pencil",
+  "Nudy Lip Pencil",
+  "nudy lip pencil",
+  "Nudy Pencil",
+  "nudy lippencil",
+  "Nudi Lip Pencil",
+  "Chì kẻ viền môi BBIA Nudy Lip Pencil",
+  "chì kẻ viền môi BBIA",
+  "chì kẻ môi BBIA",
+  "chì kẻ môi nude",
+  "chì môi nudy",
+  "My First Lip Pencil",
+  "누디 립 펜슬",
+  "삐아 누디 립 펜슬",
+  "Nudy Series",
+  "nlp",
+  "01",
+  "Nudy Beige",
+  "01 Nudy Beige",
+  "02",
+  "Nudy Salmon",
+  "02 Nudy Salmon",
+  "03",
+  "Nudy Peach",
+  "03 Nudy Peach",
+  "04",
+  "Nudy Pink",
+  "04 Nudy Pink",
+  "05",
+  "Nudy Fig",
+  "05 Nudy Fig",
+  "06",
+  "Nudy Rosy",
+  "06 Nudy Rosy",
+  "07",
+  "Nudy Toffee",
+  "07 Nudy Toffee"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Nudy Beige",
+   "hex": "#D49E84",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[01] (catalog)"
+  },
+  {
+   "code": "02",
+   "name": "Nudy Salmon",
+   "hex": "#C78171",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[02] (catalog)"
+  },
+  {
+   "code": "03",
+   "name": "Nudy Peach",
+   "hex": "#DB908C",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[03] (catalog)"
+  },
+  {
+   "code": "04",
+   "name": "Nudy Pink",
+   "hex": "#DC9A9E",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[04] (catalog)"
+  },
+  {
+   "code": "05",
+   "name": "Nudy Fig",
+   "hex": "#C87C73",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[05] (catalog)"
+  },
+  {
+   "code": "06",
+   "name": "Nudy Rosy",
+   "hex": "#C87877",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[06] (catalog)"
+  },
+  {
+   "code": "07",
+   "name": "Nudy Toffee",
+   "hex": "#B89378",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[07] (catalog)"
+  }
+ ],
+ "story": "“My First Lip Pencil” — cây chì kẻ viền môi đầu tiên, dễ dùng cho cả người mới bắt đầu. Bảy sắc nude tiệp màu da giúp đường viền môi tự nhiên như môi thật, hợp với cả son lì và son bóng. Trang Description kể chuyện như một cuốn sổ tay: giấy kẻ ô, mẩu giấy note, ảnh polaroid kẹp ghim và chữ viết tay màu salmon.",
+ "mood_keywords": [
+  "nhật ký giấy",
+  "be nude",
+  "chữ viết tay màu cam san hô",
+  "Giấy kẻ ô",
+  "giấy xé cạnh",
+  "Dải giấy ghi chú",
+  "ảnh polaroid kèm kẹp",
+  "ánh sáng đào dịu nhẹ",
+  "Chì kẻ môi đầu tiên của tôi"
+ ],
+ "signature": [
+  "Logotype 'NUDY LIP PENCIL': NUDY và PENCIL là sans Univers Extended đen #1B1B1B, chữ LIP ở giữa viết tay kiểu bút sáp màu salmon #D48379 và cao hơn hai chữ kia; luôn đi kèm dòng script 'My First Lip Pencil' salmon phía trên",
+  "Thế giới 'sổ tay giấy': nền gradient be hồng nude (#F1E6E0 → #F1DED0 / #FFEFE7 → #FEE7D9), lớp giấy kẻ ô vuông mờ (darken 56%), mép giấy xé ngang chia section, nét chì nguệch ngoạc mờ làm decor",
+  "Mẩu giấy note (memo strip) nghiêng nhẹ, có bóng cong ở mép dưới, chứa một dòng Univers Extended đen — dùng cho pain point / ý ngắn, xếp so le trái–phải",
+  "Ảnh polaroid khung trắng kẹp ghim bạc và kẹp bướm salmon, thẻ giấy bo góc; nhãn viết tay salmon (font crayon) như 'POINT 1', 'Bước 1', 'BBIA đề xuất!' + ngoặc nhọn vẽ tay",
+  "Thẻ shade: ảnh môi bên trái + vệt chì nguệch ngoạc và cây chì mở nắp bên phải, đáy là dải màu theo shade chứa tên CAPS viết tay trắng ('01 NUDY BEIGE') + mô tả Univers trắng; tag giấy 'BEST' nghiêng cho 02 và 05",
+  "Cây chì thân nude mờ (frosted) cùng tông với màu chì, chữ BBIA trắng dọc thân; luôn đi với vệt chì nguệch ngoạc (scribble) của đúng shade",
+  "Thanh trên cùng salmon #D38378 với logo BBIA trắng bên trái và '7 màu / 0.5g' viết tay trắng bên phải"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b",
+   "what": "VN Description 1000×23351 (PSB 572 MB): toàn bộ type roles, logotype, memo strips, polaroid, shade cards, palette, layer exports (cut lại bằng psd-tools: clip, kẹp, giấy xé, tape TIP, tag BEST, ngoặc, mũi tên, texture giấy)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Lip Pencil/Description/BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_Short_Ver_01.png",
+   "what": "Bản ngắn 1000×1000 (01–04): bố cục vuông hero lineup, chồng thẻ shade + model, point + chì chéo, lookbook kẹp bướm"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Lip Pencil/SKU",
+   "what": "Ảnh SKU / SKU_Concept 1000×1000: nền peach studio, chì đứng + vệt chì, ảnh e-com chì + nắp + ảnh môi + nhãn tên shade"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Lip Pencil/Nukki",
+   "what": "Nukki 5464×8192: chì mở nắp ('product' open-cut) và vệt chì (texture) cho 7 màu"
+  },
+  {
+   "file": "research/BBIA/bbia_nudy_lip_pencil/facts.json",
+   "what": "tên line, 7 shade code/tên/hex, collection Nudy Series"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#D48379",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / My First Lip Pencil (text run colour)",
+   "use": "màu chủ đạo: script, chữ LIP, nhãn POINT/Bước, chữ nhấn trong câu, số 4.5mm"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#D38378",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (300,30), 인트로 / 상단박스 / Rectangle 660",
+   "use": "thanh trên cùng, chứa logo BBIA trắng + '7 màu / 0.5g'"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D5857B",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / 'Đường viền môi màu nude' (bold run)",
+   "use": "phần nhấn đậm trong câu statement"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#BE6866",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / recommend / main_txt / BBIA recommend!",
+   "use": "nhãn 'BBIA đề xuất!' (salmon đậm hơn)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DC9182",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (440,21050), EASY OVER-LIP LOOK / tip",
+   "use": "băng dính (tape) 'TIP!'"
+  },
+  {
+   "role": "chữ",
+   "hex": "#1B1B1B",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / POINT 01 / main_txt",
+   "use": "Tiêu đề chính, nội dung, logotype NUDY/PENCIL"
+  },
+  {
+   "role": "chữ",
+   "hex": "#161616",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / 포스트잇_01 / text",
+   "use": "chữ trong memo, chú thích polaroid, combo"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1E6E0",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (950,150)",
+   "use": "nền hero phía trên"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5EBE2",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (950,1000)",
+   "use": "nền hero giữa"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1DED0",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (950,1800)",
+   "use": "nền hero dưới"
+  },
+  {
+   "role": "nền",
+   "hex": "#EDDBD1",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (950,2200)",
+   "use": "nền vùng memo (dưới lớp giấy kẻ ô)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFEFE7",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (30,5250)",
+   "use": "nền section sản phẩm / point (trên)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FEE7D9",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (30,6800)",
+   "use": "nền section sản phẩm / point (dưới)"
+  },
+  {
+   "role": "nền",
+   "hex": "#F6E2D9",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (30,21100)",
+   "use": "nền section TIP / các bước"
+  },
+  {
+   "role": "nền",
+   "hex": "#F3E8E2",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / 포스트잇_01 / Vector Smart Object (colour overlay)",
+   "use": "màu giấy memo strip"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (520,13450), POINT 02 / 01 / Rectangle 10",
+   "use": "thẻ shade, khung polaroid"
+  },
+  {
+   "role": "nền",
+   "hex": "#49342D",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (950,22900)",
+   "use": "vùng tối duy nhất (ảnh tóc model ở outro) — chỉ ở đây mới đặt chữ trắng"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E2967F",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (890,13560), POINT 02 / 01 / Rectangle 10 copy 2",
+   "use": "dải tên shade 01 Nudy Beige"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D38378",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (890,13915), POINT 02 / 02",
+   "use": "dải tên shade 02 Nudy Salmon"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#DC878E",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (890,14275), POINT 02 / 03",
+   "use": "dải tên shade 03 Nudy Peach"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CA7F84",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (890,14632), POINT 02 / 04",
+   "use": "dải tên shade 04 Nudy Pink"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#BD6865",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (890,14990), POINT 02 / 05",
+   "use": "dải tên shade 05 Nudy Fig"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C36365",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (890,15348), POINT 02 / 06",
+   "use": "dải tên shade 06 Nudy Rosy"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#AF8B7F",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (890,15705), POINT 02 / 07",
+   "use": "dải tên shade 07 Nudy Toffee"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nền giấy hero",
+   "stops": [
+    [
+     "#F1E6E0",
+     0
+    ],
+    [
+     "#F5EBE2",
+     50
+    ],
+    [
+     "#F1DED0",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (950,150) (950,1000) (950,1800)"
+  },
+  {
+   "name": "Phân đoạn tông đào (peach)",
+   "stops": [
+    [
+     "#FFEFE7",
+     0
+    ],
+    [
+     "#FFE9DC",
+     50
+    ],
+    [
+     "#FEE7D9",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (30,5250) (30,6000) (30,6800)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Nhãn chữ viết tay (My First Lip Pencil)",
+   "font_original": "SDBaikzongyulPil-cBd",
+   "font_kit": "FC DK Cool Crayon Regular",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -25,
+   "leading": 1.17,
+   "case": "title",
+   "color": "#D48379",
+   "effects": "none; PNG có sẵn (lettering my_first_lip_pencil_salmon) cho đúng nét gốc",
+   "sample": "My First Lip Pencil",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / My First Lip Pencil"
+  },
+  {
+   "role": "Tên bộ sưu tập (logotype NUDY LIP PENCIL)",
+   "font_original": "UniversLTStd-Ex (NUDY/PENCIL) + crayon hand-lettering (LIP)",
+   "font_kit": "PNG only (lettering nudy_lip_pencil); NUDY/PENCIL fallback SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 103,
+   "tracking": -25,
+   "leading": 1.16,
+   "case": "upper",
+   "color": "#1B1B1B",
+   "effects": "LIP = salmon #D48379, viết tay, cao hơn ~1.4× chữ caps; không gõ lại bằng font",
+   "sample": "NUDY LIP PENCIL",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 제품소개 / main_txt / NUDY LIP PENCIL (95.1 px @1000) + 인트로 / Vector Smart Object [145,238]"
+  },
+  {
+   "role": "spec (7 màu / 0.5g)",
+   "font_original": "MJChalkduster-Regular",
+   "font_kit": "Pecita Book",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#FFFFFF",
+   "effects": "trắng trên thanh #D38378; một dòng",
+   "sample": "7 màu / 0.5g",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / 상단박스 / 7 màu / 0.5g"
+  },
+  {
+   "role": "Thông số dưới logotype",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#1B1B1B",
+   "effects": "none",
+   "sample": "7 màu / 0.5g",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 제품소개 / main_txt / 7 màu / 0.5g"
+  },
+  {
+   "role": "Tiêu đề giới thiệu tiếng Việt (2 dòng, in hoa)",
+   "font_original": "SVN-UniversExtended-Bold (line 1) + SVN-UniversExtended-Regular (line 2)",
+   "font_kit": "SVN-Univers Extended Bold; SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48,
+   "tracking": -25,
+   "leading": 1.16,
+   "case": "upper",
+   "color": "#D48379",
+   "effects": "dòng 1 bold salmon 48 px; dòng 2 regular #161616 41 px (37.9 @1000)",
+   "sample": "Chì kẻ môi\rtại sao mình dùng lại không đẹp?",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / Chì kẻ môi tại sao mình dùng lại không đẹp?"
+  },
+  {
+   "role": "Chữ trên dải ghi chú",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#161616",
+   "effects": "một dòng, bắt đầu cách mép trái memo 94 px, cách mép trên 28 px",
+   "sample": "Chất chì cứng, khô môi",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / 포스트잇 / 포스트잇_01"
+  },
+  {
+   "role": "Tiêu đề phụ viết tay",
+   "font_original": "MJChalkduster-Regular",
+   "font_kit": "Pecita Book",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -40,
+   "leading": 1.29,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "tên sản phẩm trong câu đổi sang salmon #D48379; canh giữa",
+   "sample": "Nâng tầm makeup cho đôi môi\rvới Nudy Lip Pencil",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / Nâng tầm makeup cho đôi môi với Nudy Lip Pencil"
+  },
+  {
+   "role": "Câu thông điệp (nhấn đậm + thường)",
+   "font_original": "SVN-UniversExtended-Bold + SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Bold; SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 45,
+   "tracking": -40,
+   "leading": 1.26,
+   "case": "sentence",
+   "color": "#D5857B",
+   "effects": "dòng 1 bold #D5857B, dòng 2 regular #161616; canh giữa",
+   "sample": "Đường viền môi màu nude\rtự nhiên như môi thật, dễ tùy chỉnh",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / Đường viền môi màu nude tự nhiên như môi thật, dễ tùy chỉnh"
+  },
+  {
+   "role": "nhãn điểm nổi bật",
+   "font_original": "SDBaikzongyulPil-cBd",
+   "font_kit": "FC DK Cool Crayon Regular",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -40,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#D48379",
+   "effects": "canh giữa trên headline, cách headline ~70 px",
+   "sample": "POINT 1",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / POINT 01 / main_txt / POINT 1"
+  },
+  {
+   "role": "Tiêu đề chính phân mục tiếng Việt",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 0.9,
+   "case": "sentence",
+   "color": "#1B1B1B",
+   "effects": "2 dòng canh giữa (bản vuông Short Ver canh trái)",
+   "sample": "Chất son mềm mượt &\rbền màu lâu trôi",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / POINT 01 / main_txt"
+  },
+  {
+   "role": "body",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -20,
+   "leading": 0.86,
+   "case": "sentence",
+   "color": "#1B1B1B",
+   "effects": "2 dòng canh giữa dưới headline",
+   "sample": "Cho đường viền môi chính xác hoàn hảo,\rnhẹ nhàng lướt mượt và lâu trôi",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / POINT 01 / main_txt (35 px @1000)"
+  },
+  {
+   "role": "Chú thích (chất liệu / swatch)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -50,
+   "leading": 1.1,
+   "case": "sentence",
+   "color": "#1B1B1B",
+   "effects": "dưới ảnh macro bo góc",
+   "sample": "Kết cấu Soft Blur siêu mờ mịn, lướt nhẹ trên môi.",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / POINT 01 / 발림성"
+  },
+  {
+   "role": "Danh sách Key Point (đánh số)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -40,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#D48379",
+   "effects": "cột trái '01.  …' salmon, cột phải mô tả #1B1B1B tracking -50; hai cột x 119 / 521 @1000",
+   "sample": "01.  Chất son mềm mượt\r       & bền màu lâu trôi",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 제품소개 / 1~3_txt / 01"
+  },
+  {
+   "role": "Tên màu (trên dải màu)",
+   "font_original": "SDBaikzongyulPil-cBd",
+   "font_kit": "FC DK Cool Crayon Regular",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trắng trên dải màu shade; mã 2 chữ số + tên CAPS",
+   "sample": "01 NUDY BEIGE",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / POINT 02 / 01 / txt / 01 NUDY BEIGE"
+  },
+  {
+   "role": "Mô tả màu (shade)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "ngay dưới tên shade, cách 15 px",
+   "sample": "Nude be tự nhiên",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / POINT 02 / 01 / txt / Nude be tự nhiên"
+  },
+  {
+   "role": "Tiêu đề lookbook",
+   "font_original": "SDBaikzongyulPil-cBd + MJChalkduster-Regular",
+   "font_kit": "FC DK Cool Crayon Regular; Pecita Book",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf; fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 70,
+   "tracking": -40,
+   "leading": 0.77,
+   "case": "upper",
+   "color": "#161616",
+   "effects": "dòng 2: 'với' Pecita 29 px + 'Nudy Lip Pencil' crayon 49 px, cả hai salmon #D48379; canh phải",
+   "sample": "GLOW LIP LOOK\rvới Nudy Lip Pencil",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 룩북 / GLOW LIP LOOK / txt"
+  },
+  {
+   "role": "Chú thích ảnh Polaroid",
+   "font_original": "SDBaikzongyulPil-cBd",
+   "font_kit": "FC DK Cool Crayon Regular",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#161616",
+   "effects": "giữa mép dưới khung polaroid",
+   "sample": "Glossy lip combo",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 룩북 / GLOW LIP LOOK / 폴라로이드 / Glossy lip combo"
+  },
+  {
+   "role": "Tiêu đề combo + danh sách",
+   "font_original": "SDBaikzongyulPil-cBd (title) + SVN-UniversExtended Regular/Bold (list)",
+   "font_kit": "FC DK Cool Crayon Regular; SVN-Univers Extended Regular; SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf; fonts/SVN-Univers Extended Regular.ttf; fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": -40,
+   "leading": 0.93,
+   "case": "title",
+   "color": "#161616",
+   "effects": "list 22 px: '- Nudy Lip Pencil' regular + '02 Nudy Salmon' bold salmon #D48379",
+   "sample": "Nudy Lip Pencil + Over Glaze",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 룩북 / GLOW LIP LOOK / txt"
+  },
+  {
+   "role": "Hashtag trên ảnh",
+   "font_original": "SDBaikzongyulPil-cBd",
+   "font_kit": "FC DK Cool Crayon Regular",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "chỉ đặt trên vùng ảnh tối; kèm '7 màu / 0.5g' Pecita 23 px trắng bên dưới",
+   "sample": "#My_First_Lip_Pencil",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / POINT 01 / #My_First_Lip_Pencil"
+  },
+  {
+   "role": "Nhãn gợi ý",
+   "font_original": "SDBaikzongyulPil-cBd + MJChalkduster-Regular",
+   "font_kit": "FC DK Cool Crayon Regular; Pecita Book",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf; fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 49,
+   "tracking": -40,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#BE6866",
+   "effects": "nằm trên ngoặc nhọn vẽ tay (element bracket_hand_salmon)",
+   "sample": "BBIA đề xuất!",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / recommend / main_txt / BBIA recommend!"
+  },
+  {
+   "role": "Ghi chú viết tay",
+   "font_original": "MJChalkduster-Regular",
+   "font_kit": "Pecita Book",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 18,
+   "tracking": -40,
+   "leading": 1.76,
+   "case": "sentence",
+   "color": "#D48379",
+   "effects": "ghi chú nhỏ cạnh ảnh, kèm mũi tên vẽ tay",
+   "sample": "Dễ dàng kiểm soát",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / recommend / txt"
+  },
+  {
+   "role": "Số (chú thích thông số)",
+   "font_original": "SDBaikzongyulPil-cBd",
+   "font_kit": "FC DK Cool Crayon Regular",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -40,
+   "leading": 0.6,
+   "case": "lower",
+   "color": "#D48379",
+   "effects": "dưới chú thích Pecita 16 px #1B1B1B",
+   "sample": "4.5mm",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / recommend / 4.5 / 4.5mm"
+  },
+  {
+   "role": "Nhãn bước (step)",
+   "font_original": "MJChalkduster-Regular",
+   "font_kit": "Pecita Book",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -40,
+   "leading": 2.0,
+   "case": "title",
+   "color": "#D48379",
+   "effects": "cột trái x 130 @1000, cùng hàng chữ bước",
+   "sample": "Bước 1",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / EASY OVER-LIP LOOK / 1_txt / Bước 1"
+  },
+  {
+   "role": "Nội dung bước hướng dẫn",
+   "font_original": "SVN-UniversExtended-Bold + SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Bold; SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -40,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#161616",
+   "effects": "từ khóa đầu câu bold ('Định hình:'), phần còn lại regular",
+   "sample": "Hoàn thiện: Thoa thêm son lì hoặc son bóng vào lòng môi.",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / EASY OVER-LIP LOOK / 1_txt"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "nudy_lip_pencil",
+   "text": "NUDY LIP PENCIL",
+   "desc": "Logotype ngang một dòng: 'NUDY' và 'PENCIL' là sans extended đen #1B1B1B (Univers Extended), 'LIP' ở giữa là chữ viết tay bằng bút sáp màu salmon #D48379, nét sần, cao hơn hai chữ bên (~1.4× cap height), chân chữ hơi tràn xuống dưới baseline.",
+   "asset": "assets/nlp__lettering__nudy_lip_pencil.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (UniversLTStd-Ex + chữ 'LIP' nét sáp), Vector Smart Object",
+   "recipe": "NUDY / PENCIL: SVN-Univers Extended Regular, caps, tracking -25, màu #1B1B1B; LIP: FC DK Cool Crayon caps, 1.4× cỡ chữ, #D48379, baseline hạ 8%; khoảng cách giữa các chữ = 0.25 em",
+   "ai_prompt": "Horizontal wordmark 'NUDY LIP PENCIL': 'NUDY' and 'PENCIL' in black wide extended grotesque caps, the middle word 'LIP' hand-drawn with a salmon-pink wax crayon, grainy strokes, slightly taller than the caps, transparent background",
+   "when": "hero, cover, end card; rộng 0.66–0.71 W, canh giữa, ngay dưới script My First Lip Pencil",
+   "dont": [
+    "không gõ lại cả cụm bằng một font",
+    "không đổi màu LIP khác salmon",
+    "không đặt trên nền tối (chữ đen)"
+   ],
+   "svg": "assets/nlp__lettering__nudy_lip_pencil.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 10 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  },
+  {
+   "id": "my_first_lip_pencil_salmon",
+   "text": "My First Lip Pencil",
+   "desc": "Dòng script viết tay bút sáp salmon #D48379 (font SDBaikzongyulPil), nét chữ trẻ con, hơi nghiêng; luôn nằm trên logotype.",
+   "asset": "assets/nlp__lettering__my_first_lip_pencil_salmon.webp",
+   "variants": [],
+   "font_original": "SDBaikzongyulPil-cBd 60 px @1000",
+   "recipe": "FC DK Cool Crayon 65 px @1080, #D48379, tracking -25, canh giữa",
+   "ai_prompt": "Handwritten line 'My First Lip Pencil' in salmon wax crayon, childlike casual letters, transparent background",
+   "when": "trên logotype (hero/outro), hoặc làm tagline nhỏ ở bản 1:1",
+   "dont": [
+    "không dùng màu đen",
+    "không dịch sang tiếng Việt"
+   ],
+   "svg": "assets/nlp__lettering__my_first_lip_pencil_salmon.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#D48379), 9 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "top_bar",
+   "name": "Thanh trên salmon",
+   "type": "shape",
+   "asset": "assets/nlp__element__spec_top_bar.webp",
+   "desc": "Thanh ngang full-width màu salmon, logo BBIA trắng trái, '7 màu / 0.5g' Pecita trắng phải.",
+   "spec": "@1080: cao 76 px (70 @1000), fill #D38378; logo trắng rộng ~91 px tại x 32; spec text 22 px tại mép phải 30 px. Trên feed 4:5 nâng cao 128 px để logo giữ vị trí brand [84,51]",
+   "when": "đầu trang Description, hero 4:5",
+   "placement": "y 0, toàn chiều ngang",
+   "svg": "assets/nlp__element__spec_top_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "memo_strip",
+   "name": "Mẩu giấy note",
+   "type": "paper-label",
+   "asset": "assets/nlp__element__memo_strip_blank.webp",
+   "desc": "Mảnh giấy note dài màu #F3E8E2 có bóng cong mờ ở mép dưới (linear burn trong gốc, đã đổi thành bóng alpha).",
+   "spec": "@1080: 535×111 (495×103 asset @1000 ×1.08); chữ Univers Ext Regular 27 px #161616 bắt đầu x+94, y+28; xoay -2…+2°; xếp so le trái (x 78) / phải (x 527), cách nhau 155 px theo chiều dọc",
+   "when": "pain point / 3–4 ý ngắn một dòng",
+   "placement": "nửa trên vùng giấy kẻ ô, so le",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "grid_paper",
+   "name": "Giấy kẻ ô",
+   "type": "texture",
+   "asset": "assets/nlp__texture__grid_paper_tile.webp",
+   "desc": "Giấy kẻ ô vuông xám rất nhạt (ô ~83 px), phủ darken 56% lên nền be.",
+   "spec": "Ô lặp 996×996 px (CSS background-repeat), opacity 0.56, mix-blend-mode darken",
+   "when": "vùng memo / pain point, nền story",
+   "placement": "full-bleed phía dưới hero",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "paper_texture",
+   "name": "Giấy kem",
+   "type": "texture",
+   "asset": "assets/nlp__texture__paper_tile.webp",
+   "desc": "Giấy mỹ thuật kem có vân nhẹ, dùng cho thẻ lookbook (50% opacity trong gốc).",
+   "spec": "tile 640×640 repeat, opacity .5 trên #FEF0E4",
+   "when": "thẻ giấy lookbook / nền polaroid",
+   "placement": "bên trong thẻ giấy bo góc",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "torn_paper_edge",
+   "name": "Mép giấy xé",
+   "type": "divider",
+   "asset": "assets/nlp__element__torn_paper_edge.webp",
+   "desc": "Dải giấy xé trắng ngà có bóng mềm, chạy ngang tràn hai mép.",
+   "spec": "asset 1190×82, đặt x -55 (tràn hai bên); chia hai section",
+   "when": "chuyển section (hero → memo, point → outro)",
+   "placement": "ngang, sát mép trên của section mới",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "polaroid_frame",
+   "name": "Khung ảnh Polaroid",
+   "type": "frame",
+   "asset": "assets/nlp__element__polaroid_frame.webp",
+   "desc": "Khung polaroid trắng có giấy hơi gợn, viền dưới dày cho chú thích viết tay; ghim bạc kẹp mép trên.",
+   "spec": "asset 360×446 @1000 (cửa sổ ảnh 331×342 tại +12,+12); @1080 389×482; xoay -3°; paper_clip đặt tại mép trên x +34",
+   "when": "lookbook combo, outro, ảnh model/sản phẩm nhỏ",
+   "placement": "góc trên trái của thẻ lookbook hoặc đè lên ảnh lớn",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "paper_clip",
+   "name": "Ghim giấy bạc",
+   "type": "icon",
+   "asset": "assets/nlp__element__paper_clip.webp",
+   "desc": "Ghim kẹp giấy kim loại bạc dọc.",
+   "spec": "59×114 @1000 → 64×123 @1080",
+   "when": "kẹp polaroid",
+   "placement": "mép trên polaroid, lệch trái",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "binder_clip_salmon",
+   "name": "Kẹp bướm salmon",
+   "type": "icon",
+   "asset": "assets/nlp__element__binder_clip_salmon.webp",
+   "desc": "Kẹp bướm thân salmon, càng bạc.",
+   "spec": "125×151 @1000 → 135×163 @1080",
+   "when": "kẹp thẻ giấy lookbook (MATTE/GLOW LIP LOOK)",
+   "placement": "giữa mép trên thẻ giấy",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tape_tip_salmon",
+   "name": "Băng dính TIP!",
+   "type": "tab",
+   "asset": "assets/nlp__element__tape_tip_salmon.webp",
+   "desc": "Mẩu băng dính salmon #DC9182 xé hai đầu, chữ 'TIP!' trắng viết tay; có bản trống.",
+   "spec": "134×48 @1000; bản trống assets/nlp__element__tape_salmon_blank.png cho chữ khác (crayon 43–54 px trắng)",
+   "when": "mở section mẹo dùng",
+   "placement": "canh giữa trên headline",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tag_best",
+   "name": "Thẻ BEST",
+   "type": "sticker",
+   "asset": "assets/nlp__element__tag_best.webp",
+   "desc": "Mẩu giấy kem nghiêng có chữ 'BEST' viết tay salmon.",
+   "spec": "118×73 @1000; xoay sẵn ~10°",
+   "when": "shade bán chạy theo gốc: 02 Nudy Salmon, 05 Nudy Fig",
+   "placement": "góc trên phải thẻ shade, chồm ra ngoài",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bracket_hand_salmon",
+   "name": "Ngoặc nhọn vẽ tay",
+   "type": "shape",
+   "asset": "assets/nlp__element__bracket_hand_salmon.webp",
+   "desc": "Ngoặc nhọn nằm ngang vẽ bằng bút sáp salmon, ôm dưới nhãn 'BBIA đề xuất!'.",
+   "spec": "288×80 @1000",
+   "when": "nhãn recommend",
+   "placement": "ngay dưới nhãn",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "arrow_hand_salmon",
+   "name": "Mũi tên vẽ tay",
+   "type": "icon",
+   "asset": "assets/nlp__element__arrow_hand_salmon.webp",
+   "desc": "Mũi tên xoắn vẽ tay salmon.",
+   "spec": "82×62 @1000",
+   "when": "chỉ vào ghi chú viết tay",
+   "placement": "cạnh handwritten note",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "scribble_decor",
+   "name": "Nét chì mờ",
+   "type": "pattern",
+   "asset": "assets/nlp__element__scribble_decor_01.webp",
+   "desc": "Nét chì nguệch ngoạc rất mờ (đã gồm opacity gốc) làm nền; bản 02 nhỏ hơn.",
+   "spec": "01: 726×921, 02: assets/nlp__element__scribble_decor_02.png 397×343; đặt sau chữ, không đè lên chữ",
+   "when": "lấp khoảng trống nền be",
+   "placement": "rìa trang, tràn mép",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_card",
+   "name": "Thẻ shade",
+   "type": "card",
+   "asset": "assets/nlp__element__spec_shade_card.webp",
+   "desc": "Thẻ trắng ngang: ảnh môi trái, vệt chì + cây chì mở nắp phải, dải màu shade ở đáy nửa phải chứa tên + mô tả trắng.",
+   "spec": "@1080: thẻ 891×336 trắng, bo 14 px; ảnh môi 448×335 bên trái; nửa phải: scribble (product _swatch) + chì (product) cắt trong thẻ; dải màu cao 133 px từ đáy, màu = palette shade của mã; tên crayon 43 px trắng tại x+33 (trong dải), mô tả 22 px trắng cách 15 px; xếp dọc cách 25 px",
+   "when": "bảng màu 7 shade, bài giới thiệu từng màu",
+   "placement": "canh giữa, chồng dọc",
+   "svg": "assets/nlp__element__spec_shade_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tape_salmon_blank_hq",
+   "name": "Băng dính giấy hồng salmon trơn (HQ)",
+   "type": "sticker",
+   "asset": "assets/nlp__element__tape_salmon_blank.webp",
+   "desc": "Băng dính giấy trơn màu salmon đặc trưng BBIA, sẵn chỗ đặt nhãn Việt hóa.",
+   "spec": "Ghi nhãn ngắn bằng Be Vietnam Pro Bold hoặc dán góc thẻ.",
+   "when": "Dán góc ảnh hoặc nền nhãn ngắn Nudy Lip Pencil",
+   "placement": "Góc ảnh swatch hoặc đầu mục điểm nhấn",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "scribble_decor_02_hq",
+   "name": "Nét vẽ chì trang trí 02 (HQ)",
+   "type": "shape",
+   "asset": "assets/nlp__element__scribble_decor_02.webp",
+   "desc": "Nét gạch vẽ tay dạng chì môi cắt từ PSD Nudy Lip Pencil.",
+   "spec": "Đặt dưới tiêu đề hoặc cạnh tên màu; không che chữ.",
+   "when": "Nhấn chất chì mềm tự nhiên Nudy Lip Pencil",
+   "placement": "Dưới từ khoá hoặc cạnh sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu Việt hóa sẵn dùng (NUDY LIP PENCIL)",
+   "type": "bar",
+   "asset": "assets/nlp__element__kit_shade_index_bar.webp",
+   "svg": "assets/nlp__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh mã màu Swiss 1.2 px kèm viên swatch 45° (SVG sẵn dùng) bổ trợ kho element HQ khi cần xuất nhanh bài swatch tiếng Việt.",
+   "spec": "Góc vuông 0 px, đọc rõ trên màn hình di động.",
+   "when": "Gắn mã màu trên Feed swatch hoặc ảnh SKU mà không cần sửa chữ Hàn",
+   "placement": "Chân khung ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Cấu trúc trang mô tả sản phẩm (VN)",
+   "format": "detail_1000w",
+   "ref": "refs/nlp__ref__hero_intro.webp",
+   "zones": [
+    {
+     "name": "vùng mở đầu chủ đạo (intro hero)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.0792,
+     "px": [
+      0,
+      0,
+      1080,
+      152
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Thanh trên (top_bar) + chữ script + logotype + model trên nền giấy hero chuyển sắc"
+    },
+    {
+     "name": "Vấn đề thường gặp",
+     "x": 0.0,
+     "y": 0.0792,
+     "w": 1.0,
+     "h": 0.075,
+     "px": [
+      0,
+      152,
+      1080,
+      144
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "headline CAPS + 4 memo strips trên giấy kẻ ô + câu viết tay + statement"
+    },
+    {
+     "name": "lookbook",
+     "x": 0.0,
+     "y": 0.1542,
+     "w": 1.0,
+     "h": 0.0625,
+     "px": [
+      0,
+      296,
+      1080,
+      120
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "thẻ giấy + polaroid kẹp ghim + combo Nudy + Over Glaze / Last Velvet Tint"
+    },
+    {
+     "name": "Dòng sản phẩm",
+     "x": 0.0,
+     "y": 0.2208,
+     "w": 1.0,
+     "h": 0.075,
+     "px": [
+      0,
+      424,
+      1080,
+      144
+     ],
+     "grid_cols": "full bleed",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "NUDY LIP PENCIL 103 px + spec + 7 chì đứng + key point list 2 cột"
+    },
+    {
+     "name": "Điểm nhấn 1–3",
+     "x": 0.0,
+     "y": 0.3708,
+     "w": 1.0,
+     "h": 0.4208,
+     "px": [
+      0,
+      712,
+      1080,
+      808
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "POINT n + headline + body + macro; POINT 2 = 7 thẻ shade"
+    },
+    {
+     "name": "Gợi ý + mẹo dùng",
+     "x": 0.0,
+     "y": 0.8208,
+     "w": 1.0,
+     "h": 0.1292,
+     "px": [
+      0,
+      1576,
+      1080,
+      248
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "BBIA đề xuất! + ngoặc; tape TIP! + 3 bước"
+    },
+    {
+     "name": "phần kết (outro)",
+     "x": 0.0,
+     "y": 0.9542,
+     "w": 1.0,
+     "h": 0.0292,
+     "px": [
+      0,
+      1832,
+      1080,
+      56
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "polaroid + script + logotype nhỏ trên ảnh model"
+    }
+   ],
+   "rules": [
+    "Mỗi section mở bằng nhãn crayon salmon, rồi headline Univers Bold đen, rồi body Univers Regular",
+    "Mép giấy xé chia các section lớn",
+    "Không có nền tối trừ ảnh outro"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    842,
+    1600
+   ]
+  },
+  {
+   "id": "feed_hero_memo",
+   "name": "Feed 4:5 — hero + ghi chú memo",
+   "format": "4x5",
+   "ref": "refs/nlp__ref__pain_point_memos.webp",
+   "zones": [
+    {
+     "name": "Thanh trên",
+     "x": 0.102,
+     "y": 0.0412,
+     "w": 0.796,
+     "h": 0.0722,
+     "px": [
+      102,
+      64,
+      796,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'CHÌ KẺ MÔI / TẠI SAO MÌNH DÙNG LẠI KHÔNG ĐẸP?'"
+    },
+    {
+     "name": "Ghi chú (Memo)",
+     "x": 0.072,
+     "y": 0.2165,
+     "w": 0.826,
+     "h": 0.3351,
+     "px": [
+      72,
+      336,
+      826,
+      520
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "4 dải giấy ghi chú đặt so le có đổ bóng"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.664,
+     "y": 0.5412,
+     "w": 0.336,
+     "h": 0.2165,
+     "px": [
+      664,
+      840,
+      336,
+      336
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hình minh họa đầu chì kẻ môi đang vẽ đường kẻ ở góc dưới phải",
+     "layer_note": "L2 đặt trên: memos (L1)"
+    },
+    {
+     "name": "chữ viết tay (script)",
+     "x": 0.196,
+     "y": 0.7732,
+     "w": 0.608,
+     "h": 0.0258,
+     "px": [
+      196,
+      1200,
+      608,
+      40
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Handwritten 'Nâng tầm makeup cho đôi môi'"
+    },
+    {
+     "name": "logotype",
+     "x": 0.304,
+     "y": 0.8041,
+     "w": 0.4,
+     "h": 0.0258,
+     "px": [
+      304,
+      1248,
+      400,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'với Nudy Lip Pencil' script logotype"
+    },
+    {
+     "name": "câu tuyên ngôn (statement)",
+     "x": 0.102,
+     "y": 0.866,
+     "w": 0.78,
+     "h": 0.0567,
+     "px": [
+      102,
+      1344,
+      780,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Câu thông điệp 2 dòng ở phía dưới"
+    }
+   ],
+   "rules": [
+    "Logo trắng chỉ trên thanh salmon",
+    "Shade trong dải phải là shade của cây chì đang hiện"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1552
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1512
+    ]
+   },
+   "ref_size": [
+    1000,
+    1550
+   ]
+  },
+  {
+   "id": "square_lineup",
+   "name": "Line-up hero 1:1 (Short Ver 01)",
+   "format": "1x1",
+   "ref": "refs/nlp__ref__short_1x1_hero_lineup.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.0,
+     "y": 0.0222,
+     "w": 0.1,
+     "h": 0.0296,
+     "px": [
+      0,
+      24,
+      108,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "BBIA đen"
+    },
+    {
+     "name": "chữ viết tay (script)",
+     "x": 0.2963,
+     "y": 0.037,
+     "w": 0.3704,
+     "h": 0.0519,
+     "px": [
+      320,
+      40,
+      400,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering my_first_lip_pencil_salmon"
+    },
+    {
+     "name": "logotype",
+     "x": 0.1222,
+     "y": 0.1111,
+     "w": 0.7296,
+     "h": 0.0889,
+     "px": [
+      132,
+      120,
+      788,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "lettering nudy_lip_pencil"
+    },
+    {
+     "name": "dàn sản phẩm (lineup)",
+     "x": 0.1,
+     "y": 0.2667,
+     "w": 0.8,
+     "h": 0.6815,
+     "px": [
+      108,
+      288,
+      864,
+      736
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "7 chì mở nắp đứng nghiêng xen kẽ ±4°, thứ tự 01→07"
+    }
+   ],
+   "rules": [
+    "Nền peach studio gradient sáng dần lên trên",
+    "Chì 01→07 trái sang phải"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "story_lineup",
+   "name": "Story 9:16 — dàn sản phẩm",
+   "format": "9x16",
+   "ref": "refs/nlp__ref__product_lineup.webp",
+   "zones": [
+    {
+     "name": "Chữ viết tay + logotype",
+     "x": 0.2111,
+     "y": 0.05,
+     "w": 0.5667,
+     "h": 0.1583,
+     "px": [
+      228,
+      96,
+      612,
+      304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'NUDY LIP PENCIL' + '7 màu / 0.5g'"
+    },
+    {
+     "name": "dàn sản phẩm (lineup)",
+     "x": 0.1111,
+     "y": 0.3292,
+     "w": 0.8,
+     "h": 0.4208,
+     "px": [
+      120,
+      632,
+      864,
+      808
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "7 cây chì môi tông nude đặt thẳng đứng",
+     "layer_note": "L2 đặt trên: decor floor (L0)"
+    },
+    {
+     "name": "Nền sàn trang trí",
+     "x": 0.0,
+     "y": 0.7,
+     "w": 1.0,
+     "h": 0.3,
+     "px": [
+      0,
+      1344,
+      1080,
+      576
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Mặt phẳng nền màu đào dịu"
+    },
+    {
+     "name": "câu tuyên ngôn (statement)",
+     "x": 0.1111,
+     "y": 0.8083,
+     "w": 0.763,
+     "h": 0.1333,
+     "px": [
+      120,
+      1552,
+      824,
+      256
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Bảng tính năng đánh số 3 hàng (01-03)",
+     "layer_note": "L3 đặt trên: decor floor (L0)"
+    }
+   ],
+   "rules": [
+    "Mọi chữ và sản phẩm chính trong x 120–888, y 288–1248",
+    "Phần dưới 1248 chỉ decor"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    914,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki chì mở nắp (đầu chì tròn lộ ra), thân frosted cùng tông màu chì, chữ BBIA trắng dọc; đứng thẳng hoặc nghiêng ≤15°, luôn kèm vệt chì scribble của đúng shade",
+  "model": "nữ Hàn tóc mái thưa, makeup nude trong trẻo, môi viền rõ; ảnh polaroid hoặc full trang ở hero/outro",
+  "background": "be hồng nude sáng, giấy kẻ ô mờ, giấy kem; studio peach trơn ở ảnh SKU",
+  "light": "ánh sáng mềm, ấm, không bóng gắt",
+  "props": "giấy note, polaroid, ghim bạc, kẹp bướm salmon, băng dính salmon, nắp chì rời"
+ },
+ "copy_voice": "VN ngắn, thân mật như ghi chép sổ tay ('Nâng tầm makeup cho đôi môi'); giữ EN cho tên line, tên shade và cụm 'My First Lip Pencil', 'MATTE/GLOW LIP LOOK', 'TIP!', 'BEST'; headline lợi ích sentence case, câu hỏi pain point viết CAPS.",
+ "do": [
+  "Luôn đặt script 'My First Lip Pencil' ngay trên logotype",
+  "Mỗi cây chì đi với scribble cùng shade; màu dải tên lấy từ palette shade (không dùng hex catalog cho dải)",
+  "Dùng font crayon cho nhãn/tên shade, Pecita cho ghi chú viết tay, Univers Extended cho headline/body",
+  "Đặt memo strip so le và nghiêng nhẹ ±2°"
+ ],
+ "dont": [
+  "Không dùng nền tối hay đen cho cả khung — dòng này luôn sáng, be/nude",
+  "Không gõ lại logotype bằng font",
+  "Không dùng tag BEST cho shade khác ngoài 02 và 05 khi chưa có xác nhận",
+  "Không thêm %, số liệu kiểm nghiệm; mô tả lâu trôi/không lem chỉ dùng đúng câu đã có trong Description"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/nlp__ref__hero_intro.webp",
+   "shows": "Hero: thanh màu cam cá hồi, chữ viết tay + logotype, ảnh mẫu"
+  },
+  {
+   "file": "refs/nlp__ref__pain_point_memos.webp",
+   "shows": "headline CAPS + 4 memo strip so le trên giấy kẻ ô, câu viết tay, statement"
+  },
+  {
+   "file": "refs/nlp__ref__lookbook_polaroid.webp",
+   "shows": "thẻ giấy + polaroid ghim + combo GLOW LIP LOOK"
+  },
+  {
+   "file": "refs/nlp__ref__product_lineup.webp",
+   "shows": "NUDY LIP PENCIL + 7 chì + key point list 2 cột"
+  },
+  {
+   "file": "refs/nlp__ref__point_header.webp",
+   "shows": "POINT 1 + headline + body + chì chéo trên nền peach"
+  },
+  {
+   "file": "refs/nlp__ref__shade_cards.webp",
+   "shows": "7 thẻ shade với dải màu và tag BEST"
+  },
+  {
+   "file": "refs/nlp__ref__recommend_bracket.webp",
+   "shows": "BBIA đề xuất! + ngoặc vẽ tay, ghi chú Pecita + mũi tên, 4.5mm"
+  },
+  {
+   "file": "refs/nlp__ref__tip_steps.webp",
+   "shows": "tape TIP! + VIỀN MÔI SIÊU DỄ + 3 bước"
+  },
+  {
+   "file": "refs/nlp__ref__outro_polaroid.webp",
+   "shows": "outro: polaroid + script + logotype trên ảnh model"
+  },
+  {
+   "file": "refs/nlp__ref__short_1x1_hero_lineup.webp",
+   "shows": "bản 1:1 hero 7 chì"
+  },
+  {
+   "file": "refs/nlp__ref__short_1x1_shade_cards_model.webp",
+   "shows": "bản 1:1 cột thẻ shade + model"
+  },
+  {
+   "file": "refs/nlp__ref__short_1x1_points_diagonal_pencil.webp",
+   "shows": "bản 1:1 POINT canh trái + chì chéo + 2 ảnh macro"
+  },
+  {
+   "file": "refs/nlp__ref__short_1x1_lookbook_binder_clip.webp",
+   "shows": "bản 1:1 hai thẻ lookbook kẹp bướm"
+  },
+  {
+   "file": "refs/nlp__ref__sku_concept_pencil_swatch.webp",
+   "shows": "ảnh SKU concept: chì đứng + nắp + vệt chì trên nền peach"
+  },
+  {
+   "file": "refs/nlp__ref__sku_ecom_pair_lip.webp",
+   "shows": "ảnh e-com: chì + nắp + nhãn tên shade + ảnh môi"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "element top_bar",
+    "lettering my_first_lip_pencil_salmon",
+    "lettering nudy_lip_pencil",
+    "element memo_strip",
+    "element grid_paper",
+    "element tag_best",
+    "element torn_paper_edge",
+    "product 02 + swatch",
+    "brand logo white"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering my_first_lip_pencil_salmon",
+    "lettering nudy_lip_pencil",
+    "product 01–07 + swatch",
+    "element grid_paper",
+    "element torn_paper_edge",
+    "element binder_clip_salmon",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Font gốc SDBaikzongyulPil-cBd và MJChalkduster không có trong kit: dùng FC DK Cool Crayon và DFVN Pecita (đủ tiếng Việt). FC DK Cool Crayon thiếu dấu chấm giữa '·'. Xác nhận thay thế.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "UniversLTStd-Ex (logotype dòng sản phẩm) thay bằng SVN-Univers Extended Regular — xác nhận.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Tag BEST trong Description gắn cho 02 Nudy Salmon và 05 Nudy Fig: còn đúng cho truyền thông hiện tại không?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Thư mục Extra của line trống; chưa thấy banner/event riêng cho Nudy Lip Pencil.",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Màu dải tên shade (palette shade) lấy mẫu từ ảnh preview, khác hex catalog (facts.json) — dùng màu dải cho thẻ, hex catalog cho swatch dữ liệu.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Nudy Lip Pencil): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Logotype 'NUDY LIP PENCIL': NUDY và PENCIL là sans Univers Extended đen #1B1B1B, chữ LIP ở giữa viết tay kiểu .",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #C36365 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Nudy Lip Pencil): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Nudy Lip Pencil): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Nudy Lip Pencil): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

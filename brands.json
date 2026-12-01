@@ -1,0 +1,47 @@
+{
+  "schema": "kv-guideline-hub-v1",
+  "name": "KV.ARCHIVE — Unified Multi-Brand KV & Design Guideline Hub",
+  "version": "v5-astro",
+  "hub_url": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/",
+  "languages": [
+    "vi",
+    "en",
+    "ko"
+  ],
+  "canonical_ai_language": "vi",
+  "isolation_rule": "Each brand has an isolated data namespace under /brands/<slug>/ and its own offline Kit ZIP. Always load only the target brand to avoid cross-brand contamination.",
+  "brands": [
+    {
+      "slug": "hince",
+      "name": "hince",
+      "tagline": "Narrative Beauty · Mood · Tone · Attitude",
+      "accent": "#A36D6A",
+      "lines_count": 25,
+      "collections_count": 17,
+      "total_units": 43,
+      "portal_url": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/",
+      "data_root": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/",
+      "llms_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/llms.txt",
+      "llms_full_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/llms-full.txt",
+      "agents_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/agents.json",
+      "index_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/index.json",
+      "release_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261201/hince-KV-Guideline-Kit-v4.zip"
+    },
+    {
+      "slug": "bbia",
+      "name": "BBIA",
+      "tagline": "BE BRAVE AS I AM · Official KV System",
+      "accent": "#E44B55",
+      "lines_count": 33,
+      "collections_count": 26,
+      "total_units": 60,
+      "portal_url": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/",
+      "data_root": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/",
+      "llms_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/llms.txt",
+      "llms_full_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/llms-full.txt",
+      "agents_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/agents.json",
+      "index_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/index.json",
+      "release_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261201/BBIA-KV-Guideline-Kit-v4.zip"
+    }
+  ]
+}

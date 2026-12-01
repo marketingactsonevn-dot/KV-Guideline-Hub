@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Blue Dive eye palette feed 4x5</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* Blue Dive Edition — hince All-Round Eye Palette 04 Heather Blue, 1080x1350. Layout = feed_palette_shade (data.json):
+     eye05 shade header (COOL tag → 04 Heather Blue → sub-line → hashtags) + eye04 product shot (open palette, glitter/matte swatches)
+     + the 5 pans of eye05 as one white row. Key content inside x 34–1046 (IG 3:4 grid crop).
+     05 Rose Fuzz: swap tag_cool → tag_warm, hashtag colour #8DAEB7, product/texture 05 files, pans Florid/Lazy/Radiant/Mellow/Repose (data.json). */
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constan.ttf"); font-weight: 400; }
+  @font-face { font-family: "Kinto Sub"; src: url("../../../fonts/NotoSansCJKkr-Regular.latin-vi.otf"); font-weight: 400; }
+  @font-face { font-family: "Kinto Sub"; src: url("../../../fonts/NotoSansCJKkr-Medium.latin-vi.otf"); font-weight: 500; }
+  @font-face { font-family: "Kinto Sub"; src: url("../../../fonts/NotoSansCJKkr-Bold.otf"); font-weight: 700; }
+  @font-face { font-family: "Akkurat Sub"; src: url("../../../fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1350px; overflow: hidden;
+       /* palette_page_lilac (eye05 Background) + lavender light from the right (eye04 Background) */
+       background:
+         radial-gradient(ellipse 720px 620px at 1080px 1350px, #C6C9DF 0%, rgba(198,201,223,0) 100%),
+         radial-gradient(ellipse 640px 520px at 1080px 0px, #F6E4F4 0%, rgba(246,228,244,0) 100%),
+         linear-gradient(180deg, #F3E7EF 0%, #F3E8EE 30%, #F5E9F0 100%); }
+  .abs { position: absolute; }
+  .hince { left: 50%; top: 45px; width: 121px; transform: translateX(-50%); }
+  .title { left: 50%; top: 104px; width: 560px; transform: translateX(-50%); }
+  .tag { left: 50%; top: 236px; width: 95px; transform: translateX(-50%); }
+  .shade { left: 0; right: 0; top: 290px; text-align: center; color: #393135; font: 400 52px/52px "Constantia"; white-space: nowrap; }
+  .shade .no { font: 400 31px/52px "Kinto Sub"; margin-right: 10px; }
+  .sub { left: 0; right: 0; top: 352px; text-align: center; color: #474747; font: 400 27px/36px "Akkurat Sub"; }
+  /* hashtag line: eye05 uses #7D9ABA (2.4:1 on this ground) → template uses the blue hashtag ink of eye03 #5F84C4 (3.15:1) */
+  .tags { left: 0; right: 0; top: 402px; text-align: center; color: #5F84C4; font: 700 28px/38px "Kinto Sub"; text-transform: uppercase; word-spacing: 4px; }
+  .matte { left: 176px; top: 640px; width: 210px; z-index: 1; }
+  .glitter { left: 596px; top: 716px; width: 420px; z-index: 1; }
+  .prod { left: 50%; top: 470px; height: 610px; transform: translateX(-50%); z-index: 2; }
+  .pans { left: 40px; right: 40px; top: 1140px; height: 170px; background: #F9FAFC; display: flex; z-index: 3; }
+  .pan { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+  .pan .nm { color: #535152; font: 400 40px/44px "Constantia"; letter-spacing: -0.01em; white-space: nowrap; }
+  .pan .nm b { font: 400 22px/44px "Kinto Sub"; margin-right: 8px; }
+  /* finish chip: source colours the finish word in the pan colour on white (too light to read) → pan colour as the chip fill, dark or white text by contrast */
+  .pan .fin { height: 36px; padding: 0 18px; font: 500 24px/36px "Kinto Sub"; color: #413F40; white-space: nowrap; }
+
+html{overflow:hidden;background:#FFFFFF;}
+</style>
+</head>
+<body>
+<div class="c">
+  <img class="abs hince" src="../../../brand/assets/brand__logo__logotype_color.webp" alt="hince">
+  <img class="abs title" src="../assets/rgt_blue_dive__lettering__arep_title_blue_dive_edition.webp" alt="Blue Dive Edition All-Round Eye Palette">
+  <img class="abs tag" src="../assets/rgt_blue_dive__element__tag_cool.webp" alt="COOL">
+  <div class="abs shade"><span class="no">04</span>Heather Blue</div>
+  <div class="abs sub">Màu hồng oải hương mát mẻ | Cool Pink Lavender</div>
+  <div class="abs tags">#Tông nhẹ #Lilac Core</div>
+
+  <img class="abs matte" src="../assets/rgt_blue_dive__texture__swatch_04_heather_blue_pink_matte.webp" alt="">
+  <img class="abs glitter" src="../assets/rgt_blue_dive__texture__swatch_04_heather_blue_glitter.webp" alt="">
+  <img class="abs prod" src="../assets/rgt_blue_dive__product__04_heather_blue_open.webp" alt="All-Round Eye Palette 04 Heather Blue">
+
+  <div class="abs pans">
+    <div class="pan"><div class="nm"><b>1</b>Grato</div><div class="fin" style="background:#E4C3D5">Lì</div></div>
+    <div class="pan"><div class="nm"><b>2</b>Glisten</div><div class="fin" style="background:#EBC7CD">Nhũ</div></div>
+    <div class="pan"><div class="nm"><b>3</b>Coast</div><div class="fin" style="background:#B8A1AB">Nhũ</div></div>
+    <div class="pan"><div class="nm"><b>4</b>Posy</div><div class="fin" style="background:#DEA0B9">Lì</div></div>
+    <div class="pan"><div class="nm"><b>5</b>Repose</div><div class="fin" style="background:#9E797B; color:#FFFFFF">Lì</div></div>
+  </div>
+</div>
+</body>
+</html>

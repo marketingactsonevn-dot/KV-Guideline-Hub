@@ -1,0 +1,1759 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "ssmc",
+ "name": "hince Second Skin Mesh & Matte Cushion",
+ "product_type": "matte cushion foundation",
+ "catalog": "hince/hince_second_skin_mesh_and_matte_cushion",
+ "use_when": "Thiết kế ảnh/video cho phấn nước lì hince Second Skin Mesh & Matte Cushion (hộp xanh, lõi lưới mesh, 12g) bản thường: 15 Rosy, 17 Porcelain, 21 Ivory, 23 Sand. Thiết kế cho đợt 26' Chill Voyage (13 Pure, 19 Cream, bao bì Chill Voyage) thì dùng collection Chill Voyage. Không dùng cho Glow Cushion (ssgc, hộp trắng kem, finish bóng).",
+ "aliases": [
+  "hince Second Skin Mesh & Matte Cushion",
+  "Second Skin Mesh & Matte Cushion",
+  "Second Skin Mesh Matte Cushion",
+  "Second Skin Matte Mesh Cushion",
+  "Mesh & Matte",
+  "Mesh Matte Cushion",
+  "mesh matte cushion",
+  "mesh and matte cushion",
+  "matte cushion hince",
+  "cushion lì hince",
+  "phấn nước lì hince",
+  "phấn nước hince xanh",
+  "cushion xanh hince",
+  "cushion lưới hince",
+  "BlueCushion",
+  "#BlueCushion",
+  "#hinceCushion",
+  "SSMC",
+  "ssmc",
+  "SSMMC",
+  "HC-SSMMC",
+  "mesh mate cushion",
+  "mesh matt cushion",
+  "15",
+  "15 Rosy",
+  "Rosy",
+  "17",
+  "17 Porcelain",
+  "Porcelain",
+  "21",
+  "21 Ivory",
+  "Ivory",
+  "23",
+  "23 Sand",
+  "Sand",
+  "HC-SSMMC-15-R",
+  "HC-SSMMC-17-R",
+  "HC-SSMMC-21-R",
+  "HC-SSMMC-23-R",
+  "Second Skin Base Line"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "15",
+   "name": "Rosy",
+   "hex": "#F6D9C7",
+   "hex_from": "research/hince/hince_second_skin_mesh_and_matte_cushion/facts.json",
+   "hex_design": "#F5D7C7",
+   "hex_design_from": "refs/ssmc__ref__shade_dots_point05.jpg pixel chấm màu 1 (nguồn: mesh_matte_cushion_en_3 / 9 / 컬러차트 / 15 + 타원 1)",
+   "undertone": "Cool",
+   "name_vn_design": "Hồng nhạt",
+   "tone_vn": "Hồng sáng phù hợp cho da tone lạnh"
+  },
+  {
+   "code": "17",
+   "name": "Porcelain",
+   "hex": "#F5DABC",
+   "hex_from": "research/hince/hince_second_skin_mesh_and_matte_cushion/facts.json",
+   "hex_design": "#F4D9BC",
+   "hex_design_from": "refs/ssmc__ref__shade_dots_point05.jpg pixel chấm màu 2 (mesh_matte_cushion_en_3 / 9 / 컬러차트 / 17 + 타원 1 복사)",
+   "undertone": "Neutral",
+   "name_vn_design": "Trắng sứ",
+   "tone_vn": "Màu hồng sữa tự nhiên phù hợp da trung tính"
+  },
+  {
+   "code": "21",
+   "name": "Ivory",
+   "hex": "#F1D1B0",
+   "hex_from": "research/hince/hince_second_skin_mesh_and_matte_cushion/facts.json",
+   "hex_design": "#F2CFAF",
+   "hex_design_from": "refs/ssmc__ref__shade_dots_point05.jpg pixel chấm màu 3 (mesh_matte_cushion_en_3 / 9 / 컬러차트 / 21 + 타원 1 복사 2)",
+   "undertone": "Neutral",
+   "name_vn_design": "Kem nhạt",
+   "tone_vn": "Màu da tự nhiên phù hợp da trung tính"
+  },
+  {
+   "code": "23",
+   "name": "Sand",
+   "hex": "#F8CCA5",
+   "hex_from": "research/hince/hince_second_skin_mesh_and_matte_cushion/facts.json",
+   "hex_design": "#F8CBA4",
+   "hex_design_from": "refs/ssmc__ref__shade_dots_point05.jpg pixel chấm màu 4 (mesh_matte_cushion_en_3 / 9 / 컬러차트 / 23 + 타원 1 복사 3)",
+   "undertone": "Warm",
+   "name_vn_design": "Vàng ấm",
+   "tone_vn": "Màu be sáng phù hợp da tông ấm"
+  }
+ ],
+ "shades_note": "Tên/mã/hex theo facts.json. facts.json xếp cả 6 màu dưới '26' Chill Voyage'; line core chỉ giữ 4 màu có trong Description core (15/17/21/23), 13 Pure và 19 Cream thuộc collection Chill Voyage. hex_design = pixel chấm màu trong trang POINT 05 (PSB không đọc được fill). name_vn_design = chữ tiếng Việt dưới tên shade trong 컬러차트; tone_vn = HINCE_PRODUCT_INFO.tsv. Description ghi chữ thường 'porcelain', 'ivory' và 'SAND' — template viết đúng facts (Porcelain, Ivory, Sand).",
+ "story": "Cushion dòng matte đầu tiên của hince, hộp xanh có lõi lưới mesh: 'Lần đầu tiên hince cho ra mắt Cushion dòng matte'. Thiết kế lạnh và sạch: xanh khói/denim, chữ vẽ serif trắng 'Mesh & Matte' trên ảnh người mẫu áo denim, tiêu đề serif Merriweather xanh #546D93, pill hashtag xanh #618BB8, khung chấm halftone xanh như sợi lưới, và hệ màu da dùng chung của Second Skin (chấm tròn màu + mã Constantia + tên VN).",
+ "mood_keywords": [
+  "Mịn lì",
+  "mỏng nhẹ",
+  "lụa là",
+  "xanh denim",
+  "sạch",
+  "mát",
+  "tối giản",
+  "lưới mesh"
+ ],
+ "signature": [
+  "Tông xanh khói–denim: hộp cushion xanh xám, pill hashtag #618BB8, dải màu #96ABC3 với chữ trắng, nền trang #EAEEF7 / trắng; chữ xanh navy thay cho đen.",
+  "Chữ vẽ 'Mesh / & / Matte' serif tương phản cao màu trắng, 3 dòng xếp chồng, đặt trên ảnh người mẫu (vùng áo denim).",
+  "Tiêu đề serif Merriweather xanh #546D93 (tên mục, POINT, 'Tone màu tệp làn da thật'); headline sans KintoSans-Bold #486487; tên sản phẩm Constantia #555555.",
+  "Pill hashtag bo tròn #618BB8 chữ trắng ('#Mỏng nhẹ'), pill POINT 0x xanh đậm hơn #607798 chữ trắng đậm, tag nghiêng 'Màu chính' trên màu chủ lực.",
+  "Khung chấm halftone xanh (sợi lưới mesh) bao quanh ảnh hoặc chạy dọc mép trang.",
+  "Hệ màu da: 4 chấm tròn đầy màu shade (có vân kem), mã Constantia #546D93 dưới chấm, tên EN + tên VN serif (Hồng nhạt / Trắng sứ / Kem nhạt / Vàng ấm); bảng bậc thang dùng chung Second Skin với nhãn dải Sáng / Trung bình / Trầm và undertone COOL / NEUTRAL / WARM.",
+  "Bảng lợi ích dạng hàng: nhãn xanh đậm bên trái ('Không Cakey') + mô tả xám bên phải, kẻ ngang mảnh #D7DAE3."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244",
+   "what": "Description VN (4 artboard rộng 2000 px, ×0.54 về 1080): mọi vai chữ, pill hashtag (1 / Group 1 / 사각형 13), POINT (사각형 5), tag Màu chính (9 / 컬러차트 / 사각형 35), chấm màu (타원 1), bảng bậc thang (사각형 41 복사, 타원 6), chữ vẽ Mesh & Matte (1 / 벡터 고급 개체); export artboard 1 để lấy mẫu màu"
+  },
+  {
+   "file": "research/_psd/hince/econd_Skin_Mesh_and_Matte_Cushion_Description_VIE_2024_Update_Long_ver_3b6039",
+   "what": "PDF Description 2024 Update Long ver (trang JPG) — nguồn các ref"
+  },
+  {
+   "file": "research/_psd/hince/_Mesh_and_Matte_Cushion_Description_VIE_2024_Update_Long_ver_mesh_24_6_c2cecc",
+   "what": "PSD Long ver mesh_24_6 (đối chiếu bố cục)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Mesh & Matte Cushion/Nukki",
+   "what": "ảnh cắt hộp đóng/mở (nhóm 'no-collection', shade-unconfirmed), vệt kem 15/17/21/23 (no-collection)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Mesh & Matte Cushion/Concept Shot",
+   "what": "ảnh concept hộp trên vải xanh, hộp trên nền xanh nhạt (Concept_Product)"
+  },
+  {
+   "file": "research/hince/hince_second_skin_mesh_and_matte_cushion/facts.json",
+   "what": "tên line, 6 shade (4 dùng cho core), hex, undertone"
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/HINCE_PRODUCT_INFO.tsv",
+   "what": "Cushion 12g, 'lì kiềm dầu thuần chay', alias #BlueCushion, mô tả màu tiếng Việt, SKU HC-SSMMC-xx-R (TSV có số liệu doanh số/giải thưởng — không dùng)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / exports/000_artboard_mesh_matte_cushion_en_1.png pixel (x20, y3000–4000)",
+   "use": "nền trang mặc định"
+  },
+  {
+   "role": "Nền trang xanh trắng",
+   "hex": "#EAEEF7",
+   "from": "refs/ssmc__ref__shade_dots_point05.jpg pixel (x20–60, y480–520)",
+   "use": "nền trang POINT / bảng màu"
+  },
+  {
+   "role": "thẻ hashtag bo tròn",
+   "hex": "#618BB8",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / exports/000_artboard_mesh_matte_cushion_en_1.png pixel trong mesh_matte_cushion_en_1 / 1 / Group 1 / 사각형 13",
+   "use": "pill #Mỏng nhẹ / #Lâu trôi"
+  },
+  {
+   "role": "Nhãn pill / tag điểm nhấn",
+   "hex": "#607798",
+   "from": "refs/ssmc__ref__shade_dots_point05.jpg pixel pill POINT 05 (mesh_matte_cushion_en_3 / 9 / 컬러차트 / 사각형 5 복사 4, opacity 235) và tag Màu chính (사각형 35) #607799",
+   "use": "pill POINT 0x, tag Màu chính"
+  },
+  {
+   "role": "Tiêu đề serif",
+   "hex": "#546D93",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Các dòng sản phẩm nền Second Skin",
+   "use": "tiêu đề serif, mã shade, tên shade trên chấm"
+  },
+  {
+   "role": "Tiêu đề xanh navy",
+   "hex": "#486487",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Lần đầu tiên hince cho ra mắt…",
+   "use": "headline sans, kicker, câu hỏi serif"
+  },
+  {
+   "role": "nhãn công dụng",
+   "hex": "#4E70A0",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Không Cakey",
+   "use": "nhãn trái bảng lợi ích"
+  },
+  {
+   "role": "tiêu đề phối màu",
+   "hex": "#42567B",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_4 / 10 / Kết hợp cùng Dòng sản phẩm Second Skin",
+   "use": "tiêu đề trang kết hợp"
+  },
+  {
+   "role": "tên sản phẩm",
+   "hex": "#555555",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 1 / Second Skin Mesh Matte Cushion",
+   "use": "tên sản phẩm serif, dòng đặc tính"
+  },
+  {
+   "role": "nội dung chữ chính",
+   "hex": "#484848",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Kết cấu siêu mỏng…",
+   "use": "thân bài"
+  },
+  {
+   "role": "chú thích ảnh",
+   "hex": "#667EA0",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 2 / Second Skin Mesh Matte Cushion (Helvetica-Bold)",
+   "use": "chú thích nhỏ dưới ảnh khung halftone"
+  },
+  {
+   "role": "Nhãn màu (biểu đồ)",
+   "hex": "#64585A",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_3 / 9 / 컬러차트 / ROSY",
+   "use": "bảng bậc thang dùng chung"
+  },
+  {
+   "role": "dải màu xanh dương",
+   "hex": "#96ABC3",
+   "from": "refs/ssmc__ref__benefit_columns.jpg pixel (x60–140, y1320–1360)",
+   "use": "dải xanh chữ trắng 'Thay đổi mọi khuôn mẫu'"
+  },
+  {
+   "role": "Chấm halftone",
+   "hex": "#6481A5",
+   "from": "refs/ssmc__ref__halftone_mesh_page.jpg pixel (bách phân vị 8%, x10–60, y20–80)",
+   "use": "chấm halftone khung lưới"
+  },
+  {
+   "role": "Halftone sáng",
+   "hex": "#CBE3FF",
+   "from": "refs/ssmc__ref__halftone_mesh_page.jpg pixel (bách phân vị 90%, x10–60, y20–80)",
+   "use": "nền giữa các chấm halftone"
+  },
+  {
+   "role": "đường phân cách (divider)",
+   "hex": "#D7DAE3",
+   "from": "refs/ssmc__ref__benefit_columns.jpg pixel kẻ ngang (x600, y681/836/993)",
+   "use": "kẻ giữa các hàng lợi ích"
+  },
+  {
+   "role": "chú thích màu sáng",
+   "hex": "#EAEFF7",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_2 / Group 2 / Màu 21 - Ivory màu kem sáng",
+   "use": "chú thích sản phẩm + shade trên ảnh tối"
+  },
+  {
+   "role": "Chấm màu 15",
+   "hex": "#F5D7C7",
+   "from": "refs/ssmc__ref__shade_dots_point05.jpg pixel (x118, y1524)",
+   "use": "chấm 15 Rosy"
+  },
+  {
+   "role": "Chấm màu 17",
+   "hex": "#F4D9BC",
+   "from": "refs/ssmc__ref__shade_dots_point05.jpg pixel (x304, y1524)",
+   "use": "chấm 17 Porcelain"
+  },
+  {
+   "role": "Chấm màu 21",
+   "hex": "#F2CFAF",
+   "from": "refs/ssmc__ref__shade_dots_point05.jpg pixel (x484, y1524)",
+   "use": "chấm 21 Ivory"
+  },
+  {
+   "role": "Chấm màu 23",
+   "hex": "#F8CBA4",
+   "from": "refs/ssmc__ref__shade_dots_point05.jpg pixel (x670, y1524)",
+   "use": "chấm 23 Sand"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "dải xanh (blue band)",
+   "stops": [
+    [
+     "#96ABC3",
+     0
+    ],
+    [
+     "#91A6BE",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "refs/ssmc__ref__benefit_columns.jpg pixel (x60–140, y1320 → y1560)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên sản phẩm (serif)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#555555",
+   "effects": "none; centred under the hashtag pills",
+   "sample": "Second Skin Mesh Matte Cushion",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 1 / Second Skin Mesh Matte Cushion"
+  },
+  {
+   "role": "Chữ trong nhãn pill hashtag",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "white on #618BB8 pill",
+   "sample": "#Mỏng nhẹ",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 1 / Group 1 / #Mỏng nhẹ"
+  },
+  {
+   "role": "Dòng thuộc tính",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -20,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#555555",
+   "effects": "items separated by '   I   '; second line 29.7 px (nguồn có SPF + kết quả kiểm nghiệm — chỉ dùng mục không phải claim)",
+   "sample": "Thuần chay",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 1 / SPF40, PA++ I Thuần chay I …"
+  },
+  {
+   "role": "Tiêu đề mục (serif)",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 81,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#546D93",
+   "effects": "none; centred, 2 lines",
+   "sample": "Các dòng sản phẩm nền\nSecond Skin",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Các dòng sản phẩm nền Second Skin"
+  },
+  {
+   "role": "Dòng dẫn mục (serif)",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#546D93",
+   "effects": "none; centred above the section title",
+   "sample": "Làn da thoáng, đẹp hoàn hảo",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Làn da thoáng, đẹp hoàn hảo"
+  },
+  {
+   "role": "Tiêu đề chính (sans-serif)",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -20,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#486487",
+   "effects": "none; centred, 2 lines",
+   "sample": "Lần đầu tiên hince cho ra mắt\nCushion dòng matte",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Lần đầu tiên hince cho ra mắt Cushion dòng matte"
+  },
+  {
+   "role": "Dòng dẫn tiêu đề chính (kicker)",
+   "font_original": "Akkurat (VN glyphs MyriadPro-Regular)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#486487",
+   "effects": "none; one line above the headline",
+   "sample": "Theo dấu ấn của dòng sản phẩm #hinceCushion",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Theo dấu ấn của dòng sản phẩm #hinceCushion"
+  },
+  {
+   "role": "Câu hỏi (serif)",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#486487",
+   "effects": "light blue highlight bar behind the lower half of the line",
+   "sample": "Sự Khác Biệt là Gì?",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Sự Khác Biệt là Gì?"
+  },
+  {
+   "role": "Nội dung giới thiệu",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.6,
+   "tracking": -20,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#484848",
+   "effects": "none; centred",
+   "sample": "Cải thiện 3 vấn đề thường gặp phải của matte cushion",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Cải thiện 3 vấn đề…"
+  },
+  {
+   "role": "Nhãn ưu điểm (dạng hàng)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -20,
+   "leading": 1.25,
+   "case": "title",
+   "color": "#4E70A0",
+   "effects": "2 lines, left column of each row",
+   "sample": "Không\nCakey",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Không Cakey"
+  },
+  {
+   "role": "Nội dung ưu điểm (dạng hàng)",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31.3,
+   "tracking": -30,
+   "leading": 1.55,
+   "case": "sentence",
+   "color": "#484848",
+   "effects": "left-aligned right column, 2–3 lines",
+   "sample": "Kết cấu siêu mỏng, lướt trên mọi nền da mà\nkhông làm khô da",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 3 / Kết cấu siêu mỏng…"
+  },
+  {
+   "role": "Tiêu đề dải băng (chữ trắng)",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 69.7,
+   "tracking": -20,
+   "leading": 1.24,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "white on the #96ABC3 band, centred",
+   "sample": "Thay đổi mọi khuôn mẫu\nMesh Matte Cushion",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_2 / 4 / Thay đổi mọi khuôn mẫu Mesh Matte Cushion"
+  },
+  {
+   "role": "Số thứ tự cột ưu điểm",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.3,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#546D93",
+   "effects": "above the column title",
+   "sample": "01",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_2 / 4 / 01"
+  },
+  {
+   "role": "Tiêu đề cột ưu điểm",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40.5,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#546D93",
+   "effects": "centred in a 3-column row, body below",
+   "sample": "Làn da lụa là",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_2 / 4 / Làn da lụa là"
+  },
+  {
+   "role": "Nội dung cột ưu điểm",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.7,
+   "tracking": -20,
+   "leading": 1.48,
+   "case": "sentence",
+   "color": "#484848",
+   "effects": "centred, 2 lines",
+   "sample": "Finish mềm mại và\nmịn màng như lụa",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_2 / 4 / Finish mềm mại và mịn màng như lụa"
+  },
+  {
+   "role": "Chữ trong nhãn pill POINT",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.1,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "white on #607798 pill 158×49",
+   "sample": "POINT 01",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_2 / 5 / POINT 01"
+  },
+  {
+   "role": "Tiêu đề điểm nhấn (serif)",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 97.2,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#546D93",
+   "effects": "none; centred under the POINT pill (other points 78.3–81 px)",
+   "sample": "Làn da lụa là",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_2 / 5 / Làn da lụa là"
+  },
+  {
+   "role": "Tiêu đề bảng màu (serif)",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 78.3,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#546D93",
+   "effects": "none; centred under the POINT pill",
+   "sample": "Tone màu tệp làn da thật",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_3 / 9 / 컬러차트 / Tone màu tệp làn da thật"
+  },
+  {
+   "role": "Mã màu (chấm màu)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#546D93",
+   "effects": "centred under each dot",
+   "sample": "15",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_3 / 9 / 컬러차트 / 15"
+  },
+  {
+   "role": "Tên màu (chấm màu)",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.7,
+   "tracking": 0,
+   "leading": 1.31,
+   "case": "title",
+   "color": "#546D93",
+   "effects": "2 lines centred: EN name, then VN name",
+   "sample": "Rosy\nHồng nhạt",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_3 / 9 / 컬러차트 / Rosy Hồng nhạt"
+  },
+  {
+   "role": "Nhãn màu chủ đạo (Main shade)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24.9,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "white italic on a #607799 pill 142×36 above the main shade's dot",
+   "sample": "Màu chính",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_3 / 9 / 컬러차트 / Màu chính"
+  },
+  {
+   "role": "Tên màu (thang bảng màu)",
+   "font_original": "Constantia (name) + Akkurat 21.4 (code)",
+   "font_kit": "Constantia Regular (code: Be Vietnam Pro Regular)",
+   "font_kit_file": "fonts/constan.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.7,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#64585A",
+   "effects": "code small right of the name, under each smear",
+   "sample": "ROSY 15",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_3 / 9 / 컬러차트 / ROSY + 15"
+  },
+  {
+   "role": "Nhãn sắc độ nền (undertone)",
+   "font_original": "KintoSans-Bold + KintoSans-Regular",
+   "font_kit": "Be Vietnam Pro Bold + Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": -20,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#64585A",
+   "effects": "2 lines under a 39 px dot: VN tone bold, EN word caps",
+   "sample": "Tone hồng nhạt sáng\nCOOL",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_3 / 9 / 컬러차트 / Tone hồng nhạt sáng COOL"
+  },
+  {
+   "role": "Tiêu đề phối màu (serif)",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -20,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#42567B",
+   "effects": "none; centred, 2 lines",
+   "sample": "Kết hợp cùng\nDòng sản phẩm Second Skin",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_4 / 10 / Kết hợp cùng Dòng sản phẩm Second Skin"
+  },
+  {
+   "role": "chú thích ảnh",
+   "font_original": "Helvetica-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#667EA0",
+   "effects": "right-aligned under the halftone-framed photo",
+   "sample": "Second Skin Mesh Matte Cushion",
+   "from": "research/_psd/hince/_Second_Skin_Mesh_and_Matte_Cushion_Description_VIE_VIE_Description_VN_517244 / mesh_matte_cushion_en_1 / 2 / Second Skin Mesh Matte Cushion"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "mesh_and_matte",
+   "text": "Mesh / & / Matte",
+   "desc": "Chữ vẽ riêng của line: serif tương phản cao, nét thanh–đậm rõ, 3 dòng xếp chồng 'Mesh' / '&' / 'Matte' căn giữa màu trắng (dấu & nhạt hơn). Nguồn là smart object vector (667×728 @2000 = 360×393 @1080), không phải chữ gõ.",
+   "asset": "assets/ssmc__lettering__mesh_and_matte_white.webp",
+   "variants": [],
+   "font_original": "vector lettering (font gốc không xác định)",
+   "recipe": "",
+   "ai_prompt": "",
+   "when": "Hero / bìa trên ảnh người mẫu hoặc ảnh hộp có vùng tối trung bình (áo denim, vải xanh).",
+   "dont": [
+    "không đổi màu khác trắng",
+    "không đặt lên mặt người mẫu",
+    "không kéo méo tỉ lệ",
+    "không gõ lại bằng font khác thay cho asset"
+   ],
+   "svg": "assets/ssmc__lettering__mesh_and_matte_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 21 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "hashtag_pill",
+   "name": "Nhãn pill hashtag xanh",
+   "type": "badge",
+   "asset": "assets/ssmc__element__spec_hashtag_pill.webp",
+   "desc": "Pill bo tròn hoàn toàn màu xanh #618BB8, chữ hashtag trắng, thường đi đôi cạnh nhau.",
+   "spec": "283×56 px và 305×56 px @1080, khoảng cách 10 px, bo góc 28 px, nền #618BB8; chữ Be Vietnam Pro Regular 33 px #FFFFFF căn giữa.",
+   "when": "Trên tên sản phẩm ở hero; trên tiêu đề story.",
+   "placement": "Căn giữa, cách tên sản phẩm 30 px.",
+   "svg": "assets/ssmc__element__spec_hashtag_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "point_pill",
+   "name": "Nhãn pill POINT",
+   "type": "badge",
+   "asset": "assets/ssmc__element__spec_point_pill.webp",
+   "desc": "Pill nhỏ xanh đậm chữ trắng đậm 'POINT 0x' đứng trên tiêu đề serif.",
+   "spec": "158×49 px ở khổ 1080 (293×90 ở khổ 2000, opacity 235), bo góc 25 px, nền #607798 (tham chiếu pixel), chữ Be Vietnam Pro Bold 28.1 px #FFFFFF.",
+   "when": "Mở đầu mỗi lợi ích POINT 01–05.",
+   "placement": "Căn giữa, cách tiêu đề serif 20 px.",
+   "svg": "assets/ssmc__element__spec_point_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "main_shade_tag",
+   "name": "Tag 'Màu chính'",
+   "type": "badge",
+   "asset": "assets/ssmc__element__spec_main_shade_tag.webp",
+   "desc": "Tag nhỏ chữ nghiêng trắng trên nền xanh, đặt trên chấm màu chủ lực (21).",
+   "spec": "142×36 px ở khổ 1080, bo góc 18 px, nền #607799, chữ Constantia Italic 24.9 px #FFFFFF.",
+   "when": "Bảng chấm màu.",
+   "placement": "Ngay trên chấm 21 Ivory.",
+   "svg": "assets/ssmc__element__spec_main_shade_tag.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_dot",
+   "name": "Chấm tròn màu",
+   "type": "swatch",
+   "asset": "assets/ssmc__texture__21_ivory_smear.webp",
+   "desc": "Chấm tròn đầy màu shade có vân kem (nguồn: texture clip từ file gốc), mã dùng font Constantia + tên EN/VN bên dưới.",
+   "spec": "Đường kính 166 px @1080 (307 @2000); trong story 136 px; fill shades[].hex_design + texture assets/ssmc__texture__<code>_<name>_smear.png phủ kín, overflow hidden; 4 chấm cách đều trong content box.",
+   "when": "Trang bảng màu, story.",
+   "placement": "Hàng ngang dưới tiêu đề / sản phẩm.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "halftone_mesh",
+   "name": "Khung chấm halftone (lưới)",
+   "type": "texture",
+   "asset": "assets/ssmc__texture__halftone_mesh_blue_band.webp",
+   "desc": "Dải chấm halftone xanh nhạt → đậm như sợi lưới mesh; bản dọc (band) và bản ngang (assets/ssmc__texture__halftone_mesh_blue_top.png).",
+   "spec": "Ảnh RGB không trong suốt: lặp dọc/ngang ở mép trang và mask/feather mép phía trong ≥ 60% bề rộng; chấm #6481A5 trên nền #CBE3FF.",
+   "when": "Khung quanh ảnh người mẫu, mép trang story.",
+   "placement": "Tràn mép trái/phải hoặc trên ảnh.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "benefit_rows",
+   "name": "Bảng lợi ích dạng hàng",
+   "type": "card",
+   "asset": "assets/ssmc__element__spec_benefit_rows.webp",
+   "desc": "3 hàng, nhãn đậm xanh bên trái, mô tả xám bên phải, kẻ ngang mảnh giữa các hàng.",
+   "spec": "Rộng 760 px @1080; nhãn Be Vietnam Pro Bold 37.8 px #4E70A0 cột 180 px; mô tả Be Vietnam Pro Regular 31.3 px #484848; kẻ 1 px #D7DAE3 trên/dưới mỗi hàng; cao hàng ≈ 210 px.",
+   "when": "Trang so sánh / lý do chọn.",
+   "placement": "Dưới câu hỏi serif.",
+   "svg": "assets/ssmc__element__spec_benefit_rows.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "blue_band",
+   "name": "Dải xanh chữ trắng",
+   "type": "background",
+   "asset": "assets/ssmc__element__spec_blue_band.webp",
+   "desc": "Khối xanh khói tràn ngang trang với headline trắng 2 dòng.",
+   "spec": "Fill linear-gradient(180deg, #96ABC3, #91A6BE); headline Be Vietnam Pro Medium 69.7 px #FFFFFF line-height 1.24 căn giữa.",
+   "when": "Chuyển chương / kết trang.",
+   "placement": "Toàn chiều ngang.",
+   "svg": "assets/ssmc__element__spec_blue_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "compact_closed",
+   "name": "Hộp cushion xanh đóng",
+   "type": "sticker",
+   "asset": "assets/ssmc__product__00_compact_closed.webp",
+   "desc": "Hộp tròn xanh xám, nắp vạt chéo, logo hince đen; Nukki 'no-collection' (shade-unconfirmed).",
+   "spec": "Giữ tỉ lệ; rộng ≥ 320 px trong story; bóng mềm drop-shadow(0 20px 34px rgba(40,56,84,.28)).",
+   "when": "Mọi thiết kế sản phẩm.",
+   "placement": "Trục giữa.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "compact_open",
+   "name": "Hộp mở (lõi cushion / puff)",
+   "type": "sticker",
+   "asset": "assets/ssmc__product__00_compact_open_cushion.webp",
+   "desc": "Hộp mở thấy lõi lưới màu be; bản có puff: assets/ssmc__product__00_compact_open_puff.png.",
+   "spec": "Giữ tỉ lệ; không ghi tên shade cho ảnh này (ruột chưa xác nhận màu).",
+   "when": "Nói về lõi mesh, cách dùng.",
+   "placement": "Cạnh chữ hoặc trục giữa.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_texture",
+   "name": "Vệt kem từng màu",
+   "type": "texture",
+   "asset": "assets/ssmc__texture__15_rosy_smear.webp",
+   "desc": "Vệt kem quệt dài, nền trong suốt; có 15/17/21/23.",
+   "spec": "Giữ màu; dùng làm vân trong chấm tròn hoặc vệt trong bảng bậc thang (rộng 250–560 px).",
+   "when": "Bảng màu, nền sau sản phẩm.",
+   "placement": "Trong chấm màu / cạnh tên shade.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_chart_ladder",
+   "name": "Bảng bậc thang dùng chung",
+   "type": "shape",
+   "asset": "assets/ssmc__element__spec_shade_chart_ladder.webp",
+   "desc": "Thanh dọc kem bên trái, 3 dải Sáng / Trung bình / Trầm, vệt kem xếp chéo, hàng chấm undertone COOL / NEUTRAL / WARM.",
+   "spec": "Thanh 47 px @1080 (87 px @2000) gradient #F8E8D3 → #EBC79D (hệ Second Skin); tên Constantia 29.7 px IN HOA #64585A + mã 21.4 px; nhãn dải Be Vietnam Pro 26.1 px; chấm undertone 39 px (73 px @2000).",
+   "when": "Trang bảng màu chi tiết.",
+   "placement": "Toàn chiều rộng.",
+   "svg": "assets/ssmc__element__spec_shade_chart_ladder.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "photo_compact_fabric",
+   "name": "Ảnh hộp mở trên vải xanh",
+   "type": "photo",
+   "asset": "assets/ssmc__element__photo_compact_blue_fabric.webp",
+   "desc": "Hộp mở (gương + lõi be) trên nền vải xanh denim, tông trung bình.",
+   "spec": "Ảnh giữ nền gốc: tràn mép hoặc mask/feather mép ≥ 120 px; chữ vẽ trắng đặt trên phần vải, không lên hộp.",
+   "when": "Hero feed, nền chữ vẽ.",
+   "placement": "Nửa dưới feed, tràn mép.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_compacts_pale",
+   "name": "Ảnh 2 hộp trên nền xanh nhạt",
+   "type": "photo",
+   "asset": "assets/ssmc__element__photo_compacts_pale_blue.webp",
+   "desc": "Hai hộp xanh (một đóng, một mở) trên nền trắng xanh sáng.",
+   "spec": "Ảnh giữ nền gốc: mask/feather mép trên ≥ 200 px để hòa vào nền #EAEEF7.",
+   "when": "Phần dưới story (trang trí), nền sáng.",
+   "placement": "Đáy trang, tràn mép.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_skin_ruler",
+   "name": "Thước 4 tông da tối giản (SECOND SKIN MESH)",
+   "type": "chart",
+   "asset": "assets/ssmc__element__kit_skin_ruler.webp",
+   "svg": "assets/ssmc__element__kit_skin_ruler.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thước đối chiếu 4 sắc độ da gọn sạch chuẩn Constantia lining-nums giúp khách chọn tông nền nhanh.",
+   "spec": "Nền trắng 96%, viền mảnh 1 px, không thừa đường kẻ.",
+   "when": "Hướng dẫn chọn tông da trên Feed, Story hoặc ảnh phụ sàn TMĐT",
+   "placement": "Nửa dưới bố cục ở lớp L3"
+  },
+  {
+   "id": "kit_frosted_3point",
+   "name": "Thẻ 3 chỉ số kính mờ (SECOND SKIN MESH)",
+   "type": "card",
+   "asset": "assets/ssmc__element__kit_frosted_3point.webp",
+   "svg": "assets/ssmc__element__kit_frosted_3point.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thẻ nền trắng kính mờ 01 · 02 · 03 học theo chuẩn detail page hince Hàn — trình bày độ che phủ, độ ẩm, độ bám.",
+   "spec": "Bo 18 px, số Constantia mảnh, vạch ngăn 0.9 px.",
+   "when": "Chân ảnh người mẫu hoặc ảnh cận lớp nền trên da",
+   "placement": "Chân bố cục 4:5 hoặc 1:1 ở lớp L2/L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_lettering",
+   "name": "Hero chữ vẽ + pill + tên sản phẩm",
+   "format": "long",
+   "ref": "refs/ssmc__ref__hero_lettering_pills.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.7292,
+     "px": [
+      0,
+      0,
+      1080,
+      1400
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh người mẫu áo denim"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.3111,
+     "y": 0.4583,
+     "w": 0.2889,
+     "h": 0.1708,
+     "px": [
+      336,
+      880,
+      312,
+      328
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering mesh_and_matte trắng, trên vùng áo",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "các nhãn pill hashtag",
+     "x": 0.2111,
+     "y": 0.7333,
+     "w": 0.4889,
+     "h": 0.025,
+     "px": [
+      228,
+      1408,
+      528,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "hashtag_pill × 2"
+    },
+    {
+     "name": "tên sản phẩm",
+     "x": 0.0593,
+     "y": 0.7708,
+     "w": 0.8815,
+     "h": 0.0292,
+     "px": [
+      64,
+      1480,
+      952,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Tên sản phẩm (font serif) màu #555555"
+    },
+    {
+     "name": "Dòng thuộc tính",
+     "x": 0.0296,
+     "y": 0.8083,
+     "w": 0.9407,
+     "h": 0.05,
+     "px": [
+      32,
+      1552,
+      1016,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "attribute line (chỉ mục không phải claim)"
+    }
+   ],
+   "rules": [
+    "Chữ vẽ trắng chỉ trên vùng ảnh tối trung bình, không lên mặt",
+    "Pill ngay trên tên sản phẩm",
+    "Không SPF/PA, 'không gây kích ứng', 'lâu trôi', '48 giờ' trong template"
+   ],
+   "target_format": "long",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    821,
+    1600
+   ]
+  },
+  {
+   "id": "feed_hero",
+   "name": "Feed: tên + pill trên, ảnh hộp + chữ vẽ dưới",
+   "format": "4x5",
+   "ref": "refs/ssmc__ref__hero_lettering_pills.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.7333,
+     "px": [
+      0,
+      0,
+      1080,
+      1408
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh cận cảnh người mẫu mặc áo khoác denim"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.2963,
+     "y": 0.4958,
+     "w": 0.4037,
+     "h": 0.2333,
+     "px": [
+      320,
+      952,
+      436,
+      448
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ serif xếp tầng màu trắng 'Mesh & Matte'",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "tên sản phẩm",
+     "x": 0.0667,
+     "y": 0.8583,
+     "w": 0.8667,
+     "h": 0.0333,
+     "px": [
+      72,
+      1648,
+      936,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Second Skin Mesh Matte Cushion"
+    },
+    {
+     "name": "body",
+     "x": 0.037,
+     "y": 0.9042,
+     "w": 0.9259,
+     "h": 0.05,
+     "px": [
+      40,
+      1736,
+      1000,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "SPF40 PA++ | Thuần chay | Không gây kích ứng + 48h test line"
+    },
+    {
+     "name": "logo",
+     "x": 0.0444,
+     "y": 0.0083,
+     "w": 0.1667,
+     "h": 0.075,
+     "px": [
+      48,
+      16,
+      180,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Huy hiệu chứng nhận thuần chay",
+     "layer_note": "L4 đặt trên: photo (L0)"
+    },
+    {
+     "name": "các nhãn pill hashtag",
+     "x": 0.2111,
+     "y": 0.8167,
+     "w": 0.5667,
+     "h": 0.0292,
+     "px": [
+      228,
+      1568,
+      612,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "#Lâu trôi and #Mỏng nhẹ blue pills"
+    }
+   ],
+   "rules": [
+    "Chữ vẽ không đè lên hộp",
+    "Ảnh không lộ khung chữ nhật"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    821,
+    1600
+   ]
+  },
+  {
+   "id": "benefit_rows_page",
+   "name": "Trang 'Sự Khác Biệt là Gì?'",
+   "format": "long",
+   "ref": "refs/ssmc__ref__benefit_columns.webp",
+   "zones": [
+    {
+     "name": "dải màu xanh dương",
+     "x": 0.0,
+     "y": 0.796,
+     "w": 1.0,
+     "h": 0.204,
+     "px": [
+      0,
+      1592,
+      1000,
+      408
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải đáy màu xanh tím pastel trầm"
+    },
+    {
+     "name": "Các hàng công dụng",
+     "x": 0.072,
+     "y": 0.424,
+     "w": 0.856,
+     "h": 0.3,
+     "px": [
+      72,
+      848,
+      856,
+      600
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "3 comparison rows (Không Cakey, Không Gây Khô, Không Oxy Hóa)"
+    },
+    {
+     "name": "Sản phẩm (phía trên)",
+     "x": 0.196,
+     "y": 0.0,
+     "w": 0.546,
+     "h": 0.14,
+     "px": [
+      196,
+      0,
+      546,
+      280
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hộp cushion mở nắp kèm bông phấn ở phía trên"
+    },
+    {
+     "name": "Dòng dẫn + Tiêu đề chính",
+     "x": 0.072,
+     "y": 0.192,
+     "w": 0.856,
+     "h": 0.108,
+     "px": [
+      72,
+      384,
+      856,
+      216
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#hinceCushion kicker + Lần đầu tiên hince cho ra mắt Cushion dòng matte"
+    },
+    {
+     "name": "Câu hỏi + mở đầu",
+     "x": 0.102,
+     "y": 0.312,
+     "w": 0.796,
+     "h": 0.088,
+     "px": [
+      102,
+      624,
+      796,
+      176
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Sự Khác Biệt là Gì? + 3 vấn đề intro"
+    },
+    {
+     "name": "Văn bản dải xanh dương",
+     "x": 0.118,
+     "y": 0.856,
+     "w": 0.764,
+     "h": 0.08,
+     "px": [
+      118,
+      1712,
+      764,
+      160
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Thay đổi mọi khuôn mẫu Mesh Matte Cushion",
+     "layer_note": "L3 đặt trên: blue band (L0)"
+    }
+   ],
+   "rules": [
+    "Nhãn 'Không …' giữ nguyên văn nguồn",
+    "Kẻ mảnh #D7DAE3, không viền khung"
+   ],
+   "target_format": "long",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2000
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1960
+    ]
+   },
+   "ref_size": [
+    800,
+    1600
+   ]
+  },
+  {
+   "id": "shade_dots_story",
+   "name": "Story chấm màu + hộp",
+   "format": "9x16",
+   "ref": "refs/ssmc__ref__shade_dots_point05.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.2833,
+     "px": [
+      0,
+      0,
+      1080,
+      544
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh lifestyle phía trên với người mẫu cầm hộp cushion màu xám"
+    },
+    {
+     "name": "ảnh người mẫu",
+     "x": 0.0667,
+     "y": 0.3583,
+     "w": 0.363,
+     "h": 0.2417,
+     "px": [
+      72,
+      688,
+      392,
+      464
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh chân dung vuông người mẫu mỉm cười"
+    },
+    {
+     "name": "Thẻ thử nghiệm",
+     "x": 0.4556,
+     "y": 0.3583,
+     "w": 0.4778,
+     "h": 0.2417,
+     "px": [
+      492,
+      688,
+      516,
+      464
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "2 thẻ chứng nhận kiểm nghiệm da liễu (patch test)"
+    },
+    {
+     "name": "Chấm màu",
+     "x": 0.0667,
+     "y": 0.9083,
+     "w": 0.8667,
+     "h": 0.0875,
+     "px": [
+      72,
+      1744,
+      936,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "4 chấm tròn màu kem nền ở phía dưới"
+    },
+    {
+     "name": "Credit",
+     "x": 0.0667,
+     "y": 0.2292,
+     "w": 0.6556,
+     "h": 0.025,
+     "px": [
+      72,
+      440,
+      708,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chú thích đơn vị kiểm định thuần chay trên ảnh đầu",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.0519,
+     "y": 0.7167,
+     "w": 0.8963,
+     "h": 0.05,
+     "px": [
+      56,
+      1376,
+      968,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tone màu tệp làn da thật"
+    },
+    {
+     "name": "body",
+     "x": 0.1704,
+     "y": 0.775,
+     "w": 0.6519,
+     "h": 0.05,
+     "px": [
+      184,
+      1488,
+      704,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Làm sáng làn da tối màu và tái nhạt, hòa vào màu da"
+    },
+    {
+     "name": "logo",
+     "x": 0.637,
+     "y": 0.0083,
+     "w": 0.1852,
+     "h": 0.075,
+     "px": [
+      688,
+      16,
+      200,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo chứng nhận thuần chay",
+     "layer_note": "L4 đặt trên: photo (L0)"
+    },
+    {
+     "name": "Nhãn pill POINT",
+     "x": 0.4222,
+     "y": 0.6833,
+     "w": 0.1556,
+     "h": 0.025,
+     "px": [
+      456,
+      1312,
+      168,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn pill POINT 05"
+    },
+    {
+     "name": "Nhãn màu chủ đạo (Main shade)",
+     "x": 0.5333,
+     "y": 0.8917,
+     "w": 0.1333,
+     "h": 0.0167,
+     "px": [
+      576,
+      1712,
+      144,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Màu chính pill"
+    }
+   ],
+   "rules": [
+    "Chữ + hộp nằm trong content box y 288–1248 và phủ ≥ 70% chiều cao; hộp rộng ≥ 320 px",
+    "Thứ tự 15, 17, 21, 23; tên EN đúng facts.json + tên VN của thiết kế",
+    "Cỡ chữ tối thiểu story: tiêu đề ≥ 56 px, thân ≥ 28 px, chữ nhỏ (mã, chú thích) ≥ 20 px",
+    "Ảnh và halftone không lộ khung chữ nhật (mask)"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    800,
+    1600
+   ]
+  },
+  {
+   "id": "sku_shade_square",
+   "name": "Ảnh SKU shade",
+   "format": "1x1",
+   "ref": "refs/ssmc__ref__sku_shade_square.webp",
+   "zones": [
+    {
+     "name": "bảng màu (shade panel)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.4889,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      528,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "mảng màu shade + vệt kem"
+    },
+    {
+     "name": "mã màu + tên",
+     "x": 0.1481,
+     "y": 0.037,
+     "w": 0.2074,
+     "h": 0.1037,
+     "px": [
+      160,
+      40,
+      224,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'15' + 'Rosy' chữ có chân (serif)",
+     "layer_note": "L3 đặt trên: shade panel (L0)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.0444,
+     "y": 0.4519,
+     "w": 0.3889,
+     "h": 0.4,
+     "px": [
+      48,
+      488,
+      420,
+      432
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "hộp mở nghiêng",
+     "layer_note": "L2 đặt trên: shade panel (L0)"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.4889,
+     "y": 0.0,
+     "w": 0.5111,
+     "h": 1.0,
+     "px": [
+      528,
+      0,
+      552,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "người mẫu nửa mặt"
+    }
+   ],
+   "rules": [
+    "Không thêm chữ quảng cáo"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    750,
+    750
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Hộp cushion tròn xanh xám mờ, nắp vạt chéo, logo hince đen; hộp mở thấy gương in logo H và lõi lưới màu be",
+  "model": "Người mẫu châu Á tóc đen, da lì mịn tự nhiên, áo denim / len trắng, ánh nhìn trực diện",
+  "background": "Vải denim xanh, nền trắng xanh nhạt #EAEEF7, khung chấm halftone xanh",
+  "light": "Ánh sáng ban ngày mềm, hơi lạnh",
+  "props": "Vải lưới, vải denim; không đạo cụ màu ấm"
+ },
+ "copy_voice": "Tiếng Việt gọn, cảm giác (mỏng nhẹ, mềm mịn như lụa, lì tự nhiên, thoáng); hashtag VN dạng #LànDaLụaLà, #Mỏng nhẹ, #BlueCushion; tên shade EN + tên VN của thiết kế. Không SPF/PA, không '48 giờ' / 'lâu trôi' / 'không gây kích ứng', không số liệu doanh số / giải thưởng / kiểm nghiệm trừ khi brand cấp.",
+ "do": [
+  "Giữ tông xanh khói và chữ xanh navy",
+  "Dùng chữ vẽ Mesh & Matte trắng trên ảnh tông trung bình",
+  "Pill hashtag #618BB8 trên tên sản phẩm",
+  "Ghi mã + tên shade đúng facts.json, thứ tự 15, 17, 21, 23",
+  "Logo màu trên nền sáng, trắng trên ảnh tối"
+ ],
+ "dont": [
+  "Không dùng tông hổ phách/vàng (của Glow Cushion)",
+  "Không dùng 13 Pure / 19 Cream / bao bì Chill Voyage trong thiết kế core",
+  "Không ghi SPF40, PA++, '48 giờ', 'lâu trôi', 'không gây kích ứng', '1.38 triệu', giải thưởng",
+  "Không gắn tên shade cho ảnh hộp Nukki 'shade-unconfirmed'",
+  "Không đặt chữ lên mặt người mẫu"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ssmc__ref__hero_lettering_pills.webp",
+   "shows": "người mẫu áo denim, chữ vẽ Mesh & Matte trắng, pill hashtag, tên sản phẩm Constantia"
+  },
+  {
+   "file": "refs/ssmc__ref__shade_dots_point05.webp",
+   "shows": "pill POINT 05, tiêu đề serif Tone màu tệp làn da thật, 4 chấm màu, tag Màu chính"
+  },
+  {
+   "file": "refs/ssmc__ref__halftone_mesh_page.webp",
+   "shows": "khung chấm halftone xanh quanh ảnh người mẫu, chú thích Helvetica xanh, ảnh hộp trên lưới"
+  },
+  {
+   "file": "refs/ssmc__ref__benefit_columns.webp",
+   "shows": "kicker + headline navy, câu hỏi serif, bảng lợi ích Không Cakey / Gây Khô / Oxy Hóa, dải xanh chữ trắng"
+  },
+  {
+   "file": "refs/ssmc__ref__point_page_compact.webp",
+   "shows": "trang POINT với ảnh hộp và tiêu đề serif"
+  },
+  {
+   "file": "refs/ssmc__ref__serif_title_section.webp",
+   "shows": "tiêu đề serif lớn 'Các dòng sản phẩm nền Second Skin' + ảnh sản phẩm"
+  },
+  {
+   "file": "refs/ssmc__ref__three_problems_table.webp",
+   "shows": "bảng 3 vấn đề matte cushion (bản ngang)"
+  },
+  {
+   "file": "refs/ssmc__ref__sku_shade_square.webp",
+   "shows": "SKU Website 15 Rosy: mảng màu + hộp + người mẫu"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout feed_hero",
+    "lettering mesh_and_matte",
+    "element hashtag_pill",
+    "element photo_compact_fabric",
+    "type product name (serif) / hashtag pill text / benefit column body"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout shade_dots_story",
+    "element hashtag_pill",
+    "element compact_closed",
+    "element shade_dot",
+    "element main_shade_tag",
+    "element halftone_mesh",
+    "element photo_compacts_pale",
+    "type shade chart title / shade code (dot) / shade name (dot) / main shade tag"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "facts.json gắn cả 6 màu vào '26' Chill Voyage' (VOLUME 11g/12g) — core có đúng 4 màu 15/17/21/23 và 12g không? Bao bì core khác Chill Voyage thế nào?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font gốc Merriweather, KintoSans, Akkurat không có trong kit — chấp nhận Constantia (serif) / Be Vietnam Pro thay thế?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Màu pill POINT và tag 'Màu chính' (#607798) lấy từ ảnh PDF nén, PSB không đọc được fill — cần mã gốc.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Tên sản phẩm trong Description VN là 'Second Skin Mesh Matte Cushion' (không có &), facts là 'Mesh & Matte' — template giữ cách viết của thiết kế, đúng chưa?",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Nguồn nhiều claim (SPF40, PA++, 48 giờ, 'Không gây kích ứng', kết quả kiểm nghiệm, logo Vegan) — dùng được trong bài VN khi nào?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Second Skin Mesh & Matte Cushion): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Tông xanh khói–denim: hộp cushion xanh xám, pill hashtag #618BB8, dải màu #96ABC3 với chữ trắng, nền trang #EA.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #618BB8 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Second Skin Mesh & Matte Cushion): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Second Skin Mesh & Matte Cushion): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Second Skin Mesh & Matte Cushion): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

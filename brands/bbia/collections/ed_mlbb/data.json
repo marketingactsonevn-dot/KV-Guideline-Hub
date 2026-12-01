@@ -1,0 +1,1595 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "ed_mlbb",
+ "name": "MLBB Edition",
+ "product_type": "multi-line edition: lip tint (Glow Tint glossy + Last Velvet Tint matte velvet)",
+ "use_when": "Thiết kế ảnh/video cho BBIA MLBB Edition: Glow Tint 14 Daily – 18 Winter và Last Velvet Tint V47 Sweet Life – V51 Purple Life, hoặc nội dung son MLBB theo tông da/4 mùa.",
+ "aliases": [
+  "MLBB Edition",
+  "MLBB",
+  "MLBB'",
+  "My Lips But Better",
+  "MLBB Edtion",
+  "MLBB edition",
+  "BBIA MLBB",
+  "BBIA MLBB Edition",
+  "Phiên bản MLBB",
+  "son MLBB",
+  "màu son MLBB",
+  "MLBB của tôi",
+  "MLBB hoàn hảo",
+  "tông da cá nhân",
+  "son theo mùa",
+  "4 mùa",
+  "Spring Summer Autumn Winter",
+  "MLBB 벨벳",
+  "MLBB벨벳",
+  "Glow Tint MLBB",
+  "Glow Tint MLBB Edition",
+  "Last Velvet Tint MLBB",
+  "Last Velvet Tint MLBB EDITION",
+  "Glow&Velvet",
+  "Color Chart",
+  "Color Match",
+  "TÔNG ẤM",
+  "TÔNG LẠNH",
+  "Glow Tint 14 Daily",
+  "14 Daily",
+  "#14 Daily",
+  "Daily",
+  "Daily Bottle",
+  "Glow Tint 15 Spring",
+  "15 Spring",
+  "Spring",
+  "Spring Bottle",
+  "Glow Tint 16 Summer",
+  "16 Summer",
+  "Summer",
+  "Summer Bottle",
+  "Glow Tint 17 Autumn",
+  "17 Autumn",
+  "Autumn",
+  "Autumn Bottle",
+  "Glow Tint 18 Winter",
+  "18 Winter",
+  "Winter",
+  "Winter Bottle",
+  "Last Velvet Tint V47 Sweet Life",
+  "V47",
+  "V47 Sweet Life",
+  "Sweet Life",
+  "Last Velvet Tint V48 Joyful Life",
+  "V48",
+  "V48 Joyful Life",
+  "Joyful Life",
+  "Last Velvet Tint V49 Rosy Life",
+  "V49",
+  "V49 Rosy Life",
+  "Rosy Life",
+  "Last Velvet Tint V50 Lonely Life",
+  "V50",
+  "V50 Lonely Life",
+  "Lonely Life",
+  "Last Velvet Tint V51 Purple Life",
+  "V51",
+  "V51 Purple Life",
+  "Purple Life",
+  "v47",
+  "v48",
+  "v49",
+  "v50",
+  "v51",
+  "son tint bóng",
+  "son kem nhung",
+  "son tint nhung",
+  "Hồng lạnh baby",
+  "Be đào",
+  "Hồng",
+  "Nâu cam",
+  "Mận",
+  "Hồng trung tính",
+  "Nâu san hô",
+  "Hoa mận"
+ ],
+ "applies_to_lines": [
+  "gt",
+  "lvt"
+ ],
+ "shades": [
+  {
+   "line": "gt",
+   "code": "14",
+   "name": "Daily",
+   "hex": "#E38E94",
+   "hex_from": "research/BBIA/bbia_glow_tint/facts.json shades[14] (undertone Cool)"
+  },
+  {
+   "line": "gt",
+   "code": "15",
+   "name": "Spring",
+   "hex": "#E49086",
+   "hex_from": "research/BBIA/bbia_glow_tint/facts.json shades[15] (undertone Neutral)"
+  },
+  {
+   "line": "gt",
+   "code": "16",
+   "name": "Summer",
+   "hex": "#DB8997",
+   "hex_from": "research/BBIA/bbia_glow_tint/facts.json shades[16] (undertone Neutral)"
+  },
+  {
+   "line": "gt",
+   "code": "17",
+   "name": "Autumn",
+   "hex": "#C37572",
+   "hex_from": "research/BBIA/bbia_glow_tint/facts.json shades[17] (undertone Warm)"
+  },
+  {
+   "line": "gt",
+   "code": "18",
+   "name": "Winter",
+   "hex": "#BC6487",
+   "hex_from": "research/BBIA/bbia_glow_tint/facts.json shades[18] (undertone Cool)"
+  },
+  {
+   "line": "lvt",
+   "code": "V47",
+   "name": "Sweet Life",
+   "hex": "#CF8289",
+   "hex_from": "research/BBIA/bbia_last_velvet_tint/facts.json shades[V47] (undertone Neutral)"
+  },
+  {
+   "line": "lvt",
+   "code": "V48",
+   "name": "Joyful Life",
+   "hex": "#CC7972",
+   "hex_from": "research/BBIA/bbia_last_velvet_tint/facts.json shades[V48] (undertone Warm)"
+  },
+  {
+   "line": "lvt",
+   "code": "V49",
+   "name": "Rosy Life",
+   "hex": "#C87A87",
+   "hex_from": "research/BBIA/bbia_last_velvet_tint/facts.json shades[V49] (undertone Neutral)"
+  },
+  {
+   "line": "lvt",
+   "code": "V50",
+   "name": "Lonely Life",
+   "hex": "#BC6E67",
+   "hex_from": "research/BBIA/bbia_last_velvet_tint/facts.json shades[V50] (undertone Warm)"
+  },
+  {
+   "line": "lvt",
+   "code": "V51",
+   "name": "Purple Life",
+   "hex": "#B96877",
+   "hex_from": "research/BBIA/bbia_last_velvet_tint/facts.json shades[V51] (undertone Cool)"
+  }
+ ],
+ "story": "MLBB Edition – My Lips But Better: “Một sắc son tự nhiên như màu môi của bạn, một màu sắc đẹp hơn cả đôi môi của bạn.” Tông da khác nhau thì màu son MLBB cũng khác nhau, nên BBIA làm hai dòng son cùng một bảng màu 4 mùa: Glow Tint (bóng như nước) 14–18 và Last Velvet Tint (nhung mịn) V47–V51. Mỗi màu gắn với một tông da/mùa (trung tính, ấm mùa xuân/thu, lạnh mùa hè/đông).",
+ "mood_keywords": [
+  "MLBB (màu môi tự nhiên)",
+  "tự nhiên như môi thật",
+  "hồng đất",
+  "Hồng khói",
+  "4 mùa",
+  "tông da cá nhân",
+  "trò chuyện",
+  "nhẹ nhàng",
+  "serif thanh lịch",
+  "chữ viết tay"
+ ],
+ "signature": [
+  "Nền giấy hồng phấn #F7EEEF chuyển đậm dần xuống #F3DFE0 / #EDCBCC ở phía dưới, phủ vân chữ viết tay tiếng Anh rất mờ (AdventuresUnlimitedScript) khắp nền.",
+  "Lettering serif 'MLBB'': chữ in hoa kiểu Times tương phản cao với chữ L hạ thấp lệch nhịp, dấu nháy đơn, dòng nghiêng nhỏ 'My Lips But Better' và dấu chấm phía trên — dùng màu hồng #D68589 trên nền sáng, chỉ dùng màu trắng khi đặt trên ảnh sản phẩm.",
+  "Font serif kiểu Times kết hợp xen kẽ ký tự nghiêng và đứng trong cùng một từ ('L·as·t V·e·lv·et T·int', 'C·olor Ch·ar·t') cho tên dòng sản phẩm và tiêu đề mục",
+  "Phần mở đầu dạng hội thoại: bong bóng chat (viên thuốc trắng + chữ tối bên trái, viên thuốc hồng đất #D68589 + chữ trắng bên phải) cùng một hàng thẻ hashtag hồng đất #TôngDaCáNhân #MàuSonMLBBCủaTôi #MLBBHoànHảo.",
+  "Hệ thống tone 4 mùa: chữ chỉ mùa dùng màu riêng (Spring #D87D7D, Summer #D68091, Autumn #C06C67, Winter #AF6375); mỗi thẻ màu đều gắn huy hiệu tròn trắng ghi tone ('TONE màu trung tính', 'Tông da ấm mùa xuân'…).",
+  "Thẻ màu (shade card): ảnh macro môi lì bên trái + mảng màu hồng rose bên phải với tên màu font Times và ghi chú tiếng Việt ngắn.",
+  "Chai Glow Tint và chai Last Velvet Tint luôn được trưng bày cùng nhau như một bộ sản phẩm đồng nhất tông hồng đất."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/IA_Last_Velvet_Tint_MLBB_Edition_Description_VIE_MLBB_Edition_Intro_VN_e62f7c",
+   "what": "Shared edition intro (1000×8801, one flattened pixel layer 'MLBB Intro / 레이어 61'): lip hero, MLBB' lettering, chat bubbles, hashtags, season polaroids, MLBB Edition family. Lettering keyed from its preview; same file is used in the GT and LVT folders."
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Velvet_Tint_Description_VIE_EDITION_MLBB_MLBB_VN_71bbb7",
+   "what": "LVT page (1000×29954): live text layers of the same intro (0–8801), then LVT intro on model photo, Color Chart + season graph, shade cards V47–V51 with tone badges, Point 01–03 rose bars, Color Match cards, outro photo with white MLBB'. Most type roles, bubbles, pills, bar, badge and script texture come from here."
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Glow_Tint_Description_VIE_EDITION_MLBB_MLBB_VN_89f299",
+   "what": "GT page (1000×20617): Glow Tint intro, Color Chart with #14 Daily Bottle … #18 Winter Bottle, shade cards, Point bars, warm/cool swatches, Color Match, outro."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Glow Tint/Nukki",
+   "what": "GT 14–18 MLBB cut-outs and swatch textures."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Velvet Tint/Nukki",
+   "what": "LVT V47–V51 cut-outs and swatch textures."
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "what": "VN shade descriptions (Hồng lạnh baby, Be đào, Hồng, Nâu cam, Mận; Hồng trung tính, Be đào, Hồng, Nâu san hô, Hoa mận)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP",
+   "what": "Searched: no file named MLBB."
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F7EEEF",
+   "from": "IA_Last_Velvet_Tint_MLBB_Edition_Description_VIE_MLBB_Edition_Intro_VN_e62f7c / preview.jpg (500,2700) — MLBB Intro / 레이어 61",
+   "use": "nền chính của phần mở đầu và phần chat"
+  },
+  {
+   "role": "nền",
+   "hex": "#F3DFE0",
+   "from": "e62f7c / preview.jpg (40,4000)",
+   "use": "Hồng phấn đậm hơn cho các section dưới"
+  },
+  {
+   "role": "nền",
+   "hex": "#EDCBCC",
+   "from": "e62f7c / preview.jpg bottom band (500,8780) ≈ #EFCDCE",
+   "use": "Đáy trang dài, điểm cuối chuyển sắc"
+  },
+  {
+   "role": "nền",
+   "hex": "#E2C9C7",
+   "from": "BBIA_Last_Velvet_Tint_Description_VIE_EDITION_MLBB_MLBB_VN_71bbb7 / 아웃트로 / 240531-bbia2132-2 copy (pixel sample top)",
+   "use": "Hồng phấn trầm của ảnh gia đình sản phẩm (outro)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#D68589",
+   "from": "71bbb7 / (top level) 'màu son MLBB cũng khác nhau?' run colour; 컬러차트 / 컬러그래프 / Color Chart; 포인트_01 / Point 01",
+   "use": "Chữ 'MLBB', tiêu đề nhấn, Color Chart, nhãn Point, trích dẫn"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#D68589",
+   "from": "71bbb7 / Rectangle 5 [39,3165,287,3233] + Rectangle 4 copy 3 [558,2276,920,2363] (pixel sample of exports)",
+   "use": "Pill hashtag, khung thoại hồng rose, thanh tiêu đề Point"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DFA1A4",
+   "from": "71bbb7 / 컬러차트 / 01 / tone badge ring (pixel sample of export 023)",
+   "use": "Viền tròn của huy hiệu tone trắng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D87D7D",
+   "from": "71bbb7 / 컬러차트 / 컬러그래프 / 그래프 / Spring; 틴트 조합 / 조합1 / TÔNG ẤM",
+   "use": "Spring, TÔNG ẤM"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D68091",
+   "from": "71bbb7 / 컬러차트 / 컬러그래프 / 그래프 / Summer; 틴트 조합 / 조합2 / TÔNG LẠNH; Cool/Warm/Light/Deep axis labels",
+   "use": "Summer, TÔNG LẠNH, graph axis words"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C06C67",
+   "from": "71bbb7 / 컬러차트 / 컬러그래프 / 그래프 / Autumn; 포인트_01 / 웜쿨발색 / Khuyên dùng cho tông da ấm…",
+   "use": "Dòng gợi ý tông Thu ấm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#AF6375",
+   "from": "71bbb7 / 컬러차트 / 컬러그래프 / 그래프 / Winter; GT 89f299 / 포인트_01 / 웜쿨발색 / dành cho tone da lạnh hè/đông",
+   "use": "Dòng gợi ý tông Winter và tông lạnh"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DD8D97",
+   "from": "BBIA_Glow_Tint_Description_VIE_EDITION_MLBB_MLBB_VN_89f299 / 컬러차트 / It's a color that's like my lips… (run colour, layer opacity 38 %)",
+   "use": "Chất liệu chữ viết tay màu hồng rose trên nền sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#222222",
+   "from": "71bbb7 / (top level) Tông da khác nhau; chat text; 컬러차트 / Mang màu sắc MLBB mềm mại",
+   "use": "Tiêu đề chính và nội dung trên nền sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#272727",
+   "from": "71bbb7 / (top level) Dòng son MLBB này mang đến…; Tự nhiên hơn, tinh tế hơn",
+   "use": "Chữ nội dung mở đầu (in hoa)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#FFFFFF",
+   "from": "71bbb7 / 벨벳인트로 / 텍스트 / Last Velvet Tint; 아웃트로 / Natural like my lips…",
+   "use": "Chữ trên ảnh và trên nền hồng rose"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Trang nền blush",
+   "stops": [
+    [
+     "#F7EEEF",
+     0
+    ],
+    [
+     "#F3DFE0",
+     55
+    ],
+    [
+     "#EDCBCC",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "e62f7c / preview.jpg samples (500,2700) (40,4000) (500,8780)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Trích dẫn mở đầu",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 35.6,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#D68589",
+   "effects": "centred, 2 lines, under MLBB'",
+   "sample": "Một sắc son tự nhiên như màu môi của bạn, / một màu sắc đẹp hơn cả đôi môi của bạn.",
+   "from": "BBIA_Last_Velvet_Tint_Description_VIE_EDITION_MLBB_MLBB_VN_71bbb7 / (top level) Một sắc son tự nhiên… @bbox[225,1421,799,1498]"
+  },
+  {
+   "role": "Tiêu đề chính (dòng tối màu)",
+   "font_original": "NotoSansCJKkr-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49.7,
+   "tracking": 0,
+   "leading": 1.12,
+   "case": "upper",
+   "color": "#222222",
+   "effects": "All Caps; centred; framed by large rose quote marks in the source",
+   "sample": "Tông da khác nhau",
+   "from": "71bbb7 / (top level) Tông da khác nhau @bbox[267,1662,729,1709]"
+  },
+  {
+   "role": "Tiêu đề chính (dòng nhấn)",
+   "font_original": "NotoSansCJKkr-Black",
+   "font_kit": "Be Vietnam Pro Black",
+   "font_kit_file": "fonts/BeVietnamPro-Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49.5,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#D68589",
+   "effects": "All Caps; directly under the dark line",
+   "sample": "màu son MLBB cũng khác nhau?",
+   "from": "71bbb7 / (top level) màu son MLBB cũng khác nhau? @bbox[88,1727,886,1775]"
+  },
+  {
+   "role": "Chữ trong khung chat",
+   "font_original": "NotoSansCJKkr-DemiLight; NotoSansCJKkr-Bold",
+   "font_kit": "Be Vietnam Pro Light; Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf; fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.2,
+   "tracking": 0,
+   "leading": 1.57,
+   "case": "sentence",
+   "color": "#222222",
+   "effects": "#222222 in white bubbles (left), #FFFFFF in rose bubbles (right, tracking -10); key words Bold; one emoji allowed at the end",
+   "sample": "Trên thế giới có rất nhiều màu son MLBB",
+   "from": "71bbb7 / (top level) Trên thế giới có rất nhiều màu son MLBB @bbox[106,1976,597,2007]; Khó tìm màu son vậy sao? @bbox[589,2304,903,2335] (#FFFFFF)"
+  },
+  {
+   "role": "thẻ hashtag bo tròn",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.2,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "white on rose #D68589 pill (see element pill_hashtag)",
+   "sample": "#TôngDaCáNhân",
+   "from": "71bbb7 / (top level) #TôngDaCáNhân @bbox[54,3184,271,3216] on Rectangle 5 [39,3165,287,3233]"
+  },
+  {
+   "role": "Nội dung giới thiệu",
+   "font_original": "NotoSansCJKkr-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": 0,
+   "leading": 1.67,
+   "case": "upper",
+   "color": "#272727",
+   "effects": "All Caps, centred, 3 lines",
+   "sample": "Dòng son MLBB này mang đến / tông màu cá nhân và màu sắc nhẹ nhàng, làm nổi bật nét đẹp riêng của bạn.",
+   "from": "71bbb7 / (top level) Dòng son MLBB này mang đến… @bbox[105,2934,870,3099]"
+  },
+  {
+   "role": "tagline",
+   "font_original": "NotoSansCJKkr-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": 0,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#272727",
+   "effects": "All Caps, centred",
+   "sample": "Tự nhiên hơn, tinh tế hơn",
+   "from": "71bbb7 / (top level) Tự nhiên hơn, tinh tế hơn @bbox[283,7661,762,7706]"
+  },
+  {
+   "role": "Tiêu đề dòng sản phẩm (phối chữ nghiêng)",
+   "font_original": "TimesNewRomanPS-ItalicMT; TimesNewRomanPSMT",
+   "font_kit": "SFU BaskervilleBook Italic; SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF; fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 124.2,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "letters alternate italic/roman: L(i) as(r) t(i) V(r) e(i) lv(r) et(i) T(r) int(i); white on the model photo; GT version 'Glow Tint' 129.6 px. Prefer PNG last_velvet_tint_white / glow_tint_white",
+   "sample": "Last Velvet Tint",
+   "from": "71bbb7 / MLBB벨벳 / 벨벳인트로 / 텍스트 / Last Velvet Tint @bbox[142,10211,861,10292]; 89f299 / 글로우 인트로 / 텍스트 / Glow Tint (120 px)"
+  },
+  {
+   "role": "Số lượng tông màu",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 47.5,
+   "tracking": -15,
+   "leading": 1.18,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "'5 ' 44 px + 'Colors' 42 px, centred under the line title",
+   "sample": "5 Colors",
+   "from": "71bbb7 / 벨벳인트로 / 텍스트 / 5 Colors @bbox[433,10332,568,10363]"
+  },
+  {
+   "role": "Tiêu đề mục (kết hợp chữ nghiêng)",
+   "font_original": "TimesNewRomanPS-ItalicMT; TimesNewRomanPSMT",
+   "font_kit": "SFU BaskervilleBook Italic; SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF; fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 108,
+   "tracking": 0,
+   "leading": 1.27,
+   "case": "title",
+   "color": "#D68589",
+   "effects": "C(i) olor(r) Ch(i) ar(r) t(i); 'Color Match' uses #222222. Prefer PNG color_chart / color_match",
+   "sample": "Color Chart",
+   "from": "71bbb7 / 컬러차트 / 컬러그래프 / Color Chart @bbox[271,12706,735,12777]; 틴트 조합 / Color Match @bbox[257,25441,741,25512]"
+  },
+  {
+   "role": "Tiêu đề phụ của mục",
+   "font_original": "Pretendard-Light; Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Light; Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf; fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49.7,
+   "tracking": -15,
+   "leading": 1.39,
+   "case": "sentence",
+   "color": "#222222",
+   "effects": "centred, last key words Bold",
+   "sample": "Mang màu sắc MLBB mềm mại / #hợp tông",
+   "from": "71bbb7 / 컬러차트 / 컬러그래프 / Mang màu sắc MLBB mềm mại… @bbox[205,12832,801,12944]"
+  },
+  {
+   "role": "Từ khóa mùa",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 60.5,
+   "tracking": -15,
+   "leading": 1.14,
+   "case": "title",
+   "color": "#D87D7D",
+   "effects": "colour per season: Spring #D87D7D, Summer #D68091, Autumn #C06C67, Winter #AF6375",
+   "sample": "Spring",
+   "from": "71bbb7 / 컬러차트 / 컬러그래프 / 그래프 / Spring @bbox[262,13465,401,13516]; Summer/Autumn/Winter same group"
+  },
+  {
+   "role": "Tên màu trên thẻ",
+   "font_original": "TimesNewRomanPSMT; TimesNewRomanPS-ItalicMT",
+   "font_kit": "SFU BaskervilleBook Regular; SFU BaskervilleBook Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF; fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 45.4,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "2 lines: code 36 px (V roman, digits italic) / name 42 px mixed italic; white on the rose panel. GT writes '#14 / Daily Bottle' in roman 36 px",
+   "sample": "V47 / Sweet Life",
+   "from": "71bbb7 / 컬러차트 / 01 / V47 Sweet Life @bbox[599,14312,769,14383]; 89f299 / 컬러차트 / 01 / #14 Daily Bottle @bbox[597,5406,820,5487]"
+  },
+  {
+   "role": "Ghi chú màu trên thẻ",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -15,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "starts with ': ', 2 lines",
+   "sample": ": Màu hồng trung tính / nhẹ nhàng",
+   "from": "71bbb7 / 컬러차트 / 01 / : Màu hồng trung tính nhẹ nhàng @bbox[599,14418,871,14490]"
+  },
+  {
+   "role": "Huy hiệu tông màu",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 16.2,
+   "tracking": -30,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#D68589",
+   "effects": "All Caps, 2–3 centred lines inside the white circle badge; colour follows the season (#D87D7D spring …); small 'Khuyên dùng' line below",
+   "sample": "TONE màu / trung tính",
+   "from": "71bbb7 / 컬러차트 / 01 / TONE màu trung tính @bbox[821,14123,908,14157]; 02 / Tông da ấm mùa xuân (#D87D7D)"
+  },
+  {
+   "role": "nhãn điểm nổi bật",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 45.4,
+   "tracking": -15,
+   "leading": 1.43,
+   "case": "title",
+   "color": "#D68589",
+   "effects": "centred above the rose headline bar",
+   "sample": "Point 01",
+   "from": "71bbb7 / 포인트_01 / Point 01 @bbox[434,19950,567,19989]"
+  },
+  {
+   "role": "Tiêu đề chính điểm nhấn (trên thanh bar)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 60.5,
+   "tracking": -30,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "white on the soft rose bar (element bar_headline); GT uses 50 px",
+   "sample": "Bố cục màu sắc tinh tế",
+   "from": "71bbb7 / 포인트_01 / Bố cục màu sắc tinh tế @bbox[232,20060,779,20116]"
+  },
+  {
+   "role": "Nội dung điểm nổi bật",
+   "font_original": "Pretendard-Light; Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Light; Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": -15,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#222222",
+   "effects": "centred; first line Light, rest Medium",
+   "sample": "Dễ dàng tôn lên sắc da với những tông màu tự nhiên / Tông màu MLBB mềm mại và nhẹ nhàng, / lý tưởng cho phong cách trang điểm nhanh",
+   "from": "71bbb7 / 포인트_01 / Dễ dàng tôn lên sắc da… @bbox[109,20174,894,20308]"
+  },
+  {
+   "role": "Nhãn combo",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 49.7,
+   "tracking": -15,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#D87D7D",
+   "effects": "TÔNG LẠNH uses #D68091; product pair to the right in Be Vietnam Pro Light 24 px with codes/names Medium",
+   "sample": "TÔNG ẤM",
+   "from": "71bbb7 / 틴트 조합 / 조합1 / TÔNG ẤM @bbox[127,26198,332,26241]; 조합2 / TÔNG LẠNH"
+  },
+  {
+   "role": "Tên dòng sản phẩm (in hoa)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 75.6,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#222222",
+   "effects": "centred above the bottle line-up, '5 Colors' under it in Times #222222",
+   "sample": "BBIA LAST VELVET TINT",
+   "from": "71bbb7 / 라스트 벨벳 틴트 / BBIA LAST VELVET TINT @bbox[107,17545,892,17597]"
+  },
+  {
+   "role": "Dòng kết (EN)",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "right-aligned under white MLBB' on the family photo",
+   "sample": "Natural like my lips, / A color that looks better than my lips.",
+   "from": "89f299 / 아웃트로 / Natural like my lips… @bbox[558,19698,934,19750]"
+  },
+  {
+   "role": "Chữ viết tay trang trí nền (script)",
+   "font_original": "AdventuresUnlimitedScript-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 84.2,
+   "tracking": 0,
+   "leading": 0.82,
+   "case": "sentence",
+   "color": "#DD8D97",
+   "effects": "EN text only, used as a texture at layer opacity 38 %, rotated with the text block, bleeding off both sides; white version on the model photo. Prefer PNG texture_script_rose / texture_script_white",
+   "sample": "It's a color that's like my lips that I can apply all year round…",
+   "from": "89f299 / 컬러차트 / It's a color that's like my lips… @bbox[-520,6739,1535,8357]; 71bbb7 / 벨벳인트로 / 모델컷 (white)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "mlbb",
+   "text": "MLBB'",
+   "desc": "Logotype edition màu hồng đất phẳng #D68589, không hiệu ứng: chữ HOA Didone/Times cao tương phản mạnh 'M', 'BB' và dấu nháy; chữ L hạ thấp dưới đường cơ sở giữa M và BB; dòng nhỏ nghiêng 'My Lips But Better' kèm chấm tròn ở góc trên phải.",
+   "asset": "assets/ed_mlbb__lettering__mlbb_rose.webp",
+   "variants": [
+    "assets/ed_mlbb__lettering__mlbb_white.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (đã gộp thành pixel ở phần mở đầu; chưa tìm thấy file vector gốc)",
+   "recipe": "SFU BaskervilleBook Regular viết hoa 'M' + 'BB' ~200 px, chữ 'L' cùng cỡ dịch xuống 45 % chiều cao chữ hoa nằm giữa, xếp chồng sát; 'My Lips But Better' dùng SFU BaskervilleBook Italic cỡ 15 % chiều cao chữ hoa ở góc trên phải; dấu chấm 6 px; toàn bộ màu #D68589 (trắng khi đặt trên ảnh).",
+   "ai_prompt": "Elegant fashion logotype 'MLBB'' in a thin high-contrast serif, the L dropped below the baseline, small italic 'My Lips But Better' and a dot at the top right, flat dusty rose colour on blush pink paper",
+   "when": "Cover edition, mở đầu, end card; chỉ dùng bản trắng trên ảnh dòng sản phẩm/sản phẩm.",
+   "dont": [
+    "không đặt bản màu hồng rose lên trên ảnh",
+    "Không gõ lại thành một dòng bằng font chữ thường.",
+    "không thêm bóng đổ hoặc viền"
+   ],
+   "svg": "assets/ed_mlbb__lettering__mlbb_rose.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#D68689), 23 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ed_mlbb__lettering__mlbb_white.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "my_lips_but_better",
+   "text": "My Lips But Better",
+   "desc": "Dòng chữ serif kết hợp nghiêng/thẳng màu hồng rose: 'My Lips But Better' với chữ hoa nghiêng và chữ thường đứng.",
+   "asset": "assets/ed_mlbb__lettering__my_lips_but_better_rose.webp",
+   "variants": [],
+   "font_original": "Times New Roman kết hợp nghiêng/thẳng (đã gộp lớp)",
+   "recipe": "SFU BaskervilleBook Italic + Regular xen kẽ, ~80 px, #D68589.",
+   "ai_prompt": "The phrase 'My Lips But Better' in an elegant serif mixing italic and roman letters, dusty rose",
+   "when": "Tiêu đề mục sản phẩm, tiêu đề phụ",
+   "dont": [
+    "Không viết hoa toàn bộ."
+   ],
+   "svg": "assets/ed_mlbb__lettering__my_lips_but_better_rose.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#D38A8E), 16 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "mlbb_edition",
+   "text": "MLBB Edition",
+   "desc": "Chữ 'MLBB Edition' cùng kiểu serif kết hợp nghiêng/thẳng, màu hồng rose.",
+   "asset": "assets/ed_mlbb__lettering__mlbb_edition_rose.webp",
+   "variants": [],
+   "font_original": "Times New Roman kết hợp nghiêng/thẳng (đã gộp lớp)",
+   "recipe": "SFU BaskervilleBook kết hợp italic/roman, ~80 px, #D68589.",
+   "ai_prompt": "The words 'MLBB Edition' in an elegant serif mixing italic and roman letters, dusty rose",
+   "when": "Phía trên cụm ảnh dàn hàng dòng sản phẩm.",
+   "dont": [
+    "không dùng chữ không chân (sans)"
+   ],
+   "svg": "assets/ed_mlbb__lettering__mlbb_edition_rose.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#D4888C), 15 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "last_velvet_tint",
+   "text": "Last Velvet Tint",
+   "desc": "Tiêu đề dòng chữ Times kết hợp nghiêng/thẳng màu trắng, dùng đặt trên ảnh người mẫu.",
+   "asset": "assets/ed_mlbb__lettering__last_velvet_tint_white.webp",
+   "variants": [],
+   "font_original": "TimesNewRomanPS-ItalicMT + TimesNewRomanPSMT 115 px",
+   "recipe": "Xem vai trò chữ 'line title (mixed italic)'.",
+   "ai_prompt": "The words 'Last Velvet Tint' in an elegant serif alternating italic and roman letters, white",
+   "when": "Tiêu đề mở đầu mục LVT trên ảnh.",
+   "dont": [
+    "Tuyệt đối không đặt trên nền sáng."
+   ],
+   "svg": "assets/ed_mlbb__lettering__last_velvet_tint_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 15 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "glow_tint",
+   "text": "Glow Tint",
+   "desc": "Áp dụng cùng cách xử lý cho chữ 'Glow Tint' màu trắng.",
+   "asset": "assets/ed_mlbb__lettering__glow_tint_white.webp",
+   "variants": [],
+   "font_original": "TimesNewRomanPS-ItalicMT + PSMT 120 px",
+   "recipe": "Xem vai trò chữ 'line title (mixed italic)'.",
+   "ai_prompt": "The words 'Glow Tint' in an elegant serif alternating italic and roman letters, white",
+   "when": "Trang mở đầu phần GT trên nền ảnh",
+   "dont": [
+    "Tuyệt đối không đặt trên nền sáng."
+   ],
+   "svg": "assets/ed_mlbb__lettering__glow_tint_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 9 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "color_chart",
+   "text": "Color Chart",
+   "desc": "Tiêu đề mục màu hồng rose dùng font Times kết hợp nét nghiêng và nét đứng.",
+   "asset": "assets/ed_mlbb__lettering__color_chart.webp",
+   "variants": [
+    "assets/ed_mlbb__lettering__color_match.webp"
+   ],
+   "font_original": "TimesNewRomanPS-ItalicMT + PSMT 100 px",
+   "recipe": "Xem vai trò chữ 'section title (mixed italic)'; chữ Color Match màu #222222.",
+   "ai_prompt": "The words 'Color Chart' in an elegant serif alternating italic and roman letters, dusty rose",
+   "when": "Phía trên thẻ shade / biểu đồ màu; 'Color Match' phía trên thẻ combo.",
+   "dont": [
+    "Không viết hoa toàn bộ."
+   ],
+   "svg": "assets/ed_mlbb__lettering__color_chart.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#D68589), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ed_mlbb__lettering__color_match.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "bubble_white",
+   "name": "Bong bóng chat màu trắng",
+   "type": "shape",
+   "asset": "assets/ed_mlbb__element__bubble_chat_white.webp",
+   "desc": "Thẻ pill bo tròn màu trắng kiểu tin nhắn trò chuyện, đặt bên trái.",
+   "spec": "535×90 px @1000 → 578×97 px; bo góc = chiều cao/2; chữ #222222 Be Vietnam Pro Light 29 px, lề trái 24 px; nếu chữ dài hơn phải dựng lại bằng CSS (nền trắng, bo góc h/2) — không kéo giãn PNG.",
+   "when": "Các dòng câu hỏi mở đầu",
+   "placement": "Căn trái tại x 8%, xếp chồng cách nhau 20 px",
+   "from": "71bbb7 / Rectangle 4 [82,1943,617,2033]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bubble_rose",
+   "name": "Bong bóng chat màu hoa hồng",
+   "type": "shape",
+   "asset": "assets/ed_mlbb__element__bubble_chat_rose.webp",
+   "desc": "Thẻ pill bo tròn màu hồng #D68589 cho câu trả lời của thương hiệu, đặt bên phải.",
+   "spec": "362×87 px @1000 → 391×94 px; bo góc h/2; chữ trắng 29 px; dựng lại bằng CSS nếu chữ dài hơn.",
+   "when": "Các dòng trả lời sau khung bong bóng trắng",
+   "placement": "căn phải tại x 92 %",
+   "from": "71bbb7 / Rectangle 4 copy 3 [558,2276,920,2363]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_hashtag",
+   "name": "Thẻ hashtag dạng viên màu hoa hồng",
+   "type": "pill",
+   "asset": "assets/ed_mlbb__element__pill_hashtag_rose.webp",
+   "desc": "Khung chữ nhật bo góc màu hồng kèm hashtag trắng nét đậm.",
+   "spec": "248×68 @1000 → 268×73 (độ rộng co giãn theo chữ: 317 cho #MàuSonMLBBCủaTôi); nền #D68589; bo góc ≈ 10; chữ Be Vietnam Pro Bold 29 px trắng, căn giữa.",
+   "when": "Hàng 3 mục dưới phần nội dung intro",
+   "placement": "1 hàng, khoảng cách đều nhau, x 4–92 %",
+   "from": "71bbb7 / Rectangle 5, Rectangle 5 copy 3, Rectangle 5 copy [39–917, 3165–3233]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bar_headline",
+   "name": "Thanh tiêu đề màu hoa hồng",
+   "type": "shape",
+   "asset": "assets/ed_mlbb__element__bar_headline_rose.webp",
+   "desc": "Thanh màu hồng dịu viền mờ đặt phía sau tiêu đề Point chữ trắng.",
+   "spec": "628×100 px @1000 → co giãn theo độ rộng chữ + 60 px; nền #D68589.",
+   "when": "Tiêu đề Point 01/02/03",
+   "placement": "Căn giữa dưới 'Point 0n'",
+   "from": "71bbb7 / 포인트_01 / 사각형 37 (export 089)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_tone",
+   "name": "Huy hiệu tròn chỉ tông màu",
+   "type": "badge",
+   "asset": "assets/ed_mlbb__element__badge_circle_tone.webp",
+   "desc": "Hình tròn trắng có viền vòng hồng mảnh #DFA1A4, chứa chữ mô tả tông màu.",
+   "spec": "112 px ở khổ 1000 → 121 px; kiểu chữ nhãn tone bên trong",
+   "when": "Góc trên bên phải của mọi thẻ màu",
+   "placement": "Cách góc trên phải của thẻ vào trong 14 px",
+   "from": "71bbb7 / 컬러차트 / 01 (export 023)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_card",
+   "name": "Thẻ màu (ảnh môi + khung hồng)",
+   "type": "card",
+   "asset": "assets/ed_mlbb__element__card_shade_lvtV47.webp",
+   "desc": "57 % bên trái: ảnh macro môi lì; bên phải: khung hồng với vệt swatch, tên màu font Times, ghi chú tiếng Việt, huy hiệu tông da",
+   "spec": "897×451 @1000 → 969×487; xếp chồng 5 thẻ cách nhau 8 px; phiên bản GT: assets/ed_mlbb__element__card_shade_gt14.png",
+   "when": "Các mục Color Chart",
+   "placement": "Toàn chiều rộng vùng nội dung",
+   "from": "71bbb7 / 컬러차트 / 01; 89f299 / 컬러차트 / 01",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "color_match_card",
+   "name": "Thẻ combo Color Match",
+   "type": "card",
+   "asset": "assets/ed_mlbb__element__card_color_match_lvt.webp",
+   "desc": "Ảnh kết quả lên môi + hai ảnh crop swatch nối bằng nút tròn trắng dấu '+', dải chú thích trắng ghi TÔNG ẤM / TÔNG LẠNH và cặp màu phối",
+   "spec": "900×603 @1000 → 972×651",
+   "when": "Gợi ý đánh chồng lớp (layering)",
+   "placement": "Toàn chiều rộng nội dung, 2 thẻ xếp chồng dọc",
+   "from": "71bbb7 / 틴트 조합 / 조합1 (export 113)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_strip",
+   "name": "Dải swatch trên cánh tay",
+   "type": "frame",
+   "asset": "assets/ed_mlbb__element__photo_swatch_strip_lvt.webp",
+   "desc": "Năm vệt swatch trên da trải tràn mép (ảnh nền đặc); bản GT: assets/ed_mlbb__element__photo_swatch_strip_gt.png",
+   "spec": "897×492 @1000; dùng hết chiều rộng hoặc lồng mặt nạ elip mềm — tuyệt đối không đặt dạng khung chữ nhật cứng trên nền màu khác",
+   "when": "Tổng quan dải màu",
+   "placement": "Phía dưới các thẻ shade",
+   "from": "71bbb7 / 컬러차트 / 팔발색 (export 060); 89f299 / 컬러차트 / 팔발색 (071)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "family_photo",
+   "name": "Ảnh nhóm sản phẩm GT + LVT",
+   "type": "frame",
+   "asset": "assets/ed_mlbb__element__photo_family_outro.webp",
+   "desc": "Ảnh chính thức các chai Glow Tint và Last Velvet Tint xếp chồng trên nền hồng trầm #E2C9C7, ảnh nền đặc, không chữ",
+   "spec": "1056×1202 ở khổ 1000; phủ tràn viền hoặc làm mờ (feather) mép trên hòa vào nền #E2C9C7; cụm chữ MLBB' trắng + dòng outro tiếng Anh ở góc trên bên phải",
+   "when": "Thẻ kết, ảnh bìa",
+   "placement": "Tràn viền toàn khung",
+   "from": "71bbb7 / 아웃트로 / 사각형 34 + 240531-bbia2132-2 copy",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "script_texture",
+   "name": "Họa tiết chữ viết tay",
+   "type": "texture",
+   "asset": "assets/ed_mlbb__element__texture_script_rose.webp",
+   "desc": "Khối chữ viết tay tiếng Anh màu hồng rose #DD8D97 (đã chuẩn hóa alpha); có bản màu trắng assets/ed_mlbb__element__texture_script_white.png để đặt trên ảnh.",
+   "spec": "2055×1517 @1000; CSS opacity .10–.18 trên nền sáng (hiệu dụng nguồn ≈ 4%), .35 trên ảnh; tràn viền hai bên.",
+   "when": "Phía sau Color Chart và các phần giới thiệu",
+   "placement": "Toàn chiều rộng, nằm sau tất cả các lớp",
+   "from": "89f299 / 컬러차트 / It's a color that's like my lips… (opacity 38 %); 71bbb7 / 벨벳인트로 / 모델컷 (white)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "products",
+   "name": "Ảnh tách nền sản phẩm (Nukki)",
+   "type": "sticker",
+   "asset": "assets/ed_mlbb__product__lvtV47_sweet_life.webp",
+   "desc": "Mỗi màu một ảnh chai riêng: ed_mlbb__product__gt14_daily … gt18_winter (chai thủy tinh bóng, nắp cao), ed_mlbb__product__lvtV47_sweet_life … lvtV51_purple_life (chai nhám mờ, nắp bạc); texture swatch: ed_mlbb__texture__<line><code>_<slug>.png",
+   "spec": "641×1800 px; hiển thị GT và LVT thành 2 nhóm gồm 5 màu theo thứ tự mã; đổ bóng nhẹ rgba(120,60,60,.18).",
+   "when": "Mọi bố cục",
+   "placement": "GT bên trái, LVT bên phải",
+   "from": "SYNDICATION/BBIA/BBIA Glow Tint/Nukki, BBIA Last Velvet Tint/Nukki",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_script_white_hq",
+   "name": "Chữ viết tay trang trí nền trắng (HQ)",
+   "type": "texture",
+   "asset": "assets/ed_mlbb__element__texture_script_white.webp",
+   "desc": "Lớp texture chữ viết tay màu trắng mềm mại từ bộ MLBB Edition HQ.",
+   "spec": "Đặt lớp L1 mờ nhẹ opacity 40–75% trên nền hồng mauve/đậm.",
+   "when": "Lớp trang trí nền editorial cho MLBB Edition",
+   "placement": "Lớp L1 sau sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu Việt hóa sẵn dùng (MLBB EDITION)",
+   "type": "bar",
+   "asset": "assets/ed_mlbb__element__kit_shade_index_bar.webp",
+   "svg": "assets/ed_mlbb__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh mã màu Swiss 1.2 px kèm viên swatch 45° (SVG sẵn dùng) bổ trợ kho element HQ khi cần xuất nhanh bài swatch tiếng Việt.",
+   "spec": "Góc vuông 0 px, đọc rõ trên màn hình di động.",
+   "when": "Gắn mã màu trên Feed swatch hoặc ảnh SKU mà không cần sửa chữ Hàn",
+   "placement": "Chân khung ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "intro_hero",
+   "name": "Hero môi + MLBB' + câu trích + tiêu đề hai dòng",
+   "format": "9x16",
+   "ref": "refs/ed_mlbb__ref__intro_hero_mlbb.webp",
+   "zones": [
+    {
+     "name": "ảnh cận môi (macro)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.55,
+     "px": [
+      0,
+      0,
+      1080,
+      1056
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh cận môi lì chuyển mờ hòa vào nền hồng phấn"
+    },
+    {
+     "name": "MLBB'",
+     "x": 0.1481,
+     "y": 0.5542,
+     "w": 0.7111,
+     "h": 0.1708,
+     "px": [
+      160,
+      1064,
+      768,
+      328
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering mlbb (hồng rose)"
+    },
+    {
+     "name": "Trích dẫn",
+     "x": 0.2333,
+     "y": 0.75,
+     "w": 0.5667,
+     "h": 0.0375,
+     "px": [
+      252,
+      1440,
+      612,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Trích dẫn mở đầu"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.0889,
+     "y": 0.875,
+     "w": 0.8222,
+     "h": 0.0583,
+     "px": [
+      96,
+      1680,
+      888,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tiêu đề chính màu tối + đường nhấn, dấu ngoặc kép"
+    }
+   ],
+   "rules": [
+    "Căn theo trục giữa",
+    "Chỉ dùng màu hồng rose cho chữ 'MLBB', câu trích dẫn và đường nhấn"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    842,
+    1600
+   ]
+  },
+  {
+   "id": "intro_chat",
+   "name": "Khung chat + chữ in hoa + thẻ hashtag dạng viên",
+   "format": "1x1",
+   "ref": "refs/ed_mlbb__ref__intro_chat_hashtags.webp",
+   "zones": [
+    {
+     "name": "Bong bóng trắng 1",
+     "x": 0.1,
+     "y": 0.0444,
+     "w": 0.5148,
+     "h": 0.0611,
+     "px": [
+      108,
+      64,
+      556,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nội dung bong bóng chat (câu hỏi)"
+    },
+    {
+     "name": "Bong bóng trắng 2",
+     "x": 0.1,
+     "y": 0.1222,
+     "w": 0.4889,
+     "h": 0.0944,
+     "px": [
+      108,
+      176,
+      528,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nội dung bong bóng chat, in đậm từ khóa"
+    },
+    {
+     "name": "Bong bóng hoa hồng 1",
+     "x": 0.5667,
+     "y": 0.2778,
+     "w": 0.3333,
+     "h": 0.0611,
+     "px": [
+      612,
+      400,
+      360,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "answer"
+    },
+    {
+     "name": "Bong bóng hoa hồng 2",
+     "x": 0.4889,
+     "y": 0.3556,
+     "w": 0.4111,
+     "h": 0.0889,
+     "px": [
+      528,
+      512,
+      444,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "answer + #MLBBHoànHảo"
+    },
+    {
+     "name": "body",
+     "x": 0.1,
+     "y": 0.7444,
+     "w": 0.7778,
+     "h": 0.1111,
+     "px": [
+      108,
+      1072,
+      840,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ nội dung mở đầu (in hoa)"
+    },
+    {
+     "name": "hashtag",
+     "x": 0.0444,
+     "y": 0.9056,
+     "w": 0.8556,
+     "h": 0.05,
+     "px": [
+      48,
+      1304,
+      924,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "3 pill hashtag"
+    }
+   ],
+   "rules": [
+    "Câu hỏi bên trái màu trắng, câu trả lời bên phải màu hồng rose",
+    "Đường kẻ dọc nét đứt ngăn cách giữa khung chat và phần nội dung"
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1420
+   ]
+  },
+  {
+   "id": "shade_cards",
+   "name": "Thẻ màu xếp chồng",
+   "format": "9x16",
+   "ref": "refs/ed_mlbb__ref__lvt_shade_cards.webp",
+   "zones": [
+    {
+     "name": "thẻ 1 (card 1)",
+     "x": 0.04,
+     "y": 0.0,
+     "w": 0.92,
+     "h": 0.1906,
+     "px": [
+      40,
+      0,
+      920,
+      456
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "shade_card V47 / 14"
+    },
+    {
+     "name": "thẻ 2 (card 2)",
+     "x": 0.04,
+     "y": 0.2007,
+     "w": 0.92,
+     "h": 0.1906,
+     "px": [
+      40,
+      480,
+      920,
+      456
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "V48 / 15"
+    },
+    {
+     "name": "thẻ 3 (card 3)",
+     "x": 0.04,
+     "y": 0.4013,
+     "w": 0.92,
+     "h": 0.1873,
+     "px": [
+      40,
+      960,
+      920,
+      448
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "V49 / 16"
+    },
+    {
+     "name": "Thẻ 4",
+     "x": 0.04,
+     "y": 0.5987,
+     "w": 0.92,
+     "h": 0.1906,
+     "px": [
+      40,
+      1432,
+      920,
+      456
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "V50 / 17"
+    },
+    {
+     "name": "Thẻ 5",
+     "x": 0.04,
+     "y": 0.7993,
+     "w": 0.92,
+     "h": 0.1906,
+     "px": [
+      40,
+      1912,
+      920,
+      456
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "V51 / 18"
+    }
+   ],
+   "rules": [
+    "Thứ tự mã màu xếp từ trên xuống dưới",
+    "Màu huy hiệu thay đổi theo tông mùa của màu sản phẩm"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2392
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2352
+    ]
+   },
+   "ref_size": [
+    669,
+    1600
+   ]
+  },
+  {
+   "id": "outro_family",
+   "name": "Ảnh nhóm sản phẩm với chữ MLBB' trắng",
+   "format": "4x5",
+   "ref": "refs/ed_mlbb__ref__lvt_outro.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "thành phần family_photo, tràn lề"
+    },
+    {
+     "name": "MLBB' trắng",
+     "x": 0.5667,
+     "y": 0.0593,
+     "w": 0.3889,
+     "h": 0.16,
+     "px": [
+      612,
+      80,
+      420,
+      216
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering mlbb (trắng)",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "Dòng tiếng Anh",
+     "x": 0.5667,
+     "y": 0.2726,
+     "w": 0.3889,
+     "h": 0.0474,
+     "px": [
+      612,
+      368,
+      420,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng kết (tiếng Anh), căn phải",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    }
+   ],
+   "rules": [
+    "Chỉ dùng chữ trắng tại vị trí này trên ảnh",
+    "Giữ thân chai không bị che khuất"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1206
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai Glow Tint (thủy tinh vuông trong, nắp cao bóng) và Last Velvet Tint (thân nhám mờ, nắp bạc) dải màu hồng đất đến mận, sắp xếp theo từng dòng.",
+  "model": "Ảnh cận môi lì tự nhiên; ảnh chân dung mẫu ở phần giới thiệu dòng",
+  "background": "Giấy hồng phấn blush, phông studio hồng đất cho ảnh toàn bộ dòng sản phẩm",
+  "light": "Ánh sáng dịu, tán đều, độ tương phản thấp",
+  "props": "Không có ngoài ảnh swatch trên tay; ý tưởng theo mùa thể hiện qua từ ngữ màu sắc, không dùng đạo cụ theo mùa"
+ },
+ "copy_voice": "Thân mật như đang nhắn tin: câu hỏi ngắn rồi trả lời (“Khó tìm màu son vậy sao?”), hashtag tiếng Việt viết liền. Giữ tiếng Anh cho MLBB, My Lips But Better, Color Chart, Color Match, Point 0n, tên mùa và tên màu. Không nói ‘nghiên cứu’, ‘hàng triệu người yêu thích’ hay hiệu quả bền màu nếu chưa có claim duyệt.",
+ "do": [
+  "Hiển thị cả Glow Tint và Last Velvet Tint cùng nhau.",
+  "Chỉ dùng các màu theo mùa cho từ chỉ mùa và huy hiệu phân loại tông da.",
+  "Giữ chữ MLBB' màu hồng rose trên nền sáng và bản màu trắng trên ảnh.",
+  "Dùng đúng tên gọi trong facts.json (14 Daily, V47 Sweet Life…) trong phần chú thích."
+ ],
+ "dont": [
+  "Không dùng nền đỏ đậm hoặc hồng cánh sen (fuchsia) bão hòa cao.",
+  "Không kéo giãn các PNG dạng bong bóng hoặc viên thuốc (pill) — hãy dựng lại bằng CSS với độ bo góc (radius) quy định.",
+  "không sao chép hashtag cam kết '#TintHàngTriệuNgườiYêuThích' hoặc dòng 'NGHIÊN CỨU PHÙ HỢP' khi chưa được duyệt",
+  "Không dùng font sans-serif nét đậm cho chữ 'MLBB' hoặc tên dòng sản phẩm.",
+  "không đặt dải swatch đục hoặc ảnh family dạng khung chữ nhật cứng lên nền màu khác"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ed_mlbb__ref__intro_hero_mlbb.webp",
+   "shows": "lip hero, rose MLBB', quote, TÔNG DA KHÁC NHAU / MÀU SON MLBB CŨNG KHÁC NHAU?"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__intro_chat_hashtags.webp",
+   "shows": "bong bóng chat trắng/hồng rose, thân bài viết hoa, các pill hashtag"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__intro_product_my_lips.webp",
+   "shows": "Mục sản phẩm My Lips But Better"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__intro_season_polaroids.webp",
+   "shows": "Thẻ swatch dáng Polaroid theo mùa"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__intro_mlbb_edition_family.webp",
+   "shows": "MLBB Edition family line-up, Tự nhiên hơn, tinh tế hơn"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__gt_intro.webp",
+   "shows": "Phần mở đầu Glow Tint trên ảnh người mẫu, tiêu đề trắng phối nét nghiêng và chữ viết tay trang trí"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__gt_color_chart_graph.webp",
+   "shows": "Color Chart kèm biểu đồ tông mùa (trục Light/Deep, Warm/Cool)"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__gt_shade_cards.webp",
+   "shows": "Thẻ màu GT #14–#18 kèm huy hiệu tông màu"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__gt_point_bar.webp",
+   "shows": "Nhãn Point 01, thanh tiêu đề màu hồng rose và nội dung mô tả"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__gt_color_match.webp",
+   "shows": "Color Match cards TÔNG ẤM / TÔNG LẠNH"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__gt_outro.webp",
+   "shows": "Phần kết (outro) GT kèm chữ MLBB màu trắng"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__lvt_intro.webp",
+   "shows": "Phần giới thiệu Last Velvet Tint trên ảnh người mẫu"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__lvt_shade_cards.webp",
+   "shows": "Thẻ màu LVT V47–V51"
+  },
+  {
+   "file": "refs/ed_mlbb__ref__lvt_outro.webp",
+   "shows": "Ảnh cả dòng kèm chữ trắng 'MLBB' và dòng tiếng Anh"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering mlbb (rose)",
+    "element script_texture",
+    "element bubble_white (CSS)",
+    "element bubble_rose (CSS)",
+    "element pill_hashtag (CSS)",
+    "products gt14–gt18, lvtV47–lvtV51"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering mlbb (rose)",
+    "element script_texture",
+    "element bubble_white (CSS)",
+    "element bubble_rose (CSS)",
+    "products gt14–gt18, lvtV47–lvtV51",
+    "element swatch_strip (masked)"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B4_VECTOR",
+   "question": "MLBB' lettering was keyed from the flattened intro (no vector/type layer); a fringe may remain on the rose PNG. Is an original AI/vector logo available?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "GT design files name the shades '#14 Daily Bottle … #18 Winter Bottle'; facts.json says 14 Daily … 18 Winter. Which form goes on VN product titles?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "The intro PSB in the GT and LVT folders is the same file (identical size); confirm it is the single shared edition intro.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Times New Roman, Pretendard, Noto Sans CJK KR and AdventuresUnlimitedScript are replaced by SFU BaskervilleBook, Be Vietnam Pro and DFVN Indulge Script. OK?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Several source lines are claims (V-LABEL, 'NGHIÊN CỨU PHÙ HỢP', 'hàng triệu người yêu thích', 'bền màu suốt cả ngày'); templates avoid them until the owner approves claim wording.",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "VN Shopee/TikTok product titles for the edition were not in the sources.",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "GWP folder has no MLBB items.",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (MLBB Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Nền giấy hồng phấn #F7EEEF chuyển đậm dần xuống #F3DFE0 / #EDCBCC ở phần dưới, kèm nét chữ viết tay tiếng Anh rất mờ.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #C06C67 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (MLBB Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (MLBB Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (MLBB Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

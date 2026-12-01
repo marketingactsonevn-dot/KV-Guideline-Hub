@@ -1,0 +1,1546 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "ed_ai",
+ "name": "AI Edition",
+ "catalog": null,
+ "product_type": "contour & highlight dual stick (Last Contour Stick 01–02) + gel eyeliner (Last Auto Gel Eyeliner 18–20)",
+ "use_when": "Thiết kế cho BBIA AI Edition: Last Contour Stick 01 Warm Detail / 02 Cool Detail và Last Auto Gel Eyeliner 18 Moon Shower / 19 Ginger Burn / 20 Mauve Burn, hoặc nội dung chung của edition (câu 'AI filter', 'AI Dual Stick'); thiết kế chỉ về Last Contour Stick mà không nói tới AI thì đọc unit dòng lcs.",
+ "aliases": [
+  "AI Edition",
+  "ai edition",
+  "BBIA AI Edition",
+  "A.I Edition",
+  "AI Ed",
+  "AI_Edition",
+  "phiên bản AI",
+  "BST AI",
+  "삐아 ai에디션",
+  "삐아_ai에디션",
+  "ai에디션",
+  "AI filter",
+  "AI Dual Stick",
+  "It feels like it's originally mine",
+  "as if it's corrected with an AI filter",
+  "Last Contour Stick",
+  "Last Contour Stick AI Edition",
+  "Bút tạo khối và bắt sáng",
+  "bút tạo khối 2 đầu",
+  "01 Warm Detail",
+  "Warm Detail",
+  "02 Cool Detail",
+  "Cool Detail",
+  "Last Auto Gel Eyeliner 18",
+  "18 Moon Shower",
+  "Moon Shower",
+  "Last Auto Gel Eyeliner 19",
+  "19 Ginger Burn",
+  "Ginger Burn",
+  "Last Auto Gel Eyeliner 20",
+  "20 Mauve Burn",
+  "Mauve Burn",
+  "Kẻ mắt dạng gel AI Edition",
+  "lcs 01",
+  "lcs 02",
+  "lage 18",
+  "lage 19",
+  "lage 20",
+  "Contour Stick AI",
+  "Countour Stick"
+ ],
+ "applies_to_lines": [
+  "lage",
+  "lcs"
+ ],
+ "shades": [
+  {
+   "line": "lage",
+   "code": "18",
+   "name": "Moon Shower",
+   "hex": "#F3E2DE",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[18]"
+  },
+  {
+   "line": "lage",
+   "code": "19",
+   "name": "Ginger Burn",
+   "hex": "#C68375",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[19]"
+  },
+  {
+   "line": "lage",
+   "code": "20",
+   "name": "Mauve Burn",
+   "hex": "#A86C6C",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[20]"
+  },
+  {
+   "line": "lcs",
+   "code": "01",
+   "name": "Warm Detail",
+   "hex": "#9F7F71",
+   "hex_from": "research/BBIA/bbia_last_contour_stick/facts.json shades[01]"
+  },
+  {
+   "line": "lcs",
+   "code": "02",
+   "name": "Cool Detail",
+   "hex": "#E2CCCC",
+   "hex_from": "research/BBIA/bbia_last_contour_stick/facts.json shades[02]"
+  }
+ ],
+ "story": "AI Edition gom Last Contour Stick (01 Warm Detail, 02 Cool Detail) và Last Auto Gel Eyeliner (18 Moon Shower, 19 Ginger Burn, 20 Mauve Burn) quanh ý \"đẹp như đã qua bộ lọc AI mà vẫn là của mình\". Câu nguồn: \"It feels like it's originally mine, as if it's corrected with an AI filter.\" và \"Từ tạo khối đến bắt sáng — Tất cả trong một AI Dual Stick\". Thiết kế duy nhất của edition là trang Description Last Contour Stick; eyeliner 18–20 chỉ có Nukki, SKU và Swatch.",
+ "mood_keywords": [
+  "Bộ lọc AI",
+  "vẻ đẹp nguyên bản của riêng mình",
+  "Studio xám lạnh",
+  "Chữ xanh chàm",
+  "Tối giản phòng thí nghiệm",
+  "Thỏi hai đầu",
+  "Trước / Sau",
+  "Swatch vụn",
+  "khối gương mặt 3D mềm mại",
+  "xám be trung tính"
+ ],
+ "signature": [
+  "Bổ sung riêng của phiên bản (không có trong cụm dòng lcs): cụm copy chủ đề AI gồm tagline 'It feels like it's originally mine, / as if it's corrected with an AI filter.' chữ nhỏ font sans mở rộng dưới tên sản phẩm (trắng trên ảnh, xám #B4B5BB trên nền sáng) và headline '… Tất cả trong một AI Dual Stick'.",
+  "Bổ sung của phiên bản: bộ sản phẩm gồm Last Contour Stick 01/02 và Last Auto Gel Eyeliner 18/19/20 hiển thị cùng nhau; các cây kẻ mắt không có thiết kế phiên bản riêng (chỉ có ảnh Nukki/SKU/Swatch).",
+  "Bổ sung của phiên bản (dự kiến, còn mở): cặp ảnh trước/sau theo chủ đề 'AI filter' — pill 'TRƯỚC' nền trắng viền xám #A6A6A6 → pill 'SAU' nền tím oải hương #E3E3F0 chữ chàm đậm.",
+  "Dùng chung với dòng lcs (chỉ có một trang gộp, không thể tách riêng): nền studio xám-oải hương lạnh #E2E3E5 / #C8C6C7 / #A0A6B6 → #F3F3F1, tiêu đề chính chàm #42426E, tiêu đề viết hoa Univers Extended ('LAST / CONTOUR STICK', 'color line up'), pill viền mảnh 1 px 'POINT 01', swatch thỏi bẻ vụn kèm nhãn '#01 / Warm Detail' và hai ô màu",
+  "Không vẽ logo edition riêng: tên edition chỉ xuất hiện trong nội dung chữ và tên file (AI_Edition / 삐아_ai에디션)."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677",
+   "what": "Only edition design (1000×18517 PSD, lcs Description VN 12/2025): 00 인트로, 01 소개, 02 컬러, 모델 (before/after), 03 포인트 1/2, 테스트 (claims — not used), 비건 (not used), notice, outro, B라이센스. All fonts, sizes, colours, layer paths."
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Contour_Stick_AI_Edition_SKU_SKU_Offical_Page_f4dd9d",
+   "what": "lcs AI Edition SKU page 1080×1080 (no text layers)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Contour Stick/Description/BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_*.jpg",
+   "what": "JPG exports of the same page (CONTOUR_STICK_01–05, SHOPEE_Cut, VN__2025) — same design"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Contour Stick/Nukki/ + Swatch/ + Concept Shot/BBIA_Last_Contour_Stick_AI_Edition_Concept_Product_*.jpg",
+   "what": "Nukki sticks 01/02 (two variants each) + crumbled textures; before/after face swatches; concept product shots"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki/*__bbia-ai-edition__*",
+   "what": "Nukki pencils + textures 18 Moon Shower, 19 Ginger Burn, 20 Mauve Burn (two product variants each)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/SKU/BBIA_Last_Auto_Gel_Eyeliner_18_MOON_SHOWER_SKU_Single_SKU.jpg (+ 19, 20)",
+   "what": "official-store SKU template: pencil + scribble, shade label bar in the shade colour, eye swatch thumbnail"
+  },
+  {
+   "file": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json; research/BBIA/bbia_last_contour_stick/facts.json",
+   "what": "collection name 'AI Edition', shade codes, names, hex"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#C8C6C7",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / preview.jpg pixel sample 00 인트로",
+   "use": "nền studio xám ấm sau model"
+  },
+  {
+   "role": "nền",
+   "hex": "#E2E3E5",
+   "from": "same preview.jpg sample 01 소개 top",
+   "use": "trang xám lạnh nhạt"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCDCDE",
+   "from": "same preview.jpg sample 01 소개 bottom",
+   "use": "nền xám trang, phần dưới"
+  },
+  {
+   "role": "nền",
+   "hex": "#F2F2F0",
+   "from": "same preview.jpg sample 모델 top",
+   "use": "trang trước/sau nền gần trắng"
+  },
+  {
+   "role": "nền",
+   "hex": "#B5B9C4",
+   "from": "same preview.jpg sample 모델 bottom",
+   "use": "Đáy màu tím oải hương ánh thép (steel-lavender) của trang người mẫu"
+  },
+  {
+   "role": "nền",
+   "hex": "#A0A6B6",
+   "from": "same preview.jpg sample 03 포인트 2 top",
+   "use": "Xám lạnh đậm nhất (Point 2)"
+  },
+  {
+   "role": "nền",
+   "hex": "#F3F3F1",
+   "from": "same preview.jpg sample 03 포인트 2 mid",
+   "use": "trắng ngà sáng"
+  },
+  {
+   "role": "nền",
+   "hex": "#E3E4E8",
+   "from": "same preview.jpg sample 03 포인트 1 bottom / outro",
+   "use": "màu xám outro"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#42426E",
+   "from": "same PSD / 'Tạo khối kép Shading & Highliger' @bbox[75,2007,933,2068] and every VN headline",
+   "use": "Tiêu đề chính màu chàm, nhãn SAU, nhãn màu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#303030",
+   "from": "same PSD / 'color line up' @bbox[224,3989,779,4034], 'Point 01', 'TRƯỚC'",
+   "use": "Tiêu đề tiếng Anh, chữ trong khung capsule"
+  },
+  {
+   "role": "chữ",
+   "hex": "#444444",
+   "from": "same PSD / body runs (Pretendard-Regular 30)",
+   "use": "body"
+  },
+  {
+   "role": "chữ",
+   "hex": "#141414",
+   "from": "same PSD / eyebrow @bbox[68,1942,931,1981]",
+   "use": "Nhãn eyebrow in hoa"
+  },
+  {
+   "role": "chữ",
+   "hex": "#B4B5BB",
+   "from": "same PSD / outro 'Last Contour Stick' @bbox[162,18097,840,18135] + tagline @bbox[287,18173,713,18221]",
+   "use": "Tiêu đề xám + tagline AI ở phần outro (chỉ dùng cho cỡ hiển thị lớn)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#B8B9BE",
+   "from": "same PSD / 'Last Contour Stick / 2 màu / 1.2g*mỗi bút'",
+   "use": "Màu xám dòng thông số"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#A6A6A6",
+   "from": "same PSD / 모델 / B&A 이미지 before pill outline @bbox[48,6205,492,6279] (export 035)",
+   "use": "TRƯỚC pill outline"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#E3E3F0",
+   "from": "same PSD / 모델 / B&A 이미지 after pill fill @bbox[508,6205,951,6279] (export 036)",
+   "use": "Màu nền nhãn viên thuốc SAU"
+  },
+  {
+   "role": "thẻ chip màu",
+   "hex": "#E4CCBF",
+   "from": "same PSD / 03 포인트 1 / 사각형 525 chip 1",
+   "use": "Ô màu highlight (01)"
+  },
+  {
+   "role": "thẻ chip màu",
+   "hex": "#9E7E70",
+   "from": "same PSD / 03 포인트 1 / 사각형 525 chip 2",
+   "use": "Chip màu tạo khối (01)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#B5A5A5",
+   "from": "same PSD / handwriting 'cool tone' / 'warm tone' (KCCAhnchangho)",
+   "use": "Ghi chú viết tay"
+  },
+  {
+   "role": "nền",
+   "hex": "#111111",
+   "from": "same PSD / preview.jpg sample B라이센스",
+   "use": "chỉ dùng cho chân trang bản quyền"
+  },
+  {
+   "role": "nhãn",
+   "hex": "#F5CEC3",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_18_MOON_SHOWER_SKU_Single_SKU.jpg pixel sample shade label bar",
+   "use": "Thanh nhãn trang 18 (mẫu SKU)"
+  },
+  {
+   "role": "nhãn",
+   "hex": "#B77869",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_19_GINGER_BURN_SKU_Single_SKU.jpg pixel sample shade label bar",
+   "use": "Thanh nhãn trang 19 (mẫu SKU)"
+  },
+  {
+   "role": "nhãn",
+   "hex": "#AD7171",
+   "from": "lage 20 Mauve Burn SKU jpg pixel sample shade label bar (ref ed_ai__ref__lage_sku_18_19_20.jpg)",
+   "use": "Thanh nhãn trang 20 (mẫu SKU)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "model_page_grey",
+   "stops": [
+    [
+     "#F2F2F0",
+     0
+    ],
+    [
+     "#B5B9C4",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / preview.jpg samples 모델 top / bottom"
+  },
+  {
+   "name": "intro_page_grey",
+   "stops": [
+    [
+     "#E2E3E5",
+     0
+    ],
+    [
+     "#DCDCDE",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "same preview.jpg samples 01 소개"
+  },
+  {
+   "name": "point2_steel",
+   "stops": [
+    [
+     "#A0A6B6",
+     0
+    ],
+    [
+     "#F3F3F1",
+     55
+    ],
+    [
+     "#E3E4E8",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "same preview.jpg samples 03 포인트 2 top / mid, outro"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên sản phẩm",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 86.2,
+   "tracking": 0,
+   "leading": 1.125,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none; centred on the photo; PNG lettering last_contour_stick_white exists",
+   "sample": "Last / Contour Stick",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / 00 인트로 @bbox[94,1340,905,1490]"
+  },
+  {
+   "role": "Tagline AI (edition)",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23.8,
+   "tracking": -20,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "centred under the title; #B4B5BB on the outro; on light grounds at body size use #42426E (contrast)",
+   "sample": "It feels like it's originally mine, / as if it's corrected with an AI filter.",
+   "from": "same PSD / 00 인트로 @bbox[287,1545,713,1593]; outro @bbox[287,18173,713,18221]"
+  },
+  {
+   "role": "Nhãn dẫn (eyebrow) tiếng Việt (in hoa)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.6,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#141414",
+   "effects": "none",
+   "sample": "Hiệu ứng 3D trên khuôn mặt chỉ bằng một cú chạm",
+   "from": "same PSD / 01 소개 @bbox[68,1942,931,1981]"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -25,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#42426E",
+   "effects": "centred",
+   "sample": "Từ tạo khối đến bắt sáng / Tất cả trong một AI Dual Stick",
+   "from": "same PSD / 모델 @bbox[124,5184,897,5325]"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (điểm nhấn)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 59.4,
+   "tracking": -25,
+   "leading": 1.31,
+   "case": "sentence",
+   "color": "#42426E",
+   "effects": "centred; sub line Pretendard-Light 37.8 px #444444",
+   "sample": "Bút 2 đầu đa dụng / Tạo khối và bắt sáng",
+   "from": "same PSD / 03 포인트 1 @bbox[253,8189,741,8317]"
+  },
+  {
+   "role": "Phụ đề / thông số",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#42426E",
+   "effects": "none",
+   "sample": "Last Contour Stick | 2 màu",
+   "from": "same PSD / 01 소개 text run under the headline"
+  },
+  {
+   "role": "Tiêu đề mục tiếng Anh",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "none; 'Key Point' 54 px with '(dual)' 32.4 px",
+   "sample": "color line up",
+   "from": "same PSD / 02 컬러 @bbox[224,3989,779,4034]"
+  },
+  {
+   "role": "Nhãn dạng viên nang",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "inside 1 px #303030 outline capsule (element capsule_outline)",
+   "sample": "Point 01",
+   "from": "same PSD / 03 포인트 1 @bbox[403,8097,602,8128] in capsule [342,8077,651,8149]"
+  },
+  {
+   "role": "nhãn màu (shade)",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#42426E",
+   "effects": "code line 32.4 px, name line 37.8 px caps in the source ('WARM DETAIL'); description Pretendard-Light 31.3 px",
+   "sample": "#01 / Warm Detail",
+   "from": "same PSD / 03 포인트 1 / 01 txt @bbox[583,8570,885,8643]"
+  },
+  {
+   "role": "Nhãn dòng màu",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#444444",
+   "effects": "number 21.6 px above the name",
+   "sample": "01 / Warm Detail",
+   "from": "same PSD / 02 컬러 colour line-up groups (exports 012, 017)"
+  },
+  {
+   "role": "Nhãn pill Before / After",
+   "font_original": "SVN-UniversExtended-Regular (TRƯỚC) / UniversLTStd-BoldEx (SAU)",
+   "font_kit": "SVN-Univers Extended Regular / Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf; fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "TRƯỚC #303030 in white pill with #A6A6A6 outline; SAU #42426E bold in #E3E3F0 pill; arrow '->' Pretendard-SemiBold 37.8 px #111111 between the photos",
+   "sample": "TRƯỚC -> SAU",
+   "from": "same PSD / 모델 / B&A 이미지 pills @bbox[48,6205,492,6279] / [508,6205,951,6279]; texts [198,6222,341,6256] / [686,6229,772,6256]"
+  },
+  {
+   "role": "Nhãn vùng / khu vực",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -30,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#42426E",
+   "effects": "description Pretendard-Light 35.6 px #303030 below",
+   "sample": "01 MŨI",
+   "from": "same PSD / 모델 @bbox[67,5557,183,5595]"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -30,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#444444",
+   "effects": "centred",
+   "sample": "Tạo khối và bắt sáng",
+   "from": "same PSD / 모델 body run @bbox[94,5376,907,5488]"
+  },
+  {
+   "role": "Chú thích swatch",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#42426E",
+   "effects": "under the swatch photos",
+   "sample": "Tạo khối",
+   "from": "same PSD / 03 포인트 1 / 이미지 @bbox[67,10141,234,10176]"
+  },
+  {
+   "role": "Ghi chú viết tay",
+   "font_original": "KCCAhnchangho",
+   "font_kit": "FC DK Cool Crayon",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#B5A5A5",
+   "effects": "next to swatches; substitute is rougher than the original — keep notes short",
+   "sample": "warm tone",
+   "from": "same PSD / 03 포인트 2 'cool tone' / 'warm tone'"
+  },
+  {
+   "role": "Nhãn trên ảnh",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -50,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "small caption on photos",
+   "sample": "01 WARM DETAIL",
+   "from": "same PSD / 03 포인트 2 photo label"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "last_contour_stick_title",
+   "text": "LAST / CONTOUR STICK",
+   "desc": "Tên sản phẩm dạng chữ gõ gồm 2 dòng chữ hoa extended đậm màu trắng căn giữa trên ảnh người mẫu ('LAST' trên 'CONTOUR STICK'); bản outro là 1 dòng màu xám nhạt #B4B5BB. Đây là tên sản phẩm chứ không phải logo phiên bản — AI Edition không có logotype vẽ riêng.",
+   "asset": "assets/ed_ai__lettering__last_contour_stick_white.webp",
+   "variants": [
+    "assets/ed_ai__lettering__last_contour_stick_grey.webp"
+   ],
+   "font_original": "UniversLTStd-BoldEx 79.8/89.8 viết hoa #FFFFFF (mở đầu); BoldEx 49.9, tracking -10, #B4B5BB (kết)",
+   "recipe": "SVN-Univers Extended Bold 86 px ở khung 1080, leading 1.125, viết hoa, trắng, căn giữa; tagline AI 23.8 px dùng SVN-Univers Extended Regular đặt cách bên dưới 24 px.",
+   "ai_prompt": "Clean white wide extended bold sans-serif caps 'LAST' over 'CONTOUR STICK', centred, flat, no effects, transparent background",
+   "when": "Cover / outro cho nội dung AI Edition và lcs.",
+   "dont": [
+    "Không tự tạo logo 'AI EDITION'",
+    "Không thêm hiệu ứng (chỉ dùng màu trắng hoặc xám phẳng)."
+   ],
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / 00 인트로 @bbox[94,1340,905,1490] (export 002); outro @bbox[162,18097,840,18135] (export 114)",
+   "svg": "assets/ed_ai__lettering__last_contour_stick_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 11 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ed_ai__lettering__last_contour_stick_grey.svg"
+   ],
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "capsule_outline",
+   "name": "Khung capsule nét viền (nhãn Point)",
+   "type": "pill",
+   "asset": "assets/ed_ai__element__capsule_outline.webp",
+   "desc": "Khung pill rỗng nét viền, chữ in hoa bản rộng đặt bên trong",
+   "spec": "309×72 ở 1000 → 334×78 px ở 1080; viền 1 px #303030; bo góc 50%; không tô nền; nhãn SVN-Univers Extended Regular 43 px IN HOA #303030.",
+   "when": "Đánh dấu mục (POINT 01 / POINT 02)",
+   "placement": "giữa phía trên của phần, cách tiêu đề chính 30 px lên trên",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / 03 포인트 1 capsule @bbox[342,8077,651,8149] (export 072)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_before",
+   "name": "TRƯỚC pill",
+   "type": "pill",
+   "asset": "assets/ed_ai__element__pill_before.webp",
+   "desc": "Thẻ pill trắng viền xám mảnh đặt dưới ảnh trước khi dùng.",
+   "spec": "444×74 at 1000 → 480×80 px; fill #FFFFFF, stroke #A6A6A6; text 'TRƯỚC' SVN-Univers Extended Regular 37.8 px caps #303030",
+   "when": "Cặp ảnh Before/After",
+   "placement": "Dưới ảnh bên trái, cùng chiều rộng với ảnh",
+   "from": "same PSD / 모델 / 이미지 01 / B&A 이미지 @bbox[48,6205,492,6279] (export 035)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_after",
+   "name": "Pill SAU",
+   "type": "pill",
+   "asset": "assets/ed_ai__element__pill_after.webp",
+   "desc": "Nhãn pill màu tím oải hương đặt dưới ảnh After",
+   "spec": "443×74 px → 478×80 px; nền #E3E3F0, không viền; chữ 'SAU' font SVN-Univers Extended Bold 37.8 px in hoa màu #42426E.",
+   "when": "Cặp ảnh Before/After",
+   "placement": "Dưới ảnh bên phải",
+   "from": "same PSD @bbox[508,6205,951,6279] (export 036)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "color_lineup_01",
+   "name": "Bảng màu line-up 01 Warm Detail",
+   "type": "card",
+   "asset": "assets/ed_ai__element__color_lineup_lcs_01_warm.webp",
+   "desc": "Thỏi stick kèm swatch phấn tạo khối + bắt sáng dạng vụn và nhãn '01 / Warm Detail'.",
+   "spec": "377×667 px; ghép song song với 02, khoảng cách 30 px.",
+   "when": "Dải màu tổng hợp",
+   "placement": "Căn giữa dưới 'color line up'",
+   "from": "same PSD / 02 컬러 group (export 012)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "color_lineup_02",
+   "name": "Bảng màu line-up 02 Cool Detail",
+   "type": "card",
+   "asset": "assets/ed_ai__element__color_lineup_lcs_02_cool.webp",
+   "desc": "Phiên bản tương tự cho 02 Cool Detail.",
+   "spec": "377×667",
+   "when": "Dải màu tổng hợp",
+   "placement": "right of 01",
+   "from": "same PSD / 02 컬러 group (export 017)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_card_zigzag",
+   "name": "Thẻ swatch màu",
+   "type": "card",
+   "asset": "assets/ed_ai__element__swatch_card_zigzag.webp",
+   "desc": "Thẻ ảnh swatch bo góc hiển thị nét quệt của hai thỏi stick.",
+   "spec": "901×671",
+   "when": "Phần kết cấu chất sản phẩm",
+   "placement": "Toàn chiều rộng trừ lề hai bên 48 px",
+   "from": "same PSD / 03 포인트 (export 087)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_hero_model",
+   "name": "Ảnh người mẫu phần mở đầu",
+   "type": "card",
+   "asset": "assets/ed_ai__element__photo_hero_model.webp",
+   "desc": "Người mẫu tóc mái bằng buộc nửa đầu cầm thỏi phấn gần má, nền studio xám ấm",
+   "spec": "939×1800; tiêu đề màu trắng đặt đè lên phần dưới của ảnh nơi có tóc hoặc trang phục tối màu",
+   "when": "cover",
+   "placement": "Tràn viền toàn khung",
+   "from": "same PSD / 00 인트로 (export 000)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_sticks_grey",
+   "name": "Ảnh sản phẩm dạng thỏi trên nền xám",
+   "type": "card",
+   "asset": "assets/ed_ai__element__photo_sticks_grey.webp",
+   "desc": "Ảnh sản phẩm các thỏi stick trên nền xám lạnh.",
+   "spec": "939×1800",
+   "when": "Nền trang chi tiết sản phẩm",
+   "placement": "Tràn viền toàn khung",
+   "from": "same PSD / 01 소개 (export 004)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_family_outro",
+   "name": "Ảnh phần kết",
+   "type": "card",
+   "asset": "assets/ed_ai__element__photo_family_outro.webp",
+   "desc": "Ảnh sản phẩm/người mẫu kết bài đặt phía trên tiêu đề màu xám",
+   "spec": "1004×1324",
+   "when": "Thẻ kết (end card)",
+   "placement": "70 % phía trên của trang",
+   "from": "same PSD / 이미지 outro (export 112)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "colour_chips",
+   "name": "Hai ô màu",
+   "type": "shape",
+   "asset": "assets/ed_ai__element__spec_colour_chips.webp",
+   "desc": "Hai hình chữ nhật phẳng nhỏ hiển thị màu highlight và màu tạo khối của thỏi stick.",
+   "spec": "123×50 ở khổ 1000 → 133×54 px mỗi thẻ, góc vuông, khoảng cách 12 px; 01: #E4CCBF + #9E7E70",
+   "when": "Dưới mỗi nhãn tên màu",
+   "placement": "Căn thẳng mép trái với nhãn",
+   "from": "same PSD / 03 포인트 1 / 사각형 525",
+   "svg": "assets/ed_ai__element__spec_colour_chips.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "lage_sku_label",
+   "name": "Thanh nhãn màu kẻ mắt (mẫu SKU)",
+   "type": "label",
+   "asset": "assets/ed_ai__element__spec_lage_sku_label.webp",
+   "desc": "Thanh màu phẳng theo đúng màu son với chữ in hoa đậm màu trắng '18 MOON SHOWER', đặt cạnh ảnh thumbnail swatch mắt",
+   "spec": "Thanh ≈ 104 × 16% kích thước ô vuông SKU theo màu từng shade (#F5CEC3 / #B77869 / #AD7171), chữ in hoa đậm màu trắng ≈ 3% chiều rộng; ảnh cận mắt đặt bên dưới.",
+   "when": "Chỉ dành cho thẻ sản phẩm eyeliner màu 18–20",
+   "placement": "bên phải bút chì",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_18_MOON_SHOWER_SKU_Single_SKU.jpg / 19 / 20 pixel measure (official-store template, not an edition design)",
+   "svg": "assets/ed_ai__element__spec_lage_sku_label.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_liner_taper",
+   "name": "Thước mô phỏng độ mảnh nét (AI EDITION)",
+   "type": "shape",
+   "asset": "assets/ed_ai__element__kit_liner_taper.webp",
+   "svg": "assets/ed_ai__element__kit_liner_taper.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đồ họa 2 đường vuốt nhọn sạch gọn minh hoạ độ mảnh đầu bút/chì.",
+   "spec": "Nền trắng 1 px, tương phản cao.",
+   "when": "Giải thích kích cỡ đầu nét trên ảnh thông số kỹ thuật",
+   "placement": "Vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (AI EDITION)",
+   "type": "bar",
+   "asset": "assets/ed_ai__element__kit_shade_index_bar.webp",
+   "svg": "assets/ed_ai__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu chuẩn BBIA kèm viên swatch giúp phân biệt rõ từng sắc độ.",
+   "spec": "Khung mảnh 1.2 px góc vuông 0 px.",
+   "when": "Chú thích mã màu trên ảnh swatch tay / mắt",
+   "placement": "Chân ảnh swatch ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "intro_cover",
+   "name": "Ảnh người mẫu + tiêu đề trắng + tagline AI",
+   "format": "9x16",
+   "ref": "refs/ed_ai__ref__lcs_intro.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "photo_hero_model"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1111,
+     "y": 0.7667,
+     "w": 0.7926,
+     "h": 0.0875,
+     "px": [
+      120,
+      1472,
+      856,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering last_contour_stick_title (trắng)",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "Tagline AI",
+     "x": 0.2889,
+     "y": 0.8833,
+     "w": 0.4333,
+     "h": 0.0292,
+     "px": [
+      312,
+      1696,
+      468,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Tagline AI màu trắng",
+     "layer_note": "L4 đặt trên: photo (L0)"
+    }
+   ],
+   "rules": [
+    "Tiêu đề và tagline căn giữa ở phần dưới ảnh, đè lên vùng tóc hoặc trang phục tối màu",
+    "Logo BBIA màu trắng ở góc trên bên phải (ưu tiên tuân theo quy tắc đặt logo thương hiệu)"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    916,
+    1600
+   ]
+  },
+  {
+   "id": "intro_color",
+   "name": "Chữ dẫn nhỏ (eyebrow) + tiêu đề chàm + line-up màu",
+   "format": "9x16",
+   "ref": "refs/ed_ai__ref__lcs_intro_color.webp",
+   "zones": [
+    {
+     "name": "Dòng dẫn trên tiêu đề (eyebrow)",
+     "x": 0.064,
+     "y": 0.0648,
+     "w": 0.864,
+     "h": 0.013,
+     "px": [
+      64,
+      200,
+      864,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "eyebrow tiếng Việt IN HOA #141414"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.072,
+     "y": 0.0855,
+     "w": 0.864,
+     "h": 0.0207,
+     "px": [
+      72,
+      264,
+      864,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "headline VN #42426E"
+    },
+    {
+     "name": "Tiêu đề dòng sản phẩm",
+     "x": 0.224,
+     "y": 0.728,
+     "w": 0.552,
+     "h": 0.013,
+     "px": [
+      224,
+      2248,
+      552,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "bộ màu sản phẩm"
+    },
+    {
+     "name": "dàn sản phẩm (line-up)",
+     "x": 0.102,
+     "y": 0.7513,
+     "w": 0.796,
+     "h": 0.2176,
+     "px": [
+      102,
+      2320,
+      796,
+      672
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "color_lineup_01 + color_lineup_02"
+    }
+   ],
+   "rules": [
+    "intro_page_grey",
+    "centred"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     3088
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     3048
+    ]
+   },
+   "ref_size": [
+    518,
+    1600
+   ]
+  },
+  {
+   "id": "before_after",
+   "name": "Tiêu đề AI Dual Stick + các cặp ảnh trước/sau",
+   "format": "9x16",
+   "ref": "refs/ed_ai__ref__lcs_before_after.webp",
+   "zones": [
+    {
+     "name": "tiêu đề chính",
+     "x": 0.118,
+     "y": 0.0391,
+     "w": 0.78,
+     "h": 0.0503,
+     "px": [
+      118,
+      112,
+      780,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Từ tạo khối đến bắt sáng / Tất cả trong một AI Dual Stick"
+    },
+    {
+     "name": "body",
+     "x": 0.102,
+     "y": 0.1061,
+     "w": 0.796,
+     "h": 0.0391,
+     "px": [
+      102,
+      304,
+      796,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nội dung tiếng Việt"
+    },
+    {
+     "name": "Nhãn vùng / khu vực",
+     "x": 0.064,
+     "y": 0.1704,
+     "w": 0.116,
+     "h": 0.0112,
+     "px": [
+      64,
+      488,
+      116,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "01 MŨI"
+    },
+    {
+     "name": "ảnh trước (before)",
+     "x": 0.04,
+     "y": 0.2011,
+     "w": 0.452,
+     "h": 0.1899,
+     "px": [
+      40,
+      576,
+      452,
+      544
+     ],
+     "grid_cols": "col 1–6",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "gương mặt trước khi dùng (ước lượng)"
+    },
+    {
+     "name": "Mũi tên",
+     "x": 0.488,
+     "y": 0.3045,
+     "w": 0.032,
+     "h": 0.0084,
+     "px": [
+      488,
+      872,
+      32,
+      24
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "->",
+     "layer_note": "L3 đặt trên: before photo (L1), after photo (L1)"
+    },
+    {
+     "name": "ảnh sau (after)",
+     "x": 0.508,
+     "y": 0.2011,
+     "w": 0.452,
+     "h": 0.1899,
+     "px": [
+      508,
+      576,
+      452,
+      544
+     ],
+     "grid_cols": "col 7–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "gương mặt sau khi dùng (ước lượng)"
+    },
+    {
+     "name": "Nhãn pill Trước",
+     "x": 0.04,
+     "y": 0.3966,
+     "w": 0.452,
+     "h": 0.0251,
+     "px": [
+      40,
+      1136,
+      452,
+      72
+     ],
+     "grid_cols": "col 1–6",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "pill_before TRƯỚC"
+    },
+    {
+     "name": "Nhãn pill Sau",
+     "x": 0.508,
+     "y": 0.3966,
+     "w": 0.452,
+     "h": 0.0251,
+     "px": [
+      508,
+      1136,
+      452,
+      72
+     ],
+     "grid_cols": "col 7–12",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "pill_after SAU"
+    }
+   ],
+   "rules": [
+    "model_page_grey",
+    "Ba cặp xếp chồng theo chiều dọc (mũi, mặt, viền môi)",
+    "Vùng ảnh chỉ mang tính ước lượng (vị trí các pill được đo chính xác)"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2864
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2824
+    ]
+   },
+   "ref_size": [
+    559,
+    1600
+   ]
+  },
+  {
+   "id": "point_page",
+   "name": "Nhãn capsule POINT + tiêu đề lớn + swatch + tên màu",
+   "format": "9x16",
+   "ref": "refs/ed_ai__ref__lcs_point01.webp",
+   "zones": [
+    {
+     "name": "Khối viên nhộng (Capsule)",
+     "x": 0.336,
+     "y": 0.0588,
+     "w": 0.312,
+     "h": 0.0294,
+     "px": [
+      336,
+      144,
+      312,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "capsule_outline 'Point 01'"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.258,
+     "y": 0.1046,
+     "w": 0.484,
+     "h": 0.0523,
+     "px": [
+      258,
+      256,
+      484,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Bút 2 đầu đa dụng / Tạo khối và bắt sáng"
+    },
+    {
+     "name": "phụ (sub)",
+     "x": 0.08,
+     "y": 0.1667,
+     "w": 0.856,
+     "h": 0.0163,
+     "px": [
+      80,
+      408,
+      856,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ phụ nét Light màu #444444"
+    },
+    {
+     "name": "các swatch màu",
+     "x": 0.0,
+     "y": 0.2484,
+     "w": 0.57,
+     "h": 0.3725,
+     "px": [
+      0,
+      608,
+      570,
+      912
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Chất phấn vụn + các thỏi sản phẩm (ước lượng)"
+    },
+    {
+     "name": "Chữ màu 01",
+     "x": 0.586,
+     "y": 0.2614,
+     "w": 0.374,
+     "h": 0.1405,
+     "px": [
+      586,
+      640,
+      374,
+      344
+     ],
+     "grid_cols": "col 8–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#01 / Warm Detail + desc + chips"
+    },
+    {
+     "name": "Chữ màu 02",
+     "x": 0.586,
+     "y": 0.4837,
+     "w": 0.334,
+     "h": 0.1111,
+     "px": [
+      586,
+      1184,
+      334,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#02 / Cool Detail + desc + chips"
+    },
+    {
+     "name": "Bộ ảnh swatch",
+     "x": 0.04,
+     "y": 0.6961,
+     "w": 0.92,
+     "h": 0.2222,
+     "px": [
+      40,
+      1704,
+      920,
+      544
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "two arm swatch photos with captions Tạo khối / Bắt sáng"
+    }
+   ],
+   "rules": [
+    "Các ô swatch tràn sát mép trái",
+    "Cột chữ đặt bên phải"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2448
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2408
+    ]
+   },
+   "ref_size": [
+    654,
+    1600
+   ]
+  },
+  {
+   "id": "outro",
+   "name": "Ảnh + tiêu đề xám + tagline AI",
+   "format": "9x16",
+   "ref": "refs/ed_ai__ref__lcs_outro.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.6915,
+     "px": [
+      0,
+      0,
+      1000,
+      1040
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "photo_family_outro"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.18,
+     "y": 0.7181,
+     "w": 0.64,
+     "h": 0.0266,
+     "px": [
+      180,
+      1080,
+      640,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "last_contour_stick_grey"
+    },
+    {
+     "name": "tagline",
+     "x": 0.274,
+     "y": 0.7713,
+     "w": 0.452,
+     "h": 0.0319,
+     "px": [
+      274,
+      1160,
+      452,
+      48
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "AI tagline #B4B5BB"
+    }
+   ],
+   "rules": [
+    "#E3E4E8 ground"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1504
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1464
+    ]
+   },
+   "ref_size": [
+    1000,
+    1506
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki thỏi hai đầu 01/02 (thân trắng/xám, hai đầu) kèm chất sáp vụn; chì kẻ gel 18–20 (thân mảnh trùng màu chì) kèm vệt màu hoặc vệt nhũ zíc-zắc",
+  "model": "Mẫu K-beauty tóc tối màu buộc nửa đầu mái bằng, má tạo khối nhẹ, môi hồng bóng, làn da tự nhiên.",
+  "background": "Giấy nền studio xám lạnh, xám be và xám lavender ánh thép, trang gần trắng; không dùng màu bão hòa cao",
+  "light": "Ánh sáng studio dịu đều, bóng đổ nhẹ (tạo khối khuôn mặt 3D)",
+  "props": "Không có ngoài sản phẩm"
+ },
+ "copy_voice": "Gọn, rõ như hướng dẫn: tiêu đề 2 dòng ('Từ tạo khối đến bắt sáng / Tất cả trong một AI Dual Stick'), nhãn vùng ('01 MŨI'), Trước → Sau. Giữ tiếng Anh cho tagline AI filter, 'Point 01', 'color line up', tên màu. Được dùng claim có trong thiết kế HQ gốc (dịch sang tiếng Việt theo catalog TSV); không tự thêm claim ngoài nguồn HQ.",
+ "do": [
+  "Chỉ dùng tagline AI và tên 'AI Dual Stick' cho nội dung thuộc edition.",
+  "Hiển thị đầy đủ bộ sản phẩm (lcs 01/02 + lage 18/19/20) trong các bài đăng về edition.",
+  "Giữ nền màu xám lạnh và tiêu đề màu chàm #42426E.",
+  "Ghi chính xác tên màu: 01 Warm Detail, 02 Cool Detail, 18 Moon Shower, 19 Ginger Burn, 20 Mauve Burn."
+ ],
+ "dont": [
+  "Không tự vẽ logo 'AI EDITION', không thêm đồ họa công nghệ/robot/mạch điện (không có trong file gốc).",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không dùng nền hồng ấm hoặc nền màu có độ bão hòa cao.",
+  "Không dùng chữ tiếng Hàn.",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3)."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ed_ai__ref__lcs_intro.webp",
+   "shows": "Trang bìa: ảnh model, tên LAST CONTOUR STICK màu trắng, tagline AI (y 0–1746)"
+  },
+  {
+   "file": "refs/ed_ai__ref__lcs_intro_color.webp",
+   "shows": "Nhóm chân mày: headline xanh chàm, các điểm nổi bật, line-up màu sắc (y 1743–4830)"
+  },
+  {
+   "file": "refs/ed_ai__ref__lcs_before_after.webp",
+   "shows": "AI Dual Stick headline, TRƯỚC → SAU pairs (y 5071–7932)"
+  },
+  {
+   "file": "refs/ed_ai__ref__lcs_point01.webp",
+   "shows": "Nhãn viên nang POINT 01, bảng swatch, tên màu và ảnh test màu (y 7930–10375)"
+  },
+  {
+   "file": "refs/ed_ai__ref__lcs_point02.webp",
+   "shows": "POINT 02 trên nền xám thép kèm ghi chú tông ấm/lạnh (y 10372–13131)"
+  },
+  {
+   "file": "refs/ed_ai__ref__lcs_outro.webp",
+   "shows": "Ảnh kết, tiêu đề xám, tagline AI (y 17011–18517)"
+  },
+  {
+   "file": "refs/ed_ai__ref__lage_sku_18_19_20.webp",
+   "shows": "Thẻ SKU gian hàng chính hãng cho chì kẻ mắt màu 18/19/20"
+  },
+  {
+   "file": "refs/ed_ai__ref__lage_swatch_18_19_20.webp",
+   "shows": "Swatch trên mắt của chì kẻ mắt màu 18/19/20"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gradient model_page_grey",
+    "element capsule_outline (CSS, 'AI EDITION')",
+    "headline VN AI Dual Stick",
+    "AI tagline (#42426E on light)",
+    "element color_lineup_01 / color_lineup_02",
+    "product lage 18 / 19 / 20",
+    "texture lage 18 / lcs 01 / lcs 02 (bottom band)"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout point_page",
+    "gradient model_page_grey",
+    "element capsule_outline (CSS)",
+    "headline VN AI Dual Stick + AI tagline",
+    "element color_lineup_01 / 02",
+    "product lage 18 / 19 / 20 (rotated line-up)",
+    "texture lcs 01 / 02, lage 18 / 19 / 20 (lower third)"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "BLOCKER_Q12",
+   "question": "The lcs line has only this AI Edition page, so the lcs line look and the AI Edition look are the same file: confirm which parts are edition-only (we assume the AI tagline, 'AI Dual Stick' and the before/after 'filter' framing) and which are the line's core.",
+   "decision": "Gom vào câu chặn việc [Q12] trình chủ duyệt (mặc định: sửa lỗi chính tả rõ ràng từ bản gốc; thống nhất nhãn mô tả tiếng Việt, giữ tên dòng/shade/POINT theo catalog).",
+   "source": "BLOCKER Q12"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Last Auto Gel Eyeliner 18–20 have no AI Edition design (only Nukki, SKU, Swatch); Concept Shot Model_18 / Model_19 are not marked AI Edition. Is there an eyeliner AI Edition page or visual?",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Is there an official AI Edition logo / lettering? None was found in Description, Extra, SKU or GWP.",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "BLOCKER_Q12",
+   "question": "Source headline spells 'Highliger' (Tạo khối kép Shading & Highliger) — use 'Highlighter' in new copy?",
+   "decision": "Gom vào câu chặn việc [Q12] trình chủ duyệt (mặc định: sửa lỗi chính tả rõ ràng từ bản gốc; thống nhất nhãn mô tả tiếng Việt, giữ tên dòng/shade/POINT theo catalog).",
+   "source": "BLOCKER Q12"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "KCCAhnchangho (handwritten notes) has no kit file; FC DK Cool Crayon is used as substitute — approve?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Textures 01 Warm Detail and 02 Cool Detail Nukki look almost identical; confirm they are correctly labelled.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (AI Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: phần bổ sung của EDITION (không nằm trong hệ dòng lcs): bộ copy AI — tagline 'It feels like it's originally mine, / as if it.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #7E8894 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (AI Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (AI Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (AI Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

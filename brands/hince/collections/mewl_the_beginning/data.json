@@ -1,0 +1,1004 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "mewl_the_beginning",
+ "name": "The Beginning Collection",
+ "product_type": "lip tint + eye palette (son tint bóng Water Liquid Glow + bảng phấn mắt New Depth Eyeshadow Palette)",
+ "catalog": [
+  "hince/hince_mood_enhancer_water_liquid_glow",
+  "hince/hince_new_depth_eyeshadow_palette"
+ ],
+ "use_when": "Thiết kế bài chiến dịch hince The Beginning Collection (2022 S/S, RISE·SHINE·OPEN): son Water Liquid Glow W001–W009 và bảng mắt New Depth Eyeshadow Palette 05 New Beginning / 06 Chance On, đặc biệt bài ghép mắt + môi; hệ chữ/khung của từng line thì đọc mewl và ndep.",
+ "aliases": [
+  "The Beginning Collection",
+  "The Beginning",
+  "Beginning Collection",
+  "hince The Beginning",
+  "BST The Beginning",
+  "bộ sưu tập The Beginning",
+  "Sự khởi đầu mới",
+  "SỰ KHỞI ĐẦU MỚI",
+  "2022 S/S",
+  "22SS",
+  "RISE SHINE OPEN",
+  "RISE·SHINE·OPEN",
+  "Rise Shine Open",
+  "Mood Enhancer Water Liquid Glow",
+  "Water Liquid Glow",
+  "New Depth Eyeshadow Palette",
+  "New Depth",
+  "NDEP",
+  "#Yellow_Coral_Palette",
+  "Yellow Coral Palette",
+  "W001",
+  "New Allure",
+  "W002",
+  "Borderless",
+  "W003",
+  "Harmonious",
+  "W004",
+  "Ambient",
+  "W005",
+  "Influence",
+  "W006",
+  "Refined",
+  "W007",
+  "Gifted",
+  "W008",
+  "Classical",
+  "W009",
+  "Rare Moment",
+  "05",
+  "New Beginning",
+  "05 New Beginning",
+  "06",
+  "Chance On",
+  "06 Chance On",
+  "SỐNG ĐỘNG I ẤM",
+  "CẢM XÚC I VÔ TẬN",
+  "SIÊU THỰC I RỰC RỠ",
+  "PHẢN XẠ"
+ ],
+ "applies_to_lines": [
+  "mewl",
+  "ndep"
+ ],
+ "shades": [
+  {
+   "line": "mewl",
+   "code": "W001",
+   "name": "New Allure",
+   "hex": "#BE6269",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json"
+  },
+  {
+   "line": "mewl",
+   "code": "W002",
+   "name": "Borderless",
+   "hex": "#DE745D",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "pair": {
+    "ndep": "05",
+    "caption": "CẢM XÚC I VÔ TẬN"
+   }
+  },
+  {
+   "line": "mewl",
+   "code": "W003",
+   "name": "Harmonious",
+   "hex": "#C0433B",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "pair": {
+    "ndep": "05",
+    "caption": "SỐNG ĐỘNG I ẤM"
+   }
+  },
+  {
+   "line": "mewl",
+   "code": "W004",
+   "name": "Ambient",
+   "hex": "#D35F57",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json"
+  },
+  {
+   "line": "mewl",
+   "code": "W005",
+   "name": "Influence",
+   "hex": "#C11A4F",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json"
+  },
+  {
+   "line": "mewl",
+   "code": "W006",
+   "name": "Refined",
+   "hex": "#943E45",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json"
+  },
+  {
+   "line": "mewl",
+   "code": "W007",
+   "name": "Gifted",
+   "hex": "#A43F27",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "pair": {
+    "ndep": "05",
+    "caption": "SIÊU THỰC I RỰC RỠ"
+   }
+  },
+  {
+   "line": "mewl",
+   "code": "W008",
+   "name": "Classical",
+   "hex": "#96081D",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json"
+  },
+  {
+   "line": "mewl",
+   "code": "W009",
+   "name": "Rare Moment",
+   "hex": "#BB6050",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "pair": {
+    "ndep": "05",
+    "caption": "PHẢN XẠ"
+   }
+  },
+  {
+   "line": "ndep",
+   "code": "05",
+   "name": "New Beginning",
+   "hex": null,
+   "hex_from": "facts.json không có hex; màu chủ đạo ô phấn 'Vibrant' #C2926A / 'Warmth' #C48166 (91c904 type colors)",
+   "vn_title": "SỰ KHỞI ĐẦU MỚI",
+   "hashtag": "#Yellow_Coral_Palette"
+  },
+  {
+   "line": "ndep",
+   "code": "06",
+   "name": "Chance On",
+   "hex": null,
+   "hex_from": "facts.json không có hex; PSD 06 chưa trích (xem open)"
+  }
+ ],
+ "shades_note": "Theo TSV/facts: W001–W009 của Water Liquid Glow và ndep 05/06 đều thuộc The Beginning Collection. pair = cặp look mắt ndep 05 + son trên trang ndep 05 (91c904, type layers 'SỐNG ĐỘNG I ẤM & Mood Enhancer Water Liquid Glow 03 HARMONIOUS', …). Mã son trên caption gốc viết '03 HARMONIOUS' (không có chữ W). Pink Reason W0011–W0013 không thuộc collection này.",
+ "story": "Chiến dịch 2022 S/S 'RISE·SHINE·OPEN' — sự khởi đầu mới: ảnh studio nền vàng mù tạt và san hô ấm, ánh nước gợn trên bảng phấn, cặp look mắt + môi (New Depth 05 + Water Liquid Glow) mang tinh thần rực rỡ toát ra từ bên trong.",
+ "mood_keywords": [
+  "khởi đầu",
+  "rực rỡ",
+  "ấm áp",
+  "vàng mù tạt",
+  "san hô",
+  "ánh nước",
+  "Chữ in hoa nét siêu mảnh",
+  "2022 S/S"
+ ],
+ "signature": [
+  "Lettering RISE·SHINE·OPEN hairline trắng cực mảnh, căn giữa trên ảnh, ngay dưới dòng 'The Beginning Collection' (Noto Sans CJK 27.7 px trắng).",
+  "Nền ảnh studio ấm: vàng mù tạt #DBA14D–#E2AC5C (cover) và san hô #C67152 / đào #DFAD84 (trang look), có vệt sáng gợn nước #E1D4BA trên bảng phấn.",
+  "Cặp look: ảnh mẫu đánh mắt ndep 05 + son mewl, caption trắng HOA 2 dòng 'SỐNG ĐỘNG I ẤM / & Mood Enhancer Water Liquid Glow 03 HARMONIOUS' ở góc ảnh (dấu 'I' làm vạch ngăn).",
+  "Nhãn ô phấn Constantia HOA nhỏ (VIBRANT #C2926A, WARMTH #C48166, FAINT #4F382C) cạnh vệt phấn nghiền.",
+  "Bảng phấn mở nắp gương + phấn nghiền (crushed shadow) đặt cạnh 9 ống son trắng xếp hàng."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904",
+   "what": "PSD trang mô tả ndep 05 (artboard 780 px): RISE·SHINE·OPEN (export 005), caption cặp look, nhãn ô phấn, màu ảnh, crushed shadow (export 006)"
+  },
+  {
+   "file": "research/_psd/hince/ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9",
+   "what": "trang mewl: COLORS grid, 'LÀM THẾ NÀO ĐỂ CẢI THIỆN TÂM TRẠNG CỦA BẠN' (trang 13)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Nukki/",
+   "what": "cut-out W001–W009"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince New Depth Eyeshadow Palette/Nukki/",
+   "what": "cut-out ndep 05, 06 (chỉ đọc; folder thuộc H3a)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince New Depth Eyeshadow Palette/SKU/",
+   "what": "SKU ndep 05, 06"
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/HINCE_PRODUCT_INFO.tsv",
+   "what": "collection của W001–W009, ndep 05/06"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#DBA14D",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / artboard 1 photo sample (mustard, left)",
+   "use": "nền vàng mù tạt cover"
+  },
+  {
+   "role": "nền",
+   "hex": "#E2AC5C",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / artboard 1 photo sample (mustard, right)",
+   "use": "nền vàng mù tạt sáng"
+  },
+  {
+   "role": "nền",
+   "hex": "#C67152",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / artboard 3 photo sample (coral)",
+   "use": "nền san hô trang look; vùng đặt chữ trắng"
+  },
+  {
+   "role": "nền",
+   "hex": "#DFAD84",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / artboard 3 photo sample (peach)",
+   "use": "nền đào sáng"
+  },
+  {
+   "role": "nhẹ nhàng, sáng thoáng",
+   "hex": "#E1D4BA",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / artboard 1 water ripple sample",
+   "use": "vệt sáng gợn nước (CSS radial)"
+  },
+  {
+   "role": "nhẹ nhàng, sáng thoáng",
+   "hex": "#E1B67E",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / artboard 1 water ripple sample",
+   "use": "vệt sáng gợn nước ấm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E27E65",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / artboard 3 swatch ground",
+   "use": "nền ô swatch"
+  },
+  {
+   "role": "chữ",
+   "hex": "#FFFFFF",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / The Beginning Collection",
+   "use": "nhãn collection, caption look, lettering"
+  },
+  {
+   "role": "chữ",
+   "hex": "#322E2C",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / Mang đến vẻ rực rỡ toát ra bên trong bạn với",
+   "use": "thân chữ trên nền sáng"
+  },
+  {
+   "role": "nhãn",
+   "hex": "#C2926A",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / VIBRANT",
+   "use": "nhãn ô phấn"
+  },
+  {
+   "role": "nhãn",
+   "hex": "#C48166",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / WARMTH",
+   "use": "nhãn ô phấn"
+  },
+  {
+   "role": "nhãn",
+   "hex": "#4F382C",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / FAINT",
+   "use": "nhãn ô phấn trên vệt sáng"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "warm_studio",
+   "stops": [
+    [
+     "#C67152",
+     0
+    ],
+    [
+     "#E0AA5A",
+     45
+    ],
+    [
+     "#DFAD84",
+     75
+    ],
+    [
+     "#C67152",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "91c904 artboard 1 (mustard) + artboard 3 (coral/peach) photo samples",
+   "use": "nền full frame thay ảnh studio; đầu và cuối san hô để đặt chữ trắng"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Nhãn bộ sưu tập",
+   "font_original": "NotoSansCJKkr-Regular",
+   "font_kit": "Noto Sans CJK KR Regular (latin-vi)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.7,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "căn giữa trên lettering RISE·SHINE·OPEN",
+   "sample": "The Beginning Collection",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / The Beginning Collection (20 px @780)"
+  },
+  {
+   "role": "Chú thích look makeup",
+   "font_original": "NotoSans (dòng PHẢN XẠ: NotoSans-SemiBold)",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.5,
+   "tracking": -20,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "2 dòng căn trái: cảm xúc 'X I Y' / '& Mood Enhancer Water Liquid Glow 03 HARMONIOUS'",
+   "sample": "SỐNG ĐỘNG I ẤM\n& Mood Enhancer Water Liquid Glow 03 HARMONIOUS",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / SỐNG ĐỘNG I ẤM & Mood Enhancer Water Liquid Glow 0… (22 px @780)"
+  },
+  {
+   "role": "Tiêu đề màu tiếng Việt",
+   "font_original": "PalatinoLinotype-Roman",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 83,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "số '05' Akkurat 30.5 px phía trên; trên nền tối dùng trắng",
+   "sample": "SỰ KHỞI ĐẦU MỚI",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / SỰ KHỞI ĐẦU MỚI (60 px @780)"
+  },
+  {
+   "role": "mã số màu (shade)",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.5,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "căn giữa trên tiêu đề",
+   "sample": "05",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / 05 (22 px @780)"
+  },
+  {
+   "role": "Nhãn ảnh swatch màu",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.5,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#C2926A",
+   "effects": "màu lấy từ chính vệt phấn (VIBRANT #C2926A, WARMTH #C48166, FAINT #4F382C, UNTOUCHED #F1DCD0)",
+   "sample": "VIBRANT",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / VIBRANT (22 px @780)"
+  },
+  {
+   "role": "Hashtag bảng màu",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 72,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "#Yellow_Coral_Palette",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / #Yellow_Coral_Palette (52 px @780)"
+  },
+  {
+   "role": "Tên dòng sản phẩm",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 63.7,
+   "tracking": -20,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "2 dòng",
+   "sample": "New Depth\nEyeshadow Palette",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / New Depth Eyeshadow Palette … (46 px @780, leading 56)"
+  },
+  {
+   "role": "Nhãn pill mùa",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.7,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trong pill (màu pill chưa đo)",
+   "sample": "2022 S/S",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / 2022 S/S (20 px @780)"
+  },
+  {
+   "role": "body",
+   "font_original": "NotoSans",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.2,
+   "tracking": -20,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#322E2C",
+   "effects": "căn giữa",
+   "sample": "Mang đến vẻ rực rỡ toát ra bên trong bạn",
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / Mang đến vẻ rực rỡ toát ra bên trong bạn với (24 px @780)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "rise_shine_open",
+   "text": "RISE·SHINE·OPEN",
+   "desc": "Hairline caps trắng, cao hẹp, chấm giữa nối từ; dùng như tên chiến dịch ở đầu ảnh cover.",
+   "asset": "assets/mewl_the_beginning__lettering__rise_shine_open_white.webp",
+   "variants": [],
+   "font_original": "Lettering tùy chỉnh (Vector Smart Object)",
+   "recipe": "Xem mewl lettering rise_shine_open (cùng hình). Đặt giữa ngang, rộng 0.55–0.62 W, cách dưới nhãn collection 20 px.",
+   "ai_prompt": "The words RISE·SHINE·OPEN in ultra-thin hairline uppercase display letters, tall and narrow, monoline white strokes, round middle dots, transparent background",
+   "when": "cover/hero chiến dịch The Beginning, mọi bài collection",
+   "dont": [
+    "không đặt trên nền trắng/vàng nhạt (nét mất)",
+    "không đổi màu"
+   ],
+   "from": "adow_Palette_05_New_Beginning_Description_VIE_10th_VIE_Descriptions_vn_91c904 / exports/005 (RISE·SHINE·OPEN smart object, 675×91)",
+   "svg": "assets/mewl_the_beginning__lettering__rise_shine_open_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 10 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "look_caption",
+   "name": "Caption cặp look",
+   "type": "caption",
+   "asset": "assets/mewl_the_beginning__element__spec_look_caption.webp",
+   "desc": "2 dòng chữ trắng HOA góc dưới trái ảnh look: cảm xúc 'X I Y' rồi '& Mood Enhancer Water Liquid Glow <số> <TÊN>'.",
+   "spec": "Noto Sans 30.5 px trắng, tracking -20, leading 1.3, lề trái 0.065 W, lề dưới 0.05 H; chỉ trên ảnh/nền tối (#C67152 trở xuống)",
+   "when": "mọi ảnh ghép mắt ndep + môi mewl",
+   "placement": "góc dưới trái",
+   "from": "91c904 / caption layers bbox [2486,923,3031,983] …",
+   "svg": "assets/mewl_the_beginning__element__spec_look_caption.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "crushed_shadow",
+   "name": "Phấn nghiền 05",
+   "type": "texture",
+   "asset": "assets/mewl_the_beginning__texture__crushed_shadow_ndep_05.webp",
+   "desc": "Vệt phấn nghiền của 10 ô màu New Beginning trên nền trong suốt.",
+   "spec": "PNG 1297×1205; đặt dưới/sau bảng phấn, có thể tràn mép",
+   "when": "bài bảng phấn, nền dưới 9:16",
+   "placement": "dưới sản phẩm",
+   "from": "91c904 / exports/006",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "palette_open",
+   "name": "Bảng phấn mở nắp gương",
+   "type": "card",
+   "asset": "assets/mewl_the_beginning__product__ndep_05_new_beginning.webp",
+   "desc": "Cut-out ndep 05 mở nắp gương, 10 ô màu; 06: assets/mewl_the_beginning__product__ndep_06_chance_on.png.",
+   "spec": "PNG 1423×1500",
+   "when": "bài ghép mắt + môi",
+   "placement": "bên trái hoặc giữa, ống son đứng cạnh",
+   "from": "New Depth Eyeshadow Palette/Nukki",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tube_pair",
+   "name": "Ống son + cọ",
+   "type": "card",
+   "asset": "assets/mewl_the_beginning__product__W003_harmonious.webp",
+   "desc": "Cut-out ống trắng + cọ cho W001–W009 (assets/mewl_the_beginning__product__W00X_<slug>.png).",
+   "spec": "PNG 786×1500 mỗi màu",
+   "when": "mọi bài",
+   "placement": "cạnh bảng phấn hoặc xếp hàng 9 ống",
+   "from": "Mood Enhancer Water Liquid Glow/Nukki",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "season_pill",
+   "name": "Pill 2022 S/S",
+   "type": "pill",
+   "asset": "assets/mewl_the_beginning__element__spec_season_pill.webp",
+   "desc": "Pill nhỏ chữ trắng 'Akkurat-Bold' '2022 S/S' trên cover.",
+   "spec": "chữ 27.7 px; màu pill chưa đo (open)",
+   "when": "cover",
+   "placement": "trên tiêu đề line",
+   "from": "91c904 / 2022 S/S bbox [352,2408,431,2424]",
+   "svg": "assets/mewl_the_beginning__element__spec_season_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ ô phấn mắt tối giản (THE BEGINNING CO)",
+   "type": "frame",
+   "asset": "assets/mewl_the_beginning__element__kit_pan_grid.webp",
+   "svg": "assets/mewl_the_beginning__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ ô phấn đánh số mảnh 01–08 giúp trình bày công thức tán màu mắt sạch đẹp chuẩn Hàn.",
+   "spec": "Viền mảnh 0.8 px, ô màu pha nhẹ theo bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) trên Feed 4:5",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (THE BEGINNING CO)",
+   "type": "label",
+   "asset": "assets/mewl_the_beginning__element__kit_callout_pointer.webp",
+   "svg": "assets/mewl_the_beginning__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng chia tiêu đề và mô tả ngắn.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng.",
+   "when": "Chú thích từng ô phấn hoặc chất phấn trên ảnh macro",
+   "placement": "Trỏ trực tiếp từ ô phấn sang mô tả ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "cover_rise_shine_open",
+   "name": "Cover: nhãn + RISE·SHINE·OPEN + ảnh mẫu nền vàng + khối tên line",
+   "format": "4x5",
+   "ref": "refs/mewl_the_beginning__ref__ndep05_cover_rise_shine_open.webp",
+   "zones": [
+    {
+     "name": "Nhãn bộ sưu tập",
+     "x": 0.352,
+     "y": 0.016,
+     "w": 0.296,
+     "h": 0.0091,
+     "px": [
+      352,
+      56,
+      296,
+      32
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nhãn bộ sưu tập",
+     "layer_note": "L3 đặt trên: model photo (L0)"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.196,
+     "y": 0.0297,
+     "w": 0.608,
+     "h": 0.0297,
+     "px": [
+      196,
+      104,
+      608,
+      104
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering rise_shine_open",
+     "layer_note": "L3 đặt trên: model photo (L0)"
+    },
+    {
+     "name": "ảnh người mẫu",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.5,
+     "px": [
+      0,
+      0,
+      1000,
+      1752
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh mẫu nền vàng mù tạt"
+    },
+    {
+     "name": "ảnh sản phẩm",
+     "x": 0.0,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 0.3493,
+     "px": [
+      0,
+      1752,
+      1000,
+      1224
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "bảng phấn + ánh nước"
+    },
+    {
+     "name": "Tiêu đề dòng + Nội dung",
+     "x": 0.04,
+     "y": 0.879,
+     "w": 0.92,
+     "h": 0.1005,
+     "px": [
+      40,
+      3080,
+      920,
+      352
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nhãn pill mùa + tiêu đề dòng sản phẩm + nội dung mô tả"
+    }
+   ],
+   "rules": [
+    "chữ trắng chỉ trên ảnh",
+    "lettering đặt trên nền đủ tối"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     3504
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     3464
+    ]
+   },
+   "ref_size": [
+    457,
+    1600
+   ]
+  },
+  {
+   "id": "look_pair",
+   "name": "Cặp look mắt + môi",
+   "format": "4x5",
+   "ref": "refs/mewl_the_beginning__ref__ndep05_look_pair_harmonious.webp",
+   "zones": [
+    {
+     "name": "người mẫu",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.6,
+     "px": [
+      0,
+      0,
+      1080,
+      1152
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh mẫu nền san hô"
+    },
+    {
+     "name": "chú thích",
+     "x": 0.0667,
+     "y": 0.5,
+     "w": 0.6963,
+     "h": 0.0583,
+     "px": [
+      72,
+      960,
+      752,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "look_caption",
+     "layer_note": "L3 đặt trên: model (L0)"
+    },
+    {
+     "name": "swatch màu",
+     "x": 0.0,
+     "y": 0.6,
+     "w": 0.4,
+     "h": 0.4,
+     "px": [
+      0,
+      1152,
+      432,
+      768
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "vệt phấn + swatch label"
+    },
+    {
+     "name": "Cận cảnh mắt",
+     "x": 0.4,
+     "y": 0.6,
+     "w": 0.6,
+     "h": 0.4,
+     "px": [
+      432,
+      1152,
+      648,
+      768
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh cận mắt"
+    }
+   ],
+   "rules": [
+    "caption cảm xúc lấy đúng từ nguồn",
+    "mã son ghi như caption gốc '03 HARMONIOUS'"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    780,
+    1500
+   ]
+  },
+  {
+   "id": "lineup_9",
+   "name": "Hàng 9 ống son",
+   "format": "16x9",
+   "ref": "refs/mewl_the_beginning__ref__sku_website_lineup.webp",
+   "zones": [
+    {
+     "name": "Tuýp sản phẩm",
+     "x": 0.0444,
+     "y": 0.2,
+     "w": 0.9111,
+     "h": 0.6,
+     "px": [
+      48,
+      216,
+      984,
+      648
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "9 ống W001–W009 đứng sát nhau, đáy thẳng hàng"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "thứ tự W001 → W009"
+   ],
+   "target_format": "16x9",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    750,
+    750
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "ống trắng Water Liquid Glow + bảng phấn New Depth mở nắp gương, phấn nghiền",
+  "model": "mẫu châu Á, tóc búi, áo trắng/kem, ánh sáng studio ấm, môi bóng",
+  "background": "vàng mù tạt / san hô / đào phẳng như phông studio",
+  "light": "ánh sáng ấm, vệt gợn nước trên bảng phấn",
+  "props": "nước gợn, phấn nghiền"
+ },
+ "copy_voice": "Tiếng Việt cảm xúc, ngắn ('Sự khởi đầu mới', 'Mang đến vẻ rực rỡ toát ra bên trong bạn'); caption look dạng 'TÍNH TỪ I TÍNH TỪ' viết HOA; tên sản phẩm tiếng Anh.",
+ "do": [
+  "Luôn ghép mắt ndep + môi mewl theo cặp có trong nguồn",
+  "Chữ trắng trên ảnh/nền san hô",
+  "RISE·SHINE·OPEN đi kèm nhãn 'The Beginning Collection'"
+ ],
+ "dont": [
+  "Không dùng vỏ hồng Pink Reason",
+  "Không tự đặt cặp look mới làm như cặp chính thức",
+  "Không chữ trắng trên vàng nhạt",
+  "Chỉ dùng claim có trong thiết kế HQ gốc / APPROVED CLAIMS catalog TSV (dịch sang tiếng Việt); không tự thêm claim ngoài nguồn HQ."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/mewl_the_beginning__ref__ndep05_cover_rise_shine_open.webp",
+   "shows": "cover ndep 05: nhãn + RISE·SHINE·OPEN + ảnh nền vàng + khối tên line"
+  },
+  {
+   "file": "refs/mewl_the_beginning__ref__ndep05_look_pairs_page.webp",
+   "shows": "trang cặp look 4 màu son"
+  },
+  {
+   "file": "refs/mewl_the_beginning__ref__ndep05_look_pair_harmonious.webp",
+   "shows": "cặp look 03 HARMONIOUS trên nền san hô + caption"
+  },
+  {
+   "file": "refs/mewl_the_beginning__ref__colors_grid_1.webp",
+   "shows": "Lưới COLORS cho các màu W001–W004"
+  },
+  {
+   "file": "refs/mewl_the_beginning__ref__colors_grid_2.webp",
+   "shows": "Lưới COLORS cho các màu W005–W009"
+  },
+  {
+   "file": "refs/mewl_the_beginning__ref__mood_page_13.webp",
+   "shows": "Natural Glow / Glass Glow"
+  },
+  {
+   "file": "refs/mewl_the_beginning__ref__sku_website_lineup.webp",
+   "shows": "hàng 9 ống son"
+  },
+  {
+   "file": "refs/mewl_the_beginning__ref__ndep05_sku.webp",
+   "shows": "SKU ndep 05"
+  },
+  {
+   "file": "refs/mewl_the_beginning__ref__ndep06_sku.webp",
+   "shows": "SKU ndep 06"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gradient warm_studio",
+    "type collection label",
+    "lettering rise_shine_open",
+    "element palette_open ndep 05",
+    "element tube_pair W003",
+    "texture crushed_shadow",
+    "element look_caption (SỐNG ĐỘNG I ẤM)",
+    "logo white"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient warm_studio full frame",
+    "type collection label",
+    "lettering rise_shine_open",
+    "type shade number + shade title VN (trắng)",
+    "element palette_open ndep 05",
+    "element tube_pair W007",
+    "element look_caption (SIÊU THỰC I RỰC RỠ)",
+    "texture crushed_shadow (dưới khung, tràn mép)",
+    "logo white"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B4_VECTOR",
+   "question": "PSD trang mô tả ndep 06 Chance On chưa trích (folder ndep của H3a); cặp look của 06 chưa biết — chỉ có SKU JPG.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Hex 05 New Beginning / 06 Chance On chưa có trong facts.json.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Màu pill '2022 S/S' chưa đo.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Có ảnh/video chiến dịch RISE·SHINE·OPEN gốc (Concept Shot) không? Hiện dựng nền bằng gradient lấy màu ảnh.",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Tên VN của collection trên Shopee: 'The Beginning' hay 'Sự khởi đầu mới'?",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (The Beginning Collection): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lettering RISE·SHINE·OPEN nét siêu mảnh (hairline) màu trắng, căn giữa trên ảnh, ngay dưới dòng 'The Beginning Collection.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #DBA14D hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (The Beginning Collection): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (The Beginning Collection): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (The Beginning Collection): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

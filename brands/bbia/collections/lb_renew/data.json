@@ -1,0 +1,900 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "lb_renew",
+ "name": "Re-new Version",
+ "product_type": "powder blush / highlighter / contour (compact)",
+ "use_when": "Thiết kế ảnh/video nói về việc BBIA Last Blush đổi mới (RENEWAL: bao bì compact tròn trắng thay compact vuông đen, 15 màu mới, kết cấu mới); hệ thống chữ, thẻ màu và bố cục còn lại dùng theo line lb.",
+ "aliases": [
+  "Re-new Version",
+  "Re new Version",
+  "Renew Version",
+  "Renewal",
+  "RENEWAL",
+  "Last Blush Renewal",
+  "Last Blush Re-new",
+  "Last Blush mới",
+  "Last Blush bản mới",
+  "phấn má Last Blush mới",
+  "bao bì mới Last Blush",
+  "RENEWAL POINT",
+  "NEW!",
+  "Love in Bloom"
+ ],
+ "applies_to_lines": [
+  "lb"
+ ],
+ "shades": [
+  {
+   "line": "lb",
+   "code": "01",
+   "name": "Forget Me Not",
+   "hex": "#DFE3E7",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[01] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "02",
+   "name": "Camellia",
+   "hex": "#E18A93",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[02] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "03",
+   "name": "Pink Mully",
+   "hex": "#E39FAA",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[03] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "04",
+   "name": "Mute Dahlia",
+   "hex": "#DFA8AF",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[04] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "05",
+   "name": "Lavender",
+   "hex": "#EED0E5",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[05] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "06",
+   "name": "Sweet Pea",
+   "hex": "#F1C8D3",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[06] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "07",
+   "name": "Lisianthus",
+   "hex": "#F6B9CD",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[07] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "08",
+   "name": "Fionia",
+   "hex": "#EEB7D3",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[08] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "09",
+   "name": "Cherish",
+   "hex": "#F7CAD5",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[09] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "10",
+   "name": "Juliet Rose",
+   "hex": "#EEBFB9",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[10] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "11",
+   "name": "Lily Coral",
+   "hex": "#EEB0B0",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[11] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "12",
+   "name": "Grayish",
+   "hex": "#C0B3AF",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[12] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "13",
+   "name": "Toffee",
+   "hex": "#BDA89D",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[13] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "14",
+   "name": "Cappuccino",
+   "hex": "#BBA198",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[14] (catalog)"
+  },
+  {
+   "line": "lb",
+   "code": "15",
+   "name": "Cinnamon Rose",
+   "hex": "#C09C8D",
+   "hex_from": "research/BBIA/bbia_last_blush/facts.json shades[15] (catalog)"
+  }
+ ],
+ "story": "Last Blush được làm mới: compact tròn trắng nắp trong thay cho compact vuông đen, 15 tông màu mới trải từ hồng nhẹ đến cam đất, và kết cấu phấn mịn hơn. Toàn bộ 15 màu hiện hành đều thuộc bản Re-new Version.",
+ "mood_keywords": [
+  "RENEWAL",
+  "NEW!",
+  "trước → sau",
+  "xanh sương nhạt",
+  "kính mờ",
+  "serif hồng",
+  "sạch, sáng"
+ ],
+ "signature": [
+  "Dùng nguyên look của line lb (LAST BLUSH serif + Love in Bloom, thẻ màu, chấm tông, thanh tiêu đề hồng); bản RENEWAL chỉ thêm các yếu tố dưới đây.",
+  "Chữ 'RENEWAL' serif hồng #DF7699 uốn vòng cung nhẹ đặt ngay trên LAST BLUSH.",
+  "Thẻ so sánh trước → sau: compact vuông đen đời cũ, mũi tên chấm, compact tròn trắng mới + chữ 'NEW!' serif hồng nhạt xoay chéo; thẻ kính mờ bo góc trên nền gần trắng.",
+  "Mục '/ RENEWAL POINT /' serif hồng #D47697 + hàng POINT 01./02./03. trên thanh trắng phát sáng (frosted) nền xanh sương #F8FCFD→#ECF4F7; hoặc 3 thẻ POIN xanh sương #EDF5F8 viền #CAE1E9 bo tròn lớn."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Blush/Description/BBIA_Last_Blush_Re_new_Version_Description_VIE_Short__0_15__RENEWAL__VN__02.jpg",
+   "what": "intro RENEWAL: RENEWAL + LAST BLUSH + Love in Bloom + 15 Colors / 4g + câu giới thiệu + trước/sau"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Blush/Description/BBIA_Last_Blush_Re_new_Version_Description_VIE_Short__0_15__RENEWAL__VN__03.jpg",
+   "what": "/ RENEWAL POINT / + 3 hàng POINT frosted"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Blush/Description/BBIA_Last_Blush_Re_new_Version_Description_VIE_01.jpg / _02.jpg",
+   "what": "ô SNS: RENEWAL arc (cắt lettering), thẻ trước/sau + 3 thẻ POIN (cắt element)"
+  },
+  {
+   "file": "research/_psd/BBIA/BIA_Last_Blush_Re_new_Version_Description_VIE_Short_0_15_RENEWAL_VN_02_1df3a0 / _03_52084f",
+   "what": "chữ sống Pretendard của intro và RENEWAL POINT"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Blush/Concept Shot/BBIA_Last_Blush_Re_new_Version_Concept_Product_07.jpg",
+   "what": "concept lineup compact mới"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#DF7699",
+   "from": "VIE_01.jpg lettering RENEWAL box (360,105,640,178) (key)",
+   "use": "chữ RENEWAL"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D77696",
+   "from": "Short_02.jpg 'RENEWAL' bbox 357,87–510,123",
+   "use": "RENEWAL trên trang Short (cùng họ)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#D47697",
+   "from": "Short_03.jpg '/ RENEWAL POINT /' bbox 275,59–606,90",
+   "use": "tiêu đề mục RENEWAL POINT"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F6B4CC",
+   "from": "VIE_02.jpg 'NEW!' box (791,175,877,241) (mực bão hòa nhất)",
+   "use": "Dấu mộc 'NEW!'"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8FCFD",
+   "from": "Short_03.jpg pixel (20,20)",
+   "use": "nền xanh sương (trên)"
+  },
+  {
+   "role": "nền",
+   "hex": "#ECF4F7",
+   "from": "Short_03.jpg pixel (850,900)",
+   "use": "nền xanh sương (dưới)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FBFCFE",
+   "from": "VIE_02.jpg pixel (62,340) trong thẻ trước/sau",
+   "use": "lòng thẻ so sánh"
+  },
+  {
+   "role": "đường kẻ",
+   "hex": "#E9E9E9",
+   "from": "VIE_02.jpg pixel (54,340) viền thẻ trước/sau",
+   "use": "viền thẻ so sánh"
+  },
+  {
+   "role": "nền",
+   "hex": "#EDF5F8",
+   "from": "VIE_02.jpg pixel (60,740) trong thẻ POIN",
+   "use": "lòng thẻ POIN"
+  },
+  {
+   "role": "đường kẻ",
+   "hex": "#CAE1E9",
+   "from": "VIE_02.jpg pixel (54,740) viền thẻ POIN",
+   "use": "viền thẻ POIN"
+  },
+  {
+   "role": "chữ",
+   "hex": "#363536",
+   "from": "Short_03.jpg 'POINT 01.' (150–270, 262–292)",
+   "use": "nhãn POINT 0n."
+  },
+  {
+   "role": "chữ",
+   "hex": "#5F5F5F",
+   "from": "VIE_02.jpg 'POIN 01' bbox 92,621–299,658",
+   "use": "nhãn POINT trên thẻ xanh"
+  },
+  {
+   "role": "chữ",
+   "hex": "#474544",
+   "from": "…_02_1df3a0 / …_03_52084f Pretendard #474544",
+   "use": "câu giới thiệu + thân bài"
+  },
+  {
+   "role": "chữ",
+   "hex": "#79797A",
+   "from": "Short_02.jpg '15 Colors / 4g' bbox 370,358–502,384",
+   "use": "dòng spec dưới Love in Bloom"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Xanh sương giá (frost blue)",
+   "stops": [
+    [
+     "#F8FCFD",
+     0
+    ],
+    [
+     "#ECF4F7",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Short_03.jpg pixel (20,20) → (850,900)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Chữ uốn cong RENEWAL (serif dạng ảnh raster)",
+   "font_original": "serif raster không rõ tên",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#DF7699",
+   "effects": "uốn cung nhẹ; ưu tiên PNG renewal_arc_pink",
+   "sample": "RENEWAL",
+   "from": "VIE_01.jpg box (360,105,640,178); Short_02 bbox 357,87–510,123"
+  },
+  {
+   "role": "Tiêu đề mục (ngăn cách bằng dấu gạch chéo)",
+   "font_original": "serif raster",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 48,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#D47697",
+   "effects": "gạch '/' mảnh hai bên",
+   "sample": "/ RENEWAL POINT /",
+   "from": "Short_03.jpg bbox 275,59–606,90 (cao chữ hoa ~31 px @875)"
+  },
+  {
+   "role": "nhãn điểm nổi bật",
+   "font_original": "serif raster",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#363536",
+   "effects": "có dấu chấm cuối",
+   "sample": "POINT 01.",
+   "from": "Short_03.jpg (150–270, 269–287) cao chữ hoa 18 px @875"
+  },
+  {
+   "role": "Nội dung điểm nhấn (tiêu đề + phụ đề)",
+   "font_original": "Pretendard-Medium + Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Medium + Light",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -30,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#474544",
+   "effects": "dòng 1 Medium, dòng sau Light",
+   "sample": "15 tông màu mới, dễ dùng và hợp xu hướng",
+   "from": "…_03_52084f [324,481,735,556] Pretendard-Medium/Light 22 px @875"
+  },
+  {
+   "role": "dòng mở đầu",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37,
+   "tracking": -30,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#474544",
+   "effects": "căn giữa",
+   "sample": "Tôn vinh vẻ đẹp nổi bật hơn bao giờ hết",
+   "from": "…_02_1df3a0 [65,460,809,532] Pretendard-Medium 30 px ld40 @875"
+  },
+  {
+   "role": "Nhãn thẻ POINT (SNS)",
+   "font_original": "serif raster",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 56,
+   "tracking": 40,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#5F5F5F",
+   "effects": "nguồn viết 'POIN' (thiếu T)",
+   "sample": "POINT 01",
+   "from": "VIE_02.jpg bbox 92,621–299,658 (cao 37 px @1000)"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "serif raster",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#79797A",
+   "effects": "dưới Love in Bloom",
+   "sample": "15 Colors / 4g",
+   "from": "Short_02.jpg bbox 370,358–502,384"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "renewal_arc_pink",
+   "text": "RENEWAL",
+   "desc": "Chữ RENEWAL serif hồng uốn cung nhẹ, cắt (key) từ VIE_01; chỉ 230 px rộng.",
+   "asset": "assets/lb_renew__lettering__renewal_arc_pink.webp",
+   "variants": [],
+   "font_original": "Serif dạng raster",
+   "recipe": "Cần cỡ lớn: SFU Baskerville viết hoa #DF7699, uốn cung bán kính ~3× chiều rộng chữ.",
+   "ai_prompt": "Thin elegant serif uppercase word 'RENEWAL' in soft pink (#DF7699) set on a gentle upward arc, transparent background.",
+   "when": "ngay trên LAST BLUSH ở hero bản mới",
+   "dont": [
+    "không dùng một mình",
+    "không phóng PNG quá 1,3×"
+   ],
+   "svg": "assets/lb_renew__lettering__renewal_arc_pink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#DF7699), 7 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "new_stamp_pink",
+   "text": "NEW!",
+   "desc": "Chữ 'NEW!' serif hồng nhạt xoay chéo ~35°, dính mép trên phải compact mới. PNG key theo sắc độ hồng (đã phóng 2× từ nguồn rất nhỏ, hơi mềm).",
+   "asset": "assets/lb_renew__lettering__new_stamp_pink.webp",
+   "variants": [],
+   "font_original": "Serif dạng raster",
+   "recipe": "SFU Baskerville 40 px @1080 #F6B4CC, xoay 35°, uốn theo vành compact.",
+   "ai_prompt": "Small thin serif 'NEW!' in pale pink (#F6B4CC), rotated about 35 degrees, transparent background.",
+   "when": "đánh dấu compact mới",
+   "dont": [
+    "không dùng màu đỏ",
+    "không phóng quá 140 px rộng"
+   ],
+   "svg": "assets/lb_renew__lettering__new_stamp_pink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#F6B4CC), 4 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "last_blush_serif",
+   "text": "LAST BLUSH",
+   "desc": "Bản sao lettering của line lb (cùng file nguồn VIE_01) để template collection chỉ dùng assets của chính nó.",
+   "asset": "assets/lb_renew__lettering__last_blush_serif.webp",
+   "variants": [
+    "assets/lb_renew__lettering__love_in_bloom_italic.webp"
+   ],
+   "font_original": "Serif dạng raster",
+   "recipe": "Xem lb.lettering last_blush_serif.",
+   "ai_prompt": "see line lb",
+   "when": "hero bản mới",
+   "dont": [
+    "không sửa riêng ở collection"
+   ],
+   "svg": "assets/lb_renew__lettering__last_blush_serif.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#46433F), 11 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/lb_renew__lettering__love_in_bloom_italic.svg"
+   ],
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "card_before_after",
+   "name": "Thẻ trước → sau",
+   "type": "card",
+   "asset": "assets/lb_renew__element__card_before_after.webp",
+   "desc": "Thẻ kính mờ bo góc: compact vuông đen đời cũ → mũi tên chấm → compact tròn trắng mới + NEW!.",
+   "spec": "PNG 895×401 (cắt VIE_02), @1080 dùng 966×433 hoặc nhỏ hơn; đặt trên nền trắng/xanh sương",
+   "when": "giới thiệu bản mới, so sánh bao bì",
+   "placement": "căn giữa dưới lockup",
+   "from": "VIE_02.jpg (54,141)–(948,541)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "point_row_frost",
+   "name": "Hàng POINT frosted",
+   "type": "pill",
+   "asset": "assets/lb_renew__element__spec_point_row_frost.webp",
+   "desc": "Thanh stadium trắng mờ phát sáng trên nền xanh sương; trái nhãn 'POINT 01.' serif, phải 1–3 dòng VN.",
+   "spec": "@1080: rộng 900 (768 trong story), cao 90–110, radius 55, nền rgba(255,255,255,.8) + box-shadow 0 0 36px rgba(255,255,255,.95); nhãn 32 px #363536 ở x+70; chữ VN ở x+270",
+   "when": "RENEWAL POINT",
+   "placement": "xếp dọc cách 18 px dưới '/ RENEWAL POINT /'",
+   "from": "Short_03.jpg hàng 1 (≈60–815, 185–375)",
+   "svg": "assets/lb_renew__element__spec_point_row_frost.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "poin_card_blue",
+   "name": "Thẻ POINT xanh sương",
+   "type": "card",
+   "asset": "assets/lb_renew__element__spec_poin_card_blue.webp",
+   "desc": "Thẻ bo tròn rất lớn nền #EDF5F8 viền #CAE1E9, nhãn 'POINT 0n' serif + 5 dòng VN căn giữa; 3 thẻ một hàng.",
+   "spec": "@1080: 3 × ~308×372, radius ~80, viền 1.5 px #CAE1E9; nhãn 56 px #5F5F5F; chữ VN 22 px #474544",
+   "when": "ô SNS tóm tắt 3 điểm mới",
+   "placement": "hàng dưới thẻ trước/sau",
+   "from": "VIE_02.jpg thẻ (55–338, 570–915)",
+   "svg": "assets/lb_renew__element__spec_poin_card_blue.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_liner_taper",
+   "name": "Thước mô phỏng độ mảnh nét (RE-NEW VERSION)",
+   "type": "shape",
+   "asset": "assets/lb_renew__element__kit_liner_taper.webp",
+   "svg": "assets/lb_renew__element__kit_liner_taper.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đồ họa 2 đường vuốt nhọn sạch gọn minh hoạ độ mảnh đầu bút/chì.",
+   "spec": "Nền trắng 1 px, tương phản cao.",
+   "when": "Giải thích kích cỡ đầu nét trên ảnh thông số kỹ thuật",
+   "placement": "Vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (RE-NEW VERSION)",
+   "type": "bar",
+   "asset": "assets/lb_renew__element__kit_shade_index_bar.webp",
+   "svg": "assets/lb_renew__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu chuẩn BBIA kèm viên swatch giúp phân biệt rõ từng sắc độ.",
+   "spec": "Khung mảnh 1.2 px góc vuông 0 px.",
+   "when": "Chú thích mã màu trên ảnh swatch tay / mắt",
+   "placement": "Chân ảnh swatch ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "renewal_intro",
+   "name": "Intro RENEWAL (Short_02 875×988)",
+   "format": "detail_875w",
+   "ref": "refs/lb_renew__ref__renewal_intro.webp",
+   "zones": [
+    {
+     "name": "RENEWAL + Cụm chữ",
+     "x": 0.196,
+     "y": 0.078,
+     "w": 0.608,
+     "h": 0.3191,
+     "px": [
+      196,
+      88,
+      608,
+      360
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Vòng cung RENEWAL → LAST BLUSH → Love in Bloom → 15 Colors / 4g"
+    },
+    {
+     "name": "phần mở đầu (intro)",
+     "x": 0.072,
+     "y": 0.461,
+     "w": 0.856,
+     "h": 0.078,
+     "px": [
+      72,
+      520,
+      856,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "2 dòng Pretendard Medium"
+    },
+    {
+     "name": "trước → sau",
+     "x": 0.118,
+     "y": 0.617,
+     "w": 0.764,
+     "h": 0.305,
+     "px": [
+      118,
+      696,
+      764,
+      344
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "compact vuông đen → compact tròn trắng + NEW!"
+    }
+   ],
+   "rules": [
+    "nền trắng → xanh sương rất nhạt ở dưới",
+    "mọi thứ căn giữa"
+   ],
+   "target_format": "detail_875w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1128
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1088
+    ]
+   },
+   "ref_size": [
+    875,
+    988
+   ]
+  },
+  {
+   "id": "renewal_points",
+   "name": "RENEWAL POINT (Short_03 875×923)",
+   "format": "detail_875w",
+   "ref": "refs/lb_renew__ref__renewal_point.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2778,
+     "y": 0.0593,
+     "w": 0.4444,
+     "h": 0.0593,
+     "px": [
+      300,
+      64,
+      480,
+      64
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "/ RENEWAL POINT / hồng"
+    },
+    {
+     "name": "3 hàng POINT",
+     "x": 0.0667,
+     "y": 0.2,
+     "w": 0.8667,
+     "h": 0.7481,
+     "px": [
+      72,
+      216,
+      936,
+      808
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "point_row_frost × 3"
+    }
+   ],
+   "rules": [
+    "nền gradient frost blue",
+    "hàng cách đều"
+   ],
+   "target_format": "detail_875w",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    875,
+    923
+   ]
+  },
+  {
+   "id": "sns_before_after",
+   "name": "Ô SNS trước/sau + POINT (VIE_02 1000²)",
+   "format": "1x1",
+   "ref": "refs/lb_renew__ref__before_after_points.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4111,
+     "y": 0.0519,
+     "w": 0.1778,
+     "h": 0.0519,
+     "px": [
+      444,
+      56,
+      192,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "BBIA đen"
+    },
+    {
+     "name": "thẻ trước/sau",
+     "x": 0.0444,
+     "y": 0.1407,
+     "w": 0.9111,
+     "h": 0.4,
+     "px": [
+      48,
+      152,
+      984,
+      432
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "card_before_after"
+    },
+    {
+     "name": "3 thẻ POIN",
+     "x": 0.0444,
+     "y": 0.5704,
+     "w": 0.9111,
+     "h": 0.3481,
+     "px": [
+      48,
+      616,
+      984,
+      376
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "poin_card_blue × 3"
+    }
+   ],
+   "rules": [
+    "nền trắng"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "compact tròn trắng mới (dùng cut-out của line lb); compact vuông đen chỉ xuất hiện trong thẻ trước/sau",
+  "model": "Theo dòng lb",
+  "background": "trắng hoặc xanh sương #F8FCFD→#ECF4F7",
+  "light": "sáng trong, kính mờ, phát sáng nhẹ",
+  "props": "không đạo cụ ở trang RENEWAL"
+ },
+ "copy_voice": "Theo line lb; câu ngắn về điều mới (bao bì mới, 15 tông màu mới, kết cấu phấn mịn hơn). Không viết mốc thời gian 'sẽ ra mắt năm 2025' vì đã cũ. Không số liệu kiểm nghiệm.",
+ "do": [
+  "Đặt RENEWAL ngay trên LAST BLUSH",
+  "Dùng thẻ trước → sau khi nói về bao bì mới",
+  "Dùng nền xanh sương + hàng frosted cho RENEWAL POINT",
+  "[Q08] Giữ tách unit collection (phần launch/campaign) song song với unit line (hệ core) để định tuyến tìm kiếm chính xác."
+ ],
+ "dont": [
+  "Không dùng compact vuông đen ngoài thẻ so sánh",
+  "Không chép 'POIN' (lỗi chính tả nguồn)",
+  "Không dùng câu 'sẽ chính thức ra mắt vào năm 2025' cho nội dung hiện tại",
+  "Không dùng bảng kiểm nghiệm Short_12"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lb_renew__ref__renewal_intro.webp",
+   "shows": "intro RENEWAL + trước/sau"
+  },
+  {
+   "file": "refs/lb_renew__ref__renewal_point.webp",
+   "shows": "/ RENEWAL POINT / + hàng frosted"
+  },
+  {
+   "file": "refs/lb_renew__ref__before_after_points.webp",
+   "shows": "ô SNS trước/sau + 3 thẻ POIN"
+  },
+  {
+   "file": "refs/lb_renew__ref__renewal_sns_hero.webp",
+   "shows": "ô SNS RENEWAL LAST BLUSH + compact"
+  },
+  {
+   "file": "refs/lb_renew__ref__renewal_lineup.webp",
+   "shows": "concept lineup compact mới"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gradient frost blue",
+    "lettering renewal_arc_pink + last_blush_serif + love_in_bloom",
+    "element card_before_after",
+    "typography section title (slash)",
+    "element point_row_frost × 3",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient frost blue",
+    "lettering renewal_arc_pink + last_blush_serif + love_in_bloom",
+    "typography intro line",
+    "element card_before_after",
+    "element point_row_frost",
+    "texture swipe 02/06 (decor dưới)",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Không có tài liệu/ảnh nào của Last Blush đời trước ngoài compact vuông đen trong thẻ so sánh — có cần trang 'trước' riêng không?",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "BLOCKER_Q12",
+   "question": "VIE_02 viết 'POIN 01/02/03' (thiếu T), Short_03 viết 'POINT 01.' — template dùng 'POINT'; xác nhận.",
+   "decision": "Gom vào câu chặn việc [Q12] trình chủ duyệt (mặc định: sửa lỗi chính tả rõ ràng từ bản gốc; thống nhất nhãn mô tả tiếng Việt, giữ tên dòng/shade/POINT theo catalog).",
+   "source": "BLOCKER Q12"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Câu 'Phiên bản má hồng mới sẽ chính thức ra mắt vào năm 2025' đã cũ: có câu thay thế chính thức không?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "RENEWAL và NEW! chỉ có raster nhỏ (230 px / 95 px gốc): cần file vector gốc.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "BLOCKER_Q08",
+   "question": "Vì toàn bộ 15 màu đều là Re-new Version, collection này có nên gộp hẳn vào line lb không?",
+   "decision": "Gom vào câu chặn việc [Q08] trình chủ duyệt (mặc định: giữ tách collection/line để đảm bảo định tuyến tìm kiếm chính xác).",
+   "source": "BLOCKER Q08"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Re-new Version): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Dùng nguyên look của line lb (LAST BLUSH serif + Love in Bloom, thẻ màu, chấm tông, thanh tiêu đề hồng); bản R.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #DF7699 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Re-new Version): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Re-new Version): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Re-new Version): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

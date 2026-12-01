@@ -1,0 +1,1027 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "sbp",
+ "name": "hince Signature Brow Pencil",
+ "catalog": "hince/hince_signature_brow_pencil",
+ "product_type": "brow pencil (chì kẻ mày đầu dẹt + spoolie, kèm lõi thay)",
+ "use_when": "Thiết kế ảnh/video cho hince Signature Brow Pencil (chì kẻ mày P001–P006); cặp Shaper + Pencil, SIGNATURE ME thì đọc thêm collection c_signature.",
+ "aliases": [
+  "hince Signature Brow Pencil",
+  "Signature Brow Pencil",
+  "brow pencil",
+  "browpencil",
+  "chì kẻ mày hince",
+  "chì mày hince",
+  "chì kẻ mày 2 đầu hince",
+  "Signature Pencil",
+  "SBP",
+  "시그니처 브로우 펜슬",
+  "브로우 펜슬",
+  "펜슬",
+  "P001",
+  "Cool gray",
+  "Cool Gray",
+  "Xám lạnh",
+  "P002",
+  "Gray brown",
+  "Gray Brown",
+  "Xám nâu",
+  "Nâu xám",
+  "P003",
+  "Dark brown",
+  "Dark Brown",
+  "Nâu đậm",
+  "P004",
+  "Natural Brown",
+  "Nâu tự nhiên",
+  "P005",
+  "Red brown",
+  "Red Brown",
+  "Nâu đỏ",
+  "P006",
+  "Light Brown",
+  "Nâu sáng",
+  "refill",
+  "lõi thay thế",
+  "Signature Collection",
+  "SIGNATURE ME"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "P001",
+   "name": "Cool gray",
+   "hex": "#5D5658",
+   "hex_from": "research/hince/hince_signature_brow_pencil/facts.json"
+  },
+  {
+   "code": "P002",
+   "name": "Gray brown",
+   "hex": "#7A756B",
+   "hex_from": "research/hince/hince_signature_brow_pencil/facts.json"
+  },
+  {
+   "code": "P003",
+   "name": "Dark brown",
+   "hex": "#796862",
+   "hex_from": "research/hince/hince_signature_brow_pencil/facts.json"
+  },
+  {
+   "code": "P004",
+   "name": "Natural Brown",
+   "hex": "#8A735D",
+   "hex_from": "research/hince/hince_signature_brow_pencil/facts.json"
+  },
+  {
+   "code": "P005",
+   "name": "Red brown",
+   "hex": "#937474",
+   "hex_from": "research/hince/hince_signature_brow_pencil/facts.json"
+  },
+  {
+   "code": "P006",
+   "name": "Light Brown",
+   "hex": "#B4A28F",
+   "hex_from": "research/hince/hince_signature_brow_pencil/facts.json"
+  }
+ ],
+ "story": "Signature Brow Pencil là chì kẻ mày linh động giúp phẩy từng sợi dễ dàng, đầu chì dẹt kèm đầu chải và một lõi thay thế. Dòng chia sẻ cùng hệ thiết kế Signature với Brow Shaper: ảnh editorial ấm, khung viền đen, nhãn giấy khoét góc. Mỗi màu chì đi đôi với màu gel Shaper cùng số để hoàn thiện đôi lông mày đặc trưng.",
+ "mood_keywords": [
+  "mang chất tạp chí (editorial)",
+  "Ánh sáng ban ngày ấm",
+  "khung đen",
+  "Nhãn vé",
+  "Chân mày gẩy sợi",
+  "lõi refill",
+  "chuẩn xác, sắc sảo",
+  "tự nhiên"
+ ],
+ "signature": [
+  "Lockup 'SIGNATURE / BROW PENCIL' trong nhãn giấy khoét 4 góc lõm (PNG cắt từ trang), vắt qua mép dưới ảnh khung đen",
+  "Nhãn giấy khoét góc #FCFCFC viền mảnh #32302D chứa mọi headline (Đầu chì kẻ mày đặc trưng của hince, CÁCH TẠO NÊN…)",
+  "Badge tròn mauve #A46C68 '+ Refill' chữ trắng đậm cạnh ảnh sản phẩm + dòng Constantia caps 'KÈM 1 LÕI THAY THẾ'",
+  "Ảnh trước/sau trong khung đen với tag trắng xoay nghiêng 'TRƯỚC' / 'SAU' (Gotham-Book caps)",
+  "Hàng màu: tên màu EN caps Constantia + mô tả, đường kẻ mảnh, 'dùng kèm / kết hợp với' + màu Shaper cùng số; vệt chì phẩy sợi + cây chì bên phải",
+  "Bảng màu '[ 01 ] COOL GRAY' Constantia caps + tên VN nhỏ (Xám lạnh) căn phải trên lưới ảnh mắt + vệt chì"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/hince_Signature_Brow_Pencil_Signature_Collection_Description_VIE_VN_a58080",
+   "what": "PSD trang mô tả VN 780 px: type roles, ellipse + Refill #A46C68, Shape 1 tag trước/sau, nhãn khoét góc (vector smart object 043/046/053/058/061/064), vệt chì 006"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Signature Brow Pencil/Description/hince_Signature_Brow_Pencil_Signature_Collection_Description_VIE_1200x1500_CUT_VN_01_05.png",
+   "what": "lockup SIGNATURE BROW PENCIL, cắt ra assets (box 234,1557–970,1726; bán kính góc 34 px @1200)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Signature Brow Pencil/Description/ (29 trang CUT_VN 01_01–03_09)",
+   "what": "hero khung đen, refill, trước/sau, bảng màu, hàng màu kết hợp Shaper"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Signature Brow Pencil/Nukki/",
+   "what": "cut-out sản phẩm (bộ chì + lõi) và vệt chì theo màu P001–P006"
+  },
+  {
+   "file": "research/hince/hince_signature_brow_pencil/facts.json",
+   "what": "mã/tên màu"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "CUT_VN 01_10 / 02_06 page ground",
+   "use": "trang mô tả"
+  },
+  {
+   "role": "nền",
+   "hex": "#000000",
+   "from": "CUT_VN 01_05 khung (profile rows 1724–1771 = 0,0,0)",
+   "use": "khung ảnh viền đen"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCD5CD",
+   "from": "Shaper Cut 01_07 pixel (100,30) — cùng ảnh Signature",
+   "use": "nền ảnh ấm dựng bằng CSS"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FCFCFC",
+   "from": "assets/sbp__lettering__signature_brow_pencil_label.png fill",
+   "use": "nền nhãn khoét góc"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#32302D",
+   "from": "assets/sbp__lettering__signature_brow_pencil_label.png hairline",
+   "use": "viền nhãn"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A46C68",
+   "from": "a58080 / 브로우2 / Ellipse 1 (fill)",
+   "use": "badge tròn '+ Refill'"
+  },
+  {
+   "role": "chữ",
+   "hex": "#F2EEE7",
+   "from": "a58080 / 컬렉션1 / SIGNATURE COLLECTION (color)",
+   "use": "kicker trên ảnh tối"
+  },
+  {
+   "role": "chữ",
+   "hex": "#131313",
+   "from": "a58080 / headline KintoSans-Bold (color)",
+   "use": "headline, chữ tag trước/sau"
+  },
+  {
+   "role": "chữ",
+   "hex": "#000000",
+   "from": "a58080 / 브로우1 / SIGNATURE BROW PENCIL (color)",
+   "use": "tên dòng trên trang trắng, tên màu"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Ánh sáng cửa sổ trên nền ivory (tái tạo nền ảnh bằng CSS)",
+   "stops": [
+    [
+     "#E9E3DA",
+     0
+    ],
+    [
+     "#DCD5CD",
+     55
+    ],
+    [
+     "#CFC6BB",
+     100
+    ]
+   ],
+   "angle": 160,
+   "from": "Shaper Cut 01_07 pixel (100,30) midpoint; end stops by eye — open"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Dòng dẫn bộ sưu tập (trên ảnh)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": 20,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#F2EEE7",
+   "effects": "none",
+   "sample": "SIGNATURE COLLECTION",
+   "from": "a58080 / 컬렉션1 (Akkurat-Bold 26 @780)"
+  },
+  {
+   "role": "Tagline (trên ảnh)",
+   "font_original": "KintoSans-Medium (by eye, same block as Shaper)",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33,
+   "tracking": -20,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#F2EEE7",
+   "effects": "none",
+   "sample": "Làm nổi bật đường nét tự nhiên của bạn",
+   "from": "a58080 / 컬렉션1 second run"
+  },
+  {
+   "role": "Tiêu đề dòng sản phẩm (chữ gõ, trang nền trắng)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 53,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "SIGNATURE BROW PENCIL",
+   "from": "a58080 / 브로우1 (Constantia 38 @780)"
+  },
+  {
+   "role": "tiêu đề phụ",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 39,
+   "tracking": -20,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "Chì kẻ mày linh động giúp phẩy sợi dễ dàng",
+   "from": "a58080 / 브로우1 (Akkurat 28 @780)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt trong nhãn",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#131313",
+   "effects": "none",
+   "sample": "Đầu chì kẻ mày đặc trưng của hince",
+   "from": "a58080 / headline (KintoSans-Bold 29 @780)"
+  },
+  {
+   "role": "body",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": -10,
+   "leading": 1.65,
+   "case": "sentence",
+   "color": "#131313",
+   "effects": "none",
+   "sample": "Vẽ từng sợi lông mày bằng đầu bút chì sắc nét",
+   "from": "a58080 / body (KintoSans-Regular 26 @780, lead 43)"
+  },
+  {
+   "role": "Dòng thông tin lõi thay thế (refill)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 47,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "KÈM 1 LÕI THAY THẾ",
+   "from": "a58080 / 브로우2 (Constantia 34 @780; source text has a typo 'Thê')"
+  },
+  {
+   "role": "Chữ trong huy hiệu (badge)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 42,
+   "tracking": -20,
+   "leading": 1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "centred in Ellipse 1 #A46C68 Ø184 px @1080",
+   "sample": "+ Refill",
+   "from": "a58080 / 브로우2 (Akkurat-Bold 30 @780)"
+  },
+  {
+   "role": "Thẻ Trước/Sau (Before/After)",
+   "font_original": "Gotham-Book",
+   "font_kit": "Montserrat Regular",
+   "font_kit_file": "fonts/Montserrat-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 62,
+   "tracking": -20,
+   "leading": 1,
+   "case": "upper",
+   "color": "#131313",
+   "effects": "on white Shape 1 quad ≈247×89 @1080, rotated ≈-8°",
+   "sample": "TRƯỚC",
+   "from": "a58080 / 눈썹 숱이 적다면 / Trước, sau (Gotham-Book 45 @780)"
+  },
+  {
+   "role": "Chỉ mục bảng màu",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -40,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "[ 01 ]",
+   "from": "a58080 / palette (Akkurat 16 @780)"
+  },
+  {
+   "role": "Tên màu tiếng Anh",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 42,
+   "tracking": -40,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "right-aligned on palette page",
+   "sample": "COOL GRAY",
+   "from": "a58080 / palette (Constantia 30 @780)"
+  },
+  {
+   "role": "Tên màu tiếng Việt (cỡ nhỏ)",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "under the EN name",
+   "sample": "Xám lạnh",
+   "from": "a58080 / palette (KintoSans-Regular 20 @780)"
+  },
+  {
+   "role": "Từ khóa mục (in hoa)",
+   "font_original": "Gotham-Book",
+   "font_kit": "Montserrat Regular",
+   "font_kit_file": "fonts/Montserrat-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 53,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#131313",
+   "effects": "inside notched label",
+   "sample": "BẢNG MÀU",
+   "from": "a58080 / BẢNG MÀU (Gotham-Book 38 @780)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "signature_brow_pencil_label",
+   "text": "SIGNATURE / BROW PENCIL",
+   "desc": "Lockup 2 dòng caps sans rất mảnh, giãn rộng, #1D1D1D, căn giữa trong nhãn giấy trắng khoét 4 góc lõm (r ≈ 0.2H), viền mảnh #32302D răng cưa nhẹ; góc khoét trong suốt.",
+   "asset": "assets/sbp__lettering__signature_brow_pencil_label.webp",
+   "variants": [],
+   "font_original": "Lettering tùy chỉnh trong Vector Smart Object (liên kết ngoài) — nhìn trực quan thuộc kiểu sans-serif grotesque nét mảnh mở rộng ngang.",
+   "recipe": "Nhãn tỉ lệ 4.36:1, fill #FCFCFC, stroke 2 px #32302D, góc khoét r = 0.2H; chữ Montserrat Light caps, letter-spacing 0.12em, scaleX 1.25, cỡ = 0.3H, 2 dòng leading 1.0, #1D1D1D.",
+   "ai_prompt": "A white paper ticket label with four concave quarter-circle cut corners and a thin dark hairline border; inside, two centred lines 'SIGNATURE' and 'BROW PENCIL' in very thin, very wide extended sans-serif capitals, near-black; flat, transparent outside the label.",
+   "when": "Ảnh hero của dòng Pencil, vắt qua mép dưới khung ảnh đen.",
+   "dont": [
+    "Không gõ lại bằng font",
+    "Không đổi màu nhãn",
+    "Không dùng lockup Shaper cho Pencil"
+   ],
+   "svg": "assets/sbp__lettering__signature_brow_pencil_label.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 44 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "label_notched_wide",
+   "name": "Ticket label khoét góc (rỗng)",
+   "type": "paper-label",
+   "asset": "assets/sbp__element__paper-label_notched_wide.webp",
+   "desc": "Nhãn rỗng 531×93 @780 (735×129 @1080) cho headline 1–2 dòng.",
+   "spec": "Tỉ lệ 5.7:1; fill #FCFCFC; viền ≈2 px @1080 #32302D; góc khoét r ≈ 0.2H; chữ Be Vietnam Pro Bold 40 px #131313 căn giữa.",
+   "when": "Headline mỗi khối.",
+   "placement": "căn giữa ngang, đầu khối hoặc vắt mép trên khung ảnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "label_notched_slim",
+   "name": "Ticket label khoét góc mảnh",
+   "type": "paper-label",
+   "asset": "assets/sbp__element__paper-label_notched_slim.webp",
+   "desc": "Nhãn 474×68 @780 (656×94 @1080).",
+   "spec": "Tỉ lệ 7:1; chữ 1 dòng 36–40 px.",
+   "when": "Headline 1 dòng trên khung ảnh trước/sau (Dành cho đôi lông mày mỏng…).",
+   "placement": "vắt qua mép trên khung đen",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_refill",
+   "name": "Badge tròn + Refill",
+   "type": "badge",
+   "asset": "assets/sbp__element__badge_refill_circle.webp",
+   "desc": "Hình tròn đặc mauve #A46C68 (PNG chưa có chữ); thêm '+ Refill' trắng đậm bằng CSS.",
+   "spec": "Ø130 @780 = Ø180 @1080; fill #A46C68; chữ Be Vietnam Pro Bold 42 px #FFFFFF tracking -20 căn giữa.",
+   "when": "Ảnh sản phẩm có lõi thay thế.",
+   "placement": "cạnh phải sản phẩm, ngang 1/3 dưới thân chì",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tag_before_after",
+   "name": "Tag TRƯỚC / SAU",
+   "type": "paper-label",
+   "asset": "assets/sbp__element__tag_before_after_blank.webp",
+   "desc": "Tứ giác trắng xoay (Shape 1) để đặt chữ TRƯỚC/SAU.",
+   "spec": "178×64 @780 (247×89 @1080), fill #FFFFFF, xoay ≈ -8°; chữ Montserrat Regular 62 px caps #131313.",
+   "when": "Ảnh trước/sau trong khung đen.",
+   "placement": "TRƯỚC: góc dưới-phải ảnh trên; SAU: góc trên-trái ảnh dưới",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pencil_stroke_pencil",
+   "name": "Vệt chì phẩy sợi + cây chì",
+   "type": "texture",
+   "asset": "assets/sbp__element__texture_pencil_stroke_pencil.webp",
+   "desc": "Nét chì zig-zag mảnh màu nâu xám kèm cây chì trắng nằm chéo.",
+   "spec": "402×224 @780 (557×310 @1080); nền trắng gốc, mép đã feather 14% — trên nền sáng dùng mix-blend-mode: multiply, không đặt trên nền tối, không phóng quá ~1.3×.",
+   "when": "Hàng màu, trang kết hợp Shaper.",
+   "placement": "bên phải tên màu",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_stroke",
+   "name": "Vệt chì theo màu (Nukki)",
+   "type": "texture",
+   "asset": "assets/sbp__texture__P001_cool_gray_swatch.webp",
+   "desc": "Nét phẩy sợi đúng màu từng shade P001–P006 (trong assets).",
+   "spec": "PNG trong suốt ≤1200 px; dùng nguyên màu.",
+   "when": "Mọi bố cục có tên màu.",
+   "placement": "cạnh sản phẩm hoặc dưới tên màu",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "black_passe_partout",
+   "name": "Khung ảnh viền đen",
+   "type": "frame",
+   "asset": "assets/sbp__element__spec_black_passe_partout.webp",
+   "desc": "Như sbs: khung đen ôm ảnh, nhãn vắt qua mép.",
+   "spec": "#000000; viền ≈36 px @1080; ảnh trước/sau xếp dọc trong cùng khung, cách nhau 24 px.",
+   "when": "Hero, trước/sau, collage.",
+   "placement": "toàn khung hoặc khối ảnh",
+   "svg": "assets/sbp__element__spec_black_passe_partout.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_brow_taper",
+   "name": "Thước độ mảnh sợi mày (SIGNATURE BROW P)",
+   "type": "shape",
+   "asset": "assets/sbp__element__kit_brow_taper.webp",
+   "svg": "assets/sbp__element__kit_brow_taper.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đồ họa 2 nét vuốt thuôn sạch sẽ so sánh đầu mảnh gẩy sợi và bản tán mềm tự nhiên.",
+   "spec": "Nền trắng 1 px, 2 nét vẽ rõ ràng.",
+   "when": "Minh hoạ kích thước đầu chì / đầu chải mày",
+   "placement": "Khu vực thông số kỹ thuật ở lớp L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn đầu cọ (SIGNATURE BROW P)",
+   "type": "label",
+   "asset": "assets/sbp__element__kit_callout_pointer.webp",
+   "svg": "assets/sbp__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px chuẩn editorial Hàn.",
+   "spec": "Trỏ trực tiếp vào đầu chì hoặc đầu spoolie.",
+   "when": "Chú thích thiết kế đầu bút mày trên ảnh cận",
+   "placement": "Trỏ từ sản phẩm sang chữ ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_frame_label",
+   "name": "Ảnh trong khung đen + nhãn tên dòng",
+   "format": "4x5",
+   "ref": "refs/sbp__ref__hero_frame_label.webp",
+   "zones": [
+    {
+     "name": "khung đen",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "#000000"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0444,
+     "y": 0.0296,
+     "w": 0.9111,
+     "h": 0.8,
+     "px": [
+      48,
+      40,
+      984,
+      1080
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "ảnh model/sản phẩm",
+     "layer_note": "Đặt lớp L1 chồng có chủ đích trên 'black frame' (L0)"
+    },
+    {
+     "name": "Nhãn tiêu đề",
+     "x": 0.2,
+     "y": 0.7704,
+     "w": 0.6,
+     "h": 0.1126,
+     "px": [
+      216,
+      1040,
+      648,
+      152
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering signature_brow_pencil_label vắt mép dưới ảnh",
+     "layer_note": "L3 đặt trên: black frame (L0), photo (L1)"
+    }
+   ],
+   "rules": [
+    "Nhãn căn giữa",
+    "Chữ phụ trên dải đen màu trắng/ivory"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1081,
+    1600
+   ]
+  },
+  {
+   "id": "refill_product",
+   "name": "Sản phẩm + badge Refill",
+   "format": "4x5",
+   "ref": "refs/sbp__ref__refill_badge.webp",
+   "zones": [
+    {
+     "name": "ảnh sản phẩm",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.72,
+     "px": [
+      0,
+      0,
+      1000,
+      1152
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "bộ chì + lõi trên nền ấm"
+    },
+    {
+     "name": "Nhãn lõi thay thế",
+     "x": 0.624,
+     "y": 0.4,
+     "w": 0.18,
+     "h": 0.14,
+     "px": [
+      624,
+      640,
+      180,
+      224
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "badge_refill",
+     "layer_note": "L4 đặt trên: product photo (L0)"
+    },
+    {
+     "name": "Dòng thông tin lõi thay thế (refill)",
+     "x": 0.102,
+     "y": 0.8,
+     "w": 0.796,
+     "h": 0.06,
+     "px": [
+      102,
+      1280,
+      796,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'KÈM 1 LÕI THAY THẾ' Constantia caps căn giữa"
+    }
+   ],
+   "rules": [
+    "Badge không che logo trên thân chì"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1600
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1560
+    ]
+   },
+   "ref_size": [
+    1000,
+    1600
+   ]
+  },
+  {
+   "id": "before_after",
+   "name": "Trước / sau trong khung đen",
+   "format": "4x5",
+   "ref": "refs/sbp__ref__before_after_frames.webp",
+   "zones": [
+    {
+     "name": "tiêu đề nhãn",
+     "x": 0.152,
+     "y": 0.0,
+     "w": 0.696,
+     "h": 0.0625,
+     "px": [
+      152,
+      0,
+      696,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "label_notched_slim + headline",
+     "layer_note": "L3 đặt trên: before photo (L0)"
+    },
+    {
+     "name": "ảnh trước (before)",
+     "x": 0.04,
+     "y": 0.0521,
+     "w": 0.92,
+     "h": 0.4375,
+     "px": [
+      40,
+      80,
+      920,
+      672
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh mắt trước, tag TRƯỚC góc dưới-phải"
+    },
+    {
+     "name": "ảnh sau (after)",
+     "x": 0.04,
+     "y": 0.5104,
+     "w": 0.92,
+     "h": 0.4375,
+     "px": [
+      40,
+      784,
+      920,
+      672
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh mắt sau, tag SAU góc trên-trái"
+    }
+   ],
+   "rules": [
+    "Hai ảnh cùng cỡ, cùng góc chụp",
+    "Tag luôn xoay nghiêng, chồng lên mép ảnh"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1536
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1496
+    ]
+   },
+   "ref_size": [
+    1041,
+    1600
+   ]
+  },
+  {
+   "id": "palette_grid",
+   "name": "Bảng màu",
+   "format": "4x5",
+   "ref": "refs/sbp__ref__palette.webp",
+   "zones": [
+    {
+     "name": "nhãn",
+     "x": 0.3333,
+     "y": 0.0415,
+     "w": 0.3333,
+     "h": 0.0593,
+     "px": [
+      360,
+      56,
+      360,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "BẢNG MÀU trong nhãn"
+    },
+    {
+     "name": "phần mở đầu (intro)",
+     "x": 0.1,
+     "y": 0.1185,
+     "w": 0.8,
+     "h": 0.0533,
+     "px": [
+      108,
+      160,
+      864,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "1 dòng body"
+    },
+    {
+     "name": "lưới (grid)",
+     "x": 0.0,
+     "y": 0.2193,
+     "w": 1.0,
+     "h": 0.7807,
+     "px": [
+      0,
+      296,
+      1080,
+      1054
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "ảnh mắt trái + vệt chì phải, [ 0N ] + EN caps + VN nhỏ căn phải"
+    }
+   ],
+   "rules": [
+    "Tên EN theo catalog viết caps",
+    "Tên VN nhỏ ngay dưới"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1377
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chì vỏ trắng sữa, đầu chì dẹt nâu, nắp champagne; bộ Nukki gồm chì + lõi thay",
+  "model": "Như Shaper: model Hàn da sáng, móng nâu mận, mày phẩy sợi",
+  "background": "Kem ấm với bóng cửa sổ; trang trắng; khung đen",
+  "light": "Nắng cửa sổ gắt, tông ấm",
+  "props": "Không props màu; tối giản"
+ },
+ "copy_voice": "VN ngắn, chính xác về nét chì: phẩy sợi, sắc nét, linh động; tên dòng + tên màu EN caps; tên VN nhỏ đi kèm.",
+ "do": [
+  "Dùng lockup PNG cho tên dòng",
+  "Đặt badge + Refill khi nói về bộ sản phẩm",
+  "Ghép màu chì với màu gel cùng số"
+ ],
+ "dont": [
+  "Không dùng màu mauve #A46C68 cho mảng lớn — chỉ badge",
+  "Không gõ lại lockup",
+  "Chỉ dùng claim có trong thiết kế HQ gốc / APPROVED CLAIMS catalog TSV (dịch sang tiếng Việt); không tự thêm claim ngoài nguồn HQ."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/sbp__ref__hero_frame_label.webp",
+   "shows": "ảnh hero khung đen + nhãn SIGNATURE BROW PENCIL (CUT 01_05)"
+  },
+  {
+   "file": "refs/sbp__ref__refill_badge.webp",
+   "shows": "bộ chì + lõi, badge + Refill mauve, dòng KÈM 1 LÕI THAY THẾ (CUT 01_08 + 01_09)"
+  },
+  {
+   "file": "refs/sbp__ref__before_after_frames.webp",
+   "shows": "ảnh trước/sau khung đen + tag TRƯỚC/SAU + nhãn headline (CUT 02_02)"
+  },
+  {
+   "file": "refs/sbp__ref__palette.webp",
+   "shows": "bảng màu [ 0N ] EN caps + VN (CUT 02_06)"
+  },
+  {
+   "file": "refs/sbp__ref__shade_row_pairing.webp",
+   "shows": "hàng màu + dùng kèm màu Shaper (CUT 03_02)"
+  },
+  {
+   "file": "refs/sbp__ref__tip_detail_label.webp",
+   "shows": "nhãn headline + vòng tròn phóng to đầu chì (CUT 01_10)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout hero_frame_label + refill_product",
+    "lettering signature_brow_pencil_label",
+    "element badge_refill",
+    "element shade_stroke P001",
+    "product P001",
+    "type refill line / badge text / shade name EN"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout palette_grid (dọc)",
+    "lettering signature_brow_pencil_label",
+    "element pencil_stroke_pencil (decoration band)",
+    "element shade_stroke P004",
+    "element black_passe_partout",
+    "product P004",
+    "type headline VN in label / body / palette index / shade name EN + VN"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Font gốc lockup SIGNATURE BROW PENCIL không đọc được (vector smart object link ngoài) — cần file vector",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Tên VN P002 trên trang 'Nâu xám' vs TSV 'Xám nâu' — chọn tên nào?",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Hàng màu Pencil ghi 'dùng kèm 01 COOL GRAY' dưới '01 CLEAR' (gel) — xác nhận cặp chuẩn G00x ↔ P00x cho G005/P005 khi G005 không có trong facts",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Không có ảnh model trong kit; template dựng nền ảnh bằng CSS",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Signature Brow Pencil): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lockup 'SIGNATURE / BROW PENCIL' trong nhãn giấy khoét 4 góc lõm (PNG cắt từ trang), vắt qua mép dưới ảnh khun.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #A46C68 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Signature Brow Pencil): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Signature Brow Pencil): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Signature Brow Pencil): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

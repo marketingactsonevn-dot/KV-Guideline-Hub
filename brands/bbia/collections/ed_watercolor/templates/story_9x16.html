@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>ed_watercolor · story_9x16</title>
+<!-- 1080×1920, Blooming Mood (cool) look. All text and key products inside x120–888, y288–1248:
+     logo 306–336 → Blooming Mood for COOL lockup 372–545 (right-aligned) → mood body 566–796 (x ≥ 548)
+     → products 830–1130 in the right column (x 548–888) → frosted Look Item card 1140–1244.
+     Model (width 800 → h 1223, top 545): measured in the image hair top 3 %, eyes 25 %, lips 40 %, chin 47 %,
+     shoulders 55–65 %; face x 30–75 %, hair 15–90 % → canvas: eyes ≈851, lips ≈1034, chin ≈1120,
+     face x ≈60–420, hair x ≤540. So the card sits on neck/shoulders below the chin and nothing covers face or front hair.
+     Image x 0–190 has a hard cut → pushed off the left side (left:-180); bottom row keeps ~35 % alpha → CSS mask fades it.
+     Below 1248 only the model's shoulders fading out and the washes.
+     Warm version: mirror (lockup + body left, model_warm on the right, peach glowing_mood_for_warm,
+     products 04 / 11 / 20 / 22, look_item_warm). -->
+<style>
+@font-face{font-family:"Be Vietnam Pro";font-weight:300;src:url("../../../fonts/BeVietnamPro-Light.ttf")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;src:url("../../../fonts/BeVietnamPro-Regular.ttf")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:500;src:url("../../../fonts/BeVietnamPro-Medium.ttf")}
+:root{--paper:#F9F7F8;--ink:#393435}
+html,body{margin:0;padding:0;background:var(--paper)}
+.c{position:relative;width:1080px;height:1920px;overflow:hidden;background:linear-gradient(180deg,#F9F7F8 0%,#F9F7F8 55%,#F6E6EC 100%);font-family:"Be Vietnam Pro",sans-serif;color:var(--ink)}
+.a{position:absolute;display:block}
+.model{left:-180px;top:545px;width:800px;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
+.body{right:192px;top:566px;margin:0;text-align:right;font-size:32px;font-weight:300;line-height:1.44;letter-spacing:-0.02em;white-space:nowrap}
+.body b{font-weight:500}
+.glow{left:500px;top:820px;width:440px;height:360px;background:radial-gradient(closest-side,rgba(255,255,255,.85),rgba(255,255,255,0))}
+.p{filter:drop-shadow(-2px 3px 6px rgba(99,60,60,.18))}
+.card{left:120px;top:1140px;width:768px;height:104px}
+.li{left:156px;top:1176px;width:170px}
+.div{left:350px;top:1172px;width:1px;height:40px;background:var(--ink);opacity:.6}
+.list{left:372px;top:1168px;font-size:19px;line-height:1.45;letter-spacing:-0.03em;text-transform:uppercase;opacity:.75;white-space:nowrap}
+
+html{overflow:hidden;background:var(--paper);}
+</style>
+</head>
+<body>
+<div class="c">
+  <!-- washes fill the frame edge to edge -->
+  <img class="a" src="../assets/ed_watercolor__element__texture_wash_cool.webp" style="left:330px;top:-120px;width:820px" alt="">
+  <img class="a" src="../assets/ed_watercolor__element__texture_bloom_pink.webp" style="left:-150px;top:-60px;width:460px" alt="">
+  <img class="a" src="../assets/ed_watercolor__element__texture_bloom_peach.webp" style="left:760px;top:1240px;width:420px;transform:rotate(-10deg)" alt="">
+  <img class="a" src="../assets/ed_watercolor__element__texture_bloom_pink.webp" style="left:-120px;top:1460px;width:520px;transform:rotate(14deg)" alt="">
+
+  <img class="a model" src="../assets/ed_watercolor__element__photo_model_cool.webp" alt="">
+
+  <img class="a" src="../../../brand/assets/bbia__logo__black.webp" style="left:486px;top:306px;width:108px" alt="BBIA">
+
+  <img class="a" src="../assets/ed_watercolor__lettering__blooming_mood_for_cool.webp" style="left:288px;top:372px;width:600px" alt="Blooming Mood for COOL">
+  <p class="a body">Sắc hồng nhẹ nhàng<br>như màu nước,<br>bung nở đầy sức sống<br><b>Phong cách trang điểm<br>tông lạnh thanh thoát</b></p>
+
+  <div class="a glow"></div>
+  <img class="a p" src="../assets/ed_watercolor__product__lage23_pink_pastel.webp" style="left:740px;top:850px;width:15px" alt="Last Auto Gel Eyeliner 23 Pink Pastel">
+  <img class="a p" src="../assets/ed_watercolor__product__lage24_rosy_pastel.webp" style="left:757px;top:862px;width:14px" alt="Last Auto Gel Eyeliner 24 Rosy Pastel">
+  <img class="a p" src="../assets/ed_watercolor__product__gt21_bloom.webp" style="left:772px;top:830px;width:100px" alt="Glow Tint 21 Bloom">
+  <img class="a p" src="../assets/ed_watercolor__product__lep05_blooming_drawing.webp" style="left:548px;top:930px;width:260px" alt="Last Eye Palette 05 Blooming Drawing">
+  <img class="a p" src="../assets/ed_watercolor__product__dc12_downy_bloom.webp" style="left:650px;top:1010px;width:190px" alt="Ready To Wear Downy Cheek 12 Downy Bloom">
+
+  <img class="a card" src="../assets/ed_watercolor__element__card_look_item.webp" alt="">
+  <img class="a li" src="../assets/ed_watercolor__lettering__look_item_cool.webp" alt="Look Item">
+  <div class="a div"></div>
+  <div class="a list">Last Eye Palette #05 | Downy Cheek #12<br>Glow Tint #21 | Auto Gel Eyeliner #23 #24</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,1351 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "ogs",
+ "name": "BBIA Over Glaze Stick",
+ "product_type": "lip balm stick (glossy tinted)",
+ "catalog": "BBIA/bbia_over_glaze_stick",
+ "use_when": "Thiết kế ảnh/video cho son bút dưỡng bóng BBIA Over Glaze Stick màu core 01–07; màu 08–09 (Hearting Edition) và 10 (BBIA Taro Edition) đọc thêm collection ed_hearting / ed_taro.",
+ "aliases": [
+  "BBIA Over Glaze Stick",
+  "Over Glaze Stick",
+  "over glaze stick",
+  "OverGlaze Stick",
+  "Over Glaze Stik",
+  "Overglaze stick",
+  "Glaze Stick",
+  "son bút dưỡng bóng BBIA",
+  "son dưỡng bóng Over Glaze Stick",
+  "son thỏi bóng BBIA",
+  "오버 글레이즈 스틱",
+  "삐아 오버 글레이즈 스틱",
+  "ogs",
+  "Tasty Glaze Radiance",
+  "Delicious Color, Easy Glaze",
+  "glaze menu",
+  "bánh tráng gương",
+  "01",
+  "Original Glaze",
+  "01 Original Glaze",
+  "02",
+  "Candy Glaze",
+  "02 Candy Glaze",
+  "03",
+  "Grape Glaze",
+  "03 Grape Glaze",
+  "04",
+  "Fig Glaze",
+  "04 Fig Glaze",
+  "05",
+  "Caramel Glaze",
+  "05 Caramel Glaze",
+  "06",
+  "Choco Glaze",
+  "06 Choco Glaze",
+  "07",
+  "Honey Glaze",
+  "07 Honey Glaze"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Original Glaze",
+   "hex": "#E2E2E0",
+   "hex_from": "research/BBIA/bbia_over_glaze_stick/facts.json shades[01] (catalog)"
+  },
+  {
+   "code": "02",
+   "name": "Candy Glaze",
+   "hex": "#CA8BB1",
+   "hex_from": "research/BBIA/bbia_over_glaze_stick/facts.json shades[02] (catalog)"
+  },
+  {
+   "code": "03",
+   "name": "Grape Glaze",
+   "hex": "#C26580",
+   "hex_from": "research/BBIA/bbia_over_glaze_stick/facts.json shades[03] (catalog)"
+  },
+  {
+   "code": "04",
+   "name": "Fig Glaze",
+   "hex": "#C77873",
+   "hex_from": "research/BBIA/bbia_over_glaze_stick/facts.json shades[04] (catalog)"
+  },
+  {
+   "code": "05",
+   "name": "Caramel Glaze",
+   "hex": "#B5684C",
+   "hex_from": "research/BBIA/bbia_over_glaze_stick/facts.json shades[05] (catalog)"
+  },
+  {
+   "code": "06",
+   "name": "Choco Glaze",
+   "hex": "#663823",
+   "hex_from": "research/BBIA/bbia_over_glaze_stick/facts.json shades[06] (catalog)"
+  },
+  {
+   "code": "07",
+   "name": "Honey Glaze",
+   "hex": "#ECA65B",
+   "hex_from": "research/BBIA/bbia_over_glaze_stick/facts.json shades[07] (catalog)"
+  }
+ ],
+ "story": "Over Glaze Stick được lấy cảm hứng từ những chiếc bánh tráng gương: mỗi màu là một lớp glaze ngọt phủ trên đôi môi — Original, Candy, Grape, Fig, Caramel, Choco, Honey. 'Delicious Color, Easy Glaze': một lớp son bút là môi căng mọng, bóng như lớp phủ đường.",
+ "mood_keywords": [
+  "Ánh gương tráng men",
+  "Bóng mượt kiểu glazed donut",
+  "Thực đơn tráng miệng",
+  "Thỏi bạc ánh chrome",
+  "môi bóng ướt",
+  "Kiểu chữ condensed đậm",
+  "studio nền trắng & xám",
+  "ngọt ngào nhưng đậm chất đồ họa"
+ ],
+ "signature": [
+  "Chữ condensed rất đậm (Impact) cỡ khổng lồ, trắng trên ảnh model: 'Delicious / Color, / Easy Glaze' (Color nghiêng), hoặc khối CAPS 3 dòng canh phải 'DELICIOUS / COLOR, / EASY GLAZE'",
+  "'GLAZE MENU': mỗi màu là một chiếc donut phủ glaze đúng màu, kèm vệt son bóng nhỏ phía sau, tên CAPS Impact đen đè ngang donut và số màu khổng lồ trắng mờ #F5F1F3 lấp ló bên phải",
+  "Thân son chrome bạc dài, nắp vát, chữ BBIA dọc; luôn đi với vệt son bóng hình giọt nước (Nukki texture) cùng màu",
+  "Hệ shade: số 2 chữ số Impact cỡ lớn + tên CAPS Pretendard ExtraBold, cả hai cùng màu shade (01 #B8B8B8 … 07 #F5B326), dòng mô tả vị ngọt đen bên dưới",
+  "Tiêu đề look '#01 ORIGINAL GLAZE LOOK' Impact đen trên vạch highlight màu pastel mờ (70%)",
+  "Nền trắng / xám studio #E1E1E1, mảng hồng #FDCEDA và peach #F8D2C5 sau ảnh môi macro; ghi chú lưu ý trên nền ảnh tối"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189",
+   "what": "VN Description 1000×28130 (PSB 812 MB): hero, key visual, lineup 7 màu, 3 look, 7 dòng shade, glaze menu (donut), unique point, color match, notice; layer exports donut cắt lại bằng psd-tools"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Stick_SKU_01_10_a88df0",
+   "what": "SKU 800×800: lineup e-com 10 thỏi + lockup Official Store (gồm cả 08–10 edition)"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Stick_Swatch_Color_combo_eee97f",
+   "what": "ảnh swatch môi macro color combo (không có chữ)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze Stick/Nukki",
+   "what": "Nukki thỏi son bạc + vệt son bóng 01–07 (5464×8192 / 8192×5464)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze Stick/Description",
+   "what": "Shopee CUT Taro (12/2025) và Short_ver_04 — thuộc Taro Edition (BC2), chỉ xem"
+  },
+  {
+   "file": "research/BBIA/bbia_over_glaze_stick/facts.json",
+   "what": "tên shade, hex, collection (core / Hearting Edition / BBIA Taro Edition)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "chữ",
+   "hex": "#141414",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 메인제품명 / txt / Over Glaze Stick",
+   "use": "tên sản phẩm, headline, tên donut, mô tả"
+  },
+  {
+   "role": "chữ",
+   "hex": "#252525",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 메인제품명 / txt / Tasty Glaze Radiance",
+   "use": "tagline giãn chữ"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#FFFFFF",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 인트로 / Delicious",
+   "use": "display Impact trên ảnh model"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#8E486C",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컬러차트 / glaze menu",
+   "use": "tiêu đề GLAZE MENU (mận)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D0B8C3",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (600,17076), 컬러차트 / Line 1 copy",
+   "use": "đường kẻ ngang sau GLAZE MENU (5 px)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F5F1F3",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컬러차트 / Group 1 / 01 오리지널 글레이즈 / 01",
+   "use": "số màu khổng lồ mờ cạnh donut (chỉ trên nền trắng)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#B8B8B8",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컨셉룩 / 오리지널 글레이즈 룩 / 01",
+   "use": "số + tên shade 01 Original Glaze"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CCADC6",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컨셉룩 / 프레시 글레이즈 룩 / 02",
+   "use": "số + tên shade 02 Candy Glaze"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#BA5491",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컨셉룩 / 프레시 글레이즈 룩 / 03_포도 글레이즈 / 03",
+   "use": "số + tên shade 03 Grape Glaze"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#B65F5C",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컨셉룩 / 프레시 글레이즈 룩 / 04_카라멜 글레이즈 / 04",
+   "use": "số + tên shade 04 Fig Glaze"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D5724C",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컨셉룩 / 스위트 글레이즈 룩 / 05",
+   "use": "số + tên shade 05 Caramel Glaze"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#755135",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컨셉룩 / 스위트 글레이즈 룩 / 06_초코 글레이즈 / 06",
+   "use": "số + tên shade 06 Choco Glaze"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F5B326",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컨셉룩 / 스위트 글레이즈 룩 / 07_허니 글레이즈 / 07",
+   "use": "số + tên shade 07 Honey Glaze"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F2C6A6",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (172,7058), 컨셉룩 / 오리지널 글레이즈 룩 / Rectangle 727 (opacity 70%)",
+   "use": "vạch highlight tiêu đề look #01"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#C5A5B6",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (220,9525), 컨셉룩 / 프레시 글레이즈 룩 / Rectangle 727 (opacity 50%)",
+   "use": "vạch highlight tiêu đề look #02"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#EAB8A4",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (212,13378), 컨셉룩 / 스위트 글레이즈 룩 / Rectangle 727 (opacity 50%)",
+   "use": "vạch highlight tiêu đề look #03"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (30,4000)",
+   "use": "nền chính (lineup, menu, point, notice)"
+  },
+  {
+   "role": "nền",
+   "hex": "#E1E1E1",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (30,2150), 키비주얼 / Rectangle 1",
+   "use": "nền xám studio key visual"
+  },
+  {
+   "role": "nền",
+   "hex": "#FDCEDA",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (30,5300), 글레이즈",
+   "use": "nền hồng section 'Mang đến đôi môi căng mọng'"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8D2C5",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (30,8800), 컨셉룩 / Rectangle 5",
+   "use": "ô ảnh môi trong dòng shade"
+  },
+  {
+   "role": "nền",
+   "hex": "#E4E4E2",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (960,8800), 컨셉룩 / Rectangle 5",
+   "use": "ô sản phẩm + vệt son (01)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCD3C1",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (120,19000), point 01 / Rectangle 726",
+   "use": "khung ảnh unique point"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5CDC1",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (30,22100), 컬러조합 / Rectangle 7 copy",
+   "use": "ô ảnh môi color match"
+  },
+  {
+   "role": "nền",
+   "hex": "#101012",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (30,27100), Notice",
+   "use": "nền ảnh tối của lưu ý (chữ trắng)"
+  },
+  {
+   "role": "nền",
+   "hex": "#D0C1B1",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (217,17522), 컬러차트 / Ellipse 2 (opacity 15%)",
+   "use": "bóng elip dưới donut"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nền studio key visual",
+   "stops": [
+    [
+     "#E1E1E1",
+     0
+    ],
+    [
+     "#E0DFE2",
+     50
+    ],
+    [
+     "#6A6965",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / preview.jpg (30,2150) (30,2900) (980,3500) — xám sáng chuyển tối ở đáy ảnh thỏi son"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Chữ display tiếng Anh (hero)",
+   "font_original": "Impact",
+   "font_kit": "PNG only (lettering delicious_white / color_italic_white / easy_glaze_white); fallback Roboto Bold Condensed",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 248,
+   "tracking": 0,
+   "leading": 0.98,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "trắng trên ảnh model; 'Color,' nghiêng; 'Easy Glaze' 238 px ở đáy ảnh; drop shadow mềm trong gốc",
+   "sample": "Delicious",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 인트로 / Delicious"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (key visual)",
+   "font_original": "Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 78,
+   "tracking": -25,
+   "leading": 1.25,
+   "case": "upper",
+   "color": "#141414",
+   "effects": "2 dòng canh giữa trên nền xám #E1E1E1",
+   "sample": "Sự rạng ngời vô tận\rtan chảy trên đôi môi",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 키비주얼 / Sự rạng ngời vô tận tan chảy trên đôi môi"
+  },
+  {
+   "role": "Tiêu đề phụ (tiếng Anh)",
+   "font_original": "Helvetica57-Condensed",
+   "font_kit": "Roboto Condensed",
+   "font_kit_file": "fonts/Roboto-Condensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": 20,
+   "leading": 1.13,
+   "case": "sentence",
+   "color": "#141414",
+   "effects": "dưới headline VN",
+   "sample": "Intensified radiance melting\ronto the lip,",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 키비주얼 / Intensified radiance melting onto the lip,"
+  },
+  {
+   "role": "Tagline (giãn chữ rộng)",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": 500,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#252525",
+   "effects": "giãn chữ 0.5 em, trên tên sản phẩm",
+   "sample": "Tasty Glaze Radiance",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 메인제품명 / txt / Tasty Glaze Radiance"
+  },
+  {
+   "role": "tên sản phẩm",
+   "font_original": "Pretendard-ExtraBold",
+   "font_kit": "Be Vietnam Pro ExtraBold (hoặc PNG lettering over_glaze_stick_black)",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 86,
+   "tracking": 10,
+   "leading": 1.13,
+   "case": "upper",
+   "color": "#141414",
+   "effects": "canh giữa dưới lineup",
+   "sample": "Over Glaze Stick",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 메인제품명 / txt / Over Glaze Stick"
+  },
+  {
+   "role": "dòng mô tả",
+   "font_original": "Roboto-Medium",
+   "font_kit": "Roboto Medium",
+   "font_kit_file": "fonts/Roboto-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#141414",
+   "effects": "ba từ CAPS ngăn bằng ' l ' thường",
+   "sample": "độc đáo  l  tươi mới  l  ngọt ngào",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 메인제품명 / txt / độc đáo l tươi mới l ngọt ngào"
+  },
+  {
+   "role": "thông số",
+   "font_original": "MyriadPro-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#141414",
+   "effects": "none",
+   "sample": "7 màu / 1.7g",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 메인제품명 / txt / 7 màu / 1.7g"
+  },
+  {
+   "role": "Tiêu đề chính phân mục tiếng Việt",
+   "font_original": "Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -50,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#141414",
+   "effects": "trên nền hồng #FDCEDA",
+   "sample": "Mang đến đôi môi căng mọng\rchỉ với một lớp son",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 글레이즈 / Mang đến đôi môi căng mọng chỉ với một lớp son"
+  },
+  {
+   "role": "Danh sách hashtag",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 10,
+   "leading": 1.8,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "khối nhỏ canh trái trên ảnh model (hero), mỗi hashtag một dòng",
+   "sample": "#Glazing Lip\r#Delicious Glaze",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 인트로 / Mang đến đôi môi căng mọng… #Glazing Lip"
+  },
+  {
+   "role": "Tiêu đề look makeup",
+   "font_original": "Impact",
+   "font_kit": "PNG only (lettering look_01_original_glaze_black); fallback Roboto Bold Condensed",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 81,
+   "tracking": 10,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#141414",
+   "effects": "dòng 2 đặt trên vạch highlight pastel (element look_highlight_bar)",
+   "sample": "#01\rOriginal Glaze look",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컨셉룩 / 오리지널 글레이즈 룩 / #01 Original Glaze look"
+  },
+  {
+   "role": "mã số màu (shade)",
+   "font_original": "Impact",
+   "font_kit": "Roboto Bold Condensed",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 130,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#BA5491",
+   "effects": "màu = palette shade của mã (01 #B8B8B8 … 07 #F5B326); ví dụ là 03",
+   "sample": "03",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컨셉룩 / 프레시 글레이즈 룩 / 03_포도 글레이즈 / 03"
+  },
+  {
+   "role": "Tên màu (shade)",
+   "font_original": "Pretendard-ExtraBold",
+   "font_kit": "Be Vietnam Pro ExtraBold",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49,
+   "tracking": 10,
+   "leading": 2.0,
+   "case": "upper",
+   "color": "#BA5491",
+   "effects": "cùng màu với số; '[Pearl]' sau tên 01 và 05 trong Description (không thuộc tên catalog)",
+   "sample": "Grape Glaze",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컨셉룩 / 프레시 글레이즈 룩 / 03_포도 글레이즈"
+  },
+  {
+   "role": "Mô tả màu (shade)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 0,
+   "leading": 1.67,
+   "case": "sentence",
+   "color": "#141414",
+   "effects": "dưới tên shade, một dòng",
+   "sample": "Hương vị thanh mát của quả nho tươi chín mọng",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컨셉룩 / 프레시 글레이즈 룩 / 03_포도 글레이즈"
+  },
+  {
+   "role": "Nhãn mục (glaze menu)",
+   "font_original": "Helvetica87-CondensedHeavy",
+   "font_kit": "PNG only (lettering glaze_menu_plum); fallback Roboto Bold Condensed",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70,
+   "tracking": 20,
+   "leading": 1.38,
+   "case": "upper",
+   "color": "#8E486C",
+   "effects": "MENU nghiêng; vạch #D0B8C3 chạy tiếp bên phải",
+   "sample": "glaze menu",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컬러차트 / glaze menu"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#141414",
+   "effects": "canh trái dưới GLAZE MENU",
+   "sample": "Màu sắc \"hấp dẫn\", lấy cảm hứng từ lớp phủ tráng gương của\rnhững chiếc bánh ngọt",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컬러차트 / Màu sắc hấp dẫn…"
+  },
+  {
+   "role": "Nhãn biểu đồ tròn rỗng",
+   "font_original": "Impact",
+   "font_kit": "Roboto Bold Condensed (hoặc dùng element glaze_menu_card có sẵn chữ)",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 45,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#141414",
+   "effects": "đè ngang giữa donut",
+   "sample": "Original Glaze",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컬러차트 / Group 1 / 01 오리지널 글레이즈 / txt"
+  },
+  {
+   "role": "Số nền mờ",
+   "font_original": "Impact",
+   "font_kit": "Roboto Bold Condensed",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 162,
+   "tracking": 0,
+   "leading": 0.6,
+   "case": "upper",
+   "color": "#F5F1F3",
+   "effects": "nghiêng nhẹ, nằm dưới-phải donut; chỉ trên nền trắng",
+   "sample": "01",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컬러차트 / Group 1 / 01 오리지널 글레이즈 / 01"
+  },
+  {
+   "role": "Tiêu đề điểm nổi bật",
+   "font_original": "RobotoCondensed-Bold",
+   "font_kit": "Roboto Bold Condensed",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49,
+   "tracking": 0,
+   "leading": 1.78,
+   "case": "upper",
+   "color": "#141414",
+   "effects": "dưới khung ảnh peach",
+   "sample": "BÓNG MƯỢT, KHÔNG BẾT DÍNH",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / point 01 / 글레이지 온 스티키 오프"
+  },
+  {
+   "role": "Nhãn Trước / Sau (Before/After)",
+   "font_original": "RobotoCondensed-Regular / Bold",
+   "font_kit": "Roboto Condensed; Roboto Bold Condensed",
+   "font_kit_file": "fonts/Roboto-Condensed.ttf; fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "trắng trên ảnh môi, góc phải; 'Sau' bold",
+   "sample": "Trước",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / point 02 / Trước"
+  },
+  {
+   "role": "Combo phối màu",
+   "font_original": "Impact (BASE/POINT) + Helvetica57-Condensed (tên shade)",
+   "font_kit": "Roboto Bold Condensed; Roboto Condensed",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf; fonts/Roboto-Condensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 0,
+   "leading": 1.46,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "BASE / POINT CAPS đậm + '02 Candy Glaze' condensed thường; mô tả Pretendard Light 32 px bên dưới",
+   "sample": "BASE  02 Candy Glaze\rPOINT  03 Grape Glaze",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컬러조합 / 2+3호 조합 / txt / base"
+  },
+  {
+   "role": "chú thích màu sáng",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -25,
+   "leading": 1.17,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "dưới combo",
+   "sample": "Cảm giác sảng khoái lan tỏa\rcùng sự tươi mới tột đỉnh",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 컬러조합 / 2+3호 조합 / txt"
+  },
+  {
+   "role": "Cụm chữ display xếp tầng (Key Visual 2)",
+   "font_original": "Impact",
+   "font_kit": "PNG only (lettering delicious_color_easy_glaze_stack_white); fallback Roboto Bold Condensed",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 119,
+   "tracking": 10,
+   "leading": 1.09,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "3 dòng canh phải trên ảnh tối",
+   "sample": "DELICIOUS\rCOLOR,\rEASY GLAZE",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 키비주얼_2 / DELICIOUS COLOR, EASY GLAZE"
+  },
+  {
+   "role": "Nhãn chữ dọc",
+   "font_original": "Helvetica57-Condensed",
+   "font_kit": "Roboto Condensed",
+   "font_kit_file": "fonts/Roboto-Condensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "xoay 90°, mép trái ảnh",
+   "sample": "OVER GLAZE STICK",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 키비주얼_2 / OVER GLAZE STICK"
+  },
+  {
+   "role": "Dòng danh sách màu",
+   "font_original": "Helvetica57-Condensed",
+   "font_kit": "Roboto Condensed",
+   "font_kit_file": "fonts/Roboto-Condensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 10,
+   "leading": 1.36,
+   "case": "title",
+   "color": "#141414",
+   "effects": "ngăn bằng ' l '",
+   "sample": "01. Original Glaze l 02. Candy Glaze l 03. Grape Glaze",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / 키비주얼_2 / 01. Original Glaze l …"
+  },
+  {
+   "role": "Nội dung lưu ý",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": -50,
+   "leading": 1.36,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "trắng trên ảnh tối, 2–3 dòng ở đáy ô",
+   "sample": "Lưu ý: son được thiết kế với một chiều vặn lên,",
+   "from": "BBIA_Over_Glaze_Stick_Description_VIE_full_VN_fb6189 / Notice / 01"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "delicious_color_easy_glaze",
+   "text": "Delicious Color, Easy Glaze",
+   "desc": "Display Impact trắng cỡ khổng lồ chia 3 mảnh trên ảnh model: 'Delicious' (đứng, trên), 'Color,' (nghiêng, lệch phải), 'Easy Glaze' (đáy, gần full width).",
+   "asset": "assets/ogs__lettering__delicious_white.webp",
+   "variants": [
+    "assets/ogs__lettering__color_italic_white.webp",
+    "assets/ogs__lettering__easy_glaze_white.webp",
+    "assets/ogs__lettering__delicious_color_easy_glaze_stack_white.webp"
+   ],
+   "font_original": "Impact 230 / 220 px @1000",
+   "recipe": "Roboto Bold Condensed (gần nhất có VN) 248 px trắng, letter-spacing -0.01em; 'Color,' skewX(-12deg); chỉ đặt trên ảnh tối / ảnh model",
+   "ai_prompt": "Huge white ultra-condensed heavy sans words 'Delicious' 'Color,' (italic) 'Easy Glaze' over a beauty close-up photo, transparent background",
+   "when": "hero, cover, end card trên ảnh",
+   "dont": [
+    "không đặt trên nền trắng",
+    "không đổi màu khác trắng"
+   ],
+   "svg": "assets/ogs__lettering__delicious_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 10 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ogs__lettering__color_italic_white.svg",
+    "assets/ogs__lettering__easy_glaze_white.svg",
+    "assets/ogs__lettering__delicious_color_easy_glaze_stack_white.svg"
+   ],
+   "ink_tone": "light"
+  },
+  {
+   "id": "over_glaze_stick_black",
+   "text": "OVER GLAZE STICK",
+   "desc": "Tên sản phẩm CAPS Pretendard ExtraBold đen #141414, một dòng.",
+   "asset": "assets/ogs__lettering__over_glaze_stick_black.webp",
+   "variants": [],
+   "font_original": "Pretendard-ExtraBold 80 px @1000",
+   "recipe": "Be Vietnam Pro ExtraBold 86 px viết hoa, tracking 10, #141414.",
+   "ai_prompt": "Black bold geometric sans caps 'OVER GLAZE STICK', transparent background",
+   "when": "dưới lineup, header bài sản phẩm",
+   "dont": [
+    "không dùng font serif"
+   ],
+   "svg": "assets/ogs__lettering__over_glaze_stick_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#141414), 10 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  },
+  {
+   "id": "glaze_menu_plum",
+   "text": "GLAZE MENU",
+   "desc": "Nhãn section Helvetica Condensed Heavy mận #8E486C: GLAZE đứng + MENU nghiêng.",
+   "asset": "assets/ogs__lettering__glaze_menu_plum.webp",
+   "variants": [],
+   "font_original": "Helvetica87-CondensedHeavy 65 px @1000",
+   "recipe": "Roboto Bold Condensed 70 px caps #8E486C, chữ MENU skewX(-12deg); vạch #D0B8C3 5 px nối sang phải",
+   "ai_prompt": "Plum condensed heavy caps 'GLAZE MENU' with MENU in italic, transparent background",
+   "when": "bảng màu dạng menu donut",
+   "dont": [
+    "không đổi màu khác mận"
+   ],
+   "svg": "assets/ogs__lettering__glaze_menu_plum.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#8E486C), 7 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "section_titles_black",
+   "text": "UNIQUE POINT / COLOR MATCH",
+   "desc": "Tiêu đề section: từ đầu condensed medium + từ sau Impact đậm (MATCH nghiêng).",
+   "asset": "assets/ogs__lettering__unique_point_black.webp",
+   "variants": [
+    "assets/ogs__lettering__color_match_black.webp"
+   ],
+   "font_original": "Helvetica67-CondensedMedium 90 + Impact 85 px @1000",
+   "recipe": "Roboto Condensed 97 px + Roboto Bold Condensed 92 px viết hoa, #141414.",
+   "ai_prompt": "Black condensed caps 'UNIQUE POINT' with POINT heavier, transparent background",
+   "when": "đầu section điểm nổi bật / phối màu",
+   "dont": [
+    "không gõ tiếng Việt vào PNG này"
+   ],
+   "svg": "assets/ogs__lettering__unique_point_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#141414), 7 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ogs__lettering__color_match_black.svg"
+   ],
+   "ink_tone": "dark"
+  },
+  {
+   "id": "look_title",
+   "text": "#01 ORIGINAL GLAZE LOOK",
+   "desc": "Tiêu đề look 2 dòng Impact đen, dòng 2 nằm trên vạch highlight pastel.",
+   "asset": "assets/ogs__lettering__look_01_original_glaze_black.webp",
+   "variants": [],
+   "font_original": "Impact 75 px @1000",
+   "recipe": "Roboto Bold Condensed 81 px caps #141414; vạch highlight rộng = chữ + 34 px, cao 53 px, màu pill theo look, opacity .5–.7, nằm sau nửa dưới dòng 2",
+   "ai_prompt": "Black condensed heavy caps '#01 ORIGINAL GLAZE LOOK' over a pale peach highlighter stroke, transparent background",
+   "when": "mở mỗi look",
+   "dont": [
+    "không dùng cho tên shade"
+   ],
+   "svg": "assets/ogs__lettering__look_01_original_glaze_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#141414), 13 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "donut_glaze",
+   "name": "Donut glaze theo màu",
+   "type": "sticker",
+   "asset": "assets/ogs__element__donut_01_original_glaze.webp",
+   "desc": "Donut phủ lớp glaze bóng đúng màu shade (01–07, file ogs__element__donut_0N_<shade>.png), có vệt sáng trắng của lớp glaze tràn nhẹ ra viền.",
+   "spec": "~260×270 @1000; đặt trên nền trắng/xám rất nhạt (vệt sáng trắng ở viền sẽ lộ trên nền màu); bóng elip #D0C1B1 15% dưới đáy 159×40",
+   "when": "glaze menu, bảng màu, sticker trang trí",
+   "placement": "lưới 2 cột (Description) hoặc 3 cột (story)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "glaze_menu_card",
+   "name": "Thẻ glaze menu",
+   "type": "card",
+   "asset": "assets/ogs__element__glaze_menu_card_01_original_glaze.webp",
+   "desc": "Donut + vệt son bóng nhỏ phía sau-phải + tên CAPS đè ngang + số mờ #F5F1F3 khổng lồ (file ogs__element__glaze_menu_card_0N_<shade>.png). Chữ đã nằm trong PNG.",
+   "spec": "~360×285 @1000; nền trắng bắt buộc (số mờ biến mất trên nền màu)",
+   "when": "bảng 7 màu dạng menu",
+   "placement": "lưới, cách nhau ~300 px dọc @1000",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "look_highlight_bar",
+   "name": "Vạch highlight tiêu đề look",
+   "type": "shape",
+   "asset": "assets/ogs__element__spec_look_highlight_bar.webp",
+   "desc": "Vạch chữ nhật phẳng màu pastel mờ sau nửa dưới dòng tên look.",
+   "spec": "@1080: cao 53 px, rộng = chữ + 34 px; #F2C6A6 70% (#01), #C5A5B6 50% (#02), #EAB8A4 50% (#03); không bo góc",
+   "when": "tiêu đề look",
+   "placement": "sau dòng 2, lệch xuống 60% chiều cao chữ",
+   "svg": "assets/ogs__element__spec_look_highlight_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_row",
+   "name": "Dòng shade",
+   "type": "card",
+   "asset": "assets/ogs__element__spec_shade_row.webp",
+   "desc": "Số Impact + tên CAPS cùng màu shade + mô tả đen ở trên; dưới là hai ô: ảnh môi (trái, nền #F8D2C5) và thỏi son trên vệt son bóng (phải).",
+   "spec": "@1080: header cao 107 px (số 130 px tại x 64; tên 49 px tại x 232); ô trái 686×496, ô phải 401×496, khe 0; thỏi son đặt chéo trong ô phải",
+   "when": "giới thiệu từng màu",
+   "placement": "full width, xếp dọc",
+   "svg": "assets/ogs__element__spec_shade_row.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "chrome_lineup",
+   "name": "Lineup thỏi chrome",
+   "type": "pattern",
+   "asset": "assets/ogs__element__spec_chrome_lineup.webp",
+   "desc": "7 thỏi son bạc đứng thẳng, mở nắp, thứ tự 01→07, đều nhau trên nền trắng.",
+   "spec": "@1080: thỏi rộng 86 px, khoảng cách 103 px, cao 740 px; tên + tagline canh giữa bên dưới",
+   "when": "giới thiệu dòng",
+   "placement": "giữa trang",
+   "svg": "assets/ogs__element__spec_chrome_lineup.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "donut_candy_glaze_hq",
+   "name": "Element bánh donut phủ bóng (HQ)",
+   "type": "sticker",
+   "asset": "assets/ogs__element__donut_02_candy_glaze.webp",
+   "desc": "Minh hoạ bánh donut phủ glaze cắt từ PSD Over Glaze Stick HQ.",
+   "spec": "Prop phụ cạnh thỏi son ở lớp L2; tỷ lệ nhỏ hơn sản phẩm.",
+   "when": "Cảm hứng phủ bóng ngọt ngào của Over Glaze Stick",
+   "placement": "Cạnh chân sản phẩm hoặc góc nền trống",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_glass_slider",
+   "name": "Thanh trượt kính mờ độ mịn (OVER GLAZE STICK)",
+   "type": "shape",
+   "asset": "assets/ogs__element__kit_glass_slider.webp",
+   "svg": "assets/ogs__element__kit_glass_slider.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh trượt kính mờ chuẩn Hàn mô tả độ tán êm mịn tự nhiên.",
+   "spec": "Nét mảnh 1–1.2 px, bám sát bảng màu thật của unit.",
+   "when": "Chứa ảnh cận má / thông số chất phấn trên Feed 4:5",
+   "placement": "Chính giữa hoặc dưới mô tả ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (OVER GLAZE STICK)",
+   "type": "bar",
+   "asset": "assets/ogs__element__kit_shade_index_bar.webp",
+   "svg": "assets/ogs__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45°.",
+   "spec": "Góc vuông 0 px, dễ đọc ở cỡ nhỏ.",
+   "when": "Chú thích màu má hồng trên bài swatch và sàn TMĐT",
+   "placement": "Chân khung bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Cấu trúc trang mô tả sản phẩm (VN)",
+   "format": "detail_1000w",
+   "ref": "refs/ogs__ref__hero_delicious_color.webp",
+   "zones": [
+    {
+     "name": "Video chủ đạo + Giới thiệu",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1000,
+      1536
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh cận mặt model full-bleed"
+    },
+    {
+     "name": "Tiêu đề trên",
+     "x": 0.102,
+     "y": 0.0208,
+     "w": 0.858,
+     "h": 0.1354,
+     "px": [
+      102,
+      32,
+      858,
+      208
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Display title trắng Delicious",
+     "layer_note": "L3 đặt trên: hero video + intro (L0)"
+    },
+    {
+     "name": "Tiêu đề phụ",
+     "x": 0.43,
+     "y": 0.1562,
+     "w": 0.53,
+     "h": 0.151,
+     "px": [
+      430,
+      240,
+      530,
+      232
+     ],
+     "grid_cols": "col 6–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Display title nghiêng trắng Color,",
+     "layer_note": "L3 đặt trên: hero video + intro (L0)"
+    },
+    {
+     "name": "body",
+     "x": 0.648,
+     "y": 0.5104,
+     "w": 0.312,
+     "h": 0.1198,
+     "px": [
+      648,
+      784,
+      312,
+      184
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Copy ngắn và hashtag #GLAZING LIP #DELICIOUS GLAZE #7DAY GLAZE",
+     "layer_note": "L3 đặt trên: hero video + intro (L0)"
+    },
+    {
+     "name": "Tiêu đề phía dưới",
+     "x": 0.04,
+     "y": 0.849,
+     "w": 0.92,
+     "h": 0.1302,
+     "px": [
+      40,
+      1304,
+      920,
+      200
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Display title trắng dưới cùng Easy Glaze",
+     "layer_note": "L3 đặt trên: hero video + intro (L0)"
+    }
+   ],
+   "rules": [
+    "Tông trắng/xám là chính; màu chỉ đến từ shade và ảnh",
+    "Display EN Impact chỉ trên ảnh"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1536
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1496
+    ]
+   },
+   "ref_size": [
+    1000,
+    1534
+   ]
+  },
+  {
+   "id": "feed_shade_menu",
+   "name": "Feed 4:5 — một màu kiểu glaze menu",
+   "format": "4x5",
+   "ref": "refs/ogs__ref__glaze_menu_donuts.webp",
+   "zones": [
+    {
+     "name": "phần đầu (header)",
+     "x": 0.0667,
+     "y": 0.0296,
+     "w": 0.8333,
+     "h": 0.1126,
+     "px": [
+      72,
+      40,
+      900,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "GLAZE MENU, gạch ngang và mô tả 2 dòng"
+    },
+    {
+     "name": "Thẻ menu",
+     "x": 0.1,
+     "y": 0.1719,
+     "w": 0.7778,
+     "h": 0.7763,
+     "px": [
+      108,
+      232,
+      840,
+      1048
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Lưới 2 cột 7 món donut tráng gương + vệt son + tên màu 01–07"
+    }
+   ],
+   "rules": [
+    "Card cần nền trắng",
+    "Chỉ một shade mỗi bài"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1500
+   ]
+  },
+  {
+   "id": "story_lineup",
+   "name": "Story 9:16 — lineup 7 thỏi chrome",
+   "format": "9x16",
+   "ref": "refs/ogs__ref__lineup_name_block.webp",
+   "zones": [
+    {
+     "name": "dàn sản phẩm (lineup)",
+     "x": 0.1222,
+     "y": 0.0296,
+     "w": 0.7556,
+     "h": 0.637,
+     "px": [
+      132,
+      32,
+      816,
+      688
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "8 thỏi son chrome xếp hàng dọc (1 đóng nắp + 7 mở nắp)"
+    },
+    {
+     "name": "Logo + Tên",
+     "x": 0.1,
+     "y": 0.7333,
+     "w": 0.8,
+     "h": 0.1111,
+     "px": [
+      108,
+      792,
+      864,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tasty Glaze Radiance + OVER GLAZE STICK"
+    },
+    {
+     "name": "mặt nền (floor)",
+     "x": 0.2778,
+     "y": 0.8593,
+     "w": 0.4444,
+     "h": 0.0963,
+     "px": [
+      300,
+      928,
+      480,
+      104
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ĐỘC ĐÁO | TƯƠI MỚI | NGỌT NGÀO và 7 màu / 1.7g"
+    }
+   ],
+   "rules": [
+    "Chữ và sản phẩm trong x 120–888, y 288–1248; nhóm sản phẩm ≥ 620 px, khối chữ + sản phẩm phủ ≥ 70% chiều cao box",
+    "Donut chỉ trên nền trắng/xám rất nhạt"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1100
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki thỏi chrome bạc mở nắp, thỏi son vát; đứng thẳng hoặc chéo 30–40° trên vệt son bóng cùng màu",
+  "model": "nữ Hàn môi căng bóng ướt, close-up mặt hoặc macro môi; makeup trong",
+  "background": "trắng, xám studio, hồng #FDCEDA, peach #F8D2C5",
+  "light": "studio sáng, highlight trắng sắc trên môi và thân chrome",
+  "props": "donut phủ glaze, vệt son, mật ong/caramel chảy (key visual)"
+ },
+ "copy_voice": "VN ngắn, ví màu son với món ngọt ('Mật ong vàng óng, sánh dẻo và ngọt ngào'); giữ EN cho tên line, tên shade, 'Delicious Color, Easy Glaze', 'Tasty Glaze Radiance', 'GLAZE MENU'; headline VN viết CAPS.",
+ "do": [
+  "Mỗi shade xuất hiện với màu chữ riêng của nó (palette shade)",
+  "Dùng donut/menu card trên nền trắng",
+  "Thỏi son luôn kèm vệt son bóng cùng màu"
+ ],
+ "dont": [
+  "Không dùng nền tối cho bài màu core (trừ ảnh key visual có sẵn)",
+  "Không dùng hình Taro (chữ kim loại TARO EDITION, khung cửa sổ Mac) — thuộc ed_taro",
+  "Không ghi '[Pearl]' như một phần tên shade",
+  "Không thêm %, so sánh hay kết quả kiểm nghiệm"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ogs__ref__hero_delicious_color.webp",
+   "shows": "hero: Delicious / Color, / Easy Glaze trắng trên ảnh model, hashtag"
+  },
+  {
+   "file": "refs/ogs__ref__key_visual_radiance.webp",
+   "shows": "key visual xám: headline VN CAPS + EN condensed + thỏi son chảy"
+  },
+  {
+   "file": "refs/ogs__ref__lineup_name_block.webp",
+   "shows": "lineup 7 thỏi chrome + khối tên"
+  },
+  {
+   "file": "refs/ogs__ref__glazing_block.webp",
+   "shows": "section hồng: headline CAPS + ảnh môi + vệt son"
+  },
+  {
+   "file": "refs/ogs__ref__look_title_bar.webp",
+   "shows": "tiêu đề look trên vạch highlight + ảnh model"
+  },
+  {
+   "file": "refs/ogs__ref__shade_rows_02_04.webp",
+   "shows": "dòng shade 02–04: số + tên màu shade, ô môi + ô thỏi trên vệt son"
+  },
+  {
+   "file": "refs/ogs__ref__glaze_menu_donuts.webp",
+   "shows": "GLAZE MENU: 7 donut 2 cột"
+  },
+  {
+   "file": "refs/ogs__ref__unique_point.webp",
+   "shows": "UNIQUE POINT: khung peach, headline Roboto Condensed, trước/sau"
+  },
+  {
+   "file": "refs/ogs__ref__color_match.webp",
+   "shows": "COLOR MATCH: ảnh môi + 2 vệt son + BASE/POINT"
+  },
+  {
+   "file": "refs/ogs__ref__key_visual_2_stack.webp",
+   "shows": "ảnh tối + khối DELICIOUS COLOR, EASY GLAZE canh phải + list shade"
+  },
+  {
+   "file": "refs/ogs__ref__notice_grid.webp",
+   "shows": "NOTICE: lưới ảnh tối chữ trắng"
+  },
+  {
+   "file": "refs/ogs__ref__sku_ecom_lineup_01_10.webp",
+   "shows": "SKU e-com: lockup Official Store + 10 thỏi (gồm edition)"
+  },
+  {
+   "file": "refs/ogs__ref__swatch_color_combo_lip.webp",
+   "shows": "ảnh swatch môi macro"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering over_glaze_stick_black",
+    "element glaze_menu_card",
+    "product 03 + texture",
+    "type shade number/name",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering over_glaze_stick_black",
+    "element chrome_lineup (7 thỏi)",
+    "type shade number",
+    "element donut_glaze (trang trí sàn)",
+    "product textures",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Impact / Helvetica Condensed (gốc) không có trong kit và không đủ tiếng Việt: chữ display EN ship PNG, gõ lại thì dùng Roboto Bold Condensed / Roboto Condensed. Xác nhận font thay thế cho chữ Việt condensed.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Pretendard thay bằng Be Vietnam Pro; MyriadPro (spec) thay bằng Be Vietnam Pro Regular.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "Description ghi '[Pearl]' sau Original Glaze và Caramel Glaze — có đưa vào nhãn shade trên thiết kế mới không?",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Thư mục Description trên SSD chỉ có bản cắt Shopee Taro + Short_ver_04 (Taro); chưa có bản ngắn/banner riêng cho core.",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Catalog xếp 01–09 là 'Lip Filler', 10 là 'Lipstick' (SUB CAT.) — chỉ là phân loại sàn hay cần thể hiện trên thiết kế?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Over Glaze Stick): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Chữ condensed rất đậm (Impact) cỡ khổng lồ, trắng trên ảnh model: 'Delicious / Color, / Easy Glaze' (Color ngh.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #F5B326 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Over Glaze Stick): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Over Glaze Stick): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Over Glaze Stick): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

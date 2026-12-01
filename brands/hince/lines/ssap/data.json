@@ -1,0 +1,1229 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "ssap",
+ "name": "hince Second Skin Airy Powder",
+ "catalog": "hince/hince_second_skin_airy_powder",
+ "product_type": "pressed setting powder (phấn phủ)",
+ "use_when": "Thiết kế ảnh/video cho phấn phủ hince Second Skin Airy Powder, 2 màu AP001 Lavender và AP002 Beige (lettering 'airy fix', bông phấn Airy Powder).",
+ "aliases": [
+  "Second Skin Airy Powder",
+  "hince Second Skin Airy Powder",
+  "Airy Powder",
+  "airy powder hince",
+  "Second Skin Airy",
+  "airy fix",
+  "Airy Fix",
+  "Feathery Powder",
+  "#FeatheryPowder",
+  "phấn phủ hince",
+  "phấn phủ Airy Powder",
+  "phấn phủ nhẹ như lông vũ",
+  "phấn phủ kiềm dầu hince",
+  "phấn phủ có màu hince",
+  "phấn nén hince",
+  "phấn phủ nén hince",
+  "phan phu hince",
+  "세컨스킨 에어리 파우더",
+  "에어리 파우더",
+  "ssap",
+  "AP001",
+  "AP001 Lavender",
+  "01 Lavender",
+  "Lavender",
+  "lavendar",
+  "lavander",
+  "tím lavender",
+  "oải hương",
+  "AP002",
+  "AP002 Beige",
+  "02 Beige",
+  "Beige",
+  "màu be",
+  "Airy Powder Puff",
+  "bông phấn Airy Powder",
+  "Blur Fix",
+  "Tone Cover",
+  "Correcting Color"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "AP001",
+   "name": "Lavender",
+   "hex": "#E0D7DF",
+   "hex_from": "research/hince/hince_second_skin_airy_powder/facts.json (catalog)",
+   "undertone": "Cool",
+   "desc_vn": "Làm sáng làn da xỉn màu với sắc hoa oải hương nhẹ nhàng",
+   "desc_vn_from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / l",
+   "accent_hex": "#C4AFC3",
+   "accent_hex_from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / l (bold run 'sắc hoa oải hương')"
+  },
+  {
+   "code": "AP002",
+   "name": "Beige",
+   "hex": "#F1D0B4",
+   "hex_from": "research/hince/hince_second_skin_airy_powder/facts.json (catalog)",
+   "undertone": "Neutral",
+   "desc_vn": "Che phủ các vùng da không đều màu với sắc be tự nhiên",
+   "desc_vn_from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / b ('hoàn hảo' dropped: claim)",
+   "accent_hex": "#E4BE9F",
+   "accent_hex_from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / b (bold run 'sắc be tự nhiên')"
+  }
+ ],
+ "shades_note": "Code is written 'AP001' on SKU (Constantia + Constantia Bold) and '01' / '02' on Description rows ('01  Lavender'). Both shades share the same powder-pink compact; only the pan colour differs. Long_04 tags: Lavender 'Dành cho da xỉn', Beige 'Uneven complexion'.",
+ "story": "Second Skin Airy Powder là phấn phủ nén siêu nhẹ 'như lông vũ' của hince, cố định lớp nền và làm mờ tự nhiên, có 2 màu AP001 Lavender (làm sáng da xỉn) và AP002 Beige (đều màu tự nhiên). Thế giới hình ảnh mềm và bồng bềnh: nền trắng ánh tím hồng, hộp phấn tròn màu hồng phấn, lettering serif mảnh 'airy fix' màu hồng, tiêu đề Constantia và các điểm nhấn màu tím phong lan #CA8EB4.",
+ "mood_keywords": [
+  "thoáng nhẹ",
+  "Nhẹ tựa lông vũ",
+  "lấy nét mềm mờ",
+  "Hồng tím lilac",
+  "mịn lì như phấn",
+  "nhẹ tênh",
+  "tĩnh lặng, thanh bình"
+ ],
+ "signature": [
+  "Lettering 'airy fix': font serif mảnh tương phản cao có nét đuôi uốn dài, màu hồng dịu #E793B5, đặt cỡ lớn trên nền ảnh mẫu mềm mại (Short 1, Long 01).",
+  "Hộp phấn tròn hồng phấn (nắp #D5C3CB) trên nền trắng lilac #FBF6F8 / #F7F1F4, dải mauve #D2BEC9 và hồng #F1CED5",
+  "Constantia everywhere for titles: caps bold 'CHẠM NHẸ NHÀNG', regular 'Blur Fix', pink italic caps 'LỚP NỀN NHƯ LÀN DA THỨ HAI', charcoal #3D3A39 or orchid #CA8EB4",
+  "Chữ 'POINT 1' trắng dùng font Constantia Bold đặt trên mảng hồng làm mờ mềm (không dùng pill viền cứng).",
+  "Hai màu đặt cạnh nhau: hộp phấn mở nắp + ảnh cắt phấn nghiền, chữ '01  Lavender' / '02  Beige' font Constantia với từ khóa tô màu nhấn của từng shade (#C4AFC3 / #E4BE9F).",
+  "Dùng màu tím lan Orchid #CA8EB4 cho toàn bộ điểm nhấn nhỏ: thanh AFTER, nhãn viên thuốc, 'Color Chart' và các từ khóa nhấn mạnh."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3",
+   "what": "Short Description PSB, 8 artboards 800×800: 70 text layers (fonts, sizes, colours), 119 exports (airy fix vector, POINT blob, panel shapes)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Airy Powder/Description/hince_Second_Skin_Airy_Powder_Description_VIE_Long_Ver_01..08.png",
+   "what": "Long Description pages 2000 wide (layout, 'airy fix' at 1385 px keyed for the lettering asset); the Long PSB (2.5 GB) was not extracted"
+  },
+  {
+   "file": "research/_psd/hince/hince_Second_Skin_Airy_Powder_Description_VIE_Long_Ver_f727c7",
+   "what": "PDF of the Long Description (outlined, 0 texts)"
+  },
+  {
+   "file": "research/_psd/hince/hince_Second_Skin_Airy_Powder_SKU_02_800x800_e406f1",
+   "what": "SKU shade label 'AP001 / Lavender' Constantia 32 + Constantia-Bold 47 #9D8197"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Airy Powder/Nukki",
+   "what": "per-shade compact + texture cut-outs; shade-unconfirmed closed lid and puff"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Airy Powder/Description/hince_Second_Skin_Airy_Powder_Description_VIE_1..8.jpg",
+   "what": "Short Description composites (refs)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FBF6F8",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / bg / Rectangle 7",
+   "use": "Nền Color Chart, nền sáng chính"
+  },
+  {
+   "role": "nền",
+   "hex": "#F7F1F4",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 4 / bg / Rectangle 8",
+   "use": "Nền trang Point"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCD8DA",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 5 / bg / Rectangle 8",
+   "use": "Nền xám tím mauve (Blur Fix)"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1CED5",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 8 / 1 / Rectangle 604",
+   "use": "nền kết màu hồng"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFF8FC",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 7 / Group 31 / Rectangle 605",
+   "use": "Nền thẻ loại da"
+  },
+  {
+   "role": "khung bảng (panel)",
+   "hex": "#D2BEC9",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 2 / T / Rectangle 18",
+   "use": "dải màu mauve dưới 3 điểm nổi bật"
+  },
+  {
+   "role": "khung bảng (panel)",
+   "hex": "#E9D7E4",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 8 / Rectangle 602",
+   "use": "Khung kết quả thử nghiệm"
+  },
+  {
+   "role": "sản phẩm",
+   "hex": "#D5C3CB",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / Shape 1 (compact export, mode)",
+   "use": "Hồng vỏ phấn — tuyệt đối không đổi màu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#CA8EB4",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / 'Color Chart'; 3 / BnA / 564 20 (SAU bar); 6 / 퍼프 / 578 (label pill)",
+   "use": "Tiêu đề, thanh AFTER, nhãn pill, điểm nhấn"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#BA82A5",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 6 / 하우투 / 'Bước 1'",
+   "use": "Nhãn các bước"
+  },
+  {
+   "role": "chữ đồ họa (lettering)",
+   "hex": "#E793B5",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 1 / smart object 'A 2044C' (airy fix) fill",
+   "use": "Chữ Airy Fix"
+  },
+  {
+   "role": "chữ",
+   "hex": "#3D3A39",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 4 / 'CHẠM NHẸ NHÀNG' + body",
+   "use": "Tiêu đề và thân bài trên nền sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#998591",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 7 / T / 'Trải nghiệm sự hoàn hảo…'",
+   "use": "Chữ phụ màu xám tím mauve dịu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#9D8197",
+   "from": "hince_Second_Skin_Airy_Powder_SKU_02_800x800_e406f1 / 'AP001 Lavender'",
+   "use": "Nhãn màu SKU"
+  },
+  {
+   "role": "thanh (bar)",
+   "hex": "#EEE2EE",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / BnA / 564 21",
+   "use": "TRƯỚC bar"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C4AFC3",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / l bold run",
+   "use": "Màu nhấn Lavender"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E4BE9F",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / b bold run",
+   "use": "Màu nhấn Beige"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E0D7DF",
+   "from": "facts.json AP001",
+   "use": "AP001 Lavender"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F1D0B4",
+   "from": "facts.json AP002",
+   "use": "AP002 Beige"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "lilac_to_pink_ground",
+   "stops": [
+    [
+     "#F7F1F4",
+     0
+    ],
+    [
+     "#F1CED5",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "template ground made of the two sampled grounds (Short 4 bg #F7F1F4 → Short 8 bg #F1CED5); the source photos fade the same way (Short 8 Layer 514)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề sản phẩm (serif)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 74.0,
+   "tracking": -20,
+   "leading": 1.18,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "white on photo; #3D3A39 on light grounds",
+   "sample": "Second Skin Airy Powder",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 2 / T (54.8 px at 800)"
+  },
+  {
+   "role": "Hashtag dẫn (kicker)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.1,
+   "tracking": -25,
+   "leading": 1.23,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "Akkurat has no Vietnamese",
+   "sample": "#Feathery Powder",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 2 / T (26 px at 800)"
+  },
+  {
+   "role": "phụ (sub)",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.7,
+   "tracking": -25,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#998591",
+   "effects": "white on photo",
+   "sample": "Trải nghiệm sự hoàn hảo thoải mái như chính làn da của bạn",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 7 / T and 2 / T (22 px at 800)"
+  },
+  {
+   "role": "Câu hỏi in nghiêng",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44.6,
+   "tracking": -25,
+   "leading": 1.64,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "on the mauve band / photo",
+   "sample": "Điểm khác biệt là gì?",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 2 (33 px at 800)"
+  },
+  {
+   "role": "Tiêu đề bảng màu / biểu đồ",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 57.0,
+   "tracking": 0,
+   "leading": 1.37,
+   "case": "title",
+   "color": "#CA8EB4",
+   "effects": "none",
+   "sample": "Color Chart",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 (42.2 px at 800)"
+  },
+  {
+   "role": "Tiêu đề chính màu hồng (chữ nghiêng)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 68.3,
+   "tracking": -20,
+   "leading": 1.28,
+   "case": "upper",
+   "color": "#CA8EB4",
+   "effects": "none",
+   "sample": "LỚP NỀN NHƯ LÀN DA THỨ HAI",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 7 / T (50.6 px at 800)"
+  },
+  {
+   "role": "Tiêu đề điểm nhấn (in hoa)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 56.0,
+   "tracking": -50,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#3D3A39",
+   "effects": "Regular weight for title-case titles ('Blur Fix', 'BÔNG PHẤN AIRY POWDER')",
+   "sample": "CHẠM NHẸ NHÀNG",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 4 - size estimated from the layer bbox (378×44 at 800; meta says 14.3 px, the layer transform is not recorded)"
+  },
+  {
+   "role": "Nội dung điểm nổi bật",
+   "font_original": "NotoSansCJKkr-Regular / Bold",
+   "font_kit": "Noto Sans Regular / Bold",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf; fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": -10,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#3D3A39",
+   "effects": "second line Bold",
+   "sample": "Bột siêu nhẹ chỉ loại bỏ lượng dầu thừa",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 4 (20 px at 800)"
+  },
+  {
+   "role": "Nhãn POINT",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24.3,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on element point_soft_blob",
+   "sample": "POINT 1",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 4 (18 px at 800)"
+  },
+  {
+   "role": "Tên màu (shade)",
+   "font_original": "Akkurat (number) + Constantia (name)",
+   "font_kit": "Be Vietnam Pro Regular + Constantia Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44.6,
+   "tracking": 5,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#3D3A39",
+   "effects": "number '01' at 0.55 of the name size, 2 spaces before the name",
+   "sample": "01  Lavender",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / l - size estimated from bbox (145×24 at 800; meta 7.7 px unscaled)"
+  },
+  {
+   "role": "Mô tả màu (shade)",
+   "font_original": "NotoSansCJKkr-Regular / Bold",
+   "font_kit": "Noto Sans Regular / Bold",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf; fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": 0,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#3D3A39",
+   "effects": "key words Bold in the shade accent (#C4AFC3 / #E4BE9F) - too light on white, templates keep the accent as an underline",
+   "sample": "Làm sáng làn da xỉn màu với sắc hoa oải hương nhẹ nhàng",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 3 / l - size estimated from bbox (224×42 for 2 lines at 800), set to the point body size"
+  },
+  {
+   "role": "Nhãn màu SKU",
+   "font_original": "Constantia / Constantia-Bold",
+   "font_kit": "Constantia Regular / Bold",
+   "font_kit_file": "fonts/constan.ttf; fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 63.5,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#9D8197",
+   "effects": "code line Constantia 43.2 px above the bold name",
+   "sample": "AP001 / Lavender",
+   "from": "hince_Second_Skin_Airy_Powder_SKU_02_800x800_e406f1 (32 + 47 px at 800)"
+  },
+  {
+   "role": "Chú thích nổi bật",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.1,
+   "tracking": -25,
+   "leading": 1.54,
+   "case": "sentence",
+   "color": "#3D3A39",
+   "effects": "product name run in #CA8EB4",
+   "sample": "Nếu bạn có bất kỳ mối lo ngại nào trong số này",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 8 / 1 (26 px at 800)"
+  },
+  {
+   "role": "Nhãn bước (step)",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20.3,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#BA82A5",
+   "effects": "step body Noto Sans 17.6 px #212121 below",
+   "sample": "Bước 1",
+   "from": "Skin_Airy_Powder_Description_VIE_Airy_Powder_Short_VN_nh_Ch_nh_800x800_eb8ef3 / 6 / 하우투 (15 px at 800)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "airy_fix",
+   "text": "airy fix",
+   "desc": "Chữ thiết kế của dòng: serif thường nét mảnh tương phản cao, đuôi lượn dài ở chữ 'y', chữ 'f' cao; màu hồng dịu phẳng. Đặt cỡ lớn ở phần trên hoặc dưới ảnh người mẫu tông dịu.",
+   "asset": "assets/ssap__lettering__airy_fix_pink.webp",
+   "variants": [
+    "assets/ssap__lettering__airy_fix_white.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Smart Object trong PSB bản Short 'A 2044C', kích thước 360×131 ở khổ 800 px; bản Long 01 ở 1385 px)",
+   "recipe": "Asset tách nền alpha từ Long_Ver_01.png (rộng 2000 px), tô màu vector PSD #E793B5. Không có font khớp trong kit — tuyệt đối không gõ lại.",
+   "ai_prompt": "The words 'airy fix' in lower case, very thin high-contrast didone serif, long swash tail on the y, flat soft pink #E793B5, transparent background",
+   "when": "Hero dòng sản phẩm, cover, ảnh launch.",
+   "dont": [
+    "Không bao giờ gõ lại chữ.",
+    "Bản màu hồng đặt trên nền sáng; bản màu trắng chỉ dùng trên ảnh chụp hoặc nền #CA8EB4.",
+    "Giữ đây là chữ lớn nhất trên trang"
+   ],
+   "svg": "assets/ssap__lettering__airy_fix_pink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E793B5), 16 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ssap__lettering__airy_fix_white.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "point_soft_blob",
+   "name": "Khối mềm POINT",
+   "type": "badge",
+   "asset": "assets/ssap__element__point_soft_blob.webp",
+   "desc": "Hình oval hồng dịu làm mờ đặt sau 'POINT 1'.",
+   "spec": "119×63 ở khổ 800 → khoảng 161×85 ở khổ 1080; nhãn Constantia Bold 24.3 px trắng căn giữa. CSS dự phòng: radial-gradient(ellipse, #D9AFC8 0%, transparent 70%) - màu tương đối.",
+   "when": "Phía trên mỗi tiêu đề điểm nổi bật",
+   "placement": "Căn giữa, cách phía trên tiêu đề 30 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "mauve_band",
+   "name": "Dải tính năng màu tím mauve",
+   "type": "shape",
+   "asset": "assets/ssap__element__spec_mauve_band.webp",
+   "desc": "Dải phẳng toàn chiều rộng chứa câu hỏi in nghiêng và 3 đặc điểm ngắn.",
+   "spec": "#D2BEC9, bottom 0.3 of a square page; question Constantia Italic 44.6 px; 3 equal columns.",
+   "when": "Trang tóm tắt sản phẩm",
+   "placement": "Mép dưới, tràn viền toàn khung",
+   "svg": "assets/ssap__element__spec_mauve_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "before_after_bars",
+   "name": "TRƯỚC / SAU bars",
+   "type": "tab",
+   "asset": "assets/ssap__element__spec_before_after_bars.webp",
+   "desc": "Các thanh phẳng dưới hai ảnh khuôn mặt đặt cạnh nhau.",
+   "spec": "Mỗi thanh ≈478×59 px @1080; 'TRƯỚC' nền #EEE2EE chữ #484848, 'SAU' nền #CA8EB4 chữ trắng.",
+   "when": "Ảnh trước/sau (cần brand duyệt nội dung cam kết)",
+   "placement": "Ngay dưới từng ảnh",
+   "svg": "assets/ssap__element__spec_before_after_bars.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "label_pill",
+   "name": "Pill nhãn tím orchid",
+   "type": "pill",
+   "asset": "assets/ssap__element__spec_label_pill.webp",
+   "desc": "Small capsule naming a part ('Bông phấn Airy Powder').",
+   "spec": "≈ 216×40 px tại 1080, nền #CA8EB4, bo góc 20 px, chữ trắng.",
+   "when": "Nhãn trên ảnh sản phẩm",
+   "placement": "Ngay cạnh phần được gắn nhãn",
+   "svg": "assets/ssap__element__spec_label_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "compacts",
+   "name": "Ảnh tách nền hộp compact",
+   "type": "card",
+   "asset": "assets/ssap__product__ap001_lavender_open_front.webp",
+   "desc": "Hộp phấn tròn màu hồng phấn: góc mở chính diện và góc mở kèm gương theo từng shade, cùng nắp đóng (dùng chung cho cả hai shade).",
+   "spec": "Ảnh tách nền ≤1600 px có bóng xám mềm: chỉ dùng trên nền sáng.",
+   "when": "Mọi hình ảnh sản phẩm",
+   "placement": "Đặt thẳng góc chính diện, hoặc nghiêng mở nắp",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "powder_textures",
+   "name": "Ảnh tách nền chất phấn",
+   "type": "texture",
+   "asset": "assets/ssap__texture__ap001_lavender_smear.webp",
+   "desc": "Ô phấn nghiền vụn và vệt phấn tán cho từng màu (Lavender, Beige).",
+   "spec": "≤ 1024 px; vệt màu nhạt dần sang trái; chỉ dùng trên nền sáng.",
+   "when": "Bên cạnh hộp phấn trong ảnh màu, chi tiết trang trí",
+   "placement": "Phía sau/bên phải hộp phấn (Color Chart)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "puff",
+   "name": "Bông phấn Airy Powder",
+   "type": "card",
+   "asset": "assets/ssap__element__puff.webp",
+   "desc": "Bông phấn tròn màu trắng kèm dây ruy băng tím lilac in chữ 'hince'.",
+   "spec": "Ảnh tách nền ≤ 1024 px",
+   "when": "Hướng dẫn sử dụng, ảnh kết cấu và chi tiết trang trí",
+   "placement": "Chồng lên hộp compact hoặc đặt nổi tự do",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_skin_ruler",
+   "name": "Thước 4 tông da tối giản (SECOND SKIN AIRY)",
+   "type": "chart",
+   "asset": "assets/ssap__element__kit_skin_ruler.webp",
+   "svg": "assets/ssap__element__kit_skin_ruler.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thước đối chiếu 4 sắc độ da gọn sạch chuẩn Constantia lining-nums giúp khách chọn tông nền nhanh.",
+   "spec": "Nền trắng 96%, viền mảnh 1 px, không thừa đường kẻ.",
+   "when": "Hướng dẫn chọn tông da trên Feed, Story hoặc ảnh phụ sàn TMĐT",
+   "placement": "Nửa dưới bố cục ở lớp L3"
+  },
+  {
+   "id": "kit_frosted_3point",
+   "name": "Thẻ 3 chỉ số kính mờ (SECOND SKIN AIRY)",
+   "type": "card",
+   "asset": "assets/ssap__element__kit_frosted_3point.webp",
+   "svg": "assets/ssap__element__kit_frosted_3point.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thẻ nền trắng kính mờ 01 · 02 · 03 học theo chuẩn detail page hince Hàn — trình bày độ che phủ, độ ẩm, độ bám.",
+   "spec": "Bo 18 px, số Constantia mảnh, vạch ngăn 0.9 px.",
+   "when": "Chân ảnh người mẫu hoặc ảnh cận lớp nền trên da",
+   "placement": "Chân bố cục 4:5 hoặc 1:1 ở lớp L2/L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_airy_fix",
+   "name": "Hero người mẫu + airy fix",
+   "format": "1x1",
+   "ref": "refs/ssap__ref__hero_airy_fix.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Người mẫu tựa má lên hộp phấn đóng nắp trong ánh sáng dịu"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.0444,
+     "y": 0.8,
+     "w": 0.4667,
+     "h": 0.163,
+     "px": [
+      48,
+      864,
+      504,
+      176
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "airy_fix pink",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    }
+   ],
+   "rules": [
+    "Đo trên Short artboard 1 (800×800).",
+    "Bản Long 01 đặt cùng phần chữ nghệ thuật đó căn giữa ở phía trên (x 0.15–0.85)."
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "product_title_band",
+   "name": "Tiêu đề sản phẩm + dải tính năng nổi bật",
+   "format": "1x1",
+   "ref": "refs/ssap__ref__feathery_powder_title.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.1778,
+     "y": 0.0667,
+     "w": 0.6444,
+     "h": 0.0667,
+     "px": [
+      192,
+      72,
+      696,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề sản phẩm (serif)",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "Hashtag + Chữ phụ",
+     "x": 0.1,
+     "y": 0.1556,
+     "w": 0.8,
+     "h": 0.0667,
+     "px": [
+      108,
+      168,
+      864,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "hashtag dẫn + tiêu đề phụ",
+     "layer_note": "L4 đặt trên: photo (L0)"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.6963,
+     "px": [
+      0,
+      0,
+      1080,
+      752
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Cận cảnh hộp phấn cùng lông vũ hồng"
+    },
+    {
+     "name": "dải màu (band)",
+     "x": 0.0,
+     "y": 0.7037,
+     "w": 1.0,
+     "h": 0.2963,
+     "px": [
+      0,
+      760,
+      1080,
+      320
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "mauve_band"
+    },
+    {
+     "name": "Câu hỏi",
+     "x": 0.3333,
+     "y": 0.8074,
+     "w": 0.3333,
+     "h": 0.037,
+     "px": [
+      360,
+      872,
+      360,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Câu hỏi in nghiêng",
+     "layer_note": "L3 đặt trên: band (L0)"
+    },
+    {
+     "name": "Đặc điểm",
+     "x": 0.0444,
+     "y": 0.8815,
+     "w": 0.9111,
+     "h": 0.0593,
+     "px": [
+      48,
+      952,
+      984,
+      64
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "3 dòng tính năng nổi bật",
+     "layer_note": "L3 đặt trên: band (L0)"
+    }
+   ],
+   "rules": [
+    "Đo trên Short artboard 2."
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "color_chart",
+   "name": "Color Chart: 2 màu + trước/sau",
+   "format": "1x1",
+   "ref": "refs/ssap__ref__color_chart_before_after.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.3556,
+     "y": 0.0593,
+     "w": 0.2889,
+     "h": 0.0444,
+     "px": [
+      384,
+      64,
+      312,
+      48
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề bảng màu / biểu đồ"
+    },
+    {
+     "name": "Lavender",
+     "x": 0.1,
+     "y": 0.1481,
+     "w": 0.4111,
+     "h": 0.4,
+     "px": [
+      108,
+      160,
+      444,
+      432
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Hộp phấn + phấn tán mịn + '01  Lavender' + mô tả"
+    },
+    {
+     "name": "Beige",
+     "x": 0.5111,
+     "y": 0.1481,
+     "w": 0.4148,
+     "h": 0.4,
+     "px": [
+      552,
+      160,
+      448,
+      432
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Hộp phấn + phấn tán mịn + '02  Beige' + mô tả"
+    },
+    {
+     "name": "Trước/Sau",
+     "x": 0.0444,
+     "y": 0.5926,
+     "w": 0.9111,
+     "h": 0.3407,
+     "px": [
+      48,
+      640,
+      984,
+      368
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "eye close-ups + TRƯỚC / SAU bars"
+    }
+   ],
+   "rules": [
+    "Đo trên Short artboard 3.",
+    "Ground #FBF6F8"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "point_page",
+   "name": "Trang POINT",
+   "format": "1x1",
+   "ref": "refs/ssap__ref__point1_touch_texture.webp",
+   "zones": [
+    {
+     "name": "người mẫu",
+     "x": 0.4889,
+     "y": 0.2815,
+     "w": 0.5111,
+     "h": 0.7185,
+     "px": [
+      528,
+      304,
+      552,
+      776
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh góc nghiêng người mẫu cầm hộp phấn phủ màu tím lavender"
+    },
+    {
+     "name": "Thẻ chất liệu",
+     "x": 0.0444,
+     "y": 0.3185,
+     "w": 0.4444,
+     "h": 0.3111,
+     "px": [
+      48,
+      344,
+      480,
+      336
+     ],
+     "grid_cols": "col 1–6",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "HIỆU ỨNG KẾT CẤU DA diagram and explanatory caption"
+    },
+    {
+     "name": "các ảnh",
+     "x": 0.0444,
+     "y": 0.6667,
+     "w": 0.4444,
+     "h": 0.237,
+     "px": [
+      48,
+      720,
+      480,
+      256
+     ],
+     "grid_cols": "col 1–6",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "2 ảnh vuông phấn nén và swatch trên đầu ngón tay"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.2556,
+     "y": 0.1185,
+     "w": 0.4889,
+     "h": 0.0593,
+     "px": [
+      276,
+      128,
+      528,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "CHẠM NHẸ NHÀNG"
+    },
+    {
+     "name": "body",
+     "x": 0.1778,
+     "y": 0.1852,
+     "w": 0.6444,
+     "h": 0.0667,
+     "px": [
+      192,
+      200,
+      696,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn nội dung 2 dòng mô tả phấn mỏng nhẹ"
+    },
+    {
+     "name": "Khối blob POINT",
+     "x": 0.4333,
+     "y": 0.0519,
+     "w": 0.1333,
+     "h": 0.0519,
+     "px": [
+      468,
+      56,
+      144,
+      56
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Khối organic POINT 1 màu oải hương dịu"
+    }
+   ],
+   "rules": [
+    "Đo trên Short artboard 4.",
+    "Ground #F7F1F4"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Hộp phấn tròn hồng phấn (mở/đóng), phấn nén tán vụn màu lavender và be, bông phấn trắng có ruy-băng tím lilac",
+  "model": "Gương mặt K-beauty tự nhiên dịu dàng, làn da mịn lì ẩm nhẹ, môi hồng nhẹ; thường áp má vào hộp phấn hoặc dặm bông phấn",
+  "background": "Studio trắng tím lilac, lông vũ/bông tơ hồng, chuyển sắc mềm sang hồng",
+  "light": "Ánh sáng tự nhiên khuếch tán mềm, tương phản thấp",
+  "props": "Lông vũ hồng, len dệt trắng"
+ },
+ "copy_voice": "VN nhẹ nhàng, ngắn, cảm giác 'nhẹ như lông vũ', 'mềm mại', 'mờ mịn'; giữ EN: airy fix, Color Chart, POINT, Blur Fix, tên shade. Không ghi kết quả test (kích ứng thấp, da nhạy cảm) hay 'hoàn hảo' nếu brand chưa duyệt.",
+ "do": [
+  "Giữ tổng thể trang sáng: nền trắng ánh tím lilac hoặc hồng, tiêu đề Constantia màu than (charcoal).",
+  "Thể hiện màu shade bằng hộp phấn mở nắp kết hợp với phần bột phấn vỡ (crushed powder).",
+  "Viết tên shade theo dạng '01  Lavender' / 'AP001 Lavender'",
+  "Chỉ dùng màu tím orchid #CA8EB4 cho các điểm nhấn nhỏ"
+ ],
+ "dont": [
+  "Không đặt ảnh tách nền (có bóng đổ xám) lên nền tối",
+  "Không gõ lại chữ 'airy fix' hoặc dùng font trong bộ kit để thay thế",
+  "Dùng chữ trắng trên nền #D2BEC9 hoặc các nền màu nhạt khác",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Dùng copy tiếng Hàn"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ssap__ref__hero_airy_fix.webp",
+   "shows": "Bản Short 1: ảnh mẫu trên hộp phấn, hiệu ứng pink airy fix"
+  },
+  {
+   "file": "refs/ssap__ref__feathery_powder_title.webp",
+   "shows": "Bản Short 2: tiêu đề, #Feathery Powder, dải màu mauve kèm câu hỏi + 3 đặc điểm"
+  },
+  {
+   "file": "refs/ssap__ref__color_chart_before_after.webp",
+   "shows": "Short 3: Color Chart, 01 Lavender / 02 Beige, TRƯỚC / SAU"
+  },
+  {
+   "file": "refs/ssap__ref__point1_touch_texture.webp",
+   "shows": "Short 4: POINT 1 blob, CHẠM NHẸ NHÀNG, texture diagram, model"
+  },
+  {
+   "file": "refs/ssap__ref__point2_blur_fix.webp",
+   "shows": "Bản Short 5: POINT 2 Blur Fix, hiệu ứng hai lớp, ảnh trước/sau vùng chữ T/chữ U"
+  },
+  {
+   "file": "refs/ssap__ref__point3_puff_how_to.webp",
+   "shows": "Bản Short 6: bông phấn, nhãn pill, 3 bước hướng dẫn sử dụng"
+  },
+  {
+   "file": "refs/ssap__ref__second_skin_base_pairing.webp",
+   "shows": "Bản Short 7: tiêu đề nghiêng màu hồng, gợi ý kết hợp Glow / Matte Cushion, thẻ loại da"
+  },
+  {
+   "file": "refs/ssap__ref__who_should_use_tests.webp",
+   "shows": "Bản Short 8: checklist chú thích trên nền hồng, hộp phấn, khung kiểm nghiệm"
+  },
+  {
+   "file": "refs/ssap__ref__long_hero_airy_fix.webp",
+   "shows": "Phần đầu Long 01: chữ 'airy fix' căn giữa trên ảnh người mẫu"
+  },
+  {
+   "file": "refs/ssap__ref__long_new_product_card.webp",
+   "shows": "Long 01: pill NEW, Second Skin Airy Powder 12g trên nền ảnh tím mauve"
+  },
+  {
+   "file": "refs/ssap__ref__long_qa_chat.webp",
+   "shows": "Long 02: bong bóng chat Hỏi & Đáp kèm avatar emoji"
+  },
+  {
+   "file": "refs/ssap__ref__long_shades_lavender_beige.webp",
+   "shows": "Long 04: shade rows with tag pills 'Dành cho da xỉn' / 'Uneven complexion'"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout color_chart (4:5)",
+    "element compacts (open front x2)",
+    "element powder_textures (smear x2)",
+    "element mauve_band",
+    "type chart title / sub / shade name / shade desc / italic question / point body",
+    "brand logo color"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient lilac_to_pink_ground",
+    "lettering airy_fix pink",
+    "type product title serif / hashtag kicker (charcoal) / shade name",
+    "element compacts",
+    "element powder_textures + puff (decor)",
+    "brand logo color"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B4_VECTOR",
+   "question": "The Long Description PSB (2.5 GB) was not extracted; point-title and shade-name sizes are estimated from Short PSB layer boxes (transform not recorded). Extract it if exact sizes matter.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Akkurat (hashtags, subs) is not in the kit and has no Vietnamese: confirm Be Vietnam Pro as substitute.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Is there a vector master of 'airy fix'? The asset is keyed from the 2000-px Long page (soft edges); its colour on the Long page reads #EDB1CB vs #E793B5 in the Short PSB.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "The closed-lid and puff Nukki files are 'shade-unconfirmed': OK to use them with either shade?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Are 'kiềm dầu', 'kích ứng thấp / da nhạy cảm' test lines allowed in social posts?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Second Skin Airy Powder): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: lettering 'airy fix' kiểu serif nét mảnh tương phản cao với đuôi swash dài, hồng dịu #E793B5, đặt cỡ lớn trên nền mềm mại.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #E793B5 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Second Skin Airy Powder): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Second Skin Airy Powder): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Second Skin Airy Powder): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

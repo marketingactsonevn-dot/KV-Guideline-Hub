@@ -1,0 +1,1015 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "vbo",
+ "name": "hince Vita Barrier Nourishing Lip Oil",
+ "product_type": "Dầu dưỡng môi (4.5ml)",
+ "catalog": "hince/hince_vita_barrier_nourishing_lip_oil",
+ "use_when": "Thiết kế cho dầu dưỡng môi hince Vita Barrier Nourishing Lip Oil (01 Kingsberry, 02 Mandarin): banner, feed, story, trang mô tả. Cùng nhóm Kingsberry với Kingsberry Vita Night Cream (kvn).",
+ "aliases": [
+  "Vita Barrier",
+  "Vita Barrier Nourishing Lip Oil",
+  "Vita Barrier Lip Oil",
+  "vbo",
+  "lip oil hince",
+  "dầu dưỡng môi hince",
+  "dầu dưỡng môi căng mọng",
+  "비타 배리어 너리싱 립 오일",
+  "01 Kingsberry",
+  "02 Mandarin",
+  "Kingsberry lip oil",
+  "Mandarin lip oil"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Kingsberry",
+   "hex": "#E5232F",
+   "hex_from": "research/hince/hince_vita_barrier_nourishing_lip_oil/facts.json (catalog)"
+  },
+  {
+   "code": "02",
+   "name": "Mandarin",
+   "hex": "#FD7F07",
+   "hex_from": "research/hince/hince_vita_barrier_nourishing_lip_oil/facts.json (catalog)"
+  }
+ ],
+ "shades_note": "Two shades, collection 'core'. The SSD Nukki folder of vbo holds one Kingsberry Vita Night Cream texture (cream beads) - used in kvn, not here. The catalog TSV shade descriptions for 01/02 look swapped against the products (owner to check).",
+ "story": "Vita Barrier Nourishing Lip Oil là dầu dưỡng môi căng mọng, phủ một lớp màu nhẹ. Trang mô tả dài (LONG VER) mở bằng nền san hô #FD5C6C với lụa mềm, dòng kicker hồng nhạt 'DẦU DƯỠNG MÔI CĂNG MỌNG', chữ VITA / BARRIER trắng rất lớn và NOURISHING LIP OIL, chai son ở giữa và dòng spec nhỏ. Các trang sau trên nền trắng: chữ hồng #F34470, thanh hồng chữ trắng xếp theo từng dòng, tag 'ĐIỂM NỔI BẬT n', ảnh người mẫu và vệt dầu. Kingsberry là một nhánh của dòng Kingsberry (cùng kem đêm và Gua Sha trong bộ sản phẩm).",
+ "mood_keywords": [
+  "căng mọng",
+  "Cam san hô",
+  "Dầu bóng",
+  "tươi mới",
+  "căng mọng",
+  "Các trang nền trắng tinh gọn",
+  "sans-serif đậm"
+ ],
+ "signature": [
+  "Nền hero san hô #FD5C6C (chuyển sắc #FA6A74 / #DA3843) với chữ hình học nét đậm IN HOA trắng VITA / BARRIER đặt trên NOURISHING LIP OIL — luôn dùng đúng file PNG chữ gốc.",
+  "Dòng kicker in hoa nét mảnh màu hồng nhạt #FDC7C7 'DẦU DƯỠNG MÔI CĂNG MỌNG' đặt phía trên tiêu đề",
+  "Các thanh highlight #F34470 xếp chồng theo từng dòng chữ, chữ Noto trắng trên nền trang trắng.",
+  "Tiêu đề viết hoa màu hồng #F34470 và tag 'ĐIỂM NỔI BẬT n' hồng trên nền trắng",
+  "Các vệt quẹt dầu bóng (đỏ Kingsberry, cam hổ phách Mandarin) dùng làm hình ảnh minh họa kết cấu.",
+  "Nhãn màu chữ serif trắng đặt trên các thẻ màu ('01 Kingsberry')."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3",
+   "what": "Description VIE LONG VER (PDF, 8 pages rendered 1400 wide): hero title, bars page, points pages; no text spans - fonts not verifiable"
+  },
+  {
+   "file": "research/_psd/hince/hince_Vita_Barrier_Nourishing_Lip_Oil_Product_190a59",
+   "what": "Nukki product PSD 3000x3000 - 01/02 pairs"
+  },
+  {
+   "file": "research/_psd/hince/hince_Vita_Barrier_Nourishing_Lip_Oil_Product_Texture_9dbd3f",
+   "what": "Nukki texture PSD 3000x3000 - Mandarin oil smear"
+  },
+  {
+   "file": "research/_psd/hince/ng_Lip_Oil_01_Kingsberry_Concept_Product_Conccept_Skincare_A_nh_Chi_nh_75f1b2",
+   "what": "concept main image 1000x1200 (Kingsberry)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Vita Barrier Nourishing Lip Oil/Description",
+   "what": "shade cards 01 Kingsberry / 02 Mandarin (JPG), Kingsberry oil swipe texture"
+  },
+  {
+   "file": "research/hince/hince_vita_barrier_nourishing_lip_oil/desc__core__v1_1.jpg",
+   "what": "overview of the long page"
+  }
+ ],
+ "palette": [
+  {
+   "role": "Nền hero",
+   "hex": "#FD5C6C",
+   "from": "refs/vbo__ref__hero_title.jpg pixel (30,30) and dominant colour",
+   "use": "Nền hero"
+  },
+  {
+   "role": "Chuyển mờ hero sáng",
+   "hex": "#FA6A74",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_01 y 900",
+   "use": "Ánh sáng lụa / gradient"
+  },
+  {
+   "role": "lớp chuyển mờ ảnh chính",
+   "hex": "#FB7880",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_01 y 900 (right)",
+   "use": "gradient"
+  },
+  {
+   "role": "Chuyển mờ hero đậm",
+   "hex": "#DA3843",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_01 y 2400",
+   "use": "bóng đổ phía dưới"
+  },
+  {
+   "role": "kicker (dòng dẫn trên)",
+   "hex": "#FDC7C7",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_01 kicker rows 167-240",
+   "use": "Kicker in hoa trên nền san hô"
+  },
+  {
+   "role": "màu nhấn hồng",
+   "hex": "#F34470",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_02 bars (quantised #F64270) and page_04 tag (#F4436F)",
+   "use": "Thanh ngang, thẻ tag, tiêu đề hồng và từ nhấn"
+  },
+  {
+   "role": "chữ",
+   "hex": "#000000",
+   "from": "refs/vbo__ref__page_02_bars.jpg darkest text pixels",
+   "use": "Chữ nội dung trên nền trắng (gần đen)"
+  },
+  {
+   "role": "Swatch màu 01",
+   "hex": "#E5232F",
+   "from": "facts.json shade 01",
+   "use": "Màu nhấn Kingsberry"
+  },
+  {
+   "role": "Swatch màu 02",
+   "hex": "#FD7F07",
+   "from": "facts.json shade 02",
+   "use": "Màu nhấn Mandarin"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Hero tông coral",
+   "stops": [
+    [
+     "#FD5C6C",
+     0
+    ],
+    [
+     "#FA6A74",
+     30
+    ],
+    [
+     "#FB7880",
+     48
+    ],
+    [
+     "#F06A75",
+     66
+    ],
+    [
+     "#DA3843",
+     88
+    ],
+    [
+     "#E24752",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_01 measured at y 0 / 900 / 1500 / 2400 (1400 px)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề hero (PNG)",
+   "font_original": "unknown heavy geometric sans (PDF, no font data; looks like SVN-ProductSans Bold as kvn)",
+   "font_kit": "PNG only",
+   "font_kit_file": "",
+   "vi_ok": true,
+   "size_px_at_1080": 223,
+   "tracking": 0,
+   "leading": 0.9,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "VITA / BARRIER",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_01 VITA cap height 289 px @1400 (x0.7714)"
+  },
+  {
+   "role": "Tiêu đề dự phòng",
+   "font_original": "SVN-ProductSansBold (from kvn PSB)",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 160,
+   "tracking": 0,
+   "leading": 0.95,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "VITA BARRIER",
+   "from": "kvn PSB title role (same family) - stand-in"
+  },
+  {
+   "role": "Dòng dẫn (chữ in hoa)",
+   "font_original": "unknown light sans (PDF)",
+   "font_kit": "SVN-Gilroy Light",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Light.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FDC7C7",
+   "effects": "none",
+   "sample": "DẦU DƯỠNG MÔI CĂNG MỌNG",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_01 kicker (visual match)"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "NotoSansCJKkr-Regular (as kvn)",
+   "font_kit": "Noto Sans CJK KR Regular (latin-vi)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 28,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "as is, ' | ' separator",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "4.5ml  |  01 Kingsberry",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_01 spec line"
+  },
+  {
+   "role": "Chữ trên thanh bar",
+   "font_original": "Noto Sans Medium-like",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 0,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "on #F34470 bar per line",
+   "sample": "[DÒNG NHẤN TRÊN THANH HỒNG]",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_02 bars (visual)"
+  },
+  {
+   "role": "Tiêu đề nhấn",
+   "font_original": "Noto Sans Bold-like",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 62,
+   "tracking": 0,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#F34470",
+   "effects": "none",
+   "sample": "DƯỠNG MÔI MỀM MỊN",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_04 headline (visual)"
+  },
+  {
+   "role": "Thẻ tag điểm nhấn",
+   "font_original": "bold sans caps",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": 20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on #F34470 rectangle",
+   "sample": "ĐIỂM NỔI BẬT 1",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_04 tag"
+  },
+  {
+   "role": "body",
+   "font_original": "Noto Sans Regular/Bold-like",
+   "font_kit": "Noto Sans Regular; Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf; fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34,
+   "tracking": 0,
+   "leading": 1.55,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "key words bold or #F34470",
+   "sample": "Trải nghiệm dầu dưỡng môi giúp môi mềm mại, mịn màng.",
+   "from": "hince_Vita_Barrier_Nourishing_Lip_Oil_Description_VIE_LONG_VER_6d26f3 page_02 body (visual)"
+  },
+  {
+   "role": "nhãn màu (shade)",
+   "font_original": "serif (shade cards, Constantia-like)",
+   "font_kit": "Constantia",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "01 Kingsberry",
+   "from": "refs/vbo__ref__shade_card_01_kingsberry.jpg (visual)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "vita_barrier_white",
+   "text": "VITA / BARRIER / NOURISHING LIP OIL",
+   "desc": "Tiêu đề màu trắng 3 dòng từ ảnh hero: 'VITA' chữ hoa geometric nét dày cỡ rất lớn, 'BARRIER' cao khoảng một nửa, 'NOURISHING LIP OIL' chữ hoa đậm cỡ nhỏ hơn; tất cả căn giữa, giãn dòng khít. Tách nền từ trang màu san hô (alpha kênh xanh dương).",
+   "asset": "assets/vbo__lettering__vita_barrier_white.webp",
+   "variants": [],
+   "font_original": "Ảnh raster xuất từ PDF",
+   "recipe": "SVN-Gilroy Bold viết hoa, trắng, căn giữa: VITA 223 px, BARRIER 120 px, NOURISHING LIP OIL 50 px (khung 1080), khoảng cách dòng 60 px.",
+   "ai_prompt": "",
+   "when": "Mọi hero / key visual trên nền san hô hoặc ảnh tối",
+   "dont": [
+    "Không đặt trên trang nền trắng (hãy dùng tiêu đề nhấn màu hồng thay thế)"
+   ],
+   "svg": "assets/vbo__lettering__vita_barrier_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 41 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "product_pair_01",
+   "name": "Cặp ảnh 01 Kingsberry",
+   "type": "product",
+   "asset": "assets/vbo__product__01_kingsberry.webp",
+   "desc": "Chai đóng nắp + đầu cọ mở, chất dầu màu đỏ.",
+   "spec": "1514x1800",
+   "when": "Ảnh hero Kingsberry hoặc ảnh hero mặc định",
+   "placement": "centre",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_pair_02",
+   "name": "Cặp ảnh 02 Mandarin",
+   "type": "product",
+   "asset": "assets/vbo__product__02_mandarin.webp",
+   "desc": "Chai đóng nắp + đầu cọ mở, chất dầu màu hổ phách.",
+   "spec": "1514x1800",
+   "when": "Mandarin",
+   "placement": "centre",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_mandarin_smear",
+   "name": "Vệt dầu quýt mandarin",
+   "type": "texture",
+   "asset": "assets/vbo__texture__02_mandarin_oil_smear.webp",
+   "desc": "Vệt dầu bóng màu hổ phách, PNG nền trong suốt.",
+   "spec": "716x1024",
+   "when": "Kết cấu / chi tiết trang trí",
+   "placement": "Ở góc hoặc phía sau sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_kingsberry_swipe",
+   "name": "Vệt dầu Kingsberry",
+   "type": "texture",
+   "asset": "assets/vbo__texture__01_kingsberry_oil_swipe.webp",
+   "desc": "Vệt dầu bóng đỏ hồng trên nền xám nhạt (JPG, không có kênh alpha).",
+   "spec": "683×1024 px; dùng làm ô ảnh hoặc hòa trộn multiply trên nền trắng.",
+   "when": "Các trang nền trắng",
+   "placement": "ô ảnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bar_highlight",
+   "name": "Cụm thanh highlight hồng",
+   "type": "bar",
+   "asset": "assets/vbo__element__spec_bar_highlight.webp",
+   "desc": "Mỗi dòng chữ nằm trên một thanh chữ nhật #F34470 ôm sát độ rộng dòng, chữ trắng, khoảng cách giữa các thanh 6-8 px.",
+   "spec": "Chiều cao bằng 1.5× cỡ chữ, padding hai bên 0.5 em, góc vuông.",
+   "when": "Các câu thông điệp chính trên nền trắng",
+   "placement": "Cột căn giữa",
+   "svg": "assets/vbo__element__spec_bar_highlight.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tag_point",
+   "name": "ĐIỂM NỔI BẬT tag",
+   "type": "tag",
+   "asset": "assets/vbo__element__spec_tag_point.webp",
+   "desc": "#F34470 rectangle with white bold caps 'ĐIỂM NỔI BẬT n'",
+   "spec": "Padding 0.3 em × 0.6 em, góc vuông",
+   "when": "Các trang Point",
+   "placement": "giữa phía trên tiêu đề chính",
+   "svg": "assets/vbo__element__spec_tag_point.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "dots_connector",
+   "name": "Đường nối nét đứt màu hồng",
+   "type": "line",
+   "asset": "assets/vbo__element__spec_dots_connector.webp",
+   "desc": "Cột dọc gồm 5 chấm nhỏ màu #F34470.",
+   "spec": "Chấm tròn 6 px, khoảng cách 12 px.",
+   "when": "Giữa khối câu hỏi và khối câu trả lời",
+   "placement": "centre",
+   "svg": "assets/vbo__element__spec_dots_connector.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "data_bar",
+   "name": "Thanh kết quả",
+   "type": "bar",
+   "asset": "assets/vbo__element__spec_data_bar.webp",
+   "desc": "Nhãn nhỏ màu hồng đậm + thanh màu #F34470 chứa con số lớn màu trắng (kết quả kiểm nghiệm).",
+   "spec": "Con số 00.00% chỉ mang tính chất giữ chỗ (placeholder)",
+   "when": "Chỉ dùng khi có dữ liệu kiểm nghiệm đã được phê duyệt",
+   "placement": "Góc dưới trái đè lên ảnh model",
+   "svg": "assets/vbo__element__spec_data_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_jelly_pill",
+   "name": "Pill bóng 3D chuẩn dòng (VITA BARRIER NOU)",
+   "type": "pill",
+   "asset": "assets/vbo__element__kit_jelly_pill.webp",
+   "svg": "assets/vbo__element__kit_jelly_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Pill bóng 3D thanh lịch chuẩn dòng Raw Glow / Water Liquid Glow HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (VITA BARRIER NOU)",
+   "type": "pill",
+   "asset": "assets/vbo__element__kit_shade_pill.webp",
+   "svg": "assets/vbo__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_title",
+   "name": "Hero san hô (kicker + tiêu đề + sản phẩm + thông số)",
+   "format": "page 1400x2900",
+   "ref": "refs/vbo__ref__hero_title.webp",
+   "zones": [
+    {
+     "name": "nền (ground)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1000,
+      2072
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền chuyển sắc hero tông san hô + dải lụa"
+    },
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.18,
+     "y": 0.0579,
+     "w": 0.64,
+     "h": 0.0232,
+     "px": [
+      180,
+      120,
+      640,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng dẫn (chữ in hoa)",
+     "layer_note": "L3 đặt trên: ground (L0)"
+    },
+    {
+     "name": "VITA",
+     "x": 0.18,
+     "y": 0.1004,
+     "w": 0.64,
+     "h": 0.1004,
+     "px": [
+      180,
+      208,
+      640,
+      208
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chữ đồ họa (lettering)",
+     "layer_note": "L3 đặt trên: ground (L0)"
+    },
+    {
+     "name": "BARRIER",
+     "x": 0.18,
+     "y": 0.2317,
+     "w": 0.64,
+     "h": 0.0541,
+     "px": [
+      180,
+      480,
+      640,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "chữ đồ họa (lettering)",
+     "layer_note": "L1 đặt trên: ground (L0)"
+    },
+    {
+     "name": "NOURISHING LIP OIL",
+     "x": 0.18,
+     "y": 0.3127,
+     "w": 0.64,
+     "h": 0.0232,
+     "px": [
+      180,
+      648,
+      640,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chữ đồ họa (lettering)",
+     "layer_note": "L3 đặt trên: ground (L0)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.336,
+     "y": 0.4054,
+     "w": 0.328,
+     "h": 0.4363,
+     "px": [
+      336,
+      840,
+      328,
+      904
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "cặp sản phẩm",
+     "layer_note": "L2 đặt trên: ground (L0)"
+    },
+    {
+     "name": "thông số",
+     "x": 0.274,
+     "y": 0.9112,
+     "w": 0.452,
+     "h": 0.0154,
+     "px": [
+      274,
+      1888,
+      452,
+      32
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đường kẻ thông số",
+     "layer_note": "L3 đặt trên: ground (L0)"
+    }
+   ],
+   "target_format": "page 1400x2900",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2072
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2032
+    ]
+   },
+   "ref_size": [
+    772,
+    1600
+   ]
+  },
+  {
+   "id": "bars_page",
+   "name": "Trang nền trắng với các thanh hồng",
+   "format": "page 1400x3200",
+   "ref": "refs/vbo__ref__page_02_bars.webp",
+   "zones": [
+    {
+     "name": "phần mở đầu (intro)",
+     "x": 0.102,
+     "y": 0.042,
+     "w": 0.796,
+     "h": 0.0874,
+     "px": [
+      102,
+      96,
+      796,
+      200
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "body"
+    },
+    {
+     "name": "Đường kẻ nhấn",
+     "x": 0.102,
+     "y": 0.1434,
+     "w": 0.796,
+     "h": 0.0559,
+     "px": [
+      102,
+      328,
+      796,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ nội dung đậm màu #F34470"
+    },
+    {
+     "name": "các thanh (bar)",
+     "x": 0.04,
+     "y": 0.2273,
+     "w": 0.858,
+     "h": 0.1224,
+     "px": [
+      40,
+      520,
+      858,
+      280
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "bar_highlight x3"
+    },
+    {
+     "name": "các chấm tròn",
+     "x": 0.48,
+     "y": 0.3706,
+     "w": 0.032,
+     "h": 0.0594,
+     "px": [
+      480,
+      848,
+      32,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "dots_connector"
+    },
+    {
+     "name": "câu tuyên ngôn (statement)",
+     "x": 0.102,
+     "y": 0.451,
+     "w": 0.796,
+     "h": 0.1294,
+     "px": [
+      102,
+      1032,
+      796,
+      296
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ nội dung có từ khóa in đậm"
+    },
+    {
+     "name": "Ảnh chất liệu",
+     "x": 0.0,
+     "y": 0.6014,
+     "w": 1.0,
+     "h": 0.3986,
+     "px": [
+      0,
+      1376,
+      1000,
+      912
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "texture_kingsberry_swipe"
+    }
+   ],
+   "target_format": "page 1400x3200",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2288
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2248
+    ]
+   },
+   "ref_size": [
+    700,
+    1600
+   ]
+  },
+  {
+   "id": "point_page",
+   "name": "Trang Point (thẻ tag + tiêu đề lớn + ảnh mẫu)",
+   "format": "page 1400x3200",
+   "ref": "refs/vbo__ref__page_04_points.webp",
+   "zones": [
+    {
+     "name": "Thẻ nhãn (tag)",
+     "x": 0.18,
+     "y": 0.0874,
+     "w": 0.64,
+     "h": 0.0385,
+     "px": [
+      180,
+      200,
+      640,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "tag_point"
+    },
+    {
+     "name": "tiêu đề phụ",
+     "x": 0.102,
+     "y": 0.1364,
+     "w": 0.796,
+     "h": 0.0699,
+     "px": [
+      102,
+      312,
+      796,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "body"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.152,
+     "y": 0.2203,
+     "w": 0.696,
+     "h": 0.0804,
+     "px": [
+      152,
+      504,
+      696,
+      184
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề nhấn"
+    },
+    {
+     "name": "ảnh người mẫu",
+     "x": 0.0,
+     "y": 0.3077,
+     "w": 1.0,
+     "h": 0.6923,
+     "px": [
+      0,
+      704,
+      1000,
+      1584
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Người mẫu cùng sản phẩm"
+    },
+    {
+     "name": "các thanh kết quả",
+     "x": 0.04,
+     "y": 0.7343,
+     "w": 0.296,
+     "h": 0.2168,
+     "px": [
+      40,
+      1680,
+      296,
+      496
+     ],
+     "grid_cols": "col 1–4",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "data_bar x3 (00.00%)",
+     "layer_note": "L1 đặt trên: model photo (L0)"
+    }
+   ],
+   "target_format": "page 1400x3200",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2288
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2248
+    ]
+   },
+   "ref_size": [
+    700,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai thủy tinh vuông, nắp trắng, dầu dưỡng màu đỏ (01) hoặc hổ phách (02); chụp cặp đóng + mở nắp",
+  "model": "Người mẫu châu Á, da căng bóng ẩm mượt, môi mọng bóng, đặt chai gần môi",
+  "background": "Nền lụa san hô cho phần hero; nền trắng cho các trang nội dung",
+  "light": "Điểm sáng bắt bóng rực rỡ",
+  "props": "Vệt dầu thoa và quẹt, vải lụa"
+ },
+ "copy_voice": "Tiếng Việt ngắn, nhấn 'căng mọng', 'mềm mại, mịn màng', 'dưỡng ẩm'. Câu hỏi mở đầu rồi trả lời bằng thanh hồng. Claim chỉ từ APPROVED CLAIMS; được dùng số liệu kiểm nghiệm / claim có trong thiết kế HQ gốc (dịch sang tiếng Việt theo catalog TSV).",
+ "do": [
+  "Dùng PNG lettering màu trắng trên nền san hô (coral)",
+  "Dùng #F34470 cho mọi điểm nhấn trên các trang nền trắng",
+  "Mỗi dòng nhấn mạnh dùng một thanh highlight riêng.",
+  "Hiển thị cả hai cặp shade kèm nhãn chữ serif khi thiết kế giới thiệu toàn dòng sản phẩm."
+ ],
+ "dont": [
+  "Không đặt chữ màu san hô trên nền cùng tông san hô",
+  "Không dùng lại các số liệu kiểm nghiệm từ file gốc (+54.98%, -90.75%...)",
+  "Dùng texture hạt kem từ thư mục vbo Nukki (đây là tài nguyên của kvn)",
+  "Write 'Thuần chay' / vegan in templates without approval"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/vbo__ref__hero_title.webp",
+   "shows": "Hero nền san hô: tiêu đề phụ, chữ VITA BARRIER, ảnh sản phẩm và thông số"
+  },
+  {
+   "file": "refs/vbo__ref__page_02_bars.webp",
+   "shows": "trang nền trắng: chữ nhấn màu hồng, các thanh hồng xếp chồng, chấm tròn, kết cấu dầu"
+  },
+  {
+   "file": "refs/vbo__ref__page_04_points.webp",
+   "shows": "ĐIỂM NỔI BẬT tag, pink headline, model, result bars"
+  },
+  {
+   "file": "refs/vbo__ref__shade_card_01_kingsberry.webp",
+   "shows": "Thẻ màu 01 Kingsberry"
+  },
+  {
+   "file": "refs/vbo__ref__shade_card_02_mandarin.webp",
+   "shows": "Thẻ màu 02 Mandarin"
+  },
+  {
+   "file": "refs/vbo__ref__overview_long_ver.webp",
+   "shows": "tổng quan toàn bộ trang dài"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout hero_title",
+    "lettering vita_barrier_white",
+    "element product_pair_01",
+    "type kicker caps",
+    "type spec line",
+    "gradient coral hero"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering vita_barrier_white",
+    "element product_pair_01 + 02",
+    "type shade label",
+    "element texture_mandarin_smear",
+    "gradient coral hero"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "The LONG VER is a PDF without fonts - which font is the VITA BARRIER title and the body (ProductSans / Noto CJK like kvn?)",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Is there a vector / high-res title lockup? The PNG is keyed from a 1400 px render",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "TSV shade descriptions of 01 Kingsberry / 02 Mandarin look swapped",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "SSD vbo Nukki folder contains a kvn cream texture - misfiled?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Decided 25/11 (lead): 'Thuần chay & Dịu nhẹ' in the source spec line is a claim - kept out of templates",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Note: kvn page 08 groups this oil with the Kingsberry cream and Gua Sha; no Kingsberry collection in the TSV, none created",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Vita Barrier Nourishing Lip Oil): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: nền coral chủ đạo #FD5C6C (chuyển sắc #FA6A74 / #DA3843) kết hợp chữ in hoa hình học nét đậm màu trắng VITA / BARRIER phía trên NOURISHIN.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #FD7F07 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Vita Barrier Nourishing Lip Oil): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Vita Barrier Nourishing Lip Oil): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Vita Barrier Nourishing Lip Oil): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

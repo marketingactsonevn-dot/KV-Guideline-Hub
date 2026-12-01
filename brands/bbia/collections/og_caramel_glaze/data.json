@@ -1,0 +1,2084 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "og_caramel_glaze",
+ "name": "Caramel Glaze Series",
+ "product_type": "lip gloss",
+ "use_when": "Thiết kế cho Caramel Glaze Series của BBIA Over Glaze (màu 19–23) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+ "aliases": [
+  "Caramel Glaze Series",
+  "Caramel Series",
+  "Caramel Edition",
+  "OG Caramel",
+  "caramel glaze",
+  "카라멜 시리즈",
+  "19 Vanilla Caramel",
+  "20 Cream Caramel",
+  "21 Plum Caramel",
+  "22 Berry Caramel",
+  "23 Toffee Caramel",
+  "Vanilla Caramel",
+  "Cream Caramel",
+  "Plum Caramel",
+  "Berry Caramel",
+  "Toffee Caramel",
+  "#19",
+  "#20",
+  "#21",
+  "#22",
+  "#23",
+  "Neutral BEST",
+  "Cool BEST"
+ ],
+ "applies_to_lines": [
+  "og"
+ ],
+ "shades": [
+  {
+   "code": "19",
+   "name": "Vanilla Caramel",
+   "hex": "#CDAC9E",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[19]"
+  },
+  {
+   "code": "20",
+   "name": "Cream Caramel",
+   "hex": "#C69393",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[20]"
+  },
+  {
+   "code": "21",
+   "name": "Plum Caramel",
+   "hex": "#C4858F",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[21]"
+  },
+  {
+   "code": "22",
+   "name": "Berry Caramel",
+   "hex": "#C26C7E",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[22]"
+  },
+  {
+   "code": "23",
+   "name": "Toffee Caramel",
+   "hex": "#C28E88",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[23]"
+  }
+ ],
+ "story": "Caramel Series là 5 màu mới của Over Glaze: từ syrup trong trẻo chuyển sang sắc caramel nude đậm hơn, mood hơn. Thiết kế như một quầy caramel — bát kim loại đầy caramel chảy, viên kẹo caramel, nền hồng đất, và những trang sổ lò xo ghi 'Neutral BEST' / 'Cool BEST' kèm thẻ Pantone và ảnh polaroid.",
+ "mood_keywords": [
+  "Caramel tan chảy",
+  "Hồng khô và trà sữa",
+  "sổ tay nhật ký gáy lò xo",
+  "Chip màu Pantone",
+  "Ảnh lấy liền Polaroid",
+  "tan chảy dịu êm, ngọt ngào bền lâu",
+  "chữ viết tay cổ điển"
+ ],
+ "signature": [
+  "Lettering script retro '·Caramel Series·' (font Coquito) có dấu chấm hai bên — dùng màu hồng đất #9A4343 trên nền sáng, màu hồng phấn #F7CED0 dưới chữ OVER GLAZE trắng trên ảnh hero hồng.",
+  "Nền hero chuyển sắc hồng đất #D4A7A1 → #A47269 cùng bát thép chân cao đựng caramel tan chảy và các viên caramel xếp quanh chai sản phẩm.",
+  "Bố cục trang sổ gáy xoắn: dải hồng + tai kẹp phân mục ('Neutral BEST' #E8B2B2 / 'Cool BEST' #BB6475), 3+3 vòng xoắn, giấy trắng trên nền hồng phấn sọc dọc mảnh",
+  "Đạo cụ collage trên sổ tay: thẻ màu Pantone dán sticker ghim tròn, kẹo caramel bọc giấy, ảnh polaroid đôi môi và con dấu oval nhỏ đặt nghiêng 'Caramel Series'.",
+  "Badges: 'MÀU MỚI' dotted oval, 'NEW Caramel Series' half-oval, script 'Neutral Best' / 'Cool Best' ovals, cream 'SẮC ĐỘ UP!' speech bubble",
+  "Typography: tiêu đề dùng Univers Extended in hoa, tên shade dùng chữ viết tay Coquito, nhấn mạnh và hashtag dùng màu hồng đất terracotta #A05452."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72",
+   "what": "Description 1000×27231: hero KV, series compare, Caramel Series lettering, notebook pages, MÀU MỚI rows, POINT 1–3, palette, notice, outro"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Caramel_Edition_Description_SHORT_VER_Caramel_ce9e7e",
+   "what": "SHORT VER 1000×1000 square summary"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Caramel_Edition_Extra_BN_CARAMEL_EDITION_595ecb",
+   "what": "Extra BN: 3 artboards 1200×1201 (KV, COLOR CHART, VIDEO)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Description/BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION.psd",
+   "what": "original (read only); psd-tools exports"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/",
+   "what": "BN_CARAMEL_EDITION.png, _COLOR_CHART.png, BN_VIDEO.png (refs)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/",
+   "what": "bottle cut-outs and gloss smears 19–23"
+  },
+  {
+   "file": "research/_ig/instagram_notes.md",
+   "what": "IG 11/2026: mauve pink + caramel brown + cream, bold vertical 'Soft Melt, Stay Sweet', spiral-notebook page, caramel drip, pudding, latte"
+  },
+  {
+   "file": "research/BBIA/bbia_over_glaze/facts.json",
+   "what": "names, hexes"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#D4A7A1",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample hero top y≈0–300",
+   "use": "Đỉnh dải chuyển sắc hero"
+  },
+  {
+   "role": "nền",
+   "hex": "#A47269",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample hero bottom y≈1700–1984",
+   "use": "Đáy dải chuyển sắc hero"
+  },
+  {
+   "role": "nền",
+   "hex": "#E9DBD0",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample notebook section bg y≈9500–11150",
+   "use": "Nền trang hồng phấn dưới họa tiết sọc và sổ tay"
+  },
+  {
+   "role": "nền",
+   "hex": "#EBDAD0",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample series compare y≈6150–7450",
+   "use": "Vùng nền hồng phấn / mục má hồng"
+  },
+  {
+   "role": "nền",
+   "hex": "#F0DED4",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample POINT y≈14700–16600",
+   "use": "Mục POINT"
+  },
+  {
+   "role": "nền",
+   "hex": "#FEF4F2",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample LƯU Ý y≈25000",
+   "use": "lưu ý"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1DFD5",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample outro y≈25500–27231",
+   "use": "phần kết (outro)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E8B2B2",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample inside BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / Rectangle 11 @bbox[-1, 9658, 1001, 9962]",
+   "use": "Dải sổ tay tông Neutral"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E1ACAC",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample inside BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / Rectangle 12 @bbox[33, 9587, 419, 9661]",
+   "use": "Tab thư mục tông Neutral"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#BB6475",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample Cool BEST band y≈11000–11300",
+   "use": "Dải sổ tay tông Cool (tab #BA6476)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#9A4343",
+   "from": "ColorOverlay on BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 제품컷+배경 / 카라멜시리즈 @bbox[153, 8051, 842, 8314]",
+   "use": "Chữ Caramel Series trên nền trang sáng"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#F7CED0",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_SHORT_VER_Caramel_ce9e7e / Short_caramel_01 / Lựa chọn sắc son Over Glaze theo gu của bạn @bbox[569, 345, 916, 396]",
+   "use": "Chữ blush / chữ phụ trên nền hồng rose"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A05452",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 제품컷+배경 / 해시태그 / #ChuẩnMàuĐậmĐà #BóngCaramel #BámMôiÊmÁi @bbox[155, 9307, 848, 9401]",
+   "use": "Chữ nhấn mạnh, hashtag, nhãn POINT, mũi tên"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A56562",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_04 / bảng màu @bbox[288, 19494, 712, 19556]",
+   "use": "tiêu đề bảng màu, chữ viết tay so sánh dòng sản phẩm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#AF6462",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / #20 Cream Caramel @bbox[60, 10111, 414, 10141]",
+   "use": "Chữ viết tay tên màu Neutral; mẫu Pantone #AF6461"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#9F5451",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample inside BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_01 / new_엠블럼 @bbox[414, 160, 585, 237]",
+   "use": "Màu nền nhãn pill NEW"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#C16366",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample inside BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 뉴컬러 / NEW color / NEWcolors @bbox[312, 12612, 688, 12743]",
+   "use": "MÀU MỚI oval"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#D0797A",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample inside BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 뉴컬러 / 뉴트럴 베스트 @bbox[746, 13160, 966, 13249]",
+   "use": "Khung bầu dục chữ viết tay Neutral Best"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#C05A68",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample inside BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 뉴컬러 / 쿨베스트 @bbox[744, 13513, 964, 13603]",
+   "use": "Khung bầu dục chữ viết tay Cool Best"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C78C8E",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample inside BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_03 / Point_1 / Vector Smart Object @bbox[363, 15003, 628, 15096]",
+   "use": "Dấu mộc bầu dục nhỏ Caramel Series"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A25321",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_01 / color up 4안 / sắc độ up! @bbox[229, 678, 387, 706]",
+   "use": "Chữ trong bong bóng thoại"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A24C54",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_03 / P3 / 프로그래스바 / #21 Plum caramel @bbox[81, 19133, 256, 19144]",
+   "use": "Biểu tượng trái tim thanh tiến trình / nhãn"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#7B4736",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Extra_BN_CARAMEL_EDITION_595ecb / BN OVER GLAZE - CARAMEL EDITION / BN OVER GLAZE - CARAMEL EDITION / title / Over Glaze @bbox[117, 112, 631, 163]",
+   "use": "OVER GLAZE trên nền Extra BN sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2D2D2D",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 영업소구 / Nâng tầm từ syrup trong trẻo nguyên bản, tựa như lớp caramel đư @bbox[77, 4876, 922, 4962]",
+   "use": "body"
+  },
+  {
+   "role": "chữ",
+   "hex": "#A16866",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_SHORT_VER_Caramel_ce9e7e / Short_caramel_01 / swatch / 20 CREAM CARAMEL @bbox[558, 657, 721, 671]",
+   "use": "Nhãn chip SHORT VER"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CDAC9E",
+   "from": "facts.json 19 Vanilla Caramel",
+   "use": "Chip màu shade"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C69393",
+   "from": "facts.json 20 Cream Caramel",
+   "use": "Chip màu shade"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C4858F",
+   "from": "facts.json 21 Plum Caramel",
+   "use": "Chip màu shade"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C26C7E",
+   "from": "facts.json 22 Berry Caramel",
+   "use": "Chip màu shade"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C28E88",
+   "from": "facts.json 23 Toffee Caramel",
+   "use": "Chip màu shade"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "rose_hero",
+   "stops": [
+    [
+     "#D4A7A1",
+     0
+    ],
+    [
+     "#A47269",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / preview.jpg pixel sample hero y0–1984 (photo background, top vs bottom samples)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập (chữ nghệ thuật)",
+   "font_original": "Coquito-Regular",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": [
+    133.3,
+    93.2
+   ],
+   "tracking": -50,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#9A4343",
+   "effects": "group ColorOverlay #9A4343 over run colour #EA9465; 12 px dots each side",
+   "sample": "Caramel Series",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 제품컷+배경 / 카라멜시리즈 / Caramel Series @bbox[186, 8114, 814, 8221]"
+  },
+  {
+   "role": "Tiêu đề sản phẩm trên nền hồng rose",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 82.1,
+   "tracking": -25,
+   "leading": 0.79,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Over Glaze",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_01 / 01 / Over Glaze @bbox[213, 1680, 789, 1737]"
+  },
+  {
+   "role": "Tiêu đề sản phẩm trên banner nền sáng",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 61.2,
+   "tracking": -25,
+   "leading": 0.8,
+   "case": "upper",
+   "color": "#7B4736",
+   "effects": "none",
+   "sample": "Over Glaze",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Extra_BN_CARAMEL_EDITION_595ecb / BN OVER GLAZE - CARAMEL EDITION / BN OVER GLAZE - CARAMEL EDITION / title / Over Glaze @bbox[117, 112, 631, 163]"
+  },
+  {
+   "role": "Tiêu đề sản phẩm (SHORT VER)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 72.1,
+   "tracking": -25,
+   "leading": 0.79,
+   "case": "upper",
+   "color": "#2B2B2B",
+   "effects": "none",
+   "sample": "Over Glaze",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_SHORT_VER_Caramel_ce9e7e / Short_caramel_01 / top / Over Glaze @bbox[247, 96, 754, 146]"
+  },
+  {
+   "role": "Câu dẫn hero",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -30,
+   "leading": null,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Series mới của Over Glaze!",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_01 / 01 / Series mới của Over Glaze! @bbox[205, 297, 792, 329]"
+  },
+  {
+   "role": "Tiêu đề chính hero",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48.6,
+   "tracking": -50,
+   "leading": null,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "claim-like wording in source — do not reuse as sample",
+   "sample": "Vẫn là hiệu ứng căng bóng cực đại, …",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_01 / 01 / Vẫn là hiệu ứng căng bóng cực đại, nay màu lên rực rỡ và rõ nét @bbox[73, 374, 927, 475]"
+  },
+  {
+   "role": "Nhãn pill NEW",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.0,
+   "tracking": 0,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "NEW",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_01 / new_엠블럼 / NEW @bbox[449, 187, 549, 212]"
+  },
+  {
+   "role": "Chữ trong bong bóng thoại",
+   "font_original": "SVN-UniversExtended-Regular + SVN-UniversExtended-BoldItalic",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 24.8,
+   "tracking": -50,
+   "leading": null,
+   "case": "upper",
+   "color": "#A25321",
+   "effects": "kit has no Univers Extended BoldItalic; use the PNG",
+   "sample": "sắc độ up!",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_01 / color up 4안 / sắc độ up! @bbox[229, 678, 387, 706]"
+  },
+  {
+   "role": "body",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -50,
+   "leading": 1.43,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Nâng tầm từ syrup trong trẻo…",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 영업소구 / Nâng tầm từ syrup trong trẻo nguyên bản, tựa như lớp caramel đư @bbox[77, 4876, 922, 4962]"
+  },
+  {
+   "role": "Văn bản thân bài nhấn mạnh",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -50,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#A05452",
+   "effects": "none",
+   "sample": "Chỉ một lần chạm nhẹ, / sắc màu…",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 영업소구 / Chỉ một lần chạm nhẹ, sắc màu bừng lên đậm đà, căng đầy rực rỡ. @bbox[210, 5010, 792, 5151]"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -30,
+   "leading": 1.17,
+   "case": "upper",
+   "color": "#2B2B2B",
+   "effects": "none",
+   "sample": "OVER GLAZE SERIES",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 시리즈 비교 / OVER GLAZE SERIES @bbox[139, 6235, 861, 6280]"
+  },
+  {
+   "role": "Nhãn dòng sản phẩm (chữ viết tay)",
+   "font_original": "Coquito-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": [
+    36.3,
+    25.4
+   ],
+   "tracking": -50,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#A56562",
+   "effects": "EN only in source; DFVN Indulge Script when VN is needed",
+   "sample": "Caramel Series",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 시리즈 비교 / 그룹 1 / Caramel Series @bbox[794, 6484, 965, 6517]"
+  },
+  {
+   "role": "Số lượng dải màu",
+   "font_original": "PDAmericano-Short",
+   "font_kit": "SVN-Univers Bold",
+   "font_kit_file": "fonts/SVN-Univers Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.9,
+   "tracking": -35,
+   "leading": 2.0,
+   "case": "upper",
+   "color": "#A56562",
+   "effects": "PDAmericano not in kit — SVN-Univers Bold is a stand-in, see open",
+   "sample": "#19 - #23",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 시리즈 비교 / 그룹 1 / #19 - #23 @bbox[791, 6527, 916, 6554]"
+  },
+  {
+   "role": "dòng mở đầu",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -35,
+   "leading": null,
+   "case": "sentence",
+   "color": "#A05452",
+   "effects": "none",
+   "sample": "5 màu mới của BBIA Over Glaze",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 제품컷+배경 / 카라멜시리즈 / Group 1 / 5 màu mới của BBIA Over Glaze @bbox[197, 8051, 803, 8078]"
+  },
+  {
+   "role": "hashtag",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -35,
+   "leading": 1.25,
+   "case": "title",
+   "color": "#A05452",
+   "effects": "white #FFFFFF 23.6 px on rose in SHORT VER",
+   "sample": "#ChuẩnMàuĐậmĐà #BóngCaramel #BámMôiÊmÁi",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 제품컷+배경 / 해시태그 / #ChuẩnMàuĐậmĐà #BóngCaramel #BámMôiÊmÁi @bbox[155, 9307, 848, 9401]"
+  },
+  {
+   "role": "Tab sổ tay",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": null,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Neutral BEST",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / Neutral BEST @bbox[104, 9619, 340, 9641]"
+  },
+  {
+   "role": "Dòng serif kiểu sổ tay",
+   "font_original": "PlayfairDisplay-Regular",
+   "font_kit": "SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 25.5,
+   "tracking": -10,
+   "leading": null,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "the script line above it is a PNG (element script_tagline_tan_chay), white at 60 %",
+   "sample": "Tìm sắc son riêng, nuông chiều cá tính.",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / Tìm sắc son riêng, nuông chiều cá tính. @bbox[55, 9804, 438, 9836]"
+  },
+  {
+   "role": "Tên màu kiểu sổ tay",
+   "font_original": "Coquito-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.7,
+   "tracking": -10,
+   "leading": null,
+   "case": "title",
+   "color": "#AF6462",
+   "effects": "Cool page #BB6475; followed by emoji 🤎 / 🍇",
+   "sample": "#20 Cream Caramel",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / #20 Cream Caramel @bbox[60, 10111, 414, 10141]"
+  },
+  {
+   "role": "Số thứ tự kiểu sổ tay",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.7,
+   "tracking": -35,
+   "leading": null,
+   "case": "title",
+   "color": "#1E1E1E",
+   "effects": "none",
+   "sample": "(20)",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / (20) @bbox[888, 10113, 945, 10146]"
+  },
+  {
+   "role": "Chữ mood xoay dọc",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 17.3,
+   "tracking": -35,
+   "leading": null,
+   "case": "upper",
+   "color": "#1E1E1E",
+   "effects": "set vertically along the page edge",
+   "sample": "SOFT / MILK CARAMEL / MOOD",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / SOFT MILK CARAMEL MOOD @bbox[892, 10168, 944, 10276]"
+  },
+  {
+   "role": "Chip màu Pantone",
+   "font_original": "Pretendard-Bold + Light + Medium",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": [
+    30.2,
+    15.1,
+    17.3
+   ],
+   "tracking": 10,
+   "leading": null,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "PANTONE / 17-1424 TCX / Milk Caramel",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / 팬톤 / PANTONE @bbox[573, 10396, 702, 10417]"
+  },
+  {
+   "role": "Nhãn hàng son môi",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": [
+    32.4,
+    21.6
+   ],
+   "tracking": -25,
+   "leading": 0.93,
+   "case": "title",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "#19 Vanilla Caramel / Be nude…",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 뉴컬러 / 19 / #19 Vanilla Caramel  Be nude thanh lịch, hòa quyện cùng vani ca @bbox[62, 13100, 854, 13154]"
+  },
+  {
+   "role": "Nhãn POINT",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.6,
+   "tracking": -25,
+   "leading": 1.44,
+   "case": "upper",
+   "color": "#A05452",
+   "effects": "none",
+   "sample": "POINT 1",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_03 / Point_1 /  POINT 1 @bbox[428, 15130, 571, 15154]"
+  },
+  {
+   "role": "Tiêu đề chính POINT",
+   "font_original": "SVN-UniversExtended-Regular + Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": [
+    54.0,
+    32.4
+   ],
+   "tracking": -30,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#2D2D2D",
+   "effects": "line 1 Regular 30 caps, line 2 Bold 50 caps",
+   "sample": "Lên màu chuẩn sắc chỉ với một lần lướt / SẮC ĐỘ CARAMEL NUDE…",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_03 / Point_1 / Lên màu chuẩn sắc chỉ với một lần lướt Sắc độ Caramel Nude đậm  @bbox[99, 15205, 902, 15366]"
+  },
+  {
+   "role": "Tiêu đề bảng màu",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 67.0,
+   "tracking": -30,
+   "leading": 1.13,
+   "case": "upper",
+   "color": "#A56562",
+   "effects": "none",
+   "sample": "bảng màu",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_04 / bảng màu @bbox[288, 19494, 712, 19556]"
+  },
+  {
+   "role": "Huy hiệu bảng màu",
+   "font_original": "UniversLTStd-BoldEx + Coquito-Regular",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": [
+    21.6,
+    23.8
+   ],
+   "tracking": -50,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "NEW / Caramel Series",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_04 / new 시리즈_엠블럼 / NEW Caramel Series @bbox[361, 19726, 511, 19774]"
+  },
+  {
+   "role": "Nhãn màu bảng màu",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "#20 Cream Caramel",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_04 / 컬러차트 / NEW / #20 / txt / #20 Cream Caramel @bbox[510, 20041, 799, 20060]"
+  },
+  {
+   "role": "Mô tả màu bảng màu",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20.5,
+   "tracking": -50,
+   "leading": 1.58,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Be nude thanh lịch, ngọt ngào",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_04 / 컬러차트 / NEW / #19 / txt / Be nude thanh lịch, ngọt ngào @bbox[86, 20082, 387, 20100]"
+  },
+  {
+   "role": "Tiêu đề lưu ý",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54.0,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#A05452",
+   "effects": "none",
+   "sample": "LƯU Ý",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_05 / Notice / LƯU Ý @bbox[72, 25047, 248, 25094]"
+  },
+  {
+   "role": "Tên shade trên bảng màu (banner)",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22.5,
+   "tracking": -10,
+   "leading": 1.12,
+   "case": "title",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "#19 Vanilla Caramel",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Extra_BN_CARAMEL_EDITION_595ecb / BN OVER GLAZE - CARAMEL EDITION / BN OVER GLAZE - CARAMEL EDITION / COLOR CHART / 19 / #19 Vanilla Caramel @bbox[69, 964, 362, 982]"
+  },
+  {
+   "role": "Nhãn chip SHORT VER",
+   "font_original": "Roboto-Bold",
+   "font_kit": "Roboto Bold",
+   "font_kit_file": "fonts/Roboto-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 18.3,
+   "tracking": 0,
+   "leading": 2.39,
+   "case": "upper",
+   "color": "#A16866",
+   "effects": "none",
+   "sample": "20 CREAM CARAMEL",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_SHORT_VER_Caramel_ce9e7e / Short_caramel_01 / swatch / 20 CREAM CARAMEL @bbox[558, 657, 721, 671]"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "caramel_series_rose",
+   "text": "·Caramel Series·",
+   "desc": "Chữ script retro mềm mại (Coquito) 'Caramel Series', hai chữ hoa C và S lớn hơn (123 px so với 86 px), tracking sát -50, kèm một chấm tròn nhỏ ở khoảng giữa chiều cao mỗi bên; màu nâu hồng phẳng #9A4343, không viền hay bóng. Tiêu đề căn giữa của trang 'five new colours'.",
+   "asset": "assets/og_caramel_glaze__lettering__caramel_series_rose.webp",
+   "variants": [
+    "assets/og_caramel_glaze__lettering__caramel_series_blush.webp"
+   ],
+   "font_original": "Coquito-Regular 123.4/86.3 px, tracking -50 + 3 chấm ellipse (file BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72, cụm OG_CARAMEL_02 / ảnh sản phẩm + nền / Caramel Series @bbox[186, 8114, 814, 8221]); bản vector má hồng đặt dưới chữ OVER GLAZE trên ảnh hero",
+   "recipe": "Chữ script display phong cách retro, chữ hoa cao 1.43× chữ thường, tracking -50, màu #9A4343 (trang sáng) hoặc #F7CED0 (trang hồng rose); dấu chấm: hình tròn 12 px cùng màu, cách chữ 1 em, căn giữa theo chiều dọc của x-height.",
+   "ai_prompt": "Lettering 'Caramel Series' in a soft rounded retro script with bouncy looped capitals, slightly condensed, flat dusty rose-brown #9A4343, a small round dot before and after the words, no outline, no shadow, transparent background.",
+   "when": "Dưới chữ 'OVER GLAZE' trên ảnh bìa (hồng phấn trên nền hồng rose), hoặc làm tiêu đề mục căn giữa (hồng rose trên nền hồng phấn)",
+   "dont": [
+    "Không dàn chữ bằng font viết tay (script) thông thường.",
+    "Không dùng hiệu ứng màu vàng kim hoặc nhũ lấp lánh (glitter).",
+    "Giữ nguyên hai dấu chấm"
+   ],
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 제품컷+배경 / 카라멜시리즈 @bbox[153, 8051, 842, 8314] + OG_CARAMEL_02 / 제품컷+배경 / 카라멜시리즈 / Caramel Series @bbox[186, 8114, 814, 8221] + OG_CARAMEL_02 / 제품컷+배경 / 카라멜시리즈 / Ellipse 3 @bbox[153, 8162, 166, 8174] + OG_CARAMEL_02 / 제품컷+배경 / 카라멜시리즈 / Ellipse 3 copy @bbox[830, 8162, 842, 8174]",
+   "svg": "assets/og_caramel_glaze__lettering__caramel_series_rose.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#994343), 12 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/og_caramel_glaze__lettering__caramel_series_blush.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "ring_binder_note_neutral",
+   "name": "Trang sổ tay gáy xoắn (Neutral BEST)",
+   "type": "paper-label",
+   "asset": "assets/og_caramel_glaze__element__ring_binder_note_neutral.webp",
+   "desc": "Khung sổ tay lò xo mở đôi: dải hồng phía trên có tab thư mục 'Neutral BEST', 3+3 vòng lò xo kim loại ở nếp gấp, trang trắng phía dưới; đổ bóng nhẹ 15%.",
+   "spec": "1098×1518 ở khổ 1000 (trang rộng 1000); dải màu #E8B2B2 tại y121–425, tab #E1ACAC kích thước 386×74, vòng gáy tại y350–500; phần giấy trắng bên dưới; đổ bóng 15% #33322C",
+   "when": "Trang giới thiệu màu (Neutral → #19/#20/#23, Cool → #21/#22 dải màu #BB6475)",
+   "placement": "Toàn chiều rộng, trang kéo dài qua mép dưới khung",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 @bbox[-61, 9537, 1037, 11055] + OG_CARAMEL_02 / 노트 / 뉴트럴 / 링바인더 @bbox[-61, 9537, 1037, 11055] + OG_CARAMEL_02 / 노트 / 뉴트럴 / Rectangle 11 @bbox[-1, 9658, 1001, 9962] + OG_CARAMEL_02 / 노트 / 뉴트럴 / Rectangle 12 @bbox[33, 9587, 419, 9661] + OG_CARAMEL_02 / 노트 / 뉴트럴 / 링바인더 copy @bbox[-61, 9537, 1037, 11055] + OG_CARAMEL_02 / 노트 / 뉴트럴 / Neutral BEST @bbox[104, 9619, 340, 9641]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "script_tagline_tan_chay",
+   "name": "Dòng chữ viết tay trên dải băng sổ tay",
+   "type": "shape",
+   "asset": "assets/og_caramel_glaze__element__script_tagline_tan_chay.webp",
+   "desc": "white handwritten script 'Tan chảy mềm mại, giữ mãi ngọt ngào'",
+   "spec": "813×55 @1000; màu trắng độ mờ 60% (file PNG xuất ở mức 100%)",
+   "when": "Trên dải màu hồng của sổ tay",
+   "placement": "Căn trái thụt vào 12%, giữa theo chiều dọc trong dải",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / tan chảy mềm mại @bbox[63, 9748, 876, 9803] (opacity forced 100 %)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pantone_chip_milk_caramel",
+   "name": "Thẻ màu Pantone kèm sticker ghim tròn",
+   "type": "card",
+   "asset": "assets/og_caramel_glaze__element__pantone_chip_milk_caramel.webp",
+   "desc": "Thẻ màu Pantone #AF6461 với chữ trắng 'PANTONE / 17-1424 TCX / Milk Caramel', phía trên có sticker tròn màu kem dán cố định.",
+   "spec": "223×275 ở 1000; bản trang Plum ghi 18-1634 TCX Pink Mauve Caramel (không xuất file).",
+   "when": "Ảnh ghép kiểu sổ tay",
+   "placement": "bên phải ảnh chính, căn bằng mép trên",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 @bbox[-61, 9537, 1037, 11055] + OG_CARAMEL_02 / 노트 / 뉴트럴 / 팬톤 @bbox[555, 10247, 774, 10488] + OG_CARAMEL_02 / 노트 / 뉴트럴 / 원스티커 @bbox[633, 10218, 697, 10281]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "polaroid_frame",
+   "name": "Khung ảnh Polaroid",
+   "type": "frame",
+   "asset": "assets/og_caramel_glaze__element__polaroid_frame.webp",
+   "desc": "Khung ảnh chụp lấy liền màu trắng có lề dưới dày hơn và đổ bóng nhẹ.",
+   "spec": "300×276 ở 1000 (khung ảnh 282×206).",
+   "when": "Ảnh cận môi trên các trang sổ tay",
+   "placement": "Góc dưới-phải của cụm ảnh ghép, nghiêng ±2°",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / 입술발색 @bbox[653, 10663, 947, 10934] + OG_CARAMEL_02 / 노트 / 뉴트럴 / 입술발색 / Rectangle 16 @bbox[653, 10663, 947, 10934] + OG_CARAMEL_02 / 노트 / 뉴트럴 / 입술발색 / Rectangle 16 copy @bbox[659, 10671, 941, 10877]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "polaroid_lip_example",
+   "name": "Khung ảnh Polaroid kèm ảnh môi",
+   "type": "frame",
+   "asset": "assets/og_caramel_glaze__element__polaroid_lip_example.webp",
+   "desc": "Cùng khung hình lồng ảnh cận môi màu #20.",
+   "spec": "300×276 at 1000",
+   "when": "Bản mẫu / mock-up",
+   "placement": "as polaroid_frame",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / 입술발색 @bbox[653, 10663, 947, 10934]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "oval_stamp_caramel_series",
+   "name": "Con dấu bầu dục nhỏ 'Caramel Series'",
+   "type": "stamp",
+   "asset": "assets/og_caramel_glaze__element__oval_stamp_caramel_series.webp",
+   "desc": "Hình bầu dục viền mảnh màu hồng #C78C8E kèm chữ viết tay Caramel Series.",
+   "spec": "265×93 at 1000",
+   "when": "Dấu góc trên ảnh / ảnh polaroid",
+   "placement": "chồng lên góc ảnh, nghiêng −8°",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_03 / Point_1 / Vector Smart Object @bbox[363, 15003, 628, 15096]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "new_pill",
+   "name": "nhãn pill NEW",
+   "type": "pill",
+   "asset": "assets/og_caramel_glaze__element__new_pill.webp",
+   "desc": "Thẻ pill màu hồng đất (terracotta-rose) kèm chữ NEW trắng.",
+   "spec": "171×77 ở 1000; nền #9F5451; chữ Univers BoldEx 34.3 trắng.",
+   "when": "Phần trên của ảnh bìa",
+   "placement": "Căn giữa phía trên đoạn copy",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_01 / new_엠블럼 @bbox[414, 160, 585, 237]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_new_caramel_series",
+   "name": "Huy hiệu nửa oval 'NEW Caramel Series'",
+   "type": "badge",
+   "asset": "assets/og_caramel_glaze__element__badge_new_caramel_series.webp",
+   "desc": "Tab nửa hình bầu dục với chữ NEW đặt trên chữ viết tay Caramel Series",
+   "spec": "176×81 ở 1000; chữ Univers BoldEx 20 + Coquito 22 trắng.",
+   "when": "Ô màu palette từ 19–23",
+   "placement": "góc trên trái của ô swatch",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_04 / new 시리즈_엠블럼 @bbox[349, 19706, 527, 19793]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "oval_mau_moi",
+   "name": "'MÀU MỚI' dotted oval",
+   "type": "badge",
+   "asset": "assets/og_caramel_glaze__element__oval_mau_moi.webp",
+   "desc": "Khung bầu dục nét viền kèm họa tiết chấm tròn và chữ 'MÀU MỚI'",
+   "spec": "376×131 px @1000; màu #C16366; đổ bóng 34% #4C4B49.",
+   "when": "Tiêu đề phần màu mới, sticker ảnh bìa",
+   "placement": "Tiêu đề căn giữa hoặc nghiêng −10° trên trang bìa",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 뉴컬러 / NEW color / NEWcolors @bbox[312, 12612, 688, 12743]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "stamp_neutral_best",
+   "name": "Nhãn oval chữ viết tay 'Neutral Best'",
+   "type": "stamp",
+   "asset": "assets/og_caramel_glaze__element__stamp_neutral_best.webp",
+   "desc": "Chữ viết tay (script) nằm trong khung bầu dục",
+   "spec": "219×84 at 1000; #D0797A",
+   "when": "Trên hàng swatch môi của các tông Neutral",
+   "placement": "Đầu bên phải của hàng ảnh môi",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 뉴컬러 / 뉴트럴 베스트 @bbox[746, 13160, 966, 13249]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "stamp_cool_best",
+   "name": "Nhãn oval chữ viết tay 'Cool Best'",
+   "type": "stamp",
+   "asset": "assets/og_caramel_glaze__element__stamp_cool_best.webp",
+   "desc": "Chữ viết tay (script) nằm trong khung bầu dục",
+   "spec": "218×84 at 1000; #C05A68",
+   "when": "Trên các hàng ảnh môi của màu tông lạnh (Cool)",
+   "placement": "Đầu bên phải của hàng ảnh môi",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 뉴컬러 / 쿨베스트 @bbox[744, 13513, 964, 13603]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "speech_bubble_sac_do_up",
+   "name": "'SẮC ĐỘ UP!' speech bubble",
+   "type": "sticker",
+   "asset": "assets/og_caramel_glaze__element__speech_bubble_sac_do_up.webp",
+   "desc": "Bong bóng thoại bo tròn màu kem, chữ in hoa màu nâu",
+   "spec": "199×84 ở 1000; chữ #A25321 Univers Extended Regular + BoldItalic 23 IN HOA.",
+   "when": "Cạnh lọ sản phẩm trên ảnh bìa",
+   "placement": "Góc trên bên trái chai, đuôi trỏ về phía chai",
+   "from": "OG_CARAMEL_01 / color up 4안 @bbox[212, 658, 405, 738] + OG_CARAMEL_01 / color up 4안 / sắc độ up! @bbox[229, 678, 387, 706]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "progress_bar_before_after",
+   "name": "SAU/TRƯỚC progress bar",
+   "type": "shape",
+   "asset": "assets/og_caramel_glaze__element__progress_bar_before_after.webp",
+   "desc": "Thanh mảnh có nút kéo hình trái tim, chữ 'sau' bên trái / 'trước' bên phải.",
+   "spec": "865×43 @1000; nút trượt #A24C54; nhãn chữ Univers Extended 12 viết hoa",
+   "when": "Dưới ảnh môi trước/sau",
+   "placement": "Toàn chiều rộng nội dung bên dưới ảnh",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_03 / P3 / 프로그래스바 @bbox[68, 18552, 930, 19200] + OG_CARAMEL_03 / P3 / 프로그래스바 / Rectangle 9 copy @bbox[68, 19167, 381, 19190] + OG_CARAMEL_03 / P3 / 프로그래스바 / Vector Smart Object copy @bbox[357, 19165, 420, 19200] + OG_CARAMEL_03 / P3 / 프로그래스바 / sau @bbox[81, 19174, 110, 19183] + OG_CARAMEL_03 / P3 / 프로그래스바 / trước @bbox[879, 19171, 930, 19183]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "arrow_hand_left",
+   "name": "Mũi tên vẽ tay (hướng trái)",
+   "type": "icon",
+   "asset": "assets/og_caramel_glaze__element__arrow_hand_left.webp",
+   "desc": "Mũi tên nét bút uốn cong #A05452",
+   "spec": "93×67 at 1000",
+   "when": "Trỏ vào vệt màu swatch",
+   "placement": "Bên cạnh sản phẩm",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 시리즈 비교 / 그룹 1 / 화살표_좌 @bbox[158, 6483, 251, 6550]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "arrow_hand_right",
+   "name": "Mũi tên vẽ tay (hướng phải)",
+   "type": "icon",
+   "asset": "assets/og_caramel_glaze__element__arrow_hand_right.webp",
+   "desc": "Mũi tên nét bút uốn cong #A05452",
+   "spec": "73×45 at 1000",
+   "when": "Trỏ vào vệt màu swatch",
+   "placement": "Bên cạnh sản phẩm",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 시리즈 비교 / 그룹 1 / 화살표_우 @bbox[784, 6560, 857, 6605]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "dots_vertical",
+   "name": "Đường phân cách nét chấm dọc",
+   "type": "divider",
+   "asset": "assets/og_caramel_glaze__element__dots_vertical.webp",
+   "desc": "Cột chấm tròn nhỏ",
+   "spec": "11×92 at 1000, ~50 % alpha",
+   "when": "Giữa dòng mở đầu và phần chữ trang trí",
+   "placement": "centred",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 제품컷+배경 / 점점점 @bbox[495, 7807, 506, 7899]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "stripe_bg",
+   "name": "Nền sọc dọc",
+   "type": "pattern",
+   "asset": "assets/og_caramel_glaze__texture__stripe_bg.webp",
+   "desc": "Sọc dọc đều nhau, kiểu giấy gói tiệm kẹo",
+   "spec": "Tile 1000×1350, dùng ở độ mờ 10% trên nền #E9DBD0",
+   "when": "Các phần giao diện sổ tay",
+   "placement": "Tràn lề toàn phần phía sau cuốn sổ",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 뉴컬러 / BG_스트라이프 @bbox[2, 9926, 1002, 14926] (opacity forced 100 %)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "caramel_candy",
+   "name": "Viên caramel / kẹo bọc giấy",
+   "type": "texture",
+   "asset": "assets/og_caramel_glaze__texture__caramel_candy.webp",
+   "desc": "Hình tách nền viên kẹo caramel bóng",
+   "spec": "299×299 at 1000",
+   "when": "Đạo cụ trang trí quanh chai và trong ảnh ghép collage",
+   "placement": "Phía trước và sau chai, 3 kích thước, xoay ±15°",
+   "from": "BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION_7d0e72 / OG_CARAMEL_02 / 노트 / 뉴트럴 / 카라멜 @bbox[507, 10453, 806, 10752]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "caramel_bowl_kv",
+   "name": "Chén thép đựng caramel tan chảy",
+   "type": "shape",
+   "asset": "assets/og_caramel_glaze__element__spec_caramel_bowl_kv.webp",
+   "desc": "Vật thể KV chính: ly coupe thép có chân tràn đầy caramel tan chảy, chai sản phẩm nhúng bên trong, các viên caramel đặt xung quanh",
+   "spec": "Dùng ảnh gốc (không tách nền); xem tham chiếu hero / short_ver / extra_bn",
+   "when": "covers",
+   "placement": "Giữa phía dưới, chai nghiêng ≈ 30°",
+   "svg": "assets/og_caramel_glaze__element__spec_caramel_bowl_kv.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "product_19",
+   "name": "Thân chai màu 19",
+   "type": "shape",
+   "asset": "assets/og_caramel_glaze__product__19_vanilla_caramel.webp",
+   "desc": "Ảnh cắt nền (Nukki) chai sản phẩm (226×576)",
+   "spec": "use ≤ 1.2×",
+   "when": "Mọi bố cục",
+   "placement": "Cụm 5 chai, chai ở giữa cao nhất",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_19",
+   "name": "Vệt son bóng số 19",
+   "type": "texture",
+   "asset": "assets/og_caramel_glaze__texture__19_vanilla_caramel.webp",
+   "desc": "Vệt son bóng tách nền Nukki (1050×1600)",
+   "spec": "Phía sau chai, nghiêng nhẹ",
+   "when": "Các trang màu",
+   "placement": "Bên trái cụm ảnh ghép",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_20",
+   "name": "Thân chai màu 20",
+   "type": "shape",
+   "asset": "assets/og_caramel_glaze__product__20_cream_caramel.webp",
+   "desc": "Ảnh cắt nền (Nukki) chai sản phẩm (226×576)",
+   "spec": "use ≤ 1.2×",
+   "when": "Mọi bố cục",
+   "placement": "Cụm 5 chai, chai ở giữa cao nhất",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_20",
+   "name": "Vệt son bóng số 20",
+   "type": "texture",
+   "asset": "assets/og_caramel_glaze__texture__20_cream_caramel.webp",
+   "desc": "Vệt son bóng tách nền Nukki (1050×1600)",
+   "spec": "Phía sau chai, nghiêng nhẹ",
+   "when": "Các trang màu",
+   "placement": "Bên trái cụm ảnh ghép",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_21",
+   "name": "Thân chai màu 21",
+   "type": "shape",
+   "asset": "assets/og_caramel_glaze__product__21_plum_caramel.webp",
+   "desc": "Ảnh cắt nền (Nukki) chai sản phẩm (226×576)",
+   "spec": "use ≤ 1.2×",
+   "when": "Mọi bố cục",
+   "placement": "Cụm 5 chai, chai ở giữa cao nhất",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_21",
+   "name": "Vệt son bóng số 21",
+   "type": "texture",
+   "asset": "assets/og_caramel_glaze__texture__21_plum_caramel.webp",
+   "desc": "Vệt son bóng tách nền Nukki (1050×1600)",
+   "spec": "Phía sau chai, nghiêng nhẹ",
+   "when": "Các trang màu",
+   "placement": "Bên trái cụm ảnh ghép",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_22",
+   "name": "Thân chai màu 22",
+   "type": "shape",
+   "asset": "assets/og_caramel_glaze__product__22_berry_caramel.webp",
+   "desc": "Ảnh cắt nền (Nukki) chai sản phẩm (226×576)",
+   "spec": "use ≤ 1.2×",
+   "when": "Mọi bố cục",
+   "placement": "Cụm 5 chai, chai ở giữa cao nhất",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_22",
+   "name": "Vệt son bóng số 22",
+   "type": "texture",
+   "asset": "assets/og_caramel_glaze__texture__22_berry_caramel.webp",
+   "desc": "Vệt son bóng tách nền Nukki (1050×1600)",
+   "spec": "Phía sau chai, nghiêng nhẹ",
+   "when": "Các trang màu",
+   "placement": "Bên trái cụm ảnh ghép",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_23",
+   "name": "Thân chai màu 23",
+   "type": "shape",
+   "asset": "assets/og_caramel_glaze__product__23_toffee_caramel.webp",
+   "desc": "Ảnh cắt nền (Nukki) chai sản phẩm (226×576)",
+   "spec": "use ≤ 1.2×",
+   "when": "Mọi bố cục",
+   "placement": "Cụm 5 chai, chai ở giữa cao nhất",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_23",
+   "name": "Vệt son bóng số 23",
+   "type": "texture",
+   "asset": "assets/og_caramel_glaze__texture__23_toffee_caramel.webp",
+   "desc": "Vệt son bóng tách nền Nukki (1050×1600)",
+   "spec": "Phía sau chai, nghiêng nhẹ",
+   "when": "Các trang màu",
+   "placement": "Bên trái cụm ảnh ghép",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu Việt hóa sẵn dùng (CARAMEL GLAZE SE)",
+   "type": "bar",
+   "asset": "assets/og_caramel_glaze__element__kit_shade_index_bar.webp",
+   "svg": "assets/og_caramel_glaze__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh mã màu Swiss 1.2 px kèm viên swatch 45° (SVG sẵn dùng) bổ trợ kho element HQ khi cần xuất nhanh bài swatch tiếng Việt.",
+   "spec": "Góc vuông 0 px, đọc rõ trên màn hình di động.",
+   "when": "Gắn mã màu trên Feed swatch hoặc ảnh SKU mà không cần sửa chữ Hàn",
+   "placement": "Chân khung ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_kv",
+   "name": "Bìa tông hồng: nhãn NEW, nội dung, bát caramel, OVER GLAZE + Caramel Series",
+   "format": "9x16",
+   "ref": "refs/og_caramel_glaze__ref__hero.webp",
+   "zones": [
+    {
+     "name": "nhãn pill NEW",
+     "x": 0.4148,
+     "y": 0.0792,
+     "w": 0.163,
+     "h": 0.0417,
+     "px": [
+      448,
+      152,
+      176,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "element new_pill"
+    },
+    {
+     "name": "nội dung chữ (copy)",
+     "x": 0.1111,
+     "y": 0.1458,
+     "w": 0.7926,
+     "h": 0.0792,
+     "px": [
+      120,
+      280,
+      856,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "câu dẫn màu trắng Regular 40 + tiêu đề chính Bold 45"
+    },
+    {
+     "name": "Chữ trong bong bóng thoại",
+     "x": 0.2111,
+     "y": 0.3333,
+     "w": 0.1963,
+     "h": 0.0375,
+     "px": [
+      228,
+      640,
+      212,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "SẮC ĐỘ UP!",
+     "layer_note": "L4 đặt trên: KV (L0)"
+    },
+    {
+     "name": "KV",
+     "x": 0.1111,
+     "y": 0.3,
+     "w": 0.7926,
+     "h": 0.5,
+     "px": [
+      120,
+      576,
+      856,
+      960
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Bát sốt caramel + thân chai + các viên caramel"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.2111,
+     "y": 0.8458,
+     "w": 0.5889,
+     "h": 0.0292,
+     "px": [
+      228,
+      1624,
+      636,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ OVER GLAZE màu trắng"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.3037,
+     "y": 0.8917,
+     "w": 0.3963,
+     "h": 0.0292,
+     "px": [
+      328,
+      1712,
+      428,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "caramel_series_blush"
+    }
+   ],
+   "rules": [
+    "page 1000×1984",
+    "Nền chuyển sắc hồng rose, chỉ dùng chữ trắng"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    800,
+    1600
+   ]
+  },
+  {
+   "id": "notebook_page",
+   "name": "Trang sổ tay Neutral/Cool BEST",
+   "format": "3x4",
+   "ref": "refs/og_caramel_glaze__ref__notebook.webp",
+   "zones": [
+    {
+     "name": "thẻ tab",
+     "x": 0.0296,
+     "y": 0.0542,
+     "w": 0.3926,
+     "h": 0.0458,
+     "px": [
+      32,
+      104,
+      424,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Neutral BEST",
+     "layer_note": "L4 đặt trên: band (L0)"
+    },
+    {
+     "name": "dải màu (band)",
+     "x": 0.0,
+     "y": 0.0958,
+     "w": 1.0,
+     "h": 0.1833,
+     "px": [
+      0,
+      184,
+      1080,
+      352
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "dòng script + dòng serif"
+    },
+    {
+     "name": "Tên màu (shade)",
+     "x": 0.1111,
+     "y": 0.3708,
+     "w": 0.7926,
+     "h": 0.05,
+     "px": [
+      120,
+      712,
+      856,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#20 Cream Caramel 🤎 + (20)"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0593,
+     "y": 0.4292,
+     "w": 0.4593,
+     "h": 0.5,
+     "px": [
+      64,
+      824,
+      496,
+      960
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh người mẫu / cận môi"
+    },
+    {
+     "name": "Bảng màu Pantone",
+     "x": 0.5556,
+     "y": 0.4542,
+     "w": 0.2148,
+     "h": 0.1458,
+     "px": [
+      600,
+      872,
+      232,
+      280
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thẻ màu Pantone"
+    },
+    {
+     "name": "Họa tiết kẹo",
+     "x": 0.5037,
+     "y": 0.5792,
+     "w": 0.3185,
+     "h": 0.1792,
+     "px": [
+      544,
+      1112,
+      344,
+      344
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Kẹo caramel",
+     "layer_note": "L3 đặt trên: photo (L0), pantone (L2), polaroid (L1)"
+    },
+    {
+     "name": "Ảnh lấy liền Polaroid",
+     "x": 0.6519,
+     "y": 0.7042,
+     "w": 0.2963,
+     "h": 0.1667,
+     "px": [
+      704,
+      1352,
+      320,
+      320
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh Polaroid + con dấu hình bầu dục"
+    }
+   ],
+   "rules": [
+    "section 1000×1650",
+    "Từ khóa mood chạy dọc theo hai mép trang"
+   ],
+   "target_format": "3x4",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    970,
+    1600
+   ]
+  },
+  {
+   "id": "extra_bn_square",
+   "name": "Banner ra mắt 1:1",
+   "format": "1x1",
+   "ref": "refs/og_caramel_glaze__ref__extra_bn.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4111,
+     "y": 0.0296,
+     "w": 0.1778,
+     "h": 0.037,
+     "px": [
+      444,
+      32,
+      192,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "BBIA (brand kit)",
+     "layer_note": "L4 đặt trên: model (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1,
+     "y": 0.0963,
+     "w": 0.4111,
+     "h": 0.037,
+     "px": [
+      108,
+      104,
+      444,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "OVER GLAZE màu #7B4736",
+     "layer_note": "L3 đặt trên: model (L0)"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.1222,
+     "y": 0.1481,
+     "w": 0.3667,
+     "h": 0.0519,
+     "px": [
+      132,
+      160,
+      396,
+      56
+     ],
+     "grid_cols": "col 2–6",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Caramel Series"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.2,
+     "y": 0.2222,
+     "w": 0.3667,
+     "h": 0.4963,
+     "px": [
+      216,
+      240,
+      396,
+      536
+     ],
+     "grid_cols": "col 3–7",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "5 bottles + caramel cubes + MÀU MỚI oval",
+     "layer_note": "L2 đặt trên: model (L0)"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.4889,
+     "y": 0.0,
+     "w": 0.5111,
+     "h": 0.7481,
+     "px": [
+      528,
+      0,
+      552,
+      808
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "người mẫu"
+    },
+    {
+     "name": "Hàng màu",
+     "x": 0.0444,
+     "y": 0.7481,
+     "w": 0.9111,
+     "h": 0.2222,
+     "px": [
+      48,
+      808,
+      984,
+      240
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "5 ô swatch môi kèm tên màu"
+    }
+   ],
+   "rules": [
+    "artboard 1200×1201"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1200,
+    1201
+   ]
+  },
+  {
+   "id": "short_ver_square",
+   "name": "Bản tóm tắt SHORT VER 1:1",
+   "format": "1x1",
+   "ref": "refs/og_caramel_glaze__ref__short_ver.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2556,
+     "y": 0.0963,
+     "w": 0.4889,
+     "h": 0.0519,
+     "px": [
+      276,
+      104,
+      528,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "OVER GLAZE + Caramel Series + nhãn NEW"
+    },
+    {
+     "name": "KV",
+     "x": 0.0,
+     "y": 0.2519,
+     "w": 0.5667,
+     "h": 0.7481,
+     "px": [
+      0,
+      272,
+      612,
+      808
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Bát sốt caramel"
+    },
+    {
+     "name": "nội dung chữ (copy)",
+     "x": 0.5111,
+     "y": 0.3481,
+     "w": 0.4444,
+     "h": 0.1185,
+     "px": [
+      552,
+      376,
+      480,
+      128
+     ],
+     "grid_cols": "col 7–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nền hồng phấn + chữ trắng",
+     "layer_note": "L3 đặt trên: KV (L0)"
+    },
+    {
+     "name": "Ô ảnh môi",
+     "x": 0.5667,
+     "y": 0.5037,
+     "w": 0.3889,
+     "h": 0.163,
+     "px": [
+      612,
+      544,
+      420,
+      176
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "2 ô ảnh + nhãn chip font Roboto"
+    },
+    {
+     "name": "hashtag",
+     "x": 0.5407,
+     "y": 0.8741,
+     "w": 0.4148,
+     "h": 0.0519,
+     "px": [
+      584,
+      944,
+      448,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Hashtag màu trắng",
+     "layer_note": "L4 đặt trên: KV (L0)"
+    }
+   ],
+   "rules": [
+    "1000×1000"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "feed_4x5_template",
+   "name": "Template feed 4:5 (sổ tay)",
+   "format": "4x5",
+   "ref": "refs/og_caramel_glaze__ref__notebook.webp",
+   "zones": [
+    {
+     "name": "Sổ tay",
+     "x": 0.0,
+     "y": 0.0083,
+     "w": 1.0,
+     "h": 0.9917,
+     "px": [
+      0,
+      16,
+      1080,
+      1904
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ring_binder_note_neutral ×0.98"
+    },
+    {
+     "name": "Văn bản trên dải",
+     "x": 0.1111,
+     "y": 0.1583,
+     "w": 0.6519,
+     "h": 0.0708,
+     "px": [
+      120,
+      304,
+      704,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "dòng script + dòng serif",
+     "layer_note": "L3 đặt trên: notebook (L0)"
+    },
+    {
+     "name": "Tên màu (shade)",
+     "x": 0.1111,
+     "y": 0.4208,
+     "w": 0.8148,
+     "h": 0.0667,
+     "px": [
+      120,
+      808,
+      880,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#20 Cream Caramel + (20) + description",
+     "layer_note": "L3 đặt trên: notebook (L0)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.1111,
+     "y": 0.5083,
+     "w": 0.4,
+     "h": 0.45,
+     "px": [
+      120,
+      976,
+      432,
+      864
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Vệt chất sản phẩm + chai số 20",
+     "layer_note": "L2 đặt trên: notebook (L0)"
+    },
+    {
+     "name": "Ảnh ghép (Collage)",
+     "x": 0.5778,
+     "y": 0.5,
+     "w": 0.3852,
+     "h": 0.5,
+     "px": [
+      624,
+      960,
+      416,
+      960
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Thẻ màu Pantone, kẹo, ảnh Polaroid và con dấu",
+     "layer_note": "L3 đặt trên: notebook (L0)"
+    }
+   ],
+   "rules": [
+    "xem templates/feed_4x5.html",
+    "story_9x16: 5 chai chiếm khoảng 46% khung nội dung; dưới y1248 chỉ có nền chuyển sắc và kẹo caramel"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    970,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai Over Glaze đựng dung dịch tông caramel; thường đặt nhúng vào hoặc bên cạnh sốt caramel tan chảy",
+  "model": "Phong cách K-beauty nhẹ nhàng, má ửng hồng, tóc xoăn sóng hoặc búi cao, môi bóng; tay đặt gần môi",
+  "background": "Gradient hồng đất chuyển nâu cacao trên ảnh bìa; nền hồng phấn (#E9DBD0) kẻ sọc mảnh trên các trang chi tiết",
+  "light": "Ánh sáng studio đánh thẳng dịu nhẹ, tông ấm, điểm sáng bóng trên chất liệu caramel",
+  "props": "Bát chân thép coupe, caramel chảy nhỏ giọt, viên caramel và kẹo gói giấy, sổ lò xo, thẻ màu Pantone, ảnh polaroid; IG: bánh pudding, cà phê latte"
+ },
+ "copy_voice": "Ngọt ngào, mềm mại: ẩn dụ caramel tan chảy, kem sữa. Câu ngắn, tiêu đề caps Univers. Giữ EN cho tên màu, 'Neutral BEST', 'Cool BEST', 'Caramel Series'. Hashtag CamelCase tiếng Việt không dấu cách.",
+ "do": [
+  "Kết hợp chữ viết tay kiểu Coquito với chữ in hoa Univers Extended.",
+  "Chỉ giữ nhóm màu rose/terracotta làm tông màu nhấn duy nhất.",
+  "Sử dụng các đạo cụ chất liệu giấy (sổ tay, thẻ màu Pantone, ảnh Polaroid, dấu mộc bầu dục).",
+  "Dùng chữ màu trắng trên ảnh bìa tông hồng rose."
+ ],
+ "dont": [
+  "no sales or ranking claims ('1,000,000', 'Best Lip', 'căng bóng cực đại') in samples",
+  "no Café;in brown or Apple red",
+  "Không gõ lại phần lettering bằng font chữ viết tay thông thường",
+  "Không dùng nền xám tông lạnh."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/og_caramel_glaze__ref__hero.webp",
+   "shows": "Bìa hồng rose kèm nhãn NEW, KV bát caramel, OVER GLAZE + má hồng Caramel Series"
+  },
+  {
+   "file": "refs/og_caramel_glaze__ref__series_compare.webp",
+   "shows": "So sánh Syrup vs Caramel Series: nhãn chữ viết tay, các số dải màu"
+  },
+  {
+   "file": "refs/og_caramel_glaze__ref__lettering_intro.webp",
+   "shows": "'5 màu mới…' + rose ·Caramel Series· lettering"
+  },
+  {
+   "file": "refs/og_caramel_glaze__ref__notebook.webp",
+   "shows": "Trang sổ tay Neutral BEST gồm thẻ màu Pantone, kẹo, ảnh polaroid và con dấu"
+  },
+  {
+   "file": "refs/og_caramel_glaze__ref__mau_moi.webp",
+   "shows": "MÀU MỚI oval + lip rows with Neutral/Cool Best ovals"
+  },
+  {
+   "file": "refs/og_caramel_glaze__ref__point1.webp",
+   "shows": "Trang POINT 1 với con dấu bầu dục và chai sản phẩm nhỏ giọt"
+  },
+  {
+   "file": "refs/og_caramel_glaze__ref__lip_tiles.webp",
+   "shows": "Các ô bảng màu kèm nhãn NEW Caramel Series"
+  },
+  {
+   "file": "refs/og_caramel_glaze__ref__outro.webp",
+   "shows": "Phần kết: OVER GLAZE + Caramel Series + người mẫu"
+  },
+  {
+   "file": "refs/og_caramel_glaze__ref__short_ver.webp",
+   "shows": "Phiên bản SHORT VER 1:1"
+  },
+  {
+   "file": "refs/og_caramel_glaze__ref__extra_bn.webp",
+   "shows": "Banner KV ra mắt bổ sung kích thước 1200×1201"
+  },
+  {
+   "file": "refs/og_caramel_glaze__ref__extra_color_chart.webp",
+   "shows": "Khung bảng màu cho banner bổ sung (Extra banner)"
+  },
+  {
+   "file": "refs/og_caramel_glaze__ref__extra_bn_video.webp",
+   "shows": "Khung video cho banner bổ sung (khung sàn TMĐT)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "element ring_binder_note_neutral",
+    "element script_tagline_tan_chay",
+    "element pantone_chip_milk_caramel",
+    "element polaroid_lip_example",
+    "element oval_stamp_caramel_series",
+    "texture stripe_bg",
+    "texture caramel_candy",
+    "product 20",
+    "texture 20"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering caramel_series_blush",
+    "element new_pill",
+    "element oval_mau_moi",
+    "element speech_bubble_sac_do_up",
+    "texture caramel_candy",
+    "product 19–23"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Coquito (shade-name script) and Birthstone-like scripts have no Vietnamese in the kit — DFVN Indulge Script is the substitute; approve?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Lettering text run colour is #EA9465 but the group ColorOverlay renders #9A4343 — the exported PNG is #9A4343; confirm which is the master colour",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "PDAmericano-Short (#19 - #23 range numbers) is not in the font catalog — stand-in SVN-Univers Bold",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Sales counter '1,000,000 / Tổng doanh số tích lũy / Best Lip Over Glaze' and laurel — treated as claims and excluded; confirm",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Cool BEST notebook (#BB6475 band) was not exported as its own PNG; only the Neutral page is in assets",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Pantone numbers (17-1424 TCX Milk Caramel, 18-1634 TCX Pink Mauve Caramel) are design labels from the PSD — confirm they may be shown",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "IG note 'Soft Melt, Stay Sweet' bold vertical text was not found in these PSDs — source file needed for its font",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_LAYOUT",
+   "question": "Extra BN sizes are normalised per 1200-wide artboard, not the 3800-wide PSD canvas",
+   "decision": "Phương án mặc định: Áp dụng hệ design grid 8 px chuẩn và số đo x/y/w/h đã đo lại trên ảnh tham chiếu trong bản v4 (mục C); chèn logo đúng vị trí theo BRAND.md.",
+   "source": "FORMATS.json v4 + BRAND.md"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Nukki bottles are 226×576 px only",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Caramel Glaze Series): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: '·Caramel Series·' retro script lettering (Coquito) with a dot on each side — rose #9A4343 on light pages, blu.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #A47269 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Caramel Glaze Series): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Caramel Glaze Series): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Caramel Glaze Series): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

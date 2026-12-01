@@ -1,0 +1,1129 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "nbm",
+ "name": "hince Nu Blur Tint Mini",
+ "product_type": "Son kem lì (mini 1.6g)",
+ "catalog": "hince/hince_nu_blur_tint_mini",
+ "extends": "nb",
+ "use_when": "Thiết kế cho hince Nu Blur Tint Mini (bản 1.6g): đọc LINE.md của Nu Blur Tint (nb) trước, file này chỉ ghi điểm khác của Mini. Đợt ra mắt 14.09 (banner, quà RING keyring) nằm ở collection nbm_nu_blur.",
+ "aliases": [
+  "Nu Blur Tint Mini",
+  "Nu Blur Mini",
+  "nu blur mini",
+  "nbm",
+  "son mini nu blur",
+  "NU BLUR Mini",
+  "1.6g",
+  "누블러틴트미니",
+  "누 블러 틴트 미니",
+  "01 Near",
+  "02 Dear",
+  "03 Nu Allure",
+  "04 Figray",
+  "05 Hug",
+  "06 Nu Rose",
+  "07 Heart",
+  "08 Wild",
+  "09 Cold",
+  "10 Leather"
+ ],
+ "applies_to_lines": [],
+ "inherits": "nb",
+ "inherits_note": "Everything not written here follows lines/nb (white glowing NU BLUR artwork, pink haze band, Noto/Gilroy roles, blurred swatch chips, rose palette). This file lists only what is different for the 1.6g Mini.",
+ "shades": [
+  {
+   "code": "01",
+   "name": "Near",
+   "hex": "#E19888",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "02",
+   "name": "Dear",
+   "hex": "#F08989",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "03",
+   "name": "Nu Allure",
+   "hex": "#DB7E76",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "04",
+   "name": "Figray",
+   "hex": "#D77C74",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "05",
+   "name": "Hug",
+   "hex": "#DA7768",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "06",
+   "name": "Nu Rose",
+   "hex": "#C1615C",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "07",
+   "name": "Heart",
+   "hex": "#D86B65",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "08",
+   "name": "Wild",
+   "hex": "#BC5261",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "09",
+   "name": "Cold",
+   "hex": "#AA5357",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "10",
+   "name": "Leather",
+   "hex": "#A35F54",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog)"
+  }
+ ],
+ "shades_note": "Same 10 codes, names and hex as the full-size line (catalog collection 'NU BLUR'). Only 06 Nu Rose has a Mini cut-out (from the Description PSD); SYNDICATION has no Nukki folder for the Mini.",
+ "story": "Nu Blur Tint Mini là bản 1.6g của Nu Blur Tint (3.8g): cùng chất son lì blur, cùng 10 màu, thân son nhỏ gọn hơn. Trang Mini mở bằng ảnh line-up son mini trên nền hồng, rồi pill 'Mini' hồng đậm đặt ngay trên chữ NU BLUR trắng phát sáng; hai dòng Noto xám đậm 'Một lần \"Um-pah\"...' và 'Chính thức ra mắt: Nu Blur Tint Phiên Bản Mini!'. Sau đó là tên gõ 'NU BLUR Mini' hồng, thẻ đánh giá trắng, và phần so sánh kích thước 3.8g / 1.6g.",
+ "mood_keywords": [
+  "nhỏ gọn",
+  "Kích thước bỏ túi",
+  "hồng hoa hồng",
+  "Làm mờ mịn nhẹ",
+  "Ra mắt sản phẩm",
+  "nhẹ nhàng, sáng thoáng",
+  "Thân thiện"
+ ],
+ "signature": [
+  "Lockup tiêu đề Mini: pill hình elip #DD4760 chứa chữ 'Mini' nghiêng trắng căn giữa ngay phía trên artwork NU BLUR phát sáng trắng trên nền sương hồng — luôn dùng file PNG gốc (mẫu tham chiếu: research/_owner_examples/05)",
+  "Hai dòng Noto Sans màu #333333 căn giữa dưới lockup: dòng nhỏ Medium có chữ \"Um-pah\" in đậm nghiêng (Bold Italic), tiếp theo là dòng lớn hơn gồm 'Chính thức ra mắt:' Medium + 'Nu Blur Tint Phiên Bản Mini!' Bold.",
+  "Tiêu đề các mục dùng chữ gõ 'NU BLUR Mini' màu #C54862 (sans hình học đậm, 'Mini' nghiêng) — không dùng artwork phát sáng.",
+  "Nền hồng phấn sáng: tường nhạt #F2E8E9 chuyển sang sàn hồng #E99EA3, nhạt dần về #F4D7DB / #F9EFF0 — sáng hơn bản hero hồng-đỏ gạch cỡ lớn.",
+  "Thẻ đánh giá trắng (trắng 80%, viền trong trắng, đổ bóng nhẹ #C54862) kèm dấu ngoặc kép hồng và hàng 5 sao.",
+  "So sánh kích thước: bản Full 3.8g và Mini 1.6g đặt cạnh nhau trên cột gradient trắng sang #F3BDC8, nhãn trọng lượng tối #433C3C, pill 'mới' màu #DD4760."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874",
+   "what": "Mini Description VN (1000x5564): header photo + Mini pill + NU BLUR artwork + tt_bg haze, typed NU BLUR Mini title, hype section, 3 review cards, size compare; all Mini type roles"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint Mini/Description",
+   "what": "smart objects pulled at full resolution: NU BLUR white artwork (8574x3508, same artwork as nb), tt_bg, Mini ellipse, Mini 06 Nu Rose product; Short Ver images"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint Mini/SKU",
+   "what": "SKU squares (01 Near sample) - raster only"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint Mini/Concept Shot",
+   "what": "line-up concept shot 01/02/03/06/07"
+  },
+  {
+   "file": "research/_owner_examples/05_nu_blur_mini_header.png",
+   "what": "owner bar for the Mini header lettering and elements"
+  }
+ ],
+ "palette": [
+  {
+   "role": "Nhãn pill / màu nhấn",
+   "hex": "#DD4760",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / title / ellipse ColorOverlay; 'mới' pill; quote marks",
+   "use": "Mini pill, NEW pill, quote marks, 'thu nhỏ' italic"
+  },
+  {
+   "role": "tiêu đề dạng chữ gõ",
+   "hex": "#C54862",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / NU BLUR Mini (131 px) and Phiên bản (75 px)",
+   "use": "Chữ NU BLUR Mini, tiêu đề mục kích thước, đổ bóng thẻ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#333333",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / header lines, spec line, review text",
+   "use": "Toàn bộ văn bản nội dung trên nền sáng"
+  },
+  {
+   "role": "Chữ tông ấm",
+   "hex": "#433C3C",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / size intro + weight tags",
+   "use": "Giới thiệu kích thước, màu nền thẻ trọng lượng"
+  },
+  {
+   "role": "Nền tường",
+   "hex": "#F2E8E9",
+   "from": "refs/nbm__ref__header_hero.jpg pixel y 40 (photo wall)",
+   "use": "Phần trên của nền header"
+  },
+  {
+   "role": "Nền đậm",
+   "hex": "#E99EA3",
+   "from": "refs/nbm__ref__header_hero.jpg pixel y 1100 (behind NU BLUR)",
+   "use": "Phía sau cụm logo/tiêu đề"
+  },
+  {
+   "role": "Nền chuyển mờ 1",
+   "hex": "#F0C4C7",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / header fade y 1400",
+   "use": "Bên dưới các đường kẻ tiêu đề"
+  },
+  {
+   "role": "Nền chuyển mờ 2",
+   "hex": "#F5D7DC",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / header fade y 1560",
+   "use": "fade"
+  },
+  {
+   "role": "Nền sáng",
+   "hex": "#F9EFF0",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / page ground y 1650",
+   "use": "các trang sáng, chân phần story"
+  },
+  {
+   "role": "Điểm cuối dải chuyển sắc kích thước",
+   "hex": "#F3BDC8",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / 02 / pd / 그라데이션 GradientOverlay (white to #F3BDC8, 60%)",
+   "use": "Cột nền phía sau sản phẩm so sánh kích thước"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nền header mini",
+   "stops": [
+    [
+     "#F2E8E9",
+     0
+    ],
+    [
+     "#EDB9BD",
+     44
+    ],
+    [
+     "#E99EA3",
+     60
+    ],
+    [
+     "#ECB0B4",
+     76
+    ],
+    [
+     "#F0C6CA",
+     88
+    ],
+    [
+     "#F4D7DB",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "refs/nbm__ref__header_hero.jpg pixels at y 40 / 960 / 1100 / 1300 / 1420 / 1500 (photo + header fade)"
+  },
+  {
+   "name": "Cột kích thước",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#F3BDC8",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / 그라데이션 [321,4741,688,5337] opacity 60%"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Chữ trên nhãn pill Mini",
+   "font_original": "ProximaNovaHangeul-Bold (faux italic)",
+   "font_kit": "SVN-Gilroy Bold Italic",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold Italic.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 60.5,
+   "tracking": -15,
+   "leading": 1.0,
+   "case": "as is",
+   "color": "#FFFFFF",
+   "effects": "on #DD4760 ellipse 244x105 (x1.08)",
+   "sample": "Mini",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / title / Mini [445,1051,556,1091] 56 px"
+  },
+  {
+   "role": "Dòng header nhỏ",
+   "font_original": "NotoSans-Medium (+ Bold Italic for \"Um-pah\")",
+   "font_kit": "Noto Sans Medium; Noto Sans Bold Italic",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf; fonts/NotoSans-BoldItalic.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -35,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#333333",
+   "effects": "none",
+   "sample": "Một lần \"Um-pah\" cho đôi môi mờ lì, mượt mà.",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / lines [63,1368,938,1548] 35 px; italic run seen on refs/nbm__ref__header_hero.jpg"
+  },
+  {
+   "role": "Dòng header lớn",
+   "font_original": "NotoSans-Medium / NotoSans-Bold",
+   "font_kit": "Noto Sans Medium; Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf; fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 59.4,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#333333",
+   "effects": "none",
+   "sample": "Chính thức ra mắt: Nu Blur Tint Phiên Bản Mini!",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / lines (55 px, product name run Bold)"
+  },
+  {
+   "role": "tiêu đề dạng chữ gõ",
+   "font_original": "ProximaNovaHangeul-Bold",
+   "font_kit": "SVN-Gilroy Bold (PNG preferred)",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 141.5,
+   "tracking": -15,
+   "leading": 1.0,
+   "case": "NU BLUR caps + Mini",
+   "color": "#C54862",
+   "effects": "none",
+   "sample": "NU BLUR Mini",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / NU BLUR Mini [108,1770,892,1865] 131 px"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "NotoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": 10,
+   "leading": 1.2,
+   "case": "as is, separator 'l' with two spaces",
+   "color": "#333333",
+   "effects": "none",
+   "sample": "Mini  l  1.6g  l  10 màu",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / [321,1905,679,1941] 35 px"
+  },
+  {
+   "role": "Tiêu đề chính phân mục",
+   "font_original": "NotoSans-SemiBold + accent line",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 56.2,
+   "tracking": -25,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#333333",
+   "effects": "last line 82 px #C54862",
+   "sample": "[TIÊU ĐỀ PHẦN] / [DÒNG NHẤN]",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / [98,2940,907,3158] 52 px + 76 px #C54862"
+  },
+  {
+   "role": "Nội dung đánh giá",
+   "font_original": "NotoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -50,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#333333",
+   "effects": "inside white card",
+   "sample": "[NỘI DUNG ĐÁNH GIÁ]",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / 리뷰 / 01-03 / tt 30 px"
+  },
+  {
+   "role": "Dấu ngoặc kép trích dẫn đánh giá",
+   "font_original": "DesirePro",
+   "font_kit": "Be Vietnam Pro Bold (stand-in, as nb)",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 87,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "glyph",
+   "color": "#DD4760",
+   "effects": "none",
+   "sample": "\"",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / 리뷰 / tt / \" 80.4 px"
+  },
+  {
+   "role": "Dòng thông tin người đánh giá",
+   "font_original": "NotoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#333333",
+   "effects": "none",
+   "sample": "Đánh giá thực tế từ khách hàng - [TÊN]***",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / 리뷰 / tt 25 px"
+  },
+  {
+   "role": "Tiêu đề kích thước",
+   "font_original": "NotoSans-Bold + NotoSans-BoldItalic",
+   "font_kit": "Noto Sans Bold; Noto Sans Bold Italic",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf; fonts/NotoSans-BoldItalic.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 81,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#C54862",
+   "effects": "'thu nhỏ' italic #DD4760",
+   "sample": "Phiên bản thu nhỏ",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / Phiên bản thu nhỏ [185,4595,814,4659] 75 px"
+  },
+  {
+   "role": "Giới thiệu kích thước",
+   "font_original": "NotoSans-Medium / Bold",
+   "font_kit": "Noto Sans Medium; Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf; fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": -25,
+   "leading": 1.35,
+   "case": "sentence",
+   "color": "#433C3C",
+   "effects": "none",
+   "sample": "Chất lượng không đổi, dễ dàng mang theo!",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / [76,4396,922,4538] 36 px"
+  },
+  {
+   "role": "Từ khóa trên nhãn pill NEW",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#FFFFFF",
+   "effects": "on #DD4760 pill",
+   "sample": "mới",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / mới [652,4853,722,4887] 35 px"
+  },
+  {
+   "role": "Thẻ trọng lượng + nhãn kích thước",
+   "font_original": "Akkurat / Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Regular / Bold (Akkurat has no Vietnamese)",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.6,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "as is",
+   "color": "#333333",
+   "effects": "weights white on #433C3C tag",
+   "sample": "Nu Blur Tint Mini  1.6g",
+   "from": "hince_Nu_Blur_Tint_Mini_Description_VIE_Nu_Blur_Tint_Mini_911874 / tt [203,5385,812,5473] 32 px"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "nu_blur_mini_header",
+   "text": "Mini / NU BLUR",
+   "desc": "Cụm header Mini đúng theo bố cục trang Description: viên pill hình elip màu #DD4760 chứa chữ 'Mini' giả nghiêng màu trắng đặt căn giữa phía trên artwork 'NU BLUR' phát sáng trắng (chữ hoa nét dày có motion blur, ánh sáng trắng và một vệt sáng). Ghép đúng vị trí gốc từ file nguồn; PNG nền trong suốt ở tỉ lệ gốc 1000 px (nhân ×1.08 cho canvas 1080).",
+   "asset": "assets/nbm__lettering__nu_blur_mini_header_white.webp",
+   "variants": [],
+   "font_original": "Artwork PNG + ProximaNovaHangeul-Bold 56 'Mini'",
+   "recipe": "Dùng chữ vẽ lines/nb nu_blur_glow_white cho NU BLUR; phía trên căn giữa hình elip #DD4760 kích thước 244x105 px (x1.08) chứa chữ 'Mini' SVN-Gilroy Bold Italic 60 px màu trắng; mép dưới pill chồng lên mép trên chữ vẽ khoảng ~25 px.",
+   "ai_prompt": "",
+   "when": "Hero / tiêu đề ra mắt của mọi thiết kế Mini",
+   "dont": [
+    "Không gõ lại NU BLUR bằng font thường; không đổi màu nhãn pill; không bỏ lớp mờ dịu phía dưới"
+   ],
+   "svg": "assets/nbm__lettering__nu_blur_mini_header_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 43 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "nu_blur_mini_typed",
+   "text": "NU BLUR Mini",
+   "desc": "Tiêu đề gõ chữ gồm 'NU BLUR' in hoa màu #C54862 và 'Mini' in nghiêng màu #DD4760, lấy từ vector smart object tiêu đề; màu phẳng, không phát sáng.",
+   "asset": "assets/nbm__lettering__nu_blur_mini_typed.webp",
+   "variants": [],
+   "font_original": "ProximaNovaHangeul-Bold 131",
+   "recipe": "SVN-Gilroy Bold 141 px viết hoa 'NU BLUR' #C54862, tracking -15 + 'Mini' Bold Italic #DD4760.",
+   "ai_prompt": "",
+   "when": "Tiêu đề mục, màn thứ hai, nền sáng.",
+   "dont": [
+    "Không đặt chữ trắng trên nền hồng nhạt (độ tương phản quá thấp)"
+   ],
+   "svg": "assets/nbm__lettering__nu_blur_mini_typed.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#C54862), 9 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "pill_mini_ellipse",
+   "name": "Pill elip nhỏ",
+   "type": "pill",
+   "asset": "assets/nbm__element__pill_mini_ellipse.webp",
+   "desc": "#DD4760 ellipse with white 'Mini'",
+   "spec": "244x105 at 1000 (264x113 at 1080)",
+   "when": "Dùng độc lập như nhãn Mini bên cạnh sản phẩm",
+   "placement": "Căn giữa phía trên chữ NU BLUR hoặc đặt cạnh sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "light_haze_band",
+   "name": "Dải hồng khói (tt_bg)",
+   "type": "light",
+   "asset": "assets/nbm__element__light_haze_band.webp",
+   "desc": "Cùng lớp sương mờ tt_bg như nb, chế độ hòa trộn LINEAR_BURN trong file PSD.",
+   "spec": "1006×868; toàn chiều rộng, căn giữa dải đậm nhất vào cụm chữ NU BLUR; CSS multiply ở opacity 0.85",
+   "when": "Luôn đặt dưới cụm tiêu đề",
+   "placement": "Phía sau cụm lockup",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_new",
+   "name": "'mới' pill",
+   "type": "pill",
+   "asset": "assets/nbm__element__pill_new.webp",
+   "desc": "Pill bo tròn màu #DD4760 với chữ 'mới' trắng font Noto Bold.",
+   "spec": "122x50 (x1.08)",
+   "when": "Đánh dấu sản phẩm Mini trong phần so sánh kích thước",
+   "placement": "Phía trên sản phẩm Mini",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tag_weight",
+   "name": "Thẻ trọng lượng",
+   "type": "tag",
+   "asset": "assets/nbm__element__tag_weight.webp",
+   "desc": "#433C3C rounded tag for '3.8g' / '1.6g' (empty, type the weight)",
+   "spec": "95×40 @1000; Be Vietnam Pro 35 px màu trắng",
+   "when": "Bên dưới từng sản phẩm trong mục so sánh kích thước",
+   "placement": "Căn giữa dưới nhãn sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "review_card",
+   "name": "Thẻ đánh giá",
+   "type": "card",
+   "asset": "assets/nbm__element__spec_review_card.webp",
+   "desc": "Thẻ trắng (fill 80%, viền trong trắng 4 px, DropShadow multiply #C54862 31% blur 8 distance 3, phát sáng ngoài trắng); hàng 5 sao (opacity 40%) căn giữa trên; dấu ngoặc kép hồng bao quanh nội dung; dòng tên người đánh giá bên dưới.",
+   "spec": "914×296 @1000 (987×320 @1080), bo góc ~20; chữ Noto Medium 32 px #333333 căn giữa",
+   "when": "Chỉ dùng đánh giá người dùng do chủ sở hữu cung cấp — tuyệt đối không tự bịa đánh giá",
+   "placement": "3 thẻ xếp chồng dọc, cách nhau 27 px",
+   "svg": "assets/nbm__element__spec_review_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "size_column",
+   "name": "Dải chuyển sắc cột kích thước",
+   "type": "shape",
+   "asset": "assets/nbm__element__spec_size_column.webp",
+   "desc": "Cột dọc chuyển sắc từ trắng sang #F3BDC8 phía sau hai sản phẩm.",
+   "spec": "367×596 px @1000; lớp phủ chuyển sắc 60%.",
+   "when": "So sánh kích thước",
+   "placement": "Giữa sản phẩm full-size và bản Mini",
+   "svg": "assets/nbm__element__spec_size_column.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "product_mini_pair",
+   "name": "Cặp sản phẩm mini",
+   "type": "product",
+   "asset": "assets/nbm__product__06_nu_rose.webp",
+   "desc": "Thỏi 06 Nu Rose Mini đóng nắp kèm phần nắp mở có đầu cọ vát.",
+   "spec": "PNG 1262×1600; là màu duy nhất hiện có",
+   "when": "Mọi thiết kế Mini; các màu khác cần tách nền mới",
+   "placement": "Nửa trên, căn giữa",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_bm_note_bar",
+   "name": "Dải tiêu đề chuyển sắc (NU BLUR TINT MIN)",
+   "type": "header",
+   "asset": "assets/nbm__element__kit_bm_note_bar.webp",
+   "svg": "assets/nbm__element__kit_bm_note_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Dải tiêu đề chuyển sắc mảnh theo phong cách BM NOTE hince HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (NU BLUR TINT MIN)",
+   "type": "pill",
+   "asset": "assets/nbm__element__kit_shade_pill.webp",
+   "svg": "assets/nbm__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "mini_header",
+   "name": "Header mini (ảnh + lockup + hai dòng chữ)",
+   "format": "page 1000x1660",
+   "ref": "refs/nbm__ref__header_hero.webp",
+   "zones": [
+    {
+     "name": "Ảnh / nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh dàn sản phẩm trên set hồng, chuyển mờ sang #F0C4C7 / #F9EFF0"
+    },
+    {
+     "name": "biểu tượng H",
+     "x": 0.8741,
+     "y": 0.0292,
+     "w": 0.0815,
+     "h": 0.0417,
+     "px": [
+      944,
+      56,
+      88,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Biểu tượng chữ H trắng 70% (brand asset)",
+     "layer_note": "L3 đặt trên: photo / ground (L0)"
+    },
+    {
+     "name": "Lớp sương mờ",
+     "x": 0.0,
+     "y": 0.4125,
+     "w": 1.0,
+     "h": 0.5792,
+     "px": [
+      0,
+      792,
+      1080,
+      1112
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "light_haze_band",
+     "layer_note": "L3 đặt trên: photo / ground (L0)"
+    },
+    {
+     "name": "Nhãn pill nhỏ",
+     "x": 0.3778,
+     "y": 0.6125,
+     "w": 0.2444,
+     "h": 0.0458,
+     "px": [
+      408,
+      1176,
+      264,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Phần pill của chữ thiết kế nu_blur_mini_header",
+     "layer_note": "Đặt lớp L4 chồng có chủ đích trên 'NU BLUR' (L3)"
+    },
+    {
+     "name": "NU BLUR",
+     "x": 0.0,
+     "y": 0.6625,
+     "w": 1.0,
+     "h": 0.1542,
+     "px": [
+      0,
+      1272,
+      1080,
+      296
+     ],
+     "grid_cols": "full bleed",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "lettering nu_blur_mini_header",
+     "layer_note": "Lớp L4 chồng có chủ đích trên 'haze' (L3)"
+    },
+    {
+     "name": "Đường kẻ",
+     "x": 0.0667,
+     "y": 0.825,
+     "w": 0.8741,
+     "h": 0.1083,
+     "px": [
+      72,
+      1584,
+      944,
+      208
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "dòng tiêu đề nhỏ + dòng tiêu đề lớn",
+     "layer_note": "Đặt lớp L4 chồng có chủ đích trên 'haze' (L3)"
+    }
+   ],
+   "target_format": "page 1000x1660",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    964,
+    1600
+   ]
+  },
+  {
+   "id": "review_cards",
+   "name": "Ba thẻ đánh giá",
+   "format": "page section 1000x1020",
+   "ref": "refs/nbm__ref__review_cards.webp",
+   "zones": [
+    {
+     "name": "thẻ 1 (card 1)",
+     "x": 0.0444,
+     "y": 0.037,
+     "w": 0.9111,
+     "h": 0.2963,
+     "px": [
+      48,
+      40,
+      984,
+      320
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "review_card"
+    },
+    {
+     "name": "thẻ 2 (card 2)",
+     "x": 0.0444,
+     "y": 0.3556,
+     "w": 0.9111,
+     "h": 0.2889,
+     "px": [
+      48,
+      384,
+      984,
+      312
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "review_card"
+    },
+    {
+     "name": "thẻ 3 (card 3)",
+     "x": 0.0444,
+     "y": 0.6667,
+     "w": 0.9111,
+     "h": 0.2889,
+     "px": [
+      48,
+      720,
+      984,
+      312
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "review_card"
+    },
+    {
+     "name": "Họa tiết sao",
+     "x": 0.4111,
+     "y": 0.0741,
+     "w": 0.1778,
+     "h": 0.037,
+     "px": [
+      444,
+      80,
+      192,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "5 stars 40%",
+     "layer_note": "L3 đặt trên: card 1 (L1)"
+    }
+   ],
+   "target_format": "page section 1000x1020",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1020
+   ]
+  },
+  {
+   "id": "size_compare",
+   "name": "So sánh dung lượng 3.8g / 1.6g",
+   "format": "page section 1000x1184",
+   "ref": "refs/nbm__ref__size_compare.webp",
+   "zones": [
+    {
+     "name": "phần mở đầu (intro)",
+     "x": 0.0667,
+     "y": 0.0119,
+     "w": 0.8667,
+     "h": 0.1304,
+     "px": [
+      72,
+      16,
+      936,
+      176
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn giới thiệu 3 dòng về bản mini tiện mang theo"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1778,
+     "y": 0.16,
+     "w": 0.6444,
+     "h": 0.0711,
+     "px": [
+      192,
+      216,
+      696,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Phiên bản thu nhỏ"
+    },
+    {
+     "name": "Ảnh toàn bộ sản phẩm",
+     "x": 0.2,
+     "y": 0.3022,
+     "w": 0.1556,
+     "h": 0.4978,
+     "px": [
+      216,
+      408,
+      168,
+      672
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thỏi Nu Blur Tint full-size (3.8g)"
+    },
+    {
+     "name": "nhãn pill NEW",
+     "x": 0.5889,
+     "y": 0.3911,
+     "w": 0.1556,
+     "h": 0.0474,
+     "px": [
+      636,
+      528,
+      168,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "MỚI oval pill above mini tube"
+    },
+    {
+     "name": "Sản phẩm thu nhỏ",
+     "x": 0.6222,
+     "y": 0.48,
+     "w": 0.1222,
+     "h": 0.32,
+     "px": [
+      672,
+      648,
+      132,
+      432
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thỏi Nu Blur Tint bản mini (1.6g)"
+    },
+    {
+     "name": "Chỉ dẫn kích thước",
+     "x": 0.7704,
+     "y": 0.48,
+     "w": 0.163,
+     "h": 0.32,
+     "px": [
+      832,
+      648,
+      176,
+      432
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mũi tên nét đứt đo chiều cao dọc + nhãn Mini"
+    },
+    {
+     "name": "Nhãn + Thẻ tag",
+     "x": 0.2,
+     "y": 0.8356,
+     "w": 0.6,
+     "h": 0.077,
+     "px": [
+      216,
+      1128,
+      648,
+      104
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nhãn tên và pill dung tích Nu Blur Tint 3.8g & Nu Blur Tint Mini 1.6g"
+    }
+   ],
+   "target_format": "page section 1000x1184",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1184
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Cặp mini (đóng + mở nắp) và các hàng thỏi mini đứng thẳng / tựa nghiêng trên bối cảnh hồng.",
+  "model": "Tương tự nb (cận cảnh môi lì tông hồng hoa hồng)",
+  "background": "Tường hồng nhạt chuyển xuống sàn màu hồng tro; các trang nền sáng dùng màu #F9EFF0",
+  "light": "Ánh sáng khuếch tán mềm, chỉ tạo quầng sáng trắng quanh sản phẩm NU BLUR",
+  "props": "Không có ngoài các tuýp sản phẩm"
+ },
+ "copy_voice": "Như nb nhưng thân thiện, nhấn 'phiên bản Mini', nhỏ gọn, 1.6g, 10 màu; giữ \"Um-pah\" trong ngoặc kép, Mini viết hoa chữ đầu. Không dùng câu thành tích ('gây bão', 'mua sạch') hay đánh giá khách hàng trong mẫu trừ khi chủ cung cấp; claim chỉ từ APPROVED CLAIMS.",
+ "do": [
+  "Đặt cụm lockup tiêu đề Mini PNG (viên thuốc + NU BLUR) đè lên lớp sương mờ (haze) ở mọi ảnh hero bản Mini",
+  "Giữ chữ màu #333333 / #433C3C trên nền hồng nhạt (light rose).",
+  "Write the spec as 'Mini  l  1.6g  l  10 màu'",
+  "Dùng mã hex và tên shade của bản full-size nb — cả hai giống hệt nhau"
+ ],
+ "dont": [
+  "Dùng ảnh cắt sản phẩm full-size cho bản Mini (khác dáng tuýp)",
+  "Không gõ NU BLUR bằng chữ live type",
+  "Copy the source reviews or 'gây bão' lines as claims",
+  "Chữ trắng trên nền sáng"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/nbm__ref__header_hero.webp",
+   "shows": "Header Mini: ảnh line-up, pill Mini, NU BLUR, 2 dòng chữ font Noto"
+  },
+  {
+   "file": "refs/nbm__ref__launch_hype_section.webp",
+   "shows": "chữ gõ NU BLUR Mini, dòng thông số, headline thu hút"
+  },
+  {
+   "file": "refs/nbm__ref__review_cards.webp",
+   "shows": "ba thẻ đánh giá nền trắng"
+  },
+  {
+   "file": "refs/nbm__ref__size_compare.webp",
+   "shows": "Phiên bản thu nhỏ: 3.8g vs 1.6g"
+  },
+  {
+   "file": "refs/nbm__ref__sku_square_01_near.webp",
+   "shows": "SKU vuông 01 Near"
+  },
+  {
+   "file": "refs/nbm__ref__short_ver_01.webp",
+   "shows": "Trang mô tả bản rút gọn 01"
+  },
+  {
+   "file": "refs/nbm__ref__concept_shot_lineup.webp",
+   "shows": "Ảnh concept toàn bộ dòng sản phẩm"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout mini_header",
+    "lettering nu_blur_mini_header",
+    "element light_haze_band",
+    "element product_mini_pair",
+    "type header line small + big",
+    "type spec line",
+    "gradient mini header ground"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout mini_header",
+    "lettering nu_blur_mini_header (x0.85)",
+    "element light_haze_band",
+    "element product_mini_pair",
+    "type header lines",
+    "type spec line"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Only 06 Nu Rose has a Mini cut-out - are Mini Nukki PNGs for the other 9 shades available?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Proxima Nova Hangeul not in kit (SVN-Gilroy stand-in) - same as nb",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "The header line 1 in the source ends ', hoàn hảo.' - templates drop it; OK?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "The Mini lockup is built from layers at 1000-px scale; is there an official high-res PNG/AI of the 'Mini' pill lockup?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Nu Blur Tint Mini): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lockup tiêu đề Mini: pill hình elip màu #DD4760 chứa chữ 'Mini' nghiêng màu trắng đặt căn giữa ngay phía trên vùng phát sáng trắng...",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #DD4760 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Nu Blur Tint Mini): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Nu Blur Tint Mini): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Nu Blur Tint Mini): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

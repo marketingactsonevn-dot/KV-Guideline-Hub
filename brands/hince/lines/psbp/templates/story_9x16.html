@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Pore-Shot Blur Primer story 9x16</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* hince Pore-Shot Blur Primer (line) - product intro 1080x1920, layout product_title adapted to 9:16 (data.json).
+     Content inside x 120-888, y 288-1248 (src2/_shared/FORMATS.json), axis x = 504.
+     Ground: near-white top (lettering + logo contrast) melting into the peach blur texture; cream dollop + smear
+     cut-outs fill the lower third (decor). */
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-SemiBold.ttf"); font-weight: 600; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1920px; overflow: hidden;
+       background:
+         linear-gradient(180deg, rgba(255,254,253,0.96) 0%, rgba(255,254,253,0.86) 30%, rgba(255,254,253,0) 52%),
+         url("../assets/psbp__texture__peach_blur_ground.webp") center / cover no-repeat,
+         #F8D5C2; }
+  .abs { position: absolute; }
+  .d1 { left: -110px; top: 1430px; width: 480px; }
+  .d2 { left: 600px; top: 1340px; width: 620px; transform: rotate(160deg); }
+  .logo { left: 480px; top: 324px; width: 121px; }
+  .lettering { left: 204px; top: 384px; width: 600px; }
+  .tags { left: 120px; width: 768px; top: 626px; text-align: center; color: #604440;
+          font: 600 37.8px/1.29 "Noto Sans"; letter-spacing: -0.015em; }
+  .smear { left: 154px; top: 690px; width: 700px; transform: rotate(-12deg); }
+  /* slim bottle (0.24): upright at 320 px wide it would be 1320 px tall, so it lies diagonally - footprint 675 x 376 */
+  .bottle { left: 424px; top: 610px; height: 660px; transform: rotate(70deg); }
+  .meta { left: 120px; width: 768px; top: 1180px; text-align: center; color: #846A57;
+          font: 400 37.8px/1.2 "Noto Sans"; letter-spacing: -0.035em; white-space: pre; }
+
+html{overflow:hidden;background:#FFFFFF;}
+</style>
+</head>
+<body>
+<div class="c">
+  <img class="abs d1" src="../assets/psbp__texture__swatch_round.webp" alt="">
+  <img class="abs d2" src="../assets/psbp__texture__swatch_smear.webp" alt="">
+  <img class="abs logo" src="../../../brand/assets/brand__logo__logotype_color.webp" alt="hince">
+  <img class="abs lettering" src="../assets/psbp__lettering__pore_shot_h_terracotta.webp" alt="Pore Shot Blur Primer">
+  <div class="abs tags">#KemLótHiệuỨngAI&nbsp;&nbsp;#KhóaNềnSiêuBám</div>
+  <img class="abs smear" src="../assets/psbp__texture__swatch_smear.webp" alt="">
+  <img class="abs bottle" src="../assets/psbp__product__00_bottle_front.webp" alt="Pore-Shot Blur Primer">
+  <div class="abs meta">30ml  |  Kem lót làm mờ lỗ chân lông</div>
+</div>
+</body>
+</html>

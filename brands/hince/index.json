@@ -1,0 +1,4836 @@
+{
+ "brand": "hince",
+ "version": "v4",
+ "how_to": "python3 find.py \"<yêu cầu>\" → đọc đúng các file trong 'read', theo thứ tự",
+ "units": [
+  {
+   "kind": "collection",
+   "id": "c_24fw",
+   "name": "24' F/W Collection",
+   "product_type": "lipstick + eye palette (son thỏi Slim Stick Melting Matte + bảng phấn mắt All-Round Eye Palette)",
+   "use_when": "Thiết kế bài chiến dịch thu đông hince 24' F/W Collection ('Every Second 00:00'): son Slim Stick Melting Matte 01–05 và bảng mắt All-Round Eye Palette 01 September, 02 Late Autumn, 03 Fall In Rose, nhất là bài ghép son + phấn mắt; hệ chữ/khung riêng từng line đọc ssmm và arep.",
+   "extends": null,
+   "lines": [
+    "ssmm",
+    "arep"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Deja Vu",
+     "ssmm"
+    ],
+    [
+     "02",
+     "New Silhouette",
+     "ssmm"
+    ],
+    [
+     "03",
+     "Fade Out",
+     "ssmm"
+    ],
+    [
+     "04",
+     "Momentary",
+     "ssmm"
+    ],
+    [
+     "05",
+     "Unrefined",
+     "ssmm"
+    ],
+    [
+     "01",
+     "September",
+     "arep"
+    ],
+    [
+     "02",
+     "Late Autumn",
+     "arep"
+    ],
+    [
+     "03",
+     "Fall In Rose",
+     "arep"
+    ]
+   ],
+   "keys": [
+    "24' F/W Collection",
+    "c_24fw",
+    "24' F/W Collection",
+    "24 F/W Collection",
+    "24FW",
+    "24 FW",
+    "F/W 2024",
+    "FW24",
+    "Fall Winter 2024",
+    "thu đông 2024",
+    "BST thu đông hince",
+    "24' F/W",
+    "Every Second 00:00",
+    "Every Second",
+    "EVERY SECOND",
+    "MELTING MATTE",
+    "Slim Stick Melting Matte",
+    "ALL-ROUND PALETTE",
+    "All-Round Eye Palette",
+    "All Round Eye Palette",
+    "All-Round Palette",
+    "bảng mắt All-Round",
+    "bảng phấn mắt 5 màu hince",
+    "01 Deja Vu",
+    "02 New Silhouette",
+    "03 Fade Out",
+    "04 Momentary",
+    "05 Unrefined",
+    "Deja Vu",
+    "New Silhouette",
+    "Fade Out",
+    "Momentary",
+    "Unrefined",
+    "SM001",
+    "SM002",
+    "SM003",
+    "SM004",
+    "SM005",
+    "01 September",
+    "02 Late Autumn",
+    "03 Fall In Rose",
+    "September",
+    "Late Autumn",
+    "Fall In Rose",
+    "Fall in Rose",
+    "01",
+    "Deja Vu",
+    "02",
+    "New Silhouette",
+    "03",
+    "Fade Out",
+    "04",
+    "Momentary",
+    "05",
+    "Unrefined",
+    "01",
+    "September",
+    "02",
+    "Late Autumn",
+    "03",
+    "Fall In Rose"
+   ],
+   "md": "collections/c_24fw/COLLECTION.md",
+   "data": "collections/c_24fw/data.json",
+   "board": "collections/c_24fw/BOARD.webp",
+   "preview": "collections/c_24fw/templates/feed_4x5.webp",
+   "palette_top": [
+    "#634C44",
+    "#7C6A5E",
+    "#B5A399",
+    "#4B372F",
+    "#CBBAB0"
+   ],
+   "counts": {
+    "shades": 8,
+    "layouts": 2,
+    "elements": 6,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "collections/c_24fw/templates/feed_4x5.html",
+    "collections/c_24fw/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "c_signature",
+   "name": "Signature Collection",
+   "product_type": "brow duo (gel chải mày Signature Brow Shaper + chì kẻ mày Signature Brow Pencil)",
+   "use_when": "Thiết kế ảnh/video cho bộ Signature Collection của hince: Shaper + Pencil dùng cùng nhau, chiến dịch SIGNATURE ME, cặp màu G00x ↔ P00x; một dòng riêng lẻ thì đọc unit sbs hoặc sbp.",
+   "extends": null,
+   "lines": [
+    "sbs",
+    "sbp"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "G001",
+     "Clear",
+     "sbs"
+    ],
+    [
+     "G002",
+     "Gray Brown",
+     "sbs"
+    ],
+    [
+     "G003",
+     "Dark Brown",
+     "sbs"
+    ],
+    [
+     "G004",
+     "Natural Brown",
+     "sbs"
+    ],
+    [
+     "G006",
+     "Light Brown",
+     "sbs"
+    ],
+    [
+     "P001",
+     "Cool gray",
+     "sbp"
+    ],
+    [
+     "P002",
+     "Gray brown",
+     "sbp"
+    ],
+    [
+     "P003",
+     "Dark brown",
+     "sbp"
+    ],
+    [
+     "P004",
+     "Natural Brown",
+     "sbp"
+    ],
+    [
+     "P005",
+     "Red brown",
+     "sbp"
+    ],
+    [
+     "P006",
+     "Light Brown",
+     "sbp"
+    ]
+   ],
+   "keys": [
+    "Signature Collection",
+    "c_signature",
+    "Signature Collection",
+    "hince Signature Collection",
+    "Signature",
+    "SIGNATURE ME",
+    "Signature Me",
+    "signature look",
+    "Signature Brow",
+    "bộ mày hince",
+    "combo kẻ mày hince",
+    "brow duo",
+    "시그니처 컬렉션",
+    "시그니처 룩",
+    "시그니처 브로우",
+    "Signature Brow Shaper",
+    "Signature Brow Pencil",
+    "G001",
+    "Clear",
+    "G002",
+    "Gray Brown",
+    "G003",
+    "Dark Brown",
+    "G004",
+    "Natural Brown",
+    "G006",
+    "Light Brown",
+    "P001",
+    "Cool gray",
+    "P002",
+    "Gray brown",
+    "P003",
+    "Dark brown",
+    "P004",
+    "P005",
+    "Red brown",
+    "P006",
+    "Xám nâu",
+    "Nâu đậm",
+    "Nâu tự nhiên",
+    "Nâu sáng",
+    "Xám lạnh",
+    "Nâu đỏ",
+    "Không màu",
+    "G001",
+    "Clear",
+    "G002",
+    "Gray Brown",
+    "G003",
+    "Dark Brown",
+    "G004",
+    "Natural Brown",
+    "G006",
+    "Light Brown",
+    "P001",
+    "Cool gray",
+    "P002",
+    "Gray brown",
+    "P003",
+    "Dark brown",
+    "P004",
+    "Natural Brown",
+    "P005",
+    "Red brown",
+    "P006",
+    "Light Brown"
+   ],
+   "md": "collections/c_signature/COLLECTION.md",
+   "data": "collections/c_signature/data.json",
+   "board": "collections/c_signature/BOARD.webp",
+   "preview": "collections/c_signature/templates/feed_4x5.webp",
+   "palette_top": [
+    "#130E0B",
+    "#E9C785",
+    "#000000",
+    "#DCD5CD",
+    "#FBFBFB"
+   ],
+   "counts": {
+    "shades": 11,
+    "layouts": 3,
+    "elements": 7,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "collections/c_signature/templates/feed_4x5.html",
+    "collections/c_signature/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "c_the_moment",
+   "name": "The Moment Collection",
+   "product_type": "liquid foundation (Second Skin Foundation) + liquid concealer (Second Skin Cover Concealer)",
+   "use_when": "Thiết kế ảnh/video mang tên hoặc tinh thần The Moment Collection: chữ OWN YOUR MOMENT, ảnh ngoài trời đồng cỏ/trời/biển, bộ đôi kem nền Second Skin Foundation (17 Porcelain, 21 Ivory, 22 Beige, 23 Sand) + kem che khuyết điểm Second Skin Cover Concealer (17 Fair, 21 Light, 22 Medium, 23 Natural); trang tab/bảng màu của từng sản phẩm thì dùng unit line ssf hoặc sscc.",
+   "extends": null,
+   "lines": [
+    "ssf",
+    "sscc"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "17",
+     "Porcelain",
+     "ssf"
+    ],
+    [
+     "21",
+     "Ivory",
+     "ssf"
+    ],
+    [
+     "22",
+     "Beige",
+     "ssf"
+    ],
+    [
+     "23",
+     "Sand",
+     "ssf"
+    ],
+    [
+     "17",
+     "Fair",
+     "sscc"
+    ],
+    [
+     "21",
+     "Light",
+     "sscc"
+    ],
+    [
+     "22",
+     "Medium",
+     "sscc"
+    ],
+    [
+     "23",
+     "Natural",
+     "sscc"
+    ]
+   ],
+   "keys": [
+    "The Moment Collection",
+    "c_the_moment",
+    "The Moment Collection",
+    "the moment collection",
+    "The Moment",
+    "the moment",
+    "hince The Moment",
+    "Moment Collection",
+    "bộ sưu tập The Moment",
+    "BST The Moment",
+    "OWN YOUR MOMENT",
+    "own your moment",
+    "ENRICH YOUR MOMENTS",
+    "Khoảnh khắc thêm ý nghĩa",
+    "KHOẢNH KHẮC THÊM Ý NGHĨA",
+    "Second Skin Base Line",
+    "Second Skin Foundation",
+    "Second Skin Cover Concealer",
+    "kem nền + che khuyết điểm hince",
+    "bộ đôi Second Skin",
+    "SSF",
+    "SSCC",
+    "17 Porcelain",
+    "21 Ivory",
+    "22 Beige",
+    "23 Sand",
+    "17 Fair",
+    "21 Light",
+    "22 Medium",
+    "23 Natural",
+    "Porcelain",
+    "Ivory",
+    "Beige",
+    "Sand",
+    "Fair",
+    "Light",
+    "Medium",
+    "Natural",
+    "포슬린",
+    "아이보리",
+    "베이지",
+    "샌드",
+    "페어",
+    "라이트",
+    "미디엄",
+    "내추럴",
+    "Trắng sứ",
+    "Sáng",
+    "Trung bình",
+    "Tự nhiên",
+    "17",
+    "Porcelain",
+    "21",
+    "Ivory",
+    "22",
+    "Beige",
+    "23",
+    "Sand",
+    "17",
+    "Fair",
+    "21",
+    "Light",
+    "22",
+    "Medium",
+    "23",
+    "Natural"
+   ],
+   "md": "collections/c_the_moment/COLLECTION.md",
+   "data": "collections/c_the_moment/data.json",
+   "board": "collections/c_the_moment/BOARD.webp",
+   "preview": "collections/c_the_moment/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#594D4D",
+    "#8E7C6D",
+    "#61605F",
+    "#7B6B62"
+   ],
+   "counts": {
+    "shades": 8,
+    "layouts": 3,
+    "elements": 8,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "collections/c_the_moment/templates/feed_4x5.html",
+    "collections/c_the_moment/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "mewl_pink_reason",
+   "name": "Pink Reason",
+   "product_type": "lip tint (son tint bóng Water Liquid Glow, vỏ hồng, 4ml)",
+   "use_when": "Thiết kế ảnh/video cho hince Water Liquid Glow bản Pink Reason (vỏ hồng be, 3 màu W0011 Blushed, W0012 Cherished, W0013 Addicted, lettering PINK REASONS, #Dayglow · Fresh · Fit · Free); màu vỏ trắng W001–W009 dùng mewl / mewl_the_beginning.",
+   "extends": null,
+   "lines": [
+    "mewl"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "W0011",
+     "Blushed",
+     "mewl"
+    ],
+    [
+     "W0012",
+     "Cherished",
+     "mewl"
+    ],
+    [
+     "W0013",
+     "Addicted",
+     "mewl"
+    ]
+   ],
+   "keys": [
+    "Pink Reason",
+    "mewl_pink_reason",
+    "Pink Reason",
+    "Pink Reasons",
+    "PINK REASONS",
+    "hince Pink Reason",
+    "Pink Reason Collection",
+    "Water Liquid Glow Pink Reason",
+    "Water Glow Pink Reason",
+    "Mood Enhancer Water Liquid Glow Pink Reason",
+    "son tint vỏ hồng hince",
+    "son hince vỏ hồng",
+    "New Pink Package",
+    "pink reson",
+    "pinkreason",
+    "#Dayglow",
+    "Dayglow",
+    "Fresh",
+    "Fit",
+    "Free",
+    "Fresh Fit Free",
+    "W0011",
+    "Blushed",
+    "W0011 Blushed",
+    "W0012",
+    "Cherished",
+    "W0012 Cherished",
+    "W0013",
+    "Addicted",
+    "W0013 Addicted",
+    "W0013 addicted",
+    "W011",
+    "W012",
+    "W013",
+    "Be hồng trung tính",
+    "Hồng tự nhiên",
+    "Hồng đỏ san hô",
+    "W0011",
+    "Blushed",
+    "W0012",
+    "Cherished",
+    "W0013",
+    "Addicted"
+   ],
+   "md": "collections/mewl_pink_reason/COLLECTION.md",
+   "data": "collections/mewl_pink_reason/data.json",
+   "board": "collections/mewl_pink_reason/BOARD.webp",
+   "preview": "collections/mewl_pink_reason/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F1C8D0",
+    "#FFEFF2",
+    "#EBD5D8",
+    "#F9F9FB",
+    "#C67987"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 3,
+    "elements": 6,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "collections/mewl_pink_reason/templates/feed_4x5.html",
+    "collections/mewl_pink_reason/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "mewl_the_beginning",
+   "name": "The Beginning Collection",
+   "product_type": "lip tint + eye palette (son tint bóng Water Liquid Glow + bảng phấn mắt New Depth Eyeshadow Palette)",
+   "use_when": "Thiết kế bài chiến dịch hince The Beginning Collection (2022 S/S, RISE·SHINE·OPEN): son Water Liquid Glow W001–W009 và bảng mắt New Depth Eyeshadow Palette 05 New Beginning / 06 Chance On, đặc biệt bài ghép mắt + môi; hệ chữ/khung của từng line thì đọc mewl và ndep.",
+   "extends": null,
+   "lines": [
+    "mewl",
+    "ndep"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "W001",
+     "New Allure",
+     "mewl"
+    ],
+    [
+     "W002",
+     "Borderless",
+     "mewl"
+    ],
+    [
+     "W003",
+     "Harmonious",
+     "mewl"
+    ],
+    [
+     "W004",
+     "Ambient",
+     "mewl"
+    ],
+    [
+     "W005",
+     "Influence",
+     "mewl"
+    ],
+    [
+     "W006",
+     "Refined",
+     "mewl"
+    ],
+    [
+     "W007",
+     "Gifted",
+     "mewl"
+    ],
+    [
+     "W008",
+     "Classical",
+     "mewl"
+    ],
+    [
+     "W009",
+     "Rare Moment",
+     "mewl"
+    ],
+    [
+     "05",
+     "New Beginning",
+     "ndep"
+    ],
+    [
+     "06",
+     "Chance On",
+     "ndep"
+    ]
+   ],
+   "keys": [
+    "The Beginning Collection",
+    "mewl_the_beginning",
+    "The Beginning Collection",
+    "The Beginning",
+    "Beginning Collection",
+    "hince The Beginning",
+    "BST The Beginning",
+    "bộ sưu tập The Beginning",
+    "Sự khởi đầu mới",
+    "SỰ KHỞI ĐẦU MỚI",
+    "2022 S/S",
+    "22SS",
+    "RISE SHINE OPEN",
+    "RISE·SHINE·OPEN",
+    "Rise Shine Open",
+    "Mood Enhancer Water Liquid Glow",
+    "Water Liquid Glow",
+    "New Depth Eyeshadow Palette",
+    "New Depth",
+    "NDEP",
+    "#Yellow_Coral_Palette",
+    "Yellow Coral Palette",
+    "W001",
+    "New Allure",
+    "W002",
+    "Borderless",
+    "W003",
+    "Harmonious",
+    "W004",
+    "Ambient",
+    "W005",
+    "Influence",
+    "W006",
+    "Refined",
+    "W007",
+    "Gifted",
+    "W008",
+    "Classical",
+    "W009",
+    "Rare Moment",
+    "05",
+    "New Beginning",
+    "05 New Beginning",
+    "06",
+    "Chance On",
+    "06 Chance On",
+    "SỐNG ĐỘNG I ẤM",
+    "CẢM XÚC I VÔ TẬN",
+    "SIÊU THỰC I RỰC RỠ",
+    "PHẢN XẠ",
+    "W001",
+    "New Allure",
+    "W002",
+    "Borderless",
+    "W003",
+    "Harmonious",
+    "W004",
+    "Ambient",
+    "W005",
+    "Influence",
+    "W006",
+    "Refined",
+    "W007",
+    "Gifted",
+    "W008",
+    "Classical",
+    "W009",
+    "Rare Moment",
+    "05",
+    "New Beginning",
+    "06",
+    "Chance On"
+   ],
+   "md": "collections/mewl_the_beginning/COLLECTION.md",
+   "data": "collections/mewl_the_beginning/data.json",
+   "board": "collections/mewl_the_beginning/BOARD.webp",
+   "preview": "collections/mewl_the_beginning/templates/feed_4x5.webp",
+   "palette_top": [
+    "#DBA14D",
+    "#E2AC5C",
+    "#C67152",
+    "#DFAD84",
+    "#E1D4BA"
+   ],
+   "counts": {
+    "shades": 11,
+    "layouts": 3,
+    "elements": 7,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "collections/mewl_the_beginning/templates/feed_4x5.html",
+    "collections/mewl_the_beginning/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "nbm_nu_blur",
+   "name": "NU BLUR",
+   "product_type": "Son kem lì mini 1.6g (Nu Blur Tint Mini, 10 màu)",
+   "use_when": "Thiết kế ra mắt / bán hàng cho collection NU BLUR của Nu Blur Tint Mini (banner mở bán, home banner, SKU launch, quà tặng kèm). Look cơ bản (lockup Mini, haze, chữ) theo lines/nbm và lines/nb; file này thêm bộ launch kit.",
+   "extends": null,
+   "lines": [
+    "nbm"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Near",
+     "nbm"
+    ],
+    [
+     "02",
+     "Dear",
+     "nbm"
+    ],
+    [
+     "03",
+     "Nu Allure",
+     "nbm"
+    ],
+    [
+     "04",
+     "Figray",
+     "nbm"
+    ],
+    [
+     "05",
+     "Hug",
+     "nbm"
+    ],
+    [
+     "06",
+     "Nu Rose",
+     "nbm"
+    ],
+    [
+     "07",
+     "Heart",
+     "nbm"
+    ],
+    [
+     "08",
+     "Wild",
+     "nbm"
+    ],
+    [
+     "09",
+     "Cold",
+     "nbm"
+    ],
+    [
+     "10",
+     "Leather",
+     "nbm"
+    ]
+   ],
+   "keys": [
+    "NU BLUR",
+    "nbm_nu_blur",
+    "NU BLUR",
+    "Nu Blur",
+    "NU BLUR Mini launching",
+    "Nu Blur Mini launch",
+    "mở bán Nu Blur Mini",
+    "NU_BLUR_MINI_LAUNCHING",
+    "누블러 미니 런칭",
+    "01",
+    "Near",
+    "02",
+    "Dear",
+    "03",
+    "Nu Allure",
+    "04",
+    "Figray",
+    "05",
+    "Hug",
+    "06",
+    "Nu Rose",
+    "07",
+    "Heart",
+    "08",
+    "Wild",
+    "09",
+    "Cold",
+    "10",
+    "Leather"
+   ],
+   "md": "collections/nbm_nu_blur/COLLECTION.md",
+   "data": "collections/nbm_nu_blur/data.json",
+   "board": "collections/nbm_nu_blur/BOARD.webp",
+   "preview": "collections/nbm_nu_blur/templates/feed_4x5.webp",
+   "palette_top": [
+    "#C54862",
+    "#DD4760",
+    "#C44E66",
+    "#D06076",
+    "#333333"
+   ],
+   "counts": {
+    "shades": 10,
+    "layouts": 1,
+    "elements": 9,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "collections/nbm_nu_blur/templates/feed_4x5.html",
+    "collections/nbm_nu_blur/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ndep_all_about_attitude",
+   "name": "All About Attitude Collection",
+   "product_type": "eye palette",
+   "use_when": "Thiết kế ảnh/video cho hince New Depth Eyeshadow Palette màu 01 Gentle And Firm hoặc 02 Off Balance (All About Attitude Collection, đợt 5th, thu-đông 2021).",
+   "extends": null,
+   "lines": [
+    "ndep"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Gentle And Firm",
+     "ndep"
+    ],
+    [
+     "02",
+     "Off Balance",
+     "ndep"
+    ]
+   ],
+   "keys": [
+    "All About Attitude Collection",
+    "ndep_all_about_attitude",
+    "All About Attitude Collection",
+    "All About Attitude",
+    "all about attitude",
+    "allaboutattitude",
+    "ATTITUDE",
+    "my own attitude",
+    "BST All About Attitude",
+    "bộ sưu tập All About Attitude",
+    "hince attitude",
+    "New Depth 5th",
+    "hince 5th palette",
+    "01",
+    "01 Gentle And Firm",
+    "Gentle And Firm",
+    "Gentle & Firm",
+    "gentle and firm",
+    "gentle firm",
+    "warm palette 01",
+    "02",
+    "02 Off Balance",
+    "Off Balance",
+    "off balance",
+    "offbalance",
+    "cool palette 02",
+    "LOW KEY",
+    "AMBIENT",
+    "DEEP GLOW",
+    "HEAVY DUTY",
+    "CREED",
+    "STAND OUT",
+    "MELLOW UP",
+    "CLEAR CUT",
+    "HARD LINE",
+    "SLEEK DOWN",
+    "BEAR TO WEAR",
+    "OUTDARE",
+    "CARELESS",
+    "FAST LANE",
+    "SLIP OUT",
+    "UP FRONT",
+    "LOW RIDER",
+    "UNCOMMON",
+    "LIBERTY",
+    "New Depth Eyeshadow Palette",
+    "bảng phấn mắt hince New Depth",
+    "01",
+    "Gentle And Firm",
+    "02",
+    "Off Balance"
+   ],
+   "md": "collections/ndep_all_about_attitude/COLLECTION.md",
+   "data": "collections/ndep_all_about_attitude/data.json",
+   "board": "collections/ndep_all_about_attitude/BOARD.webp",
+   "preview": "collections/ndep_all_about_attitude/templates/feed_4x5.webp",
+   "palette_top": [
+    "#C29674",
+    "#D5AF88",
+    "#EADAC0",
+    "#D8C5E9",
+    "#DCCAF2"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 3,
+    "elements": 14,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ndep_all_about_attitude/templates/feed_4x5.html",
+    "collections/ndep_all_about_attitude/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ndep_the_narrative",
+   "name": "The Narrative Collection",
+   "product_type": "eye palette",
+   "use_when": "Thiết kế ảnh/video cho hince New Depth Eyeshadow Palette màu 03 Like A Scene hoặc 04 The Narrative (The Narrative Collection, đợt 9th, BST Thu-Đông 2021).",
+   "extends": null,
+   "lines": [
+    "ndep"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "03",
+     "Like A Scene",
+     "ndep"
+    ],
+    [
+     "04",
+     "The Narrative",
+     "ndep"
+    ]
+   ],
+   "keys": [
+    "The Narrative Collection",
+    "ndep_the_narrative",
+    "The Narrative Collection",
+    "The Narrative",
+    "Narrative",
+    "the narrative",
+    "narrative collection",
+    "BST Narrative",
+    "bộ sưu tập Narrative",
+    "TOUCH TO YOUR SCENE",
+    "touch to your scene",
+    "BST Thu-Đông 2021",
+    "New Depth 9th",
+    "hince 9th palette",
+    "Bare to Bold",
+    "#Bare_to_Bold",
+    "03",
+    "03 Like A Scene",
+    "Like A Scene",
+    "like a scene",
+    "likeascene",
+    "LIKE A SCENE",
+    "04",
+    "04 The Narrative",
+    "The Narrative palette",
+    "THE NARRATIVE",
+    "FLAT OUT",
+    "BUILD UP",
+    "CHASTE",
+    "SELF-PORTRAIT",
+    "INTENSITY",
+    "UNTIED",
+    "TAKE ACTION",
+    "DEEP DOWN",
+    "New Depth Eyeshadow Palette",
+    "bảng phấn mắt hince New Depth",
+    "03",
+    "Like A Scene",
+    "04",
+    "The Narrative"
+   ],
+   "md": "collections/ndep_the_narrative/COLLECTION.md",
+   "data": "collections/ndep_the_narrative/data.json",
+   "board": "collections/ndep_the_narrative/BOARD.webp",
+   "preview": "collections/ndep_the_narrative/templates/feed_4x5.webp",
+   "palette_top": [
+    "#E2D4B0",
+    "#C28173",
+    "#897C29",
+    "#4F4E5F",
+    "#887A7C"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 7,
+    "elements": 12,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ndep_the_narrative/templates/feed_4x5.html",
+    "collections/ndep_the_narrative/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "rgt_24ss_raw_glow",
+   "name": "24' S/S Raw Glow Collection",
+   "product_type": "lip tint",
+   "use_when": "Thiết kế cho 24' S/S Raw Glow Collection của hince Raw Glow Gel Tint (màu R001–R007) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+   "extends": null,
+   "lines": [
+    "rgt"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "R001",
+     "Bare",
+     ""
+    ],
+    [
+     "R002",
+     "Raw Rose",
+     ""
+    ],
+    [
+     "R003",
+     "Rawpricot",
+     ""
+    ],
+    [
+     "R004",
+     "Fever",
+     ""
+    ],
+    [
+     "R005",
+     "Hibiscus",
+     ""
+    ],
+    [
+     "R006",
+     "Raw Grape",
+     ""
+    ],
+    [
+     "R007",
+     "Chill",
+     ""
+    ]
+   ],
+   "keys": [
+    "24' S/S Raw Glow Collection",
+    "rgt_24ss_raw_glow",
+    "24' S/S Raw Glow Collection",
+    "24SS",
+    "24 S/S",
+    "2024 S/S",
+    "hince 2024 S/S Raw Glow Collection",
+    "Raw Glow Collection",
+    "BST Raw Glow 2024",
+    "raw glow 24ss",
+    "RAW SUNLIT",
+    "RAW FLUTTER",
+    "R001 Bare",
+    "R002 Raw Rose",
+    "R003 Rawpricot",
+    "R004 Fever",
+    "R005 Hibiscus",
+    "R006 Raw Grape",
+    "R007 Chill",
+    "R001",
+    "Bare",
+    "R002",
+    "Raw Rose",
+    "R003",
+    "Rawpricot",
+    "R004",
+    "Fever",
+    "R005",
+    "Hibiscus",
+    "R006",
+    "Raw Grape",
+    "R007",
+    "Chill"
+   ],
+   "md": "collections/rgt_24ss_raw_glow/COLLECTION.md",
+   "data": "collections/rgt_24ss_raw_glow/data.json",
+   "board": "collections/rgt_24ss_raw_glow/BOARD.webp",
+   "preview": "collections/rgt_24ss_raw_glow/templates/feed_4x5.webp",
+   "palette_top": [
+    "#E98B8C",
+    "#C56B7D",
+    "#484848",
+    "#393939",
+    "#FFFFFF"
+   ],
+   "counts": {
+    "shades": 7,
+    "layouts": 5,
+    "elements": 10,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "collections/rgt_24ss_raw_glow/templates/feed_4x5.html",
+    "collections/rgt_24ss_raw_glow/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "rgt_25ss_milky_soap",
+   "name": "25' S/S Milky Soap Collection",
+   "product_type": "lip tint",
+   "use_when": "Thiết kế cho 25' S/S Milky Soap Collection của hince Raw Glow Gel Tint (màu R016, R017) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+   "extends": null,
+   "lines": [
+    "rgt"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "R016",
+     "Raw Berry",
+     ""
+    ],
+    [
+     "R017",
+     "Raw Peach",
+     ""
+    ]
+   ],
+   "keys": [
+    "25' S/S Milky Soap Collection",
+    "rgt_25ss_milky_soap",
+    "Milky Soap",
+    "milky Soap",
+    "Milky Soap Collection",
+    "milky soap collection",
+    "밀키솝",
+    "25 S/S Milky Soap",
+    "Soft Milky",
+    "pop-up Seongsu",
+    "R016",
+    "Raw Berry",
+    "16 RAW BERRY",
+    "로베리",
+    "R017",
+    "Raw Peach",
+    "17 RAW PEACH",
+    "로피치",
+    "#Refreshing Glow Tint",
+    "R016",
+    "Raw Berry",
+    "R017",
+    "Raw Peach"
+   ],
+   "md": "collections/rgt_25ss_milky_soap/COLLECTION.md",
+   "data": "collections/rgt_25ss_milky_soap/data.json",
+   "board": "collections/rgt_25ss_milky_soap/BOARD.webp",
+   "preview": "collections/rgt_25ss_milky_soap/templates/feed_4x5.webp",
+   "palette_top": [
+    "#ED6A83",
+    "#E88471",
+    "#EB5E7A",
+    "#F397A8",
+    "#F1BFC7"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 4,
+    "elements": 14,
+    "svg": 8,
+    "templates": 2
+   },
+   "templates": [
+    "collections/rgt_25ss_milky_soap/templates/feed_4x5.html",
+    "collections/rgt_25ss_milky_soap/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "rgt_26ss_chill_voyage",
+   "name": "26' Chill Voyage",
+   "product_type": "lip tint, lip gloss, eyeshadow, radiance balm stick, cushion foundation, cream blush",
+   "use_when": "Thiết kế ảnh/video cho bộ sưu tập hè 26' Chill Voyage của hince (vỏ xanh watery, vỏ sò, biển - cát, tem thư): Raw Glow Gel Tint R037/R038, Mirror Dew Gloss 09/10, Single Eyeshadow Blue Voyage/Sand Vibe/Chill Wave, True Dimension Radiance Balm TP001/TP005, Second Skin Mesh Matte Cushion 13-23 và Cover Master Pink Cushion 17-23, Half-Moon Cheek 08/09 bản Chill Voyage; đọc LINE.md của dòng trước.",
+   "extends": null,
+   "lines": [
+    "rgt",
+    "mdg",
+    "se",
+    "tdrb",
+    "ssmc",
+    "cmpc",
+    "hmc"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "R037",
+     "Chilling Rose",
+     "rgt"
+    ],
+    [
+     "R038",
+     "Chilling Mauve",
+     "rgt"
+    ],
+    [
+     "09",
+     "Sand Kiss",
+     "mdg"
+    ],
+    [
+     "10",
+     "Sand Pink",
+     "mdg"
+    ],
+    [
+     "",
+     "Sand Vibe",
+     "se"
+    ],
+    [
+     "",
+     "Chill Wave",
+     "se"
+    ],
+    [
+     "TP001",
+     "Clear",
+     "tdrb"
+    ],
+    [
+     "TP005",
+     "Shelly Pink",
+     "tdrb"
+    ],
+    [
+     "13",
+     "Pure",
+     "ssmc"
+    ],
+    [
+     "15",
+     "Rosy",
+     "ssmc"
+    ],
+    [
+     "17",
+     "Porcelain",
+     "ssmc"
+    ],
+    [
+     "19",
+     "Cream",
+     "ssmc"
+    ],
+    [
+     "21",
+     "Ivory",
+     "ssmc"
+    ],
+    [
+     "23",
+     "Sand",
+     "ssmc"
+    ],
+    [
+     "17",
+     "Light",
+     "cmpc"
+    ],
+    [
+     "21",
+     "Pure Ivory",
+     "cmpc"
+    ],
+    [
+     "22",
+     "Natural",
+     "cmpc"
+    ],
+    [
+     "23",
+     "Beige",
+     "cmpc"
+    ],
+    [
+     "",
+     "Blue Voyage",
+     "se"
+    ],
+    [
+     "08",
+     "Dolce",
+     "hmc"
+    ],
+    [
+     "09",
+     "Bubble",
+     "hmc"
+    ]
+   ],
+   "keys": [
+    "26' Chill Voyage",
+    "rgt_26ss_chill_voyage",
+    "chill voyage",
+    "Chill Voyage Collection",
+    "26 Summer Chill Voyage Collection",
+    "hince 26 Summer Chill Voyage",
+    "26' 썸머 칠보야지 컬렉션",
+    "칠보야지",
+    "CV",
+    "R037",
+    "Chilling Rose",
+    "R037 Chilling Rose",
+    "R038",
+    "Chilling Mauve",
+    "R038 Chilling Mauve",
+    "Blue Voyage",
+    "Sand Vibe",
+    "26' Chill Voyage",
+    "Chill Voyage Limited Edition",
+    "Chill Voyage Limited Package",
+    "BST Chill Voyage",
+    "bộ sưu tập Chill Voyage",
+    "hince hè 2026",
+    "Chil Voyage",
+    "Chill Voyge",
+    "chillvoyage",
+    "hince Raw Glow Gel Tint",
+    "Raw Glow Gel Tint",
+    "son gel tint hince",
+    "Raw Glow",
+    "37 Chilling Rose",
+    "38 Chilling Mauve",
+    "hince Mirror Dew Gloss",
+    "Mirror Dew Gloss",
+    "son bóng hince",
+    "MDG",
+    "Sand Kiss",
+    "09 Sand Kiss",
+    "Sand Pink",
+    "10 Sand Pink",
+    "hince Single Eyeshadow",
+    "Single Eyeshadow",
+    "Single Eye Shadow",
+    "phấn mắt hince",
+    "phấn mắt đơn hince",
+    "Chill Wave",
+    "hince True Dimension Radiance Balm",
+    "True Dimension Radiance Balm",
+    "Radiance Balm",
+    "sáp highlight hince",
+    "sáp bắt sáng hince",
+    "TDRB",
+    "TP001",
+    "Clear",
+    "TP001 Clear",
+    "TP005",
+    "Shelly Pink",
+    "TP005 Shelly Pink",
+    "Tp001",
+    "Tp005",
+    "hince Second Skin Mesh & Matte Cushion",
+    "Second Skin Mesh Matte Cushion",
+    "Second Skin Mesh and Matte Cushion",
+    "Mesh Matte Cushion",
+    "cushion xanh hince",
+    "phấn nước hince xanh",
+    "BlueCushion",
+    "#BlueCushion",
+    "PoreBlurCushion",
+    "SSMC",
+    "13 Pure",
+    "15 Rosy",
+    "17 Porcelain",
+    "19 Cream",
+    "21 Ivory",
+    "23 Sand",
+    "Pure",
+    "Rosy",
+    "Porcelain",
+    "Cream",
+    "Ivory",
+    "hince Cover Master Pink Cushion",
+    "Cover Master Pink Cushion",
+    "Pink Cushion",
+    "cushion hồng hince",
+    "phấn nước hince hồng",
+    "CMPC",
+    "17 Light",
+    "21 Pure Ivory",
+    "22 Natural",
+    "23 Beige",
+    "Light",
+    "Pure Ivory",
+    "Natural",
+    "Beige",
+    "hince Half-Moon Cheek",
+    "Half-Moon Cheek",
+    "Half Moon Cheek",
+    "Halfmoon Cheek",
+    "má hồng hince",
+    "má kem hince",
+    "phấn má hince",
+    "HMC",
+    "08 Dolce",
+    "09 Bubble",
+    "Dolce",
+    "Bubble",
+    "R037",
+    "Chilling Rose",
+    "R038",
+    "Chilling Mauve",
+    "09",
+    "Sand Kiss",
+    "10",
+    "Sand Pink",
+    "Sand Vibe",
+    "Chill Wave",
+    "TP001",
+    "Clear",
+    "TP005",
+    "Shelly Pink",
+    "13",
+    "Pure",
+    "15",
+    "Rosy",
+    "17",
+    "Porcelain",
+    "19",
+    "Cream",
+    "21",
+    "Ivory",
+    "23",
+    "Sand",
+    "17",
+    "Light",
+    "21",
+    "Pure Ivory",
+    "22",
+    "Natural",
+    "23",
+    "Beige",
+    "Blue Voyage",
+    "08",
+    "Dolce",
+    "09",
+    "Bubble"
+   ],
+   "md": "collections/rgt_26ss_chill_voyage/COLLECTION.md",
+   "data": "collections/rgt_26ss_chill_voyage/data.json",
+   "board": "collections/rgt_26ss_chill_voyage/BOARD.webp",
+   "preview": "collections/rgt_26ss_chill_voyage/templates/feed_4x5.webp",
+   "palette_top": [
+    "#679ABD",
+    "#77ACD4",
+    "#FFFFFF",
+    "#E5F3FA",
+    "#BCDAEA"
+   ],
+   "counts": {
+    "shades": 21,
+    "layouts": 14,
+    "elements": 34,
+    "svg": 11,
+    "templates": 5
+   },
+   "templates": [
+    "collections/rgt_26ss_chill_voyage/templates/feed_4x5.html",
+    "collections/rgt_26ss_chill_voyage/templates/story_9x16.html",
+    "collections/rgt_26ss_chill_voyage/templates/look_card_4x5.html",
+    "collections/rgt_26ss_chill_voyage/templates/feed_4x5_cushion.html",
+    "collections/rgt_26ss_chill_voyage/templates/feed_4x5_eyeshadow.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "rgt_blue_dive",
+   "name": "Blue Dive Collection",
+   "product_type": "lip tint (Raw Glow Gel Tint R008–R010) + eye palette (All-Round Eye Palette 04–05)",
+   "use_when": "Thiết kế ảnh/video cho bộ sưu tập hince Blue Dive (Blue Dive Edition): son Raw Glow Gel Tint R008 Rare, R009 Raw Lilac, R010 Raw Cherry và bảng mắt All-Round Eye Palette 04 Heather Blue, 05 Rose Fuzz; màu core của từng line thì dùng unit line (rgt, arep).",
+   "extends": null,
+   "lines": [
+    "rgt",
+    "arep"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "R008",
+     "Rare",
+     "rgt"
+    ],
+    [
+     "R009",
+     "Raw Lilac",
+     "rgt"
+    ],
+    [
+     "R010",
+     "Raw Cherry",
+     "rgt"
+    ],
+    [
+     "04",
+     "Heather Blue",
+     "arep"
+    ],
+    [
+     "05",
+     "Rose Fuzz",
+     "arep"
+    ]
+   ],
+   "keys": [
+    "Blue Dive Collection",
+    "rgt_blue_dive",
+    "Blue Dive",
+    "Blue Dive Collection",
+    "Blue Dive Edition",
+    "Bluedive",
+    "BlueDive",
+    "Blue-Dive",
+    "blue dive",
+    "bluedive",
+    "Bộ sưu tập Blue Dive",
+    "BST Blue Dive",
+    "Raw Glow Gel Tint Blue Dive",
+    "Son gel tint hince Raw Glow Gel Tint Blue Dive",
+    "R008",
+    "Rare",
+    "R008 Rare",
+    "08 Rare",
+    "R009",
+    "Raw Lilac",
+    "R009 Raw Lilac",
+    "09 Raw Lilac",
+    "R010",
+    "Raw Cherry",
+    "R010 Raw Cherry",
+    "10 Raw Cherry",
+    "Raw Chery",
+    "R010 Raw Chery",
+    "hince All-Round Eye Palette Blue Dive",
+    "All-Round Eye Palette Blue Dive",
+    "All Round Eye Palette Blue Dive",
+    "All-Round Eye Pallette",
+    "Blue Dive Edition All-Round Eye Palette",
+    "Bảng Phấn Mắt 5 Màu hince All-Round Eye Palette",
+    "bảng phấn mắt hince Blue Dive",
+    "bảng mắt hince Blue Dive",
+    "AREP Blue Dive",
+    "04 Heather Blue",
+    "Heather Blue",
+    "04",
+    "05 Rose Fuzz",
+    "Rose Fuzz",
+    "05",
+    "R008",
+    "Rare",
+    "R009",
+    "Raw Lilac",
+    "R010",
+    "Raw Cherry",
+    "04",
+    "Heather Blue",
+    "05",
+    "Rose Fuzz"
+   ],
+   "md": "collections/rgt_blue_dive/COLLECTION.md",
+   "data": "collections/rgt_blue_dive/data.json",
+   "board": "collections/rgt_blue_dive/BOARD.webp",
+   "preview": "collections/rgt_blue_dive/templates/feed_4x5.webp",
+   "palette_top": [
+    "#2B66B4",
+    "#3863A9",
+    "#3064AA",
+    "#A1ABDA",
+    "#A9B3E0"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 6,
+    "elements": 24,
+    "svg": 17,
+    "templates": 3
+   },
+   "templates": [
+    "collections/rgt_blue_dive/templates/feed_4x5.html",
+    "collections/rgt_blue_dive/templates/story_9x16.html",
+    "collections/rgt_blue_dive/templates/feed_4x5_palette.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "rgt_on_mute",
+   "name": "ON MUTE Collection",
+   "product_type": "lip tint",
+   "use_when": "Thiết kế cho ON MUTE Collection của hince Raw Glow Gel Tint (màu R031–R033) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+   "extends": null,
+   "lines": [
+    "rgt"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "R031",
+     "Vague",
+     ""
+    ],
+    [
+     "R032",
+     "Dim Allure",
+     ""
+    ],
+    [
+     "R033",
+     "Depth",
+     ""
+    ]
+   ],
+   "keys": [
+    "ON MUTE Collection",
+    "rgt_on_mute",
+    "ON MUTE",
+    "On Mute",
+    "ON MUTE Edition",
+    "on mute edition",
+    "온뮤트",
+    "온뮤트 컬렉션",
+    "26 On Mute",
+    "R031",
+    "Vague",
+    "R031 Vague",
+    "베이그",
+    "VAUGE (spelling in source files)",
+    "R032",
+    "Dim Allure",
+    "R032 Dim Allure",
+    "딤얼루어",
+    "R033",
+    "Depth",
+    "R033 Depth",
+    "뎁스",
+    "3 màu mới",
+    "R031",
+    "Vague",
+    "R032",
+    "Dim Allure",
+    "R033",
+    "Depth"
+   ],
+   "md": "collections/rgt_on_mute/COLLECTION.md",
+   "data": "collections/rgt_on_mute/data.json",
+   "board": "collections/rgt_on_mute/BOARD.webp",
+   "preview": "collections/rgt_on_mute/templates/story_9x16.webp",
+   "palette_top": [
+    "#001111",
+    "#D9DFE5",
+    "#EEF2F5",
+    "#EDF5F8",
+    "#E9F4F7"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 4,
+    "elements": 21,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "collections/rgt_on_mute/templates/story_9x16.html",
+    "collections/rgt_on_mute/templates/feed_4x5.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "rgt_raw_crush",
+   "name": "Raw Crush Collection",
+   "product_type": "lip tint",
+   "use_when": "Thiết kế cho Raw Crush Collection của hince Raw Glow Gel Tint (màu R011–R015) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+   "extends": null,
+   "lines": [
+    "rgt"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "R011",
+     "Chai",
+     ""
+    ],
+    [
+     "R012",
+     "Raw Fig",
+     ""
+    ],
+    [
+     "R013",
+     "Pink Pepper",
+     ""
+    ],
+    [
+     "R014",
+     "Raw Coco",
+     ""
+    ],
+    [
+     "R015",
+     "Bite",
+     ""
+    ]
+   ],
+   "keys": [
+    "Raw Crush Collection",
+    "rgt_raw_crush",
+    "Raw Crush",
+    "RAW CRUSH",
+    "raw crush collection",
+    "bộ sưu tập Raw Crush",
+    "로우 크러쉬",
+    "2024 F/W RAW GLOW COLLECTION",
+    "24 F/W",
+    "R011",
+    "Chai",
+    "R012",
+    "Raw Fig",
+    "R013",
+    "Pink Pepper",
+    "R014",
+    "Raw Coco",
+    "R015",
+    "Bite",
+    "Sunghoon",
+    "ENHYPEN SUNGHOON",
+    "R011",
+    "Chai",
+    "R012",
+    "Raw Fig",
+    "R013",
+    "Pink Pepper",
+    "R014",
+    "Raw Coco",
+    "R015",
+    "Bite"
+   ],
+   "md": "collections/rgt_raw_crush/COLLECTION.md",
+   "data": "collections/rgt_raw_crush/data.json",
+   "board": "collections/rgt_raw_crush/BOARD.webp",
+   "preview": "collections/rgt_raw_crush/templates/feed_4x5.webp",
+   "palette_top": [
+    "#3D0101",
+    "#4A0F11",
+    "#330102",
+    "#20060D",
+    "#E85D60"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 4,
+    "elements": 11,
+    "svg": 9,
+    "templates": 2
+   },
+   "templates": [
+    "collections/rgt_raw_crush/templates/feed_4x5.html",
+    "collections/rgt_raw_crush/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "rgt_rose_presso",
+   "name": "Rose Presso Collection",
+   "product_type": "lip tint",
+   "use_when": "Thiết kế cho Rose Presso Collection của hince Raw Glow Gel Tint (màu R026, R027) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+   "extends": null,
+   "lines": [
+    "rgt"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "R026",
+     "Rose Presso",
+     ""
+    ],
+    [
+     "R027",
+     "Allure Rose",
+     ""
+    ]
+   ],
+   "keys": [
+    "Rose Presso Collection",
+    "rgt_rose_presso",
+    "Rose Presso",
+    "ROSE PRESSO",
+    "Rosepresso",
+    "Rose Espresso",
+    "로즈프레소",
+    "hince Rose Presso Collection",
+    "25 F/W",
+    "FW",
+    "#DewyGlowTint",
+    "R026",
+    "Rose Presso",
+    "26 ROSE PRESSO",
+    "R027",
+    "Allure Rose",
+    "27 ALLURE ROSE",
+    "얼루어 로즈",
+    "hồng quế",
+    "R026",
+    "Rose Presso",
+    "R027",
+    "Allure Rose"
+   ],
+   "md": "collections/rgt_rose_presso/COLLECTION.md",
+   "data": "collections/rgt_rose_presso/data.json",
+   "board": "collections/rgt_rose_presso/BOARD.webp",
+   "preview": "collections/rgt_rose_presso/templates/feed_4x5.webp",
+   "palette_top": [
+    "#D26465",
+    "#D16262",
+    "#2A2A2A",
+    "#FCE8E7",
+    "#F4DCDC"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 4,
+    "elements": 13,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "collections/rgt_rose_presso/templates/feed_4x5.html",
+    "collections/rgt_rose_presso/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "sstb_light_up",
+   "name": "Light Up Collection",
+   "product_type": "tone-up base (primer + sunscreen)",
+   "use_when": "Thiết kế cho Light Up Collection (ra mắt 3 màu Second Skin Tone Up Base) hoặc ấn phẩm launch dùng 'Light Up your day'; đọc LINE.md của dòng sstb trước.",
+   "extends": null,
+   "lines": [
+    "sstb"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "",
+     "Light Peach",
+     "sstb"
+    ],
+    [
+     "",
+     "Muted Green",
+     "sstb"
+    ],
+    [
+     "",
+     "Pale Lavender",
+     "sstb"
+    ]
+   ],
+   "keys": [
+    "Light Up Collection",
+    "sstb_light_up",
+    "Light Up Collection",
+    "Light Up",
+    "Light up collection",
+    "LightUp Collection",
+    "Light Up your day",
+    "light up your day",
+    "BST Light Up",
+    "bộ sưu tập Light Up",
+    "hince Light Up",
+    "Second Skin Tone Up Base Light Up Collection",
+    "Tone Up Base Light Up",
+    "라이트 업 컬렉션",
+    "Light Peach",
+    "Muted Green",
+    "Pale Lavender",
+    "Hồng đào nhạt",
+    "Xanh lá nhạt",
+    "Tím lavender",
+    "Light Peach",
+    "Muted Green",
+    "Pale Lavender"
+   ],
+   "md": "collections/sstb_light_up/COLLECTION.md",
+   "data": "collections/sstb_light_up/data.json",
+   "board": "collections/sstb_light_up/BOARD.webp",
+   "preview": "collections/sstb_light_up/templates/feed_4x5.webp",
+   "palette_top": [
+    "#7C9ACE",
+    "#2A5E99",
+    "#F8D5CB",
+    "#FFFFFF",
+    "#45363E"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 2,
+    "elements": 5,
+    "svg": 4,
+    "templates": 2
+   },
+   "templates": [
+    "collections/sstb_light_up/templates/feed_4x5.html",
+    "collections/sstb_light_up/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "tdrb_glow_up",
+   "name": "Glow Up Collection",
+   "product_type": "highlighter / blush balm stick (sáp trang điểm bắt sáng dạng thỏi, 10g) — bộ màu Glow Up",
+   "use_when": "Thiết kế ảnh/video cho 3 màu Glow Up của hince True Dimension Radiance Balm: LT001 Light, TP002 Dawn Ray, TP003 Tender Room (look 'Inner Glow Finish', nền hồng đào / be taupe, chữ serif xám ấm). Màu core LT003/TP006 đọc line tdrb; TP001/TP005 đọc collection Chill Voyage.",
+   "extends": null,
+   "lines": [
+    "tdrb"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "LT001",
+     "Light",
+     "tdrb"
+    ],
+    [
+     "TP002",
+     "Dawn Ray",
+     "tdrb"
+    ],
+    [
+     "TP003",
+     "Tender Room",
+     "tdrb"
+    ]
+   ],
+   "keys": [
+    "Glow Up Collection",
+    "tdrb_glow_up",
+    "Glow Up Collection",
+    "Glow Up",
+    "glow up hince",
+    "hince Glow Up",
+    "True Dimension Radiance Balm Glow Up",
+    "Radiance Balm Glow Up",
+    "Inner Glow Finish",
+    "Inner Glow",
+    "Tỏa sáng từ bên trong",
+    "Căng bóng có màu",
+    "Natural Glow",
+    "Easy Glow",
+    "Multi Glow",
+    "LT001",
+    "Light",
+    "TP002",
+    "Dawn Ray",
+    "TP003",
+    "Tender Room",
+    "thỏi bắt sáng hince Glow Up",
+    "LT001",
+    "Light",
+    "TP002",
+    "Dawn Ray",
+    "TP003",
+    "Tender Room"
+   ],
+   "md": "collections/tdrb_glow_up/COLLECTION.md",
+   "data": "collections/tdrb_glow_up/data.json",
+   "board": "collections/tdrb_glow_up/BOARD.webp",
+   "preview": "collections/tdrb_glow_up/templates/feed_4x5.webp",
+   "palette_top": [
+    "#ECD4CC",
+    "#EAD1C8",
+    "#E9D2C3",
+    "#D8CBB8",
+    "#F8F4F1"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 4,
+    "elements": 9,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "collections/tdrb_glow_up/templates/feed_4x5.html",
+    "collections/tdrb_glow_up/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "arep",
+   "name": "hince All-Round Eye Palette",
+   "product_type": "eye palette",
+   "use_when": "Thiết kế ảnh/video chung cho cả dòng bảng phấn mắt 5 ô hince All-Round Eye Palette (giới thiệu dòng, bảng 5 màu, kết cấu, tiện dụng); bài của một màu cụ thể đi theo collection: 01/02/03 → c_24fw (24' F/W Collection), 04/05 → rgt_blue_dive (Blue Dive Collection).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_24fw",
+    "rgt_blue_dive"
+   ],
+   "shades": [
+    [
+     "01",
+     "September",
+     ""
+    ],
+    [
+     "02",
+     "Late Autumn",
+     ""
+    ],
+    [
+     "03",
+     "Fall In Rose",
+     ""
+    ],
+    [
+     "04",
+     "Heather Blue",
+     ""
+    ],
+    [
+     "05",
+     "Rose Fuzz",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince All-Round Eye Palette",
+    "arep",
+    "hince All-Round Eye Palette",
+    "All-Round Eye Palette",
+    "All Round Eye Palette",
+    "ALL-ROUND PALETTE",
+    "All-Round Palette",
+    "all round palette",
+    "arep",
+    "bảng phấn mắt 5 ô hince",
+    "bảng mắt 5 màu hince",
+    "phấn mắt All-Round",
+    "Tone on Tone Color",
+    "Makeup mắt hằng ngày",
+    "Every Second 00:00",
+    "01",
+    "01 September",
+    "September",
+    "02",
+    "02 Late Autumn",
+    "Late Autumn",
+    "03",
+    "03 Fall In Rose",
+    "Fall In Rose",
+    "Fall in Rose",
+    "04",
+    "04 Heather Blue",
+    "Heather Blue",
+    "05",
+    "05 Rose Fuzz",
+    "Rose Fuzz",
+    "Nhũ thạch ánh bạc",
+    "Màu nhũ mới",
+    "01",
+    "September",
+    "02",
+    "Late Autumn",
+    "03",
+    "Fall In Rose",
+    "04",
+    "Heather Blue",
+    "05",
+    "Rose Fuzz"
+   ],
+   "md": "lines/arep/LINE.md",
+   "data": "lines/arep/data.json",
+   "board": "lines/arep/BOARD.webp",
+   "preview": "lines/arep/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#E0D5C1",
+    "#E4D9C5",
+    "#DCCFBF",
+    "#F3F2F8"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 5,
+    "elements": 10,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/arep/templates/feed_4x5.html",
+    "lines/arep/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "cmpc",
+   "name": "hince Cover Master Pink Cushion",
+   "product_type": "cushion foundation",
+   "use_when": "Thiết kế ảnh/video cho hince Cover Master Pink Cushion bản core (vỏ hồng trơn, 5 màu 15–23); bản 26' Chill Voyage (vỏ hồng watery + sticker vỏ sò) và Odd Spring (vỏ hoa chấm bi) không dùng unit này.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "rgt_26ss_chill_voyage"
+   ],
+   "shades": [
+    [
+     "15",
+     "Fair",
+     ""
+    ],
+    [
+     "17",
+     "Light",
+     ""
+    ],
+    [
+     "21",
+     "Pure Ivory",
+     ""
+    ],
+    [
+     "22",
+     "Natural",
+     ""
+    ],
+    [
+     "23",
+     "Beige",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Cover Master Pink Cushion",
+    "cmpc",
+    "Cover Master Pink Cushion",
+    "hince Cover Master Pink Cushion",
+    "Cover Master",
+    "COVER MASTER",
+    "Pink Cushion",
+    "pink cushion hince",
+    "cushion hồng hince",
+    "phấn nước hince hồng",
+    "phấn nước Cover Master",
+    "cushion Cover Master",
+    "cover master cushion",
+    "covermaster",
+    "cover-master",
+    "커버 마스터 핑크 쿠션",
+    "핑크쿠션",
+    "cmpc",
+    "15",
+    "15 Fair",
+    "Fair",
+    "17",
+    "17 Light",
+    "Light",
+    "21",
+    "21 Pure Ivory",
+    "Pure Ivory",
+    "21 Ivory",
+    "22",
+    "22 Natural",
+    "Natural",
+    "23",
+    "23 Beige",
+    "Beige",
+    "#UltimateCoverage",
+    "#HybridCushion",
+    "#StayPutCover",
+    "#TapTapCover",
+    "#SilkyLightColor",
+    "#PetalPuff",
+    "Cushion lai",
+    "15",
+    "Fair",
+    "17",
+    "Light",
+    "21",
+    "Pure Ivory",
+    "22",
+    "Natural",
+    "23",
+    "Beige"
+   ],
+   "md": "lines/cmpc/LINE.md",
+   "data": "lines/cmpc/data.json",
+   "board": "lines/cmpc/BOARD.webp",
+   "preview": "lines/cmpc/templates/feed_4x5.webp",
+   "palette_top": [
+    "#EAC0C4",
+    "#FAF6F5",
+    "#FAFAFA",
+    "#EDDFDE",
+    "#E8B9BF"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 5,
+    "elements": 10,
+    "svg": 10,
+    "templates": 2
+   },
+   "templates": [
+    "lines/cmpc/templates/feed_4x5.html",
+    "lines/cmpc/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "hmc",
+   "name": "hince Half-Moon Cheek",
+   "product_type": "cream-to-powder blush (má hồng kem hiệu ứng blur, hộp bán nguyệt 3g)",
+   "use_when": "Thiết kế ảnh/video cho hince Half-Moon Cheek màu core 01–07; màu 08 Dolce, 09 Bubble thuộc 26' Chill Voyage thì đọc collection Chill Voyage (rgt_26ss_chill_voyage).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "rgt_26ss_chill_voyage"
+   ],
+   "shades": [
+    [
+     "01",
+     "Freckle",
+     ""
+    ],
+    [
+     "02",
+     "Sweets",
+     ""
+    ],
+    [
+     "03",
+     "Lilac Moon",
+     ""
+    ],
+    [
+     "04",
+     "Ribbon",
+     ""
+    ],
+    [
+     "05",
+     "Rosy Moon",
+     ""
+    ],
+    [
+     "06",
+     "Allure Moon",
+     ""
+    ],
+    [
+     "07",
+     "Trench",
+     ""
+    ],
+    [
+     "08",
+     "Dolce",
+     ""
+    ],
+    [
+     "09",
+     "Bubble",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Half-Moon Cheek",
+    "hmc",
+    "hince Half-Moon Cheek",
+    "Half-Moon Cheek",
+    "Half Moon Cheek",
+    "half moon cheek",
+    "halfmoon cheek",
+    "half-moon",
+    "má hồng half moon",
+    "má hồng bán nguyệt hince",
+    "má hồng kem hince",
+    "phấn má kem hince",
+    "má hồng kem hiệu ứng blur",
+    "HMC",
+    "Creamy Blur",
+    "All New Creamy Blur",
+    "01",
+    "Freckle",
+    "02",
+    "Sweets",
+    "03",
+    "Lilac Moon",
+    "Lilac moon",
+    "04",
+    "Ribbon",
+    "05",
+    "Rosy Moon",
+    "Rosy moon",
+    "06",
+    "Allure Moon",
+    "Allure moon",
+    "07",
+    "Trench",
+    "08",
+    "Dolce",
+    "09",
+    "Bubble",
+    "COOL BEST",
+    "WARM BEST",
+    "BM PICK",
+    "01",
+    "Freckle",
+    "02",
+    "Sweets",
+    "03",
+    "Lilac Moon",
+    "04",
+    "Ribbon",
+    "05",
+    "Rosy Moon",
+    "06",
+    "Allure Moon",
+    "07",
+    "Trench",
+    "08",
+    "Dolce",
+    "09",
+    "Bubble"
+   ],
+   "md": "lines/hmc/LINE.md",
+   "data": "lines/hmc/data.json",
+   "board": "lines/hmc/BOARD.webp",
+   "preview": "lines/hmc/templates/feed_4x5.webp",
+   "palette_top": [
+    "#E3D6C7",
+    "#E9E0D4",
+    "#EFE9DE",
+    "#FAF4F5",
+    "#F4EFE9"
+   ],
+   "counts": {
+    "shades": 9,
+    "layouts": 4,
+    "elements": 8,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/hmc/templates/feed_4x5.html",
+    "lines/hmc/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "kvn",
+   "name": "hince Kingsberry Vita Night Cream",
+   "product_type": "Kem dưỡng đêm (50ml)",
+   "use_when": "Thiết kế cho kem dưỡng đêm hince Kingsberry Vita Night Cream: feed, story, banner, trang mô tả. Cùng bộ Kingsberry với Vita Barrier Nourishing Lip Oil (vbo) và Gua Sha (trang 08 'BỘ SẢN PHẨM KINGSBERRY').",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "",
+     "",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Kingsberry Vita Night Cream",
+    "kvn",
+    "Kingsberry Vita Night Cream",
+    "Kingsberry Vita",
+    "Kingsberry Night Cream",
+    "Kingsberry Cream",
+    "kvn",
+    "kem dưỡng đêm hince",
+    "kem đêm Kingsberry",
+    "킹스베리 비타 나이트 크림",
+    "Berry Glass Skin",
+    "#BerryGlassSkin"
+   ],
+   "md": "lines/kvn/LINE.md",
+   "data": "lines/kvn/data.json",
+   "board": "lines/kvn/BOARD.webp",
+   "preview": "lines/kvn/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F3436E",
+    "#F3426E",
+    "#313131",
+    "#323232",
+    "#2D2D2D"
+   ],
+   "counts": {
+    "shades": 1,
+    "layouts": 3,
+    "elements": 10,
+    "svg": 8,
+    "templates": 2
+   },
+   "templates": [
+    "lines/kvn/templates/feed_4x5.html",
+    "lines/kvn/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "mdg",
+   "name": "hince Mirror Dew Gloss",
+   "product_type": "lip gloss (son bóng dưỡng môi, 4ml)",
+   "use_when": "Thiết kế ảnh/video cho son bóng hince Mirror Dew Gloss màu core 01–08 (Nu Dew … Unknown), ánh gương bạc + lettering chrome; màu 09 Sand Kiss / 10 Sand Pink thuộc 26' Chill Voyage, không dùng unit này.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "rgt_26ss_chill_voyage"
+   ],
+   "shades": [
+    [
+     "01",
+     "Nu Dew",
+     ""
+    ],
+    [
+     "02",
+     "Kind",
+     ""
+    ],
+    [
+     "03",
+     "Dew Peach",
+     ""
+    ],
+    [
+     "04",
+     "Youth",
+     ""
+    ],
+    [
+     "05",
+     "Posy",
+     ""
+    ],
+    [
+     "06",
+     "Dew Rose",
+     ""
+    ],
+    [
+     "07",
+     "Soul",
+     ""
+    ],
+    [
+     "08",
+     "Unknown",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Mirror Dew Gloss",
+    "mdg",
+    "hince Mirror Dew Gloss",
+    "Mirror Dew Gloss",
+    "Mirror Dew",
+    "Dew Gloss",
+    "mirror gloss",
+    "MDG",
+    "mdg",
+    "son bóng hince",
+    "son bóng dưỡng môi hince",
+    "son bóng gương hince",
+    "son bóng Mirror Dew",
+    "hince mirror dew",
+    "hince gloss",
+    "mirro dew gloss",
+    "mirror dewgloss",
+    "미러 듀 글로스",
+    "미러듀글로스",
+    "01",
+    "Nu Dew",
+    "Nudew",
+    "02",
+    "Kind",
+    "03",
+    "Dew Peach",
+    "04",
+    "Youth",
+    "05",
+    "Posy",
+    "06",
+    "Dew Rose",
+    "07",
+    "Soul",
+    "08",
+    "Unknown",
+    "01 Nu Dew",
+    "02 Kind",
+    "03 Dew Peach",
+    "04 Youth",
+    "05 Posy",
+    "06 Dew Rose",
+    "07 Soul",
+    "08 Unknown",
+    "01 NU DEW",
+    "03 DEW PEACH",
+    "06 DEW ROSE",
+    "LIGHT TONE",
+    "MIDDLE TONE",
+    "DEEP TONE",
+    "Color Chart",
+    "Dew Scoop",
+    "#BóngGươngĐỉnhCao",
+    "#LướtÊmMướtMịn",
+    "01",
+    "Nu Dew",
+    "02",
+    "Kind",
+    "03",
+    "Dew Peach",
+    "04",
+    "Youth",
+    "05",
+    "Posy",
+    "06",
+    "Dew Rose",
+    "07",
+    "Soul",
+    "08",
+    "Unknown"
+   ],
+   "md": "lines/mdg/LINE.md",
+   "data": "lines/mdg/data.json",
+   "board": "lines/mdg/BOARD.webp",
+   "preview": "lines/mdg/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFF6F8",
+    "#FFFFFF",
+    "#DEE7EA",
+    "#ABAAAF",
+    "#8C8C8D"
+   ],
+   "counts": {
+    "shades": 8,
+    "layouts": 3,
+    "elements": 9,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/mdg/templates/feed_4x5.html",
+    "lines/mdg/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "mewl",
+   "name": "hince Mood Enhancer Water Liquid Glow",
+   "product_type": "lip tint (son tint bóng, glossy water tint, 4ml)",
+   "use_when": "Thiết kế ảnh/video cho son tint bóng hince Mood Enhancer Water Liquid Glow (vỏ trắng, mã W0xx): hệ thống chung của dòng; màu W001–W009 thuộc The Beginning Collection (đọc thêm mewl_the_beginning), W0011–W0013 vỏ hồng thuộc Pink Reason (đọc mewl_pink_reason).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "mewl_pink_reason",
+    "mewl_the_beginning"
+   ],
+   "shades": [
+    [
+     "W001",
+     "New Allure",
+     ""
+    ],
+    [
+     "W002",
+     "Borderless",
+     ""
+    ],
+    [
+     "W003",
+     "Harmonious",
+     ""
+    ],
+    [
+     "W004",
+     "Ambient",
+     ""
+    ],
+    [
+     "W005",
+     "Influence",
+     ""
+    ],
+    [
+     "W006",
+     "Refined",
+     ""
+    ],
+    [
+     "W007",
+     "Gifted",
+     ""
+    ],
+    [
+     "W008",
+     "Classical",
+     ""
+    ],
+    [
+     "W009",
+     "Rare Moment",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Mood Enhancer Water Liquid Glow",
+    "mewl",
+    "hince Mood Enhancer Water Liquid Glow",
+    "Mood Enhancer Water Liquid Glow",
+    "Water Liquid Glow",
+    "Water Glow",
+    "Water Glow Tint",
+    "Water Liquid Glow Tint",
+    "mood enhancer water",
+    "water liquid",
+    "MEWL",
+    "mewl",
+    "son tint bóng hince",
+    "son tint bóng Water Liquid Glow",
+    "son hince vỏ trắng",
+    "hince water glow",
+    "hince liquid glow",
+    "무드인핸서 워터 리퀴드 글로우",
+    "워터 리퀴드 글로우",
+    "W001",
+    "New Allure",
+    "W002",
+    "Borderless",
+    "W003",
+    "Harmonious",
+    "W004",
+    "Ambient",
+    "W005",
+    "Influence",
+    "W006",
+    "Refined",
+    "W007",
+    "Gifted",
+    "W008",
+    "Classical",
+    "W009",
+    "Rare Moment",
+    "Rare moment",
+    "W001 New Allure",
+    "W002 Borderless",
+    "W003 Harmonious",
+    "W004 Ambient",
+    "W005 Influence",
+    "W006 Refined",
+    "W007 Gifted",
+    "W008 Classical",
+    "W009 Rare Moment",
+    "W0011",
+    "Blushed",
+    "W0012",
+    "Cherished",
+    "W0013",
+    "Addicted",
+    "W011",
+    "W012",
+    "W013",
+    "RISE SHINE OPEN",
+    "RISE·SHINE·OPEN",
+    "Mini",
+    "W001 New Allure Mini",
+    "W003 Harmonious Mini",
+    "W001",
+    "New Allure",
+    "W002",
+    "Borderless",
+    "W003",
+    "Harmonious",
+    "W004",
+    "Ambient",
+    "W005",
+    "Influence",
+    "W006",
+    "Refined",
+    "W007",
+    "Gifted",
+    "W008",
+    "Classical",
+    "W009",
+    "Rare Moment"
+   ],
+   "md": "lines/mewl/LINE.md",
+   "data": "lines/mewl/data.json",
+   "board": "lines/mewl/BOARD.webp",
+   "preview": "lines/mewl/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#000000",
+    "#7B686B",
+    "#86787A",
+    "#D47379"
+   ],
+   "counts": {
+    "shades": 9,
+    "layouts": 3,
+    "elements": 11,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/mewl/templates/feed_4x5.html",
+    "lines/mewl/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "nb",
+   "name": "hince Nu Blur Tint",
+   "product_type": "lip tint (matte blur tint, 3.8g)",
+   "use_when": "Thiết kế ảnh/video cho hince Nu Blur Tint bản thường 3.8g (10 màu core 01 Near – 10 Leather): hero NU BLUR, Um-Pah, WHY NU?, bảng 10 màu; bản Mini 1.6g thì đọc lines/nbm (kế thừa unit này).",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Near",
+     ""
+    ],
+    [
+     "02",
+     "Dear",
+     ""
+    ],
+    [
+     "03",
+     "Nu Allure",
+     ""
+    ],
+    [
+     "04",
+     "Figray",
+     ""
+    ],
+    [
+     "05",
+     "Hug",
+     ""
+    ],
+    [
+     "06",
+     "Nu Rose",
+     ""
+    ],
+    [
+     "07",
+     "Heart",
+     ""
+    ],
+    [
+     "08",
+     "Wild",
+     ""
+    ],
+    [
+     "09",
+     "Cold",
+     ""
+    ],
+    [
+     "10",
+     "Leather",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Nu Blur Tint",
+    "nb",
+    "hince Nu Blur Tint",
+    "Nu Blur Tint",
+    "Nu Blur",
+    "NU BLUR",
+    "NU BLUR TINT",
+    "nublur",
+    "nu-blur",
+    "nu blur tint hince",
+    "son Nu Blur",
+    "son kem lì hince Nu Blur",
+    "son tint lì hince Nu Blur",
+    "son blur hince",
+    "누 블러 틴트",
+    "누블러틴트",
+    "누블러",
+    "Um-Pah",
+    "Um-pah",
+    "um pah",
+    "Not the Velvet",
+    "It's NU BLUR",
+    "WHY NU",
+    "Nu Blur Milky Changer",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "Near",
+    "Dear",
+    "Nu Allure",
+    "Figray",
+    "Hug",
+    "Nu Rose",
+    "Heart",
+    "Wild",
+    "Cold",
+    "Leather",
+    "01 Near",
+    "02 Dear",
+    "03 Nu Allure",
+    "04 Figray",
+    "05 Hug",
+    "06 Nu Rose",
+    "07 Heart",
+    "08 Wild",
+    "09 Cold",
+    "10 Leather",
+    "nu allure",
+    "nuallure",
+    "nu rose",
+    "nurose",
+    "fig ray",
+    "니어",
+    "디어",
+    "누얼루어",
+    "휘그레이",
+    "허그",
+    "누로즈",
+    "하트",
+    "와일드",
+    "콜드",
+    "레더",
+    "01",
+    "Near",
+    "02",
+    "Dear",
+    "03",
+    "Nu Allure",
+    "04",
+    "Figray",
+    "05",
+    "Hug",
+    "06",
+    "Nu Rose",
+    "07",
+    "Heart",
+    "08",
+    "Wild",
+    "09",
+    "Cold",
+    "10",
+    "Leather"
+   ],
+   "md": "lines/nb/LINE.md",
+   "data": "lines/nb/data.json",
+   "board": "lines/nb/BOARD.webp",
+   "preview": "lines/nb/templates/feed_4x5.webp",
+   "palette_top": [
+    "#CD4D68",
+    "#D33F5E",
+    "#C35C72",
+    "#433C3C",
+    "#333333"
+   ],
+   "counts": {
+    "shades": 10,
+    "layouts": 5,
+    "elements": 10,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/nb/templates/feed_4x5.html",
+    "lines/nb/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "nbm",
+   "name": "hince Nu Blur Tint Mini",
+   "product_type": "Son kem lì (mini 1.6g)",
+   "use_when": "Thiết kế cho hince Nu Blur Tint Mini (bản 1.6g): đọc LINE.md của Nu Blur Tint (nb) trước, file này chỉ ghi điểm khác của Mini. Đợt ra mắt 14.09 (banner, quà RING keyring) nằm ở collection nbm_nu_blur.",
+   "extends": "nb",
+   "lines": [],
+   "collections": [
+    "nbm_nu_blur"
+   ],
+   "shades": [
+    [
+     "01",
+     "Near",
+     ""
+    ],
+    [
+     "02",
+     "Dear",
+     ""
+    ],
+    [
+     "03",
+     "Nu Allure",
+     ""
+    ],
+    [
+     "04",
+     "Figray",
+     ""
+    ],
+    [
+     "05",
+     "Hug",
+     ""
+    ],
+    [
+     "06",
+     "Nu Rose",
+     ""
+    ],
+    [
+     "07",
+     "Heart",
+     ""
+    ],
+    [
+     "08",
+     "Wild",
+     ""
+    ],
+    [
+     "09",
+     "Cold",
+     ""
+    ],
+    [
+     "10",
+     "Leather",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Nu Blur Tint Mini",
+    "nbm",
+    "Nu Blur Tint Mini",
+    "Nu Blur Mini",
+    "nu blur mini",
+    "nbm",
+    "son mini nu blur",
+    "NU BLUR Mini",
+    "1.6g",
+    "누블러틴트미니",
+    "누 블러 틴트 미니",
+    "01 Near",
+    "02 Dear",
+    "03 Nu Allure",
+    "04 Figray",
+    "05 Hug",
+    "06 Nu Rose",
+    "07 Heart",
+    "08 Wild",
+    "09 Cold",
+    "10 Leather",
+    "01",
+    "Near",
+    "02",
+    "Dear",
+    "03",
+    "Nu Allure",
+    "04",
+    "Figray",
+    "05",
+    "Hug",
+    "06",
+    "Nu Rose",
+    "07",
+    "Heart",
+    "08",
+    "Wild",
+    "09",
+    "Cold",
+    "10",
+    "Leather"
+   ],
+   "md": "lines/nbm/LINE.md",
+   "data": "lines/nbm/data.json",
+   "board": "lines/nbm/BOARD.webp",
+   "preview": "lines/nbm/templates/feed_4x5.webp",
+   "palette_top": [
+    "#DD4760",
+    "#C54862",
+    "#333333",
+    "#433C3C",
+    "#F2E8E9"
+   ],
+   "counts": {
+    "shades": 10,
+    "layouts": 3,
+    "elements": 9,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/nbm/templates/feed_4x5.html",
+    "lines/nbm/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "nddc",
+   "name": "hince New Depth Dual Color Stick",
+   "product_type": "dual eye stick",
+   "use_when": "Thiết kế ảnh/video cho bút mắt 2 đầu hince New Depth Dual Color Stick (01 Warm Volume Liner, 02 Cool Volume Liner, 03 Warm Shade Liner, 04 Cool Shade Liner): bảng màu, trang POINT, trang màu từng cây.",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Warm Volume Liner",
+     ""
+    ],
+    [
+     "02",
+     "Cool Volume Liner",
+     ""
+    ],
+    [
+     "03",
+     "Warm Shade Liner",
+     ""
+    ],
+    [
+     "04",
+     "Cool Shade Liner",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince New Depth Dual Color Stick",
+    "nddc",
+    "hince New Depth Dual Color Stick",
+    "New Depth Dual Color Stick",
+    "Dual Color Stick",
+    "dual color stick",
+    "dual stick",
+    "nddc",
+    "bút mắt 2 đầu hince",
+    "kẻ mắt 2 đầu",
+    "kẻ mắt 2 đầu đa năng",
+    "bút nhũ bọng mắt hince",
+    "bút kẻ bọng mắt",
+    "aegyosal stick",
+    "aegyo-sal liner",
+    "#DualStick",
+    "#TrendingItem",
+    "#Multi-Use",
+    "#ĐôiMắtSắcNét",
+    "#NhanhGọnDễDàng",
+    "#DefinedEyes",
+    "#QUICK&EASY",
+    "01",
+    "01 Warm Volume Liner",
+    "Warm Volume Liner",
+    "warm volume",
+    "02",
+    "02 Cool Volume Liner",
+    "Cool Volume Liner",
+    "cool volume",
+    "03",
+    "03 Warm Shade Liner",
+    "Warm Shade Liner",
+    "warm shade",
+    "04",
+    "04 Cool Shade Liner",
+    "Cool Shade Liner",
+    "cool shade",
+    "Volume Liner",
+    "Shade Liner",
+    "5mm Coloring Stick",
+    "3mm Defining Liner",
+    "Đầu kẻ 5mm",
+    "Đầu kẻ định hình 3mm",
+    "01",
+    "Warm Volume Liner",
+    "02",
+    "Cool Volume Liner",
+    "03",
+    "Warm Shade Liner",
+    "04",
+    "Cool Shade Liner"
+   ],
+   "md": "lines/nddc/LINE.md",
+   "data": "lines/nddc/data.json",
+   "board": "lines/nddc/BOARD.webp",
+   "preview": "lines/nddc/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F7DCD3",
+    "#F1D6C5",
+    "#FCF9F6",
+    "#F8F4F3",
+    "#ECCAC1"
+   ],
+   "counts": {
+    "shades": 4,
+    "layouts": 5,
+    "elements": 10,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/nddc/templates/feed_4x5.html",
+    "lines/nddc/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ndep",
+   "name": "hince New Depth Eyeshadow Palette",
+   "product_type": "eye palette",
+   "use_when": "Thiết kế ảnh/video chung cho cả dòng bảng phấn mắt 10 ô hince New Depth Eyeshadow Palette (giới thiệu dòng, bảng màu nhiều bảng, bao bì); bài của một màu cụ thể đi theo collection: 01/02 → ndep_all_about_attitude, 03/04 → ndep_the_narrative, 05/06 → mewl_the_beginning.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "mewl_the_beginning",
+    "ndep_all_about_attitude",
+    "ndep_the_narrative"
+   ],
+   "shades": [
+    [
+     "01",
+     "Gentle And Firm",
+     ""
+    ],
+    [
+     "02",
+     "Off Balance",
+     ""
+    ],
+    [
+     "03",
+     "Like A Scene",
+     ""
+    ],
+    [
+     "04",
+     "The Narrative",
+     ""
+    ],
+    [
+     "05",
+     "New Beginning",
+     ""
+    ],
+    [
+     "06",
+     "Chance On",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince New Depth Eyeshadow Palette",
+    "ndep",
+    "hince New Depth Eyeshadow Palette",
+    "New Depth Eyeshadow Palette",
+    "New Depth Palette",
+    "new depth",
+    "newdepth",
+    "NDEP",
+    "bảng phấn mắt hince",
+    "bảng mắt hince",
+    "phấn mắt hince 10 ô",
+    "bảng phấn mắt New Depth",
+    "hince palette",
+    "hince eye palette 10 màu",
+    "뉴 뎁스 아이섀도우 팔레트",
+    "뉴뎁스 팔레트",
+    "01",
+    "01 Gentle And Firm",
+    "Gentle And Firm",
+    "Gentle & Firm",
+    "02",
+    "02 Off Balance",
+    "Off Balance",
+    "03",
+    "03 Like A Scene",
+    "Like A Scene",
+    "04",
+    "05",
+    "05 New Beginning",
+    "New Beginning",
+    "06",
+    "06 Chance On",
+    "Chance On",
+    "new depth eye shadow palette",
+    "new dept palette",
+    "newdepth palette",
+    "new depth eyeshadow",
+    "01",
+    "Gentle And Firm",
+    "02",
+    "Off Balance",
+    "03",
+    "Like A Scene",
+    "04",
+    "The Narrative",
+    "05",
+    "New Beginning",
+    "06",
+    "Chance On"
+   ],
+   "md": "lines/ndep/LINE.md",
+   "data": "lines/ndep/data.json",
+   "board": "lines/ndep/BOARD.webp",
+   "preview": "lines/ndep/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F3F4EF",
+    "#F4F3E9",
+    "#EDDAC2",
+    "#ABAF98",
+    "#C8857A"
+   ],
+   "counts": {
+    "shades": 6,
+    "layouts": 4,
+    "elements": 8,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/ndep/templates/feed_4x5.html",
+    "lines/ndep/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "psbp",
+   "name": "hince Pore-Shot Blur Primer",
+   "product_type": "primer",
+   "use_when": "Thiết kế ảnh/video cho kem lót hince Pore-Shot Blur Primer (chai pump màu peach nude 30ml, một phiên bản duy nhất, không có màu/shade).",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "",
+     "",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Pore-Shot Blur Primer",
+    "psbp",
+    "Pore-Shot Blur Primer",
+    "hince Pore-Shot Blur Primer",
+    "Pore Shot Blur Primer",
+    "Poreshot Blur Primer",
+    "Pore-shot primer",
+    "Pore Shot",
+    "PoreShot",
+    "Pore-Shot",
+    "Blur Primer",
+    "AI Blur Primer",
+    "AI BLUR PRIMER",
+    "Oil Control Primer",
+    "kem lót hince",
+    "kem lót làm mờ lỗ chân lông hince",
+    "kem lót mờ lỗ chân lông",
+    "kem lót blur hince",
+    "kem lót jelly hince",
+    "primer hince",
+    "포어샷 블러 프라이머",
+    "포어샷",
+    "psbp",
+    "#KemLótMờLỗChânLông",
+    "#KemLótHiệuỨngAI",
+    "#ChấtThạchMờMịn",
+    "#KhóaNềnSiêuBám",
+    "#SmoothBlur AI Skin",
+    "Jelly Blur Texture",
+    "Perfect Pre Base Line",
+    "pore shot blur primmer",
+    "pore short blur primer"
+   ],
+   "md": "lines/psbp/LINE.md",
+   "data": "lines/psbp/data.json",
+   "board": "lines/psbp/BOARD.webp",
+   "preview": "lines/psbp/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F9F4F1",
+    "#F8E7DD",
+    "#F2BA99",
+    "#FEEDE3",
+    "#F1E2D6"
+   ],
+   "counts": {
+    "shades": 1,
+    "layouts": 4,
+    "elements": 11,
+    "svg": 9,
+    "templates": 2
+   },
+   "templates": [
+    "lines/psbp/templates/feed_4x5.html",
+    "lines/psbp/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "rgt",
+   "name": "hince Raw Glow Gel Tint",
+   "product_type": "lip tint",
+   "use_when": "Thiết kế ảnh/video cho hince Raw Glow Gel Tint (son gel tint, ống thường): hệ thống chung của dòng; màu thuộc một collection thì đọc thêm COLLECTION.md mà find.py chỉ.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "rgt_24ss_raw_glow",
+    "rgt_25ss_milky_soap",
+    "rgt_26ss_chill_voyage",
+    "rgt_blue_dive",
+    "rgt_on_mute",
+    "rgt_raw_crush",
+    "rgt_rose_presso"
+   ],
+   "shades": [
+    [
+     "R001",
+     "Bare",
+     ""
+    ],
+    [
+     "R002",
+     "Raw Rose",
+     ""
+    ],
+    [
+     "R003",
+     "Rawpricot",
+     ""
+    ],
+    [
+     "R004",
+     "Fever",
+     ""
+    ],
+    [
+     "R005",
+     "Hibiscus",
+     ""
+    ],
+    [
+     "R006",
+     "Raw Grape",
+     ""
+    ],
+    [
+     "R007",
+     "Chill",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Raw Glow Gel Tint",
+    "rgt",
+    "Raw Glow Gel Tint",
+    "raw glow",
+    "rawglow",
+    "RAW GLOW GEL TINT",
+    "son gel tint hince",
+    "로 글로우 젤 틴트",
+    "로글로우",
+    "gel tint",
+    "R001",
+    "R002",
+    "R003",
+    "R004",
+    "R005",
+    "R006",
+    "R007",
+    "R008",
+    "R009",
+    "R010",
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R015",
+    "R016",
+    "R017",
+    "R026",
+    "R027",
+    "R031",
+    "R032",
+    "R033",
+    "R037",
+    "R038",
+    "Bare",
+    "Raw Rose",
+    "Rawpricot",
+    "Fever",
+    "Hibiscus",
+    "Raw Grape",
+    "Chill",
+    "R001",
+    "Bare",
+    "R002",
+    "Raw Rose",
+    "R003",
+    "Rawpricot",
+    "R004",
+    "Fever",
+    "R005",
+    "Hibiscus",
+    "R006",
+    "Raw Grape",
+    "R007",
+    "Chill"
+   ],
+   "md": "lines/rgt/LINE.md",
+   "data": "lines/rgt/data.json",
+   "board": "lines/rgt/BOARD.webp",
+   "preview": "lines/rgt/templates/feed_4x5.webp",
+   "palette_top": [
+    "#DC97A3",
+    "#DFA0AB",
+    "#EDB0B9",
+    "#F1BFC7",
+    "#FCF8F9"
+   ],
+   "counts": {
+    "shades": 7,
+    "layouts": 4,
+    "elements": 11,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/rgt/templates/feed_4x5.html",
+    "lines/rgt/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "rgt_mini",
+   "name": "hince Raw Glow Gel Tint Mini",
+   "product_type": "lip tint",
+   "use_when": "Thiết kế cho hince Raw Glow Gel Tint Mini (bản mini, set mini): đọc LINE.md của Raw Glow Gel Tint trước, file này chỉ ghi điểm khác.",
+   "extends": "rgt",
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "R002",
+     "Raw Rose",
+     ""
+    ],
+    [
+     "R004",
+     "Fever",
+     ""
+    ],
+    [
+     "R006",
+     "Raw Grape",
+     ""
+    ],
+    [
+     "R007",
+     "Chill",
+     ""
+    ],
+    [
+     "R008",
+     "Rare",
+     ""
+    ],
+    [
+     "R009",
+     "Raw Lilac",
+     ""
+    ],
+    [
+     "R010",
+     "Raw Cherry",
+     ""
+    ],
+    [
+     "R012",
+     "Raw Fig",
+     ""
+    ],
+    [
+     "R013",
+     "Pink Pepper",
+     ""
+    ],
+    [
+     "R014",
+     "Raw Coco",
+     ""
+    ],
+    [
+     "R015",
+     "Bite",
+     ""
+    ],
+    [
+     "R017",
+     "Raw Peach",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Raw Glow Gel Tint Mini",
+    "rgt_mini",
+    "Raw Glow Gel Tint Mini",
+    "raw glow mini",
+    "rgt mini",
+    "son mini hince",
+    "gel tint mini",
+    "2ml",
+    "로 글로우 젤 틴트 미니",
+    "로글로우 미니",
+    "MINI",
+    "R002",
+    "R004",
+    "R006",
+    "R007",
+    "R008",
+    "R009",
+    "R010",
+    "R012",
+    "R013",
+    "R014",
+    "R015",
+    "R017",
+    "Raw Rose",
+    "Fever",
+    "Raw Grape",
+    "Chill",
+    "Rare",
+    "Raw Lilac",
+    "Raw Cherry",
+    "Raw Fig",
+    "Pink Pepper",
+    "Raw Coco",
+    "Bite",
+    "Raw Peach",
+    "R002",
+    "Raw Rose",
+    "R004",
+    "Fever",
+    "R006",
+    "Raw Grape",
+    "R007",
+    "Chill",
+    "R008",
+    "Rare",
+    "R009",
+    "Raw Lilac",
+    "R010",
+    "Raw Cherry",
+    "R012",
+    "Raw Fig",
+    "R013",
+    "Pink Pepper",
+    "R014",
+    "Raw Coco",
+    "R015",
+    "Bite",
+    "R017",
+    "Raw Peach"
+   ],
+   "md": "lines/rgt_mini/LINE.md",
+   "data": "lines/rgt_mini/data.json",
+   "board": "lines/rgt_mini/BOARD.webp",
+   "preview": "lines/rgt_mini/templates/feed_4x5.webp",
+   "palette_top": [
+    "#ED6A83",
+    "#F07C9C",
+    "#EE758C",
+    "#EB6676",
+    "#EA3E73"
+   ],
+   "counts": {
+    "shades": 12,
+    "layouts": 3,
+    "elements": 12,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/rgt_mini/templates/feed_4x5.html",
+    "lines/rgt_mini/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "sbp",
+   "name": "hince Signature Brow Pencil",
+   "product_type": "brow pencil (chì kẻ mày đầu dẹt + spoolie, kèm lõi thay)",
+   "use_when": "Thiết kế ảnh/video cho hince Signature Brow Pencil (chì kẻ mày P001–P006); cặp Shaper + Pencil, SIGNATURE ME thì đọc thêm collection c_signature.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_signature"
+   ],
+   "shades": [
+    [
+     "P001",
+     "Cool gray",
+     ""
+    ],
+    [
+     "P002",
+     "Gray brown",
+     ""
+    ],
+    [
+     "P003",
+     "Dark brown",
+     ""
+    ],
+    [
+     "P004",
+     "Natural Brown",
+     ""
+    ],
+    [
+     "P005",
+     "Red brown",
+     ""
+    ],
+    [
+     "P006",
+     "Light Brown",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Signature Brow Pencil",
+    "sbp",
+    "hince Signature Brow Pencil",
+    "Signature Brow Pencil",
+    "brow pencil",
+    "browpencil",
+    "chì kẻ mày hince",
+    "chì mày hince",
+    "chì kẻ mày 2 đầu hince",
+    "Signature Pencil",
+    "SBP",
+    "시그니처 브로우 펜슬",
+    "브로우 펜슬",
+    "펜슬",
+    "P001",
+    "Cool gray",
+    "Cool Gray",
+    "Xám lạnh",
+    "P002",
+    "Gray brown",
+    "Gray Brown",
+    "Xám nâu",
+    "Nâu xám",
+    "P003",
+    "Dark brown",
+    "Dark Brown",
+    "Nâu đậm",
+    "P004",
+    "Natural Brown",
+    "Nâu tự nhiên",
+    "P005",
+    "Red brown",
+    "Red Brown",
+    "Nâu đỏ",
+    "P006",
+    "Light Brown",
+    "Nâu sáng",
+    "refill",
+    "lõi thay thế",
+    "Signature Collection",
+    "SIGNATURE ME",
+    "P001",
+    "Cool gray",
+    "P002",
+    "Gray brown",
+    "P003",
+    "Dark brown",
+    "P004",
+    "Natural Brown",
+    "P005",
+    "Red brown",
+    "P006",
+    "Light Brown"
+   ],
+   "md": "lines/sbp/LINE.md",
+   "data": "lines/sbp/data.json",
+   "board": "lines/sbp/BOARD.webp",
+   "preview": "lines/sbp/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#000000",
+    "#DCD5CD",
+    "#FCFCFC",
+    "#32302D"
+   ],
+   "counts": {
+    "shades": 6,
+    "layouts": 4,
+    "elements": 9,
+    "svg": 4,
+    "templates": 2
+   },
+   "templates": [
+    "lines/sbp/templates/feed_4x5.html",
+    "lines/sbp/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "sbs",
+   "name": "hince Signature Brow Shaper",
+   "product_type": "brow gel (gel chải mày có màu, đầu spoolie)",
+   "use_when": "Thiết kế ảnh/video cho hince Signature Brow Shaper (gel chải mày G001–G006); cặp Shaper + Pencil, SIGNATURE ME thì đọc thêm collection c_signature.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_signature"
+   ],
+   "shades": [
+    [
+     "G001",
+     "Clear",
+     ""
+    ],
+    [
+     "G002",
+     "Gray Brown",
+     ""
+    ],
+    [
+     "G003",
+     "Dark Brown",
+     ""
+    ],
+    [
+     "G004",
+     "Natural Brown",
+     ""
+    ],
+    [
+     "G006",
+     "Light Brown",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Signature Brow Shaper",
+    "sbs",
+    "hince Signature Brow Shaper",
+    "Signature Brow Shaper",
+    "brow shaper",
+    "browshaper",
+    "shaper",
+    "gel chải mày hince",
+    "gel mày hince",
+    "mascara mày hince",
+    "chuốt mày hince",
+    "Signature Shaper",
+    "signature brow",
+    "SBS",
+    "시그니처 브로우 쉐이퍼",
+    "브로우 쉐이퍼",
+    "쉐이퍼",
+    "G001",
+    "Clear",
+    "Không màu",
+    "G002",
+    "Gray Brown",
+    "Xám nâu",
+    "Màu nâu xám",
+    "G003",
+    "Dark Brown",
+    "Nâu đậm",
+    "Nâu đen",
+    "Màu nâu đen",
+    "G004",
+    "Natural Brown",
+    "Nâu tự nhiên",
+    "Màu nâu tự nhiên",
+    "G006",
+    "Light Brown",
+    "Nâu sáng",
+    "Màu nâu sáng",
+    "Red Brown",
+    "Đỏ nâu",
+    "Signature Collection",
+    "SIGNATURE ME",
+    "G001",
+    "Clear",
+    "G002",
+    "Gray Brown",
+    "G003",
+    "Dark Brown",
+    "G004",
+    "Natural Brown",
+    "G006",
+    "Light Brown"
+   ],
+   "md": "lines/sbs/LINE.md",
+   "data": "lines/sbs/data.json",
+   "board": "lines/sbs/BOARD.webp",
+   "preview": "lines/sbs/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#000000",
+    "#DCD5CD",
+    "#FCFCFC",
+    "#32302D"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 4,
+    "elements": 10,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/sbs/templates/feed_4x5.html",
+    "lines/sbs/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "se",
+   "name": "hince Single Eyeshadow",
+   "product_type": "single eyeshadow",
+   "use_when": "Thiết kế ảnh SKU / thẻ sản phẩm trung tính cho phấn mắt 1 ô hince Single Eyeshadow (Blue Voyage, Chill Wave, Sand Vibe); mọi bài mang không khí mùa hè biển/vỏ sò thì dùng collection rgt_26ss_chill_voyage. Không dùng cho hince New Depth Single Eyeshadow (dòng khác).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "rgt_26ss_chill_voyage"
+   ],
+   "shades": [
+    [
+     "",
+     "Blue Voyage",
+     ""
+    ],
+    [
+     "",
+     "Chill Wave",
+     ""
+    ],
+    [
+     "",
+     "Sand Vibe",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Single Eyeshadow",
+    "se",
+    "hince Single Eyeshadow",
+    "Single Eyeshadow",
+    "Single Eye Shadow",
+    "single eyeshadow hince",
+    "se",
+    "phấn mắt 1 ô hince",
+    "phấn mắt đơn hince",
+    "phấn mắt đơn 2-in-1",
+    "phấn mắt vỏ sò hince",
+    "Blue Voyage",
+    "blue voyage",
+    "Chill Wave",
+    "chill wave",
+    "Sand Vibe",
+    "sand vibe",
+    "SAND VIBE",
+    "CHILL WAVE",
+    "BLUE VOYAGE",
+    "Blue Voyage",
+    "Chill Wave",
+    "Sand Vibe"
+   ],
+   "md": "lines/se/LINE.md",
+   "data": "lines/se/data.json",
+   "board": "lines/se/BOARD.webp",
+   "preview": "lines/se/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#E5E6E6",
+    "#222222",
+    "#9CA7C9",
+    "#C7CDD3"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 2,
+    "elements": 7,
+    "svg": 3,
+    "templates": 2
+   },
+   "templates": [
+    "lines/se/templates/feed_4x5.html",
+    "lines/se/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ssap",
+   "name": "hince Second Skin Airy Powder",
+   "product_type": "pressed setting powder (phấn phủ)",
+   "use_when": "Thiết kế ảnh/video cho phấn phủ hince Second Skin Airy Powder, 2 màu AP001 Lavender và AP002 Beige (lettering 'airy fix', bông phấn Airy Powder).",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "AP001",
+     "Lavender",
+     ""
+    ],
+    [
+     "AP002",
+     "Beige",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Second Skin Airy Powder",
+    "ssap",
+    "Second Skin Airy Powder",
+    "hince Second Skin Airy Powder",
+    "Airy Powder",
+    "airy powder hince",
+    "Second Skin Airy",
+    "airy fix",
+    "Airy Fix",
+    "Feathery Powder",
+    "#FeatheryPowder",
+    "phấn phủ hince",
+    "phấn phủ Airy Powder",
+    "phấn phủ nhẹ như lông vũ",
+    "phấn phủ kiềm dầu hince",
+    "phấn phủ có màu hince",
+    "phấn nén hince",
+    "phấn phủ nén hince",
+    "phan phu hince",
+    "세컨스킨 에어리 파우더",
+    "에어리 파우더",
+    "ssap",
+    "AP001",
+    "AP001 Lavender",
+    "01 Lavender",
+    "Lavender",
+    "lavendar",
+    "lavander",
+    "tím lavender",
+    "oải hương",
+    "AP002",
+    "AP002 Beige",
+    "02 Beige",
+    "Beige",
+    "màu be",
+    "Airy Powder Puff",
+    "bông phấn Airy Powder",
+    "Blur Fix",
+    "Tone Cover",
+    "Correcting Color",
+    "AP001",
+    "Lavender",
+    "AP002",
+    "Beige"
+   ],
+   "md": "lines/ssap/LINE.md",
+   "data": "lines/ssap/data.json",
+   "board": "lines/ssap/BOARD.webp",
+   "preview": "lines/ssap/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FBF6F8",
+    "#F7F1F4",
+    "#DCD8DA",
+    "#F1CED5",
+    "#FFF8FC"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 4,
+    "elements": 9,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/ssap/templates/feed_4x5.html",
+    "lines/ssap/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "sscc",
+   "name": "hince Second Skin Cover Concealer",
+   "product_type": "liquid concealer",
+   "use_when": "Thiết kế ảnh/video cho kem che khuyết điểm hince Second Skin Cover Concealer (tuýp đầu cọ, 6.5g), các màu 17 Fair, 21 Light, 22 Medium, 23 Natural; muốn chữ OWN YOUR MOMENT, ảnh ngoài trời hoặc bảng ghép với kem nền thì mở thêm collection c_the_moment.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_the_moment"
+   ],
+   "shades": [
+    [
+     "17",
+     "Fair",
+     ""
+    ],
+    [
+     "21",
+     "Light",
+     ""
+    ],
+    [
+     "22",
+     "Medium",
+     ""
+    ],
+    [
+     "23",
+     "Natural",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Second Skin Cover Concealer",
+    "sscc",
+    "hince Second Skin Cover Concealer",
+    "Second Skin Cover Concealer",
+    "second skin concealer",
+    "secondskin cover concealer",
+    "Kem che khuyết điểm hince Second Skin",
+    "Kem che khuyết điểm Second Skin",
+    "KEM CHE KHUYẾT ĐIỂM SECOND SKIN",
+    "kem che khuyết điểm hince",
+    "che khuyết điểm hince",
+    "kem che khuyet diem hince",
+    "hince concealer",
+    "hince cover concealer",
+    "SSCC",
+    "sscc",
+    "HC-SSCC",
+    "17",
+    "17 Fair",
+    "Fair",
+    "페어",
+    "Trắng sứ",
+    "21",
+    "21 Light",
+    "Light",
+    "라이트",
+    "Sáng",
+    "22",
+    "22 Medium",
+    "Medium",
+    "미디엄",
+    "Trung bình",
+    "23",
+    "23 Natural",
+    "Natural",
+    "내추럴",
+    "Tự nhiên",
+    "HC-SSCC-17-R",
+    "HC-SSCC-21-R",
+    "HC-SSCC-22-R",
+    "HC-SSCC-23-R",
+    "Second Skin Base Line",
+    "17",
+    "Fair",
+    "21",
+    "Light",
+    "22",
+    "Medium",
+    "23",
+    "Natural"
+   ],
+   "md": "lines/sscc/LINE.md",
+   "data": "lines/sscc/data.json",
+   "board": "lines/sscc/BOARD.webp",
+   "preview": "lines/sscc/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#F8F3E7",
+    "#E1EFF5",
+    "#CDD8DF",
+    "#DCC2B1"
+   ],
+   "counts": {
+    "shades": 4,
+    "layouts": 3,
+    "elements": 11,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "lines/sscc/templates/feed_4x5.html",
+    "lines/sscc/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ssf",
+   "name": "hince Second Skin Foundation",
+   "product_type": "liquid foundation",
+   "use_when": "Thiết kế ảnh/video cho kem nền hince Second Skin Foundation (chai thủy tinh nắp cầu, 40ml), các màu 17 Porcelain, 21 Ivory, 22 Beige, 23 Sand; muốn chữ OWN YOUR MOMENT / ảnh ngoài trời của đợt ra mắt thì mở thêm collection c_the_moment.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_the_moment"
+   ],
+   "shades": [
+    [
+     "17",
+     "Porcelain",
+     ""
+    ],
+    [
+     "21",
+     "Ivory",
+     ""
+    ],
+    [
+     "22",
+     "Beige",
+     ""
+    ],
+    [
+     "23",
+     "Sand",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Second Skin Foundation",
+    "ssf",
+    "hince Second Skin Foundation",
+    "Second Skin Foundation",
+    "second skin foundation",
+    "secondskin foundation",
+    "Kem nền hince Second Skin",
+    "kem nền Second Skin",
+    "Kem nền hince Second Skin Foundation 40ml",
+    "kem nền hince",
+    "hince foundation",
+    "kem nen hince",
+    "kem nền thứ hai",
+    "SSF",
+    "ssf",
+    "HC-SSF",
+    "second skin fondation",
+    "secon skin foundation",
+    "17",
+    "17 Porcelain",
+    "Porcelain",
+    "포슬린",
+    "21",
+    "21 Ivory",
+    "Ivory",
+    "아이보리",
+    "22",
+    "22 Beige",
+    "Beige",
+    "베이지",
+    "23",
+    "23 Sand",
+    "Sand",
+    "샌드",
+    "HC-SSF-17-R",
+    "HC-SSF-21-R",
+    "HC-SSF-22-R",
+    "HC-SSF-23-R",
+    "Second Skin Base Line",
+    "17",
+    "Porcelain",
+    "21",
+    "Ivory",
+    "22",
+    "Beige",
+    "23",
+    "Sand"
+   ],
+   "md": "lines/ssf/LINE.md",
+   "data": "lines/ssf/data.json",
+   "board": "lines/ssf/BOARD.webp",
+   "preview": "lines/ssf/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#F8F3E7",
+    "#E1EFF5",
+    "#EEEBDC",
+    "#BAD4DF"
+   ],
+   "counts": {
+    "shades": 4,
+    "layouts": 3,
+    "elements": 11,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "lines/ssf/templates/feed_4x5.html",
+    "lines/ssf/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ssgc",
+   "name": "hince Second Skin Glow Cushion",
+   "product_type": "cushion foundation",
+   "use_when": "Thiết kế ảnh/video cho phấn nước (cushion) hince Second Skin Glow Cushion 12g, finish semi-glow căng bóng, 4 màu 15 Rosy, 17 Porcelain, 21 Ivory, 23 Sand. Hộp trắng kem + tông hổ phách/ngọc trai. Không dùng cho Second Skin Mesh & Matte Cushion (ssmc, hộp xanh, finish lì).",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "15",
+     "Rosy",
+     ""
+    ],
+    [
+     "17",
+     "Porcelain",
+     ""
+    ],
+    [
+     "21",
+     "Ivory",
+     ""
+    ],
+    [
+     "23",
+     "Sand",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Second Skin Glow Cushion",
+    "ssgc",
+    "hince Second Skin Glow Cushion",
+    "Second Skin Glow Cushion",
+    "second skin glow cushion",
+    "secondskin glow cushion",
+    "Glow Cushion hince",
+    "glow cushion",
+    "cushion hince",
+    "cushion căng bóng hince",
+    "cushion bóng hince",
+    "phấn nước hince",
+    "phấn nước Second Skin",
+    "phấn nước căng bóng hince",
+    "cushion ngọc trai",
+    "cushion Second Skin Glow",
+    "SSGC",
+    "ssgc",
+    "HC-SSGC",
+    "second skin glow cusion",
+    "secon skin glow cushion",
+    "Blends Like a Dream",
+    "PearlyGlow",
+    "#PearlyGlow",
+    "DewyCushion",
+    "Fit & Glow",
+    "15",
+    "15 Rosy",
+    "Rosy",
+    "17",
+    "17 Porcelain",
+    "Porcelain",
+    "21",
+    "21 Ivory",
+    "Ivory",
+    "23",
+    "23 Sand",
+    "Sand",
+    "HC-SSGC-15-R",
+    "HC-SSGC-17-R",
+    "HC-SSGC-21-R",
+    "HC-SSGC-23-R",
+    "Second Skin Base Line",
+    "15",
+    "Rosy",
+    "17",
+    "Porcelain",
+    "21",
+    "Ivory",
+    "23",
+    "Sand"
+   ],
+   "md": "lines/ssgc/LINE.md",
+   "data": "lines/ssgc/data.json",
+   "board": "lines/ssgc/BOARD.webp",
+   "preview": "lines/ssgc/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FCF1CD",
+    "#E7DDBF",
+    "#FFFCD6",
+    "#F5F5F5",
+    "#3F200C"
+   ],
+   "counts": {
+    "shades": 4,
+    "layouts": 5,
+    "elements": 14,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/ssgc/templates/feed_4x5.html",
+    "lines/ssgc/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ssmc",
+   "name": "hince Second Skin Mesh & Matte Cushion",
+   "product_type": "matte cushion foundation",
+   "use_when": "Thiết kế ảnh/video cho phấn nước lì hince Second Skin Mesh & Matte Cushion (hộp xanh, lõi lưới mesh, 12g) bản thường: 15 Rosy, 17 Porcelain, 21 Ivory, 23 Sand. Thiết kế cho đợt 26' Chill Voyage (13 Pure, 19 Cream, bao bì Chill Voyage) thì dùng collection Chill Voyage. Không dùng cho Glow Cushion (ssgc, hộp trắng kem, finish bóng).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "rgt_26ss_chill_voyage"
+   ],
+   "shades": [
+    [
+     "15",
+     "Rosy",
+     ""
+    ],
+    [
+     "17",
+     "Porcelain",
+     ""
+    ],
+    [
+     "21",
+     "Ivory",
+     ""
+    ],
+    [
+     "23",
+     "Sand",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Second Skin Mesh & Matte Cushion",
+    "ssmc",
+    "hince Second Skin Mesh & Matte Cushion",
+    "Second Skin Mesh & Matte Cushion",
+    "Second Skin Mesh Matte Cushion",
+    "Second Skin Matte Mesh Cushion",
+    "Mesh & Matte",
+    "Mesh Matte Cushion",
+    "mesh matte cushion",
+    "mesh and matte cushion",
+    "matte cushion hince",
+    "cushion lì hince",
+    "phấn nước lì hince",
+    "phấn nước hince xanh",
+    "cushion xanh hince",
+    "cushion lưới hince",
+    "BlueCushion",
+    "#BlueCushion",
+    "#hinceCushion",
+    "SSMC",
+    "ssmc",
+    "SSMMC",
+    "HC-SSMMC",
+    "mesh mate cushion",
+    "mesh matt cushion",
+    "15",
+    "15 Rosy",
+    "Rosy",
+    "17",
+    "17 Porcelain",
+    "Porcelain",
+    "21",
+    "21 Ivory",
+    "Ivory",
+    "23",
+    "23 Sand",
+    "Sand",
+    "HC-SSMMC-15-R",
+    "HC-SSMMC-17-R",
+    "HC-SSMMC-21-R",
+    "HC-SSMMC-23-R",
+    "Second Skin Base Line",
+    "15",
+    "Rosy",
+    "17",
+    "Porcelain",
+    "21",
+    "Ivory",
+    "23",
+    "Sand"
+   ],
+   "md": "lines/ssmc/LINE.md",
+   "data": "lines/ssmc/data.json",
+   "board": "lines/ssmc/BOARD.webp",
+   "preview": "lines/ssmc/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#EAEEF7",
+    "#618BB8",
+    "#607798",
+    "#546D93"
+   ],
+   "counts": {
+    "shades": 4,
+    "layouts": 5,
+    "elements": 15,
+    "svg": 9,
+    "templates": 2
+   },
+   "templates": [
+    "lines/ssmc/templates/feed_4x5.html",
+    "lines/ssmc/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ssmm",
+   "name": "hince Slim Stick Melting Matte",
+   "product_type": "lipstick (son thỏi lì dạng slim, 1.6g)",
+   "use_when": "Thiết kế ảnh/video cho son thỏi hince Slim Stick Melting Matte (vỏ hồng be mờ, logo hince vàng dọc thân) màu 01–05; cả 5 màu ra mắt trong 24' F/W Collection, nên bài chiến dịch thu đông 24' F/W hoặc ghép với All-Round Eye Palette thì đọc thêm c_24fw.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_24fw"
+   ],
+   "shades": [
+    [
+     "01",
+     "Deja Vu",
+     ""
+    ],
+    [
+     "02",
+     "New Silhouette",
+     ""
+    ],
+    [
+     "03",
+     "Fade Out",
+     ""
+    ],
+    [
+     "04",
+     "Momentary",
+     ""
+    ],
+    [
+     "05",
+     "Unrefined",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Slim Stick Melting Matte",
+    "ssmm",
+    "hince Slim Stick Melting Matte",
+    "Slim Stick Melting Matte",
+    "Melting Matte",
+    "Slim Stick",
+    "Melting Matte Slim Stick",
+    "son thỏi hince",
+    "son thỏi lì hince",
+    "son kem lì tiện dụng",
+    "son lì slim hince",
+    "son slim stick",
+    "hince slim stick",
+    "hince melting matte",
+    "SSMM",
+    "ssmm",
+    "slim stick matte",
+    "melting mat",
+    "슬림 스틱 멜팅 매트",
+    "멜팅 매트",
+    "01",
+    "Deja Vu",
+    "Déjà Vu",
+    "Dejavu",
+    "02",
+    "New Silhouette",
+    "03",
+    "Fade Out",
+    "Fadeout",
+    "04",
+    "Momentary",
+    "05",
+    "Unrefined",
+    "01 Deja Vu",
+    "02 New Silhouette",
+    "03 Fade Out",
+    "04 Momentary",
+    "05 Unrefined",
+    "SM001",
+    "SM002",
+    "SM003",
+    "SM004",
+    "SM005",
+    "SM001 Deja Vu",
+    "SM002 New Silhouette",
+    "SM003 Fade Out",
+    "SM004 Momentary",
+    "SM005 Unrefined",
+    "24' F/W Collection",
+    "24 FW",
+    "Every Second 00:00",
+    "01",
+    "Deja Vu",
+    "02",
+    "New Silhouette",
+    "03",
+    "Fade Out",
+    "04",
+    "Momentary",
+    "05",
+    "Unrefined"
+   ],
+   "md": "lines/ssmm/LINE.md",
+   "data": "lines/ssmm/data.json",
+   "board": "lines/ssmm/BOARD.webp",
+   "preview": "lines/ssmm/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F5EBE9",
+    "#EFDAD6",
+    "#DFACA6",
+    "#FFFFFF",
+    "#996764"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 3,
+    "elements": 7,
+    "svg": 4,
+    "templates": 2
+   },
+   "templates": [
+    "lines/ssmm/templates/feed_4x5.html",
+    "lines/ssmm/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "sstb",
+   "name": "hince Second Skin Tone Up Base",
+   "product_type": "tone-up base (primer + sunscreen)",
+   "use_when": "Thiết kế ảnh/video cho kem lót nâng tông hince Second Skin Tone Up Base, 3 màu Light Peach, Muted Green, Pale Lavender (cả dòng ra mắt trong Light Up Collection).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "sstb_light_up"
+   ],
+   "shades": [
+    [
+     "",
+     "Light Peach",
+     ""
+    ],
+    [
+     "",
+     "Muted Green",
+     ""
+    ],
+    [
+     "",
+     "Pale Lavender",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Second Skin Tone Up Base",
+    "sstb",
+    "Second Skin Tone Up Base",
+    "hince Second Skin Tone Up Base",
+    "Tone Up Base",
+    "tone up base hince",
+    "hince tone up",
+    "Second Skin Tone-Up Base",
+    "SECOND SKIN TONE UP BASE",
+    "kem lót nâng tông hince",
+    "kem lót nâng tone hince",
+    "kem nâng tone hince",
+    "kem chống nắng nâng tone hince",
+    "kem lót hiệu chỉnh màu da hince",
+    "tone up sunbase",
+    "Everyday Sunbase",
+    "#LitFromWithin",
+    "#EverydaySunbase",
+    "세컨스킨 톤업 베이스",
+    "톤업 베이스",
+    "sstb",
+    "Light Peach",
+    "light peach",
+    "Hồng đào nhạt",
+    "Hồng đào nhạt sáng",
+    "hồng đào",
+    "For Dullness",
+    "Muted Green",
+    "muted green",
+    "Xanh lá nhạt",
+    "xanh lá dịu nhẹ",
+    "For Redness",
+    "Pale Lavender",
+    "pale lavender",
+    "Palelavender",
+    "Palelavende",
+    "Tím lavender",
+    "tím nhạt lavender",
+    "For Sallowness",
+    "Tone Up Sample",
+    "tone up base mini",
+    "Light Peach",
+    "Muted Green",
+    "Pale Lavender"
+   ],
+   "md": "lines/sstb/LINE.md",
+   "data": "lines/sstb/data.json",
+   "board": "lines/sstb/BOARD.webp",
+   "preview": "lines/sstb/templates/feed_4x5.webp",
+   "palette_top": [
+    "#2A5E99",
+    "#0B59A1",
+    "#7C9ACE",
+    "#F8D5CB",
+    "#E4B2AE"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 4,
+    "elements": 11,
+    "svg": 9,
+    "templates": 2
+   },
+   "templates": [
+    "lines/sstb/templates/feed_4x5.html",
+    "lines/sstb/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "tdrb",
+   "name": "hince True Dimension Radiance Balm",
+   "product_type": "highlighter / blush balm stick (sáp trang điểm bắt sáng dạng thỏi, 10g)",
+   "use_when": "Thiết kế ảnh/video cho hince True Dimension Radiance Balm màu core LT003 Gleaming, TP006 Lil Mauve (look 'Shelly glow' nắp bạc); LT001/TP002/TP003 đọc collection tdrb_glow_up; TP001/TP005 đọc collection Chill Voyage.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "rgt_26ss_chill_voyage",
+    "tdrb_glow_up"
+   ],
+   "shades": [
+    [
+     "LT003",
+     "Gleaming",
+     ""
+    ],
+    [
+     "TP006",
+     "Lil Mauve",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince True Dimension Radiance Balm",
+    "tdrb",
+    "hince True Dimension Radiance Balm",
+    "True Dimension Radiance Balm",
+    "Radiance Balm",
+    "radiance balm hince",
+    "TDRB",
+    "Volume Glow Stick",
+    "glow stick hince",
+    "thỏi bắt sáng hince",
+    "sáp bắt sáng hince",
+    "highlighter hince",
+    "má hồng thỏi hince",
+    "sáp trang điểm hince",
+    "Shelly glow",
+    "Shelly Glow",
+    "shellyglow",
+    "New colors",
+    "NEW 3 COLORS",
+    "LT003",
+    "Gleaming",
+    "TP006",
+    "Lil Mauve",
+    "Lil mauve",
+    "LT001",
+    "Light",
+    "TP002",
+    "Dawn Ray",
+    "TP003",
+    "Tender Room",
+    "TP001",
+    "Clear",
+    "TP005",
+    "Shelly Pink",
+    "Inner Glow",
+    "LT003",
+    "Gleaming",
+    "TP006",
+    "Lil Mauve"
+   ],
+   "md": "lines/tdrb/LINE.md",
+   "data": "lines/tdrb/data.json",
+   "board": "lines/tdrb/BOARD.webp",
+   "preview": "lines/tdrb/templates/feed_4x5.webp",
+   "palette_top": [
+    "#DAC6CF",
+    "#E0D6DC",
+    "#C8AFB2",
+    "#FCF5FC",
+    "#C279A5"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 4,
+    "elements": 7,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/tdrb/templates/feed_4x5.html",
+    "lines/tdrb/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "vbo",
+   "name": "hince Vita Barrier Nourishing Lip Oil",
+   "product_type": "Dầu dưỡng môi (4.5ml)",
+   "use_when": "Thiết kế cho dầu dưỡng môi hince Vita Barrier Nourishing Lip Oil (01 Kingsberry, 02 Mandarin): banner, feed, story, trang mô tả. Cùng nhóm Kingsberry với Kingsberry Vita Night Cream (kvn).",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Kingsberry",
+     ""
+    ],
+    [
+     "02",
+     "Mandarin",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Vita Barrier Nourishing Lip Oil",
+    "vbo",
+    "Vita Barrier",
+    "Vita Barrier Nourishing Lip Oil",
+    "Vita Barrier Lip Oil",
+    "vbo",
+    "lip oil hince",
+    "dầu dưỡng môi hince",
+    "dầu dưỡng môi căng mọng",
+    "비타 배리어 너리싱 립 오일",
+    "01 Kingsberry",
+    "02 Mandarin",
+    "Kingsberry lip oil",
+    "Mandarin lip oil",
+    "01",
+    "Kingsberry",
+    "02",
+    "Mandarin"
+   ],
+   "md": "lines/vbo/LINE.md",
+   "data": "lines/vbo/data.json",
+   "board": "lines/vbo/BOARD.webp",
+   "preview": "lines/vbo/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FD5C6C",
+    "#FA6A74",
+    "#FB7880",
+    "#DA3843",
+    "#FDC7C7"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 3,
+    "elements": 10,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/vbo/templates/feed_4x5.html",
+    "lines/vbo/templates/story_9x16.html"
+   ]
+  }
+ ]
+}

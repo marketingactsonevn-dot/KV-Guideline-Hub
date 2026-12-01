@@ -1,0 +1,1190 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "lob",
+ "name": "BBIA Lip Oil Balm",
+ "product_type": "son dưỡng dạng sáp (hũ 10g)",
+ "catalog": "BBIA/bbia_lip_oil_balm",
+ "use_when": "Thiết kế ảnh/video cho sáp dưỡng môi BBIA Lip Oil Balm (hũ nâu mocha, 1 màu 01 Shea Butter): bài dưỡng môi, bước chuẩn bị trước son, mặt nạ môi ban đêm.",
+ "aliases": [
+  "BBIA Lip Oil Balm",
+  "Lip Oil Balm",
+  "lip oil balm",
+  "LipOil Balm",
+  "Lip Oil Bam",
+  "sáp dưỡng môi BBIA",
+  "son dưỡng dạng sáp BBIA",
+  "hũ dưỡng môi BBIA",
+  "mặt nạ môi BBIA",
+  "립 오일 밤",
+  "삐아 립 오일 밤",
+  "lob",
+  "Bước đầu tiên cho đôi môi khỏe mạnh",
+  "01",
+  "Shea Butter",
+  "01 Shea Butter"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Shea Butter",
+   "hex": "#EFEBE0",
+   "hex_from": "research/BBIA/bbia_lip_oil_balm/facts.json shades[01] (catalog; core, màu catalog 'Không màu')"
+  }
+ ],
+ "story": "Lip Oil Balm là 'bước đầu tiên cho đôi môi khỏe mạnh': hũ sáp dưỡng nâu mocha bóng, chất sáp ngà mềm. Trang VN 2025 dùng ảnh model và tĩnh vật tông taupe ấm, chữ Univers Extended in hoa trắng đè lên ảnh, các khối điểm nổi bật nền hồng be với pill viền 'POINT 01', và hai dải NGÀY / ĐÊM cho cách dùng.",
+ "mood_keywords": [
+  "taupe ấm",
+  "mocha bóng",
+  "sáp ngà",
+  "dưỡng môi đêm",
+  "Chữ in hoa Univers Extended",
+  "ánh nắng chiều",
+  "tối giản",
+  "hồng be"
+ ],
+ "signature": [
+  "Tên 'LIP OIL BALM' Univers Extended in hoa trắng, rộng, đặt trên ảnh model tông taupe; dòng phụ 'BƯỚC ĐẦU TIÊN CHO ĐÔI MÔI KHỎE MẠNH' in hoa nhỏ bên dưới",
+  "Bảng màu taupe–mocha: ảnh nền #C0A695 / #A88C7E, mocha #846256 cho dải nhãn và section review, hồng be #F5E8E0 / #E4C7B9 cho khối chữ",
+  "Hũ tròn nâu mocha bóng logo BBIA trắng, thường mở nắp khoe sáp ngà; vệt sáp ngà mịn là texture chính",
+  "KEY POINT trên ảnh: tiêu đề in hoa trắng + '(DƯỠNG MÔI)' canh phải, gạch trắng mảnh, 3 dòng đánh số",
+  "Pill viền mảnh 'POINT 01' (Univers Ext) trên headline Pretendard Medium mocha #7C574E, nền hồng be",
+  "Cặp ảnh TRƯỚC / SAU có dải nhãn đáy (taupe #C6A999 / mocha #846256) và nút mũi tên tròn trắng ở giữa; dải NGÀY / ĐÊM mocha chữ trắng"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0",
+   "what": "VN Description phần 1 (1000×9306, ảnh đã gộp + lớp chữ): hero, KEY POINT, COLOR LINE UP, Point 01–03, tiêu đề cách dùng"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_02_afec0f",
+   "what": "dải NGÀY | Dưỡng ẩm tức thì"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_03_97f4b6",
+   "what": "dải ĐÊM + dòng hướng dẫn"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7",
+   "what": "phần 4 (1000×7299): trước/sau, REAL RE:VIEW, kiểm nghiệm, EVE VEGAN, CÁCH SỬ DỤNG, Lưu ý"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Lip Oil Balm/Nukki",
+   "what": "Nukki hũ + vệt sáp (tên file shade-unconfirmed; dòng chỉ có 01 Shea Butter)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Lip Oil Balm/Description",
+   "what": "Shopee CUT 01_01–04_06, Short_ver_01–04 (ô vuông 1000 có pill nâu)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Lip Oil Balm/Concept Shot",
+   "what": "Concept_Product_05–06 + ảnh model look 046"
+  },
+  {
+   "file": "research/BBIA/bbia_lip_oil_balm/facts.json",
+   "what": "01 Shea Butter, 10g, 'Son dưỡng dạng sáp'"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#C0A695",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (30,300)",
+   "use": "nền ảnh hero taupe"
+  },
+  {
+   "role": "nền",
+   "hex": "#A88C7E",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (30,2000)",
+   "use": "dải taupe dưới hero (chữ trắng)"
+  },
+  {
+   "role": "nền",
+   "hex": "#846256",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / preview.jpg (30,1600), Review",
+   "use": "section REAL RE:VIEW, dải NGÀY/ĐÊM, nhãn SAU"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5E8E0",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (30,5400), Rectangle 2",
+   "use": "nền khối Point"
+  },
+  {
+   "role": "nền",
+   "hex": "#E4C7B9",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (30,8900), Rectangle 3",
+   "use": "khối tiêu đề cách dùng"
+  },
+  {
+   "role": "nền",
+   "hex": "#F7E5DB",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / preview.jpg (30,300)",
+   "use": "nền phần trước/sau"
+  },
+  {
+   "role": "nền",
+   "hex": "#F7F0EA",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / preview.jpg (30,5300)",
+   "use": "nền cách dùng / lưu ý"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (30,5000)",
+   "use": "nền COLOR LINE UP"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#C6A999",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / preview.jpg (205,948), Rectangle 2",
+   "use": "dải nhãn TRƯỚC"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FAF6F3",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / preview.jpg (300,1850), Review / Rectangle 5",
+   "use": "thẻ review trên nền mocha"
+  },
+  {
+   "role": "đường kẻ",
+   "hex": "#3A2F29",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (347,5245)",
+   "use": "viền pill POINT"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#7C574E",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / Chứa bơ hạt mỡ",
+   "use": "headline Point, tiêu đề cách dùng"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#FFFDE9",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / preview.jpg (241,1457)",
+   "use": "REAL RE:VIEW kem trên mocha"
+  },
+  {
+   "role": "chữ",
+   "hex": "#444443",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / Làm mềm và dưỡng ẩm cho đôi đôi môi khô ráp…",
+   "use": "Chữ nội dung mục Point"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4B3738",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / để làm mềm đôi môi thô ráp",
+   "use": "dòng phụ tiêu đề cách dùng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#493735",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / CÁCH SỬ DỤNG",
+   "use": "tiêu đề Univers trên nền sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#303030",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / 1 màu | 10g",
+   "use": "thông số"
+  },
+  {
+   "role": "chữ",
+   "hex": "#161616",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (236,3956)",
+   "use": "COLOR LINE UP"
+  },
+  {
+   "role": "chữ",
+   "hex": "#FFFFFF",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (167,3260)",
+   "use": "LIP OIL BALM, KEY POINT trên ảnh"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#EFEBE0",
+   "from": "research/BBIA/bbia_lip_oil_balm/facts.json shades[01]",
+   "use": "01 Shea Butter (màu sáp)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#352323",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (500,4500)",
+   "use": "thân hũ mocha (tham chiếu, không dùng làm nền chữ)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nền hero màu taupe",
+   "stops": [
+    [
+     "#D0B9A9",
+     0
+    ],
+    [
+     "#C0A695",
+     50
+    ],
+    [
+     "#A88C7E",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (30,1200) (30,300) (30,2000)"
+  },
+  {
+   "name": "Khối nền blush",
+   "stops": [
+    [
+     "#F5E8E0",
+     0
+    ],
+    [
+     "#E4C7B9",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (30,6000) (30,8900)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề dòng sản phẩm (ảnh raster)",
+   "font_original": "Univers Extended (ảnh đã gộp, không còn lớp chữ)",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 85,
+   "tracking": 20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trắng trên ảnh taupe; cao chữ hoa đo 57 px @1000",
+   "sample": "Lip Oil Balm",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (177,1436)–(825,1493)"
+  },
+  {
+   "role": "Dòng phụ dưới tiêu đề",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "dưới tên",
+   "sample": "Bước đầu tiên cho đôi môi khỏe mạnh",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / Bước đầu tiên cho đôi môi khỏe mạnh"
+  },
+  {
+   "role": "Dòng hashtag",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37,
+   "tracking": -25,
+   "leading": 1.19,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "trên dải taupe #A88C7E",
+   "sample": "#BơHạtMỡ  #MàngBọcDưỡngẨm",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / #BơHạtMỡ #MàngBọcDưỡngẨm #TẩyTếBàoChết"
+  },
+  {
+   "role": "Tiêu đề chính hero",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 50,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trên dải taupe",
+   "sample": "Kem dưỡng môi với nồng độ ẩm cao",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / kem dưỡng môi với nồng độ ẩm cao"
+  },
+  {
+   "role": "Tên dòng + số lượng màu",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37,
+   "tracking": -25,
+   "leading": 1.19,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "ngăn '  |  '",
+   "sample": "Lip Oil Balm  |  1 màu",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / Lip Oil Balm | 1 màu"
+  },
+  {
+   "role": "Tiêu đề Key Point (ảnh raster)",
+   "font_original": "Univers Extended Bold (ảnh đã gộp)",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 55,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trắng trên ảnh; '(DƯỠNG MÔI)' 32 px canh phải; gạch trắng mảnh bên dưới; cao chữ hoa 37 px @1000",
+   "sample": "Key Point",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (150,3257)–(405,3294)"
+  },
+  {
+   "role": "Nhãn Key Point",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -25,
+   "leading": 1.21,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "canh phải cùng dòng KEY POINT",
+   "sample": "(Dưỡng môi)",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / (Dưỡng môi)"
+  },
+  {
+   "role": "Mục Key Point",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -25,
+   "leading": 2.63,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "số nhỏ '01' bên trái, gạch trắng mảnh giữa các dòng",
+   "sample": "Kem dưỡng môi với độ ẩm cao",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / Kem dưỡng môi với độ ẩm cao"
+  },
+  {
+   "role": "Nhãn mục (dạng ảnh raster)",
+   "font_original": "Univers Extended Bold (ảnh đã gộp)",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 66,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#161616",
+   "effects": "canh giữa trên nền trắng; cao chữ hoa 44 px @1000",
+   "sample": "Color line up",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (223,3946)–(777,3990)"
+  },
+  {
+   "role": "thông số",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -25,
+   "leading": 1.68,
+   "case": "lower",
+   "color": "#303030",
+   "effects": "dưới COLOR LINE UP",
+   "sample": "1 màu  |  10g",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / 1 màu | 10g"
+  },
+  {
+   "role": "Nhãn viên thuốc điểm nhấn (ảnh raster)",
+   "font_original": "Univers Extended Regular (ảnh đã gộp)",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#1E1C1D",
+   "effects": "trong pill viền 2 px #3A2F29, bo tròn hết",
+   "sample": "Point 01",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / preview.jpg (347,5211)–(651,5280)"
+  },
+  {
+   "role": "Tiêu đề điểm nổi bật",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -25,
+   "leading": 1.53,
+   "case": "sentence",
+   "color": "#7C574E",
+   "effects": "canh giữa dưới pill",
+   "sample": "Chứa bơ hạt mỡ",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / Chứa bơ hạt mỡ"
+  },
+  {
+   "role": "Nội dung điểm nổi bật",
+   "font_original": "Pretendard-Medium + Light",
+   "font_kit": "Be Vietnam Pro Medium; Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 39,
+   "tracking": -25,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#444443",
+   "effects": "dòng đầu Medium, các dòng sau Light",
+   "sample": "Làm mềm và dưỡng ẩm cho đôi môi khô ráp",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / Làm mềm và dưỡng ẩm cho đôi đôi môi khô ráp…"
+  },
+  {
+   "role": "Tiêu đề hướng dẫn sử dụng",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -25,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#7B574E",
+   "effects": "2 dòng canh giữa trên #E4C7B9",
+   "sample": "Cách sử dụng\rLip Oil Balm từ A tới Z",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / Cách sử dụng Lip Oil Balm từ A tới Z"
+  },
+  {
+   "role": "Dòng phụ hướng dẫn sử dụng",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 52,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#4B3738",
+   "effects": "dưới headline, đậm hơn về màu",
+   "sample": "để làm mềm đôi môi thô ráp",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_01_2cb6c0 / để làm mềm đôi môi thô ráp"
+  },
+  {
+   "role": "Dải nhãn Day / Night",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "'NGÀY' in hoa 41 px + phần sau 37 px, trên pill mocha #846256",
+   "sample": "NGÀY | Dưỡng ẩm tức thì",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_02_afec0f / NGÀY | Dưỡng ẩm tức thì"
+  },
+  {
+   "role": "Nhãn Trước / Sau (Before / After)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": -25,
+   "leading": 1.48,
+   "case": "upper",
+   "color": "#FEFEFE",
+   "effects": "giữa dải nhãn đáy ảnh (TRƯỚC #C6A999, SAU #846256)",
+   "sample": "Trước",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / Trước"
+  },
+  {
+   "role": "Tiêu đề mục đánh giá",
+   "font_original": "Pretendard-Medium (dòng 1) + Univers Extended Bold raster (REAL RE:VIEW)",
+   "font_kit": "Be Vietnam Pro Medium; SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf; fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 63,
+   "tracking": -25,
+   "leading": 1.48,
+   "case": "upper",
+   "color": "#FEFEFE",
+   "effects": "dòng 2 'REAL RE:VIEW' 73 px màu kem #FFFDE9; trên nền mocha",
+   "sample": "BBIA Lip Oil Balm\rReal Re:view",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / Review / bbia lip oil balm"
+  },
+  {
+   "role": "Nội dung thẻ đánh giá",
+   "font_original": "Pretendard-Medium + Light",
+   "font_kit": "Be Vietnam Pro Medium; Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": -25,
+   "leading": 1.38,
+   "case": "sentence",
+   "color": "#282828",
+   "effects": "thẻ #FAF6F3 hình bóng thoại, 5 sao mocha; chỉ dùng review thật đã duyệt",
+   "sample": "[NỘI DUNG REVIEW ĐÃ DUYỆT]",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / Review / Rectangle 5 + text"
+  },
+  {
+   "role": "Tiêu đề mục trên nền sáng",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 0,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#493735",
+   "effects": "canh giữa trên #F7F0EA",
+   "sample": "Cách sử dụng",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / CÁCH SỬ DỤNG"
+  },
+  {
+   "role": "Nội dung hướng dẫn sử dụng",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": -20,
+   "leading": 1.36,
+   "case": "sentence",
+   "color": "#424242",
+   "effects": "canh giữa dưới 2 ảnh",
+   "sample": "Dùng tay hoặc thìa chuyên dụng,",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / Dùng tay hoặc thìa chuyên dụng…"
+  },
+  {
+   "role": "lưu ý",
+   "font_original": "Pretendard-Medium + Light",
+   "font_kit": "Be Vietnam Pro Medium; Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 0,
+   "leading": 1.39,
+   "case": "sentence",
+   "color": "#111111",
+   "effects": "tiêu đề 'Lưu ý' SVN-Univers Extended Bold 52 px",
+   "sample": "01. Khi bảo quản ở nhiệt độ cao, bề mặt sản phẩm sẽ xuất hiện hơi nước",
+   "from": "BBIA_Lip_Oil_Balm_Description_VIE_VN_2025_04_7d44c7 / 01. Khi bảo quản ở nhiệt độ cao…"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "lip_oil_balm",
+   "text": "LIP OIL BALM",
+   "desc": "Tên dòng Univers Extended in hoa trắng, chữ rộng, một dòng, đặt trên ảnh taupe.",
+   "asset": null,
+   "variants": [],
+   "font_original": "Univers Extended (đã gộp vào ảnh nền, không có lớp chữ hay vector)",
+   "recipe": "SVN-Univers Extended Regular 85 px caps, letter-spacing 0.02em, #FFFFFF trên ảnh/nền mocha; trên nền sáng dùng #493735",
+   "ai_prompt": "Wide extended sans caps 'LIP OIL BALM' in white, clean and airy, transparent background",
+   "when": "Cover, hero, end card.",
+   "dont": [
+    "không dùng chữ nghiêng hoặc serif",
+    "chữ trắng chỉ trên nền tối/ảnh tối"
+   ]
+  },
+  {
+   "id": "real_review",
+   "text": "REAL RE:VIEW",
+   "desc": "Tiêu đề section review Univers Extended Bold màu kem trên mocha, dưới dòng 'BBIA LIP OIL BALM'.",
+   "asset": null,
+   "variants": [],
+   "font_original": "Univers Extended Bold (đã gộp vào ảnh nền)",
+   "recipe": "SVN-Univers Extended Bold 73 px caps #FFFDE9 trên #846256",
+   "ai_prompt": "Cream wide extended bold caps 'REAL RE:VIEW' on mocha brown, transparent background",
+   "when": "chỉ khi có review thật đã duyệt",
+   "dont": [
+    "không tự viết review"
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "point_pill",
+   "name": "Pill viền POINT",
+   "type": "pill",
+   "asset": "assets/lob__element__spec_point_pill.webp",
+   "desc": "Pill bo tròn hết, viền mảnh nâu đậm, chữ 'POINT 01' Univers Ext in hoa ở giữa, nền trong suốt.",
+   "spec": "@1080: 328×75, viền 2 px #3A2F29, radius 38 px, chữ 33 px #1E1C1D",
+   "when": "mở mỗi điểm nổi bật",
+   "placement": "canh giữa, trên headline mocha, nền #F5E8E0",
+   "svg": "assets/lob__element__spec_point_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "before_after_bars",
+   "name": "Dải nhãn trước / sau",
+   "type": "frame",
+   "asset": "assets/lob__element__spec_before_after_bars.webp",
+   "desc": "Hai ảnh môi đặt cạnh nhau, đáy mỗi ảnh có dải nhãn (TRƯỚC taupe, SAU mocha) chữ trắng Univers Ext, nút tròn trắng mũi tên ở giữa đường nối.",
+   "spec": "@1080: dải cao 55 px; #C6A999 / #846256; nút tròn 34 px trắng, mũi tên mocha",
+   "when": "so sánh trước/sau khi có ảnh thật",
+   "placement": "full width trên #F7E5DB",
+   "svg": "assets/lob__element__spec_before_after_bars.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "day_night_band",
+   "name": "Dải NGÀY / ĐÊM",
+   "type": "pill",
+   "asset": "assets/lob__element__spec_day_night_band.webp",
+   "desc": "Pill chữ nhật bo nhẹ màu mocha #846256, chữ trắng 'NGÀY | …' hoặc 'ĐÊM | …'.",
+   "spec": "@1080: cao 68 px, radius 8 px, padding ngang 30 px; chữ BVP Medium 41/37 px",
+   "when": "cách dùng theo thời điểm",
+   "placement": "trên ảnh minh họa cách dùng",
+   "svg": "assets/lob__element__spec_day_night_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "key_point_on_photo",
+   "name": "KEY POINT trên ảnh",
+   "type": "frame",
+   "asset": "assets/lob__element__spec_key_point_on_photo.webp",
+   "desc": "Tiêu đề in hoa trắng + '(DƯỠNG MÔI)' canh phải, gạch trắng mảnh, 3 dòng đánh số trắng — đặt trên vùng tối của ảnh tĩnh vật.",
+   "spec": "@1080: rộng 850, gạch 1 px #FFFFFF 70%, dòng cao 100 px",
+   "when": "tóm tắt điểm chính",
+   "placement": "nửa dưới ảnh tĩnh vật taupe, không đè lên mặt model",
+   "svg": "assets/lob__element__spec_key_point_on_photo.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "review_card",
+   "name": "Thẻ review",
+   "type": "card",
+   "asset": "assets/lob__element__spec_review_card.webp",
+   "desc": "Thẻ trắng ngà #FAF6F3 hình bóng thoại, 5 sao mocha, '···' góc phải, chữ Pretendard 24 px.",
+   "spec": "@1080: rộng 674, radius 12 px, đuôi bóng thoại so le trái/phải",
+   "when": "chỉ với review thật đã được duyệt",
+   "placement": "xếp so le trên nền mocha #846256",
+   "svg": "assets/lob__element__spec_review_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_color_chart",
+   "name": "Bản đồ sắc độ 4 góc (LIP OIL BALM)",
+   "type": "chart",
+   "asset": "assets/lob__element__kit_color_chart.webp",
+   "svg": "assets/lob__element__kit_color_chart.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục 0.8 px SÁNG/TỐI/ẤM/LẠNH kèm viên màu 45° kế thừa trực tiếp từ Color Chart BBIA HQ.",
+   "spec": "Nền trắng sạch thoáng, không thừa đường kẻ.",
+   "when": "Trang so sánh màu sắc giúp khách chọn đúng sắc độ phù hợp tông da",
+   "placement": "Chính giữa ảnh 4:5 hoặc 1:1 ở lớp L2"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (LIP OIL BALM)",
+   "type": "bar",
+   "asset": "assets/lob__element__kit_shade_index_bar.webp",
+   "svg": "assets/lob__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45° chuẩn BBIA.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chú thích mã màu trên bài swatch môi hoặc ảnh SKU",
+   "placement": "Dưới chân ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Description page structure (VN 2025, 4 phần)",
+   "format": "detail_1000w",
+   "ref": "refs/lob__ref__hero_lip_oil_balm.webp",
+   "zones": [
+    {
+     "name": "vùng chủ đạo (hero)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.2305,
+     "px": [
+      0,
+      0,
+      1000,
+      496
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh model taupe + LIP OIL BALM trắng + dải taupe hashtag/headline"
+    },
+    {
+     "name": "Ảnh điểm nhấn chính",
+     "x": 0.0,
+     "y": 0.2305,
+     "w": 1.0,
+     "h": 0.1673,
+     "px": [
+      0,
+      496,
+      1000,
+      360
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tĩnh vật hũ + KEY POINT trắng"
+    },
+    {
+     "name": "bộ màu sản phẩm",
+     "x": 0.0,
+     "y": 0.4126,
+     "w": 1.0,
+     "h": 0.119,
+     "px": [
+      0,
+      888,
+      1000,
+      256
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "COLOR LINE UP + hũ + vệt sáp trên trắng"
+    },
+    {
+     "name": "Điểm nhấn 01–03",
+     "x": 0.0,
+     "y": 0.5539,
+     "w": 1.0,
+     "h": 0.4089,
+     "px": [
+      0,
+      1192,
+      1000,
+      880
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "pill POINT + headline mocha + ảnh"
+    },
+    {
+     "name": "Tiêu đề hướng dẫn sử dụng",
+     "x": 0.0,
+     "y": 0.9628,
+     "w": 1.0,
+     "h": 0.0372,
+     "px": [
+      0,
+      2072,
+      1000,
+      80
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "CÁCH SỬ DỤNG LIP OIL BALM TỪ A TỚI Z (phần 2–4 tiếp theo)"
+    }
+   ],
+   "rules": [
+    "Ảnh taupe ấm làm nền lớn, chữ trắng chỉ trên vùng tối của ảnh",
+    "Khối chữ dài đặt trên hồng be, chữ mocha"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2152
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2112
+    ]
+   },
+   "ref_size": [
+    744,
+    1600
+   ]
+  },
+  {
+   "id": "feed_jar_point",
+   "name": "Feed 4:5 — hũ + một điểm nổi bật",
+   "format": "4x5",
+   "ref": "refs/lob__ref__point01_pill_header.webp",
+   "zones": [
+    {
+     "name": "Điểm nhấn",
+     "x": 0.3556,
+     "y": 0.0474,
+     "w": 0.2889,
+     "h": 0.0593,
+     "px": [
+      384,
+      64,
+      312,
+      80
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pill bo tròn 'POINT 01'"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.2778,
+     "y": 0.1659,
+     "w": 0.4444,
+     "h": 0.0415,
+     "px": [
+      300,
+      224,
+      480,
+      56
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'Chứa bơ hạt mỡ' title"
+    },
+    {
+     "name": "body",
+     "x": 0.1222,
+     "y": 0.2193,
+     "w": 0.7556,
+     "h": 0.1185,
+     "px": [
+      132,
+      296,
+      816,
+      160
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn nội dung 3 dòng về công dụng dưỡng ẩm"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.0444,
+     "y": 0.3852,
+     "w": 0.9111,
+     "h": 0.4622,
+     "px": [
+      48,
+      520,
+      984,
+      624
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Ảnh cận cảnh hũ mặt nạ ngủ môi và thìa lấy sản phẩm"
+    }
+   ],
+   "rules": [
+    "Chữ trắng chỉ trên dải mocha"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1300
+   ]
+  },
+  {
+   "id": "story_jar_hero",
+   "name": "Story 9:16 — hũ lớn + điểm nổi bật",
+   "format": "9x16",
+   "ref": "refs/lob__ref__color_line_up_jar.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2,
+     "y": 0.0815,
+     "w": 0.6,
+     "h": 0.1111,
+     "px": [
+      216,
+      88,
+      648,
+      120
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'COLOR LINE UP' + '1 màu | 10g'"
+    },
+    {
+     "name": "vệt chất (smear)",
+     "x": 0.1481,
+     "y": 0.4963,
+     "w": 0.8074,
+     "h": 0.3926,
+     "px": [
+      160,
+      536,
+      872,
+      424
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Vệt sáp dưỡng dạng kem bên dưới hũ"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.2556,
+     "y": 0.3185,
+     "w": 0.4889,
+     "h": 0.4,
+     "px": [
+      276,
+      344,
+      528,
+      432
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hũ mặt nạ ngủ môi màu nâu đậm",
+     "layer_note": "L2 đặt trên: smear (L1)"
+    }
+   ],
+   "rules": [
+    "Chữ và sản phẩm trong x 120–888, y 288–1248; sản phẩm ≥ 320 px; khối chữ + sản phẩm phủ ≥ 70% chiều cao box"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1100
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "hũ tròn nâu mocha bóng, logo BBIA trắng; mở nắp khoe sáp ngà; vệt sáp ngà mịn",
+  "model": "nữ Hàn tóc dài, tông da ấm, ánh sáng chiều mềm; ảnh chạm môi, cầm hũ",
+  "background": "taupe ấm, be hồng, gỗ sáng (concept 05), trắng cho lineup",
+  "light": "nắng xiên ấm, bóng đổ dài mềm",
+  "props": "khăn/vải be, thìa lấy sáp, giá gỗ"
+ },
+ "copy_voice": "VN dịu, chăm sóc: 'Bước đầu tiên cho đôi môi khỏe mạnh', 'Chứa bơ hạt mỡ', 'Màng bọc dưỡng ẩm'; hashtag tiếng Việt viết liền (#BơHạtMỡ); headline in hoa ngắn; giữ EN cho tên dòng và nhãn section.",
+ "do": [
+  "Giữ tông taupe–mocha ấm, không pha màu lạnh",
+  "Luôn có hũ hoặc vệt sáp ngà trong khung",
+  "Dùng pill viền cho nhãn POINT"
+ ],
+ "dont": [
+  "Không đặt chữ trắng lên nền sáng",
+  "Không dùng huy hiệu kiểm nghiệm / vegan hay câu kết quả kiểm nghiệm trên bài thiết kế",
+  "Không tự viết review hoặc chấm sao",
+  "Không thêm %, so sánh, kết quả"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lob__ref__hero_lip_oil_balm.webp",
+   "shows": "hero: model taupe + LIP OIL BALM trắng + dải hashtag"
+  },
+  {
+   "file": "refs/lob__ref__key_point_photo.webp",
+   "shows": "tĩnh vật hũ mở + KEY POINT trắng trên ảnh"
+  },
+  {
+   "file": "refs/lob__ref__color_line_up_jar.webp",
+   "shows": "COLOR LINE UP: hũ + vệt sáp trên trắng"
+  },
+  {
+   "file": "refs/lob__ref__point01_pill_header.webp",
+   "shows": "pill POINT 01 + headline mocha + ảnh sáp"
+  },
+  {
+   "file": "refs/lob__ref__point03_photo.webp",
+   "shows": "POINT 03 + ảnh model cầm hũ"
+  },
+  {
+   "file": "refs/lob__ref__how_to_header.webp",
+   "shows": "khối CÁCH SỬ DỤNG trên #E4C7B9"
+  },
+  {
+   "file": "refs/lob__ref__day_band.webp",
+   "shows": "dải NGÀY mocha"
+  },
+  {
+   "file": "refs/lob__ref__night_band.webp",
+   "shows": "dải ĐÊM mocha"
+  },
+  {
+   "file": "refs/lob__ref__before_after_bars.webp",
+   "shows": "trước/sau + dải nhãn + nút mũi tên"
+  },
+  {
+   "file": "refs/lob__ref__real_review_cards.webp",
+   "shows": "REAL RE:VIEW + thẻ review bóng thoại"
+  },
+  {
+   "file": "refs/lob__ref__vegan_how_to_notice.webp",
+   "shows": "EVE VEGAN + CÁCH SỬ DỤNG + Lưu ý"
+  },
+  {
+   "file": "refs/lob__ref__short_square_pills.webp",
+   "shows": "ô vuông Shopee: hũ + 3 pill nâu"
+  },
+  {
+   "file": "refs/lob__ref__concept_open_jar.webp",
+   "shows": "concept: hũ mở nắp tông taupe"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering lip_oil_balm (recipe)",
+    "product jar + texture",
+    "element point_pill",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering lip_oil_balm (recipe)",
+    "product jar + texture",
+    "element point_pill",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Description lob đã gộp ảnh: tên LIP OIL BALM, KEY POINT, COLOR LINE UP, pill POINT, REAL RE:VIEW không có lớp chữ/vector — không tách được PNG lettering; đang dùng công thức SVN-Univers Extended. Có file AI/PSD gốc nhiều lớp không?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Nukki hũ + vệt sáp ghi shade-unconfirmed; đang gán 01 Shea Butter vì dòng chỉ có một SKU — xác nhận.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Catalog ghi màu 'Không màu' nhưng hex #EFEBE0 (màu sáp) — dùng hex này cho chip màu hay bỏ chip?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Section 'Hoàn thành kiểm nghiệm' và huy hiệu EVE VEGAN chỉ có trên trang chi tiết; có được dùng trên SNS không (cần giấy chứng nhận còn hiệu lực)?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Pretendard thay bằng Be Vietnam Pro; Univers Extended gốc thay bằng SVN-Univers Extended (cùng họ, có tiếng Việt).",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Lip Oil Balm): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Tên 'LIP OIL BALM' Univers Extended in hoa trắng, rộng, đặt trên ảnh model tông taupe; dòng phụ 'BƯỚC ĐẦU TIÊN.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #7C574E với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Lip Oil Balm): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Lip Oil Balm): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Lip Oil Balm): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

@@ -1,0 +1,1733 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "ed_watercolor",
+ "name": "Watercolor Edition",
+ "product_type": "multi-line edition: lip tint, eye palette, gel eyeliner, cream blush",
+ "use_when": "Thiết kế ảnh/video cho BBIA Watercolor Edition (Glow Tint 20–21, Last Eye Palette 04–05, Last Auto Gel Eyeliner 21–24, Ready To Wear Downy Cheek 11–12) hoặc bộ trang điểm màu nước mắt – má – môi mùa xuân.",
+ "aliases": [
+  "Watercolor Edition",
+  "Watercolor",
+  "watercolour edition",
+  "water color",
+  "Watercolor Edtion",
+  "BBIA Watercolor",
+  "BBIA Watercolor Edition",
+  "Phiên bản Watercolor",
+  "phiên bản màu nước",
+  "bộ sưu tập màu nước",
+  "trang điểm màu nước",
+  "màu nước",
+  "sắc nước",
+  "수채화 Edition",
+  "수채화 에디션",
+  "워터컬러 에디션",
+  "Tô sắc xuân",
+  "THE COLOR of BLOOM",
+  "Blooming Mood",
+  "Glowing Mood",
+  "Look Item",
+  "NEW Color",
+  "mắt – má – môi",
+  "Glow Tint 20 Petal",
+  "20 Petal",
+  "#20 Petal",
+  "Petal",
+  "Petal Bottle",
+  "페탈 보틀",
+  "Glow Tint 21 Bloom",
+  "21 Bloom",
+  "#21 Bloom",
+  "Bloom",
+  "Bloom Bottle",
+  "블룸 보틀",
+  "Last Eye Palette 04 Glowing Drawing",
+  "04 Glowing Drawing",
+  "Glowing Drawing",
+  "Glow Drawing",
+  "Last Eye Palette 05 Blooming Drawing",
+  "05 Blooming Drawing",
+  "Blooming Drawing",
+  "Last Auto Gel Eyeliner 21 Mute Brown",
+  "21 Mute Brown",
+  "Mute Brown",
+  "22 Peach Pastel",
+  "Peach Pastel",
+  "23 Pink Pastel",
+  "Pink Pastel",
+  "24 Rosy Pastel",
+  "Rosy Pastel",
+  "Last Auto Gel Eyeliner Mini",
+  "M11",
+  "M13",
+  "M22",
+  "M23",
+  "M24",
+  "Ready To Wear Downy Cheek 11 Downy Petal",
+  "11 Downy Petal",
+  "Downy Petal",
+  "12 Downy Bloom",
+  "Downy Bloom",
+  "RTW Downy Cheek",
+  "Downy Cheek",
+  "Downey Cheek",
+  "son tint bóng",
+  "bảng màu mắt",
+  "bảng phấn mắt",
+  "kẻ mắt gel",
+  "chì kẻ mắt",
+  "má hồng kem",
+  "Hồng đào",
+  "Hồng lạnh",
+  "Cam san hô đào nhẹ",
+  "Hồng nhạt lạnh",
+  "Nâu tro",
+  "Cam đào pastel",
+  "Hồng pastel",
+  "Hồng phớt"
+ ],
+ "applies_to_lines": [
+  "gt",
+  "lep",
+  "lage",
+  "dc"
+ ],
+ "shades": [
+  {
+   "line": "gt",
+   "code": "20",
+   "name": "Petal",
+   "hex": "#DC807F",
+   "hex_from": "research/BBIA/bbia_glow_tint/facts.json shades[20] (undertone Warm)"
+  },
+  {
+   "line": "gt",
+   "code": "21",
+   "name": "Bloom",
+   "hex": "#F17D9E",
+   "hex_from": "research/BBIA/bbia_glow_tint/facts.json shades[21] (undertone Cool)"
+  },
+  {
+   "line": "lep",
+   "code": "04",
+   "name": "Glowing Drawing",
+   "hex": "#AC8E89",
+   "hex_from": "research/BBIA/bbia_last_eye_palette/facts.json shades[04] (undertone Warm)"
+  },
+  {
+   "line": "lep",
+   "code": "05",
+   "name": "Blooming Drawing",
+   "hex": "#FDE8ED",
+   "hex_from": "research/BBIA/bbia_last_eye_palette/facts.json shades[05] (undertone Cool)"
+  },
+  {
+   "line": "lage",
+   "code": "21",
+   "name": "Mute Brown",
+   "hex": "#85716D",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[21] (undertone Cool)"
+  },
+  {
+   "line": "lage",
+   "code": "22",
+   "name": "Peach Pastel",
+   "hex": "#F0B4AB",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[22] (undertone Warm)"
+  },
+  {
+   "line": "lage",
+   "code": "23",
+   "name": "Pink Pastel",
+   "hex": "#EFB2C0",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[23] (undertone Cool)"
+  },
+  {
+   "line": "lage",
+   "code": "24",
+   "name": "Rosy Pastel",
+   "hex": "#D0919D",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[24] (undertone Cool)"
+  },
+  {
+   "line": "dc",
+   "code": "11",
+   "name": "Downy Petal",
+   "hex": "#FEC1B1",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json shades[11] (undertone Warm)"
+  },
+  {
+   "line": "dc",
+   "code": "12",
+   "name": "Downy Bloom",
+   "hex": "#FFBFD0",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json shades[12] (undertone Cool)"
+  }
+ ],
+ "story": "Watercolor Edition là bộ mắt – má – môi mùa xuân của BBIA: “Tô sắc xuân riêng, hoàn thiện bức tranh mang tên ‘chính mình’”. Từng lớp màu chồng lên nhau như màu nước, sắc độ đậm dần mà vẫn trong. Bộ chia hai tâm trạng: Blooming Mood cho tông lạnh (hồng) và Glowing Mood cho tông ấm (cam đào), mỗi mood là một set Look Item gồm bảng màu, má kem, tint và kẻ mắt.",
+ "mood_keywords": [
+  "màu nước",
+  "mùa xuân",
+  "giấy vẽ trắng",
+  "loang màu",
+  "hồng phấn",
+  "cam đào",
+  "trong trẻo",
+  "Chồng lớp màu",
+  "Tông lạnh và tông ấm",
+  "nữ tính nhẹ nhàng"
+ ],
+ "signature": [
+  "Nền giấy màu nước trắng ngà (#F9F7F8) với hiệu ứng loang màu mép ướt nhẹ sắc hồng, đào và ánh vàng xanh nhạt ở rìa — dùng file PNG vết loang thực, tuyệt đối không dùng hình khối CSS phẳng.",
+  "Tiêu đề 'Watercolor Edition' dùng font không chân nét vừa (semibold) màu hồng tro dịu #DFB0C0, căn giữa bên dưới biểu tượng hoa 6 cánh nhỏ (chuyển sắc mauve → olive).",
+  "Font serif display thanh mảnh tương phản cao mang nét script (ROUGHNECKS) cho các từ khóa mood — 'Blooming Mood for COOL', 'Glowing Mood for WARM', 'Look Item', chữ 'of' nghiêng trong THE COLOR of BLOOM — kết hợp cùng chữ in hoa extended cỡ nhỏ (Univers Extended)",
+  "Hệ thống phân cặp tông lạnh / ấm: Blooming Mood = hồng #DFB0C0 (05, 12, 21, kẻ viền môi 23/24); Glowing Mood = đào #EEAEA7 (04, 11, 20, kẻ viền môi 22).",
+  "Thẻ 'Look Item' màu trắng mờ (bo góc, trắng 80%, viền mềm) đặt dưới hàng sản phẩm theo mood kèm bóng đổ nhẹ.",
+  "Tiêu đề 'NEW Color' màu ô-liu và chip NEW hình chữ nhật màu ô-liu #BDB862 trên ô màu — là màu nhấn duy nhất không thuộc tông hồng.",
+  "Mọi trang đều hiển thị trọn bộ sản phẩm (bảng mắt + má hồng + son tint + kẻ mắt), không đặt đơn lẻ một sản phẩm ở phần mở đầu."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Glow_Tint_Watercolor_Edition_Description_VIE_Watercolor_intro_VN_992cc4",
+   "what": "Shared edition intro (1000×8269 PSB, used in the GT line folder; same model as LEP/LAGE/DC pages): hero, title stack, family group shot, THE COLOR of BLOOM, Blooming Mood (cool) and Glowing Mood (warm) look sections with Look Item cards. All edition type roles, blooms, flower icon and card come from here."
+  },
+  {
+   "file": "research/_psd/BBIA/Glow_Tint_Watercolor_Edition_Description_VIE_Update_0909_Watercolor_VN_4115b9",
+   "what": "Glow Tint line page for the edition (1000×21543): NEW Color header, shade tiles #20/#21 with olive NEW chips, color chip grid, outro '수채화 Edition'."
+  },
+  {
+   "file": "research/_psd/BBIA/owny_Cheek_Watercolor_Edition_Description_VIE_Watercolor_DownyCheek_VN_6c330b",
+   "what": "Downy Cheek line page (1000×16904): same NEW Color header, #11/#12 cheek tiles with olive NEW chips, NEW + shade labels in Univers Extended."
+  },
+  {
+   "file": "research/_psd/BBIA/te_Watercolor_Edition_Description_VIE_New_Model_05_26_Watercolor_VN_03_454529",
+   "what": "Last Eye Palette page 03 (mostly flattened): '04/ GLOW DRAWING' peach and '05/ BLOOMING DRAWING' pink section titles, eye tiles and swatch strip."
+  },
+  {
+   "file": "research/_psd/BBIA/te_Watercolor_Edition_Description_VIE_New_Model_05_26_Watercolor_VN_01_ddda96",
+   "what": "LEP page 01: hero, LAST EYE PALETTE caps, Color Chart with 05 Blooming Drawing (line look, checked only)."
+  },
+  {
+   "file": "research/_psd/BBIA/Tint_19_Choco_Watercolor_Edition_Description_VIE_without_Watercolor_VN_c27a30",
+   "what": "GT page 'without Watercolor' (contains #19 Choco + core shades; checked only, not used for the edition look)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Description/BBIA_Last_Auto_Gel_Eyeliner_Watercolor_Edition_Description_Watercolor_intro_liner_01.jpg",
+   "what": "Only LAGE Watercolor design file: intro model with paintbrush, white BBIA logo, watercolour ground."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/*/Nukki/*bbia-watercolor-edition*__product__*.png",
+   "what": "Product cut-outs for gt 20/21, lep 04/05, lage 21–24, dc 11/12 and swatch textures (trimmed, long side ≤1800)."
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "what": "VN shade descriptions used in sample copy (Hồng đào, Hồng lạnh, Cam san hô đào nhẹ, Hồng nhạt lạnh, Nâu tro, Cam đào pastel, Hồng pastel, Hồng phớt)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP",
+   "what": "Searched: no file named Watercolor / 수채화."
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F9F7F8",
+   "from": "BBIA_Glow_Tint_Watercolor_Edition_Description_VIE_Watercolor_intro_VN_992cc4 / preview.jpg pixel sample (500,1880) and (60,4500) — 02에디션소구 / 배경 / 사각형 2",
+   "use": "nền giấy của mọi trang edition"
+  },
+  {
+   "role": "nền",
+   "hex": "#F7D7E3",
+   "from": "992cc4 / 02에디션소구 / 배경 / 레이어 72 (median of opaque pixels)",
+   "use": "quầng sáng hồng"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCD8D3",
+   "from": "992cc4 / 02에디션소구 / 배경 / 레이어 73 (median)",
+   "use": "quầng sáng hồng đào"
+  },
+  {
+   "role": "nền",
+   "hex": "#F2CCD6",
+   "from": "992cc4 / 룩 1 블루밍무드 / 쿨수채화 (median)",
+   "use": "Lớp nền loang tông lạnh sau Blooming Mood"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4CDCD",
+   "from": "992cc4 / 룩 2 글로잉무드 / 웜수채화 (median)",
+   "use": "lớp phủ màu ấm sau Glowing Mood"
+  },
+  {
+   "role": "nền",
+   "hex": "#F6EAEC",
+   "from": "Glow_Tint_Watercolor_Edition_Description_VIE_Update_0909_Watercolor_VN_4115b9 / preview.jpg (60,60)",
+   "use": "Đỉnh gradient header trang dòng sản phẩm (GT)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FDE0F4",
+   "from": "4115b9 / preview.jpg (500,560)",
+   "use": "quầng sáng hồng ở tiêu đề trang dòng sản phẩm (GT)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FBD1D2",
+   "from": "owny_Cheek_Watercolor_Edition_Description_VIE_Watercolor_DownyCheek_VN_6c330b / preview.jpg (60,60)",
+   "use": "góc màu hồng của gradient tiêu đề DC"
+  },
+  {
+   "role": "nền",
+   "hex": "#FDEFE4",
+   "from": "6c330b / preview.jpg (940,60)",
+   "use": "góc màu đào của gradient tiêu đề DC"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#DFB0C0",
+   "from": "992cc4 / 01인트로 / 인트로 문안 / 그룹 6 / Watercolor Edition (run colour)",
+   "use": "Tiêu đề edition, THE COLOR of BLOOM, Blooming Mood, Cool, Look Item (tông lạnh)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D195AA",
+   "from": "992cc4 / 룩 1 블루밍무드 / 문안 / Blooming Mood GradientOverlay end stop (209,149,170)",
+   "use": "điểm dừng dưới của dải chuyển màu tiêu đề tông lạnh"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EEAEA7",
+   "from": "992cc4 / 룩 2 글로잉무드 / 문안 / Warm + for (run colour); Glowing Mood GradientOverlay start stop (238,174,167)",
+   "use": "từ khóa mood ấm, Look Item (tông ấm), LEP '04/ GLOW DRAWING'"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D7938C",
+   "from": "992cc4 / 룩 2 글로잉무드 / 문안 / Glowing Mood GradientOverlay end stop (215,147,140)",
+   "use": "điểm dừng dưới của dải chuyển màu tiêu đề tông ấm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#BDB862",
+   "from": "4115b9 / 문안 / New Color (run colour) + 고명도 / 20 / 사각형 28 (pixel sample of chip)",
+   "use": "Tiêu đề NEW Color, chip NEW — tông xanh ô liu, màu nhấn duy nhất không thuộc nhóm hồng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#393435",
+   "from": "992cc4 / 그룹 6 / Tô sắc xuân, 중간문안 body, 룩 문안 body (run colour)",
+   "use": "Toàn bộ văn bản nội dung và chữ dẫn tiếng Việt"
+  },
+  {
+   "role": "chữ",
+   "hex": "#CFB6BE",
+   "from": "992cc4 / 그룹 6 / 'Last Eye Palette | Ready to Wear Downy Cheek…' (run colour)",
+   "use": "Chú thích dạng danh sách dòng nhỏ dưới tiêu đề"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#E2A6BA",
+   "from": "4115b9 / 문안 / #SắcMàuNướcTrongVeo… (run colour)",
+   "use": "Hàng hashtag dưới tên dòng sản phẩm"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#FDB7A5",
+   "from": "6c330b / 포인트2 / 컬러차트 / 컬러 / 11 / 사각형 27 (pixel sample)",
+   "use": "Khối ô màu DC 11 (tông ấm)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#FFB5BA",
+   "from": "6c330b / 포인트2 / 컬러차트 / 컬러 / 12 / 사각형 27 (pixel sample)",
+   "use": "Khối ô màu DC 12 (tông lạnh)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#DB8175",
+   "from": "4115b9 / 그룹 1 / 컬러칩 / 20 / #20 Petal (run colour)",
+   "use": "Tên màu trên chip màu GT (20); mã 21 dùng #D17889"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Màu tô tiêu đề tông lạnh",
+   "stops": [
+    [
+     "#DFB0C0",
+     0
+    ],
+    [
+     "#D195AA",
+     100
+    ]
+   ],
+   "angle": -90,
+   "from": "992cc4 / 룩 1 블루밍무드 / 문안 / Blooming Mood + Cool + 룩아이템명 / Look Item — GradientOverlay, linear, scale 150 %"
+  },
+  {
+   "name": "Màu tô tiêu đề tông ấm",
+   "stops": [
+    [
+     "#EEAEA7",
+     0
+    ],
+    [
+     "#D7938C",
+     100
+    ]
+   ],
+   "angle": -90,
+   "from": "992cc4 / 룩 2 글로잉무드 / 문안 / Glowing Mood + Warm + Look Item — GradientOverlay, linear, scale 150 %"
+  },
+  {
+   "name": "Header trang dòng sản phẩm",
+   "stops": [
+    [
+     "#F6EAEC",
+     0
+    ],
+    [
+     "#FDE0F4",
+     45
+    ],
+    [
+     "#FFEAEE",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "4115b9 / preview.jpg samples (60,60) (500,560) (940,1200) — 인트로이미지 / 사각형 1 + 틴트연출"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 115.5,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#DFB0C0",
+   "effects": "none (live type); use the PNG lettering watercolor_edition for the EN title",
+   "sample": "Watercolor Edition",
+   "from": "992cc4 / 01인트로 / 인트로 문안 / 그룹 6 / Watercolor Edition @bbox[57,2188,942,2270]"
+  },
+  {
+   "role": "kicker (dòng dẫn trên)",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#393435",
+   "effects": "none",
+   "sample": "Tô sắc xuân",
+   "from": "992cc4 / 01인트로 / 인트로 문안 / 그룹 6 / Tô sắc xuân @bbox[344,2066,649,2115]"
+  },
+  {
+   "role": "dòng dẫn (lead)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": -20,
+   "leading": 1.56,
+   "case": "sentence",
+   "color": "#393435",
+   "effects": "centred, 2 lines",
+   "sample": "Tô sắc xuân riêng / hoàn thiện bức tranh mang tên ‘chính mình’",
+   "from": "992cc4 / 01인트로 / 인트로 문안 / 그룹 6 / Tô sắc xuân riêng… @bbox[175,1921,825,2014]"
+  },
+  {
+   "role": "Chú thích (danh sách dòng)",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20.5,
+   "tracking": -20,
+   "leading": 1.47,
+   "case": "title",
+   "color": "#CFB6BE",
+   "effects": "centred, 2 lines, separators ' | '",
+   "sample": "Last Eye Palette | Ready to Wear Downy Cheek / Glow tint | Last Auto Gel Eyeliner Mini",
+   "from": "992cc4 / 01인트로 / 인트로 문안 / 그룹 6 / Last Eye Palette | … @bbox[253,2339,747,2386]"
+  },
+  {
+   "role": "Tiêu đề phân mục (chữ in hoa)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41.0,
+   "tracking": 0,
+   "leading": 1.21,
+   "case": "upper",
+   "color": "#DFB0C0",
+   "effects": "the word 'of' between is ROUGHNECKS italic 74.4 px (see lettering the_color_of_bloom)",
+   "sample": "THE COLOR of BLOOM",
+   "from": "992cc4 / 01인트로 / 중간문안 / 그룹 3 / The Color      bloom @bbox[230,3440,768,3470]"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Light; Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Light; Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -20,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#393435",
+   "effects": "centred; Light for lines 1–3, Medium for the last line",
+   "sample": "Mắt – má – môi / Lớp chồng lớp, sắc độ đậm dần / nhưng vẫn giữ được độ trong suốt / Trang điểm sắc nước lấy cảm hứng từ mùa xuân",
+   "from": "992cc4 / 01인트로 / 중간문안 / Mắt – má – môi… @bbox[88,3532,912,3765]"
+  },
+  {
+   "role": "Tiêu đề mood",
+   "font_original": "ROUGHNECKS-Regular",
+   "font_kit": "DFVN Menata",
+   "font_kit_file": "fonts/DFVN Menata.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 76.1,
+   "tracking": 0,
+   "leading": 0.78,
+   "case": "title",
+   "color": "#DFB0C0",
+   "effects": "GradientOverlay -90° #DFB0C0→#D195AA (cool) or #EEAEA7→#D7938C (warm); OuterGlow white 49–56 % size 10. ROUGHNECKS is not in the catalog: use PNG blooming_mood_for_cool / glowing_mood_for_warm; DFVN Menata (light high-contrast serif) only for new VN words",
+   "sample": "Blooming Mood",
+   "from": "992cc4 / 02에디션소구 / 룩 1 블루밍무드 / 문안 / Blooming Mood @bbox[376,4080,832,4142]; 룩 2 / 문안 / Glowing Mood @bbox[68,6252,487,6312]"
+  },
+  {
+   "role": "Từ nối mood",
+   "font_original": "ROUGHNECKS-Regular",
+   "font_kit": "SFU BaskervilleBook Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 46.9,
+   "tracking": 20,
+   "leading": 1.17,
+   "case": "lower",
+   "color": "#DFB0C0",
+   "effects": "warm version #EEAEA7; OuterGlow white",
+   "sample": "for",
+   "from": "992cc4 / 룩 1 블루밍무드 / 문안 / for @bbox[752,4153,808,4183]; 룩 2 / 문안 / for (#EEAEA7)"
+  },
+  {
+   "role": "Thẻ tag mood",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.7,
+   "tracking": 0,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#DFB0C0",
+   "effects": "same gradient + glow as mood title; warm version #EEAEA7",
+   "sample": "COOL / WARM",
+   "from": "992cc4 / 룩 1 블루밍무드 / 문안 / Cool @bbox[823,4158,936,4184]; 룩 2 / 문안 / Warm"
+  },
+  {
+   "role": "Nội dung mô tả mood",
+   "font_original": "Pretendard-Light; Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Light; Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.6,
+   "tracking": -20,
+   "leading": 1.44,
+   "case": "sentence",
+   "color": "#393435",
+   "effects": "aligned to the same side as the mood title (cool = right, warm = left); last line Medium",
+   "sample": "Sắc hồng nhẹ nhàng như màu nước, / bung nở đầy sức sống / Phong cách trang điểm tông lạnh thanh thoát",
+   "from": "992cc4 / 룩 1 블루밍무드 / 문안 / Sắc hồng nhẹ nhàng… @bbox[315,4220,936,4345] (right); 룩 2 / 문안 / Sắc cam đào… @bbox[69,6411,788,6490] (left)"
+  },
+  {
+   "role": "Tiêu đề thẻ",
+   "font_original": "ROUGHNECKS-Regular",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 60.4,
+   "tracking": 0,
+   "leading": 0.89,
+   "case": "title",
+   "color": "#DFB0C0",
+   "effects": "GradientOverlay as mood title; use lettering look_item_cool / look_item_warm",
+   "sample": "Look Item",
+   "from": "992cc4 / 룩 1 블루밍무드 / 룩아이템명 / Look Item @bbox[106,5857,337,5895]"
+  },
+  {
+   "role": "Danh sách trên thẻ",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 19.4,
+   "tracking": -30,
+   "leading": 1.44,
+   "case": "upper",
+   "color": "#393435",
+   "effects": "layer opacity 60 %; 2 lines; items joined with ' l ' (lowercase L used as a bar in source — write ' | ')",
+   "sample": "LAST EYE PALETTE #05 | RTW DOWNY CHEEK #12 / LAST AUTO GEL EYELINER MINI #M13 #M23 #M24 | GLOW TINT #21",
+   "from": "992cc4 / 룩 1 블루밍무드 / 룩아이템명 / LAST EYE PALETTE #05 l RTW DOWNEY CHEEK #12… @bbox[386,5858,903,5898]"
+  },
+  {
+   "role": "Nhãn header",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 30,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#BDB862",
+   "effects": "flower asterisk 39 px to the left, top-aligned; or use lettering new_color",
+   "sample": "New Color",
+   "from": "4115b9 / 대지 1 / 문안 / New Color @bbox[366,223,633,254]; same in 6c330b / 문안 / New Color"
+  },
+  {
+   "role": "Tên dòng trên trang phiên bản",
+   "font_original": "Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 77.8,
+   "tracking": 0,
+   "leading": 0.78,
+   "case": "title",
+   "color": "#393435",
+   "effects": "centred under New Color",
+   "sample": "Glow Tint",
+   "from": "4115b9 / 대지 1 / 문안 / Glow Tint @bbox[344,298,655,353]"
+  },
+  {
+   "role": "hashtag",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.87,
+   "case": "sentence",
+   "color": "#E2A6BA",
+   "effects": "one centred row, tab-spaced",
+   "sample": "#SắcMàuNướcTrongVeo  #TintBóngẨmMượt  #HiệuỨngTrongTrẻo",
+   "from": "4115b9 / 대지 1 / 문안 / #SắcMàuNướcTrongVeo… @bbox[67,445,937,482]"
+  },
+  {
+   "role": "Tên màu trên ô tile (GT)",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 45.4,
+   "tracking": 0,
+   "leading": 0.95,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "white on the shade colour block (dark enough: #DC807F / #F17D9E photo)",
+   "sample": "#20 Petal",
+   "from": "4115b9 / 고명도 / 20 / #20 Petal @bbox[82,8952,236,8982]"
+  },
+  {
+   "role": "Ghi chú màu trên ô",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -30,
+   "leading": 1.27,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "under the shade name",
+   "sample": "Hồng đào trong suốt",
+   "from": "4115b9 / 고명도 / 20 / Hồng đào trong suốt @bbox[86,9011,342,9043]"
+  },
+  {
+   "role": "Tên màu trên ô tile (DC)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.6,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "2 lines: '#11' / 'Downy Petal'; note below in Be Vietnam Pro Regular 34.6 tr -30",
+   "sample": "#11 / Downy Petal",
+   "from": "6c330b / 포인트2 / 컬러차트 / 컬러 / 11 / #11 Downy Petal @bbox[601,7667,842,7736]"
+  },
+  {
+   "role": "Thẻ chip NEW",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.1,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "white on olive #BDB862 rectangle (see element pill_new_olive); small chips 10.7–15.6 px in charts",
+   "sample": "NEW",
+   "from": "4115b9 / 고명도 / 20 / NEW @bbox[401,8524,480,8544] on 사각형 28 [379,8505,498,8562]"
+  },
+  {
+   "role": "Nhãn NEW + tên màu",
+   "font_original": "UniversLTStd-BoldEx; UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Bold; SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22.7,
+   "tracking": 0,
+   "leading": 1.73,
+   "case": "title",
+   "color": "#DFB0C0",
+   "effects": "'NEW' bold in mood colour (#DFB0C0 cool / #EEAEA7 warm) + shade in white regular, over a model photo",
+   "sample": "NEW  #12 Downy Bloom",
+   "from": "6c330b / NEW #12 Downy Bloom @bbox[120,8642,410,8696]; NEW 11 Downy Petal (#EEAEA7)"
+  },
+  {
+   "role": "Tiêu đề mục bảng màu",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 60.5,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#DFB0C0",
+   "effects": "04 uses warm #EEAEA7; sub line Pretendard-Regular 38.9 px #393435 under it",
+   "sample": "05/ BLOOMING DRAWING",
+   "from": "te_Watercolor_Edition_Description_VIE_New_Model_05_26_Watercolor_VN_03_454529 / 05/ Blooming Drawing @bbox[168,4802,833,4956]; 04/ Glow Drawing (#EEAEA7) @bbox[215,878,778,1032]"
+  },
+  {
+   "role": "Tên màu trên lưới chip màu",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": -15,
+   "leading": 1.15,
+   "case": "title",
+   "color": "#DB8175",
+   "effects": "colour = the shade's own darker tone (#20 #DB8175, #21 #D17889)",
+   "sample": "#20 Petal",
+   "from": "4115b9 / 그룹 1 / 컬러칩 / 20 / #20 Petal @bbox[75,17327,161,17344]"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "watercolor_edition",
+   "text": "Watercolor Edition",
+   "desc": "Một dòng chữ sans-serif semibold gọn gàng (Pretendard SemiBold), màu hồng phấn trầm dịu #DFB0C0, không viền, không bóng, dáng chữ thoáng rộng; đặt căn giữa bên dưới 'Tô sắc xuân' với dấu hoa nằm phía trên toàn bộ cụm.",
+   "asset": "assets/ed_watercolor__lettering__watercolor_edition.webp",
+   "variants": [],
+   "font_original": "Pretendard-SemiBold 106.9 px @1000, tracking 0 (lớp chữ chỉnh sửa được)",
+   "recipe": "Be Vietnam Pro SemiBold, 115 px @1080, tracking 0, #DFB0C0, căn giữa; bề rộng ≈ 82 % khung hình.",
+   "ai_prompt": "The words 'Watercolor Edition' in a clean modern semibold sans-serif, soft dusty pink (#DFB0C0), flat colour, centred on off-white watercolour paper, no effects",
+   "when": "Tiêu đề edition trên cover, mở đầu, end card.",
+   "dont": [
+    "không đổi sang màu hồng neon hoặc đỏ",
+    "không thêm viền nét hoặc bóng đổ",
+    "Không trình bày bằng font serif."
+   ],
+   "svg": "assets/ed_watercolor__lettering__watercolor_edition.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#DFB0C0), 13 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "to_sac_xuan",
+   "text": "Tô sắc xuân",
+   "desc": "Dòng kicker tiếng Việt phía trên tiêu đề, font sans nét medium, màu than ấm #393435.",
+   "asset": "assets/ed_watercolor__lettering__to_sac_xuan.webp",
+   "variants": [],
+   "font_original": "Pretendard-Medium 60 px, tracking -20",
+   "recipe": "Be Vietnam Pro Medium 64.8 px, tracking -20, #393435.",
+   "ai_prompt": "Vietnamese text 'Tô sắc xuân' in a medium modern sans-serif, dark warm grey",
+   "when": "Chỉ đặt ngay phía trên watercolor_edition",
+   "dont": [
+    "không đặt bên dưới tiêu đề"
+   ],
+   "svg": "assets/ed_watercolor__lettering__to_sac_xuan.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#393435), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  },
+  {
+   "id": "the_color_of_bloom",
+   "text": "THE COLOR of BLOOM",
+   "desc": "Chữ hoa extended đậm bản rộng 'THE COLOR' và 'BLOOM' màu #DFB0C0, ở giữa hạ thấp chữ 'of' cỡ lớn dùng font serif nét mảnh độ tương phản cao dáng nghiêng (ROUGHNECKS) với phần nét vươn lên cao hơn hàng chữ hoa.",
+   "asset": "assets/ed_watercolor__lettering__the_color_of_bloom.webp",
+   "variants": [],
+   "font_original": "UniversLTStd-BoldEx 38 px viết hoa + ROUGHNECKS-Regular 68.9 px 'of' (tracking -15)",
+   "recipe": "SVN-Univers Extended Bold 41 px viết hoa #DFB0C0, tiếp theo chữ 'of' dùng SFU BaskervilleBook Italic ~74 px #DFB0C0 căn theo baseline, cách mỗi bên 1 khoảng trắng.",
+   "ai_prompt": "Typographic lockup 'THE COLOR of BLOOM': extended bold sans caps in dusty pink, with a large thin elegant serif italic 'of' in the middle, flat colour",
+   "when": "Mở đầu mục phía trên phần nội dung 'Mắt – má – môi'",
+   "dont": [
+    "Không viết hoa chữ 'of'."
+   ],
+   "svg": "assets/ed_watercolor__lettering__the_color_of_bloom.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#DFB0B6), 9 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "blooming_mood_for_cool",
+   "text": "Blooming Mood for COOL",
+   "desc": "Cụm chữ Cool mood căn phải: hoa 6 cánh nhỏ ở góc trên phải, 'Blooming Mood' serif display mảnh tương phản cao có chữ 'g' nét lượn, chuyển sắc hồng #DFB0C0→#D195AA kèm quầng sáng trắng ngoài; dưới phải là chữ nghiêng nhỏ 'for' + chữ HOA rộng đậm 'COOL'.",
+   "asset": "assets/ed_watercolor__lettering__blooming_mood_for_cool.webp",
+   "variants": [],
+   "font_original": "ROUGHNECKS-Regular 70.5 px + ROUGHNECKS 43.4 px 'for' (tracking 20) + UniversLTStd-BoldEx 33.1 px 'Cool' viết hoa; Gradient Overlay -90°, Outer Glow #FFFFFF 49% 10 px",
+   "recipe": "DFVN Menata 76 px #DFB0C0 (gradient sang #D195AA), chữ 'for' dùng SFU BaskervilleBook Italic 47 px, 'COOL' dùng SVN-Univers Extended Bold 36 px; icon hoa 39 px đặt phía trên cuối dòng.",
+   "ai_prompt": "Elegant lockup 'Blooming Mood' in a thin high-contrast display serif with a swash g, dusty pink gradient, small italic 'for' and bold extended caps 'COOL' below right, tiny six-petal flower, on white watercolour paper",
+   "when": "Layout cool look (05 Blooming Drawing, 12 Downy Bloom, 21 Bloom, chì kẻ 23/24).",
+   "dont": [
+    "không phối lẫn với các tông cam đào ấm",
+    "Không gõ lại bằng font serif nét đậm."
+   ],
+   "svg": "assets/ed_watercolor__lettering__blooming_mood_for_cool.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#D8A2B4), 17 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "glowing_mood_for_warm",
+   "text": "Glowing Mood for WARM",
+   "desc": "Cụm lockup mood ấm căn trái: họa tiết hoa ở góc trên bên trái, 'Glowing Mood' dùng cùng font display serif màu hồng có viền sáng trắng, tiếp theo là 'for WARM' màu đào #EEAEA7 (chuyển sắc ấm sang #D7938C).",
+   "asset": "assets/ed_watercolor__lettering__glowing_mood_for_warm.webp",
+   "variants": [],
+   "font_original": "ROUGHNECKS-Regular 70.4 px + 'for' 43.3 px #EEAEA7 + UniversLTStd-BoldEx 33 px 'Warm' viết hoa #EEAEA7; Gradient Overlay tông ấm, Outer Glow trắng 56%",
+   "recipe": "Giống blooming_mood_for_cool, căn trái, chữ 'for WARM' màu #EEAEA7.",
+   "ai_prompt": "Elegant lockup 'Glowing Mood' in a thin high-contrast display serif, soft pink-peach, with small italic 'for' and bold extended caps 'WARM' in peach, tiny six-petal flower, on watercolour paper",
+   "when": "Look tông ấm (04 Glowing Drawing, 11 Downy Petal, 20 Petal, liner 22)",
+   "dont": [
+    "Không căn lề phải (tông ấm luôn đặt ở bên trái)."
+   ],
+   "svg": "assets/ed_watercolor__lettering__glowing_mood_for_warm.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E2A099), 17 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "look_item",
+   "text": "Look Item",
+   "desc": "Chữ 'Look Item' dùng cùng kiểu serif mảnh trưng bày, giãn khoảng cách từ rộng, chuyển sắc hồng (tông lạnh) hoặc đào (tông ấm); luôn đặt bên trái thẻ kính mờ Look Item, theo sau là đường kẻ dọc 1 px.",
+   "asset": "assets/ed_watercolor__lettering__look_item_cool.webp",
+   "variants": [
+    "assets/ed_watercolor__lettering__look_item_warm.webp"
+   ],
+   "font_original": "ROUGHNECKS-Regular 55.9 px, Gradient Overlay",
+   "recipe": "DFVN Menata 60 px, tông lạnh #DFB0C0 / tông ấm #EEAEA7.",
+   "ai_prompt": "The words 'Look Item' in a thin high-contrast display serif, dusty pink, flat",
+   "when": "Bên trong thành phần card_look_item.",
+   "dont": [
+    "Không sử dụng tách rời khi thiếu phần thẻ (card)."
+   ],
+   "svg": "assets/ed_watercolor__lettering__look_item_cool.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#D7A2B4), 6 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ed_watercolor__lettering__look_item_warm.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "new_color",
+   "text": "* NEW Color",
+   "desc": "Chữ 'New Color' nét đậm mở rộng màu olive (#BDB862) (N và C lớn hơn, phần còn lại dạng small caps) kèm dấu hoa 6 cánh ở góc trên bên trái; dùng làm header cho mọi trang dòng sản phẩm trong edition.",
+   "asset": "assets/ed_watercolor__lettering__new_color.webp",
+   "variants": [],
+   "font_original": "UniversLTStd-BoldEx 40 px, tracking 30, #BDB862 + Smart Object họa tiết hoa",
+   "recipe": "SVN-Univers Extended Bold 43 px, tracking 30, #BDB862; icon hoa 39 px bên trái, căn thẳng mép trên.",
+   "ai_prompt": "Small header 'NEW Color' in olive green extended bold sans with a tiny six-petal flower to its upper left",
+   "when": "Đầu trang dòng/sản phẩm phía trên tên dòng, hoặc làm nhãn NEW trên ảnh bìa",
+   "dont": [
+    "không đổi sang màu hồng"
+   ],
+   "svg": "assets/ed_watercolor__lettering__new_color.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#BDB862), 5 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "flower_asterisk",
+   "name": "Dấu sao hoa 6 cánh",
+   "type": "icon",
+   "asset": "assets/ed_watercolor__element__icon_flower_asterisk.webp",
+   "desc": "Sáu cánh hoa bo tròn dạng dấu hoa thị vẽ tay; chuyển sắc từ tím hồng (mauve-pink) ở trên xuống vàng ô-liu ở dưới; cố định độ mờ layer 80%.",
+   "spec": "50×51 px @1000 → 54 px @1080; căn giữa phía trên, cách đoạn dẫn 26 px.",
+   "when": "Phía trên cụm tiêu đề; phiên bản nhỏ mở đầu cho từng cụm mood",
+   "placement": "Căn giữa theo trục tiêu đề",
+   "from": "992cc4 / 01인트로 / 인트로 문안 / 그룹 6 / 꽃 복사 2 @bbox[475,1798,525,1849]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "flower_cool",
+   "name": "Icon hoa (tông lạnh)",
+   "type": "icon",
+   "asset": "assets/ed_watercolor__element__icon_flower_cool.webp",
+   "desc": "Cùng họa tiết hoa, sắc hồng đậm hơn.",
+   "spec": "39×38 @1000 → 42 px",
+   "when": "Cuối tiêu đề mood tông lạnh",
+   "placement": "góc trên phải của cụm chữ 'Blooming Mood'",
+   "from": "992cc4 / 룩 1 블루밍무드 / 문안 / 꽃",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "flower_warm",
+   "name": "Icon hoa (tông ấm)",
+   "type": "icon",
+   "asset": "assets/ed_watercolor__element__icon_flower_warm.webp",
+   "desc": "Cùng họa tiết hoa, tông cam đào.",
+   "spec": "39×38 @1000 → 42 px",
+   "when": "Đầu tiêu đề tông ấm",
+   "placement": "góc trên trái của cụm chữ 'Glowing Mood'",
+   "from": "992cc4 / 룩 2 글로잉무드 / 문안 / 꽃",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bloom_pink",
+   "name": "Vệt màu nước loang sắc hồng",
+   "type": "texture",
+   "asset": "assets/ed_watercolor__element__texture_bloom_pink.webp",
+   "desc": "Vệt màu nước hồng viền loang ướt có hạt mịn, cố định độ mờ 71%.",
+   "spec": "427×756 px @1000; co giãn tự do trong khoảng rộng 300–700 px; có thể xoay ±15°.",
+   "when": "Trang trí nền, các góc và phía sau ảnh tổng thể dòng sản phẩm",
+   "placement": "Tràn khỏi mép khung vẽ, phía sau chữ",
+   "from": "992cc4 / 02에디션소구 / 배경 / 레이어 72",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bloom_peach",
+   "name": "Vệt màu nước loang sắc đào",
+   "type": "texture",
+   "asset": "assets/ed_watercolor__element__texture_bloom_peach.webp",
+   "desc": "Vệt màu đào có viền loang sắc bên trái (cố định độ mờ 64%).",
+   "spec": "449×935 @1000",
+   "when": "Trang trí nền đối diện bông hoa hồng",
+   "placement": "góc trên phải / mép phải",
+   "from": "992cc4 / 02에디션소구 / 배경 / 레이어 73",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "wash_cool",
+   "name": "Lớp loang màu hồng tông lạnh",
+   "type": "texture",
+   "asset": "assets/ed_watercolor__element__texture_wash_cool.webp",
+   "desc": "Mảng loang hồng dịu cỡ lớn có viền sắc tố, độ mờ 80 % cố định sẵn",
+   "spec": "1010×1484 @1000",
+   "when": "Phía sau phần Blooming Mood (tông lạnh)",
+   "placement": "nửa phải, tràn qua mép phải",
+   "from": "992cc4 / 룩 1 블루밍무드 / 쿨수채화",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "wash_warm",
+   "name": "Lớp loang màu hồng đào tông ấm",
+   "type": "texture",
+   "asset": "assets/ed_watercolor__element__texture_wash_warm.webp",
+   "desc": "Mảng màu loang tông ấm dáng dọc có mép xé bên trái.",
+   "spec": "681×1624 @1000",
+   "when": "Phía sau phần Glowing Mood (tông ấm)",
+   "placement": "Phía trái, tràn qua mép trái",
+   "from": "992cc4 / 룩 2 글로잉무드 / 웜수채화",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "card_look_item",
+   "name": "Thẻ Look Item hiệu ứng kính mờ",
+   "type": "card",
+   "asset": "assets/ed_watercolor__element__card_look_item.webp",
+   "desc": "Thẻ bo góc trắng bản rộng, độ trắng 80% với viền làm mờ (feathered), tạo hiệu ứng kính mờ trên nền màu loang.",
+   "spec": "911×142 @1000 → 984×153 @1080; bo góc ≈ 20; bên trong: chữ Look Item bên trái (x+56), vạch chia dọc 1 px #393435 tại x+310 (cao 42 px), danh sách sản phẩm dạng card-list bên phải",
+   "when": "Dưới hàng sản phẩm của mỗi mood",
+   "placement": "Cuối phân vùng look, chừa lề hai bên 50 px",
+   "from": "992cc4 / 룩 1 블루밍무드 / 룩아이템명 / 사각형 3 (+ 모양 2 divider [359,5855,363,5897])",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_new_olive",
+   "name": "Nhãn NEW màu xanh ô liu",
+   "type": "pill",
+   "asset": "assets/ed_watercolor__element__pill_new_olive.webp",
+   "desc": "Hình chữ nhật phẳng màu ô-liu, góc vuông, chữ NEW đậm bản rộng màu trắng",
+   "spec": "119×57 ở khổ 1000 → 129×62 ở khổ 1080; nền #BDB862; chữ SVN-Univers Extended Bold 28 px trắng căn giữa. Bản nhỏ: 51×25 chữ 10.7 px (bản đồ màu), 73×36 chữ 15.6 px (lưới chip màu)",
+   "when": "Trên ô màu/chip tông mới (toàn bộ tông Watercolor đều là NEW)",
+   "placement": "Sát góc trên bên phải của ô",
+   "from": "4115b9 / 고명도 / 20 / 사각형 28 + NEW @bbox[379,8505,498,8562] (cropped from the group export)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_tile_gt",
+   "name": "Ô màu GT (ảnh môi + khối màu)",
+   "type": "card",
+   "asset": "assets/ed_watercolor__element__card_shade_tile_gt20.webp",
+   "desc": "Ô dọc: 57% phía trên là ảnh cận môi, 43% phía dưới là khối màu hiệu ứng bóng nhẹ kèm '#20 Petal' kiểu Times + chú thích tiếng Việt màu trắng, chip NEW màu ô-liu ở góc trên bên phải.",
+   "spec": "446×575 px @1000 → 482×621 px; đặt hai ô cạnh nhau với khoảng cách 5 px.",
+   "when": "Trình bày màu trên trang dòng sản phẩm (GT)",
+   "placement": "theo cặp, căn giữa",
+   "from": "4115b9 / 고명도 / 20 (and 21 → assets/ed_watercolor__element__card_shade_tile_gt21.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_tile_dc",
+   "name": "Ô màu DC (ảnh má hồng + mảng màu)",
+   "type": "card",
+   "asset": "assets/ed_watercolor__element__card_shade_tile_dc11.webp",
+   "desc": "Ô ngang: ảnh da má chiếm 57 % bên trái; khối màu bên phải kèm vệt má hồng chéo, '#11 / Downy Petal' font Univers Extended trắng + ghi chú tiếng Việt, chip NEW màu ô-liu ở góc trên phải",
+   "spec": "899×311 @1000 → 971×336; xếp chồng theo chiều dọc, khoảng cách 13 px",
+   "when": "Trình bày màu trên trang dòng sản phẩm (DC)",
+   "placement": "Toàn chiều rộng vùng nội dung",
+   "from": "6c330b / 포인트2 / 컬러차트 / 컬러 / 11 (and 12 → assets/ed_watercolor__element__card_shade_tile_dc12.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "color_chip_gt",
+   "name": "Thẻ chip màu GT",
+   "type": "card",
+   "asset": "assets/ed_watercolor__element__card_color_chip_gt20.webp",
+   "desc": "Thẻ trắng nhỏ gồm tên màu font Times đồng màu với shade, ô swatch vuông hiệu ứng bóng và chip NEW đặt chồng lên góc trên bên phải ô swatch.",
+   "spec": "173×218 @1000 → 187×235; lưới 5 cột mỗi hàng, khoảng cách 4 px.",
+   "when": "Bảng toàn bộ dải màu",
+   "placement": "lưới (grid)",
+   "from": "4115b9 / 그룹 1 / 컬러칩 / 20",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "family_lineup",
+   "name": "Ảnh chụp nhóm bộ sưu tập phiên bản giới hạn",
+   "type": "frame",
+   "asset": "assets/ed_watercolor__element__photo_family_lineup.webp",
+   "desc": "Ảnh nhóm sản phẩm chính thức (bảng mắt 04/05, má hồng, son tint, kẻ mắt) trên nền hồng chuyển trắng sẵn có; mép trên/dưới mờ dần thành trong suốt nhưng hai mép trái/phải vẫn đặc",
+   "spec": "1339×1038 ở khổ 1000; sản phẩm nằm trong vùng x 7–95%, y 33–75% của ảnh; luôn mask cả 4 cạnh (CSS mask linear 90° 0/7/93/100% giao với 180° 0/28/82/100%) để không lộ khung chữ nhật; đặt trên nền #F9F7F8 hoặc lớp glow nhẹ bên dưới chữ, tuyệt đối không đặt trên nền tối",
+   "when": "Mở đầu / ảnh bìa khi cần hiển thị đầy đủ tất cả các dòng",
+   "placement": "Căn giữa dưới THE COLOR of BLOOM",
+   "from": "992cc4 / 02에디션소구 / 배경 / 에디션 단체",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "model_cool",
+   "name": "Ảnh chân dung người mẫu Blooming Mood",
+   "type": "frame",
+   "asset": "assets/ed_watercolor__element__photo_model_cool.webp",
+   "desc": "Ảnh người mẫu chính thức, makeup hồng lạnh; phần đáy mờ dần nhưng hàng cuối vẫn còn ~35 % alpha; bị cắt gắt tại vùng x 0–190 (gờ ngang ở y 54 %) — luôn đẩy vùng x 0–190 ra khỏi mép trái và cho phần đáy tràn qua mép canvas",
+   "spec": "1140×1743 ở khổ 1000; mốc tỷ lệ khuôn mặt (theo chiều cao ảnh): đỉnh tóc 3%, mắt 25%, môi 40%, cằm 47%, vai 55–65%; vùng ngang: mặt x 30–75%, tóc x 15–90%. Tuyệt đối không đặt chữ hoặc thẻ phía trên đường cằm; ví dụ: rộng 800 tại left -180, top 545 (cằm ≈ y 1120 trên canvas), làm mờ dần phần đáy bằng CSS mask 70→100%",
+   "when": "Các phần look tông lạnh",
+   "placement": "Bên trái, dưới dòng chữ Blooming Mood căn phải",
+   "from": "992cc4 / 룩 1 블루밍무드 / 레이어 67",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "model_warm",
+   "name": "Ảnh chân dung mẫu Glowing Mood",
+   "type": "frame",
+   "asset": "assets/ed_watercolor__element__photo_model_warm.webp",
+   "desc": "Cùng người mẫu, makeup tông đào ấm, áo thun trắng; làm mờ dần phần đáy.",
+   "spec": "1127×1365 @1000",
+   "when": "Các phần warm look",
+   "placement": "bên phải, bên dưới cụm chữ Glowing Mood căn trái",
+   "from": "992cc4 / 룩 2 글로잉무드 / 레이어 74",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "products",
+   "name": "Ảnh tách nền sản phẩm (Nukki)",
+   "type": "sticker",
+   "asset": "assets/ed_watercolor__product__lep05_blooming_drawing.webp",
+   "desc": "Mỗi màu một ảnh tách nền: chai gt20/gt21, bảng mắt lep04/lep05 (dáng khay họa sĩ, nắp mở nhìn ngang mép), bút chì lage21–24, hộp phấn dc11/dc12; file: ed_watercolor__product__<line><code>_<slug>.png",
+   "spec": "Ở các hàng look, dùng Drop Shadow Multiply #633C3C opacity 15% (DC 10%), góc -139°, distance 3, size 8; chiều cao @1000: palette 213, cheek 203, tint 236, liner 230",
+   "when": "Mọi bố cục",
+   "placement": "thứ tự hàng — tông lạnh: palette 05 → cheek 12 → tint 21 → liners; tông ấm: palette 04 → cheek 11 → tint 20 → liners",
+   "from": "992cc4 / 룩 1 블루밍무드 / 누끼 (positions) + SYNDICATION/*/Nukki (files)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_textures",
+   "name": "Chất liệu swatch",
+   "type": "texture",
+   "asset": "assets/ed_watercolor__texture__gt21_bloom.webp",
+   "desc": "Ảnh tách nền (Nukki) vệt swatch cho mã gt20/21, dc11/12, lep04/05 (≤640 px).",
+   "spec": "Đặt phía sau sản phẩm hoặc bên trong khối màu ở opacity 60–100%",
+   "when": "Trình bày màu",
+   "placement": "Phía sau sản phẩm tương ứng",
+   "from": "SYNDICATION/*/Nukki/*watercolor-edition*__texture*",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu Việt hóa sẵn dùng (WATERCOLOR EDITI)",
+   "type": "bar",
+   "asset": "assets/ed_watercolor__element__kit_shade_index_bar.webp",
+   "svg": "assets/ed_watercolor__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh mã màu Swiss 1.2 px kèm viên swatch 45° (SVG sẵn dùng) bổ trợ kho element HQ khi cần xuất nhanh bài swatch tiếng Việt.",
+   "spec": "Góc vuông 0 px, đọc rõ trên màn hình di động.",
+   "when": "Gắn mã màu trên Feed swatch hoặc ảnh SKU mà không cần sửa chữ Hàn",
+   "placement": "Chân khung ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "intro_title_stack",
+   "name": "Intro: ảnh mẫu, tiếp theo là cụm tiêu đề căn giữa",
+   "format": "9x16",
+   "ref": "refs/ed_watercolor__ref__intro_hero_title.webp",
+   "zones": [
+    {
+     "name": "Ảnh người mẫu (nét cọ, loang màu nước)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.7195,
+     "px": [
+      0,
+      0,
+      1000,
+      1744
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh người mẫu chính thức, chuyển mờ hòa vào nền giấy"
+    },
+    {
+     "name": "Dấu hoa thị hình hoa",
+     "x": 0.472,
+     "y": 0.7459,
+     "w": 0.048,
+     "h": 0.0198,
+     "px": [
+      472,
+      1808,
+      48,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element flower_asterisk"
+    },
+    {
+     "name": "dòng dẫn (lead)",
+     "x": 0.18,
+     "y": 0.7756,
+     "w": 0.64,
+     "h": 0.0396,
+     "px": [
+      180,
+      1880,
+      640,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "2 dòng, kiểu chữ lead"
+    },
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.336,
+     "y": 0.8284,
+     "w": 0.312,
+     "h": 0.0231,
+     "px": [
+      336,
+      2008,
+      312,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tô sắc xuân"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.04,
+     "y": 0.8812,
+     "w": 0.92,
+     "h": 0.0363,
+     "px": [
+      40,
+      2136,
+      920,
+      88
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering watercolor_edition"
+    },
+    {
+     "name": "Danh sách dòng",
+     "x": 0.258,
+     "y": 0.9406,
+     "w": 0.484,
+     "h": 0.0198,
+     "px": [
+      258,
+      2280,
+      484,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chú thích (danh sách dòng)"
+    }
+   ],
+   "rules": [
+    "Căn giữa toàn bộ theo cùng một trục",
+    "Chỉ sử dụng một màu nhấn duy nhất (#DFB0C0) trong toàn cụm xếp chồng",
+    "Giữ phần nền giấy lộ rõ xung quanh cụm thẻ xếp chồng"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2424
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2384
+    ]
+   },
+   "ref_size": [
+    661,
+    1600
+   ]
+  },
+  {
+   "id": "look_section",
+   "name": "Mood look: cụm tiêu đề + nội dung, ảnh mẫu, hàng sản phẩm, thẻ Look Item",
+   "format": "9x16",
+   "ref": "refs/ed_watercolor__ref__look1_blooming_cool.webp",
+   "zones": [
+    {
+     "name": "Cụm chữ mood",
+     "x": 0.3778,
+     "y": 0.0417,
+     "w": 0.563,
+     "h": 0.0792,
+     "px": [
+      408,
+      80,
+      608,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Lettering blooming_mood_for_cool (tông cool ở bên phải; tông warm đối xứng sang trái)"
+    },
+    {
+     "name": "Nội dung mô tả mood",
+     "x": 0.3333,
+     "y": 0.1417,
+     "w": 0.6074,
+     "h": 0.0625,
+     "px": [
+      360,
+      272,
+      656,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nội dung mood, giữ cùng căn lề"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.0,
+     "y": 0.2083,
+     "w": 0.9333,
+     "h": 0.7917,
+     "px": [
+      0,
+      400,
+      1008,
+      1520
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "thành phần model_cool, nền wash_cool phía sau"
+    },
+    {
+     "name": "hàng sản phẩm",
+     "x": 0.3778,
+     "y": 0.7917,
+     "w": 0.563,
+     "h": 0.1167,
+     "px": [
+      408,
+      1520,
+      608,
+      224
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng màu, má hồng, son tint và kẻ mắt có đổ bóng mềm",
+     "layer_note": "L2 đặt trên: model (L0)"
+    },
+    {
+     "name": "Thẻ sản phẩm theo Look",
+     "x": 0.0519,
+     "y": 0.925,
+     "w": 0.9111,
+     "h": 0.0708,
+     "px": [
+      56,
+      1776,
+      984,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Thành phần card_look_item + chữ look_item + danh sách thẻ",
+     "layer_note": "L1 đặt trên: model (L0)"
+    }
+   ],
+   "rules": [
+    "Look tông lạnh: chữ và sản phẩm đặt bên phải; look tông ấm: đặt bên trái",
+    "Sản phẩm có thể đặt chồng lên phần thân dưới của người mẫu, không che mặt",
+    "Danh sách trên thẻ ghi tên đầy đủ từng sản phẩm trong hàng"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    788,
+    1600
+   ]
+  },
+  {
+   "id": "line_header",
+   "name": "Header trang dòng sản phẩm: NEW Color + tên dòng + hashtag trên nền ửng hồng đào",
+   "format": "4x5",
+   "ref": "refs/ed_watercolor__ref__gt_new_color_header.webp",
+   "zones": [
+    {
+     "name": "Màu mới (NEW Color)",
+     "x": 0.3333,
+     "y": 0.1481,
+     "w": 0.3111,
+     "h": 0.0474,
+     "px": [
+      360,
+      200,
+      336,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "lettering new_color"
+    },
+    {
+     "name": "tên dòng sản phẩm",
+     "x": 0.2556,
+     "y": 0.2193,
+     "w": 0.4889,
+     "h": 0.0593,
+     "px": [
+      276,
+      296,
+      528,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên dòng trên trang phiên bản"
+    },
+    {
+     "name": "hashtag",
+     "x": 0.0444,
+     "y": 0.3319,
+     "w": 0.9111,
+     "h": 0.0296,
+     "px": [
+      48,
+      448,
+      984,
+      40
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "hashtags #E2A6BA"
+    },
+    {
+     "name": "Sản phẩm chủ đạo",
+     "x": 0.1481,
+     "y": 0.4504,
+     "w": 0.7037,
+     "h": 0.5496,
+     "px": [
+      160,
+      608,
+      760,
+      742
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Sản phẩm kèm swatch tương ứng, nền chuyển sắc phần đầu trang dòng sản phẩm"
+    }
+   ],
+   "rules": [
+    "Dải chuyển sắc phần đầu: #F6EAEC → #FDE0F4 → #FFEAEE",
+    "Chỉ dùng màu ô-liu riêng cho nhãn NEW Color"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1300
+   ]
+  },
+  {
+   "id": "shade_tiles",
+   "name": "Ô màu kèm chip NEW xanh olive",
+   "format": "1x1",
+   "ref": "refs/ed_watercolor__ref__gt_shade_tiles.webp",
+   "zones": [
+    {
+     "name": "ô (tile) 1",
+     "x": 0.05,
+     "y": 0.1,
+     "w": 0.4425,
+     "h": 0.8,
+     "px": [
+      80,
+      120,
+      708,
+      960
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element shade_tile_gt (20)"
+    },
+    {
+     "name": "ô (tile) 2",
+     "x": 0.5075,
+     "y": 0.1,
+     "w": 0.4425,
+     "h": 0.8,
+     "px": [
+      812,
+      120,
+      708,
+      960
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element shade_tile_gt (21)"
+    }
+   ],
+   "rules": [
+    "Màu tông ấm bên trái, màu tông lạnh bên phải",
+    "Đặt chip NEW sát góc trên bên phải của mỗi ô."
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "detail_wide",
+    "canvas": [
+     1600,
+     1200
+    ],
+    "columns": 12,
+    "col_width": 104,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 44,
+     "bottom": 48,
+     "left": 44
+    },
+    "baseline": 8,
+    "safe_zone": [
+     44,
+     48,
+     1556,
+     1152
+    ]
+   },
+   "ref_size": [
+    1000,
+    750
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Bộ bốn dòng sản phẩm đặt cùng nhau: chai Glow Tint (thủy tinh vuông, nắp cao) 20/21, Last Eye Palette dạng hộp bảng pha màu 04/05, bút kẻ mắt mảnh Last Auto Gel Eyeliner 21–24, hộp phấn vuông Downy Cheek 11/12; bóng đổ multiply mềm",
+  "model": "Cùng một người mẫu trẻ Hàn Quốc xuyên suốt các dòng, mặc áo thun trắng hoặc áo hai dây, da căng bóng, trang điểm kiểu màu nước (hồng cho tông lạnh, đào cho tông ấm); cầm cọ vẽ trong ảnh hero",
+  "background": "giấy màu nước trắng với vết loang hồng/đào viền ẩm và ánh xanh vàng nhẹ; tuyệt đối không dùng nền màu bệt bão hòa",
+  "light": "Ánh sáng ban ngày dịu sáng, high-key",
+  "props": "Cọ vẽ và loang màu nước; không dùng ảnh chụp hoa — họa tiết hoa chỉ là dấu hoa thị vẽ tay nhỏ"
+ },
+ "copy_voice": "Nhẹ, thơ, mùa xuân: câu ngắn 1–2 dòng, ẩn dụ màu nước – bức tranh – nở hoa (“Tô sắc xuân”, “lớp chồng lớp”, “bung nở”). Giữ tiếng Anh cho Watercolor Edition, Blooming Mood, Glowing Mood, Look Item, NEW Color, tên màu. Được dùng claim có trong thiết kế HQ gốc (dịch sang tiếng Việt theo catalog TSV); không tự thêm claim ngoài nguồn HQ.",
+ "do": [
+  "Thể hiện rõ cặp đối lập tông lạnh và tông ấm (hồng vs đào) khi cả hai sắc thái cùng xuất hiện.",
+  "Giữ các bông hoa tràn ra ngoài mép khung hình.",
+  "Chỉ dùng màu xanh ô-liu cho nhãn NEW / NEW Color.",
+  "Ghi danh sách sản phẩm theo đúng tên màu trong facts.json.",
+  "Giữ nhiều khoảng trắng nền giấy xung quanh phần chữ."
+ ],
+ "dont": [
+  "Không dùng nền tối hoặc nền có độ bão hòa màu cao.",
+  "không đặt cụm warm bên phải hoặc cụm cool bên trái",
+  "Không sử dụng dòng outro tiếng Hàn '수채화 Edition' trong các thiết kế tại Việt Nam.",
+  "không sao chép lỗi chính tả gốc 'DOWNEY CHEEK' hoặc ký tự gạch ' l '",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không dùng hình tròn CSS phẳng để thay thế cho các file PNG hiệu ứng màu nước."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ed_watercolor__ref__intro_hero_title.webp",
+   "shows": "hero model with brush, flower asterisk, lead, Tô sắc xuân, Watercolor Edition title, line list (y 0–2420)"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__family_color_of_bloom.webp",
+   "shows": "Ảnh nhóm cả dòng với hoa hồng/đào, tiêu đề 'THE COLOR of BLOOM' và đoạn mô tả"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__look1_blooming_cool.webp",
+   "shows": "Mục Blooming Mood for COOL: cụm chữ căn phải, ảnh người mẫu, hàng sản phẩm, thẻ Look Item"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__look2_glowing_warm.webp",
+   "shows": "Mục Glowing Mood for WARM: bố cục gương căn lề trái"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__gt_new_color_header.webp",
+   "shows": "Header trang GT: nhãn NEW Color, chữ Glow Tint, các hashtag và thỏi son kèm vệt màu hồng"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__gt_shade_tiles.webp",
+   "shows": "Ô màu GT #20/#21 kèm nhãn NEW màu xanh ô liu"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__gt_color_chips.webp",
+   "shows": "Lưới ô màu GT có nhãn NEW trên màu 20/21"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__gt_outro.webp",
+   "shows": "Phần kết có người mẫu và chữ '수채화 Edition' (bản tiếng Hàn — chỉ tham khảo)"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__dc_new_color_header.webp",
+   "shows": "Header trang Downy Cheek kèm nhãn NEW Color"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__dc_shade_tiles.webp",
+   "shows": "Ô màu ngang DC #11/#12 kèm nhãn NEW"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__lep_glow_drawing.webp",
+   "shows": "Mục LEP 04/ GLOW DRAWING (nắp màu đào, ô ảnh mắt, swatch)"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__lep_blooming_drawing.webp",
+   "shows": "Mục LEP 05/ BLOOMING DRAWING (nắp màu hồng)"
+  },
+  {
+   "file": "refs/ed_watercolor__ref__lage_intro_liner.webp",
+   "shows": "Trang riêng LAGE Watercolor: người mẫu cầm cọ, logo trắng"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering watercolor_edition",
+    "lettering look_item",
+    "element flower_asterisk",
+    "element bloom_pink",
+    "element bloom_peach",
+    "element wash_cool",
+    "element wash_warm",
+    "element card_look_item",
+    "element pill_new_olive",
+    "products lep04/05, dc11/12, gt20/21, lage21–24"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering blooming_mood_for_cool",
+    "lettering look_item",
+    "element model_cool",
+    "element wash_cool",
+    "element bloom_pink",
+    "element card_look_item",
+    "element flower_asterisk",
+    "products lep05, dc12, gt21, lage23/24"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Catalog (TSV + facts.json) puts Last Auto Gel Eyeliner 21 Mute Brown, 22 Peach Pastel, 23 Pink Pastel, 24 Rosy Pastel in the edition — the unit uses these. The source Look Item lists also name 'LAST AUTO GEL EYELINER MINI #M11 #M13 #M22 #M23 #M24': are these Mini codes separate SKUs, and may they appear in VN copy?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Intro layer names swap the cheek shades (룩 1 '11다우니블룸' next to text '#12'; 룩 2 '12다우니페탈' next to '#11'); DC page also uses '11다우니블룸_제형' inside tile 12. Unit follows facts.json + VN text (11 Downy Petal warm, 12 Downy Bloom cool) — please confirm.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "LEP page titles say '04/ GLOW DRAWING' while facts.json says '04 Glowing Drawing'. Which spelling is official for VN copy?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "ROUGHNECKS (mood titles, Look Item, 'of', 'for') is not in the font catalog; lettering ships as PNG and DFVN Menata is the VN substitute. Is a licensed ROUGHNECKS file available?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Pretendard (all VN body) is not in the kit; Be Vietnam Pro is used. OK?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "LAGE has only one Watercolor JPG and no PSB; the line's own Watercolor page (if any) was not found.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "GWP folder has no Watercolor items.",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "VN Shopee/TikTok product titles for the edition were not in the sources; aliases use the catalog TSV names and VN shade descriptions only.",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Watercolor Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Nền giấy màu nước trắng ngà (#F9F7F8) với các mảng màu loang viền ướt mềm mại tông hồng, đào và xanh vàng nhạt.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #DB8175 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Watercolor Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Watercolor Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Watercolor Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

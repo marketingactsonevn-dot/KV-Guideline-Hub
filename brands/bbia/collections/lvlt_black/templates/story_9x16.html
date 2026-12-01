@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>lvlt_black story 9x16 — coming soon teaser</title>
+<style>
+@font-face{font-family:"Bask";font-weight:400;src:url("../../../fonts/SFUBaskervilleBookRegular.TTF")}
+html,body{margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:"Bask",serif;background:#0A0605}
+/* two wall planes, door gap in the middle (full height) */
+.wallL{position:absolute;left:0;top:0;width:470px;height:980px;background:linear-gradient(90deg,#0A0605 0%,#110B0B 70%,#1A0E0E 100%)}
+.wallR{position:absolute;left:610px;top:0;width:470px;height:980px;background:linear-gradient(270deg,#070403 0%,#0A0605 70%,#140A0A 100%)}
+.gap{position:absolute;left:470px;top:0;width:140px;height:980px;
+ background:linear-gradient(90deg,#904A48 0%,#5C1A1B 6%,#2A0C0C 30%,#200909 70%,#5C1A1B 94%,#904A48 100%)}
+.gapglow{position:absolute;left:360px;top:0;width:360px;height:980px;
+ background:radial-gradient(ellipse 180px 640px at 50% 62%,rgba(183,55,52,.30) 0%,rgba(92,26,27,.14) 50%,rgba(10,6,5,0) 100%)}
+/* glossy floor: red spill + vertical reflection of the door light, to the bottom edge */
+.floor{position:absolute;left:0;top:980px;width:1080px;height:940px;background:linear-gradient(180deg,#120707 0%,#0A0605 40%,#050303 100%)}
+.spill{position:absolute;left:0;top:880px;width:1080px;height:520px;
+ background:radial-gradient(ellipse 440px 150px at 540px 110px,#B73734 0%,#5C1A1B 45%,rgba(10,6,5,0) 78%)}
+.reflect{position:absolute;left:450px;top:980px;width:180px;height:940px;
+ background:linear-gradient(180deg,rgba(144,74,72,.6) 0%,rgba(92,26,27,.34) 40%,rgba(92,26,27,.16) 75%,rgba(10,6,5,0) 100%);filter:blur(8px)}
+.horizon{position:absolute;left:0;top:979px;width:1080px;height:2px;background:linear-gradient(90deg,rgba(144,74,72,0) 10%,rgba(144,74,72,.7) 50%,rgba(144,74,72,0) 90%)}
+.vign{position:absolute;inset:0;background:radial-gradient(ellipse 760px 1100px at 540px 900px,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+.logo{position:absolute;left:486px;top:306px;width:108px}
+.coming{position:absolute;left:350px;top:372px;width:380px}
+.copy{position:absolute;left:120px;top:540px;width:768px;text-align:center;font-size:28px;line-height:1.55;letter-spacing:.06em;text-transform:uppercase;color:#696A6F}
+.copy em{font-style:normal;color:#A3282A}
+/* five tubes standing on the glossy floor in front of the door; group 196–884 (688 px), bottoms on y 1236 */
+.p{position:absolute;filter:drop-shadow(0 0 16px rgba(224,150,151,.22))}
+.ref{position:absolute;transform:scaleY(-1);opacity:.16;filter:blur(1px)}
+
+html{overflow:hidden;background:#0A0605;}
+</style></head><body>
+<div class="wallL"></div><div class="wallR"></div><div class="gap"></div><div class="gapglow"></div>
+<div class="floor"></div><div class="spill"></div><div class="reflect"></div><div class="horizon"></div>
+<img class="ref" src="../assets/lvlt_black__product__01_extra_pure.webp" style="left:202px;top:1236px;height:490px" alt="">
+<img class="ref" src="../assets/lvlt_black__product__14_chill_boss.webp" style="left:348px;top:1236px;height:540px" alt="">
+<img class="ref" src="../assets/lvlt_black__product__02_extra_bounce.webp" style="left:494px;top:1236px;height:580px" alt="">
+<img class="ref" src="../assets/lvlt_black__product__24_trendy_note.webp" style="left:648px;top:1236px;height:540px" alt="">
+<img class="ref" src="../assets/lvlt_black__product__39_feign_longing.webp" style="left:802px;top:1236px;height:490px" alt="">
+<img class="p" src="../assets/lvlt_black__product__01_extra_pure.webp" style="left:202px;top:746px;height:490px" alt="01 Extra Pure">
+<img class="p" src="../assets/lvlt_black__product__14_chill_boss.webp" style="left:348px;top:696px;height:540px" alt="14 Chill Boss">
+<img class="p" src="../assets/lvlt_black__product__02_extra_bounce.webp" style="left:494px;top:656px;height:580px" alt="02 Extra Bounce">
+<img class="p" src="../assets/lvlt_black__product__24_trendy_note.webp" style="left:648px;top:696px;height:540px" alt="24 Trendy Note">
+<img class="p" src="../assets/lvlt_black__product__39_feign_longing.webp" style="left:802px;top:746px;height:490px" alt="39 Feign Longing">
+<div class="vign"></div>
+<img class="logo" src="../../../brand/assets/bbia__logo__white.webp" alt="BBIA">
+<img class="coming" src="../assets/lvlt_black__lettering__coming_soon_silver.webp" alt="COMING SOON">
+<div class="copy">Behind the door lies a <em>new secret.</em><br>The Secret is almost yours</div>
+</body></html>

@@ -1,0 +1,1740 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "rgt_24ss_raw_glow",
+ "name": "24' S/S Raw Glow Collection",
+ "product_type": "lip tint",
+ "use_when": "Thiết kế cho 24' S/S Raw Glow Collection của hince Raw Glow Gel Tint (màu R001–R007) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+ "aliases": [
+  "24' S/S Raw Glow Collection",
+  "24SS",
+  "24 S/S",
+  "2024 S/S",
+  "hince 2024 S/S Raw Glow Collection",
+  "Raw Glow Collection",
+  "BST Raw Glow 2024",
+  "raw glow 24ss",
+  "RAW SUNLIT",
+  "RAW FLUTTER",
+  "R001 Bare",
+  "R002 Raw Rose",
+  "R003 Rawpricot",
+  "R004 Fever",
+  "R005 Hibiscus",
+  "R006 Raw Grape",
+  "R007 Chill"
+ ],
+ "applies_to_lines": [
+  "rgt"
+ ],
+ "shades": [
+  {
+   "code": "R001",
+   "name": "Bare",
+   "hex": "#C86D5F",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)",
+   "undertone": "Neutral",
+   "desc_vn": "Màu be trung tính",
+   "desc_vn_from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 1 보더리스 / 01  BARE",
+   "band_hex": "#CC7063",
+   "band_hex_from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R001_Bare_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "chart_label_hex": "#D87767",
+   "chart_label_hex_from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R001 Bare",
+   "best": null
+  },
+  {
+   "code": "R002",
+   "name": "Raw Rose",
+   "hex": "#C04647",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)",
+   "undertone": "Warm",
+   "desc_vn": "Màu hồng ấm",
+   "desc_vn_from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 2 엠비언트 / 02  RAW ROSE",
+   "band_hex": "#A23538",
+   "band_hex_from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R002_Raw_Rose_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "chart_label_hex": "#E74948",
+   "chart_label_hex_from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R002 Raw Rose",
+   "best": "WARM BEST"
+  },
+  {
+   "code": "R003",
+   "name": "Rawpricot",
+   "hex": "#ED5848",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)",
+   "undertone": "Warm",
+   "desc_vn": "Màu cam đào sáng",
+   "desc_vn_from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 3 레어 모먼트 / 03  RAWPRICOT",
+   "band_hex": "#D2443C",
+   "band_hex_from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R003_Rawpricot_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "chart_label_hex": "#D2453C",
+   "chart_label_hex_from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R003 Rawpricot",
+   "best": null
+  },
+  {
+   "code": "R004",
+   "name": "Fever",
+   "hex": "#CC2939",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)",
+   "undertone": "Neutral",
+   "desc_vn": "Màu đỏ thuần",
+   "desc_vn_from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 1 보더리스 복사 / 04  FEVER",
+   "band_hex": "#CC2939",
+   "band_hex_from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R004_Fever_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "chart_label_hex": "#CB2938",
+   "chart_label_hex_from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R004 Fever",
+   "best": null
+  },
+  {
+   "code": "R005",
+   "name": "Hibiscus",
+   "hex": "#E22A51",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)",
+   "undertone": "Cool",
+   "desc_vn": "Màu hồng neon",
+   "desc_vn_from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 2 엠비언트 복사 / 05  HIBISCUS",
+   "band_hex": "#EE3C69",
+   "band_hex_from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R005_Hibiscus_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "chart_label_hex": "#D61D46",
+   "chart_label_hex_from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R005 Hibiscus",
+   "best": null
+  },
+  {
+   "code": "R006",
+   "name": "Raw Grape",
+   "hex": "#A84258",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)",
+   "undertone": "Cool",
+   "desc_vn": "Màu hồng nho tím nhạt",
+   "desc_vn_from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 3 레어 모먼트 복사 / 06  RAW GRAPE",
+   "band_hex": "#AB4158",
+   "band_hex_from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R006_Raw_Grape_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "chart_label_hex": "#AA4259",
+   "chart_label_hex_from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R006 Raw Grape",
+   "best": "COOL BEST"
+  },
+  {
+   "code": "R007",
+   "name": "Chill",
+   "hex": "#A32B43",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)",
+   "undertone": "Cool",
+   "desc_vn": "Màu mận rượu vang",
+   "desc_vn_from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 3 레어 모먼트 복사 2 / 07  CHILL",
+   "band_hex": "#9F2741",
+   "band_hex_from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R007_Chill_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "chart_label_hex": "#841E34",
+   "chart_label_hex_from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R007 Chill",
+   "best": null
+  }
+ ],
+ "shades_note": "Launch collection of the line (R001-R007). WARM BEST = R002 Raw Rose, COOL BEST = R006 Raw Grape (Long 04, Short 3). Shade code is written 'R002' on SKU/chart tiles and '02' on Description rows and look credits.",
+ "story": "hince 2024 S/S Raw Glow Collection được lấy cảm hứng từ một khoảnh khắc thoáng qua của một nguyên liệu thô lấp lánh dưới tia sáng. Các hiệu ứng phát sáng trong suốt nhẹ nhàng đến từ các thành phần dưỡng chất dành riêng cho Môi & Má. Hãy đi tìm vẻ đẹp thuần khiết nhất của bạn.",
+ "mood_keywords": [
+  "mộc mạc, tự nhiên",
+  "Ánh nắng tự nhiên",
+  "Rung rinh nhẹ nhàng",
+  "Trong mọng kiểu thạch",
+  "bóng mượt",
+  "ửng hồng",
+  "tươi mới",
+  "mùa Xuân - Hè",
+  "tông ấm vs tông lạnh"
+ ],
+ "signature": [
+  "Chữ thạch hồng rose RAW GLOW (file PNG gốc của dòng) trải ngang phần trên ảnh cận mặt người mẫu tông hồng dịu, chiếm khoảng 0.88 chiều rộng (Long 01)",
+  "Bảy hàng shade R001–R007: ảnh cận môi bóng bên trái, thẻ kết cấu gel cùng màu shade bên phải với chữ '0N NAME' font Constantia + mô tả sắc độ tiếng Việt (Long 04)",
+  "Phối cặp tông ấm & tông lạnh: WARM BEST = 02 Raw Rose, COOL BEST = 06 Raw Grape kèm huy hiệu tròn trắng, cùng 2 look RAW SUNLIT cho TÔNG ẤM (#E98B8C) / RAW FLUTTER cho TÔNG LẠNH (#C56B7D) (Long 06).",
+  "Colour chart of 3D jelly spheres on LIGHT-DEEP / WARM-COOL axes (Long 04; VN Tông Sáng / Đậm / Ấm / Lạnh in Short 8)",
+  "Đạo cụ nguyên liệu thô: hoa hồng hồng và áo vàng cho look tông ấm, khối cầu hồng bóng cỡ lớn cho look tông lạnh, chùm nho và viên đá lạnh đi kèm sản phẩm",
+  "Chữ 'RAW / GLOW' xếp chồng hiệu ứng ngọc trai trắng trên trang visual (Long 07)."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e",
+   "what": "hero 01 (lettering bbox, collection text, season tag), shade rows 04, axis chart 04, looks 06, section titles 05; all type roles and colours"
+  },
+  {
+   "file": "research/_psd/hince/_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79",
+   "what": "Short 3 Color Chart tile grid (badges top-left) and Short 8 VN axis chart (label colours per shade)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_01_fixed.jpg ... _07.jpg",
+   "what": "flattened Long pages: refs, shade row cards and axis chart card"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_Description_VIE_3.jpg",
+   "what": "Short 3 flattened (ref color_chart_grid_1x1)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R00N_<Name>_Description*.jpg",
+   "what": "7 SKU shade images 800x800: band colours (measured)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki",
+   "what": "product pairs + sphere and smear textures R001-R007"
+  },
+  {
+   "file": "research/hince/hince_raw_glow_gel_tint/facts.json",
+   "what": "collection name, 7 shade codes/names/hex/undertone"
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#E98B8C",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 06 / 선릿 / 그룹 36 / RAW SUNLIT",
+   "use": "warm look title RAW SUNLIT cho TÔNG ẤM"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#C56B7D",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 06 / 플러터 / RAW FLUTTER",
+   "use": "cool look title RAW FLUTTER cho TÔNG LẠNH"
+  },
+  {
+   "role": "chữ",
+   "hex": "#484848",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 05 / 룩 / MAKE UP",
+   "use": "Tiêu đề section, nhãn LOOK và nhãn biểu đồ trên nền sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#393939",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 06 / 선릿 / LIP  |  02 RAW ROSE",
+   "use": "chú thích sản phẩm sử dụng trong look"
+  },
+  {
+   "role": "chữ",
+   "hex": "#FFFFFF",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 01 / 컬렉션 / hince 2024 S/S Raw Glow Collection",
+   "use": "Toàn bộ chữ trên ảnh và thẻ màu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D84740",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 2 엠비언트 / WARM  BEST",
+   "use": "Chữ trên huy hiệu WARM BEST (R002)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#CD5164",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 3 레어 모먼트 복사 / COOL BEST",
+   "use": "Chữ trên huy hiệu COOL BEST (R006)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DA9087",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / 그룹 33 / Tông Sáng",
+   "use": "axis LIGHT / Tông Sáng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#7B2030",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / 그룹 33 / Tông Đậm",
+   "use": "axis DEEP / Tông Đậm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D04539",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / 그룹 33 / Tông Ấm",
+   "use": "axis WARM / Tông Ấm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D51C48",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / 그룹 33 / Tông Lạnh",
+   "use": "axis COOL / Tông Lạnh"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1BFC7",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / 사각형 19 복사 4 (line gradient, same file)",
+   "use": "Nền hồng phấn (kế thừa từ RGT)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCF8F9",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / 사각형 19 복사 4 (line gradient, same file)",
+   "use": "nền gần trắng (kế thừa từ rgt)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D87767",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R001 Bare",
+   "use": "Màu nhãn R001 Bare trên biểu đồ trục"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E74948",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R002 Raw Rose",
+   "use": "Màu nhãn R002 Raw Rose trên biểu đồ trục"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D2453C",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R003 Rawpricot",
+   "use": "Màu nhãn R003 Rawpricot trên biểu đồ trục"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CB2938",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R004 Fever",
+   "use": "Màu nhãn R004 Fever trên biểu đồ trục"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D61D46",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R005 Hibiscus",
+   "use": "Màu nhãn R005 Hibiscus trên biểu đồ trục"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#AA4259",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R006 Raw Grape",
+   "use": "Màu nhãn R006 Raw Grape trên biểu đồ trục"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#841E34",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R007 Chill",
+   "use": "Màu nhãn R007 Chill trên biểu đồ trục"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CC7063",
+   "from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R001_Bare_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "use": "Dải màu SKU R001 Bare (giá trị đo thực tế, không phải màu layer)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#A23538",
+   "from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R002_Raw_Rose_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "use": "Dải màu SKU R002 Raw Rose (giá trị đo thực tế, không phải màu layer)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D2443C",
+   "from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R003_Rawpricot_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "use": "Dải màu SKU R003 Rawpricot (giá trị đo thực tế, không phải màu layer)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CC2939",
+   "from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R004_Fever_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "use": "Dải màu SKU R004 Fever (giá trị đo thực tế, không phải màu layer)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#EE3C69",
+   "from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R005_Hibiscus_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "use": "Dải màu SKU R005 Hibiscus (giá trị đo thực tế, không phải màu layer)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#AB4158",
+   "from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R006_Raw_Grape_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "use": "Dải màu SKU R006 Raw Grape (giá trị đo thực tế, không phải màu layer)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#9F2741",
+   "from": "measured median of the shade band in /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_R007_Chill_Description*.jpg (800x800, y 608-650, x 10-540)",
+   "use": "Dải màu SKU R007 Chill (giá trị đo thực tế, không phải màu layer)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Đầu trang hồng phấn (dạng đường nét)",
+   "stops": [
+    [
+     "#F1BFC7",
+     0
+    ],
+    [
+     "#FCF8F9",
+     77
+    ]
+   ],
+   "angle": 180,
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / 사각형 19 복사 4"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập (hero, trên ảnh)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.6,
+   "tracking": -15,
+   "leading": 1.48,
+   "case": "title (chữ hince luôn viết thường)",
+   "color": "#FFFFFF",
+   "effects": "first line of the hero text block, body follows in Akkurat 34.6 same colour",
+   "sample": "hince 2024 S/S Raw Glow Collection",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 01 / 컬렉션 / hince 2024 S/S Raw Glow Collection"
+  },
+  {
+   "role": "Nội dung hero (trên ảnh)",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.6,
+   "tracking": -15,
+   "leading": 1.48,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "centred block, 2 paragraphs of 2-3 lines",
+   "sample": "Được lấy cảm hứng từ một khoảnh khắc thoáng qua của / một nguyên liệu thô lấp lánh dưới tia sáng",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 01 / 컬렉션 / hince 2024 S/S Raw Glow Collection"
+  },
+  {
+   "role": "Thẻ tag mùa",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24.3,
+   "tracking": -20,
+   "leading": 2.22,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "small tag right-aligned above the hero text block",
+   "sample": "2024 S/S COLLECTION",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 01 / 컬렉션 / 2024 S/S COLLECTION"
+  },
+  {
+   "role": "Tiêu đề hashtag (trên ảnh)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 81.0,
+   "tracking": -25,
+   "leading": 1.13,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "VN line below in Akkurat 54 px tracking -25 leading 1.7",
+   "sample": "RAW GLOW",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 01 / 해시태그 / RAW GLOW Như 1 nụ hôn sắc màu"
+  },
+  {
+   "role": "Dòng hashtag tiếng Việt (trên ảnh)",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54.0,
+   "tracking": -25,
+   "leading": 1.7,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Như 1 nụ hôn sắc màu, / căng mọng và trọn vẹn",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 01 / 해시태그 / RAW GLOW Như 1 nụ hôn sắc màu"
+  },
+  {
+   "role": "Số thứ tự hàng màu",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": -10,
+   "leading": 1.4,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "sits left of the shade name on the same line",
+   "sample": "02",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 2 엠비언트 / 02  RAW ROSE"
+  },
+  {
+   "role": "Tên màu theo hàng",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40.5,
+   "tracking": -10,
+   "leading": 0.93,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "centred on the shade card; font-variant-numeric: lining-nums (brand master: Constantia always lining figures)",
+   "sample": "RAW ROSE",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 2 엠비언트 / 02  RAW ROSE"
+  },
+  {
+   "role": "Mô tả ngắn hàng màu (tiếng Việt)",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24.3,
+   "tracking": -10,
+   "leading": 2.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "under the shade name; the 7 texts are in shades[].desc_vn",
+   "sample": "Màu hồng ấm",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 2 엠비언트 / 02  RAW ROSE"
+  },
+  {
+   "role": "Nhãn look",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": -5,
+   "leading": 2.0,
+   "case": "title",
+   "color": "#484848",
+   "effects": "above the look title",
+   "sample": "LOOK1.",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 06 / 선릿 / LOOK1."
+  },
+  {
+   "role": "Tiêu đề look (tông ấm)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -5,
+   "leading": 0.77,
+   "case": "upper",
+   "color": "#E98B8C",
+   "effects": "'cho TÔNG ẤM' Constantia 27 px same colour right after the title on the baseline",
+   "sample": "RAW SUNLIT",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 06 / 선릿 / 그룹 36 / RAW SUNLITcho TÔNG ẤM"
+  },
+  {
+   "role": "Tiêu đề look (tông lạnh)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -5,
+   "leading": 0.77,
+   "case": "upper",
+   "color": "#C56B7D",
+   "effects": "'cho TÔNG LẠNH' after it (source uses Merriweather-Regular 27 px; kit uses Constantia like the warm look)",
+   "sample": "RAW FLUTTER",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 06 / 플러터 / RAW FLUTTER cho TÔNG LẠNH"
+  },
+  {
+   "role": "Thẻ tag tông màu look",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": -5,
+   "leading": 2.0,
+   "case": "upper",
+   "color": "#C56B7D",
+   "effects": "warm look uses Constantia 27 #E98B8C for 'cho TÔNG ẤM'",
+   "sample": "cho TÔNG LẠNH",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 06 / 플러터 / RAW FLUTTER cho TÔNG LẠNH"
+  },
+  {
+   "role": "Credit của look",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.7,
+   "tracking": -20,
+   "leading": 1.82,
+   "case": "upper",
+   "color": "#393939",
+   "effects": "'LIP' bold + '|  02 RAW ROSE' Akkurat regular, right-aligned, a small shade dot after it",
+   "sample": "LIP  |  02 RAW ROSE",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 06 / 선릿 / LIP  |  02 RAW ROSE"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -20,
+   "leading": 0.77,
+   "case": "upper",
+   "color": "#484848",
+   "effects": "second word in Constantia-Italic ('LOOK') on the next line",
+   "sample": "MAKE UP",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 05 / 룩 / MAKE UP"
+  },
+  {
+   "role": "Tiêu đề mục (in nghiêng)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -20,
+   "leading": 0.77,
+   "case": "upper",
+   "color": "#484848",
+   "effects": "under 'MAKE UP', shifted right",
+   "sample": "LOOK",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 05 / 룩 / LOOK"
+  },
+  {
+   "role": "Tiêu đề bảng màu (1x1)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 67.5,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "white on the pink photo ground of the 1x1 chart",
+   "sample": "Color Chart",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 3 / Color Chart"
+  },
+  {
+   "role": "Mã màu trên ô bảng màu",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": 0,
+   "leading": 1.31,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "code with a dot, then the name in Constantia 31.1 on the tile band",
+   "sample": "R001.",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 3 / Group 9 / 1 / R001. Bare"
+  },
+  {
+   "role": "Tên màu trên ô bảng màu",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31.1,
+   "tracking": 0,
+   "leading": 0.91,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "after the code on the tile band",
+   "sample": "Bare",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 3 / Group 9 / 1 / R001. Bare"
+  },
+  {
+   "role": "Nhãn biểu đồ trục (tiếng Việt)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.2,
+   "tracking": -25,
+   "leading": 1.33,
+   "case": "title",
+   "color": "#DA9087",
+   "effects": "Tông Sáng #DA9087, Tông Đậm #7B2030, Tông Ấm #D04539, Tông Lạnh #D51C48 (Long EN version: LIGHT/DEEP/WARM/COOL 32.4 px)",
+   "sample": "Tông Sáng",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / 그룹 33 / Tông Sáng"
+  },
+  {
+   "role": "Nhãn màu trên biểu đồ trục",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -10,
+   "leading": 1.17,
+   "case": "upper",
+   "color": "#D87767",
+   "effects": "code 21.6 + name 28.4 px in the shade's chart colour (shades[].chart_label_hex); font-variant-numeric: lining-nums (brand master: Constantia always lining figures)",
+   "sample": "R001 / Bare",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 8 / 차크 / R001 Bare"
+  },
+  {
+   "role": "Nhãn khối cầu biểu đồ trục (Long)",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24.3,
+   "tracking": -10,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#484848",
+   "effects": "number 16.2 px above the name; layers exist in the PSD but are hidden in the flattened page",
+   "sample": "01 / BARE",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 차크 / 01 BARE"
+  },
+  {
+   "role": "Tên màu swatch trên tay",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -25,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#484848",
+   "effects": "left-aligned beside each arm-swatch stripe",
+   "sample": "RAW ROSE",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 팔발색 / RAW ROSE"
+  },
+  {
+   "role": "Huy hiệu Best",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -20,
+   "leading": 1.18,
+   "case": "upper",
+   "color": "#D84740",
+   "effects": "two lines in a white 92 px circle; COOL BEST #CD5164",
+   "sample": "WARM / BEST",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 2 엠비언트 / WARM  BEST"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "raw_glow_jelly_rose",
+   "text": "RAW GLOW",
+   "desc": "Lettering gốc dạng rose jelly của dòng sản phẩm — phiên bản 24' S/S không có biến thể màu riêng; trên ảnh hero, chữ đặt đè lên ảnh mẫu với chiều rộng bằng 0.88 lần khổ.",
+   "asset": "assets/rgt_24ss_raw_glow__lettering__raw_glow_rose.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (Vector Smart Object .ai)",
+   "recipe": "Xem lettering raw_glow_jelly_rose của dòng rgt.",
+   "ai_prompt": "see line rgt lettering raw_glow_jelly_rose",
+   "when": "Hero, trang looks, mọi cover 24' S/S.",
+   "dont": [
+    "Tuyệt đối không gõ lại chữ.",
+    "Không dùng biến thể màu của bộ sưu tập khác cho mùa 24' S/S."
+   ],
+   "svg": "assets/rgt_24ss_raw_glow__lettering__raw_glow_rose.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E1A0A9), 12 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "raw_glow_pearl_stacked",
+   "text": "RAW / GLOW",
+   "desc": "Chữ xếp 2 tầng RAW / GLOW kiểu jelly ngọc trai trắng sữa (giữ nguyên dáng chữ bản gốc, màu trắng có đổ bóng xám bên trong), tách từ trang visual.",
+   "asset": "assets/rgt_24ss_raw_glow__lettering__raw_glow_pearl_stacked.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (vector)",
+   "recipe": "Lettering chính tách thành RAW ở trên GLOW, fill trắng #FFFFFF, inner shadow xám 25%, lớp bóng trắng phía trên.",
+   "ai_prompt": "The words RAW over GLOW stacked in two lines, milky white pearl jelly 3D lettering, bubbly rounded letters with ball terminals, soft grey inner shading, glossy highlights, transparent background",
+   "when": "Trên vùng ảnh hồng (trang visual Long 07), kích thước nhỏ và căn trái.",
+   "dont": [
+    "không đặt trên nền trắng (bị chìm mất)",
+    "không tô lại màu khác"
+   ],
+   "svg": "assets/rgt_24ss_raw_glow__lettering__raw_glow_pearl_stacked.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E7E3E1), 18 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "card_shade_row",
+   "name": "Thẻ hàng màu (cận cảnh môi + thẻ màu)",
+   "type": "card",
+   "asset": "assets/rgt_24ss_raw_glow__element__card_shade_row_R002_raw_rose.webp",
+   "variants": [
+    "assets/rgt_24ss_raw_glow__element__card_shade_row_R001_bare.webp",
+    "assets/rgt_24ss_raw_glow__element__card_shade_row_R002_raw_rose.webp",
+    "assets/rgt_24ss_raw_glow__element__card_shade_row_R003_rawpricot.webp",
+    "assets/rgt_24ss_raw_glow__element__card_shade_row_R004_fever.webp",
+    "assets/rgt_24ss_raw_glow__element__card_shade_row_R005_hibiscus.webp",
+    "assets/rgt_24ss_raw_glow__element__card_shade_row_R006_raw_grape.webp",
+    "assets/rgt_24ss_raw_glow__element__card_shade_row_R007_chill.webp"
+   ],
+   "desc": "Một hàng trong danh sách shade Long 04: nửa trái là ảnh macro môi bóng lên màu shade, nửa phải là ảnh chất gel theo màu shade có vệt sáng trắng lướt qua; '0N' font Akkurat 27 + TÊN font Constantia 40.5 màu trắng, bên dưới là mô tả tiếng Việt font Akkurat 24.3 màu trắng. R002 gắn sẵn badge WARM BEST, R006 gắn sẵn badge COOL BEST.",
+   "spec": "Cắt 2001×578 px từ file JPG Long 04 đã gộp layer (ở khổ ngang 1080 = 1080×312). Khối chữ căn giữa nửa phải tại x 0.75 của hàng; badge 92 px @1080 tại x 0.90–0.955, y 0.18–0.31 của hàng. Các hàng xếp chồng sát nhau không khe hở.",
+   "when": "Các trang dải màu, Description, carousel 'all 7 shades'",
+   "placement": "Toàn bề ngang, xếp chồng từ trên xuống dưới theo thứ tự R001 đến R007",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "card_color_chart_axis",
+   "name": "Bảng màu theo trục tông",
+   "type": "card",
+   "asset": "assets/rgt_24ss_raw_glow__element__card_color_chart_axis.webp",
+   "desc": "Bảy khối cầu thạch 3D đặt trên trục chữ thập nét chấm: LIGHT (trên) / DEEP (dưới) / WARM (trái) / COOL (phải) có đầu mũi tên, tên trục dùng font Constantia Bold; nhãn tên shade KHÔNG gộp cứng vào ảnh (đang ẩn trong PSD).",
+   "spec": "1593×1734 px, nền trong suốt; vùng tọa độ x 7116–8706, y 4730–6464 của Long 04. Tâm nhãn màu (tỷ lệ theo thẻ, lấy từ các layer chữ ẩn): 01 BARE .156/.030, 02 RAW ROSE .318/.160, 03 RAWPRICOT .081/.262, 04 FEVER .580/.286, 05 HIBISCUS .862/.268, 06 RAW GRAPE .708/.458, 07 CHILL .882/.746.",
+   "when": "Chọn màu theo tông da (ấm/lạnh, sáng/trầm)",
+   "placement": "Căn giữa trên nền trắng / hồng phấn, nhãn chữ được thêm lại dạng văn bản sống phía trên từng khối cầu",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_warm_best",
+   "name": "Hình tròn WARM BEST",
+   "type": "badge",
+   "asset": "assets/rgt_24ss_raw_glow__element__badge_warm_best_circle.webp",
+   "desc": "Hình tròn trắng chứa chữ 2 dòng 'WARM / BEST', font Akkurat Bold #D84740 (dùng chung PNG với line rgt).",
+   "spec": "Hình tròn 92 px @1080, chữ 21.6 px, tracking -20.",
+   "when": "Chỉ dùng trên R002 Raw Rose trong bộ sưu tập này",
+   "placement": "Góc trên-phải thẻ shade (Long) hoặc góc trên-trái ô bảng màu (Short 3)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_cool_best",
+   "name": "Hình tròn COOL BEST",
+   "type": "badge",
+   "asset": "assets/rgt_24ss_raw_glow__element__badge_cool_best_circle.webp",
+   "desc": "Hình tròn trắng chứa chữ 2 dòng 'COOL / BEST', font Akkurat Bold #CD5164.",
+   "spec": "Hình tròn 92 px @1080, chữ 21.6 px, tracking -20.",
+   "when": "Chỉ dùng trên R006 Raw Grape trong bộ sưu tập này",
+   "placement": "Giống WARM BEST",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "chart_tile",
+   "name": "Ô Color Chart (1x1)",
+   "type": "card",
+   "asset": "assets/rgt_24ss_raw_glow__element__spec_chart_tile.webp",
+   "desc": "Ảnh cận môi (lip macro) kèm dải màu son ở đáy hiển thị 'R00N. Name' màu trắng.",
+   "spec": "Ô tile 0.279 × 0.254 của canvas 1:1; ảnh chiếm 75% trên, dải màu 25% dưới theo đúng màu shade kèm texture gel; nhãn 'R001.' Akkurat 21.6 + 'Bare' Constantia 31.1 trắng căn giữa trên dải màu; vòng tròn WARM/COOL BEST (62 px @1080) đặt chồng góc trên trái của R002 / R006. Xếp hàng 2-3-2, khe hở 0.009.",
+   "when": "Ảnh chính 1x1 'Color Chart' (Short 3)",
+   "placement": "Xem bố cục color_chart_grid",
+   "svg": "assets/rgt_24ss_raw_glow__element__spec_chart_tile.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_sphere",
+   "name": "Bộ khối cầu màu chất jelly R001-R007",
+   "type": "texture",
+   "asset": "assets/rgt_24ss_raw_glow__texture__R002_raw_rose_sphere.webp",
+   "variants": [
+    "assets/rgt_24ss_raw_glow__texture__R001_bare_sphere.webp",
+    "assets/rgt_24ss_raw_glow__texture__R002_raw_rose_sphere.webp",
+    "assets/rgt_24ss_raw_glow__texture__R003_rawpricot_sphere.webp",
+    "assets/rgt_24ss_raw_glow__texture__R004_fever_sphere.webp",
+    "assets/rgt_24ss_raw_glow__texture__R005_hibiscus_sphere.webp",
+    "assets/rgt_24ss_raw_glow__texture__R006_raw_grape_sphere.webp",
+    "assets/rgt_24ss_raw_glow__texture__R007_chill_sphere.webp"
+   ],
+   "desc": "Khối cầu 3D bóng chứa chất tint, điểm sáng phản chiếu ở góc trên bên trái (Nukki).",
+   "spec": "1270 px (R004 là 1266, R007 là 1272); dùng ở kích thước 40–60 px (khổ 1080) làm chấm màu, hoặc lên đến 660 px làm chi tiết nền cắt mép.",
+   "when": "Chấm màu cạnh phần credit, dải màu, biểu đồ trục, phần nền dưới khung 9:16",
+   "placement": "Chỉ dùng trên nền trắng hoặc hồng phấn",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_smear",
+   "name": "Vệt gel R001-R007",
+   "type": "texture",
+   "asset": "assets/rgt_24ss_raw_glow__texture__R002_raw_rose_smear.webp",
+   "variants": [
+    "assets/rgt_24ss_raw_glow__texture__R001_bare_smear.webp",
+    "assets/rgt_24ss_raw_glow__texture__R002_raw_rose_smear.webp",
+    "assets/rgt_24ss_raw_glow__texture__R003_rawpricot_smear.webp",
+    "assets/rgt_24ss_raw_glow__texture__R004_fever_smear.webp",
+    "assets/rgt_24ss_raw_glow__texture__R005_hibiscus_smear.webp",
+    "assets/rgt_24ss_raw_glow__texture__R006_raw_grape_smear.webp",
+    "assets/rgt_24ss_raw_glow__texture__R007_chill_smear.webp"
+   ],
+   "desc": "Vệt swatch gel bóng theo từng shade (Nukki); phần đuôi mờ dần sang trắng/xám bán trong suốt theo bản cắt gốc.",
+   "spec": "Cạnh dài 1384–2160 px, nền trong suốt. Chỉ dùng trên nền sáng; cắt phần đuôi ra ngoài khung hình.",
+   "when": "Nền, dải màu, phần đáy khung 9:16",
+   "placement": "Phía sau nội dung, cắt cúp theo mép khung",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_pair",
+   "name": "Cặp sản phẩm R001-R007",
+   "type": "shape",
+   "asset": "assets/rgt_24ss_raw_glow__product__R002_raw_rose.webp",
+   "variants": [
+    "assets/rgt_24ss_raw_glow__product__R001_bare.webp",
+    "assets/rgt_24ss_raw_glow__product__R002_raw_rose.webp",
+    "assets/rgt_24ss_raw_glow__product__R003_rawpricot.webp",
+    "assets/rgt_24ss_raw_glow__product__R004_fever.webp",
+    "assets/rgt_24ss_raw_glow__product__R005_hibiscus.webp",
+    "assets/rgt_24ss_raw_glow__product__R006_raw_grape.webp",
+    "assets/rgt_24ss_raw_glow__product__R007_chill.webp"
+   ],
+   "desc": "Chai đóng nắp + đầu cọ mở có bám chất son tint, ảnh tách nền Nukki kèm bóng xám dịu.",
+   "spec": "1302×1554 px mỗi file (cùng khung hình cho cả 7 màu để thay thế qua lại dễ dàng).",
+   "when": "Mọi ảnh sản phẩm có kèm tên màu",
+   "placement": "Căn giữa, nhãn shade nằm bên dưới hoặc bên cạnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_jelly_pill",
+   "name": "Pill bóng 3D chuẩn dòng (24' S/S RAW GLOW)",
+   "type": "pill",
+   "asset": "assets/rgt_24ss_raw_glow__element__kit_jelly_pill.webp",
+   "svg": "assets/rgt_24ss_raw_glow__element__kit_jelly_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Pill bóng 3D thanh lịch chuẩn dòng Raw Glow / Water Liquid Glow HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (24' S/S RAW GLOW)",
+   "type": "pill",
+   "asset": "assets/rgt_24ss_raw_glow__element__kit_shade_pill.webp",
+   "svg": "assets/rgt_24ss_raw_glow__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_collection_page",
+   "name": "Hero bộ sưu tập (ảnh người mẫu + lettering)",
+   "format": "9x16",
+   "ref": "refs/rgt_24ss_raw_glow__ref__hero_page.webp",
+   "zones": [
+    {
+     "name": "ảnh người mẫu",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1000,
+      2320
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Cận cảnh người mẫu K-beauty tông hồng, môi bóng, chuyển mờ hồng dịu ở cạnh dưới"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.064,
+     "y": 0.0172,
+     "w": 0.896,
+     "h": 0.069,
+     "px": [
+      64,
+      40,
+      896,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering raw_glow_jelly_rose (artwork 53, vùng bbox 125,90-1881,422)",
+     "layer_note": "L3 đặt trên: model photo (L0)"
+    },
+    {
+     "name": "Thẻ tag mùa",
+     "x": 0.726,
+     "y": 0.6862,
+     "w": 0.234,
+     "h": 0.0103,
+     "px": [
+      726,
+      1592,
+      234,
+      24
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "2024 S/S COLLECTION, font Akkurat 24.3 màu trắng",
+     "layer_note": "L4 đặt trên: model photo (L0)"
+    },
+    {
+     "name": "Khối văn bản",
+     "x": 0.102,
+     "y": 0.7655,
+     "w": 0.796,
+     "h": 0.1345,
+     "px": [
+      102,
+      1776,
+      796,
+      312
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề bộ sưu tập + nội dung hero, chữ trắng căn giữa",
+     "layer_note": "L3 đặt trên: model photo (L0)"
+    }
+   ],
+   "rules": [
+    "Tỷ lệ tính theo phần hero Long 01 (2000×4639 px, tỷ lệ 0.43); ở khổ 9:16 giữ chữ thiết kế và văn bản nằm trong khung nội dung [120,288,888,1248]",
+    "Chính bức ảnh chứ không phải màu bệt làm nền cho trang; chữ chỉ đặt trên phần hồng dịu phía dưới của ảnh"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2320
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2280
+    ]
+   },
+   "ref_size": [
+    690,
+    1600
+   ]
+  },
+  {
+   "id": "shade_rows",
+   "name": "7 hàng màu (ảnh cận môi | thẻ màu)",
+   "format": "9x16",
+   "ref": "refs/rgt_24ss_raw_glow__ref__shade_rows.webp",
+   "zones": [
+    {
+     "name": "Hàng 1: ảnh cận môi",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.5037,
+     "h": 0.1417,
+     "px": [
+      0,
+      0,
+      544,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Môi thoa màu R001"
+    },
+    {
+     "name": "Hàng 1: thẻ màu",
+     "x": 0.5037,
+     "y": 0.0,
+     "w": 0.4963,
+     "h": 0.1417,
+     "px": [
+      544,
+      0,
+      536,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Thành phần card_shade_row (nửa bên phải)"
+    },
+    {
+     "name": "Hàng 1: chữ",
+     "x": 0.6593,
+     "y": 0.0542,
+     "w": 0.163,
+     "h": 0.0375,
+     "px": [
+      712,
+      104,
+      176,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "01 BARE / Màu be trung tính",
+     "layer_note": "L3 đặt trên: row 1 shade card (L1)"
+    },
+    {
+     "name": "Hàng 2: nhãn",
+     "x": 0.8963,
+     "y": 0.1667,
+     "w": 0.0593,
+     "h": 0.0208,
+     "px": [
+      968,
+      320,
+      64,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn WARM BEST trên R002; COOL BEST trên R006 (hàng 6)"
+    }
+   ],
+   "rules": [
+    "7 hàng, mỗi hàng chiếm 1/7 khối xếp dọc (2000 × 578 mỗi hàng, tổng khối 2000 × 4047 từ Long 04)",
+    "Xếp liền mạch từ R001 đến R007, không khe hở, không viền ngoài"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    791,
+    1600
+   ]
+  },
+  {
+   "id": "color_chart_axis",
+   "name": "Bảng màu theo trục tông",
+   "format": "1x1",
+   "ref": "refs/rgt_24ss_raw_glow__ref__color_chart_axis.webp",
+   "zones": [
+    {
+     "name": "biểu đồ (chart)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Thành phần card_color_chart_axis (tỉ lệ 0.92, căn giữa)"
+    },
+    {
+     "name": "Nhãn 01",
+     "x": 0.1,
+     "y": 0.0148,
+     "w": 0.1,
+     "h": 0.0296,
+     "px": [
+      108,
+      16,
+      108,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "01 / BARE",
+     "layer_note": "L3 đặt trên: chart (L1)"
+    },
+    {
+     "name": "nhãn 02",
+     "x": 0.2778,
+     "y": 0.1407,
+     "w": 0.0778,
+     "h": 0.037,
+     "px": [
+      300,
+      152,
+      84,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "02 / RAW ROSE",
+     "layer_note": "L3 đặt trên: chart (L1)"
+    },
+    {
+     "name": "Nhãn 07",
+     "x": 0.8222,
+     "y": 0.7259,
+     "w": 0.1111,
+     "h": 0.037,
+     "px": [
+      888,
+      784,
+      120,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "07 / CHILL (các mục khác: theo spec element card_color_chart_axis)",
+     "layer_note": "L3 đặt trên: chart (L1)"
+    }
+   ],
+   "rules": [
+    "Tỷ lệ tính theo thẻ bảng màu (vùng Long 04, 1590×1734)",
+    "VN axis words: Tông Sáng / Tông Đậm / Tông Ấm / Tông Lạnh (Short 8)"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1200,
+    1040
+   ]
+  },
+  {
+   "id": "color_chart_grid",
+   "name": "Color Chart 1x1 (lưới ô 2-3-2)",
+   "format": "1x1",
+   "ref": "refs/rgt_24ss_raw_glow__ref__color_chart_grid_1x1.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.3333,
+     "y": 0.0741,
+     "w": 0.3333,
+     "h": 0.0444,
+     "px": [
+      360,
+      80,
+      360,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'Color Chart', font Constantia 67.5 màu trắng"
+    },
+    {
+     "name": "Ô màu R001",
+     "x": 0.2,
+     "y": 0.163,
+     "w": 0.2889,
+     "h": 0.2444,
+     "px": [
+      216,
+      176,
+      312,
+      264
+     ],
+     "grid_cols": "col 3–6",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element chart_tile"
+    },
+    {
+     "name": "Ô màu R002",
+     "x": 0.5111,
+     "y": 0.163,
+     "w": 0.2889,
+     "h": 0.2444,
+     "px": [
+      552,
+      176,
+      312,
+      264
+     ],
+     "grid_cols": "col 7–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chart_tile + nhãn WARM BEST ở góc trên trái"
+    },
+    {
+     "name": "Ô màu R003",
+     "x": 0.0741,
+     "y": 0.4222,
+     "w": 0.2815,
+     "h": 0.2519,
+     "px": [
+      80,
+      456,
+      304,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chart_tile"
+    },
+    {
+     "name": "Ô màu R004",
+     "x": 0.3556,
+     "y": 0.4222,
+     "w": 0.2889,
+     "h": 0.2519,
+     "px": [
+      384,
+      456,
+      312,
+      272
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chart_tile"
+    },
+    {
+     "name": "Ô màu R005",
+     "x": 0.6444,
+     "y": 0.4222,
+     "w": 0.2815,
+     "h": 0.2519,
+     "px": [
+      696,
+      456,
+      304,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chart_tile"
+    },
+    {
+     "name": "Ô màu R006",
+     "x": 0.2,
+     "y": 0.6815,
+     "w": 0.2889,
+     "h": 0.2593,
+     "px": [
+      216,
+      736,
+      312,
+      280
+     ],
+     "grid_cols": "col 3–6",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chart_tile + nhãn COOL BEST ở góc trên trái"
+    },
+    {
+     "name": "Ô màu R007",
+     "x": 0.5111,
+     "y": 0.6815,
+     "w": 0.2889,
+     "h": 0.2593,
+     "px": [
+      552,
+      736,
+      312,
+      280
+     ],
+     "grid_cols": "col 7–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chart_tile"
+    }
+   ],
+   "rules": [
+    "Nền: ảnh chụp hoặc bề mặt gel tông hồng",
+    "Khung vùng chữ lấy theo _Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 3 (artboard x0 1800)"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "looks_warm_cool",
+   "name": "Hai phong cách trang điểm, warm và cool",
+   "format": "4x5",
+   "ref": "refs/rgt_24ss_raw_glow__ref__looks_sunlit_flutter.webp",
+   "zones": [
+    {
+     "name": "Cột tông ấm",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.492,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      492,
+      1600
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Cột trái LOOK 1 RAW SUNLIT (ảnh mẫu + look tông ấm)"
+    },
+    {
+     "name": "Cột tông lạnh",
+     "x": 0.492,
+     "y": 0.0,
+     "w": 0.508,
+     "h": 1.0,
+     "px": [
+      492,
+      0,
+      508,
+      1600
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Cột phải LOOK 2 RAW FLUTTER (ảnh mẫu + look tông lạnh)"
+    },
+    {
+     "name": "Chữ nghệ thuật (tông ấm)",
+     "x": 0.118,
+     "y": 0.02,
+     "w": 0.234,
+     "h": 0.045,
+     "px": [
+      118,
+      32,
+      234,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "LOOK1. RAW SUNLIT",
+     "layer_note": "L3 đặt trên: warm column (L0)"
+    },
+    {
+     "name": "Thẻ mùa tông ấm",
+     "x": 0.352,
+     "y": 0.035,
+     "w": 0.078,
+     "h": 0.025,
+     "px": [
+      352,
+      56,
+      78,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "cho TÔNG ẤM",
+     "layer_note": "L4 đặt trên: warm column (L0)"
+    },
+    {
+     "name": "Chữ nghệ thuật (tông lạnh)",
+     "x": 0.586,
+     "y": 0.03,
+     "w": 0.218,
+     "h": 0.045,
+     "px": [
+      586,
+      48,
+      218,
+      72
+     ],
+     "grid_cols": "col 8–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "LOOK2. RAW FLUTTER",
+     "layer_note": "L3 đặt trên: cool column (L0)"
+    },
+    {
+     "name": "Thẻ mùa tông lạnh",
+     "x": 0.804,
+     "y": 0.05,
+     "w": 0.094,
+     "h": 0.025,
+     "px": [
+      804,
+      80,
+      94,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "cho TÔNG LẠNH",
+     "layer_note": "L4 đặt trên: cool column (L0)"
+    },
+    {
+     "name": "Dải màu tông ấm",
+     "x": 0.04,
+     "y": 0.49,
+     "w": 0.452,
+     "h": 0.07,
+     "px": [
+      40,
+      784,
+      452,
+      112
+     ],
+     "grid_cols": "col 1–6",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Sản phẩm + tên màu 02 Raw Rose / 02 Sunlit Peach",
+     "layer_note": "L2 đặt trên: warm column (L0)"
+    },
+    {
+     "name": "Dải màu tông lạnh",
+     "x": 0.544,
+     "y": 0.47,
+     "w": 0.416,
+     "h": 0.07,
+     "px": [
+      544,
+      752,
+      416,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Sản phẩm + tên màu 06 Raw Grape / 03 Cool Flutter",
+     "layer_note": "L2 đặt trên: cool column (L0)"
+    }
+   ],
+   "rules": [
+    "Chuyển thể từ Long 06 (các look xếp dọc) sang thẻ feed 2 cột",
+    "Tông ấm bên trái, tông lạnh bên phải, luôn đối chiếu R002 với R006"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1600
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1560
+    ]
+   },
+   "ref_size": [
+    1002,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Cặp Nukki đúng màu sắc được chỉ định; hoặc chụp chai cùng đạo cụ tươi (nho, viên đá) trong studio hồng sáng",
+  "model": "Cận cảnh, da tông hồng, môi ướt bóng; look ấm phối hoa hồng phấn và áo vàng, look lạnh phối khối cầu hồng bóng cỡ lớn và áo trắng",
+  "background": "Hồng phấn / trắng; thẻ gel theo màu shade; ảnh hồng làm mờ dần dưới chữ",
+  "light": "Ánh sáng chính diện sáng dịu; điểm bắt sáng trắng sắc nét trên môi và chất gel",
+  "props": "Hoa hồng phấn, nho, đá viên, bóng cầu hồng bóng lớn, vệt gel"
+ },
+ "copy_voice": "VN mềm, ngắn, giàu cảm giác (lấp lánh, trong suốt, căng mọng, trọn vẹn); giữ EN: RAW GLOW, RAW SUNLIT, RAW FLUTTER, LOOK, WARM BEST, COOL BEST, Color Chart, tên shade. Màu mô tả bằng 'Màu ...' (Màu hồng ấm). Không số liệu.",
+ "do": [
+  "Dùng chữ nghệ thuật (lettering) master hoa hồng cho bộ 24' S/S",
+  "Ghép cặp tông ấm và lạnh: R002 Raw Rose (WARM BEST) cùng R006 Raw Grape (COOL BEST).",
+  "Ghi từ mô tả màu tiếng Việt ngay dưới mỗi tên shade (theo shades[].desc_vn)",
+  "Bật số thẳng hàng (lining figures) cho mọi đoạn chữ Constantia có chứa chữ số (02, R002)",
+  "Ở khổ 9:16, giữ nội dung trong content box nhưng để gradient và các khối cầu/vệt cắt phủ kín toàn khung."
+ ],
+ "dont": [
+  "Không gắn huy hiệu BEST lên các màu son khác",
+  "Không hiển thị sản phẩm má hồng (SUNLIT PEACH, COOL FLUTTER) khi chưa có xác nhận từ chủ dự án",
+  "Không đặt texture vệt tán màu lên nền tối (lộ viền đuôi trắng/xám)",
+  "Không sử dụng các số liệu lâm sàng từ trang Long 05 (thuộc nhóm claim)"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rgt_24ss_raw_glow__ref__hero_page.webp",
+   "shows": "Hero Long 01: ảnh người mẫu, lettering màu hồng rose ở trên, khối chữ bộ sưu tập"
+  },
+  {
+   "file": "refs/rgt_24ss_raw_glow__ref__shade_rows.webp",
+   "shows": "Long 04: 7 hàng màu kèm nhãn WARM/COOL BEST"
+  },
+  {
+   "file": "refs/rgt_24ss_raw_glow__ref__color_chart_axis.webp",
+   "shows": "Long 04: các khối cầu màu trên trục LIGHT/DEEP/WARM/COOL"
+  },
+  {
+   "file": "refs/rgt_24ss_raw_glow__ref__arm_swatch.webp",
+   "shows": "Long 04: swatch trên tay kèm tên màu dùng font Constantia"
+  },
+  {
+   "file": "refs/rgt_24ss_raw_glow__ref__looks_sunlit_flutter.webp",
+   "shows": "Long 06: look RAW SUNLIT (tông ấm) và RAW FLUTTER (tông lạnh), đạo cụ và credit"
+  },
+  {
+   "file": "refs/rgt_24ss_raw_glow__ref__visual_pearl_lettering.webp",
+   "shows": "Long 07: lettering xếp tầng ánh ngọc trai trên ảnh, đạo cụ nho/đá lạnh"
+  },
+  {
+   "file": "refs/rgt_24ss_raw_glow__ref__sku_shade_images_1x1.webp",
+   "shows": "7 ảnh SKU màu tỉ lệ 1:1 (ảnh chụp + dải màu)"
+  },
+  {
+   "file": "refs/rgt_24ss_raw_glow__ref__color_chart_grid_1x1.webp",
+   "shows": "Bản Short 3: Color Chart lưới ô 2-3-2, huy hiệu BEST ở góc trên trái"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout looks_warm_cool",
+    "lettering raw_glow_jelly_rose",
+    "element product_pair",
+    "element badge_warm_best",
+    "element badge_cool_best",
+    "element shade_sphere",
+    "type look label / look title warm / look title cool / look credit"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout color_chart_axis",
+    "lettering raw_glow_jelly_rose",
+    "element card_color_chart_axis",
+    "element shade_smear",
+    "type season tag / axis chart sphere label (Long)"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "R001 VN descriptor: Long 04 says 'Màu be trung tính', the SKU set says 'Màu Hồng Be Trung Tính' - which one is official?",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Look credits name cheek shades '02 SUNLIT PEACH' and '03 COOL FLUTTER' - which hince product is this (not in facts.json)?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "SKU band colours and card colours are measured from flattened JPGs, not from layers - confirm or send the PSD swatches",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Axis chart shade labels (01 BARE ...) are hidden layers in the Long PSD; the templates show them again - OK?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Source mixes Merriweather ('cho TÔNG LẠNH') and Constantia ('cho TÔNG ẤM') for the same role; the kit uses Constantia for both",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Smear textures have semi-transparent white/grey tails from the Nukki cut - is a clean version available?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (24' S/S Raw Glow Collection): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lettering RAW GLOW chất liệu thạch hồng (file PNG gốc của line) trải ngang phía trên ảnh cận cảnh người mẫu tông hồng dịu, tỷ lệ khoảng 0.88.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #D51C48 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (24' S/S Raw Glow Collection): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (24' S/S Raw Glow Collection): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (24' S/S Raw Glow Collection): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

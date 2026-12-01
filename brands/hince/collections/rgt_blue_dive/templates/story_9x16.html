@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Blue Dive story 9x16</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* Blue Dive Collection — shade spotlight R008 Rare, 1080x1920. Layout = shade_section_9x16 adapted (data.json).
+     Text and key content inside the all-platform content box x 120–888, y 288–1248 (src2/_shared/FORMATS.json),
+     centred on the box centre x 504. Floor, reflection and water drops run to the bottom edge (no text there). */
+  @font-face { font-family: "Kinto Sub"; src: url("../../../fonts/NotoSansCJKkr-Regular.latin-vi.otf"); font-weight: 400; }
+  @font-face { font-family: "Kinto Sub"; src: url("../../../fonts/NotoSansCJKkr-Medium.latin-vi.otf"); font-weight: 500; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1920px; overflow: hidden;
+       /* sky_haze_sides (fid07) on top, water_floor_blue (fid08_04) from the product base down to the bottom edge */
+       background:
+         radial-gradient(ellipse 520px 320px at 0px 520px, #E1F1FF 0%, rgba(225,241,255,0) 100%),
+         radial-gradient(ellipse 520px 320px at 1080px 620px, #E8F4FF 0%, rgba(232,244,255,0) 100%),
+         linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 44%, #ECF2FE 54%, #DDE8FE 60%, #C4D8FE 67%, #ADCBFE 78%, #94C0FC 100%); }
+  .abs { position: absolute; }
+  /* lavender light behind the lower-left of the lockup (owner example 04) = CSS radial glow, colours #D7D4FC → #9583C5; no blurred-product bokeh */
+  .glow { left: 30px; top: 320px; width: 440px; height: 360px; z-index: 0;
+          background: radial-gradient(ellipse at center, rgba(215,212,252,.95) 0%, rgba(183,172,232,.45) 38%, rgba(149,131,197,0) 70%); }
+  /* hince logo (brand master logo_placement 9x16: top 324, width 121), centred on the content-box axis x 504 like the rest */
+  .hince { left: 443px; top: 324px; width: 121px; z-index: 1; }
+  .lockup { left: 254px; top: 384px; width: 500px; z-index: 1; }
+  .head { left: 361px; top: 622px; height: 80px; z-index: 1; }
+  .new { left: 661px; top: 616px; width: 76px; z-index: 1; }
+  .desc { left: 120px; width: 768px; top: 714px; text-align: center; color: #38393A; font: 400 38px/1.2 "Kinto Sub"; letter-spacing: -0.025em; z-index: 1; }
+  .smear { left: 401px; top: 772px; width: 494px; z-index: 1; }
+  .prod { left: 278px; top: 776px; height: 410px; z-index: 2; }
+  .refl { left: 278px; top: 1186px; height: 410px; z-index: 1; opacity: .22; transform: scaleY(-1); transform-origin: top;
+          -webkit-mask-image: linear-gradient(0deg, #000 0%, transparent 45%); mask-image: linear-gradient(0deg, #000 0%, transparent 45%); }
+  .drop { z-index: 2; }
+  .row { left: 120px; width: 768px; top: 1200px; height: 40px; display: flex; justify-content: center; gap: 18px; z-index: 3; }
+  .chip { height: 40px; padding: 0 36px; background: #FFFFFF; color: #38393A; font: 400 30px/40px "Kinto Sub"; letter-spacing: -0.025em; white-space: nowrap; }
+
+html{overflow:hidden;background:#FFFFFF;}
+</style>
+</head>
+<body>
+<div class="c">
+  <div class="abs glow"></div>
+  <img class="abs hince" src="../../../brand/assets/brand__logo__logotype_color.webp" alt="hince">
+  <img class="abs lockup" src="../assets/rgt_blue_dive__lettering__bluedive_lockup_royal.webp" alt="Bluedive Raw Glow Gel Tint">
+  <img class="abs head" src="../assets/rgt_blue_dive__lettering__shade_head_r008_rare.webp" alt="08 RARE">
+  <img class="abs new" src="../assets/rgt_blue_dive__element__badge_new_round.webp" alt="NEW">
+  <div class="abs desc">Một tông màu nude trung tính</div>
+  <img class="abs smear" src="../assets/rgt_blue_dive__texture__smear_r008_rare.webp" alt="">
+  <img class="abs refl" src="../assets/rgt_blue_dive__product__R008_rare.webp" alt="">
+  <img class="abs prod" src="../assets/rgt_blue_dive__product__R008_rare.webp" alt="R008 Rare">
+  <img class="abs drop" style="left:150px; top:1262px; width:150px" src="../assets/rgt_blue_dive__element__water_drop_round.webp" alt="">
+  <img class="abs drop" style="left:620px; top:1290px; width:84px" src="../assets/rgt_blue_dive__element__water_drop_small.webp" alt="">
+  <img class="abs drop" style="left:760px; top:1420px; width:190px" src="../assets/rgt_blue_dive__element__water_drop_round.webp" alt="">
+  <img class="abs drop" style="left:330px; top:1560px; width:120px" src="../assets/rgt_blue_dive__element__water_drop_small.webp" alt="">
+  <img class="abs drop" style="left:90px; top:1720px; width:230px" src="../assets/rgt_blue_dive__element__water_drop_round.webp" alt="">
+  <div class="abs row"><span class="chip">#PaleLip</span><span class="chip">#BaseLip</span><span class="chip">#CoolNeutral</span></div>
+</div>
+</body>
+</html>

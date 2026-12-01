@@ -1,0 +1,907 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "epp",
+ "name": "BBIA Eau Powder Pact",
+ "catalog": "BBIA/bbia_eau_powder_pact",
+ "product_type": "pressed setting / tone-correcting powder",
+ "use_when": "Thiết kế ảnh/video cho BBIA Eau Powder Pact 9g (phấn phủ hiệu chỉnh tông, compact viền đen), màu 01 Pure White / 02 Cool Blue / 03 Blossom Pink / 04 Lavender Purple; catalog xếp vào core, không thuộc Eau Edition dù dùng chung look họ Eau.",
+ "aliases": [
+  "BBIA Eau Powder Pact",
+  "Eau Powder Pact",
+  "Eau Powder",
+  "eau powder pact",
+  "eaupowder",
+  "eau-powder",
+  "o powder pact",
+  "phấn phủ BBIA",
+  "phấn phủ nén BBIA",
+  "phấn phủ hiệu chỉnh tông da",
+  "phấn phủ màu BBIA",
+  "powder pact BBIA",
+  "Color filter",
+  "Eau Base line",
+  "01",
+  "01 Pure White",
+  "Pure White",
+  "02",
+  "02 Cool Blue",
+  "Cool Blue",
+  "03",
+  "03 Blossom Pink",
+  "Blossom Pink",
+  "04",
+  "04 Lavender Purple",
+  "Lavender Purple",
+  "epp"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Pure White",
+   "hex": "#E4E4E4",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_powder_pact/facts.json"
+  },
+  {
+   "code": "02",
+   "name": "Cool Blue",
+   "hex": "#DCE6F0",
+   "undertone": "Cool",
+   "hex_from": "research/BBIA/bbia_eau_powder_pact/facts.json"
+  },
+  {
+   "code": "03",
+   "name": "Blossom Pink",
+   "hex": "#F4DEE3",
+   "undertone": "Cool",
+   "hex_from": "research/BBIA/bbia_eau_powder_pact/facts.json"
+  },
+  {
+   "code": "04",
+   "name": "Lavender Purple",
+   "hex": "#E2DEEA",
+   "undertone": "Cool",
+   "hex_from": "research/BBIA/bbia_eau_powder_pact/facts.json"
+  }
+ ],
+ "story": "Eau Powder Pact là phấn phủ của họ Eau: 'Sự tinh khiết từ làn nước / Phấn điều chỉnh tông da hoàn hảo'. Bốn màu phấn pastel như bốn bộ lọc màu cho da — trắng, xanh, hồng, tím — đặt trong compact viền đen, kể trên nền xanh băng lạnh. Trang chi tiết đi từ nỗi lo da (vàng xỉn, lỗ chân lông) tới 'Color filter — ON', và kết bằng 'Eau Base line' nối với Matte / Glow / Stay.",
+ "mood_keywords": [
+  "xanh băng",
+  "bộ lọc màu",
+  "pastel lạnh",
+  "compact viền đen",
+  "trong trẻo",
+  "lì nhung",
+  "Chữ sans-serif kéo giãn ngang"
+ ],
+ "signature": [
+  "Chữ vẽ 'Eau Powder' serif mảnh trắng trên ảnh model nền xanh băng (#C5D1DC–#DCE3EB), tagline VN trắng SVN-Univers Extended 'Sự tinh khiết từ làn nước / Phấn điều chỉnh tông da hoàn hảo' + BBIA.",
+  "Bốn compact viền đen nắp gương, lõi phấn pastel 01 trắng / 02 xanh / 03 hồng / 04 tím, luôn đúng thứ tự.",
+  "Thanh tiêu đề mục 4 ô vuông (một ô mỗi màu phấn) + 'Eau Powder Pact' extended căn phải + đường kẻ mảnh.",
+  "Pill nỗi lo trắng 60% chữ đen trên ảnh, kết bằng dòng 'Color filter — ON'.",
+  "Tên 'EAU POWDER PACT' Pretendard Bold in hoa + '4 màu / 9g' + pill hashtag xanh #9EBADC chữ trắng.",
+  "Tên serif 'Eau Powder Pact' (Analogist) trên nền xanh băng với 3 điểm chính 01–03; trang kết dùng DFVN Berfilem cho tagline VN."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457",
+   "what": "Description PSB 1000×21851, 80 chữ sống, 132 export: hero, header bar, pill nỗi lo, tên + hashtag, key point serif, đơn vị màu 01–04, B&A, thành phần, Eau Base line, outro."
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Eau_Powder_Pact_Description_VIE_VN_model_Update_full_01_7a3a2b",
+   "what": "Bản model update (01/03/07): cùng hệ chữ Pretendard."
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Eau_Powder_Pact_SKU_NEW_71a986",
+   "what": "SKU 1000²: 'Eau Powder Pact' Analogist 52.3px, compact + texture từng màu."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Eau Powder Pact/Nukki/",
+   "what": "9 cut-out: compact + texture cho 01–04, bông phấn."
+  },
+  {
+   "file": "research/BBIA/bbia_eau_powder_pact/facts.json",
+   "what": "Tên dòng, 4 màu + undertone, hex, collection core, 9g."
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#C5D1DC",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / preview y0 lề trái (ảnh hero)",
+   "use": "xanh băng đậm của ảnh hero"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCE3EB",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / preview y0 lề phải",
+   "use": "xanh băng sáng"
+  },
+  {
+   "role": "nền",
+   "hex": "#D0DAE4",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / preview y3600 (khối key point)",
+   "use": "nền khối serif + compact"
+  },
+  {
+   "role": "nền",
+   "hex": "#A3AAB0",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / preview y900–1800 (ảnh pill nỗi lo)",
+   "use": "ảnh xám xanh tối nơi đặt pill trắng"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / preview y7200–13500",
+   "use": "nền đơn vị màu"
+  },
+  {
+   "role": "nền",
+   "hex": "#ECEDF1",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / preview y19800 (Eau Base line)",
+   "use": "nền cross-sell"
+  },
+  {
+   "role": "chữ",
+   "hex": "#000000",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 팩트해시태그",
+   "use": "chữ chính"
+  },
+  {
+   "role": "chữ",
+   "hex": "#FFFFFF",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 인트로 / txt",
+   "use": "chữ trên ảnh"
+  },
+  {
+   "role": "chữ",
+   "hex": "#666666",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Ingredients / 성분",
+   "use": "mô tả nhỏ"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#9EBADC",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / 팩트해시태그 / Rectangle 706 (export 024, alpha 60%)",
+   "use": "Nhãn pill hashtag"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E4E4E4",
+   "from": "research/BBIA/bbia_eau_powder_pact/facts.json / 01 Pure White",
+   "use": "chip 01"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#DCE6F0",
+   "from": "research/BBIA/bbia_eau_powder_pact/facts.json / 02 Cool Blue",
+   "use": "chip 02"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F4DEE3",
+   "from": "research/BBIA/bbia_eau_powder_pact/facts.json / 03 Blossom Pink",
+   "use": "chip 03"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E2DEEA",
+   "from": "research/BBIA/bbia_eau_powder_pact/facts.json / 04 Lavender Purple",
+   "use": "chip 04"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "xanh băng",
+   "stops": [
+    [
+     "#C5D1DC",
+     0
+    ],
+    [
+     "#DCE3EB",
+     55
+    ],
+    [
+     "#D0DAE4",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / preview y0, y3600–6300"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tagline tiếng Việt",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.2,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "căn giữa trên ảnh",
+   "sample": "Sự tinh khiết từ làn nước / Phấn điều chỉnh tông da hoàn hảo",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 인트로 / txt"
+  },
+  {
+   "role": "Nhãn tiêu đề mục",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -50,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "căn phải x922/1000",
+   "sample": "Eau Powder Pact",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 팩트소개 / 소스01"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.71,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "cụm nhấn Regular/SemiBold; trong pill trắng 60%",
+   "sample": "Da trông vàng và xỉn màu, thiếu sức sống.",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 팩트소개 / 1"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "căn giữa; dòng kết 'Color filter — ON'",
+   "sample": "Tạm biệt da ửng đỏ, xỉn màu, / thiếu sức sống",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 팩트소개"
+  },
+  {
+   "role": "Tên dòng (chữ in hoa)",
+   "font_original": "Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 86.4,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "căn giữa",
+   "sample": "EAU POWDER PACT",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 팩트해시태그"
+  },
+  {
+   "role": "thông số",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "dưới tên dòng",
+   "sample": "4 màu / 9g",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 팩트해시태그"
+  },
+  {
+   "role": "thẻ hashtag bo tròn",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "trong pill #9EBADC 60%, đặt trên ảnh model (cần nền đủ tối)",
+   "sample": "#Cảm giác nhẹ tênh",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 팩트해시태그 / 해시태그 / txt"
+  },
+  {
+   "role": "Điểm nhấn chính (Key point)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24.8,
+   "tracking": -10,
+   "leading": 1.22,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "số '01' 27px phía trên, 3 cột",
+   "sample": "Giải pháp cho / từng vấn đề làn da",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 키포인트 / txt / 01"
+  },
+  {
+   "role": "Tên màu (shade)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#000000",
+   "effects": "căn trái x80/1000, mô tả Pretendard Regular 25px dưới",
+   "sample": "01 Pure White",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Point 01 / 컬러발색 / 01 / txt"
+  },
+  {
+   "role": "nhãn điểm nổi bật",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.7,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "căn giữa",
+   "sample": "Điểm nổi bật 1",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Point 01 / 컬러발색 / txt"
+  },
+  {
+   "role": "Nhãn ảnh swatch màu",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.5,
+   "tracking": -25,
+   "leading": 1.5,
+   "case": "title",
+   "color": "#000000",
+   "effects": "dưới vệt phấn trên da",
+   "sample": "01 Pure White",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / Point 01 / 팔발색"
+  },
+  {
+   "role": "Tiêu đề phân mục tiếng Anh",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48.5,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#000000",
+   "effects": "tên sản phẩm trong lineup 27px",
+   "sample": "Eau Base line",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 라인업"
+  },
+  {
+   "role": "Tagline phần kết (tiếng Việt, serif)",
+   "font_original": "DFVNBerfilem",
+   "font_kit": "DFVN Berfilem",
+   "font_kit_file": "fonts/DFVN Berfilem.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 23.8,
+   "tracking": 10,
+   "leading": 1.36,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "chính designer dùng Berfilem cạnh tên serif Analogist 50px",
+   "sample": "Sự tinh khiết từ làn nước / Phấn điều chỉnh tông da hoàn hảo",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 아웃트로 / txt"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "eau_powder_white",
+   "text": "Eau Powder",
+   "desc": "Chữ vẽ 'Eau Powder' serif mảnh tương phản cao, trắng phẳng, một dòng; nguồn [145,1116,856,1245] trên hero 1000×1539 (rộng 0.71 khung, nằm ở 73% chiều cao).",
+   "asset": "assets/epp__lettering__eau_powder_white.webp",
+   "variants": [],
+   "font_original": "vector smart object (glyph kiểu Analogist)",
+   "recipe": "DFVN Berfilem trắng, cao chữ hoa ≈ 0.09 chiều rộng khung; một dòng ở 2/3 dưới ảnh, tagline VN ngay dưới.",
+   "ai_prompt": "Thin high-contrast didone serif words 'Eau Powder' in white over an icy blue-grey portrait photo, elegant hairline serifs, flat, luxury cosmetics cover",
+   "when": "Hero ảnh model.",
+   "dont": [
+    "không đặt trên nền sáng hơn #C5D1DC",
+    "không đổi màu"
+   ],
+   "svg": "assets/epp__lettering__eau_powder_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 14 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "eau_powder_pact_serif",
+   "text": "Eau Powder Pact",
+   "desc": "Tên dòng một hàng bằng Analogist-Regular (text layer) màu đen, tracking -25; dùng trên nền xanh băng sáng và SKU.",
+   "asset": "assets/epp__lettering__eau_powder_pact_serif_charcoal.webp",
+   "variants": [],
+   "font_original": "Analogist-Regular 70px (không có trong kit)",
+   "recipe": "PNG nguồn chỉ 441×54px: dùng tới rộng ≈ 480px @1080; lớn hơn thì gõ DFVN Berfilem 76px #000000 tracking -25.",
+   "ai_prompt": "Elegant serif wordmark 'Eau Powder Pact' in black, high-contrast didone, on pale icy blue background",
+   "when": "Khối key point, SKU, outro.",
+   "dont": [
+    "không phóng PNG quá 1.1×"
+   ],
+   "svg": "assets/epp__lettering__eau_powder_pact_serif_charcoal.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#000000), 12 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "header_bar",
+   "name": "Thanh tiêu đề 4 ô",
+   "type": "divider",
+   "asset": "assets/epp__element__divider_header_bar_white.webp",
+   "desc": "4 ô vuông trắng + 'Eau Powder Pact' extended căn phải + đường kẻ trắng; giống emc nhưng 4 ô (4 màu).",
+   "spec": "Rộng 0.84 khung; ô 23px @1000 cách 7px; đường 4px; chữ 32.4px tracking -50.",
+   "when": "Mở mục trên ảnh/nền tối.",
+   "placement": "Mép trên mục.",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 팩트소개 / 소스01 (export 006)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_problem",
+   "name": "Pill nỗi lo trắng 60%",
+   "type": "pill",
+   "asset": "assets/epp__element__pill_problem_white.webp",
+   "desc": "Pill trắng 60% bo tròn hết cỡ, chữ đen Light + cụm Regular.",
+   "spec": "Cao 92px @1080, radius 46px, fill #FFFFFF opacity 60% + viền 1px #FFFFFF; rộng 0.70–0.84 khung; khoảng cách 124px tâm-tâm; chữ 37.8px.",
+   "when": "Liệt kê nỗi lo da trước 'Color filter — ON'.",
+   "placement": "Nửa trên ảnh xám xanh.",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 팩트소개 / 1–4 / Rectangle 706 (export 008–019)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_hashtag_blue",
+   "name": "Nhãn pill hashtag xanh",
+   "type": "pill",
+   "asset": "assets/epp__element__pill_hashtag_blue.webp",
+   "desc": "Pill xanh #9EBADC 60% chữ trắng, xếp 2 hàng lệch trái.",
+   "spec": "Cao 56px @1080, radius 28px, fill #9EBADC opacity 60% + bản viền; chữ 32.4px #FFFFFF; chỉ đặt trên ảnh đủ tối để chữ trắng đọc được.",
+   "when": "Hashtag tính năng trên ảnh model.",
+   "placement": "Trái-dưới ảnh model.",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / 팩트해시태그 / 해시태그 (export 023–027)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "key_points",
+   "name": "3 điểm chính 01–03",
+   "type": "divider",
+   "asset": "assets/epp__element__spec_key_points.webp",
+   "desc": "Ba cột dưới tên serif: số '01' + 2–3 dòng ngắn.",
+   "spec": "Cột rộng 0.24 khung, tâm 0.25/0.50/0.75; số 27px, chữ 24.8px leading 1.22, căn giữa.",
+   "when": "Tóm lợi ích trên nền xanh băng.",
+   "placement": "Dưới lettering serif, trên compact.",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 키포인트 / txt / 01–03",
+   "svg": "assets/epp__element__spec_key_points.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_unit",
+   "name": "Đơn vị màu",
+   "type": "card",
+   "asset": "assets/epp__element__spec_shade_unit.webp",
+   "desc": "Ảnh cận da (trái) + compact và texture (phải), tên '01 Pure White' SemiBold căn trái + mô tả 2 dòng.",
+   "spec": "Tên 43.2px x 0.08 khung; mô tả 27px; ảnh 0.42 khung mỗi bên, khoảng cách 0.03; texture phấn tương ứng: epp__product__0N_*_texture.png.",
+   "when": "Giới thiệu từng màu.",
+   "placement": "Một màu một hàng, nền trắng.",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Point 01 / 컬러발색 / 01–04 (ref shade_units)",
+   "svg": "assets/epp__element__spec_shade_unit.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "eau_base_line",
+   "name": "Dòng Eau Base (bán chéo)",
+   "type": "card",
+   "asset": "assets/epp__element__spec_eau_base_line.webp",
+   "desc": "Danh sách dọc Eau Matte Cushion / Eau Glow Cushion / Eau Stay Concealer: ảnh sản phẩm trái, tên extended đậm + mô tả phải.",
+   "spec": "Tiêu đề 48.5px; hàng cao 0.08 khung; tên 27px; mô tả Be Vietnam Pro 19px #666666; nền #ECEDF1.",
+   "when": "Bán kèm cả họ Eau.",
+   "placement": "Cuối trang/carousel.",
+   "from": "BBIA_Eau_Powder_Pact_Description_VIE_VN_full_dfe457 / Eau_Powder / 라인업 (ref eau_base_line)",
+   "svg": "assets/epp__element__spec_eau_base_line.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_glass_slider",
+   "name": "Thanh trượt kính mờ Dark → Bright (Chuẩn Eau HQ)",
+   "type": "shape",
+   "asset": "assets/epp__element__kit_glass_slider.webp",
+   "svg": "assets/epp__element__kit_glass_slider.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Tái dựng trực tiếp thanh trượt kính mờ biểu tượng từ detail page BBIA Eau Glow Cushion HQ: viền 1 px, vạch tâm mảnh và chấm trắng.",
+   "spec": "Nền bán trong suốt đặt sạch đẹp trực tiếp lên ảnh da hoặc nền sáng/xám bạc.",
+   "when": "Minh hoạ độ sáng da, độ ẩm hoặc độ mỏng nhẹ của dòng Eau",
+   "placement": "Ngang chân ảnh người mẫu hoặc vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (Design Point HQ)",
+   "type": "label",
+   "asset": "assets/epp__element__kit_callout_pointer.webp",
+   "svg": "assets/epp__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng phân cách đúng trang Design Point của Eau Glow Cushion HQ.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng nề.",
+   "when": "Trỏ vào chi tiết vỏ hộp, gương bạc hoặc đầu tán spatula",
+   "placement": "Trỏ trực tiếp từ chi tiết sản phẩm sang chú thích ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "key_point_serif",
+   "name": "Serif + 3 điểm + compact",
+   "format": "4x5",
+   "ref": "refs/epp__ref__serif_compact.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.8667,
+     "px": [
+      0,
+      0,
+      1080,
+      1664
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền hiệu ứng chất phấn màu xám xanh"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.2963,
+     "y": 0.0833,
+     "w": 0.4037,
+     "h": 0.0417,
+     "px": [
+      320,
+      160,
+      436,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề serif 'Eau Powder Pact'",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "Các điểm nhấn chính",
+     "x": 0.1704,
+     "y": 0.1667,
+     "w": 0.6519,
+     "h": 0.1292,
+     "px": [
+      184,
+      320,
+      704,
+      248
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "3 cột điểm nổi bật đánh số (01, 02, 03)",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.2111,
+     "y": 0.3333,
+     "w": 0.5889,
+     "h": 0.4208,
+     "px": [
+      228,
+      640,
+      636,
+      808
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hộp phấn phủ vỏ bạc/đen mở nắp đặt ở giữa",
+     "layer_note": "L2 đặt trên: background (L0)"
+    }
+   ],
+   "rules": [
+    "nền gradient xanh băng",
+    "chữ đen trên nền sáng"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    879,
+    1600
+   ]
+  },
+  {
+   "id": "problem_to_filter",
+   "name": "Nỗi lo → Color filter — ON",
+   "format": "9x16",
+   "ref": "refs/epp__ref__problem_pills.webp",
+   "zones": [
+    {
+     "name": "các nhãn pill",
+     "x": 0.1,
+     "y": 0.0178,
+     "w": 0.8,
+     "h": 0.3496,
+     "px": [
+      108,
+      24,
+      864,
+      472
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "4 nhãn pill bo tròn bán trong suốt xếp chồng nêu vấn đề"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.2556,
+     "y": 0.4326,
+     "w": 0.4889,
+     "h": 0.0652,
+     "px": [
+      276,
+      584,
+      528,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn chuyển tiếp 2 dòng"
+    },
+    {
+     "name": "Dòng filter",
+     "x": 0.2556,
+     "y": 0.5215,
+     "w": 0.4889,
+     "h": 0.0533,
+     "px": [
+      276,
+      704,
+      528,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề 'Color filter — ON' in đậm"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.0,
+     "y": 0.5807,
+     "w": 0.7444,
+     "h": 0.4193,
+     "px": [
+      0,
+      784,
+      804,
+      566
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Cụm hộp phấn bạc xếp ở góc dưới bên trái"
+    }
+   ],
+   "rules": [
+    "nội dung trong x120–888 y288–1248",
+    "phần dưới: texture phấn 4 màu"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1179
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Compact tròn viền đen dày, nắp gương xám, lõi phấn pastel; bông phấn trắng quai đen chữ BBIA; texture phấn vụn.",
+  "model": "Model nữ châu Á tóc đen buộc cao, áo cúp trắng, nền xanh băng.",
+  "background": "Xanh băng lạnh #C5D1DC–#DCE3EB, trắng cho đơn vị màu.",
+  "light": "Sáng lạnh, mềm.",
+  "props": "Không."
+ },
+ "copy_voice": "VN ngắn, rõ vấn đề → giải pháp; giữ EN 'Color filter — ON', 'Eau Base line', tên màu tiếng Anh.",
+ "do": [
+  "giữ thứ tự 01 Pure White, 02 Cool Blue, 03 Blossom Pink, 04 Lavender Purple",
+  "dùng DFVN Berfilem cho dòng VN đi cùng serif (designer gốc đã dùng)",
+  "chữ trắng chỉ trên ảnh/nền tối"
+ ],
+ "dont": [
+  "không gắn epp vào Eau Edition trên ấn phẩm khi chưa được xác nhận (catalog: core)",
+  "không đưa kết quả kiểm nghiệm / 'không gây kích ứng' vào template",
+  "không phóng PNG serif 441px quá 1.1×"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/epp__ref__hero_eau_powder.webp",
+   "shows": "Hero: Eau Powder trắng, model, tagline VN, BBIA, header bar"
+  },
+  {
+   "file": "refs/epp__ref__problem_pills.webp",
+   "shows": "4 pill nỗi lo + Color filter — ON trên ảnh"
+  },
+  {
+   "file": "refs/epp__ref__title_hashtags.webp",
+   "shows": "EAU POWDER PACT + 4 màu / 9g + pill hashtag xanh"
+  },
+  {
+   "file": "refs/epp__ref__serif_compact.webp",
+   "shows": "Serif Eau Powder Pact + 3 điểm + compact trên xanh băng"
+  },
+  {
+   "file": "refs/epp__ref__shade_units.webp",
+   "shows": "Đơn vị màu 01–02"
+  },
+  {
+   "file": "refs/epp__ref__eau_base_line.webp",
+   "shows": "Dòng Eau Base: Matte / Glow / Stay"
+  },
+  {
+   "file": "refs/epp__ref__outro.webp",
+   "shows": "Phần kết gồm hộp phấn và chữ serif"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering eau_powder_pact_serif",
+    "type outro tagline VN serif",
+    "element key_points",
+    "product 4 compacts",
+    "gradient xanh băng"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "type line name caps",
+    "element pill_problem",
+    "type body (Color filter — ON)",
+    "product 4 compacts",
+    "product textures"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "epp dùng chung look họ Eau nhưng catalog ghi collection 'core', không có trong Eau Edition — có gắn nhãn 'Eau Edition' cho phấn không?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Chữ trắng trên pill hashtag #9EBADC 60% có tương phản thấp trên nền sáng — chỉ dùng trên ảnh tối hay đổi chữ đen?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Analogist-Regular không có trong kit; serif PNG nguồn chỉ 441×54 — có bản vector 'Eau Powder Pact'?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Bông phấn (f9d540) ghi 'shade-unconfirmed' — dùng chung cho cả 4 màu?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Eau Powder Pact): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Chữ vẽ 'Eau Powder' serif mảnh trắng trên ảnh model nền xanh băng (#C5D1DC–#DCE3EB), tagline VN trắng SVN-Univ.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #9EBADC với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Eau Powder Pact): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Eau Powder Pact): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Eau Powder Pact): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

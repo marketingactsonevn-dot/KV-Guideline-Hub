@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>BBIA Essential Eye Palette — feed 4x5</title>
+<style>
+@font-face{font-family:"BVP";font-weight:600;src:url("../../../fonts/BeVietnamPro-SemiBold.ttf")}
+@font-face{font-family:"UniEx";src:url("../../../fonts/SVN-Univers Extended Regular.ttf")}
+html,body{margin:0;padding:0}
+/* html clips itself and paints the bottom colour, so no canvas corner can stay white */
+html{overflow:hidden;background:#F5DCE2}
+body{width:1080px;height:1350px;overflow:hidden;background:#FEFEFE;position:relative;font-family:"BVP",sans-serif;color:#111111}
+/* model photo at page scale (1786 px wide @1080), shifted up 300 px so the face sits in the upper third */
+.photo{position:absolute;left:-392px;top:-730px;width:1786px}
+/* hero fade: source shape #F4DBE1 masked over the photo -> samples #F7E7EA / #F5DCE2 */
+.fade{position:absolute;left:0;top:800px;width:1080px;height:550px;
+  background:linear-gradient(180deg,rgba(247,231,234,0) 0%,rgba(247,231,234,.88) 38%,#F5DCE2 100%)}
+.logo{position:absolute;left:84px;top:51px;width:92px}
+.title{position:absolute;left:230px;top:992px;width:620px}
+.spec{position:absolute;left:0;width:1080px;top:1234px;text-align:center;font-family:"UniEx";font-size:32px;letter-spacing:-.02em}
+.head{position:absolute;left:0;width:1080px;top:1282px;text-align:center;font-weight:600;font-size:36px;letter-spacing:-.025em}
+</style>
+</head>
+<body>
+<img class="photo" src="../assets/eep__element__photo_model_hero.webp" alt="">
+<div class="fade"></div>
+<img class="logo" src="../../../brand/assets/bbia__logo__black.webp" alt="BBIA">
+<img class="title" src="../assets/eep__lettering__essential_eye_palette_black.webp" alt="Essential Eye Palette">
+<div class="spec">3 màu</div>
+<div class="head">Layering linh hoạt, biến hoá đa dạng</div>
+</body>
+</html>

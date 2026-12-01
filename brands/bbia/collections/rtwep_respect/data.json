@@ -1,0 +1,747 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "rtwep_respect",
+ "name": "Respect Edition",
+ "product_type": "eye palette (6 pans, 5g)",
+ "use_when": "Thiết kế cho BBIA Ready To Wear Eye Palette 07 Warm Beige hoặc 08 Cool Gray (Respect Edition): chữ RESPECT sans đậm (bản đen có dòng soi gương, bản đỏ), tag NEW, tông taupe/xám lạnh — phần còn lại theo lines/rtwep.",
+ "aliases": [
+  "Respect Edition",
+  "RESPECT",
+  "BBIA Respect",
+  "Ready To Wear Respect Edition",
+  "RTW Respect",
+  "bảng mắt Respect BBIA",
+  "bảng mắt taupe BBIA",
+  "bảng mắt xám lạnh BBIA",
+  "07",
+  "Warm Beige",
+  "07 Warm Beige",
+  "Warm Beige",
+  "08",
+  "Cool Gray",
+  "08 Cool Gray",
+  "Cool Grey",
+  "Porcelain",
+  "Lux",
+  "Desert",
+  "Etoffe",
+  "Dusky",
+  "Sepia",
+  "Paly",
+  "Carbon",
+  "Cement",
+  "Clay",
+  "Fog",
+  "Stone"
+ ],
+ "applies_to_lines": [
+  "rtwep"
+ ],
+ "shades": [
+  {
+   "line": "rtwep",
+   "code": "07",
+   "name": "Warm Beige",
+   "hex": "#DEB6A6",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[07]",
+   "accent": "#736560",
+   "pans": [
+    "Porcelain",
+    "Lux",
+    "Desert",
+    "Etoffe",
+    "Dusky",
+    "Sepia"
+   ],
+   "copy": "Những tone màu nhẹ nhàng / Bảng màu nâu ấm"
+  },
+  {
+   "line": "rtwep",
+   "code": "08",
+   "name": "Cool Gray",
+   "hex": "#C0AAA6",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[08]",
+   "accent": "#72696C",
+   "pans": [
+    "Paly",
+    "Carbon",
+    "Cement",
+    "Clay",
+    "Fog",
+    "Stone"
+   ],
+   "copy": "Màu từ nhạt đến trầm đậm trung tính / Bảng màu xám lạnh"
+  }
+ ],
+ "story": "Respect Edition gồm hai bảng mới nhất của dòng trong trang 01–08: 07 Warm Beige (nâu ấm, Autumn) và 08 Cool Gray (xám lạnh, Winter) — cả hai mang tag NEW trên bản đồ mùa. Dấu hiệu riêng là chữ RESPECT sans đậm: bản đen xếp với một dòng soi gương ngược bên dưới, và bản đỏ đơn.",
+ "mood_keywords": [
+  "nâu xám taupe",
+  "Xám lạnh",
+  "tối giản",
+  "sans-serif đậm",
+  "Gương",
+  "đồ họa sắc nét"
+ ],
+ "signature": [
+  "Chữ đồ họa RESPECT: chữ HOA neo-grotesk đậm (Helvetica Bold), màu đen kèm một bản lật ngang xếp chồng bên dưới, chữ T cuối đẩy nhích lên",
+  "Chữ 'RESPECT' đơn màu đỏ #A91E22 (cùng hệ đỏ với 'Color Chart' của dòng sản phẩm).",
+  "Điểm nhấn màu taupe/xám trầm: 07 #736560, 08 #72696C; ảnh chụp sản phẩm tĩnh vật trên nền xám nhạt trơn #F4F4F4",
+  "Gắn nhãn NEW (#756661) trên 2 bảng màu 07/08; bố cục chung của dòng rtwep giữ nguyên không đổi"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/y_To_Wear_Eye_Palette_Respect_Edition_Extra_01_08_Respect_Edition_font_954cfa",
+   "what": "AI page with both RESPECT versions; text span 'RESPECT' HelveticaLTStd-Bold 75.5 pt #A91E22"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Description/BBIA_Ready_To_Wear_Eye_Palette_Respect_Edition_Description_01_08_Respect_Edition_font_01.png",
+   "what": "Same lettering as small PNGs (_01 black mirror, _02 red) — the AI page version is larger and was used"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_b176e7",
+   "what": "page_04: 07/08 still lifes, info rows, pan grids, arm swatches; page_05 NEW tags"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki",
+   "what": "Cut-outs 07 (8888bb…), 08 (2184ea…) and six-pan smears 07 (15f753…), 08 (012c0a…)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#A91E22",
+   "from": "954cfa meta.json span 'RESPECT' color (raster ink #A61A1E)",
+   "use": "Chữ 'RESPECT' màu đỏ"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#010203",
+   "from": "954cfa page_01.jpg box (100,110,560,330) ink",
+   "use": "Chữ RESPECT màu đen và chi tiết gương"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#736560",
+   "from": "b176e7 page_04.jpg box (90,2590,560,2680) ink",
+   "use": "07 header"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#72696C",
+   "from": "b176e7 page_04.jpg box (90,8050,560,8140) ink",
+   "use": "08 header"
+  },
+  {
+   "role": "nhãn",
+   "hex": "#756661",
+   "from": "b176e7 page_05.jpg box (305,1835,430,1895) ink",
+   "use": "Nhãn NEW"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4F4F4",
+   "from": "b176e7 page_04.jpg (20,2000)",
+   "use": "nền tĩnh vật xám nhạt"
+  },
+  {
+   "role": "nền",
+   "hex": "#E1E0DC",
+   "from": "b176e7 page_04.jpg (20,400)",
+   "use": "Phần trên ảnh tĩnh vật (xám ấm hơn)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Chữ tên phiên bản",
+   "font_original": "HelveticaLTStd-Bold (954cfa span)",
+   "font_kit": "Arial Bold",
+   "font_kit_file": "fonts/arialbd.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 92,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#A91E22",
+   "effects": "black version: second line = same word mirrored with transform scaleX(-1), 6 px gap; last T raised ~8 % of cap height",
+   "sample": "RESPECT",
+   "from": "954cfa page_01.jpg red box (657,439,1238,534): cap 96 px @1400 ≈ 75.5 pt"
+  },
+  {
+   "role": "tiêu đề màu (shade)",
+   "font_original": "MillerText-SemiBold + Pretendard (inferred, as line)",
+   "font_kit": "SFU Baskerville Medium; Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookMedium.TTF; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#736560",
+   "effects": "serif number 46 px + CAPS name 40 px, accent per shade",
+   "sample": "07 WARM BEIGE",
+   "from": "b176e7 page_04.jpg box (126,2642,508,2679)"
+  },
+  {
+   "role": "Mô tả màu (shade)",
+   "font_original": "Pretendard-Light (inferred)",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -20,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#222222",
+   "effects": "2–3 lines",
+   "sample": "Màu từ nhạt đến trầm đậm\ntrung tính\nBảng màu xám lạnh",
+   "from": "b176e7 page_04.jpg box (126,8207,588,8362)"
+  },
+  {
+   "role": "Nhãn NEW",
+   "font_original": "not readable",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "box 96×46 #756661",
+   "sample": "NEW",
+   "from": "b176e7 page_05.jpg box (305,1835,430,1895)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "respect_mirror_black",
+   "text": "RESPECT",
+   "desc": "Chữ HOA đậm màu đen kèm bản sao lật đối xứng xếp ngay bên dưới (dấu hiệu edition).",
+   "asset": "assets/rtwep_respect__lettering__respect_mirror_black.webp",
+   "variants": [
+    "assets/rtwep_respect__lettering__respect_red.webp"
+   ],
+   "font_original": "HelveticaLTStd-Bold",
+   "recipe": "Arial Bold viết hoa, #010203; nhân bản một dòng bên dưới và lật ngang bằng scaleX(-1); nâng nhẹ chữ T cuối. Biến thể đỏ: một dòng đơn #A91E22.",
+   "ai_prompt": "",
+   "when": "Hero/tiêu đề edition; bản đỏ trên nền trắng hoặc xám nhạt, bản gương đen trên ảnh sáng",
+   "dont": [
+    "Không xoay 180° phần đối xứng gương (đây là lật ngang)",
+    "Không dùng màu nào khác ngoài màu đen hoặc #A91E22.",
+    "Không đặt lên trên bảng phấn (palette)"
+   ],
+   "svg": "assets/rtwep_respect__lettering__respect_mirror_black.svg",
+   "svg_source": "original_vector",
+   "svg_note": "Trích trực tiếp từ vector gốc BBIA_Ready_To_Wear_Eye_Palette_Respect_Edition_Extra_01_08_Respect_Edition_font.ai",
+   "svg_variants": [
+    "assets/rtwep_respect__lettering__respect_red.svg"
+   ],
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "photo_warm_beige_07",
+   "name": "Ảnh tĩnh vật 07 trên nền xám nhạt",
+   "type": "photo",
+   "asset": "assets/rtwep_respect__element__photo_warm_beige_07.webp",
+   "desc": "Bảng phấn 07 mở nắp trên nền xám nhạt trơn (cắt phía trên phần chữ overlay gốc có lỗi đánh máy 'Warm Beige').",
+   "spec": "RGB 1400×1787; tràn lề (full bleed) hoặc làm mềm biên",
+   "when": "Hero bài đăng Feed",
+   "placement": "Tràn viền toàn khung",
+   "from": "b176e7 page_04.jpg (0,303,1400,2090)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_cool_gray_08",
+   "name": "Ảnh tĩnh vật 08 trên nền xám nhạt",
+   "type": "photo",
+   "asset": "assets/rtwep_respect__element__photo_cool_gray_08.webp",
+   "desc": "Bảng phấn 08 mở nắp trên nền xám nhạt.",
+   "spec": "RGB 1339×1800",
+   "when": "08 content",
+   "placement": "Tràn viền toàn khung",
+   "from": "b176e7 page_04.jpg (0,5488,1400,7370)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_arm_swatch_07",
+   "name": "Dải swatch trên tay mã 07",
+   "type": "photo",
+   "asset": "assets/rtwep_respect__element__photo_arm_swatch_07.webp",
+   "desc": "Sáu vệt swatch trên tay của màu 07.",
+   "spec": "RGB 1400×561, dải chuyển mờ viền",
+   "when": "Decoration",
+   "placement": "Toàn chiều rộng",
+   "from": "b176e7 page_04.jpg (0,4221,1400,4782)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_arm_swatch_08",
+   "name": "Dải swatch trên tay mã 08",
+   "type": "photo",
+   "asset": "assets/rtwep_respect__element__photo_arm_swatch_08.webp",
+   "desc": "Sáu vệt swatch trên tay của màu 08.",
+   "spec": "RGB 1400×561, dải chuyển mờ viền",
+   "when": "Decoration",
+   "placement": "Toàn chiều rộng",
+   "from": "b176e7 page_04.jpg (0,9673,1400,10234)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_smear_07_six",
+   "name": "Vệt màu bảng 6 ô 07",
+   "type": "texture",
+   "asset": "assets/rtwep_respect__element__swatch_smear_07_six.webp",
+   "desc": "Ảnh tách nền vệt phấn nghiền của cả 6 ô bảng 07 (xếp 2 hàng).",
+   "spec": "RGBA 1439×1600",
+   "when": "Trang trí, chú thích kết cấu",
+   "placement": "Tràn khỏi một mép khung",
+   "from": "Nukki 07 texture 15f753…",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_smear_08_six",
+   "name": "Vệt màu bảng 6 ô 08",
+   "type": "texture",
+   "asset": "assets/rtwep_respect__element__swatch_smear_08_six.webp",
+   "desc": "Ảnh tách nền vệt phấn của cả 6 ô bảng 08.",
+   "spec": "RGBA 1439×1600",
+   "when": "Decoration",
+   "placement": "Tràn khỏi một mép khung",
+   "from": "Nukki 08 texture 012c0a…",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "new_tag",
+   "name": "Nhãn NEW",
+   "type": "badge",
+   "asset": "assets/rtwep_respect__element__spec_new_tag.webp",
+   "desc": "Ô phẳng màu nâu xám (taupe) với chữ NEW trắng ở góc trái trên của bảng màu.",
+   "spec": "@1080: 96×46, #756661, no radius",
+   "when": "07/08 launch",
+   "placement": "chồng lên góc bảng phấn 10 px",
+   "from": "b176e7 page_05.jpg (305,1835,430,1895)",
+   "svg": "assets/rtwep_respect__element__spec_new_tag.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ 6 ô phấn mắt tối giản (RESPECT EDITION)",
+   "type": "frame",
+   "asset": "assets/rtwep_respect__element__kit_pan_grid.webp",
+   "svg": "assets/rtwep_respect__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ 6 ô màu đánh số mảnh 0.8 px trình bày công thức phối màu mắt gọn sạch.",
+   "spec": "Nền trắng thoáng, màu ô lấy từ bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) hoặc ảnh phụ sàn",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã bảng màu (RESPECT EDITION)",
+   "type": "bar",
+   "asset": "assets/rtwep_respect__element__kit_shade_index_bar.webp",
+   "svg": "assets/rtwep_respect__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn Swiss 1.2 px kèm viên swatch 45° đọc nhanh trên di động.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chân ảnh bảng phấn mắt trên sàn và social",
+   "placement": "Phần dưới bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "feed_photo",
+   "name": "Feed: ảnh tĩnh vật + RESPECT",
+   "format": "4x5",
+   "ref": "refs/rtwep_respect__ref__shade_07_photo_info.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.7583,
+     "px": [
+      0,
+      0,
+      1080,
+      1456
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh tĩnh vật bảng mắt trên nền sáng"
+    },
+    {
+     "name": "bảng màu (palette)",
+     "x": 0.1111,
+     "y": 0.15,
+     "w": 0.7111,
+     "h": 0.45,
+     "px": [
+      120,
+      288,
+      768,
+      864
+     ],
+     "grid_cols": "col 1–6",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng mắt mở nắp trong suốt 07 Warm Beige",
+     "layer_note": "L2 đặt trên: photo (L0)"
+    },
+    {
+     "name": "nhãn",
+     "x": 0.3556,
+     "y": 0.6708,
+     "w": 0.2741,
+     "h": 0.0583,
+     "px": [
+      384,
+      1288,
+      296,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "07 Warm Begie",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "chú thích",
+     "x": 0.0667,
+     "y": 0.85,
+     "w": 0.4111,
+     "h": 0.1,
+     "px": [
+      72,
+      1632,
+      444,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "07 WARM BEIGE + mô tả tone nâu ấm"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.5037,
+     "y": 0.8,
+     "w": 0.4074,
+     "h": 0.1917,
+     "px": [
+      544,
+      1536,
+      440,
+      368
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Packshot bảng mắt 07 + bột phấn góc dưới phải"
+    },
+    {
+     "name": "huy hiệu (badge)",
+     "x": 0.7778,
+     "y": 0.8208,
+     "w": 0.1037,
+     "h": 0.0792,
+     "px": [
+      840,
+      1576,
+      112,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Tem chứng nhận V-Label VEGAN",
+     "layer_note": "L4 đặt trên: product (L2)"
+    }
+   ],
+   "rules": [
+    "Chỉ đặt chữ ở phần nền xám trơn phía trên của ảnh",
+    "Tuyệt đối không đè lên bảng phấn."
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    842,
+    1600
+   ]
+  },
+  {
+   "id": "story_duo",
+   "name": "Story: 07 + 08",
+   "format": "9x16",
+   "ref": "refs/rtwep_respect__ref__season_map_new.webp",
+   "zones": [
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.2111,
+     "y": 0.0708,
+     "w": 0.5815,
+     "h": 0.1583,
+     "px": [
+      228,
+      136,
+      628,
+      304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "BẢNG MÀU TỔNG QUAN / Ready to wear Eye palette"
+    },
+    {
+     "name": "thông tin",
+     "x": 0.2333,
+     "y": 0.3083,
+     "w": 0.5444,
+     "h": 0.0417,
+     "px": [
+      252,
+      592,
+      588,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nhãn mùa Spring / Summer",
+     "layer_note": "L3 đặt trên: decoration (L1)"
+    },
+    {
+     "name": "chi tiết trang trí",
+     "x": 0.0815,
+     "y": 0.3417,
+     "w": 0.837,
+     "h": 0.6083,
+     "px": [
+      88,
+      656,
+      904,
+      1168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Trục tọa độ 4 góc phần tư với chấm tròn"
+    },
+    {
+     "name": "các bảng màu (palette)",
+     "x": 0.0593,
+     "y": 0.3708,
+     "w": 0.8222,
+     "h": 0.5583,
+     "px": [
+      64,
+      712,
+      888,
+      1072
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "8 bảng mắt (01–08) phân bố theo 4 mùa",
+     "layer_note": "L2 đặt trên: decoration (L1)"
+    },
+    {
+     "name": "Thông tin phía dưới",
+     "x": 0.2111,
+     "y": 0.95,
+     "w": 0.5667,
+     "h": 0.0292,
+     "px": [
+      228,
+      1824,
+      612,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nhãn mùa Autumn / Winter"
+    }
+   ],
+   "rules": [
+    "Nền xám nhạt.",
+    "Chữ đặt trong vùng x 120–888, y 288–1248"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    1018,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki 07/08 đóng nắp; ảnh tĩnh vật mở nắp",
+  "model": "none",
+  "background": "Xám nhạt trơn",
+  "light": "Ánh sáng ban ngày dịu, bóng đổ dài mềm mại",
+  "props": "none"
+ },
+ "copy_voice": "Theo guideline của line; giữ nguyên copy từng màu đúng theo nguồn (shades[].copy). Ghi 'Warm Beige' (caption ảnh nguồn có lỗi chính tả 'Warm Beige').",
+ "do": [
+  "Xem thêm mục lines/rtwep cho các nội dung không liệt kê tại đây",
+  "Dùng artwork RESPECT từ file AI hoặc đúng công thức chữ Arial Bold",
+  "Giữ nền xám trung tính/trắng để các bảng màu tông taupe nổi rõ."
+ ],
+ "dont": [
+  "Không chép lỗi chính tả 'Warm Beige' từ file gốc",
+  "Không dùng nhãn RESPECT cho các màu khác",
+  "Không dùng huy hiệu BEST / VEGAN / kiểm nghiệm"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rtwep_respect__ref__respect_lettering_ai.webp",
+   "shows": "Trang AI: hiệu ứng gương đen RESPECT + RESPECT đỏ"
+  },
+  {
+   "file": "refs/rtwep_respect__ref__shade_07_photo_info.webp",
+   "shows": "07 ảnh tĩnh vật, lớp phủ typo, hàng thông tin"
+  },
+  {
+   "file": "refs/rtwep_respect__ref__shade_07_grid_arm.webp",
+   "shows": "07 lưới ô phấn + ảnh swatch tay"
+  },
+  {
+   "file": "refs/rtwep_respect__ref__shade_08_photo_info.webp",
+   "shows": "08 ảnh tĩnh vật, lớp phủ, hàng thông tin"
+  },
+  {
+   "file": "refs/rtwep_respect__ref__shade_08_grid_arm.webp",
+   "shows": "08 lưới ô phấn + ảnh swatch tay"
+  },
+  {
+   "file": "refs/rtwep_respect__ref__season_map_new.webp",
+   "shows": "Bản đồ theo mùa với nhãn NEW tại màu 07/08"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "photo_warm_beige_07",
+    "lettering respect_mirror_black",
+    "new_tag",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering respect_red",
+    "products 07 + 08",
+    "new_tag",
+    "swatch_smear_07_six",
+    "swatch_smear_08_six"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Where is RESPECT used in real layouts (banner, SKU, Shopee)? Only the font AI/PNGs exist — placement and size are inferred",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Is the last T deliberately raised in the black version (artwork) — keep as is?",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Fonts of the 07/08 blocks are inferred from edition PSDs (raster PDF)",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Respect Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Lettering RESPECT: chữ in hoa neo-grotesk đậm (Helvetica Bold), màu đen kèm bản sao lật đối xứng ngang xếp bên dưới.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #A91E22 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Respect Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Respect Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Respect Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

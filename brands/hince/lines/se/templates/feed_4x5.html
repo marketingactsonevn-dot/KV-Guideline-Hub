@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Single Eyeshadow feed 4x5</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* hince Single Eyeshadow (line, compact) - layout sku_card x 3 shades as a zigzag list, 1080x1350.
+     Source: SKU cards 1000x1000 (white ground, case front-on over its own powder; name bold sans caps #222222 on card _01).
+     Each row = case over its own swipe on one side, name + catalog caption on clean white on the other side (no texture or product under or over text).
+     The line has no look of its own outside 26' Chill Voyage: no season lettering/shell art here. Names exactly as facts.json. */
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Bold.ttf"); font-weight: 700; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #FFFFFF; }
+  .abs { position: absolute; }
+  .logo { left: 480px; top: 45px; width: 121px; }
+  .prod { position: absolute; width: 360px; filter: drop-shadow(0 18px 22px rgba(0,0,0,0.12)); }
+  .t { position: absolute; width: 480px; color: #222222; }
+  .t .n { font: 700 44px/1.1 "Noto Sans"; text-transform: uppercase; }
+  .t .cap { margin-top: 14px; font: 700 24px/1.3 "Noto Sans"; letter-spacing: 0.04em; }
+  /* row 1 Blue Voyage: product left */
+  .w1 { left: -30px; top: 118px; width: 540px; }
+  .p1 { left: 90px; top: 130px; }
+  .t1 { left: 530px; top: 262px; text-align: left; }
+  /* row 2 Sand Vibe (brown + pink pans): product right */
+  .w2a { left: 560px; top: 468px; width: 400px; }
+  .w2b { left: 700px; top: 560px; width: 400px; }
+  .p2 { left: 630px; top: 515px; }
+  .t2 { left: 46px; top: 647px; text-align: right; }
+  /* row 3 Chill Wave: product left */
+  .w3 { left: -30px; top: 878px; width: 540px; }
+  .p3 { left: 90px; top: 900px; }
+  .t3 { left: 530px; top: 1032px; text-align: left; }
+
+html{overflow:hidden;background:#FFFFFF;}
+</style>
+</head>
+<body>
+<div class="c">
+  <img class="abs w1" src="../assets/se__element__texture_swipe_blue_voyage.webp" alt="">
+  <img class="abs w2a" src="../assets/se__element__texture_swipe_sand_vibe_brown.webp" alt="">
+  <img class="abs w2b" src="../assets/se__element__texture_swipe_sand_vibe.webp" alt="">
+  <img class="abs w3" src="../assets/se__element__texture_swipe_chill_wave.webp" alt="">
+  <img class="abs logo" src="../../../brand/assets/brand__logo__logotype_black.webp" alt="hince">
+  <img class="prod p1" src="../assets/se__product__blue_voyage.webp" alt="Blue Voyage">
+  <img class="prod p2" src="../assets/se__product__sand_vibe.webp" alt="Sand Vibe">
+  <img class="prod p3" src="../assets/se__product__chill_wave.webp" alt="Chill Wave">
+  <div class="t t1"><div class="n">Blue Voyage</div><div class="cap">PHẤN MẮT 1 Ô · 1.7G</div></div>
+  <div class="t t2"><div class="n">Sand Vibe</div><div class="cap">PHẤN MẮT 1 Ô · 1.7G</div></div>
+  <div class="t t3"><div class="n">Chill Wave</div><div class="cap">PHẤN MẮT 1 Ô · 1.7G</div></div>
+</div>
+</body>
+</html>

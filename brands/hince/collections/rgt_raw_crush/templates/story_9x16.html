@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Raw Crush story 9x16</title>
+<style>
+*{font-variant-numeric:lining-nums!important}
+/* rgt_raw_crush — story 1080x1920. Key content inside content box x120–888, y288–1248;
+   background (wine gradient, red panel, textures) covers the whole frame. */
+@font-face{font-family:"Noto Sans CJK KR";font-weight:400;src:url("../../../fonts/NotoSansCJKkr-Regular.latin-vi.otf")}
+@font-face{font-family:"Noto Sans CJK KR";font-weight:700;src:url("../../../fonts/NotoSansCJKkr-Bold.otf")}
+html,body{margin:0;padding:0}
+.c{position:relative;width:1080px;height:1920px;overflow:hidden;
+  background:linear-gradient(180deg,#3D0101 0%,#4A0F11 45%,#330102 100%)}
+.c img{position:absolute;display:block}
+/* background layer: panel bleeds off the bottom so the lower third is not empty */
+.panel{position:absolute;left:150px;top:520px;width:708px;height:1400px; /* top 520 = where the red panel inside the merged-JPG lettering starts; do not move */
+  background:linear-gradient(90deg,#E85D60 0%,#BB2E37 100%)}
+.tex-smear{left:520px;top:1330px;width:620px;opacity:.95}
+.tex-sphere{left:170px;top:1440px;width:230px}
+.tex-speck{left:120px;top:1290px;width:700px;opacity:.9}
+/* content */
+.lettering{left:159px;top:298px;width:690px;height:355px;z-index:3;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 6%,#000 97%,transparent 100%);
+  -webkit-mask-composite:source-in;mask-composite:intersect}
+.product{left:309px;top:600px;height:470px;z-index:2;filter:drop-shadow(0 18px 26px rgba(51,1,2,.45))}
+.tag{left:180px;top:990px;width:158px;height:70px;z-index:4}
+.bar{left:194px;top:1100px;width:620px;height:55px}
+.body{position:absolute;left:130px;width:748px;top:1176px;text-align:center;color:#fff;
+  font:400 28px/1.5 "Noto Sans CJK KR",sans-serif}
+
+html{overflow:hidden;background:linear-gradient(180deg,#3D0101 0%,#4A0F11 45%,#330102 100%);}
+</style>
+</head>
+<body>
+<div class="c">
+  <div class="panel"></div>
+  <img class="tex-speck" src="../assets/rgt_raw_crush__texture__pigment_speckle_spray_red.webp" alt="">
+  <img class="tex-sphere" src="../assets/rgt_raw_crush__texture__R014_raw_coco_sphere.webp" alt="">
+  <img class="tex-smear" src="../assets/rgt_raw_crush__texture__R015_bite_brush_smear_droplets.webp" alt="">
+  <img class="product" src="../assets/rgt_raw_crush__product__R015_bite.webp" alt="R015 Bite">
+  <img class="lettering" src="../assets/rgt_raw_crush__lettering__raw_crush_brush_3d_on_wine_bg.webp" alt="RAW CRUSH">
+  <img class="tag" src="../assets/rgt_raw_crush__element__tag_moi.webp" alt="MỚI">
+  <img class="bar" src="../assets/rgt_raw_crush__element__bar_hashtag_tu_nhien_tao_bao_chan_that.webp" alt="#TỰ NHIÊN #TÁO BẠO #CHÂN THẬT">
+  <div class="body">R015 Bite · Màu đỏ lạnh</div>
+</div>
+</body>
+</html>

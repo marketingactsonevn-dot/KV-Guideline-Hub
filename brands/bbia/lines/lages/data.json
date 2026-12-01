@@ -1,0 +1,985 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "lages",
+ "name": "BBIA Last Auto Gel Eyeliner Slim",
+ "product_type": "slim gel eyeliner pencil",
+ "catalog": "BBIA/bbia_last_auto_gel_eyeliner_slim",
+ "extends": "lage",
+ "use_when": "Thiết kế ảnh/video cho BBIA Last Auto Gel Eyeliner Slim (đầu 2 mm, 0.1g; S1 Noir S … S5 Soul Brown S) — hệ 2025 đen/trắng có vệt sáng, điểm nhấn đỏ #AB2D30, trang COLOR LINE UP. Bản thường xem lage.",
+ "aliases": [
+  "BBIA Last Auto Gel Eyeliner Slim",
+  "Last Auto Gel Eyeliner Slim",
+  "Gel Eyeliner Slim",
+  "NEW Gel Eyeliner Slim",
+  "Auto Gel Eyeliner Slim",
+  "gel eyeliner slim BBIA",
+  "kẻ mắt gel slim",
+  "chì kẻ mắt slim BBIA",
+  "kẻ mắt siêu mảnh BBIA",
+  "LAGES",
+  "slim liner BBIA",
+  "S1 Noir S",
+  "S2 Jazz S",
+  "S3 Mute Brown S",
+  "S4 Chocolat Bonbon S",
+  "S5 Soul Brown S",
+  "S1 Deep Black",
+  "S2 Deep Brown",
+  "S3 Soft Ash Brown",
+  "S4 Chocolate Brown",
+  "S5 Soft Shade Brown",
+  "noir s",
+  "jazz s",
+  "chocolat bonbon"
+ ],
+ "applies_to_lines": [],
+ "inherits": "lage",
+ "inherits_note": "Only what differs from lines/lage is written here. Kept from lage: pencil Nukki style (body = shade colour, white vertical BBIA, tip-out + capped), shared BBIA e-com SKU template (official store lockup, label bar in the shade colour, eye macro), clean light-grey studio. Not used: the CABBIT campaign (lettering, cat/rabbit stickers, rose halo) — that belongs to the core line. Replaced: black/white light-shard concept, red #AB2D30 accents, Description type system.",
+ "shades": [
+  {
+   "code": "S1",
+   "name": "Noir S",
+   "hex": "#1C1C1C",
+   "hex_from": "sampled: darker half of Nukki s1-noir-s texture swatch (same method gives S2–S5 within ±6 of catalog); catalog has no hex (facts.json row added 26/11)",
+   "bar": "#2F2725"
+  },
+  {
+   "code": "S2",
+   "name": "Jazz S",
+   "hex": "#533E3A",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner_slim/facts.json shades[S2] (catalog)",
+   "bar": "#482F2B"
+  },
+  {
+   "code": "S3",
+   "name": "Mute Brown S",
+   "hex": "#6D5F5B",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner_slim/facts.json shades[S3] (catalog)",
+   "bar": "#574845"
+  },
+  {
+   "code": "S4",
+   "name": "Chocolat Bonbon S",
+   "hex": "#744C4A",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner_slim/facts.json shades[S4] (catalog)",
+   "bar": "#66433D"
+  },
+  {
+   "code": "S5",
+   "name": "Soul Brown S",
+   "hex": "#895B47",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner_slim/facts.json shades[S5] (catalog)",
+   "bar": "#8A5841"
+  }
+ ],
+ "story": "Last Auto Gel Eyeliner Slim là bản đầu siêu mảnh 2 mm (0.1g) của Last Auto Gel Eyeliner, 5 màu đen–nâu có hậu tố 'S'. Trang VN 2025: hero người mẫu trên xám sáng với tên line chữ rộng trắng, khối đen có vệt sáng trắng chéo ('NEW Gel Eyeliner Slim', KEY POINT), trang COLOR LINE UP trắng, từng shade có thanh màu + ảnh mắt + nét vẽ, các POINT viền xám với tiêu đề đỏ.",
+ "mood_keywords": [
+  "sắc nét",
+  "chuẩn xác, sắc sảo",
+  "Đen & trắng",
+  "Mảnh ánh sáng",
+  "Hiện đại",
+  "tối giản",
+  "điểm nhấn sắc đỏ"
+ ],
+ "signature": [
+  "Nền đen #1F1F1F cắt bởi vệt sáng trắng chéo (shard) — ảnh concept đen/trắng hình học, bút đặt song song chéo",
+  "'NEW' đỏ #AB2D30 + 'Gel Eyeliner Slim' trắng; tiêu đề VN đỏ #AB2D30 trên nền xám sáng",
+  "Pill 'POINT 02' viền xám #303030 bo tròn, nhãn thanh đỏ bo góc chữ trắng caps",
+  "COLOR LINE UP: 5 bút đứng, mã + tên dưới mỗi bút, ô vuông viền mảnh chứa nét vẽ thử",
+  "Hàng shade: ảnh mắt + nét vẽ trên trắng, thanh màu của shade dưới (tên caps trái, tên màu VN phải, chữ trắng)",
+  "Tên line chữ rộng in hoa 'LAST AUTO / GEL EYELINER SLIM' trắng trên ảnh người mẫu"
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner Slim/Description/BBIA_Last_Auto_Gel_Eyeliner_Slim_Description_VIE_VN__2025_01–07.jpg",
+   "what": "VN page slices 1000 w: colours and text sizes measured from pixel rows"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Auto_Gel_Eyeliner_Slim_Description_VIE_108584",
+   "what": "PDF page previews (text outlined, no font names)"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Auto_Gel_Eyeliner_Slim_SKU_New_8b17fb",
+   "what": "SKU PSD 800 px: label bar [438,258,691,301], '#S1 Deep Black' RobotoCondensed-Bold 20 px, alternate shade-name layers"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner Slim/Concept Shot",
+   "what": "4 product stills (black/white floor, light shards, scribble on white) + model close-up"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner Slim/Nukki",
+   "what": "per shade: pencil tip-out + capped, texture scribble (15 files)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner Slim/SKU",
+   "what": "Shopee/Lazada/Tiki/TikTok/Web singles + Korea swatch per shade"
+  },
+  {
+   "file": "research/BBIA/bbia_last_auto_gel_eyeliner_slim/facts.json",
+   "what": "5 shades (S1 Noir S added 26/11, no hex), Chì kẻ mắt, 0.1g"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#1F1F1F",
+   "from": "Description_VIE_VN__2025_01.jpg (20,1800) dark section",
+   "use": "Section tối màu NEW / KEY POINT"
+  },
+  {
+   "role": "nền",
+   "hex": "#E2E2E2",
+   "from": "Description_VIE_VN__2025_04.jpg (40,40) top of POINT page",
+   "use": "Đỉnh gradient trang xám nhạt"
+  },
+  {
+   "role": "nền",
+   "hex": "#F7F7F7",
+   "from": "Description_VIE_VN__2025_04.jpg (40,1500)",
+   "use": "trang sáng / đáy dải chuyển màu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#AB2D30",
+   "from": "Description_VIE_VN__2025_01.jpg 'NEW' rows y2013–2054; _04.jpg headline rows y329–387 and red label bars",
+   "use": "NEW, tiêu đề tiếng Việt, các thanh nhãn"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#303030",
+   "from": "Description_VIE_VN__2025_02.jpg 'COLOR LINE UP' rows y198–242; _04 POINT pill outline",
+   "use": "Tiêu đề section, viền thẻ pill"
+  },
+  {
+   "role": "chữ",
+   "hex": "#444444",
+   "from": "Description_VIE_VN__2025_04.jpg sub rows y423–454",
+   "use": "Chữ nội dung dưới tiêu đề"
+  },
+  {
+   "role": "nền",
+   "hex": "#D5B4A4",
+   "from": "Description_VIE_VN__2025_02.jpg (row y3690) skin ground of the swatch chart",
+   "use": "Nền bảng swatch"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#2F2725",
+   "from": "Description_VIE_VN__2025_02.jpg S1 bar rows y1760–1836",
+   "use": "S1 bar"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#482F2B",
+   "from": "Description_VIE_VN__2025_02.jpg S2 bar y2184–2260",
+   "use": "S2 bar"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#574845",
+   "from": "Description_VIE_VN__2025_02.jpg S3 bar y2612–2688",
+   "use": "S3 bar"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#66433D",
+   "from": "Description_VIE_VN__2025_02.jpg S4 bar y3036–3112",
+   "use": "S4 bar"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#8A5841",
+   "from": "Description_VIE_VN__2025_02.jpg S5 bar y3460–3536",
+   "use": "S5 bar"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Phân đoạn nền tối",
+   "stops": [
+    [
+     "#1F1F1F",
+     0
+    ],
+    [
+     "#2A2A2A",
+     55
+    ],
+    [
+     "#1C1C1C",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Description_VIE_VN__2025_01.jpg y1750–3786 (light shards on top come from the photo; CSS rebuilds them as thin white bands)"
+  },
+  {
+   "name": "Trang nền sáng",
+   "stops": [
+    [
+     "#E2E2E2",
+     0
+    ],
+    [
+     "#F7F7F7",
+     40
+    ],
+    [
+     "#FFFFFF",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Description_VIE_VN__2025_04.jpg"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên dòng sản phẩm trên ảnh",
+   "font_original": "unknown wide grotesque (PDF outlined)",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 78,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "2 lines centred on the model photo, EN sub 'The stronger, more durable…' 16 px under it",
+   "sample": "LAST AUTO / GEL EYELINER SLIM",
+   "from": "Description_VIE_VN__2025_01.jpg rows y1344–1398 / 1434–1484 (cap ≈52 px @1000)"
+  },
+  {
+   "role": "Tiêu đề NEW",
+   "font_original": "unknown sans medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 62,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "'NEW' in #AB2D30, rest white, on the dark section",
+   "sample": "NEW Gel Eyeliner Slim",
+   "from": "Description_VIE_VN__2025_01.jpg rows y2011–2066 (cap 41 px @1000)"
+  },
+  {
+   "role": "Phụ đề trên nền tối",
+   "font_original": "unknown sans",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "'|' divider",
+   "sample": "Last Auto Gel Eyeliner Slim | 5 màu",
+   "from": "Description_VIE_VN__2025_01.jpg rows y2111–2145"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "unknown wide grotesque",
+   "font_kit": "PNG lettering color_line_up; typed SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 66,
+   "tracking": 20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "spec line '5 màu | 0.1g' 22 px under it",
+   "sample": "COLOR LINE UP",
+   "from": "Description_VIE_VN__2025_02.jpg rows y198–242 (cap 44 px @1000)"
+  },
+  {
+   "role": "Nhãn KEY POINT",
+   "font_original": "unknown wide grotesque",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 56,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "list below: '01' small + VN line 32 px, thin grey rules between",
+   "sample": "KEY POINT",
+   "from": "Description_VIE_VN__2025_01.jpg rows y3295–3332 (cap 37 px); list rows y3399–3438"
+  },
+  {
+   "role": "Nhãn pill POINT",
+   "font_original": "unknown sans",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "inside a rounded outline pill 328×75 @1080, 2 px #303030",
+   "sample": "POINT 02",
+   "from": "Description_VIE_VN__2025_04.jpg pill [347,179,651,248], text rows y199–227"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "unknown sans bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#AB2D30",
+   "effects": "centred under the POINT pill",
+   "sample": "Đầu kẻ siêu mảnh 2 mm",
+   "from": "Description_VIE_VN__2025_04.jpg rows y329–387 (58 px incl. marks)"
+  },
+  {
+   "role": "Nội dung tiếng Việt",
+   "font_original": "unknown sans",
+   "font_kit": "Be Vietnam Pro Regular + SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#444444",
+   "effects": "second line SemiBold #303030 32 px",
+   "sample": "Sắc nét và bền bỉ hơn",
+   "from": "Description_VIE_VN__2025_04.jpg rows y423–454 / y485–522"
+  },
+  {
+   "role": "Nhãn thanh màu",
+   "font_original": "unknown sans semibold",
+   "font_kit": "Be Vietnam Pro SemiBold + Regular",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "code+name left (S1 title case, others caps in source), VN colour name right 28 px Regular",
+   "sample": "S4 CHOCOLAT BONBON S · Nâu Chocolate",
+   "from": "Description_VIE_VN__2025_02.jpg S1 bar text rows y1783–1808 (left) / y1785–1806 (right)"
+  },
+  {
+   "role": "Nhãn mã SKU",
+   "font_original": "RobotoCondensed-Bold",
+   "font_kit": "Roboto Bold Condensed",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on the label bar; Korea swatch prints '#S1 DEEP BLACK' + VN 'Đen Đậm'",
+   "sample": "#S1 NOIR S",
+   "from": "SKU PSD 800 px label bar [438,258,691,301], 20 px → ×1.35 at 1080"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "color_line_up",
+   "text": "COLOR LINE UP",
+   "desc": "Tiêu đề section chữ hoa bản rộng màu xám đậm #303030 (tách nền từ trang trắng).",
+   "asset": "assets/lages__lettering__color_line_up.webp",
+   "variants": [],
+   "font_original": "Font grotesk bản rộng chưa xác định",
+   "recipe": "PNG 555×45. Typed: SVN-Univers Extended Bold 66 px, tracking 20, #303030, '5 màu | 0.1g' Be Vietnam Pro 22 px under it.",
+   "ai_prompt": "Wide extended sans caps 'COLOR LINE UP' in dark grey on white, minimal beauty catalogue style.",
+   "when": "Trang line-up màu",
+   "dont": [
+    "Không đặt trên nền tối."
+   ],
+   "svg": "assets/lages__lettering__color_line_up.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#303030), 6 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "light_shards",
+   "name": "Mảnh ánh sáng trắng",
+   "type": "light",
+   "asset": "assets/lages__element__spec_light_shards.webp",
+   "desc": "Các dải sáng trắng mảnh, thẳng cắt ngang nền tối ở góc ±60°.",
+   "spec": "Dải CSS linear-gradient rộng 0.5–1%, màu trắng độ mờ 55–90%, góc 118° và 64°, cộng một dải glow mềm 10%; đặt trên nền #1F1F1F→#2A2A2A.",
+   "when": "Các phần NEW / KEY POINT nền tối, vùng dưới của story",
+   "placement": "Phía sau các cây chì, không cắt ngang qua chữ",
+   "from": "Description_VIE_VN__2025_01.jpg dark section; Concept_Product_04",
+   "svg": "assets/lages__element__spec_light_shards.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "point_pill",
+   "name": "Nhãn pill POINT",
+   "type": "pill",
+   "asset": "assets/lages__element__spec_point_pill.webp",
+   "desc": "Pill viền bo tròn chứa chữ 'POINT 0x'.",
+   "spec": "@1080: 328×75, bo góc 38, viền 2 px #303030, nền trong suốt, chữ Be Vietnam Pro 41 px #303030 viết hoa",
+   "when": "Mỗi khối điểm nổi bật",
+   "placement": "Căn giữa phía trên headline đỏ",
+   "from": "Description_VIE_VN__2025_04.jpg [347,179,651,248]",
+   "svg": "assets/lages__element__spec_point_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "red_label_bar",
+   "name": "Thanh nhãn đỏ",
+   "type": "paper-label",
+   "asset": "assets/lages__element__spec_red_label_bar.webp",
+   "desc": "Thanh đỏ bo tròn với chữ in hoa trắng đặt dưới ảnh.",
+   "spec": "@1080: 864×76, bo góc 16, nền #AB2D30, chữ Be Vietnam Pro Bold 28 px trắng viết hoa căn giữa",
+   "when": "Dưới ảnh chất sản phẩm / ảnh mắt",
+   "placement": "chồng lên mép dưới ảnh 8 px",
+   "from": "Description_VIE_VN__2025_04.jpg POINT 03 bars",
+   "svg": "assets/lages__element__spec_red_label_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "compare_pills",
+   "name": "Các nhãn pill so sánh",
+   "type": "pill",
+   "asset": "assets/lages__element__spec_compare_pills.webp",
+   "desc": "Hai thẻ pill đặt dưới ảnh so sánh: thẻ viền xám 'Mẫu hiện có' và thẻ nền đỏ đặc 'Last Auto Gel Eyeliner Slim'.",
+   "spec": "@1080: mỗi ô 465×72, bo góc 36; bên trái viền 2 px #9A9A9A chữ #303030, bên phải nền #AB2D30 chữ trắng; Be Vietnam Pro Medium 28 px",
+   "when": "Khối so sánh",
+   "placement": "Dưới mỗi ảnh",
+   "from": "Description_VIE_VN__2025_04.jpg pills y960–1057",
+   "svg": "assets/lages__element__spec_compare_pills.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_bar",
+   "name": "Thanh mã màu",
+   "type": "card",
+   "asset": "assets/lages__element__spec_shade_bar.webp",
+   "desc": "Thanh ngang toàn chiều rộng cùng màu shade đặt dưới cặp ảnh macro mắt + nét vẽ tay.",
+   "spec": "@1080: 972×86, nền shades[].bar, nhãn trái 32 px SemiBold trắng (padding 32), tên màu tiếng Việt bên phải 28 px trắng",
+   "when": "Phần chi tiết từng màu",
+   "placement": "Ngay dưới ảnh ghép đôi (mắt bên trái, nét vẽ tay bên phải) 972×360",
+   "from": "Description_VIE_VN__2025_02.jpg bars y1760–3536",
+   "svg": "assets/lages__element__spec_shade_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "scribble_chip",
+   "name": "Chip nét vẽ nguệch ngoạc",
+   "type": "card",
+   "asset": "assets/lages__element__spec_scribble_chip.webp",
+   "desc": "Ô vuông trắng nhỏ viền xám mảnh chứa vệt vẽ scribble của từng shade (asset chất son).",
+   "spec": "@1080: ô vuông 84–90 px, viền 1.5 px #9A9A9A, nền trắng, đặt vừa texture lages__texture__<code>_swatch.png bên trong; đường nét đứt 1 px nối tới tên màu",
+   "when": "COLOR LINE UP",
+   "placement": "Dưới tên từng cây chì",
+   "from": "Description_VIE_VN__2025_02.jpg rows y1180–1320",
+   "svg": "assets/lages__element__spec_scribble_chip.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_obsidian_shard",
+   "name": "Khung nền đen cắt vệt sáng chéo (Slim HQ)",
+   "type": "frame",
+   "asset": "assets/lages__element__kit_obsidian_shard.webp",
+   "svg": "assets/lages__element__kit_obsidian_shard.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nền đen #1F1F1F cắt bởi vệt sáng trắng chéo sắc sảo — tái dựng đúng dấu ấn đồ họa gốc của Last Auto Gel Eyeliner Slim.",
+   "spec": "Tương phản đen-trắng tối giản, góc vuông 0 px.",
+   "when": "Hero banner, Story hoặc khung đặt ảnh cận đường kẻ mắt sắc nét",
+   "placement": "Lớp L1/L2 theo cột lưới"
+  },
+  {
+   "id": "kit_liner_taper",
+   "name": "Thước mô phỏng nét kẻ siêu mảnh",
+   "type": "shape",
+   "asset": "assets/lages__element__kit_liner_taper.webp",
+   "svg": "assets/lages__element__kit_liner_taper.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đồ họa 2 đường vuốt nhọn sạch gọn minh hoạ độ mảnh đầu chì kẻ mi.",
+   "spec": "Nền trắng 1 px, 2 nét vẽ tương phản rõ.",
+   "when": "Giải thích kích cỡ đầu chì trên ảnh thông số",
+   "placement": "Vùng thông số kỹ thuật ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "color_line_up",
+   "name": "COLOR LINE UP",
+   "format": "detail_1000w",
+   "ref": "refs/lages__ref__color_line_up.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2,
+     "y": 0.1278,
+     "w": 0.6,
+     "h": 0.0444,
+     "px": [
+      216,
+      184,
+      648,
+      64
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering color_line_up và spec"
+    },
+    {
+     "name": "các cây chì",
+     "x": 0.1,
+     "y": 0.2611,
+     "w": 0.8,
+     "h": 0.4,
+     "px": [
+      108,
+      376,
+      864,
+      576
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "5 cây chì (mỗi màu gồm 1 cây đóng nắp + 1 cây mở nắp lộ đầu chì)"
+    },
+    {
+     "name": "các tên",
+     "x": 0.1,
+     "y": 0.6778,
+     "w": 0.8,
+     "h": 0.0722,
+     "px": [
+      108,
+      976,
+      864,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mã màu + tên màu cho từng cây chì"
+    },
+    {
+     "name": "các ô màu (chip)",
+     "x": 0.1,
+     "y": 0.7722,
+     "w": 0.8,
+     "h": 0.0778,
+     "px": [
+      108,
+      1112,
+      864,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element scribble_chip ×5"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "Giãn cách đều nhau"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1400
+   ]
+  },
+  {
+   "id": "dark_new",
+   "name": "Khối NEW nền tối",
+   "format": "detail_1000w",
+   "ref": "refs/lages__ref__new_gel_eyeliner_slim_dark.webp",
+   "zones": [
+    {
+     "name": "Dòng dẫn + Tiêu đề NEW",
+     "x": 0.1,
+     "y": 0.1,
+     "w": 0.8,
+     "h": 0.15,
+     "px": [
+      108,
+      144,
+      864,
+      216
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "sub on dark, NEW title, line | 5 màu"
+    },
+    {
+     "name": "các cây chì",
+     "x": 0.0,
+     "y": 0.3,
+     "w": 1.0,
+     "h": 0.65,
+     "px": [
+      0,
+      432,
+      1080,
+      936
+     ],
+     "grid_cols": "full bleed",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Các cây bút chì xếp song song, đầu hướng xuống góc trái dưới, phía sau có tia sáng"
+    }
+   ],
+   "rules": [
+    "#1F1F1F ground",
+    "Chỉ dùng chữ màu trắng và đỏ"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1450
+   ]
+  },
+  {
+   "id": "point_block",
+   "name": "Khối POINT",
+   "format": "detail_1000w",
+   "ref": "refs/lages__ref__point_02_before_after.webp",
+   "zones": [
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.3556,
+     "y": 0.1222,
+     "w": 0.2889,
+     "h": 0.05,
+     "px": [
+      384,
+      176,
+      312,
+      72
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "element point_pill"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.1222,
+     "y": 0.2222,
+     "w": 0.7556,
+     "h": 0.05,
+     "px": [
+      132,
+      320,
+      816,
+      72
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ tiêu đề chính (headline) tiếng Việt (màu đỏ)"
+    },
+    {
+     "name": "body",
+     "x": 0.2556,
+     "y": 0.2889,
+     "w": 0.4889,
+     "h": 0.0722,
+     "px": [
+      276,
+      416,
+      528,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ nội dung (body) tiếng Việt"
+    },
+    {
+     "name": "các ảnh",
+     "x": 0.1,
+     "y": 0.4,
+     "w": 0.8,
+     "h": 0.3,
+     "px": [
+      108,
+      576,
+      864,
+      432
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "2 ảnh so sánh đặt cạnh + thành phần compare_pills"
+    }
+   ],
+   "rules": [
+    "Nền trang xám nhạt",
+    "Mỗi khối chỉ có một tiêu đề chính màu đỏ"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1450
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki: bút chì mảnh hơn dòng lage (đầu chì 2 mm), chỉ có thân tối màu; bản lộ ngòi + đóng nắp theo từng màu; vệt chì scribble nền trong suốt theo từng màu",
+  "model": "Mẫu HQ Hàn Quốc trong studio xám nhạt, cầm chì đặt ở khóe mắt ngoài; ảnh macro mắt có kẻ viền.",
+  "background": "Nền gần đen với các mảnh sáng trắng; các trang xám nhạt/trắng; bảng swatch theo tông da",
+  "light": "Các dải sáng trắng sắc nét trên nền đen (đồ họa), ánh sáng beauty dịu trên mẫu",
+  "props": "Sàn hình học đen trắng và các mảnh vỡ"
+ },
+ "copy_voice": "VN ngắn, rõ, nhấn độ mảnh và kiểm soát nét ('Đầu kẻ siêu mảnh 2 mm'); EN cho 'NEW Gel Eyeliner Slim', 'COLOR LINE UP', 'KEY POINT', 'POINT 0x' và tên shade.",
+ "do": [
+  "Tên shade đúng catalog: S1 Noir S, S2 Jazz S, S3 Mute Brown S, S4 Chocolat Bonbon S, S5 Soul Brown S",
+  "Đỏ #AB2D30 chỉ cho NEW, tiêu đề và thanh nhãn",
+  "Vệt sáng không cắt qua chữ"
+ ],
+ "dont": [
+  "Không dùng 'tối thượng', 'không gây kích ứng', 'chống va đập', 'HOÀN THÀNH KIỂM NGHIỆM' làm claim",
+  "Không dùng tên SKU cũ (Deep Black, Deep Brown, Soft Ash Brown…) thay tên catalog",
+  "Không dùng chữ CABBIT / sticker mèo-thỏ của bản core",
+  "Không dùng chữ tiếng Hàn"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lages__ref__hero_model_title.webp",
+   "shows": "Hero: ảnh mẫu + chữ in hoa trắng giãn rộng 'LAST AUTO GEL EYELINER SLIM'"
+  },
+  {
+   "file": "refs/lages__ref__new_gel_eyeliner_slim_dark.webp",
+   "shows": "Phân đoạn nền tối: NEW Gel Eyeliner Slim, các cây chì đặt song song và mảnh sáng"
+  },
+  {
+   "file": "refs/lages__ref__key_point_list.webp",
+   "shows": "Danh sách KEY POINT với đường kẻ mảnh"
+  },
+  {
+   "file": "refs/lages__ref__color_line_up.webp",
+   "shows": "COLOR LINE UP: 5 cặp chì kẻ, tên màu và vệt tô nét chì"
+  },
+  {
+   "file": "refs/lages__ref__shade_rows_bars.webp",
+   "shows": "Cặp ảnh mắt và nét swatch nguệch ngoạc kèm thanh màu S1–S5"
+  },
+  {
+   "file": "refs/lages__ref__swatch_chart_skin.webp",
+   "shows": "5 vệt swatch trên nền tông da"
+  },
+  {
+   "file": "refs/lages__ref__point_02_before_after.webp",
+   "shows": "Nhãn viên nang POINT 02, tiêu đề đỏ, ảnh so sánh và các thẻ viên nang"
+  },
+  {
+   "file": "refs/lages__ref__point_03_red_bars.webp",
+   "shows": "POINT 03 với các ảnh gắn thanh nhãn đỏ"
+  },
+  {
+   "file": "refs/lages__ref__concept_scribble_white.webp",
+   "shows": "Ảnh concept: chì kẻ và nét vẽ nguệch ngoạc đen trên nền trắng"
+  },
+  {
+   "file": "refs/lages__ref__concept_black_white_floor.webp",
+   "shows": "Ảnh concept: chì kẻ dựng đứng trên mặt sàn đen trắng"
+  },
+  {
+   "file": "refs/lages__ref__concept_light_close_up.webp",
+   "shows": "Ảnh concept: cận cảnh tông xám với các dải sáng"
+  },
+  {
+   "file": "refs/lages__ref__concept_black_white_shards.webp",
+   "shows": "Ảnh concept: các mảnh vỡ đen trắng cùng nhóm chì kẻ"
+  },
+  {
+   "file": "refs/lages__ref__model_close_up.webp",
+   "shows": "Ảnh cận cảnh model"
+  },
+  {
+   "file": "refs/lages__ref__sku_single_s1.webp",
+   "shows": "SKU lẻ S1 (template mới)"
+  },
+  {
+   "file": "refs/lages__ref__sku_korea_swatch_s1.webp",
+   "shows": "Korea swatch S1: eye macro, '#S1 DEEP BLACK Đen Đậm'"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout dark_new",
+    "gradient dark section",
+    "element light_shards",
+    "type NEW title",
+    "type sub on dark",
+    "products S1–S5 tip-out parallel",
+    "brand logo white"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout color_line_up",
+    "gradient light page",
+    "lettering color_line_up",
+    "element scribble_chip",
+    "products S1–S5 tip-out (group 688 px)",
+    "lower area: dark band + light_shards + capped pencils",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B6_HEX",
+   "question": "S1 Noir S: catalog không có hex; em lấy #1C1C1C từ texture Nukki — cần xác nhận",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "SKU PSD/Korea swatch còn tên cũ (#S1 Deep Black, S2 Deep Brown, S3 Soft Ash Brown, S4 Chocolate Brown, S5 Soft Shade Brown) — đổi hết sang tên catalog khi làm SKU mới?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font trang Description bị outline (PDF) — font gốc chưa rõ, kit dùng SVN-Univers Extended + Be Vietnam Pro",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "BLOCKER_Q12",
+   "question": "KEY POINT 01 ghi 'kẻ chân mày' — có phải lỗi dịch (chân mi)?",
+   "decision": "Gom vào câu chặn việc [Q12] trình chủ duyệt (mặc định: sửa lỗi chính tả rõ ràng từ bản gốc; thống nhất nhãn mô tả tiếng Việt, giữ tên dòng/shade/POINT theo catalog).",
+   "source": "BLOCKER Q12"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Người mẫu HQ trên hero/Model_01 có được dùng cho SNS VN không?",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Last Auto Gel Eyeliner Slim): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Nền đen #1F1F1F cắt bởi vệt sáng trắng chéo (shard) — ảnh concept đen/trắng hình học, bút đặt song song chéo.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #1F1F1F với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Last Auto Gel Eyeliner Slim): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Last Auto Gel Eyeliner Slim): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Last Auto Gel Eyeliner Slim): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

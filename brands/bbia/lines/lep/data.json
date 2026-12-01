@@ -1,0 +1,1097 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "lep",
+ "name": "BBIA Last Eye Palette",
+ "product_type": "eye palette (eye–cheek–lip, 6 pans)",
+ "catalog": "BBIA/bbia_last_eye_palette",
+ "use_when": "Thiết kế ảnh/video cho BBIA Last Eye Palette (bảng màu hình bảng vẽ, 6 ô mắt–má–môi) — hệ thống chung của dòng; 02/03 đọc thêm lep_ornament, 01 Choco Village và 04/05 Watercolor đọc thêm collection của chúng.",
+ "aliases": [
+  "BBIA Last Eye Palette",
+  "Last Eye Palette",
+  "last palette",
+  "last eye",
+  "LEP",
+  "lep",
+  "bảng màu BBIA Last",
+  "bảng mắt Last BBIA",
+  "bảng phấn mắt hình bảng vẽ",
+  "bảng màu mắt má môi BBIA",
+  "BBIA Last Eye Pallete",
+  "BBIA Last Eyepalette",
+  "삐아 라스트 아이 팔레트",
+  "라스트 아이팔레트",
+  "01",
+  "Choco Village",
+  "01 Choco Village",
+  "02",
+  "Wish List",
+  "02 Wish List",
+  "03",
+  "Bucket List",
+  "03 Bucket List",
+  "04",
+  "Glowing Drawing",
+  "04 Glowing Drawing",
+  "Glow Drawing",
+  "05",
+  "Blooming Drawing",
+  "05 Blooming Drawing",
+  "Choco Edition",
+  "Ornament Edition",
+  "Watercolor Edition",
+  "Vanilla",
+  "Cotton Candy",
+  "Caramel",
+  "Almond",
+  "Star Candy",
+  "Cocoa",
+  "Delight",
+  "Need",
+  "Gift",
+  "Love",
+  "Happiness",
+  "Glory"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Choco Village",
+   "hex": "#EECEC4",
+   "hex_from": "research/BBIA/bbia_last_eye_palette/facts.json shades[01] (catalog)",
+   "collection": "Choco Edition",
+   "accent": "#9B7372",
+   "section_bg": "#F4EFEC"
+  },
+  {
+   "code": "02",
+   "name": "Wish List",
+   "hex": "#E5E2E3",
+   "hex_from": "research/BBIA/bbia_last_eye_palette/facts.json shades[02] (catalog)",
+   "collection": "Ornament Edition",
+   "accent": "#4C657E",
+   "section_bg": "#F8FBFF"
+  },
+  {
+   "code": "03",
+   "name": "Bucket List",
+   "hex": "#EEC1B5",
+   "hex_from": "research/BBIA/bbia_last_eye_palette/facts.json shades[03] (catalog)",
+   "collection": "Ornament Edition",
+   "accent": "#C98785",
+   "section_bg": "#FFF9F9"
+  },
+  {
+   "code": "04",
+   "name": "Glowing Drawing",
+   "hex": "#AC8E89",
+   "hex_from": "research/BBIA/bbia_last_eye_palette/facts.json shades[04] (catalog)",
+   "collection": "Watercolor Edition",
+   "accent": "#E9ABA2",
+   "section_bg": "#F9E7E5"
+  },
+  {
+   "code": "05",
+   "name": "Blooming Drawing",
+   "hex": "#FDE8ED",
+   "hex_from": "research/BBIA/bbia_last_eye_palette/facts.json shades[05] (catalog)",
+   "collection": "Watercolor Edition",
+   "accent": "#DAACBC",
+   "section_bg": "#F3E3E7"
+  }
+ ],
+ "story": "Bảng màu 6 ô hình bảng vẽ của hoạ sĩ, dùng cho mắt, má và môi: 'Lên màu chuẩn như tưởng tượng, hòa quyện mềm mịn qua từng lớp màu'. Trang VN kể 3 điểm: bảng màu thời thượng ứng dụng linh hoạt, bảng màu biểu tượng lấy cảm hứng từ bảng phấn nghệ thuật, bảng màu cá nhân hoá. 5 bảng được đặt trên bản đồ màu Light–Dark / Warm–Cool.",
+ "mood_keywords": [
+  "Bảng màu họa sĩ",
+  "Editorial tối giản",
+  "pastel dịu nhẹ",
+  "màu nước",
+  "vệt tán phấn",
+  "bản đồ màu"
+ ],
+ "signature": [
+  "Sản phẩm chính: bảng phấn dáng bảng pha màu họa sĩ trong suốt (hình oval có lỗ xỏ ngón tay cái, 6 ô phấn dáng giọt/trái tim in số + tên), chụp chính diện trên nền nhạt với vệt phấn tán mịn cùng tông lan phía sau mép phải.",
+  "Cùng hệ thống trang bảng mắt BBIA như dòng eep: khung KEY POINT có đường kẻ, pill viền 'POINT 01' (1.5 px #242424), tiêu đề Pretendard SemiBold căn giữa màu xám đậm ấm #424140",
+  "Tiêu đề in hoa dạng mở rộng màu xám đậm ấm #413F3B ('LAST EYE PALETTE', 'COLOR LINE UP') — font Univers Extended.",
+  "Bản đồ màu: 5 bảng màu đặt trên hệ trục Light↔Dark / Warm↔Cool vẽ bằng nét mảnh màu xám cùng chữ chú thích trục nhỏ màu xám.",
+  "Mỗi khối màu được nhuộm theo đúng bảng sắc riêng gồm màu nền section và màu tiêu đề từng mã (01 #F4EFEC/#9B7372, 02 #F8FBFF/#4C657E, 03 #FFF9F9/#C98785, 04–05 đào/hồng #E9ABA2/#DAACBC); tiêu đề viết HOA dạng '02 / WISH LIST'.",
+  "Thẻ swatch: ảnh macro mắt + ảnh cắt ô phấn kèm 'NN Name' và ghi chú tiếng Việt; nhãn mục 'Mắt (Nền và Điểm nhấn)' / 'Môi và Má' nối tiếp bằng đường kẻ mảnh; hộp TIP nền trắng có tiêu đề dấu tích, các bước '#1 #2 #3' và ảnh lồng bảng phấn."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Eye_Palette_Description_VIE_c81884",
+   "what": "VN Description PDF (4 raster pages 1400 wide, no text layers): hero, title + KEY POINT, colour map, shade blocks 01–05, points 2–3, test, notice; colours sampled from the pages, sizes measured on the raster (page = 1000-wide design × 1.4)"
+  },
+  {
+   "file": "research/BBIA/bbia_last_eye_palette/facts.json",
+   "what": "Codes, names, hex, collections; fonts_by_files of the Watercolor PSDs (Pretendard, SVN-UniversExtended, UniversLTStd-BoldEx) — the same template family"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Eye Palette/Nukki",
+   "what": "Palette cut-outs for all 5 shades"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Essential_Eye_Palette_Description_VIE_VN_2025_fa6ce0",
+   "what": "Layered page of the same system (KEY POINT box, capsule, headline sizes) used to confirm the raster measurements"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F8D4D4",
+   "from": "c81884 page_01.jpg (20,2300)",
+   "use": "Đỉnh gradient của khối tiêu đề (hồng)"
+  },
+  {
+   "role": "nền",
+   "hex": "#F6E2E3",
+   "from": "c81884 page_01.jpg (20,2600)",
+   "use": "Điểm giữa gradient của khối tiêu đề"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1E7E8",
+   "from": "c81884 page_01.jpg (20,3500)",
+   "use": "Khối tiêu đề dưới / KEY POINT"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "c81884 page_01.jpg (20,5100)",
+   "use": "Bản đồ màu, ảnh sản phẩm"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4EFEC",
+   "from": "c81884 page_02.jpg (20,800)",
+   "use": "Khối 01 Choco Village"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8FBFF",
+   "from": "c81884 page_02.jpg (20,6500)",
+   "use": "Khối 02 Wish List"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFF9F9",
+   "from": "c81884 page_02.jpg (20,14000)",
+   "use": "Khối 03 Bucket List"
+  },
+  {
+   "role": "nền",
+   "hex": "#F9E7E5",
+   "from": "c81884 page_03.jpg (20,4000)",
+   "use": "Khối 04 Glowing Drawing"
+  },
+  {
+   "role": "nền",
+   "hex": "#F3E3E7",
+   "from": "c81884 page_03.jpg (20,9000)",
+   "use": "Khối 05 Blooming Drawing"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#413F3B",
+   "from": "c81884 page_01.jpg box (180,2821,1220,2911) darkest ink",
+   "use": "Tiêu đề chữ in hoa"
+  },
+  {
+   "role": "chữ",
+   "hex": "#424140",
+   "from": "c81884 page_02.jpg box (300,250,1100,420) darkest ink",
+   "use": "headlines"
+  },
+  {
+   "role": "chữ",
+   "hex": "#444442",
+   "from": "c81884 page_02.jpg box (200,480,1200,600) darkest ink",
+   "use": "body"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#242424",
+   "from": "c81884 page_02.jpg box (491,134,909,234) darkest ink",
+   "use": "Viền và chữ trong nhãn viên thuốc POINT"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#9B7372",
+   "from": "c81884 page_02.jpg box (443,1586,960,1637) header ink",
+   "use": "Tiêu đề 01, số bước TIP"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#4C657E",
+   "from": "c81884 page_02.jpg box (517,7114,874,7166) header ink",
+   "use": "Tiêu đề 02, nhãn mục"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#657B92",
+   "from": "c81884 page_02.jpg (200,7416)",
+   "use": "Thanh nhấn 02 (chữ trắng)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C98785",
+   "from": "c81884 page_02.jpg box (483,13743,920,13794) header ink",
+   "use": "03 header"
+  },
+  {
+   "role": "nền",
+   "hex": "#111111",
+   "from": "c81884 page_04.jpg (20,8900)",
+   "use": "Chân trang bản quyền"
+  },
+  {
+   "role": "nền",
+   "hex": "#FBEAF0",
+   "from": "c81884 page_01.jpg (700,6600)",
+   "use": "Vầng sáng tâm bản đồ màu"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "tiêu đề màu hồng",
+   "stops": [
+    [
+     "#F8D4D4",
+     0
+    ],
+    [
+     "#F6E2E3",
+     30
+    ],
+    [
+     "#F1E7E8",
+     80
+    ],
+    [
+     "#F5F1EE",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "c81884 page_01.jpg (20,2300)/(20,2600)/(20,3500)/(20,4200)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề dòng sản phẩm (hero, chữ trắng)",
+   "font_original": "not readable (PDF raster); wide grotesk like Univers Extended",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 77,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "on the pink lower part of the model photo",
+   "sample": "Last Eye Palette",
+   "from": "c81884 page_01.jpg (x 162–1238, y 1920–2046 @1400) — measured"
+  },
+  {
+   "role": "Tên dòng sản phẩm (chữ in hoa)",
+   "font_original": "not readable (PDF raster); Univers Extended Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 78,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#413F3B",
+   "effects": "none",
+   "sample": "LAST EYE PALETTE",
+   "from": "c81884 page_01.jpg box (180,2821,1220,2911) — ink height 73 px @1400"
+  },
+  {
+   "role": "Lời giới thiệu (2 dòng)",
+   "font_original": "Pretendard-Light (family, facts fonts_by_files; weight by eye)",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34,
+   "tracking": -25,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#444442",
+   "effects": "centred above the CAPS title",
+   "sample": "Lên màu chuẩn như tưởng tượng\nhòa quyện mềm mịn qua từng lớp màu",
+   "from": "c81884 page_01.jpg title block (ref title_keypoint) — measured, weight by eye"
+  },
+  {
+   "role": "Tiêu đề khối (KEY POINT)",
+   "font_original": "UniversLTStd-BoldEx (as eep)",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#423E3C",
+   "effects": "rule under it",
+   "sample": "KEY POINT",
+   "from": "c81884 page_01.jpg (y≈4330 @1400) + fa6ce0 / 01 소개 / box"
+  },
+  {
+   "role": "Mục danh sách",
+   "font_original": "Pretendard-Medium (as eep)",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": -25,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#423E3C",
+   "effects": "rows with hairlines",
+   "sample": "Bảng màu thời thượng, đa năng với đa dạng kết cấu và màu sắc",
+   "from": "c81884 page_01.jpg KEY POINT rows — measured"
+  },
+  {
+   "role": "Nhãn viên thuốc ('POINT')",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#242424",
+   "effects": "inside a 322×78 capsule, 1.5 px stroke",
+   "sample": "POINT 01",
+   "from": "c81884 page_02.jpg box (491,134,909,234) — measured"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 59,
+   "tracking": -25,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#424140",
+   "effects": "centred, 2 lines",
+   "sample": "Bảng màu thời thượng\nứng dụng linh hoạt",
+   "from": "c81884 page_02.jpg (y 250–420 @1400) — measured"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": -25,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#444442",
+   "effects": "centred",
+   "sample": "Đa dạng chất phấn cùng những sắc độ mềm mại\nđầy cuốn hút",
+   "from": "c81884 page_02.jpg (y 480–600 @1400) — measured"
+  },
+  {
+   "role": "tiêu đề màu (shade)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 42,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#4C657E",
+   "effects": "colour = shades[].accent; Watercolor blocks use a lighter, larger 46 px",
+   "sample": "02 / WISH LIST",
+   "from": "c81884 page_02.jpg box (517,7114,874,7166) — measured"
+  },
+  {
+   "role": "Thanh điểm nhấn",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31,
+   "tracking": -25,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "on a flat bar of the shade's mid tone (02: #657B92), padding 0 18 px",
+   "sample": "Từ mắt, môi đến má — tất cả trong một bảng màu đa năng",
+   "from": "c81884 page_02.jpg (160–1246, 7386–7446 @1400)"
+  },
+  {
+   "role": "Nhãn phân mục",
+   "font_original": "SVN-UniversExtended-Bold + Regular (bracket)",
+   "font_kit": "SVN-Univers Extended Bold; SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 42,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#516982",
+   "effects": "bracket part Regular 24 px; hairline 1 px to the right edge",
+   "sample": "Mắt (Nền và Điểm nhấn)",
+   "from": "c81884 page_02.jpg box (69,7577,189,7629) — measured"
+  },
+  {
+   "role": "Tên ô màu (thẻ swatch)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28,
+   "tracking": -15,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#3C3C3C",
+   "effects": "VN note under it Be Vietnam Pro Light 20 px",
+   "sample": "01 Delight",
+   "from": "c81884 page_02.jpg Wish List swatch cards — measured"
+  },
+  {
+   "role": "Tiêu đề TIP",
+   "font_original": "Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37,
+   "tracking": -25,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#222222",
+   "effects": "preceded by a ☑ checkbox glyph; steps '#1' in the shade accent + Be Vietnam Pro Regular 28 px",
+   "sample": "TIP sử dụng bảng màu mắt!",
+   "from": "c81884 page_02.jpg TIP box (y≈5200 @1400) — measured"
+  },
+  {
+   "role": "Nhãn line-up",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#3C3C3C",
+   "effects": "centred under each palette on the colour map",
+   "sample": "02. WISH LIST",
+   "from": "c81884 page_01.jpg colour map — measured"
+  },
+  {
+   "role": "Chú thích (từ chỉ trục)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#8A8A8A",
+   "effects": "at the 4 ends of the hairline axes",
+   "sample": "Light",
+   "from": "c81884 page_01.jpg colour map — measured, colour by eye"
+  },
+  {
+   "role": "Tiêu đề khối in hoa (COLOR LINE UP)",
+   "font_original": "Univers Extended Bold look (raster)",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 56,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#413F3B",
+   "effects": "none",
+   "sample": "COLOR LINE UP",
+   "from": "c81884 page_01.jpg colour map title (ref color_map) — measured"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "last_eye_palette_caps_grey",
+   "text": "LAST EYE PALETTE",
+   "desc": "Tiêu đề IN HOA gõ bằng font grotesk bản rộng (dáng Univers Extended), màu xám đậm ấm #413F3B, không hiệu ứng — xuất sẵn PNG tách nền để tiện dùng; có thể gõ lại bằng font SVN-Univers Extended Regular.",
+   "asset": "assets/lep__lettering__last_eye_palette_caps_grey.webp",
+   "variants": [],
+   "font_original": "PDF dạng raster (không có lớp chữ)",
+   "recipe": "SVN-Univers Extended Regular 78 px viết hoa, tracking 0, #413F3B. Phiên bản hero dùng cùng cụm từ viết hoa chữ cái đầu mỗi từ, màu trắng 77 px đặt trên ảnh mẫu.",
+   "ai_prompt": "Words 'LAST EYE PALETTE' in a wide extended neo-grotesk, all caps, flat warm dark grey, transparent background",
+   "when": "Tiêu đề trên nền sáng; dùng bản trắng viết hoa đầu từ trên nền ảnh.",
+   "dont": [
+    "Không dùng font script hoặc serif cho tên dòng sản phẩm.",
+    "Không dùng màu nào khác ngoài #413F3B hoặc màu trắng."
+   ],
+   "svg": "assets/lep__lettering__last_eye_palette_caps_grey.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 31 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "point_capsule",
+   "name": "Nhãn con nhộng POINT",
+   "type": "pill",
+   "asset": "assets/lep__element__pill_point_outline.webp",
+   "desc": "Khung viên thuốc nét viền chứa chữ 'POINT 01' (cắt tách nền, bên trong trong suốt).",
+   "spec": "@1080: 322×78, bo góc 39, viền 1.5 px #242424, không nền; chữ SVN-Univers Extended Regular 40 px viết hoa; dựng bằng CSS cho các số khác",
+   "when": "Phía trên mỗi tiêu đề điểm nổi bật",
+   "placement": "Căn giữa, phía trên headline 34 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "key_point_box",
+   "name": "Danh sách KEY POINT",
+   "type": "card",
+   "asset": "assets/lep__element__spec_key_point_box.webp",
+   "desc": "Giống bố cục eep: tiêu đề bên trái + 3 hàng đánh số kèm đường kẻ mảnh.",
+   "spec": "@1080: rộng 900 px; tiêu đề SVN-Univers Extended Bold 54 px; đường kẻ 2 px #423E3C bên dưới tiêu đề, đường kẻ 1 px giữa các hàng; số thứ tự 22 px + chữ Be Vietnam Pro Medium 36 px",
+   "when": "Tóm tắt công dụng",
+   "placement": "Nửa dưới khối tiêu đề",
+   "from": "c81884 page_01.jpg (KEY POINT) + fa6ce0 box",
+   "svg": "assets/lep__element__spec_key_point_box.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "colour_map",
+   "name": "Bản đồ màu",
+   "type": "shape",
+   "asset": "assets/lep__element__spec_colour_map.webp",
+   "desc": "Hai đường nét đứt mảnh giao nhau với nhãn 'Light' (trên), 'Dark' (dưới), 'Warm' (trái), 'Cool' (phải) và quầng sáng tỏa tròn hồng dịu tại giao điểm; chia 2 cột: hàng trên 04 | 05, hàng giữa 03 (Warm) | 02 (Cool), hàng dưới bên trái là 01.",
+   "spec": "@1080: đường nét đứt 1 px #BDBDBD; chữ trục Be Vietnam Pro 20 px #8A8A8A; bảng màu rộng ~300 px, nhãn 'NN. NAME' SVN-Univers Extended Bold 24 px #3C3C3C bên dưới; hiệu ứng sáng tỏa #FBEAF0 → trắng",
+   "when": "Mục COLOR LINE UP, dàn line-up trên story",
+   "placement": "Căn giữa trên nền trắng",
+   "from": "c81884 page_01.jpg (colour map, ref color_map); glow (700,6600)",
+   "svg": "assets/lep__element__spec_colour_map.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "powder_smear",
+   "name": "Vệt phấn tán mịn",
+   "type": "texture",
+   "asset": "assets/lep__element__spec_powder_smear.webp",
+   "desc": "Vệt phấn nén tán màu của bảng phấn lan ra từ phía sau cạnh phải hộp phấn (ảnh chụp liền, không phải file tách riêng).",
+   "spec": "Chỉ dùng như một phần của ảnh chụp — không giả lập bằng bản sao sản phẩm làm mờ; với CSS, dùng radial-gradient mềm theo mã HEX của màu son ở opacity ≤40%",
+   "when": "Ảnh hero từng màu",
+   "placement": "Phía sau 1/3 bên phải của bảng phấn",
+   "from": "c81884 page_02.jpg shade blocks",
+   "svg": "assets/lep__element__spec_powder_smear.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tip_box",
+   "name": "Khung TIP",
+   "type": "card",
+   "asset": "assets/lep__element__spec_tip_box.webp",
+   "desc": "Hộp trắng trên nền màu: tiêu đề có ô tick, các bước '#1 #2 #3', ảnh chèn bảng phấn kèm số ô bên phải.",
+   "spec": "@1080: 860×310, nền #FFFFFF, không viền; các bước 28 px với '#N' dùng màu nhấn của mã màu",
+   "when": "Mẹo sử dụng cho từng màu",
+   "placement": "Dưới các ảnh look",
+   "from": "c81884 page_02.jpg (ref choco_swatch_tip)",
+   "svg": "assets/lep__element__spec_tip_box.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "section_label",
+   "name": "Nhãn mục kèm đường kẻ mảnh",
+   "type": "divider",
+   "asset": "assets/lep__element__spec_section_label.webp",
+   "desc": "Nhãn 'Mắt (Nền và Điểm nhấn)' / 'Môi và Má' kèm đường kẻ mảnh kéo dài tới mép phải.",
+   "spec": "@1080: nhãn 42 px Bold + phần trong ngoặc 24 px Regular dùng màu nhấn của shade; đường kẻ 1 px cùng màu độ mờ 60%, căn giữa theo chiều dọc",
+   "when": "Phân tách swatch mắt và môi/má",
+   "placement": "Căn trái tại x 40",
+   "from": "c81884 page_02.jpg (ref wish_list)",
+   "svg": "assets/lep__element__spec_section_label.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ 6 ô phấn mắt tối giản (LAST EYE PALETTE)",
+   "type": "frame",
+   "asset": "assets/lep__element__kit_pan_grid.webp",
+   "svg": "assets/lep__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ 6 ô màu đánh số mảnh 0.8 px trình bày công thức phối màu mắt gọn sạch.",
+   "spec": "Nền trắng thoáng, màu ô lấy từ bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) hoặc ảnh phụ sàn",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã bảng màu (LAST EYE PALETTE)",
+   "type": "bar",
+   "asset": "assets/lep__element__kit_shade_index_bar.webp",
+   "svg": "assets/lep__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn Swiss 1.2 px kèm viên swatch 45° đọc nhanh trên di động.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chân ảnh bảng phấn mắt trên sàn và social",
+   "placement": "Phần dưới bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Trang Description VN (4 trang, rộng 1400)",
+   "format": "detail_1000w",
+   "ref": "refs/lep__ref__hero.webp",
+   "zones": [
+    {
+     "name": "vùng chủ đạo (hero)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.0542,
+     "px": [
+      0,
+      0,
+      1080,
+      104
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Người mẫu cầm bảng màu, tiêu đề trắng, '| 5 bảng màu' và dòng chữ tiếng Anh"
+    },
+    {
+     "name": "Tiêu đề + KEY POINT",
+     "x": 0.0,
+     "y": 0.0542,
+     "w": 1.0,
+     "h": 0.0542,
+     "px": [
+      0,
+      104,
+      1080,
+      104
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nền chuyển sắc hồng, đoạn mở đầu, tiêu đề IN HOA, hai bảng màu đặt nghiêng, KEY POINT"
+    },
+    {
+     "name": "bản đồ màu",
+     "x": 0.0,
+     "y": 0.1083,
+     "w": 1.0,
+     "h": 0.0542,
+     "px": [
+      0,
+      208,
+      1080,
+      104
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'COLOR LINE UP' + trục phân loại tông màu"
+    },
+    {
+     "name": "Điểm nhấn 01 + khối màu",
+     "x": 0.0,
+     "y": 0.1625,
+     "w": 1.0,
+     "h": 0.65,
+     "px": [
+      0,
+      312,
+      1080,
+      1248
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Theo từng màu: bảng màu + vệt chất sản phẩm, tiêu đề, mô tả 2 dòng, thẻ swatch, ảnh lên môi/má, swatch trên tay, ảnh look và hộp TIP"
+    },
+    {
+     "name": "Điểm nhấn 02–03, kiểm nghiệm, lưu ý",
+     "x": 0.0,
+     "y": 0.8125,
+     "w": 1.0,
+     "h": 0.1875,
+     "px": [
+      0,
+      1560,
+      1080,
+      360
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Ảnh người mẫu, ảnh móc khóa/dây đeo, kiểm nghiệm (claims), lưu ý và chân trang"
+    }
+   ],
+   "rules": [
+    "Mỗi khối shade dùng bộ màu tint + màu nhấn riêng",
+    "Căn giữa mọi thành phần ngoại trừ thẻ swatch, hộp TIP và nhãn phân khu"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    862,
+    1600
+   ]
+  },
+  {
+   "id": "feed_title",
+   "name": "Feed: khối tiêu đề",
+   "format": "4x5",
+   "ref": "refs/lep__ref__title_keypoint.webp",
+   "zones": [
+    {
+     "name": "phần mở đầu (intro)",
+     "x": 0.2111,
+     "y": 0.0667,
+     "w": 0.5815,
+     "h": 0.05,
+     "px": [
+      228,
+      128,
+      628,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn giới thiệu 2 dòng nét mảnh"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1407,
+     "y": 0.1333,
+     "w": 0.7185,
+     "h": 0.0458,
+     "px": [
+      152,
+      256,
+      776,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề chữ hoa 'LAST EYE PALETTE'"
+    },
+    {
+     "name": "các bảng màu (palette)",
+     "x": 0.0,
+     "y": 0.2208,
+     "w": 1.0,
+     "h": 0.4042,
+     "px": [
+      0,
+      424,
+      1080,
+      776
+     ],
+     "grid_cols": "full bleed",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "2 bảng phấn mắt vỏ trong suốt dáng khay pha màu"
+    },
+    {
+     "name": "thông số",
+     "x": 0.0815,
+     "y": 0.7083,
+     "w": 0.837,
+     "h": 0.2083,
+     "px": [
+      88,
+      1360,
+      904,
+      400
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "KEY POINT + các dòng thông số 01–03"
+    }
+   ],
+   "rules": [
+    "Tiêu đề chuyển sắc hồng",
+    "Bảng màu xoay góc −14°…+16°, một bảng lồng phía sau bảng còn lại"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    890,
+    1600
+   ]
+  },
+  {
+   "id": "story_map",
+   "name": "Story: bản đồ màu sắc",
+   "format": "9x16",
+   "ref": "refs/lep__ref__color_map.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2593,
+     "y": 0.1083,
+     "w": 0.563,
+     "h": 0.0458,
+     "px": [
+      280,
+      208,
+      608,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề 'COLOR LINE UP'"
+    },
+    {
+     "name": "bản đồ (map)",
+     "x": 0.0815,
+     "y": 0.2042,
+     "w": 0.8815,
+     "h": 0.7208,
+     "px": [
+      88,
+      392,
+      952,
+      1384
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Sơ đồ trục Sáng/Tối–Ấm/Lạnh kèm 5 bảng màu có nhãn"
+    }
+   ],
+   "rules": [
+    "Bản đồ và các nhãn đặt trong vùng x 120–888, y 288–1248."
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    890,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki hộp phấn góc chính diện, nắp mở hất lên trên; xếp nhóm nghiêng góc và chồng lớp; ảnh chụp có vệt phấn nền phía sau",
+  "model": "Mẫu Hàn mái bằng tóc tết, trang điểm hồng dịu, hai tay nâng bảng mắt ngang cằm.",
+  "background": "trắng/gần trắng, gradient tiêu đề hồng, sắc độ phụ theo từng màu son",
+  "light": "Ánh sáng studio sáng dịu",
+  "props": "Không có (móc khóa/dây đeo chỉ xuất hiện ở mục Point 3)"
+ },
+ "copy_voice": "VN 2 dòng: dòng 1 hình ảnh (‘Tựa như giọt chocolate tan chảy trong ánh mắt’), dòng 2 định danh bảng màu (‘Bảng màu nước choco dịu êm’). Tên bảng/ô giữ EN (WISH LIST, 01 Delight). Tiêu đề khối CAPS EN (KEY POINT, COLOR LINE UP).",
+ "do": [
+  "Giữ nguyên dáng thật của bảng phấn (ảnh tách nền Nukki) — đây là yếu tố nhận diện cốt lõi.",
+  "Tô màu từng khối shade bằng đúng section_bg và accent của shade đó",
+  "Dùng khung viên thuốc POINT có viền và hộp KEY POINT theo mẫu eep",
+  "Dùng màu xám đậm ấm (#413F3B/#424140) cho chữ, không dùng đen tuyền."
+ ],
+ "dont": [
+  "Không dùng lettering vẽ tay hay font viết tay (script) cho tên dòng",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không giả lập vệt phấn bằng cách nhân đôi và làm mờ ảnh sản phẩm"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lep__ref__hero.webp",
+   "shows": "Ảnh hero gồm người mẫu và tiêu đề trắng"
+  },
+  {
+   "file": "refs/lep__ref__title_keypoint.webp",
+   "shows": "Khối tiêu đề màu hồng: phần mở đầu, tiêu đề in hoa, bảng phấn đặt nghiêng và KEY POINT"
+  },
+  {
+   "file": "refs/lep__ref__color_map.webp",
+   "shows": "COLOR LINE UP: bản đồ màu sắc có trục phân chia tông"
+  },
+  {
+   "file": "refs/lep__ref__point1_choco.webp",
+   "shows": "Nhãn viên nang POINT 01, tiêu đề chính, bảng phấn Choco Village kèm vệt chất phấn và phần đầu trang"
+  },
+  {
+   "file": "refs/lep__ref__choco_swatch_tip.webp",
+   "shows": "Ảnh look trang điểm và khung TIP"
+  },
+  {
+   "file": "refs/lep__ref__wish_list.webp",
+   "shows": "Khối Wish List: sắc xám xanh slate, thanh nhấn nổi bật, nhãn phân mục, thẻ swatch"
+  },
+  {
+   "file": "refs/lep__ref__bucket_list.webp",
+   "shows": "Khối Bucket List (sắc hồng rose tint)"
+  },
+  {
+   "file": "refs/lep__ref__watercolor_glow.webp",
+   "shows": "Khối Glowing Drawing (phong cách màu nước)"
+  },
+  {
+   "file": "refs/lep__ref__points_2_3.webp",
+   "shows": "Points 2–3"
+  },
+  {
+   "file": "refs/lep__ref__notice_footer.webp",
+   "shows": "Khối lưu ý và chân trang"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gradient title pink",
+    "lettering last_eye_palette_caps_grey",
+    "products 04 + 05",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "element colour_map",
+    "products 01–05",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Core Description is a raster PDF: fonts and sizes are measured/inferred (same template family as eep and the Watercolor PSDs) — confirm or provide the layered file",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Pretendard mapped to Be Vietnam Pro (as og/eep)",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Accent colours for 04/05 sampled from anti-aliased header pixels — slightly light; Watercolor unit (BC1) should give exact values",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Line has no core shade (all 5 sit in Choco / Ornament / Watercolor editions) — is a 'core' look still needed beyond this system?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Last Eye Palette): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Chính thiết kế sản phẩm: hộp phấn bảng vẽ trong suốt (hình oval có lỗ xỏ ngón cái, 6 ô phấn dáng giọt/trái tim in số.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #4C657E với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Last Eye Palette): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Last Eye Palette): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Last Eye Palette): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

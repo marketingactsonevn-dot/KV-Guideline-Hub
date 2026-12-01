@@ -1,0 +1,1078 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "c_the_moment",
+ "name": "The Moment Collection",
+ "product_type": "liquid foundation (Second Skin Foundation) + liquid concealer (Second Skin Cover Concealer)",
+ "use_when": "Thiết kế ảnh/video mang tên hoặc tinh thần The Moment Collection: chữ OWN YOUR MOMENT, ảnh ngoài trời đồng cỏ/trời/biển, bộ đôi kem nền Second Skin Foundation (17 Porcelain, 21 Ivory, 22 Beige, 23 Sand) + kem che khuyết điểm Second Skin Cover Concealer (17 Fair, 21 Light, 22 Medium, 23 Natural); trang tab/bảng màu của từng sản phẩm thì dùng unit line ssf hoặc sscc.",
+ "aliases": [
+  "The Moment Collection",
+  "the moment collection",
+  "The Moment",
+  "the moment",
+  "hince The Moment",
+  "Moment Collection",
+  "bộ sưu tập The Moment",
+  "BST The Moment",
+  "OWN YOUR MOMENT",
+  "own your moment",
+  "ENRICH YOUR MOMENTS",
+  "Khoảnh khắc thêm ý nghĩa",
+  "KHOẢNH KHẮC THÊM Ý NGHĨA",
+  "Second Skin Base Line",
+  "Second Skin Foundation",
+  "Second Skin Cover Concealer",
+  "kem nền + che khuyết điểm hince",
+  "bộ đôi Second Skin",
+  "SSF",
+  "SSCC",
+  "17 Porcelain",
+  "21 Ivory",
+  "22 Beige",
+  "23 Sand",
+  "17 Fair",
+  "21 Light",
+  "22 Medium",
+  "23 Natural",
+  "Porcelain",
+  "Ivory",
+  "Beige",
+  "Sand",
+  "Fair",
+  "Light",
+  "Medium",
+  "Natural",
+  "포슬린",
+  "아이보리",
+  "베이지",
+  "샌드",
+  "페어",
+  "라이트",
+  "미디엄",
+  "내추럴",
+  "Trắng sứ",
+  "Sáng",
+  "Trung bình",
+  "Tự nhiên"
+ ],
+ "applies_to_lines": [
+  "ssf",
+  "sscc"
+ ],
+ "shades": [
+  {
+   "line": "ssf",
+   "code": "17",
+   "name": "Porcelain",
+   "hex": "#F8E3CE",
+   "hex_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 파운데이션컬러 / 사각형 28 복사 4 (ô ghép)",
+   "tone_vn": "Trắng sứ",
+   "pair": "sscc 17 Fair"
+  },
+  {
+   "line": "ssf",
+   "code": "21",
+   "name": "Ivory",
+   "hex": "#F3DABA",
+   "hex_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 파운데이션컬러 / 사각형 28 복사 6",
+   "tone_vn": "Sáng",
+   "pair": "sscc 21 Light"
+  },
+  {
+   "line": "ssf",
+   "code": "22",
+   "name": "Beige",
+   "hex": "#F3D4B3",
+   "hex_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 파운데이션컬러 / 사각형 28 복사 15 (hàng 3)",
+   "tone_vn": "Trung bình",
+   "pair": "sscc 22 Medium"
+  },
+  {
+   "line": "ssf",
+   "code": "23",
+   "name": "Sand",
+   "hex": "#F1D5B5",
+   "hex_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 파운데이션컬러 / 사각형 28 복사 15 (hàng 4)",
+   "hex_catalog": "#EFCFAB",
+   "tone_vn": "Tự nhiên",
+   "pair": "sscc 23 Natural"
+  },
+  {
+   "line": "sscc",
+   "code": "17",
+   "name": "Fair",
+   "hex": "#EFD2BA",
+   "hex_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 컨실러컬러 / 사각형 28 복사 5",
+   "hex_catalog": "#EFD3BA",
+   "tone_vn": "Trắng sứ",
+   "pair": "ssf 17 Porcelain"
+  },
+  {
+   "line": "sscc",
+   "code": "21",
+   "name": "Light",
+   "hex": "#F1D5B5",
+   "hex_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 컨실러컬러 / 사각형 28 복사 11",
+   "hex_catalog": "#EFD2B3",
+   "tone_vn": "Sáng",
+   "pair": "ssf 21 Ivory"
+  },
+  {
+   "line": "sscc",
+   "code": "22",
+   "name": "Medium",
+   "hex": "#F1D5B5",
+   "hex_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 컨실러컬러 / 사각형 28 복사 12",
+   "hex_catalog": "#EFCEAE",
+   "tone_vn": "Trung bình",
+   "pair": "ssf 22 Beige"
+  },
+  {
+   "line": "sscc",
+   "code": "23",
+   "name": "Natural",
+   "hex": "#F1D5B5",
+   "hex_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 컨실러컬러 / 사각형 28 복사 13",
+   "hex_catalog": "#ECCAA6",
+   "tone_vn": "Tự nhiên",
+   "pair": "ssf 23 Sand"
+  }
+ ],
+ "shades_note": "Tên theo facts.json của từng line (lead bổ sung ssf 17/21/22 từ TSV 26/11). hex = màu ô trong khối ghép kem nền × che khuyết điểm (Description che khuyết điểm, artboard 3 / 파데+컨실); 3 ô che khuyết điểm 21/22/23 cùng #F1D5B5 trong file — màu từng shade khi cần chính xác lấy hex_catalog hoặc unit line. Cặp ghép theo cùng mã (17↔17 …). Thiết kế còn 24 Buff / 24 Deep (Trầm) — không có trong catalog, không dùng.",
+ "story": "The Moment Collection là đợt ra mắt hệ nền Second Skin (kem nền + kem che khuyết điểm) với lời mời 'KHOẢNH KHẮC THÊM Ý NGHĨA': 'Dòng kem nền Second Skin cho làn da thật thoải mái để bạn tận hưởng khoảnh khắc thường nhật'. Hình ảnh là những khoảnh khắc ngoài trời — nằm trên đồng cỏ, nắng trên trời xanh, gió biển — với chữ OWN YOUR MOMENT trắng tách đôi hai bên khuôn mặt, và hai sản phẩm luôn đi thành cặp cùng mã màu.",
+ "mood_keywords": [
+  "khoảnh khắc thường nhật",
+  "ngoài trời",
+  "nắng tự nhiên",
+  "đồng cỏ xanh",
+  "trời và biển",
+  "thoải mái",
+  "da thật",
+  "bộ đôi nền"
+ ],
+ "signature": [
+  "Chữ OWN YOUR MOMENT trắng (vector của nguồn): 'OWN YOUR' sát trái, 'MOMENT' sát phải, khoảng trống 45% ở giữa để mặt/sản phẩm lọt vào; dòng nhỏ 'The Moment Collection' dưới chữ trái. Dải rộng 0.93 W, nằm ngang ở ≈ 45% chiều cao ảnh, trên vùng tối (rừng/tóc) của ảnh.",
+  "Ảnh ngoài trời full-bleed: đồng cỏ xanh #5F6928 dưới rừng thông tối #3C3E35 và trời nhạt #E6E1DD, hoặc trời xanh #BFD0DF; nắng tự nhiên; logo hince trắng nhỏ trên ảnh.",
+  "Khối giới thiệu trắng dưới ảnh: tiêu đề IN HOA 2 dòng 'KHOẢNH KHẮC THÊM Ý NGHĨA / THE MOMENT COLLECTION' KintoSans-Bold 36 px #594D4D, thân 36 px cùng màu, căn giữa.",
+  "Lưới ghép 2 cột kem nền (trái) × che khuyết điểm (phải): 4–5 hàng ô be 482×216 px @1080 (348×156 @780) sát nhau, vệt kem mờ trong ô, mã + tên Akkurat-Bold IN HOA #64585A + chữ tông da VN nhỏ ('Trắng sứ'); trên lưới là hình thoi #AD7475 + tiêu đề 'SỬ DỤNG CÙNG KEM NỀN' #8E7C6D.",
+  "Hai sản phẩm luôn đứng cạnh nhau: chai cầu kem nền + tuýp che khuyết điểm cùng mã, trên vệt kem."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/n_Foundation_The_Moment_Collection_Description_VIE_VIE_Descriptions_VN_41787e",
+   "what": "artboard 1 intro: ảnh 사각형 14 + Hince_0221_0105, chữ OWN YOUR MOMENT (벡터 고급 개체 [36,540,759,1035]) + logo trắng (벡터 고급 개체 [49,49,139,75]), tiêu đề/thân KHOẢNH KHẮC THÊM Ý NGHĨA; dải OWN YOUR MOMENT thứ hai (벡터 고급 개체 [16,2181,763,2241]); artboard 3 'Dùng kèm với kem che khuyết điểm'"
+  },
+  {
+   "file": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f",
+   "what": "1 / 인트로 tiêu đề + thân; export 022_smartobject__ = PNG chữ OWN YOUR MOMENT 747×60; 3 / 파데+컨실: lưới ghép (ô, chữ, tông da), tiêu đề SỬ DỤNG CÙNG KEM NỀN; trang ảnh biển có OWN YOUR MOMENT"
+  },
+  {
+   "file": "research/_psd/hince/tion_The_Moment_Collection_Description_VIE_VIE_Descriptions_Banner_cut_3beb01",
+   "what": "banner cut của Description kem nền: lưới ảnh ngoài trời"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Foundation/Concept Shot/hince_Second_Skin_Foundation_The_Moment_Collection_Model_003.jpg",
+   "what": "ảnh tay cầm chai trên đồng cỏ (asset photo_field_hand_foundation)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Cover Concealer/Concept Shot/hince_Second_Skin_Cover_Concealer_The_Moment_Collection_Model_004.jpg",
+   "what": "ảnh hai tay cầm tuýp trên trời xanh + rừng (asset photo_sky_hands_concealer)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Cover Concealer/Concept Shot/hince_Second_Skin_Cover_Concealer_The_Moment_Collection_Concept_Product_001_1.jpg",
+   "what": "ảnh chai + tuýp trên cỏ ngược nắng (asset photo_grass_products_sunlight)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Foundation/Nukki",
+   "what": "cut-out chai 17/21/22/23 + vệt kem"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Cover Concealer/Nukki",
+   "what": "cut-out tuýp + cọ 17/21/22/23 + vệt kem"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Foundation/SKU",
+   "what": "ảnh chính 800 'ENRICH YOUR MOMENTS, THE MOMENT COLLECTION' (chữ nằm sẵn trong JPG, xem lines/ssf/refs/ssf__ref__sku_main_800.jpg)"
+  },
+  {
+   "file": "research/hince/hince_second_skin_foundation/facts.json",
+   "what": "collection 'The Moment Collection' + 4 shade kem nền"
+  },
+  {
+   "file": "research/hince/hince_second_skin_cover_concealer/facts.json",
+   "what": "collection 'The Moment Collection' + 4 shade che khuyết điểm"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền (khung chữ)",
+   "hex": "#FFFFFF",
+   "from": "research/_psd/hince/n_Foundation_The_Moment_Collection_Description_VIE_VIE_Descriptions_VN_41787e / 1 (nền artboard dưới ảnh intro)",
+   "use": "khối chữ giới thiệu, nền lưới ghép"
+  },
+  {
+   "role": "chữ đồ họa (lettering)",
+   "hex": "#FFFFFF",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / exports/022_smartobject__.png (OWN YOUR MOMENT)",
+   "use": "chữ OWN YOUR MOMENT, logo trên ảnh"
+  },
+  {
+   "role": "chữ giới thiệu",
+   "hex": "#594D4D",
+   "from": "research/_psd/hince/n_Foundation_The_Moment_Collection_Description_VIE_VIE_Descriptions_VN_41787e / 1 / 영문 / KHOẢNH KHẮC THÊM Ý NGHĨA THE MOMENT COLLECTION",
+   "use": "tiêu đề + thân giới thiệu"
+  },
+  {
+   "role": "tiêu đề phối màu",
+   "hex": "#8E7C6D",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 타이틀 / SỬ DỤNG CÙNG KEM NỀN",
+   "use": "tiêu đề lưới ghép"
+  },
+  {
+   "role": "body",
+   "hex": "#61605F",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 타이틀 / Hoàn thiện một lớp nền…",
+   "use": "thân dưới tiêu đề lưới ghép"
+  },
+  {
+   "role": "Tiêu đề cột",
+   "hex": "#7B6B62",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 시험 / 듀얼커버 / Second Skin Foundation",
+   "use": "tên sản phẩm đầu cột"
+  },
+  {
+   "role": "Nhãn ô màu",
+   "hex": "#64585A",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 파운데이션컬러 / PORCELAIN",
+   "use": "mã, tên, tông da trong ô"
+  },
+  {
+   "role": "màu nhấn (đường phân cách)",
+   "hex": "#AD7475",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 타이틀 / 벡터 고급 개체 복사 6 (smart object; màu đo trên PNG cắt của line, như ssf/sscc)",
+   "use": "hình thoi trên tiêu đề lưới"
+  },
+  {
+   "role": "Ô SSF 17",
+   "hex": "#F8E3CE",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 파운데이션컬러 / 사각형 28 복사 4",
+   "use": "ô Porcelain"
+  },
+  {
+   "role": "Ô SSF 21",
+   "hex": "#F3DABA",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 파운데이션컬러 / 사각형 28 복사 6",
+   "use": "ô Ivory"
+  },
+  {
+   "role": "Ô SSF 22",
+   "hex": "#F3D4B3",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 파운데이션컬러 / 사각형 28 복사 15 (hàng 3)",
+   "use": "ô Beige"
+  },
+  {
+   "role": "Ô SSF 23 / SSCC 21–23",
+   "hex": "#F1D5B5",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 컨실러컬러 / 사각형 28 복사 11",
+   "use": "ô Sand, Light, Medium, Natural"
+  },
+  {
+   "role": "Ô SSCC 17",
+   "hex": "#EFD2BA",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 컨실러컬러 / 사각형 28 복사 5",
+   "use": "ô Fair"
+  },
+  {
+   "role": "Tông ảnh bầu trời (cánh đồng)",
+   "hex": "#E6E1DD",
+   "from": "assets/c_the_moment__element__photo_field_hand_foundation.jpg, trung vị vùng y 0–4%, x 60–100%",
+   "use": "trời nhạt trên rừng"
+  },
+  {
+   "role": "Tông ảnh xanh rừng",
+   "hex": "#3C3E35",
+   "from": "assets/c_the_moment__element__photo_field_hand_foundation.jpg, trung vị dải y 11–18%",
+   "use": "dải rừng tối — nơi đặt chữ trắng"
+  },
+  {
+   "role": "Tông ảnh cỏ xanh",
+   "hex": "#5F6928",
+   "from": "assets/c_the_moment__element__photo_field_hand_foundation.jpg, trung vị y 70–95%",
+   "use": "đồng cỏ"
+  },
+  {
+   "role": "Tông ảnh bầu trời (xanh dương)",
+   "hex": "#BFD0DF",
+   "from": "assets/c_the_moment__element__photo_sky_hands_concealer.jpg, trung vị y 2–20%, x 30–70%",
+   "use": "trời xanh"
+  },
+  {
+   "role": "Tông ảnh nắng",
+   "hex": "#EFF1EE",
+   "from": "assets/c_the_moment__element__photo_grass_products_sunlight.jpg, trung vị y 2–15%",
+   "use": "vùng nắng chói, hòa vào nền trắng"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "nối ảnh nắng vào nền trắng",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#EFF1EE",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "suy từ assets/c_the_moment__element__photo_grass_products_sunlight.jpg (đỉnh ảnh #EFF1EE) — dùng để ảnh không có mép cứng trên nền trắng; không có trong file gốc"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề mở đầu",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.0,
+   "tracking": 0,
+   "leading": 1.46,
+   "case": "upper",
+   "color": "#594D4D",
+   "effects": "none; 2 lines centred on white under the hero photo",
+   "sample": "KHOẢNH KHẮC THÊM Ý NGHĨA\nTHE MOMENT COLLECTION",
+   "from": "research/_psd/hince/n_Foundation_The_Moment_Collection_Description_VIE_VIE_Descriptions_VN_41787e / 1 / 영문 / KHOẢNH KHẮC THÊM Ý NGHĨA THE MOMENT COLLECTION"
+  },
+  {
+   "role": "Nội dung giới thiệu",
+   "font_original": "KintoSans-Regular (foundation page); Akkurat (concealer page)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.0,
+   "tracking": -20,
+   "leading": 1.46,
+   "case": "sentence",
+   "color": "#594D4D",
+   "effects": "none; 2 lines centred, 40 px under the title",
+   "sample": "Dòng kem nền Second Skin cho làn da thật thoải mái để bạn tận hưởng khoảnh khắc thường nhật",
+   "from": "research/_psd/hince/n_Foundation_The_Moment_Collection_Description_VIE_VIE_Descriptions_VN_41787e / 1 / 영문 / Dòng kem nền Second Skin…"
+  },
+  {
+   "role": "tiêu đề phối màu",
+   "font_original": "KintoSans-Bold (concealer page); NotoSansCJKkr-Bold 47.1 px (foundation page)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49.8,
+   "tracking": -20,
+   "leading": 1.36,
+   "case": "upper",
+   "color": "#8E7C6D",
+   "effects": "none; single line centred under the diamond",
+   "sample": "SỬ DỤNG CÙNG KEM NỀN",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 타이틀 / SỬ DỤNG CÙNG KEM NỀN"
+  },
+  {
+   "role": "Nội dung gợi ý phối màu",
+   "font_original": "Akkurat (VN glyphs MyriadPro-Regular)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.2,
+   "tracking": -20,
+   "leading": 1.54,
+   "case": "sentence",
+   "color": "#61605F",
+   "effects": "none; centred",
+   "sample": "Hoàn thiện một lớp nền hoàn hảo như làn da thứ hai\nvới Second Skin Foundation",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 타이틀 / Hoàn thiện một lớp nền…"
+  },
+  {
+   "role": "Tiêu đề cột (tên sản phẩm)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.5,
+   "tracking": -20,
+   "leading": 1.05,
+   "case": "title",
+   "color": "#7B6B62",
+   "effects": "none; centred over each column (the source pairing grid uses product photos there; this label style is from the comparison block of the same file)",
+   "sample": "Second Skin Foundation",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 시험 / 듀얼커버 / Second Skin Foundation"
+  },
+  {
+   "role": "Mã màu trên ô màu",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31.8,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#64585A",
+   "effects": "none; centred, first line in the tile",
+   "sample": "17",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 파운데이션컬러 / 17"
+  },
+  {
+   "role": "Tên màu trên ô màu",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31.8,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#64585A",
+   "effects": "none; centred under the code",
+   "sample": "PORCELAIN",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 파운데이션컬러 / PORCELAIN"
+  },
+  {
+   "role": "Từ khóa tông màu trên ô",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 19.4,
+   "tracking": 10,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#64585A",
+   "effects": "none; centred under the name",
+   "sample": "Trắng sứ",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 파데+컨실 / 파운데이션컬러 / Trắng sứ"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "own_your_moment",
+   "text": "OWN YOUR MOMENT / The Moment Collection",
+   "desc": "Chữ vector trắng đặc, không viền/bóng: sans hình học rộng, nét đều (gần kiểu grotesque mảnh-vừa). 'OWN YOUR' chiếm x 0–30% dải, 'MOMENT' x 75–100%, chữ hoa cao 52% chiều cao dải; khoảng trống 45% ở giữa. Dưới 'OWN YOUR' là dòng nhỏ 'The Moment Collection' (cao ≈ 18% dải, rộng 23% dải), cách chữ hoa ≈ 30% chiều cao dải.",
+   "asset": "assets/c_the_moment__lettering__own_your_moment_white.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (Vector Smart Object trong cả hai file PSD trang mô tả; không có layer chữ)",
+   "recipe": "Dùng PNG (747×60, nét tốt tới ≈ 1000 px rộng). Đặt rộng 0.93 W (1001 px @1080, lề 50 px mỗi bên), tâm dải ở ≈ 45% chiều cao ảnh, trên vùng tối (rừng, tóc, biển sẫm). Không có PNG: 'OWN YOUR' và 'MOMENT' chữ hoa sans rộng màu #FFFFFF cao 42 px @1080, letter-spacing ≈ 0, căn sát hai mép dải; 'The Moment Collection' 13 px dưới chữ trái.",
+   "ai_prompt": "Clean white uppercase wide geometric sans-serif text 'OWN YOUR' on the far left and 'MOMENT' on the far right of a thin horizontal band, large empty gap in the middle, tiny white 'The Moment Collection' under 'OWN YOUR', flat white, no outline, no shadow, transparent background",
+   "when": "Ảnh hero ngoài trời của The Moment Collection (intro, ảnh biển, banner).",
+   "dont": [
+    "không gõ lại bằng font khác",
+    "không đặt trên trời sáng/nền trắng (chữ trắng mất)",
+    "không thu khoảng trống giữa hai cụm chữ",
+    "không dùng cho sản phẩm ngoài kem nền/che khuyết điểm Second Skin"
+   ],
+   "svg": "assets/c_the_moment__lettering__own_your_moment_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 15 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "outdoor_photo",
+   "name": "Ảnh ngoài trời The Moment",
+   "type": "frame",
+   "asset": "assets/c_the_moment__element__photo_field_hand_foundation.webp",
+   "desc": "Ảnh Concept Shot ngoài trời (thay cho ảnh smart object của Description không trích được): tay cầm chai trên đồng cỏ (trời nhạt 0–6%, rừng tối 10–20%, cỏ 22–100%); assets/c_the_moment__element__photo_sky_hands_concealer.jpg = hai tay cầm tuýp trên trời xanh (trời 0–45%, rừng tối 47–95%); assets/c_the_moment__element__photo_grass_products_sunlight.jpg = chai + tuýp trên cỏ ngược nắng (sáng trên, tối dưới).",
+   "spec": "Full-bleed, object-fit cover; chữ trắng chỉ trên dải tối (luminance < 100); logo trên dải trời sáng dùng bản color.",
+   "when": "Hero, nền story, banner collection.",
+   "placement": "Tràn mép; giữ sản phẩm/tay trong vùng giữa.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "intro_panel",
+   "name": "Khối chữ giới thiệu dưới ảnh",
+   "type": "card",
+   "asset": "assets/c_the_moment__element__spec_intro_panel.webp",
+   "desc": "Dải trắng dưới ảnh hero mang tiêu đề IN HOA 2 dòng + thân 2 dòng, căn giữa.",
+   "spec": "Nền #FFFFFF; cao ≥ 300 px @1080; tiêu đề Be Vietnam Pro Bold 36 px leading 1.46 #594D4D IN HOA; cách 30–40 px; thân Be Vietnam Pro Regular 36 px leading 1.46 #594D4D; lề trái/phải ≥ 80 px.",
+   "when": "Bài giới thiệu collection.",
+   "placement": "Ngay dưới ảnh, ảnh không có viền.",
+   "svg": "assets/c_the_moment__element__spec_intro_panel.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pairing_grid",
+   "name": "Lưới ghép kem nền × che khuyết điểm",
+   "type": "card",
+   "asset": "assets/c_the_moment__element__spec_pairing_grid.webp",
+   "desc": "2 cột ô be sát nhau (trái kem nền, phải che khuyết điểm), mỗi hàng một mã màu; trong ô có vệt kem cùng màu mờ + mã / tên / tông da.",
+   "spec": "Ô 482×216 px @1080 (348×156 @780); 2 cột chạm nhau, hàng cách 28 px; fill theo shades[].hex; vệt kem (assets/c_the_moment__texture__<line>_<code>_<name>_smear.png) rộng ≈ 1.1 ô, opacity 0.55, cắt trong ô; chữ #64585A căn giữa: mã 31.8 px, tên Bold 31.8 px IN HOA, tông da 19.4 px. Trong 9:16: lưới chuyển 2 hàng × 4 cột, ô 192×106, chữ 28 / 26 / 19.4 px.",
+   "when": "Bài hướng dẫn chọn cặp màu.",
+   "placement": "Dưới hình thoi + tiêu đề + thân.",
+   "svg": "assets/c_the_moment__element__spec_pairing_grid.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "divider_diamond",
+   "name": "Hình thoi",
+   "type": "divider",
+   "asset": "assets/c_the_moment__element__spec_divider_diamond.webp",
+   "desc": "Hình thoi dẹt hồng đất trên tiêu đề lưới (cùng của line ssf/sscc).",
+   "spec": "58×22 px @1080, màu #AD7475, CSS clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%).",
+   "when": "Trên tiêu đề 'SỬ DỤNG CÙNG KEM NỀN'.",
+   "placement": "Căn giữa, cách tiêu đề 12–30 px.",
+   "svg": "assets/c_the_moment__element__spec_divider_diamond.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "product_pair",
+   "name": "Cặp chai + tuýp",
+   "type": "sticker",
+   "asset": "assets/c_the_moment__product__ssf_23_sand.webp",
+   "desc": "Cut-out chai kem nền 17/21/22/23 (assets/c_the_moment__product__ssf_<code>_<name>.png, 931×1400) và tuýp + cọ 17/21/22/23 (assets/c_the_moment__product__sscc_<code>_<name>.png, 709×1400) để ghép cặp cùng mã.",
+   "spec": "Chai và tuýp cùng chiều cao hiển thị; cách nhau ≈ 0.15 W; bóng mềm drop-shadow(0 16px 26px rgba(97,96,95,.22)).",
+   "when": "Mọi bài nói về cặp màu.",
+   "placement": "Trên lưới ghép hoặc giữa ảnh.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_texture",
+   "name": "Vệt kem từng màu (bản nhỏ)",
+   "type": "texture",
+   "asset": "assets/c_the_moment__texture__ssf_23_sand_smear.webp",
+   "desc": "8 vệt kem nền trong suốt (≤ 640 px) thu nhỏ từ Nukki texture của 2 line, dùng trong ô lưới.",
+   "spec": "Không đổi màu; opacity 0.5–0.7 trong ô; bản lớn ở unit line.",
+   "when": "Ô lưới ghép, nền sau sản phẩm.",
+   "placement": "Sau chữ trong ô.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_skin_ruler",
+   "name": "Thước 4 tông da tối giản (THE MOMENT COLLE)",
+   "type": "chart",
+   "asset": "assets/c_the_moment__element__kit_skin_ruler.webp",
+   "svg": "assets/c_the_moment__element__kit_skin_ruler.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thước đối chiếu 4 sắc độ da gọn sạch chuẩn Constantia lining-nums giúp khách chọn tông nền nhanh.",
+   "spec": "Nền trắng 96%, viền mảnh 1 px, không thừa đường kẻ.",
+   "when": "Hướng dẫn chọn tông da trên Feed, Story hoặc ảnh phụ sàn TMĐT",
+   "placement": "Nửa dưới bố cục ở lớp L3"
+  },
+  {
+   "id": "kit_frosted_3point",
+   "name": "Thẻ 3 chỉ số kính mờ (THE MOMENT COLLE)",
+   "type": "card",
+   "asset": "assets/c_the_moment__element__kit_frosted_3point.webp",
+   "svg": "assets/c_the_moment__element__kit_frosted_3point.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thẻ nền trắng kính mờ 01 · 02 · 03 học theo chuẩn detail page hince Hàn — trình bày độ che phủ, độ ẩm, độ bám.",
+   "spec": "Bo 18 px, số Constantia mảnh, vạch ngăn 0.9 px.",
+   "when": "Chân ảnh người mẫu hoặc ảnh cận lớp nền trên da",
+   "placement": "Chân bố cục 4:5 hoặc 1:1 ở lớp L2/L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "intro_hero",
+   "name": "Hero OWN YOUR MOMENT + khối giới thiệu",
+   "format": "4x5",
+   "ref": "refs/c_the_moment__ref__intro_own_your_moment.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.7708,
+     "px": [
+      0,
+      0,
+      1080,
+      1480
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh model nằm trên bãi cỏ nắng"
+    },
+    {
+     "name": "logo",
+     "x": 0.0593,
+     "y": 0.0292,
+     "w": 0.1333,
+     "h": 0.0417,
+     "px": [
+      64,
+      56,
+      144,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo hince trắng góc trên trái",
+     "layer_note": "L4 đặt trên: photo (L0)"
+    },
+    {
+     "name": "Logo phía dưới",
+     "x": 0.4556,
+     "y": 0.7083,
+     "w": 0.1222,
+     "h": 0.0375,
+     "px": [
+      492,
+      1360,
+      132,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo hince trắng giữa đáy ảnh",
+     "layer_note": "L4 đặt trên: photo (L0)"
+    },
+    {
+     "name": "Chữ nghệ thuật (trái)",
+     "x": 0.037,
+     "y": 0.3792,
+     "w": 0.2963,
+     "h": 0.0792,
+     "px": [
+      40,
+      728,
+      320,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "OWN YOUR + The Moment Collection",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "Chữ nghệ thuật (phải)",
+     "x": 0.7222,
+     "y": 0.3792,
+     "w": 0.2407,
+     "h": 0.0417,
+     "px": [
+      780,
+      728,
+      260,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "MOMENT bên phải",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "Khối giới thiệu",
+     "x": 0.0,
+     "y": 0.7708,
+     "w": 1.0,
+     "h": 0.2292,
+     "px": [
+      0,
+      1480,
+      1080,
+      440
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Khối nền trắng giới thiệu bên dưới"
+    },
+    {
+     "name": "chữ giới thiệu",
+     "x": 0.1111,
+     "y": 0.8292,
+     "w": 0.7926,
+     "h": 0.125,
+     "px": [
+      120,
+      1592,
+      856,
+      240
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "KHOẢNH KHẮC THÊM Ý NGHĨA / THE MOMENT COLLECTION + mô tả",
+     "layer_note": "L3 đặt trên: intro panel (L0)"
+    }
+   ],
+   "rules": [
+    "Chữ trắng chỉ trên dải tối",
+    "Khoảng trống giữa hai cụm chữ để trống cho sản phẩm/mặt",
+    "Khối chữ trắng, không viền ảnh"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    780,
+    1400
+   ]
+  },
+  {
+   "id": "pairing_grid",
+   "name": "Lưới chọn cặp màu",
+   "format": "9x16",
+   "ref": "refs/c_the_moment__ref__pairing_grid_concealer_page.webp",
+   "zones": [
+    {
+     "name": "Logo + Hình thoi + Tiêu đề",
+     "x": 0.1111,
+     "y": 0.0,
+     "w": 0.7704,
+     "h": 0.1417,
+     "px": [
+      120,
+      0,
+      832,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Icon thoi + SỬ DỤNG CÙNG KEM NỀN + mô tả 2 dòng"
+    },
+    {
+     "name": "cặp sản phẩm",
+     "x": 0.1407,
+     "y": 0.1583,
+     "w": 0.7481,
+     "h": 0.1708,
+     "px": [
+      152,
+      304,
+      808,
+      328
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Chai kem nền trái và che khuyết điểm + cọ phải"
+    },
+    {
+     "name": "Lưới (đảo chiều)",
+     "x": 0.0,
+     "y": 0.3542,
+     "w": 1.0,
+     "h": 0.6292,
+     "px": [
+      0,
+      680,
+      1080,
+      1208
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Lưới 5 hàng x 2 cột vệt kem nền và tên màu 17–24"
+    }
+   ],
+   "rules": [
+    "Trang dài: trái kem nền, phải che khuyết điểm, cùng mã trên một hàng, 17→23 từ trên xuống",
+    "9:16: lưới chuyển thành 2 hàng × 4 cột (ô 192×106, chữ thu theo ô: mã 28, tên 26, tông 20 px) để cặp sản phẩm đạt ≥ 620 px",
+    "Cỡ chữ tối thiểu story: tiêu đề ≥ 56 px, thân ≥ 28 px, chữ nhỏ (mã, chú thích) ≥ 20 px",
+    "Tên đúng facts.json của từng line",
+    "Ảnh dưới cùng hòa vào nền trắng bằng gradient, không lộ mép"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    700,
+    1350
+   ]
+  },
+  {
+   "id": "outdoor_grid",
+   "name": "Lưới ảnh ngoài trời",
+   "format": "4x5",
+   "ref": "refs/c_the_moment__ref__outdoor_photo_grid.webp",
+   "zones": [
+    {
+     "name": "Ảnh trên",
+     "x": 0.0,
+     "y": 0.0091,
+     "w": 1.0,
+     "h": 0.3415,
+     "px": [
+      0,
+      24,
+      1000,
+      896
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh tay cầm chai kem nền ngoài trời"
+    },
+    {
+     "name": "Ảnh trái",
+     "x": 0.0,
+     "y": 0.4238,
+     "w": 0.492,
+     "h": 0.2774,
+     "px": [
+      0,
+      1112,
+      492,
+      728
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh model áo trắng đứng trên đồng cỏ"
+    },
+    {
+     "name": "Ảnh phải",
+     "x": 0.508,
+     "y": 0.4238,
+     "w": 0.492,
+     "h": 0.2774,
+     "px": [
+      508,
+      1112,
+      492,
+      728
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh cận mặt model trước biển"
+    },
+    {
+     "name": "Ảnh dưới",
+     "x": 0.0,
+     "y": 0.7043,
+     "w": 1.0,
+     "h": 0.2866,
+     "px": [
+      0,
+      1848,
+      1000,
+      752
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh model nằm trên cỏ cầm sản phẩm"
+    }
+   ],
+   "rules": [
+    "Ảnh sát nhau, không khung, khe trắng giữa các khối ảnh lớn",
+    "Không thêm chữ lên lưới"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2624
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2584
+    ]
+   },
+   "ref_size": [
+    609,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai cầu kem nền + tuýp che khuyết điểm, cầm trên tay hoặc đặt trên cỏ, nắng xuyên",
+  "model": "Người mẫu Hàn tóc nâu, da thật, áo trắng/kem rộng; nằm trên cỏ, nhắm mắt đón nắng, nghiêng mặt trước biển",
+  "background": "Đồng cỏ xanh dưới rừng thông, trời nhạt, trời xanh, biển",
+  "light": "Nắng tự nhiên ban ngày, ngược sáng, flare mềm",
+  "props": "Cỏ, tay cầm sản phẩm; không đạo cụ khác"
+ },
+ "copy_voice": "Tiếng Việt nhẹ, giàu cảm xúc thường nhật: khoảnh khắc, tận hưởng, thoải mái, như làn da thật; giữ EN 'OWN YOUR MOMENT', 'The Moment Collection', tên sản phẩm Second Skin và tên shade. Không số liệu, không giờ bền màu.",
+ "do": [
+  "Luôn dùng ảnh ngoài trời nắng tự nhiên",
+  "Đặt OWN YOUR MOMENT trên vùng tối, chia đôi hai bên chủ thể",
+  "Ghép kem nền và che khuyết điểm cùng mã",
+  "Giữ khối chữ trắng #594D4D dưới ảnh",
+  "[Q08] Giữ tách unit collection (phần launch/campaign) song song với unit line (hệ core) để định tuyến tìm kiếm chính xác."
+ ],
+ "dont": [
+  "Không đặt chữ trắng trên trời sáng",
+  "Không dùng 24 Buff / 24 Deep",
+  "Không ghép khác mã (17 với 21…) khi nói 'cặp màu'",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không dùng chữ OWN YOUR MOMENT cho line khác"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/c_the_moment__ref__intro_own_your_moment.webp",
+   "shows": "hero người mẫu trên cỏ, OWN YOUR MOMENT trắng chia đôi, logo trắng, khối chữ KHOẢNH KHẮC THÊM Ý NGHĨA"
+  },
+  {
+   "file": "refs/c_the_moment__ref__outdoor_photo_grid.webp",
+   "shows": "lưới ảnh ngoài trời: tay cầm chai, đồng cỏ, biển, nằm trên cỏ"
+  },
+  {
+   "file": "refs/c_the_moment__ref__pairing_grid.webp",
+   "shows": "trang kem nền: DÙNG KÈM VỚI KEM CHE KHUYẾT ĐIỂM + lưới 5 hàng"
+  },
+  {
+   "file": "refs/c_the_moment__ref__pairing_grid_concealer_page.webp",
+   "shows": "trang che khuyết điểm: SỬ DỤNG CÙNG KEM NỀN + lưới có chữ tông da"
+  },
+  {
+   "file": "refs/c_the_moment__ref__sea_lettering.webp",
+   "shows": "OWN YOUR MOMENT trên ảnh biển, người mẫu cầm tuýp"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout intro_hero",
+    "lettering own_your_moment",
+    "element outdoor_photo",
+    "element intro_panel",
+    "type intro title / intro body"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout pairing_grid",
+    "element product_pair",
+    "element pairing_grid",
+    "element smear_texture",
+    "element divider_diamond",
+    "element outdoor_photo",
+    "type pairing title / column head / tile code / tile shade name / tile tone word"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "BLOCKER_Q08",
+   "question": "Look của collection = look của toàn bộ file Description 2 line (mọi trang đều là The Moment): line ssf/sscc và collection hiện tách theo ý em (tab/bảng màu → line; chữ OWN YOUR MOMENT, ảnh ngoài trời, lưới ghép → collection) — Đại ca duyệt cách chia?",
+   "decision": "Gom vào câu chặn việc [Q08] trình chủ duyệt (mặc định: giữ tách collection/line để đảm bảo định tuyến tìm kiếm chính xác).",
+   "source": "BLOCKER Q08"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Ảnh hero gốc (smart object Hince_0221_0105, người mẫu nằm trên cỏ) không trích được; template dùng ảnh Concept Shot cùng đợt — có cần file ảnh gốc?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font của chữ OWN YOUR MOMENT và 'ENRICH YOUR MOMENTS' (ảnh chính SKU 800, chữ nằm sẵn trong JPG) chưa rõ — có file AI/font gốc không?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Ô che khuyết điểm 21/22/23 trong lưới ghép cùng một mã #F1D5B5 — giữ như file hay dùng hex catalog từng màu?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "24 Buff / 24 Deep có trong thiết kế nhưng không có trong catalog.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (The Moment Collection): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Chữ OWN YOUR MOMENT trắng (vector của nguồn): 'OWN YOUR' sát trái, 'MOMENT' sát phải, khoảng trống 45% ở giữa .",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #5F6928 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (The Moment Collection): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (The Moment Collection): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (The Moment Collection): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

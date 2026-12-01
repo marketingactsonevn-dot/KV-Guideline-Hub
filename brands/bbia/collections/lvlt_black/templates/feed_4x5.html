@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>lvlt_black feed 4x5 — launch KV</title>
+<style>
+@font-face{font-family:"UExt";font-weight:700;src:url("../../../fonts/SVN-Univers Extended Bold.ttf")}
+@font-face{font-family:"BVP";font-weight:400;src:url("../../../fonts/BeVietnamPro-Regular.ttf")}
+@font-face{font-family:"BVP";font-weight:500;src:url("../../../fonts/BeVietnamPro-Medium.ttf")}
+@font-face{font-family:"BVP";font-weight:600;src:url("../../../fonts/BeVietnamPro-SemiBold.ttf")}
+@font-face{font-family:"BVP";font-weight:700;src:url("../../../fonts/BeVietnamPro-Bold.ttf")}
+html,body{margin:0;padding:0}
+body{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:"BVP",sans-serif;color:#303030;
+ background:radial-gradient(ellipse 760px 620px at 540px 640px,#F3F3F3 0%,#E6E7E9 55%,rgba(222,223,225,0) 100%),
+ linear-gradient(180deg,#D4D8DB 0%,#DEDFE1 30%,#E2E3E5 74%,#DEDFE1 100%)}
+/* light floor band (source: hard edge at y 0.74) */
+.floorband{position:absolute;left:0;top:1000px;width:1080px;height:350px;
+ background:linear-gradient(180deg,#ECECEE 0%,#E9E9EB 22%,#DCDCDE 70%,#C9CACE 100%);border-top:1px solid #F7F7F8}
+.logo{position:absolute;left:494px;top:51px;width:92px}
+.strip{position:absolute;left:326px;top:128px;width:428px;height:34px}
+.strip img{width:428px;height:34px;display:block}
+.strip span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#FFFFFF;font-weight:600;font-size:21px;text-transform:uppercase;letter-spacing:0}
+.strip i{font-style:normal;font-weight:400;margin:0 8px}
+.title{position:absolute;left:0;top:176px;width:1080px;text-align:center;font-family:"UExt";font-weight:700;font-size:59px;line-height:1;letter-spacing:-0.01em;color:#252322;text-transform:uppercase}
+.pill{position:absolute;top:262px;width:120px;height:72px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;
+ color:#FFFFFF;font-weight:500;font-size:19px;line-height:1.12;
+ background:radial-gradient(circle at 30% 38%,#C26462 0%,#B55151 55%,#A8484A 100%);box-shadow:0 3px 6px rgba(80,20,20,.18)}
+.hook{position:absolute;left:520px;top:266px;width:320px;text-align:center;font-weight:700;text-transform:uppercase;letter-spacing:-0.01em;line-height:1.12}
+.hook b{display:block;font-size:24px;color:#9F2929}
+.hook span{display:block;font-size:30px;color:#303030}
+/* products */
+.shadow{position:absolute;border-radius:50%;background:radial-gradient(ellipse at center,rgba(40,36,36,.34) 0%,rgba(40,36,36,.1) 50%,rgba(40,36,36,0) 72%)}
+.p{position:absolute;transform-origin:50% 100%}
+.tubeA{left:96px;top:462px;height:540px}
+.ribbon{position:absolute;left:162px;top:520px;width:32px}
+.wand{left:232px;top:560px;height:430px;transform:rotate(12deg)}
+.tubeB{left:330px;top:556px;height:446px}
+.tubeC{left:420px;top:600px;height:402px;transform:rotate(-21deg)}
+/* best sellers */
+.best{position:absolute;left:468px;top:486px;width:119px}
+.lip{position:absolute;top:466px;width:196px;height:135px}
+.lip.a{left:608px}.lip.b{left:812px}
+/* gift */
+.pouch{position:absolute;left:668px;top:700px;width:300px}
+.heart{position:absolute;left:622px;top:652px;width:116px}
+.giftlab{position:absolute;left:618px;top:922px;width:400px;text-align:center;line-height:1.15}
+.giftlab b{display:block;font-weight:600;font-size:23px;text-transform:uppercase}
+.giftlab span{display:block;font-weight:500;font-size:20px}
+/* price + CTA */
+.was{position:absolute;left:142px;top:1072px;font-size:18px;color:#878787}
+.was s{text-decoration-thickness:1px}
+.only{position:absolute;left:124px;top:1098px;font-weight:700;font-size:37px;text-transform:uppercase;color:#303030}
+.price{position:absolute;left:290px;top:1046px;font-weight:700;font-size:108px;line-height:1;color:#9F2929;letter-spacing:-0.01em}
+.price small{font-size:72px}
+.cta{position:absolute;left:664px;top:1064px;width:288px;height:69px}
+.cta img{width:288px;height:69px;display:block}
+.cta span{position:absolute;inset:0 0 0 0;display:flex;align-items:center;justify-content:center;color:#FFFFFF;font-weight:700;font-size:34px;text-transform:uppercase}
+.fine{position:absolute;left:0;top:1170px;width:1080px;text-align:center;font-weight:500;font-size:18px;line-height:1.3;color:#555555}
+
+html{overflow:hidden;background:#FFFFFF;}
+</style></head><body>
+<div class="floorband"></div>
+<img class="logo" src="../../../brand/assets/bbia__logo__black.webp" alt="BBIA">
+<div class="strip"><img src="../assets/lvlt_black__element__strip_date_red.webp" alt=""><span>Chính thức mở bán<i>|</i>[ƯU ĐÃI]</span></div>
+<div class="title">Last Velvet Lip Tint</div>
+<div class="pill" style="left:250px">Mịn lì<br>nhẹ môi</div>
+<div class="pill" style="left:380px">Chất son<br>velvet</div>
+<div class="hook"><b>Sự trở lại của</b><span>huyền thoại</span></div>
+
+<div class="shadow" style="left:60px;top:978px;width:500px;height:52px"></div>
+<img class="p tubeA" src="../assets/lvlt_black__product__14_chill_boss.webp" alt="14 Chill Boss">
+<img class="ribbon" src="../assets/lvlt_black__element__ribbon_renewal_vertical.webp" alt="RENEWAL">
+<img class="p wand" src="../assets/lvlt_black__product__02_extra_bounce_wand.webp" alt="">
+<img class="p tubeB" src="../assets/lvlt_black__product__23_romantic_note.webp" alt="23 Romantic Note">
+<img class="p tubeC" src="../assets/lvlt_black__product__25_final_note.webp" alt="25 Final Note">
+
+<img class="best" src="../assets/lvlt_black__lettering__best_sellers_serif_red.webp" alt="Best Sellers">
+<img class="lip a" src="../assets/lvlt_black__element__swatch_lips_14_chill_boss.webp" alt="14 Chill Boss">
+<img class="lip b" src="../assets/lvlt_black__element__swatch_lips_24_trendy_note.webp" alt="24 Trendy Note">
+
+<img class="pouch" src="../assets/lvlt_black__element__gwp_pink_pouch.webp" alt="Pink Pouch">
+<img class="heart" src="../assets/lvlt_black__element__sticker_qua_heart.webp" alt="Quà">
+<div class="giftlab"><b>Pink Pouch</b><span>*Số lượng có hạn</span></div>
+
+<div class="was">Giá gốc: <s>000K</s></div>
+<div class="only">Chỉ còn</div>
+<div class="price">1XX<small>K</small></div>
+<div class="cta"><img src="../assets/lvlt_black__element__button_cta_red_blank.webp" alt=""><span>[CTA]</span></div>
+<div class="fine">Quà hiển thị trong giỏ hàng - Mỗi đơn hàng chỉ nhận 01 quà tặng<br>[ƯU ĐÃI]</div>
+</body></html>

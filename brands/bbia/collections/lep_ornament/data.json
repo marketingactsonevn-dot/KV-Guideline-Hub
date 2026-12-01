@@ -1,0 +1,1135 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "lep_ornament",
+ "name": "Ornament Edition",
+ "product_type": "eye palette (eye–cheek–lip, 6 pans)",
+ "use_when": "Thiết kế cho BBIA Last Eye Palette 02 Wish List hoặc 03 Bucket List (Ornament Edition): chữ chrome 'ORNAMENT', nền bạc/hồng mauve, đá quý, thẻ treo — đọc lines/lep cho phần chung của dòng.",
+ "aliases": [
+  "Ornament Edition",
+  "Ornament",
+  "ORNAMENT EDITION",
+  "Color Ornament",
+  "bộ sưu tập Color Ornament",
+  "BBIA Ornament",
+  "Last Eye Palette Ornament",
+  "Ornament Palette",
+  "bảng mắt trang sức BBIA",
+  "bảng màu đá quý BBIA",
+  "#Ornament Palette",
+  "#One-take Palette",
+  "오너먼트 에디션",
+  "02",
+  "Wish List",
+  "02 Wish List",
+  "03",
+  "Bucket List",
+  "03 Bucket List",
+  "Delight",
+  "Need",
+  "Gift",
+  "Love",
+  "Happiness",
+  "Glory",
+  "Challenge",
+  "Adventure",
+  "Memory",
+  "Dream",
+  "Support",
+  "Passion",
+  "Daily Moment",
+  "Special Moment"
+ ],
+ "applies_to_lines": [
+  "lep"
+ ],
+ "shades": [
+  {
+   "line": "lep",
+   "code": "02",
+   "name": "Wish List",
+   "hex": "#E5E2E3",
+   "hex_from": "research/BBIA/bbia_last_eye_palette/facts.json shades[02]",
+   "ground": "#C3C8CC",
+   "gem": "blue heart",
+   "slider_bar": "#DFE0E2",
+   "pans": [
+    "01 Delight",
+    "02 Need",
+    "03 Gift",
+    "04 Love",
+    "05 Happiness",
+    "06 Glory"
+   ]
+  },
+  {
+   "line": "lep",
+   "code": "03",
+   "name": "Bucket List",
+   "hex": "#EEC1B5",
+   "hex_from": "research/BBIA/bbia_last_eye_palette/facts.json shades[03]",
+   "ground": "#E0C6C5",
+   "gem": "magenta oval",
+   "slider_bar": "#EFD2CE",
+   "pans": [
+    "01 Challenge",
+    "02 Adventure",
+    "03 Memory",
+    "04 Dream",
+    "05 Support",
+    "06 Passion"
+   ]
+  }
+ ],
+ "story": "'Ra mắt bộ sưu tập Color Ornament': hai bảng 02 Wish List và 03 Bucket List được kể như món trang sức — '#Bộ sưu tập trang sức của tôi'. Hai khoảnh khắc #Daily Moment / #Special Moment, chữ ORNAMENT bằng kim loại lỏng, đá quý (tim xanh, tròn tím, kim cương) và thẻ treo có thanh trượt Cool–Warm / Light–Deep / Soft–Bright. 02 Wish List đi với nền bạc xám lạnh, 03 Bucket List với nền hồng mauve.",
+ "mood_keywords": [
+  "ánh kim chrome",
+  "Kim loại lỏng",
+  "Trang sức",
+  "Đá pha lê",
+  "xám bạc",
+  "Hồng tím mauve",
+  "Y2K"
+ ],
+ "signature": [
+  "Lettering chrome kim loại lỏng 'ORNAMENT' (nét chữ phồng chảy giọt, bắt sáng gương) đặt trên dòng chữ HOA 'ORNAMENT EDITION' nét đậm màu than navy #27313D.",
+  "Hai tông nền: xám bạc lạnh #D4D3D8 (hạt mịn, dùng cho ảnh model editorial) và hồng mauve đất #E0C6C5 / #DDB7B6.",
+  "Đá pha lê giác cắt dùng làm icon và nút kéo: trái tim xanh dương (02), hình bầu dục hồng cánh sen (03), viên tròn tím, và kim cương tròn trong suốt đặt phía trên mọi tiêu đề section.",
+  "Các nhãn viên nhộng chrome với chữ in hoa mở rộng màu trắng: 'NEW Color', 'TEXTURE', 'SIGNATURE', 'CUSTOM'.",
+  "Thẻ treo trắng: lỗ đục tròn, chữ ORNAMENT ánh kim nhỏ, ảnh macro mắt, tên màu, ghi chú 2 dòng, 3 thanh trượt đính đá Cool–Warm / Light–Deep / Soft–Bright.",
+  "Section headers in a wide geometric sans, navy-charcoal: 'NEW' dark tag + '03 Bucket List' + '#Bộ sưu tập trang sức của tôi'; '#Daily Moment' / '#Special Moment' white-on-box labels on photos"
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Eye Palette/Description/BBIA_Last_Eye_Palette_Ornament_Edition_Description_VIE_Old_Model_VN__Ornament_01.jpg",
+   "what": "VN page 1 (1000×14653, flat JPG): hero, ORNAMENT lettering, moments, NEW Color title, TEXTURE/SIGNATURE/CUSTOM points, texture cards (o1 in 'from')"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Eye Palette/Description/BBIA_Last_Eye_Palette_Ornament_Edition_Description_VIE_Old_Model_VN__Ornament_02_palette2_3.jpg",
+   "what": "VN page 2 (1000×18917): 03 Bucket List + 02 Wish List blocks, hang-tags, colour charts, POINT + tip boxes, CUSTOM Tip (o2 in 'from')"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Eye Palette/Nukki",
+   "what": "Palette cut-outs 02/03 (same files as lines/lep)"
+  },
+  {
+   "file": "research/BBIA/bbia_last_eye_palette/facts.json",
+   "what": "Shade codes, names, hex, collection"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#D4D3D8",
+   "from": "o1 (20,2300)",
+   "use": "Nền bạc (hero, khối tiêu đề)"
+  },
+  {
+   "role": "nền",
+   "hex": "#D3D2D8",
+   "from": "o1 (20,10700)",
+   "use": "Nền bạc (các mục Point)"
+  },
+  {
+   "role": "nền",
+   "hex": "#C8C6CB",
+   "from": "o1 box (60,1850,940,1965) border median",
+   "use": "Nền bạc, phần dưới tối hơn"
+  },
+  {
+   "role": "nền",
+   "hex": "#C3C8CC",
+   "from": "o2 (20,13000)",
+   "use": "Mục xám xanh lạnh 02 Wish List"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5E0DD",
+   "from": "o2 box (50,185,545,245) border median",
+   "use": "Tiêu đề hồng 03 Bucket List"
+  },
+  {
+   "role": "nền",
+   "hex": "#DBC1C0",
+   "from": "o2 (20,1200)",
+   "use": "Nền tím mauve 03"
+  },
+  {
+   "role": "nền",
+   "hex": "#E0C6C5",
+   "from": "o2 (20,3000)",
+   "use": "Nền bảng màu 03"
+  },
+  {
+   "role": "nền",
+   "hex": "#DDB7B6",
+   "from": "o2 (20,6500)",
+   "use": "Nền POINT / tip 03"
+  },
+  {
+   "role": "nền",
+   "hex": "#28332F",
+   "from": "o2 (20,7950)",
+   "use": "Tiêu đề tối 02 Wish List"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#27313D",
+   "from": "o1 box (140,2222,860,2302) ink",
+   "use": "ORNAMENT EDITION, chữ in hoa phần mở đầu"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#323943",
+   "from": "o2 box (50,185,545,245) ink",
+   "use": "Tiêu đề section trên nền hồng"
+  },
+  {
+   "role": "nhãn",
+   "hex": "#2E3844",
+   "from": "o1 (75,2715)",
+   "use": "#Special Moment box"
+  },
+  {
+   "role": "nhãn",
+   "hex": "#323A44",
+   "from": "o2 (65,160)",
+   "use": "Khung tag NEW"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EFD2CE",
+   "from": "o2 (110,2083)",
+   "use": "Thanh trượt tag 03"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DFE0E2",
+   "from": "o2 (680,9873)",
+   "use": "Thanh trượt tag 02"
+  },
+  {
+   "role": "thẻ (card)",
+   "hex": "#FFFFFF",
+   "from": "o2 (120,1560)",
+   "use": "Thẻ hang-tag, thẻ chất liệu"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Trang nền mauve",
+   "stops": [
+    [
+     "#F5E0DD",
+     0
+    ],
+    [
+     "#DBC1C0",
+     45
+    ],
+    [
+     "#DDB7B6",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "o2 (50,185)… / (20,1200) / (20,6500)"
+  },
+  {
+   "name": "Trang nền ánh bạc",
+   "stops": [
+    [
+     "#D4D3D8",
+     0
+    ],
+    [
+     "#C8C6CB",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "o1 (20,2300) / box (60,1850,940,1965)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên phiên bản (in hoa)",
+   "font_original": "not readable (flat JPG); heavy neo-grotesk",
+   "font_kit": "Be Vietnam Pro ExtraBold",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 78,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#27313D",
+   "effects": "under the chrome lettering",
+   "sample": "ORNAMENT EDITION",
+   "from": "o1 box (140,2222,860,2302): cap 51 px, width 687 @1000"
+  },
+  {
+   "role": "Lời giới thiệu in hoa (2 dòng)",
+   "font_original": "not readable; regular grotesk",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48,
+   "tracking": -10,
+   "leading": 1.25,
+   "case": "upper",
+   "color": "#26313D",
+   "effects": "centred above the lettering",
+   "sample": "RA MẮT BỘ SƯU TẬP COLOR ORNAMENT",
+   "from": "o1 box (60,1850,940,1965): 2 lines, pitch 65 @1000"
+  },
+  {
+   "role": "Tiêu đề đầu mục (tông màu)",
+   "font_original": "not readable; wide geometric sans",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 62,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#323943",
+   "effects": "left-aligned under the NEW tag",
+   "sample": "03 Bucket List",
+   "from": "o2 box (50,185,545,245): cap 41 px @1000"
+  },
+  {
+   "role": "Tiêu đề mục (căn giữa)",
+   "font_original": "not readable; wide geometric sans",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 66,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#25313D",
+   "effects": "clear diamond gem centred above",
+   "sample": "TEXTURE Point",
+   "from": "o2 box (100,6035,880,6120) '03 Bucket List POINT' cap 45; o1 (200,11112,770,11212)"
+  },
+  {
+   "role": "Tên dòng sản phẩm",
+   "font_original": "not readable; bold grotesk",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 90,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#000000",
+   "effects": "NEW Color chrome pill above",
+   "sample": "Last Eye Palette",
+   "from": "o1 box (150,8745,820,8862): ink 82 px, width 644 @1000"
+  },
+  {
+   "role": "Dòng hashtag",
+   "font_original": "not readable",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#26313D",
+   "effects": "centred",
+   "sample": "#One-take Palette #Ornament Palette",
+   "from": "o1 box (90,8920,870,8995)"
+  },
+  {
+   "role": "Dòng phụ",
+   "font_original": "not readable",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31,
+   "tracking": -20,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#323943",
+   "effects": "under the section header",
+   "sample": "#Bộ sưu tập trang sức của tôi",
+   "from": "o2 box (50,250,500,292)"
+  },
+  {
+   "role": "Văn bản thân bài (2 dòng)",
+   "font_original": "not readable",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": -20,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#26313D",
+   "effects": "centred under section titles",
+   "sample": "Từ phấn mắt đến má và môi\nTạo nên phong cách riêng chỉ với một bảng màu",
+   "from": "o1 box (150,11225,850,11340): pitch 57 @1000"
+  },
+  {
+   "role": "Tiêu đề điểm nhấn",
+   "font_original": "not readable",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "under each chrome pill; 2–3 line note 20 px #26313D under it",
+   "sample": "Kết cấu đa dạng",
+   "from": "o1 box (40,10650,310,10705)"
+  },
+  {
+   "role": "Nhãn NEW",
+   "font_original": "not readable",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "box 119×51 #323A44, no radius; text size by eye",
+   "sample": "NEW",
+   "from": "o2 box (55,118,176,171): box 110×47 @1000"
+  },
+  {
+   "role": "Nhãn khoảnh khắc",
+   "font_original": "not readable; wide geometric sans",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 42,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "on a flat box (#2E3844 Special / mauve Daily), sub-line Be Vietnam Pro 24 px white; size by eye",
+   "sample": "#Special Moment",
+   "from": "o1 (69,2617,557,2727) label area"
+  },
+  {
+   "role": "Tên thẻ tag",
+   "font_original": "not readable; wide geometric sans",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#000000",
+   "effects": "centred on the hang-tag; note 2 lines Be Vietnam Pro 22 px",
+   "sample": "03 Bucket List",
+   "from": "o2 box (100,1900,345,1940): cap 19 px @1000"
+  },
+  {
+   "role": "Tiêu đề mẹo sử dụng",
+   "font_original": "not readable; wide geometric sans",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 62,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "diamond gem above",
+   "sample": "CUSTOM Tip!",
+   "from": "o2 box (230,17740,740,17825)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "ornament_chrome",
+   "text": "ORNAMENT",
+   "desc": "Chữ chrome kim loại lỏng, dáng chữ chảy nhỏ giọt tròn đầy với điểm sáng phản chiếu gương và bóng đổ dịu — dấu hiệu nhận diện phiên bản.",
+   "asset": "assets/lep_ornament__lettering__ornament_chrome.webp",
+   "variants": [],
+   "font_original": "Lettering 3D thiết kế riêng (JPG đã gộp lớp)",
+   "recipe": "Tách nền từ o1 (95,2015,920,2200); đặt rộng ~870 px trên khổ 1080, dòng 'ORNAMENT EDITION' viết hoa đặt cách bên dưới 20 px. Trên hang-tag dùng cùng artwork này ở kích thước ~240 px.",
+   "ai_prompt": "Word ORNAMENT in liquid chrome metal, blobby melted letterforms, mirror reflections, silver, transparent background",
+   "when": "Hero, tiêu đề edition, hang-tag.",
+   "dont": [
+    "Không đổi màu (giữ nguyên màu bạc)",
+    "Không gõ lại bằng font chữ",
+    "Không áp dụng cho tên dòng sản phẩm 'Last Eye Palette'."
+   ],
+   "svg": "assets/lep_ornament__lettering__ornament_chrome.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 442 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "pill_new_color",
+   "name": "Nhãn pill chrome 'NEW Color'",
+   "type": "pill",
+   "asset": "assets/lep_ornament__element__pill_chrome_new_color.webp",
+   "desc": "Khung viên thuốc màu chrome kèm chữ trắng nét kéo ngang.",
+   "spec": "@1080: ~332×89 px; căn giữa phía trên tiêu đề dòng sản phẩm",
+   "when": "Tiêu đề mở bán / ra mắt",
+   "placement": "Cách phía trên tiêu đề 24 px",
+   "from": "o1 (325,8598,670,8702)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_texture",
+   "name": "Nhãn pill chrome 'TEXTURE'",
+   "type": "pill",
+   "asset": "assets/lep_ornament__element__pill_chrome_texture.webp",
+   "desc": "Khung viên thuốc hiệu ứng chrome",
+   "spec": "@1080: ~224×60",
+   "when": "Hàng 3 điểm nổi bật (TEXTURE / SIGNATURE / CUSTOM)",
+   "placement": "3 cột, tiêu đề điểm nổi bật đặt dưới từng cột",
+   "from": "o1 (72,10572,300,10650)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_signature",
+   "name": "Nhãn pill chrome 'SIGNATURE'",
+   "type": "pill",
+   "asset": "assets/lep_ornament__element__pill_chrome_signature.webp",
+   "desc": "Khung viên thuốc hiệu ứng chrome",
+   "spec": "@1080: ~250×62",
+   "when": "Hàng 3 điểm nổi bật",
+   "placement": "Cột giữa",
+   "from": "o1 (372,10572,630,10650)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_custom",
+   "name": "Nhãn pill chrome 'CUSTOM'",
+   "type": "pill",
+   "asset": "assets/lep_ornament__element__pill_chrome_custom.webp",
+   "desc": "Khung viên thuốc hiệu ứng chrome",
+   "spec": "@1080: ~224×59",
+   "when": "Hàng 3 điểm nổi bật",
+   "placement": "Cột bên phải",
+   "from": "o1 (700,10572,978,10650)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gem_heart_blue",
+   "name": "Đá quý trái tim xanh",
+   "type": "icon",
+   "asset": "assets/lep_ornament__element__gem_heart_blue.webp",
+   "desc": "Pha lê trái tim xanh dương cắt giác — nút xoay 02 Wish List, nút trượt hero.",
+   "spec": "@1080: 40–92 px",
+   "when": "Thanh trượt, chi tiết trang trí",
+   "placement": "trên thanh trượt hoặc rải đều",
+   "from": "o1 (792,1604,896,1710)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gem_round_purple",
+   "name": "Viên đá tròn màu tím",
+   "type": "icon",
+   "asset": "assets/lep_ornament__element__gem_round_purple.webp",
+   "desc": "Pha lê tròn màu oải hương cắt giác.",
+   "spec": "@1080: 60–94 px",
+   "when": "Chi tiết trang trí bên cạnh nhãn",
+   "placement": "Gần nhãn ảnh",
+   "from": "o1 (150,2850,275,2975)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gem_round_clear",
+   "name": "Viên kim cương trong suốt",
+   "type": "icon",
+   "asset": "assets/lep_ornament__element__gem_round_clear.webp",
+   "desc": "Viên kim cương tròn nhỏ trong suốt kèm bóng đổ.",
+   "spec": "@1080: ~40–83 px, căn giữa phía trên mỗi tiêu đề mục 30 px",
+   "when": "Tiêu đề phân khu",
+   "placement": "Căn giữa phía trên",
+   "from": "o1 (452,11012,553,11110)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "card_hang_tag_03",
+   "name": "Thẻ treo 03 Bucket List",
+   "type": "card",
+   "asset": "assets/lep_ornament__element__card_hang_tag_03_bucket_list.webp",
+   "desc": "Thẻ trắng dựng sẵn gồm ORNAMENT ánh chrome, ảnh macro mắt, tên, ghi chú và 3 thanh trượt đính đá magenta.",
+   "spec": "@1080: ~365×956 px ở tỷ lệ 100%; dựng lại gồm: thẻ trắng bo góc 12 px, lỗ đục 24 px, thanh trượt 10 px #EFD2CE, chữ trục 16 px",
+   "when": "Thông tin màu trên ảnh",
+   "placement": "đè lên góc dưới trái của ảnh người mẫu",
+   "from": "o2 (45,1480,400,2380)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "card_hang_tag_02",
+   "name": "Thẻ treo 02 Wish List",
+   "type": "card",
+   "asset": "assets/lep_ornament__element__card_hang_tag_02_wish_list.webp",
+   "desc": "Cùng mẫu thẻ đó cho màu 02 với các thanh trượt hình tim xanh dương.",
+   "spec": "as card_hang_tag_03; bars #DFE0E2",
+   "when": "Thông tin màu trên ảnh",
+   "placement": "đè lên ảnh người mẫu",
+   "from": "o2 (600,9270,965,10175)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_model_hero",
+   "name": "Ảnh mẫu — hero ánh bạc",
+   "type": "photo",
+   "asset": "assets/lep_ornament__element__photo_model_hero.webp",
+   "desc": "Người mẫu tóc mái bằng, đeo găng tay đen, trang điểm mắt tông bạc, hai tay ôm khung khuôn mặt trên nền xám.",
+   "spec": "RGB 1000×1560; làm mờ dần mép dưới chuyển sang #D4D3D8",
+   "when": "Ảnh hero / feed",
+   "placement": "Toàn chiều rộng ở phía trên",
+   "from": "o1 (0,0,1000,1560)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_model_wish_palette",
+   "name": "Mẫu cầm 02 Wish List",
+   "type": "photo",
+   "asset": "assets/lep_ornament__element__photo_model_wish_palette.webp",
+   "desc": "Người mẫu cầm bảng phấn mở ngang ngực; có sẵn viên đá tím và dòng chữ dọc nhỏ của bản gốc ở mép trái — cắt bỏ nếu không dùng.",
+   "spec": "RGB 860×1050",
+   "when": "02 content",
+   "placement": "Tràn lề toàn phần hoặc nửa phải",
+   "from": "o1 (140,2740,1000,3790)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_palette_03_macro",
+   "name": "Ảnh macro 03 Bucket List",
+   "type": "photo",
+   "asset": "assets/lep_ornament__element__photo_palette_03_macro.webp",
+   "desc": "Ảnh cận bảng mắt 03 nắp trong suốt trên nền hồng tím mauve, kèm điểm nhấn lấp lánh.",
+   "spec": "RGB 1000×880",
+   "when": "Nội dung 03, phần dưới story",
+   "placement": "Tràn khỏi một mép khung",
+   "from": "o2 (0,300,1000,1180)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "moment_slider",
+   "name": "Thanh trượt Daily ↔ Special Moment",
+   "type": "shape",
+   "asset": "assets/lep_ornament__element__spec_moment_slider.webp",
+   "desc": "Thanh ngang xám bo tròn dài với 'Daily Moment' bên trái, 'Special Moment' bên phải và viên đá trái tim xanh làm nút trượt gần đầu phải.",
+   "spec": "@1080: thanh 680–900×20–22 bo góc 10–11, #B9B8BE 70%; nhãn Be Vietnam Pro SemiBold 21–22 px, 2 dòng — trắng khi đặt trên ảnh, #26313D khi thanh trượt nằm trên vùng chuyển bạc (feed_4x5)",
+   "when": "Hero",
+   "placement": "Phía trên đoạn giới thiệu",
+   "from": "o1 (60,1600,940,1770) — colour by eye",
+   "svg": "assets/lep_ornament__element__spec_moment_slider.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "new_tag",
+   "name": "Nhãn NEW",
+   "type": "badge",
+   "asset": "assets/lep_ornament__element__spec_new_tag.webp",
+   "desc": "Ô phẳng màu tối với chữ 'NEW' trắng.",
+   "spec": "@1080: 119×51, nền #323A44, không bo góc, chữ Be Vietnam Pro Bold 28 px",
+   "when": "Phía trên tiêu đề từng màu",
+   "placement": "Căn trái, phía trên tiêu đề 12 px",
+   "from": "o2 (55,118,176,171)",
+   "svg": "assets/lep_ornament__element__spec_new_tag.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu Việt hóa sẵn dùng (ORNAMENT EDITION)",
+   "type": "bar",
+   "asset": "assets/lep_ornament__element__kit_shade_index_bar.webp",
+   "svg": "assets/lep_ornament__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh mã màu Swiss 1.2 px kèm viên swatch 45° (SVG sẵn dùng) bổ trợ kho element HQ khi cần xuất nhanh bài swatch tiếng Việt.",
+   "spec": "Góc vuông 0 px, đọc rõ trên màn hình di động.",
+   "when": "Gắn mã màu trên Feed swatch hoặc ảnh SKU mà không cần sửa chữ Hàn",
+   "placement": "Chân khung ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Trang Description VN (2 trang dài, rộng 1000)",
+   "format": "detail_1000w",
+   "ref": "refs/lep_ornament__ref__hero.webp",
+   "zones": [
+    {
+     "name": "vùng chủ đạo (hero)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.17,
+     "px": [
+      0,
+      0,
+      1000,
+      272
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Ảnh người mẫu tông bạc, thanh trượt moment, đoạn mở đầu IN HOA, chữ ORNAMENT hiệu ứng chrome, ORNAMENT EDITION"
+    },
+    {
+     "name": "Khoảnh khắc",
+     "x": 0.0,
+     "y": 0.17,
+     "w": 1.0,
+     "h": 0.33,
+     "px": [
+      0,
+      272,
+      1000,
+      528
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "#Special Moment (02, silver) and #Daily Moment (03, mauve) model collages"
+    },
+    {
+     "name": "Ra mắt + Điểm nhấn",
+     "x": 0.0,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 0.5,
+     "px": [
+      0,
+      800,
+      1000,
+      800
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nhãn NEW Color + Last Eye Palette, các pill TEXTURE/SIGNATURE/CUSTOM, TEXTURE Point, thẻ chất phấn và swatch trên tay"
+    }
+   ],
+   "rules": [
+    "Trang 2: mỗi shade gồm tag NEW + tiêu đề, hang-tag trên ảnh mẫu, Color Chart (cận cảnh mắt + thẻ swatch ô màu), POINT + khung tip; cuối trang là CUSTOM Tip"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1600
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1560
+    ]
+   },
+   "ref_size": [
+    1000,
+    1600
+   ]
+  },
+  {
+   "id": "feed_hero",
+   "name": "Feed: hero edition",
+   "format": "4x5",
+   "ref": "refs/lep_ornament__ref__hero.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.6,
+     "px": [
+      0,
+      0,
+      1000,
+      960
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "photo_model_hero: toàn bộ khuôn mặt (từ mái đến cằm) nằm trong vùng này, phần đáy chuyển mờ sang bạc từ y 0.585"
+    },
+    {
+     "name": "thanh trượt (slider)",
+     "x": 0.08,
+     "y": 0.66,
+     "w": 0.84,
+     "h": 0.035,
+     "px": [
+      80,
+      1056,
+      840,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Thanh moment_slider trên một hàng: nhãn đặt hai đầu thanh, nút trái tim ở gần đầu bên phải"
+    },
+    {
+     "name": "phần mở đầu (intro)",
+     "x": 0.102,
+     "y": 0.725,
+     "w": 0.796,
+     "h": 0.035,
+     "px": [
+      102,
+      1160,
+      796,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "dòng giới thiệu IN HOA 1 dòng"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.144,
+     "y": 0.77,
+     "w": 0.704,
+     "h": 0.125,
+     "px": [
+      144,
+      1232,
+      704,
+      200
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ornament_chrome"
+    },
+    {
+     "name": "Phiên bản",
+     "x": 0.18,
+     "y": 0.915,
+     "w": 0.64,
+     "h": 0.045,
+     "px": [
+      180,
+      1464,
+      640,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ORNAMENT EDITION"
+    }
+   ],
+   "rules": [
+    "Chỉ dùng nền bạc",
+    "Logo màu đen ở góc trên bên trái.",
+    "Không đặt chữ hay lettering lên khuôn mặt; chữ chrome lettering và ORNAMENT EDITION tuyệt đối không chồng lên nhau."
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1600
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1560
+    ]
+   },
+   "ref_size": [
+    1000,
+    1600
+   ]
+  },
+  {
+   "id": "story_shade",
+   "name": "Story: 1 sắc màu kèm thẻ treo",
+   "format": "9x16",
+   "ref": "refs/lep_ornament__ref__bucket_header.webp",
+   "zones": [
+    {
+     "name": "phần đầu (header)",
+     "x": 0.0593,
+     "y": 0.0708,
+     "w": 0.8741,
+     "h": 0.1208,
+     "px": [
+      64,
+      136,
+      944,
+      232
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nhãn pill NEW + 03 Bucket List + ORNAMENT EDITION"
+    },
+    {
+     "name": "bảng màu (palette)",
+     "x": 0.0,
+     "y": 0.2417,
+     "w": 0.9111,
+     "h": 0.5667,
+     "px": [
+      0,
+      464,
+      984,
+      1088
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng mắt bạc Ornament Edition + nắp trong suốt",
+     "layer_note": "L2 đặt trên: decoration (L1)"
+    },
+    {
+     "name": "chi tiết trang trí",
+     "x": 0.4296,
+     "y": 0.7792,
+     "w": 0.5111,
+     "h": 0.2,
+     "px": [
+      464,
+      1496,
+      552,
+      384
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh mắt mẫu nữ ló lên ở góc dưới phải"
+    },
+    {
+     "name": "Thẻ nhãn (tag)",
+     "x": 0.1111,
+     "y": 0.9083,
+     "w": 0.2444,
+     "h": 0.0708,
+     "px": [
+      120,
+      1744,
+      264,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thẻ treo trắng có lỗ tròn góc dưới trái"
+    }
+   ],
+   "rules": [
+    "Dùng nền chuyển sắc tím mauve cho mã 03; với mã 02 dùng nền bạc/xám lạnh và thẻ tag 02."
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    1000,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki 02/03 góc chính diện; ảnh macro thấy nắp trong suốt và ánh nhũ",
+  "model": "Các mẫu Hàn mái bằng, găng tay đen (hero bạc) hoặc áo lông trắng (mauve), tay đặt gần mặt, điểm nhũ giọt lệ dưới mắt.",
+  "background": "Phông nền liền mạch xám bạc hoặc hồng tím mauve hạt mịn",
+  "light": "Ánh sáng beauty dịu nhẹ kèm phản chiếu kim loại chrome",
+  "props": "Chỉ dùng móc khóa và charm cho phần hướng dẫn CUSTOM"
+ },
+ "copy_voice": "Hashtag-led: '#Bộ sưu tập trang sức của tôi', '#Daily Moment', '#Special Moment', '#One-take Palette #Ornament Palette'. Headers mix EN title case + CAPS (TEXTURE Point, CUSTOM Tip!). Shade/pan names stay EN.",
+ "do": [
+  "Giữ nguyên artwork ORNAMENT hiệu ứng chrome như bản gốc",
+  "Phối màu 02 với tông bạc lạnh/xám xanh và đá trái tim xanh dương; màu 03 với hồng mauve và đá hồng cánh sen (magenta).",
+  "Đặt biểu tượng kim cương trong suốt phía trên tiêu đề các phần.",
+  "Dùng đúng tên shade theo catalog: 02 Wish List / 03 Bucket List"
+ ],
+ "dont": [
+  "Không sử dụng mã màu 01 / 04 / 05 trong phiên bản này",
+  "Không dùng lại chú thích thẻ kết cấu có chứa từ 'tuyệt đối' hoặc các claim mang tính khẳng định tuyệt đối khác",
+  "Không nhuộm màu vàng gold hoặc đổi màu bề mặt kim loại chrome",
+  "Không thêm đạo cụ trang sức thật ngoài các móc khóa có sẵn trong ảnh gốc"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lep_ornament__ref__hero.webp",
+   "shows": "Phần dưới hero: thanh trượt khoảnh khắc, đoạn mở đầu IN HOA, chữ ORNAMENT ánh kim và ORNAMENT EDITION"
+  },
+  {
+   "file": "refs/lep_ornament__ref__special_moment.webp",
+   "shows": "#Special Moment label on silver model collage with gems"
+  },
+  {
+   "file": "refs/lep_ornament__ref__daily_moment.webp",
+   "shows": "#Daily Moment label on mauve collage"
+  },
+  {
+   "file": "refs/lep_ornament__ref__new_color_title.webp",
+   "shows": "Pill chrome NEW Color, tiêu đề Last Eye Palette, hashtag, bảng mắt 02"
+  },
+  {
+   "file": "refs/lep_ornament__ref__texture_points.webp",
+   "shows": "Nhãn pill TEXTURE/SIGNATURE/CUSTOM, biểu tượng thoi, TEXTURE Point, các thẻ kết cấu"
+  },
+  {
+   "file": "refs/lep_ornament__ref__bucket_header.webp",
+   "shows": "Nhãn NEW + tiêu đề 03 Bucket List + ảnh cận bảng phấn"
+  },
+  {
+   "file": "refs/lep_ornament__ref__bucket_tag.webp",
+   "shows": "Thẻ treo (hang-tag) trên ảnh người mẫu 03"
+  },
+  {
+   "file": "refs/lep_ornament__ref__color_chart_bucket.webp",
+   "shows": "Color Chart 03: ảnh macro mắt, thẻ màu phấn và đường kẻ phân mục"
+  },
+  {
+   "file": "refs/lep_ornament__ref__bucket_point_tip.webp",
+   "shows": "03 Bucket List POINT + khung mẹo sử dụng"
+  },
+  {
+   "file": "refs/lep_ornament__ref__wish_header.webp",
+   "shows": "02 tiêu đề tối Wish List + bảng màu kèm móc khóa"
+  },
+  {
+   "file": "refs/lep_ornament__ref__wish_tag.webp",
+   "shows": "Thẻ treo (hang-tag) 02 đặt trên ảnh người mẫu"
+  },
+  {
+   "file": "refs/lep_ornament__ref__custom_tip.webp",
+   "shows": "Mục CUSTOM Tip! kèm ảnh móc khóa/charm trang trí"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "photo_model_hero",
+    "lettering ornament_chrome",
+    "gem_heart_blue",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient mauve page",
+    "new_tag",
+    "product 03",
+    "card_hang_tag_03",
+    "photo_palette_03_macro",
+    "gems"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Only flat JPG pages exist (no PSD/AI): all fonts are inferred by eye — the wide headers are mapped to SVN-Univers Extended Bold, heavy CAPS to Be Vietnam Pro ExtraBold; provide the layered file to confirm",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_LAYOUT",
+   "question": "Moment slider bar and label sizes are by eye",
+   "decision": "Phương án mặc định: Áp dụng hệ design grid 8 px chuẩn và số đo x/y/w/h đã đo lại trên ảnh tham chiếu trong bản v4 (mục C); chèn logo đúng vị trí theo BRAND.md.",
+   "source": "FORMATS.json v4 + BRAND.md"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Is there a horizontal 'ORNAMENT EDITION' logotype for Shopee/banners, or only the chrome word?",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Wish photo asset contains a source gem + vertical caption — keep or crop?",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Ornament Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Lettering chrome kim loại lỏng 'ORNAMENT' (nét chữ phồng chảy giọt, bắt sáng tráng gương) đặt trên line CAPS.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #27313D với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Ornament Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Ornament Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Ornament Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

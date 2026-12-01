@@ -1,0 +1,4064 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "rgt_26ss_chill_voyage",
+ "name": "26' Chill Voyage",
+ "aliases": [
+  "chill voyage",
+  "Chill Voyage Collection",
+  "26 Summer Chill Voyage Collection",
+  "hince 26 Summer Chill Voyage",
+  "26' 썸머 칠보야지 컬렉션",
+  "칠보야지",
+  "CV",
+  "R037",
+  "Chilling Rose",
+  "R037 Chilling Rose",
+  "R038",
+  "Chilling Mauve",
+  "R038 Chilling Mauve",
+  "Blue Voyage",
+  "Sand Vibe",
+  "26' Chill Voyage",
+  "Chill Voyage Limited Edition",
+  "Chill Voyage Limited Package",
+  "BST Chill Voyage",
+  "bộ sưu tập Chill Voyage",
+  "hince hè 2026",
+  "Chil Voyage",
+  "Chill Voyge",
+  "chillvoyage",
+  "hince Raw Glow Gel Tint",
+  "Raw Glow Gel Tint",
+  "son gel tint hince",
+  "Raw Glow",
+  "37 Chilling Rose",
+  "38 Chilling Mauve",
+  "hince Mirror Dew Gloss",
+  "Mirror Dew Gloss",
+  "son bóng hince",
+  "MDG",
+  "Sand Kiss",
+  "09 Sand Kiss",
+  "Sand Pink",
+  "10 Sand Pink",
+  "hince Single Eyeshadow",
+  "Single Eyeshadow",
+  "Single Eye Shadow",
+  "phấn mắt hince",
+  "phấn mắt đơn hince",
+  "Chill Wave",
+  "hince True Dimension Radiance Balm",
+  "True Dimension Radiance Balm",
+  "Radiance Balm",
+  "sáp highlight hince",
+  "sáp bắt sáng hince",
+  "TDRB",
+  "TP001",
+  "Clear",
+  "TP001 Clear",
+  "TP005",
+  "Shelly Pink",
+  "TP005 Shelly Pink",
+  "Tp001",
+  "Tp005",
+  "hince Second Skin Mesh & Matte Cushion",
+  "Second Skin Mesh Matte Cushion",
+  "Second Skin Mesh and Matte Cushion",
+  "Mesh Matte Cushion",
+  "cushion xanh hince",
+  "phấn nước hince xanh",
+  "BlueCushion",
+  "#BlueCushion",
+  "PoreBlurCushion",
+  "SSMC",
+  "13 Pure",
+  "15 Rosy",
+  "17 Porcelain",
+  "19 Cream",
+  "21 Ivory",
+  "23 Sand",
+  "Pure",
+  "Rosy",
+  "Porcelain",
+  "Cream",
+  "Ivory",
+  "hince Cover Master Pink Cushion",
+  "Cover Master Pink Cushion",
+  "Pink Cushion",
+  "cushion hồng hince",
+  "phấn nước hince hồng",
+  "CMPC",
+  "17 Light",
+  "21 Pure Ivory",
+  "22 Natural",
+  "23 Beige",
+  "Light",
+  "Pure Ivory",
+  "Natural",
+  "Beige",
+  "hince Half-Moon Cheek",
+  "Half-Moon Cheek",
+  "Half Moon Cheek",
+  "Halfmoon Cheek",
+  "má hồng hince",
+  "má kem hince",
+  "phấn má hince",
+  "HMC",
+  "08 Dolce",
+  "09 Bubble",
+  "Dolce",
+  "Bubble"
+ ],
+ "applies_to_lines": [
+  "rgt",
+  "mdg",
+  "se",
+  "tdrb",
+  "ssmc",
+  "cmpc",
+  "hmc"
+ ],
+ "shades": [
+  {
+   "code": "R037",
+   "name": "Chilling Rose",
+   "hex": "#C47A75",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog); shade-card band measured #C07470 (top #B46560) in SKU/..._SKU_R037_Chilling_Rose.png",
+   "line": "rgt"
+  },
+  {
+   "code": "R038",
+   "name": "Chilling Mauve",
+   "hex": "#D5838F",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog); shade-card band measured #D17E8A (top #C2707D) in SKU/..._SKU_R038_Chilling_Mauve.png",
+   "line": "rgt"
+  },
+  {
+   "line": "mdg",
+   "code": "09",
+   "name": "Sand Kiss",
+   "hex": "#EA9C8E",
+   "hex_from": "research/hince/hince_mirror_dew_gloss/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__mdg_09_sand_kiss.webp"
+  },
+  {
+   "line": "mdg",
+   "code": "10",
+   "name": "Sand Pink",
+   "hex": "#ED909D",
+   "hex_from": "research/hince/hince_mirror_dew_gloss/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__mdg_10_sand_pink.webp"
+  },
+  {
+   "line": "se",
+   "code": "",
+   "name": "Sand Vibe",
+   "hex": "#DDA399",
+   "hex_from": "research/hince/hince_single_eyeshadow/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__se_sand_vibe.webp",
+   "note": "facts.json has no code for this shade; catalog TSV has none either",
+   "swatch": "assets/rgt_26ss_chill_voyage__product__se_sand_vibe_swatch.webp"
+  },
+  {
+   "line": "se",
+   "code": "",
+   "name": "Chill Wave",
+   "hex": "#C7CDD3",
+   "hex_from": "research/hince/hince_single_eyeshadow/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__se_chill_wave.webp",
+   "note": "facts.json has no code for this shade; catalog TSV has none either",
+   "swatch": "assets/rgt_26ss_chill_voyage__product__se_chill_wave_swatch.webp"
+  },
+  {
+   "line": "tdrb",
+   "code": "TP001",
+   "name": "Clear",
+   "hex": "#DABCBB",
+   "hex_from": "research/hince/hince_true_dimension_radiance_balm/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__tdrb_TP001_clear.webp"
+  },
+  {
+   "line": "tdrb",
+   "code": "TP005",
+   "name": "Shelly Pink",
+   "hex": "#F3899D",
+   "hex_from": "research/hince/hince_true_dimension_radiance_balm/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__tdrb_TP005_shelly_pink.webp"
+  },
+  {
+   "line": "ssmc",
+   "code": "13",
+   "name": "Pure",
+   "hex": "#FCE3C9",
+   "hex_from": "research/hince/hince_second_skin_mesh_and_matte_cushion/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__ssmc_compact_shell_stickers.webp",
+   "product_note": "shared lid, pan shade not visible"
+  },
+  {
+   "line": "ssmc",
+   "code": "15",
+   "name": "Rosy",
+   "hex": "#F6D9C7",
+   "hex_from": "research/hince/hince_second_skin_mesh_and_matte_cushion/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__ssmc_compact_shell_stickers.webp",
+   "product_note": "shared lid, pan shade not visible"
+  },
+  {
+   "line": "ssmc",
+   "code": "17",
+   "name": "Porcelain",
+   "hex": "#F5DABC",
+   "hex_from": "research/hince/hince_second_skin_mesh_and_matte_cushion/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__ssmc_compact_shell_stickers.webp",
+   "product_note": "shared lid, pan shade not visible"
+  },
+  {
+   "line": "ssmc",
+   "code": "19",
+   "name": "Cream",
+   "hex": "#F2D5B5",
+   "hex_from": "research/hince/hince_second_skin_mesh_and_matte_cushion/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__ssmc_compact_shell_stickers.webp",
+   "product_note": "shared lid, pan shade not visible"
+  },
+  {
+   "line": "ssmc",
+   "code": "21",
+   "name": "Ivory",
+   "hex": "#F1D1B0",
+   "hex_from": "research/hince/hince_second_skin_mesh_and_matte_cushion/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__ssmc_21_ivory_open.webp"
+  },
+  {
+   "line": "ssmc",
+   "code": "23",
+   "name": "Sand",
+   "hex": "#F8CCA5",
+   "hex_from": "research/hince/hince_second_skin_mesh_and_matte_cushion/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__ssmc_compact_shell_stickers.webp",
+   "product_note": "shared lid, pan shade not visible"
+  },
+  {
+   "line": "cmpc",
+   "code": "17",
+   "name": "Light",
+   "hex": "#F1D0B1",
+   "hex_from": "research/hince/hince_cover_master_pink_cushion/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__cmpc_compact_shell_stickers.webp",
+   "product_note": "shared lid, pan shade not visible"
+  },
+  {
+   "line": "cmpc",
+   "code": "21",
+   "name": "Pure Ivory",
+   "hex": "#ECC6A1",
+   "hex_from": "research/hince/hince_cover_master_pink_cushion/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__cmpc_compact_shell_stickers.webp",
+   "product_note": "shared lid, pan shade not visible"
+  },
+  {
+   "line": "cmpc",
+   "code": "22",
+   "name": "Natural",
+   "hex": "#E8C4A0",
+   "hex_from": "research/hince/hince_cover_master_pink_cushion/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__cmpc_compact_shell_stickers.webp",
+   "product_note": "shared lid, pan shade not visible"
+  },
+  {
+   "line": "cmpc",
+   "code": "23",
+   "name": "Beige",
+   "hex": "#D6B290",
+   "hex_from": "research/hince/hince_cover_master_pink_cushion/facts.json (catalog)",
+   "product": "assets/rgt_26ss_chill_voyage__product__cmpc_compact_shell_stickers.webp",
+   "product_note": "shared lid, pan shade not visible"
+  },
+  {
+   "line": "se",
+   "code": "",
+   "name": "Blue Voyage",
+   "hex_from": "research/hince/hince_single_eyeshadow/facts.json has no hex (TSV source)",
+   "product": "assets/rgt_26ss_chill_voyage__product__se_blue_voyage.webp",
+   "swatch": "assets/rgt_26ss_chill_voyage__product__se_blue_voyage_swatch.webp",
+   "note": "facts.json has no code for this shade; catalog TSV has none either"
+  },
+  {
+   "line": "hmc",
+   "code": "08",
+   "name": "Dolce",
+   "hex": "#DE9E92",
+   "hex_from": "measured: median of Nukki texture 08-dolce 2e813935 (facts.json has no hex)",
+   "product": "assets/rgt_26ss_chill_voyage__product__hmc_08_dolce.webp"
+  },
+  {
+   "line": "hmc",
+   "code": "09",
+   "name": "Bubble",
+   "hex": "#E19FA6",
+   "hex_from": "measured: median of Nukki texture 09-bubble 379f6f5b (facts.json has no hex)",
+   "product": "assets/rgt_26ss_chill_voyage__product__hmc_09_bubble.webp"
+  }
+ ],
+ "story": "Chill Voyage là bộ sưu tập hè 2026 của hince: một chuyến đi biển mát lành, gió hè nhẹ và ánh bạc lấp lánh trên mặt nước xanh. Brand deck gọi đây là 'hộp ký ức kỳ nghỉ hè': ảnh, album, bưu thiếp, tem thư gợi lại kỷ niệm của một chuyến đi thật. Mỗi dòng có vỏ limited xanh watery: Raw Glow Gel Tint R037 Chilling Rose, R038 Chilling Mauve (vỏ xanh trời nhạt); Mirror Dew Gloss 09 Sand Kiss, 10 Sand Pink (nude gloss ánh nhũ cát); Single Eyeshadow Blue Voyage, Sand Vibe, Chill Wave (hộp trong, lòng phấn in vỏ sò); True Dimension Radiance Balm TP001 Clear, TP005 Shelly Pink (Chill Voyage Limited Package); Second Skin Mesh Matte Cushion (#BlueCushion, 6 màu 13-23) và Cover Master Pink Cushion (4 màu 17-23) với nắp gắn sticker vỏ sò bạc; Half-Moon Cheek 08 Dolce, 09 Bubble (má kem baked, hộp limited xanh watery).",
+ "mood_keywords": [
+  "mát lành",
+  "biển hè",
+  "ánh bạc lấp lánh",
+  "xanh trời nhạt",
+  "cát trắng",
+  "vỏ sò",
+  "ký ức chuyến đi",
+  "scrapbook / bưu thiếp",
+  "du lịch cổ điển (vintage travel)",
+  "nhẹ, trong, thơ"
+ ],
+ "signature": [
+  "Chữ viết tay 'Chill Voyage' (tùy chỉnh từ FilmotypeYale + ViktorScript): màu trắng trên nền biển sâu/ảnh chụp, màu PANTONE 542C / #679ABD trên nền sáng; luôn dùng file PNG gốc, thường có tia sáng lóe ở góc trên bên trái chữ C.",
+  "Bảng màu trời – biển – cát: nền trời nhạt phẳng #E5F3FA, đường biển mảnh #BCDAEA ở khoảng 46% chiều cao, phía dưới là cát trắng xám #E8EDF0; hoặc ảnh mặt biển lấp lánh #B2D4E6-#C0DAEB.",
+  "Các chi tiết scrapbook du lịch cổ điển: tem thư răng cưa (SUMMER MEMORY 50), dấu bưu điện tròn kèm vạch sóng hủy tem (CHILL VOYAGE JUNE 2026), sticker bầu dục viền gợn sóng, giấy note xé mép, giấy kẻ ngang dán băng dính washi, dải phim 3 khung.",
+  "Họa tiết vỏ sò xuyên suốt: vỏ sò/ốc trắng thật trên cát trắng gợn sóng, vỏ sò nét mảnh trắng, sticker vỏ sò nét xám có viền bế trắng và huy hiệu vỏ sò gradient xanh dương chứa cụm chữ script xếp tầng.",
+  "Dải ruy băng xanh nhạt dần ở hai đầu chứa chữ in hoa trắng (Pretendard SemiBold) phía trên tiêu đề; dùng font Constantia Italic màu #679ABD hoặc trắng cho dòng phụ tiếng Việt và tiêu đề quà tặng.",
+  "Thẻ quà tặng/thông tin: thẻ trắng bo góc viền gradient xanh dương 5 px (#89C3D6 -> #679DD6), chú thích font Constantia màu #679ABD, nền bầu dục xanh bóng dưới tiêu đề trắng chữ nghiêng.",
+  "Sản phẩm chụp trên cát trắng gợn sóng hoặc trong nước cạn trong vắt cùng vỏ sò, ánh sáng ban ngày tông lạnh, bao bì Chill Voyage xanh nhạt #D9ECF5."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Extra/hince_Raw_Glow_Gel_Tint_Chill_Voyage_Extra_BX_260416_Chill_Voyage.pdf",
+   "what": "BX_260416.pdf = official '26' Summer Chill Voyage Collection core guide' (10 pages): key copy graphic rules (white main / 542C sub, do/don't), reference fonts, unit box graphics, 8 graphic sources, sea background, seeding kit."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/SKU/hince_Raw_Glow_Gel_Tint_Chill_Voyage_SKU_BN_CHILL_VOYAGE_LAUNCHING1409.psd",
+   "what": "BN_1409.psd (1200x1500 VN launch banner): layer bboxes, fonts, sizes, colour overlays, tab/script/subline/gift cards/CTA layout."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/SKU/hince_Raw_Glow_Gel_Tint_Chill_Voyage_SKU_SKU_CHILL_VOYAGE_LAUNCHING1409.psd",
+   "what": "SKU_1409.psd (8 artboards 1000x1000; GEL TINT artboard at x 663-1663): tab, shell badge, gift card, glossy pill, sand + ripple overlays, effects."
+  },
+  {
+   "file": "research/_psd/hince/hince_Half_Moon_Cheek_Chill_Voyage_SKU_BN_CHILL_VOYAGE_LAUNCHING1409_ffde0b",
+   "what": "Same BN as the RGT one (Half-Moon Cheek copy) - confirms the layout is collection-wide."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Extra/",
+   "what": "Extra PNGs: Chill_Voyage_White.png, Chill_Voyage_542C.png, ShellIllustration_* (6), Sticker.png, Sticker_1..3.png, Extra.png (postmark), Extra_01.png (film strip); Extra.jpg / Extra_01.jpg (CMYK Japan Color 2001 Coated) = sea sparkle + shore wave photos; Mood_1..3."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/SKU/",
+   "what": "Flattened exports: BN_CHILL_VOYAGE_LAUNCHING0409.png, SKU_..._GEL_TINT.png, R037_Chilling_Rose.png, R038_Chilling_Mauve.png (800x800 shade cards), Home_hincevn_..._PC.png (1920x600)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/",
+   "what": "Short_Ver_Raw_Glow_01_Chill_Voyage.png (hero), _03 colour chart (R037/R038 tagged NEW), _05 POINT 1, _06 POINT 2 (1000x1000, flattened, fonts by eye only)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki/",
+   "what": "Product cut-outs R037/R038 pack + wand, swatch smears, Chill Voyage box (shade unconfirmed)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Concept Shot/",
+   "what": "26_CHILL_VOYAGE_1/_1_01/_2/_2_01/_3/_Mood_4 and hince-look-096 model shots: imagery rules."
+  },
+  {
+   "file": "research/_owner_examples/02_chill_voyage_icy_blue_smoky_look_card.png",
+   "what": "Look card 'ICY BLUE SMOKY LOOK' (screenshot, 466x584): tab, rounded photo panel, EYE/LIP/CHEEK product row."
+  },
+  {
+   "file": "research/_owner_examples/03_chill_voyage_script_title.png",
+   "what": "White script title with sparkle over blue photo gradient."
+  },
+  {
+   "file": "research/hince/hince_raw_glow_gel_tint/desc__chill_voyage__v1_1.jpg",
+   "what": "v1 overview sheet: POINT pill #689BBF, desc background #E8F6FE (re-measured)."
+  },
+  {
+   "file": "research/_ig/instagram_notes.md",
+   "what": "IG observations: pale sky blue / sand white / beige, blue script, shell / sand / sea / blue chair / polaroid / film."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mirror Dew Gloss/Description/hince_Mirror_Dew_Gloss_Chill_Voyage_Description_Short_Ver_Mirror_Dew_Gloss_01_Chill_Voyage.png",
+   "what": "MDG desc 01 hero: 2 gradient tubes on coral sand, embossed 'Mirror Dew Gloss', subline '2026 Chill Voyage Collection | 2 màu mới'. Desc 02-08 are line-level (04 has claims): not used."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mirror Dew Gloss/SKU/",
+   "what": "MDG SKU: shade cards 09/10 (lip macro + shade band + PEARL tag), launch SKU 1x1 (same artboard as RGT)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mirror Dew Gloss/Nukki/",
+   "what": "MDG Nukki 26-chill-voyage: 09 Sand Kiss (78407cfd), 10 Sand Pink (cf632504)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Single Eyeshadow/Description/",
+   "what": "SE desc SHORT_01 (model + white script + VN subline), _02 (3 compacts on sea sparkle, 'Single Eye Shadow' embossed, '3 màu giới hạn'), _03 (eye close-ups with NEW tags per shade)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Single Eyeshadow/SKU/",
+   "what": "SE SKU cards: white ground, compact over crushed powder, mini script + blue serif shade name; Blue Voyage _01 = grey paper + NEW tag + 2 eye close-ups."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Single Eyeshadow/Nukki/",
+   "what": "SE Nukki: Sand Vibe (981a4590), Chill Wave (77925da4), Blue Voyage (4129e384), crushed swatches Sand Vibe (45fc11f1), Chill Wave (209c7315). Blue Voyage swatch (cbe0da72)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Single Eyeshadow/Concept Shot/",
+   "what": "Concept shots: look-088 = blue look (file names blue-voyage / chill-wave), look-096 = sand-vibe rose look."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince True Dimension Radiance Balm/SKU/",
+   "what": "TDRB: no Description pages. SKU split cards TP001/TP005 (shade panel + face), launch SKU 1x1 (shared artboard)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince True Dimension Radiance Balm/Nukki/",
+   "what": "TDRB Nukki: TP001 Clear (1ad297fa), TP005 Shelly Pink (23159fb1)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Mesh & Matte Cushion/Description/",
+   "what": "SSMC desc Short_Ver 01 (hero), 06 (6-shade grid, NEW on 13/19); 02-05, 07, 08 line-level with claims (TOP1, %): not used."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Mesh & Matte Cushion/SKU/",
+   "what": "SSMC SKU per shade: white card ('15 ROSY' sans caps, compact + puff + foundation smear) and _01 split card (shade panel + face); launch SKU 1x1."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Mesh & Matte Cushion/Nukki/",
+   "what": "SSMC Nukki: 21 Ivory open (86800bde), shade-unconfirmed closed compact with shell stickers (94936624), puff (bf1d1a6e)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Cover Master Pink Cushion/SKU/",
+   "what": "CMPC: no Description pages. SKU white + split cards (17 Light, 21 Pure Ivory, 22 Natural, '23_SAND' file shows 23 BEIGE, 15 Fair core); launch SKU 1x1."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Cover Master Pink Cushion/Nukki/",
+   "what": "CMPC Nukki (all shade-unconfirmed): open compact (c0630778), closed compact with shell stickers (a672b60b), puff (8900db17)."
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/HINCE_PRODUCT_INFO.tsv",
+   "what": "Catalog TSV: collection 26' Chill Voyage rows for all 6 lines (+ Half-Moon Cheek 08 Dolce / 09 Bubble, Single Eyeshadow Blue Voyage); 'thiết kế xanh watery' wording."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Half-Moon Cheek/Nukki/",
+   "what": "HMC Nukki 26-chill-voyage: 08 Dolce half-open compact (7fcdc069), 09 Bubble (471c5a00); also closed, open-mirror and white-case views, textures, a shade-unconfirmed blue box (cf32e1cb) and a white compact (f93c35e5). Not used: box (size budget), white case (pack role unclear)."
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#679ABD",
+   "from": "BN_1409.psd / Title / 상단_Chill Voyage (Logo smart object ColorOverlay) + subline type colour; SKU_1409.psd / GEL TINT / BG header ColorOverlay",
+   "use": "Chữ viết tay trên nền nhạt ở banner ra mắt, dòng phụ tiếng Việt, chú thích, chữ nhỏ và sắc độ logo"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#77ACD4",
+   "from": "BX_260416.pdf p4 '02 Sub Graphic (Blue) PANTONE 542C' swatch as rendered; section tab p2",
+   "use": "Màu tham chiếu PANTONE 542C. File PNG chữ 542C đo thực tế ra #71A6CA (trung vị)."
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#FFFFFF",
+   "from": "BX_260416.pdf p4 '01 Main Graphic (White)'",
+   "use": "Màu chữ viết tay chính: dùng trên nền đậm/độ bão hòa cao hoặc ảnh vẫn đảm bảo độ nổi của chữ trắng."
+  },
+  {
+   "role": "nền",
+   "hex": "#E5F3FA",
+   "from": "BN_CHILL_VOYAGE_LAUNCHING0409.png rows y 0-680 (x 20-60)",
+   "use": "Màu xanh trời nhạt phẳng, chiếm 45% phía trên banner ra mắt."
+  },
+  {
+   "role": "nền",
+   "hex": "#BCDAEA",
+   "from": "BN_CHILL_VOYAGE_LAUNCHING0409.png row y 700 (0.467)",
+   "use": "Đường chân trời biển mảnh giữa nền trời và cát (khoảng y .46-.50)"
+  },
+  {
+   "role": "nền",
+   "hex": "#E8EDF0",
+   "from": "BN_CHILL_VOYAGE_LAUNCHING0409.png rows y 900-1490 (#E7EDF0 / #E4E8EA / #E7EBEA)",
+   "use": "Nền cát trắng xám bên dưới sản phẩm và thẻ quà tặng"
+  },
+  {
+   "role": "nền",
+   "hex": "#B2D4E6",
+   "from": "BX_260416.pdf p8 sea sparkle source (original); light #D7E6EE, deep #A8CFE5 shown as allowed density variants",
+   "use": "Nền ánh biển lấp lánh; texture texture__sea_sparkle đo trung vị #C0DAEB sau khi chuyển ICC sang sRGB"
+  },
+  {
+   "role": "nền",
+   "hex": "#A4C6E2",
+   "from": "BX_260416.pdf p4 01 Main Graphic demo background",
+   "use": "Sắc xanh dương đủ đậm để làm nổi chữ viết tay màu trắng."
+  },
+  {
+   "role": "nền",
+   "hex": "#F3F3F1",
+   "from": "SKU_1409.psd / GEL TINT / BG sand smart object (with #EBE9E4)",
+   "use": "Nền cát trắng gợn sóng trong ảnh SKU tỷ lệ 1:1"
+  },
+  {
+   "role": "nền",
+   "hex": "#E8F6FE",
+   "from": "Description/Short_Ver_Raw_Glow_06.png top band (measured)",
+   "use": "Nền xanh trời nhạt của các trang mô tả POINT"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#7EB6DC",
+   "from": "SKU_1409.psd / GEL TINT / TAB bg (centre sample, alpha 242)",
+   "use": "Tâm tab ruy-băng; chuyển dần sang #9FC5D4 / #A6CCDA và trong suốt ở hai đầu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#89C3D6",
+   "from": "SKU_1409.psd / GEL TINT / +Gift / bg stroke gradient start; TOP / DAY gradient start",
+   "use": "Đầu tông sáng của dải chuyển sắc viền thẻ và huy hiệu vỏ sò."
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#679DD6",
+   "from": "SKU_1409.psd / GEL TINT / +Gift / bg stroke gradient end (88%); TOP / DAY gradient end",
+   "use": "Đầu tông đậm của dải chuyển sắc viền thẻ và huy hiệu vỏ sò."
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#5A8BB1",
+   "from": "SKU_1409.psd / GEL TINT / +Gift / TITLE / bg 복사 3 (glossy gradient #76ACD0 -> #5A8BB1 -> #3C678E)",
+   "use": "Khung bầu dục bóng nằm dưới tiêu đề quà tặng chữ nghiêng trắng."
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#689BBF",
+   "from": "Description/Short_Ver_Raw_Glow_05.png headline ink (measured); v1 desc sheet POINT pill",
+   "use": "Màu nền nhãn viên thuốc POINT và tiêu đề serif trên các trang mô tả"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F1E9A5",
+   "from": "BN_1409.psd / PRO / +Gift n / bg / title run '1' (PretendardVariable-Bold 35px)",
+   "use": "Chữ số vàng nhạt trong tab quà tặng và CTA ('MUA 1 TẶNG X')"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4F4F4",
+   "from": "SKU_1409.psd / GEL TINT / +Gift / bg interior (PatternOverlay ColorBurn 8%)",
+   "use": "Mặt trong thẻ quà tặng/thông tin."
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D9ECF5",
+   "from": "assets/..product__R037_chilling_rose.png / R038 pack body (median of blue pixels)",
+   "use": "Màu bao bì Chill Voyage; mã màu hộp là #BCDEF5."
+  },
+  {
+   "role": "chữ",
+   "hex": "#7E7972",
+   "from": "Description/Short_Ver_Raw_Glow_01_Chill_Voyage.png title ink (measured)",
+   "use": "Tiêu đề chính dập nổi xám bạc 'Raw Glow Gel Tint'; dòng phụ #78726C"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F0E6D4",
+   "from": "Extra/..._Sticker.png (postage stamp paper); torn paper #F4E8D7 (Sticker_2), oval rim #F5F0E3 (Sticker_1), note paper #F4F2ED (Sticker_3)",
+   "use": "Nền giấy kem ấm của các sticker vintage"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#6C90AE",
+   "from": "Extra/..._Sticker_1.png oval fill (measured)",
+   "use": "Màu xanh denim bạc của sticker bầu dục viền lượn sóng."
+  },
+  {
+   "role": "chữ",
+   "hex": "#55453E",
+   "from": "Extra/..._Sticker_2.png ink; stamp ink #614228 (Sticker.png), note ink #181B29 (Sticker_3), postmark ink #0C0707 (Extra.png), film #413739 (Extra_01.png)",
+   "use": "Màu mực có sẵn trong các chi tiết vintage; chỉ dùng lại cho chữ sticker mới cần đồng bộ."
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C07470",
+   "from": "SKU/..._SKU_R037_Chilling_Rose.png bottom band (measured)",
+   "use": "Dải màu thẻ R037"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D17E8A",
+   "from": "SKU/..._SKU_R038_Chilling_Mauve.png bottom band (measured)",
+   "use": "Dải màu thẻ R038"
+  },
+  {
+   "role": "Vỏ cushion xanh dương",
+   "hex": "#BEDBEE",
+   "from": "Nukki ssmc shade-unconfirmed 94936624 (lid median)",
+   "use": "Nắp hộp Second Skin Mesh Matte Cushion Chill Voyage và nền phía sau sản phẩm cushion"
+  },
+  {
+   "role": "Vỏ cushion hồng",
+   "hex": "#F9D8D0",
+   "from": "Nukki cmpc shade-unconfirmed a672b60b (lid median)",
+   "use": "Nắp hộp Cover Master Pink Cushion Chill Voyage"
+  },
+  {
+   "role": "Tên màu SE",
+   "hex": "#699BC0",
+   "from": "SE SKU card (Sand Vibe) shade name, measured in the rollout",
+   "use": "Tên màu chữ serif dưới hộp phấn mắt trên nền trắng"
+  },
+  {
+   "role": "Tag NEW của SE",
+   "hex": "#709DC5",
+   "from": "refs se_shade_card_blue_voyage (NEW tag fill)",
+   "use": "Tag NEW nằm sau chữ in hoa màu trắng"
+  },
+  {
+   "role": "Nhãn pill NEW trên lưới",
+   "hex": "#5C8CB5",
+   "from": "refs ssmc_desc_06_shade_grid ('New' pill, darkest stop)",
+   "use": "Nhãn pill 'New' trên lưới màu cushion; chuyển sắc sang xanh dương nhạt hơn"
+  },
+  {
+   "role": "Nền thẻ lưới",
+   "hex": "#FCDCC7",
+   "from": "refs ssmc_desc_06_shade_grid (card fill)",
+   "use": "Thẻ màu sắc đào trong lưới cushion"
+  },
+  {
+   "role": "Tiêu đề hero MDG",
+   "hex": "#736E69",
+   "from": "refs mdg_desc_01_hero (darkest title pixels)",
+   "use": "Tiêu đề hero dập nổi, cùng hệ màu với #7E7972 / #7C766F / #7A746E"
+  },
+  {
+   "role": "Tiêu đề hero cushion",
+   "hex": "#7C766F",
+   "from": "SSMC desc 01 title, measured in the rollout",
+   "use": "Chữ dập nổi 'Second Skin / Mesh Matte Cushion'"
+  },
+  {
+   "role": "Tiêu đề hero phấn mắt",
+   "hex": "#7A746E",
+   "from": "SE desc 02 title, measured in the rollout",
+   "use": "Chữ dập nổi 'Single Eye Shadow'"
+  },
+  {
+   "role": "Dòng phụ hero cushion",
+   "hex": "#9B9692",
+   "from": "SSMC desc 01 subline, measured",
+   "use": "Dòng phụ trên nền cát nhạt (dùng #78726C trên nền trắng để đảm bảo độ tương phản)"
+  },
+  {
+   "role": "Dòng phụ hero phấn mắt",
+   "hex": "#948F89",
+   "from": "SE desc 02 subline, measured",
+   "use": "Dòng phụ trên nền ánh biển lấp lánh"
+  },
+  {
+   "role": "Nhãn cushion đen",
+   "hex": "#262626",
+   "from": "refs ssmc_shade_card_white_15 #252525, cmpc_shade_card_white_17 #272727",
+   "use": "Chữ sans in hoa '15 ROSY' trên thẻ cushion trắng"
+  },
+  {
+   "role": "Chữ tối chia cột",
+   "hex": "#322317",
+   "from": "refs ssmc_shade_card_split_15 (darkest text pixels)",
+   "use": "Mã/tên màu trên ô sắc độ nhạt; dùng chữ trắng trên ô màu đậm (TP005)"
+  },
+  {
+   "role": "Khung TDRB TP005",
+   "hex": "#E16D84",
+   "from": "refs tdrb_shade_card_split_TP005 (panel median)",
+   "use": "Khung thẻ chia đôi TP005"
+  },
+  {
+   "role": "Khung SSMC 15",
+   "hex": "#F1CEB8",
+   "from": "refs ssmc_shade_card_split_15 (panel median)",
+   "use": "Khung thẻ chia đôi 15 Rosy (chất kem nền)"
+  },
+  {
+   "role": "Dải màu MDG 09",
+   "hex": "#F7AA9D",
+   "from": "refs mdg_shade_card_09 (band median)",
+   "use": "Dải màu Sand Kiss (mã HEX catalog #EA9C8E)"
+  },
+  {
+   "role": "Thẻ giấy SE",
+   "hex": "#F0F0F0",
+   "from": "refs se_shade_card_blue_voyage (background)",
+   "use": "Nền giấy xám của thẻ NEW thuộc Blue Voyage"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "ribbon_tab_blue",
+   "stops": [
+    [
+     "#9FC5D4",
+     8
+    ],
+    [
+     "#86B4CF",
+     21
+    ],
+    [
+     "#7EB6DC",
+     50
+    ],
+    [
+     "#92BED6",
+     66
+    ],
+    [
+     "#A6CCDA",
+     79
+    ]
+   ],
+   "angle": 90,
+   "from": "SKU_1409.psd / GEL TINT / TAB bg (samples x60 a205, x150, centre a242, x470, x560 a167); transparent beyond both ends",
+   "note": "Horizontal; use the PNG element__tab_ribbon_gradient_blue when possible."
+  },
+  {
+   "name": "card_stroke_blue",
+   "stops": [
+    [
+     "#89C3D6",
+     0
+    ],
+    [
+     "#679DD6",
+     88
+    ]
+   ],
+   "angle": 90,
+   "from": "SKU_1409.psd / GEL TINT / +Gift / bg (stroke 5px gradient)"
+  },
+  {
+   "name": "shell_badge_blue",
+   "stops": [
+    [
+     "#89C3D6",
+     0
+    ],
+    [
+     "#679DD6",
+     88
+    ]
+   ],
+   "angle": 90,
+   "from": "SKU_1409.psd / GEL TINT / TOP / DAY (GradientOverlay; 1px stroke #89C3D6 -> #FFFFFF; PatternOverlay ColorBurn 8%)"
+  },
+  {
+   "name": "glossy_pill_blue",
+   "stops": [
+    [
+     "#76ACD0",
+     0
+    ],
+    [
+     "#5A8BB1",
+     50
+    ],
+    [
+     "#3C678E",
+     100
+    ]
+   ],
+   "angle": 135,
+   "from": "SKU_1409.psd / GEL TINT / +Gift / TITLE / bg 복사 3 (measured top-left -> centre -> bottom-right; angle measured by eye)"
+  },
+  {
+   "name": "sky_sea_sand",
+   "stops": [
+    [
+     "#E5F3FA",
+     0
+    ],
+    [
+     "#E5F3FA",
+     45
+    ],
+    [
+     "#BCDAEA",
+     46.7
+    ],
+    [
+     "#C1DCEA",
+     48
+    ],
+    [
+     "#D9E4EB",
+     50.7
+    ],
+    [
+     "#E7EDF0",
+     60
+    ],
+    [
+     "#E7EBEA",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BN_CHILL_VOYAGE_LAUNCHING0409.png row samples (x 20-60)"
+  },
+  {
+   "name": "look_card_tab",
+   "stops": [
+    [
+     "#7798B9",
+     0
+    ],
+    [
+     "#ACCCDD",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "research/_owner_examples/02 (screenshot, p20/p80 of tab pixels; direction by eye)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập",
+   "font_original": "custom lettering (BX_260416.pdf p4: reference fonts FilmotypeYale + ViktorScript, '참고폰트 / 변형제작' = modified)",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": null,
+   "size_px_at_1080": null,
+   "size_note": "BN: lettering box 692x215 at 1200 -> 623x194 at 1080 (57.7% of canvas width)",
+   "tracking": null,
+   "leading": null,
+   "case": "title",
+   "color": "#679ABD",
+   "effects": "BN: ColorOverlay #679ABD; deck: solid white or PANTONE 542C; no stroke, no shadow",
+   "sample": "Chill Voyage",
+   "from": "BN_1409.psd / Title / 상단_Chill Voyage / smart object 'Logo' [259,224,951,439]"
+  },
+  {
+   "role": "Chữ viết tay nhấn mạnh (chỉ áp dụng từ mới)",
+   "font_original": "FilmotypeYale-Regular / ViktorScript-Regular (reference only, not installed)",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "size_note": "match the x-height of the PNG script it sits next to",
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Chill Voyage",
+   "from": "substitute chosen by eye against assets/..lettering__chill_voyage_script_white.png (upright tall loops, looped C); fonts named on BX_260416.pdf p4"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (dòng phụ nghiêng dưới chữ viết tay)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 18,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "sentence",
+   "color": "#679ABD",
+   "effects": "none; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "Làn gió hè mát lành,\nánh bạc lấp lánh trên từng con sóng biếc",
+   "from": "BN_1409.psd / Title / 상단_Chill Voyage (type, 20px at 1200, bbox [253,435,597,479], left edge aligned under the C)"
+  },
+  {
+   "role": "Nhãn viên thuốc / nhãn tab (in hoa)",
+   "font_original": "PretendardVariable-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "size_note": "BN 35px at 1200 = 31.5; SKU 38px at 1000 = 41",
+   "tracking": 0,
+   "leading": 1.39,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "outer glow, colour burn: BN #9290BC 50%; SKU #666666 30% blur 7",
+   "sample": "MỞ BÁN CHÍNH THỨC 14.09",
+   "from": "BN_1409.psd / Title / TAB (type [370,127,830,162]); SKU_1409.psd / GEL TINT / TAB (type [914,136,1412,174])"
+  },
+  {
+   "role": "Tiêu đề khuyến mãi in nghiêng (tên quà tặng)",
+   "font_original": "Constantia-Italic (digit: TimesNewRomanPS-BoldItalicMT)",
+   "font_kit": "Constantia Italic (digit: Constantia Bold Italic)",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 76,
+   "size_note": "'Tặng 1' 70px at 1000 = 76; small 'Mua' above 30px = 32",
+   "tracking": -25,
+   "leading": null,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "drop shadow colour burn #808080 25% distance 5 blur 5; tracking -100 around the digit; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "Mua\nTặng 1",
+   "from": "SKU_1409.psd / GEL TINT / +Gift / TITLE (types [1362,288,1534,353] and [1438,270,1495,292])"
+  },
+  {
+   "role": "Tab quà tặng (in hoa đậm)",
+   "font_original": "PretendardVariable-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22.5,
+   "size_note": "digits 35px at 1200 = 31.5 in #F1E9A5",
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "MUA 1 TẶNG 1",
+   "from": "BN_1409.psd / PRO / +Gift 1..7 / bg / title"
+  },
+  {
+   "role": "Chú thích (quà tặng / tên sản phẩm)",
+   "font_original": "Constantia (digits: TimesNewRomanPSMT)",
+   "font_kit": "Constantia",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "size_note": "SKU 22px at 1000 = 24; BN 13-14px at 1200 = 12-13",
+   "tracking": 0,
+   "leading": null,
+   "case": "title",
+   "color": "#679ABD",
+   "effects": "none; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "Gương Xinh",
+   "from": "SKU_1409.psd / GEL TINT / +Gift (type [1389,719,1507,741]); BN_1409.psd / PRO / +Gift n / nukki"
+  },
+  {
+   "role": "Dấu cộng (+) giữa các quà tặng",
+   "font_original": "PretendardVariable-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 45,
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#679ABD",
+   "effects": "none",
+   "sample": "+",
+   "from": "BN_1409.psd / PRO / +Gift n / nukki ('+' 50px at 1200)"
+  },
+  {
+   "role": "Chú thích nhỏ",
+   "font_original": "PretendardVariable-SemiBold (first line, caps) + PretendardVariable-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 17,
+   "size_note": "SKU 16px at 1000 = 17, right aligned, layer opacity 204 (80%); BN Medium 15px at 1200 = 13.5",
+   "tracking": 0,
+   "leading": 1.125,
+   "case": "sentence",
+   "color": "#679ABD",
+   "effects": "none",
+   "sample": "*Số lượng có hạn",
+   "from": "SKU_1409.psd / GEL TINT / BG (type [1337,888,1614,984]); BN_1409.psd / MUA NGAY (type [116,1432,682,1469])"
+  },
+  {
+   "role": "Tiêu đề mô tả (serif, các trang POINT)",
+   "font_original": "unverified (flattened PNG; by eye Constantia Regular)",
+   "font_kit": "Constantia",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "sentence",
+   "color": "#689BBF",
+   "effects": "none; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "Màu sắc trong trẻo & tươi tắn",
+   "from": "Description/Short_Ver_Raw_Glow_06.png (by eye); colour measured on _05.png"
+  },
+  {
+   "role": "Tên sản phẩm hero (mô tả 01)",
+   "font_original": "unverified (flattened PNG; v1 says Constantia-Italic, by eye a bold serif italic with silver emboss)",
+   "font_kit": "Constantia Bold Italic",
+   "font_kit_file": "fonts/constanz.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "title",
+   "color": "#7E7972",
+   "effects": "silver emboss / inner bevel (by eye); numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "Raw Glow Gel Tint",
+   "from": "Description/Short_Ver_Raw_Glow_01_Chill_Voyage.png (by eye); same embossed serif on MDG desc 01 (#736E69), SE desc 02 (#7A746E), SSMC desc 01 (#7C766F, 2 lines)"
+  },
+  {
+   "role": "Dòng phụ hero (mô tả 01)",
+   "font_original": "unverified sans (by eye Pretendard Regular)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "sentence",
+   "color": "#78726C",
+   "effects": "none",
+   "sample": "2026 Chill Voyage Collection | 2 màu mới",
+   "from": "Description/Short_Ver_Raw_Glow_01_Chill_Voyage.png (by eye)"
+  },
+  {
+   "role": "Mã màu (thẻ màu)",
+   "font_original": "unverified (flattened PNG; by eye Constantia Regular)",
+   "font_kit": "Constantia",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "R037",
+   "from": "SKU/..._SKU_R037_Chilling_Rose.png (by eye; same template as ON MUTE R031/R032 = line rule)"
+  },
+  {
+   "role": "Tên màu (thẻ màu)",
+   "font_original": "unverified (flattened PNG; by eye Constantia Bold)",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "Chilling Rose",
+   "from": "SKU/..._SKU_R037_Chilling_Rose.png (by eye)"
+  },
+  {
+   "role": "Tab thẻ look (serif nghiêng, in hoa)",
+   "font_original": "unverified (owner screenshot; by eye a serif italic close to Constantia Italic)",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "ICY BLUE SMOKY LOOK",
+   "from": "research/_owner_examples/02_chill_voyage_icy_blue_smoky_look_card.png (by eye)"
+  },
+  {
+   "role": "Nhãn danh mục thẻ look",
+   "font_original": "unverified bold sans (owner screenshot)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "upper",
+   "color": "#5B5E63",
+   "effects": "none",
+   "sample": "EYE",
+   "from": "research/_owner_examples/02 (by eye, colour measured)"
+  },
+  {
+   "role": "Tên sản phẩm trên thẻ look",
+   "font_original": "unverified sans (owner screenshot)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "title",
+   "color": "#A2A6AC",
+   "effects": "none",
+   "sample": "Single Eyeshadow\nBlue Voyage, Chill Wave",
+   "from": "research/_owner_examples/02 (by eye, colour measured)"
+  },
+  {
+   "role": "Sticker chữ máy đánh chữ (chữ trên dấu bưu điện, mới)",
+   "font_original": "unknown, baked into Extra/..._Extra.png",
+   "font_kit": "SVN-HC Anas Rusty Typewriter",
+   "font_kit_file": "fonts/SVN-HC Anas Rusty Typewriter.otf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "upper",
+   "color": "#0C0707",
+   "effects": "worn ink texture (in the font)",
+   "sample": "CHILL VOYAGE JUNE 2026",
+   "from": "Extra/..._Extra.png postmark (substitute chosen by eye)"
+  },
+  {
+   "role": "Sticker chữ viết tay (chữ trên thẻ ghi chú, mới)",
+   "font_original": "unknown, baked into Extra/..._Sticker_3.png",
+   "font_kit": "DFVN Pecita",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#181B29",
+   "effects": "none",
+   "sample": "Sun, Sand the Sea & me",
+   "from": "Extra/..._Sticker_3.png (substitute chosen by eye)"
+  },
+  {
+   "role": "Sticker chữ serif (chữ trên con dấu / giấy xé, mới)",
+   "font_original": "unknown, baked into Extra/..._Sticker.png, _Sticker_1.png, _Sticker_2.png",
+   "font_kit": "Constantia",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": 150,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#55453E",
+   "effects": "none; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "a moment of summer, written in silver over blue waves",
+   "from": "Extra/..._Sticker_2.png lower-case serif; spaced caps on Sticker.png 'SUMMER MEMORY' (tracking by eye)"
+  },
+  {
+   "role": "Tab mục trong deck",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 10.9,
+   "size_note": "10.4pt on a 1028pt-wide 16:9 page",
+   "tracking": 0,
+   "leading": null,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "on a solid #77ACD4 rectangle flush with the left page edge",
+   "sample": "칠 보야지 그래픽 소스",
+   "from": "BX_260416.pdf p2-p10 section tabs (PDF spans)"
+  },
+  {
+   "role": "Mô tả deck",
+   "font_original": "NotoSansCJKkr-Medium",
+   "font_kit": "Noto Sans CJK KR Medium (latin-vi build)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 8.4,
+   "size_note": "8pt on a 1028pt-wide page, right of the section tab",
+   "tracking": 0,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#76AED5",
+   "effects": "none",
+   "sample": "백그라운드로 활용할 수 있는 이미지 소스 입니다.",
+   "from": "BX_260416.pdf p8-p9 (PDF spans)"
+  },
+  {
+   "role": "Tiêu đề deck (in nghiêng)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 16.9,
+   "size_note": "cover 16.1pt white; moodboard tab 12pt #76AED5 on a white tab",
+   "tracking": 0,
+   "leading": null,
+   "case": "title (chữ hince luôn viết thường)",
+   "color": "#FFFFFF",
+   "effects": "none; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "hince 26 Summer Chill Voyage Collection",
+   "from": "BX_260416.pdf p1 and p3 (PDF spans)"
+  },
+  {
+   "role": "Tên màu phấn mắt (thẻ SKU SE)",
+   "font_original": "by eye Constantia Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "title",
+   "color": "#699BC0",
+   "effects": "under a small 'Chill Voyage' script PNG; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "Sand Vibe",
+   "from": "SE SKU/..._26_CHILL_VOYAGE_SAND_VIBE.png (by eye)"
+  },
+  {
+   "role": "Nhãn shade cushion (thẻ SKU trắng)",
+   "font_original": "unverified sans (by eye Pretendard SemiBold)",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "upper",
+   "color": "#262626",
+   "effects": "none",
+   "sample": "15 ROSY",
+   "from": "SSMC SKU ..._15_ROSY.png, CMPC SKU ..._17_LIGHT.png (by eye)"
+  },
+  {
+   "role": "Mã + tên thẻ chia đôi (TDRB / SSMC / CMPC _01)",
+   "font_original": "by eye Constantia (code) + Constantia Bold (name)",
+   "font_kit": "Constantia; Constantia Bold",
+   "font_kit_file": "fonts/constan.ttf; fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "title",
+   "color": "#322317",
+   "effects": "2 centred lines on the top of the shade panel; white on strong panels (TP005 #E16D84), #322317 on pale foundation panels. Source shows old-style 'Tp005': write TP005 with lining figures; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "TP005 / Shelly Pink",
+   "from": "TDRB SKU ..._TP005_SHELLY_PINK.png, SSMC ..._15_ROSY_01.png (by eye)"
+  },
+  {
+   "role": "Thẻ tag NEW in hoa (SE SKU / desc 03)",
+   "font_original": "unverified sans (by eye Pretendard Bold)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on a small #709DC5 rounded rectangle; shade name follows in black sans caps",
+   "sample": "NEW",
+   "from": "SE SKU ..._BLUE_VOYAGE_01.png, desc SHORT_03 (by eye)"
+  },
+  {
+   "role": "Thẻ 'New' trên lưới (mô tả cushion 06)",
+   "font_original": "by eye Constantia Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "on a glossy blue pill #5C8CB5 -> lighter blue, sitting on the top edge of the card; numerals: lining (CSS font-variant-numeric: lining-nums) - Constantia defaults to old-style figures, brand master rule",
+   "sample": "New",
+   "from": "SSMC desc Short_Ver_06 (by eye)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "chill_voyage_script",
+   "text": "Chill Voyage",
+   "desc": "Chữ script nối liền một dòng: chữ 'C' vòng lớn có nét lượn mở đầu, hai chữ 'l' cao hơi dựng, chữ 'V' có vòng nối vào 'oyage', phần nét kéo dưới của 'y' và 'g' tạo vòng mở dài; độ tương phản nét cọ dày-mỏng rõ, không viền, không bóng. Bản chính màu trắng đặc; bản phụ xanh PANTONE 542C. Trên banner ra mắt, chữ được phủ sắc #679ABD và có tia sao 4 cánh lóe sáng ở góc trên bên trái chữ 'C'.",
+   "asset": "assets/rgt_26ss_chill_voyage__lettering__chill_voyage_script_white.webp",
+   "variants": [
+    "assets/rgt_26ss_chill_voyage__lettering__chill_voyage_script_542c.webp",
+    "assets/rgt_26ss_chill_voyage__lettering__chill_voyage_script_launch_679abd.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng được tùy biến từ font FilmotypeYale + ViktorScript (BX_260416.pdf, trang 4)",
+   "recipe": "Chỉ khi không dùng được PNG: DFVN Indulge Script, viết hoa chữ cái đầu (title case), màu đặc #FFFFFF (hoặc #679ABD trên nền trời nhạt); độ rộng 55–68% khung; thêm element__light_starburst_flare (chế độ hòa trộn Screen) đặt tâm ở góc trên bên trái chữ C với kích thước khoảng 33% chiều cao chữ script. Không stroke, không bóng.",
+   "ai_prompt": "Elegant hand-lettered connected script words 'Chill Voyage', vintage 1950s brush script with a large looped capital C and a curly looped capital V, tall ascenders, long open descender loops on y and g, smooth thick-thin contrast, solid white, flat, no outline, no shadow, transparent background, small four-point sparkle star at the top-left of the C",
+   "when": "Tiêu đề bộ sưu tập trên mọi key visual: màu trắng trên ảnh biển/trời sẫm, ảnh người mẫu và nền xanh dương từ #A4C6E2 trở lên; màu 542C / #679ABD trên nền xanh nhạt #E5F3FA hoặc trắng ngà.",
+   "dont": [
+    "Không gõ lại bằng font chữ khi file PNG dùng vừa vặn.",
+    "Không đặt phiên bản màu trắng lên nền trắng hoặc nền trung tính sáng (theo trang 4 deck hướng dẫn: tránh #F4F6F5, #EAE8E9).",
+    "Không đặt phiên bản màu xanh dương lên nền tối hoặc nền xanh có độ bão hòa/độ sáng tương đương (theo trang 4 deck hướng dẫn: tránh #8AB8D0, #78B3C5).",
+    "Không thêm nét viền (stroke), đổ bóng (drop shadow), chuyển sắc (gradient) hoặc outline",
+    "Không kéo giãn, làm xiên hoặc chỉnh lại khoảng cách chữ"
+   ],
+   "svg": "assets/rgt_26ss_chill_voyage__lettering__chill_voyage_script_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 20 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_26ss_chill_voyage__lettering__chill_voyage_script_542c.svg",
+    "assets/rgt_26ss_chill_voyage__lettering__chill_voyage_script_launch_679abd.svg"
+   ],
+   "ink_tone": "light"
+  },
+  {
+   "id": "chill_voyage_stacked",
+   "text": "Chill / Voyage",
+   "desc": "Phiên bản chữ viết tay xếp 2 dòng ('Chill' trên 'Voyage'), màu trắng có hiệu ứng tỏa sáng ngoài (outer glow) dịu #679ABD, căn giữa bên trong huy hiệu vỏ sò chuyển sắc xanh dương.",
+   "asset": "assets/rgt_26ss_chill_voyage__lettering__chill_voyage_stacked_white.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (giống chill_voyage_script, xếp chồng nhiều dòng)",
+   "recipe": "Xếp chồng hai dòng DFVN Indulge Script, dòng 2 lệch phải khoảng 15% chiều rộng, màu trắng, outer glow #679ABD 99% blur 20; đặt trên element__shape_shell_gradient_blue với bề rộng bằng 80% hình khối đó.",
+   "ai_prompt": "The words 'Chill' above 'Voyage' in a connected vintage brush script, stacked, white with a soft light-blue glow, centred inside a blue scallop seashell badge with a thin white rim, flat graphic, transparent background",
+   "when": "Dấu hiệu bộ sưu tập nhỏ ở góc ảnh SKU / TMĐT 1:1 (nằm trong badge vỏ sò).",
+   "dont": [
+    "File gốc chỉ có kích thước 114x94 px: không phóng to quá ~1.2 lần; nếu cần mark lớn hơn hãy dùng chill_voyage_script.",
+    "Không dùng bên ngoài huy hiệu vỏ sò"
+   ],
+   "svg": "assets/rgt_26ss_chill_voyage__lettering__chill_voyage_stacked_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "postmark_stamp",
+   "name": "Dấu bưu điện tròn 'CHILL VOYAGE / JUNE 2026' kèm vạch sóng",
+   "type": "stamp",
+   "asset": "assets/rgt_26ss_chill_voyage__element__stamp_postmark_chill_voyage_june_2026.webp",
+   "desc": "Dấu bưu điện mực in: vòng tròn đôi có chữ 'CHILL VOYAGE' theo cung tròn, 'JUNE / 2026' ở giữa, họa tiết hoa nhỏ phía dưới, sáu đường lượn sóng hủy tem bên phải; mực đen sờn #0C0707 kiểu chữ máy đánh chữ.",
+   "spec": "PNG 1391×735, nền giấy trong suốt (chỉ giữ nét mực). Đường kính vòng tròn = 53% chiều rộng asset. Dùng ở kích thước 25–40% chiều rộng canvas; độ mờ 85–100%; có thể đặt chồng lên tem hoặc góc ảnh. Chữ mới dùng font SVN-HC Anas Rusty Typewriter viết hoa toàn bộ.",
+   "when": "Ảnh seeding/scrapbook, bưu thiếp, bài đăng collage; nguồn đồ họa 7 ở trang 9 của BX_260416.pdf.",
+   "placement": "Chồng lên góc trên của tem thư hoặc mép ảnh, đường dấu hủy chạy tràn ra ngoài ảnh; không đè lên sản phẩm hoặc chữ script.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "postage_stamp",
+   "name": "Tem thư răng cưa 'SUMMER MEMORY 50'",
+   "type": "stamp",
+   "asset": "assets/rgt_26ss_chill_voyage__element__stamp_postage_summer_memory_50.webp",
+   "desc": "Tem thư vintage viền răng cưa, nền giấy kem #F0E6D4, khung đôi mảnh màu nâu, ô ảnh nền cát #C3AA91 với vỏ sò trắng, dòng trên 'SUMMER MEMORY' chữ in hoa serif giãn chữ, dấu bưu điện tròn '50' góc trên bên phải, dòng dưới 'A PIECE OF SUMMER / 2026'.",
+   "spec": "PNG 909×1089 (tỉ lệ 0.83), phần ngoài răng cưa trong suốt. Dùng ở kích thước 18–30% chiều rộng canvas, xoay từ -8° đến +8°; đổ bóng mềm tối đa 0 4px 10px rgba(0,0,0,.12) (chưa có trong file gốc).",
+   "when": "Ảnh scrapbook / bưu thiếp / seeding; nguồn đồ họa 8 (BX_260416.pdf trang 9).",
+   "placement": "Góc khung collage, thường có dấu bưu điện chồng lên mép trên.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "oval_scalloped_sticker",
+   "name": "Sticker vintage oval viền sò 'A MOMENT OF SUMMER / Chill Voyage'",
+   "type": "sticker",
+   "asset": "assets/rgt_26ss_chill_voyage__element__sticker_oval_scalloped_moment_of_summer.webp",
+   "desc": "Nhãn oval viền sò kem #F5F0E3, nền xanh denim bạc màu có hạt #6C90AE; chữ serif in hoa uốn cong 'A MOMENT OF SUMMER' phía trên và 'IN SILVER OVER BLUE WAVES' phía dưới, chính giữa là chữ viết tay trắng 'Chill Voyage' kẹp giữa hai hình vỏ sò nét mảnh và dấu sao ngăn cách.",
+   "spec": "PNG nền trong suốt 1202×674. Dùng ở kích thước 30–45% chiều rộng canvas; xoay từ -6 đến +6 độ.",
+   "when": "Collage, bộ seeding kit, sticker bao bì; nguồn đồ họa 3 'vintage sticker_1'.",
+   "placement": "Chồng lên mép ảnh hoặc góc thẻ; không dùng chung với chữ script lớn trong cùng vùng 30%.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "torn_paper_label",
+   "name": "Mẩu giấy xé 'a moment of summer, written in silver over blue waves'",
+   "type": "paper-label",
+   "asset": "assets/rgt_26ss_chill_voyage__element__paper-label_torn_moment_of_summer.webp",
+   "desc": "Dải giấy kem #F4E8D7 viền xé tự nhiên, hai dòng chữ serif viết thường căn giữa màu nâu ấm #55453E.",
+   "spec": "PNG nền trong suốt 1359×459. Dùng ở kích thước 30–45% chiều rộng canvas, xoay từ 0 đến ±3 độ.",
+   "when": "Chú thích moodboard/collage (trang 3 của BX_260416.pdf đặt trên ô ảnh góc dưới bên phải); nguồn đồ họa 4.",
+   "placement": "Chồng lên mép dưới của ô ảnh.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "lined_note_card",
+   "name": "Giấy note kẻ ngang dán băng dính washi 'Sun, Sand the Sea & me'",
+   "type": "card",
+   "asset": "assets/rgt_26ss_chill_voyage__element__card_lined_note_washi_tape.webp",
+   "desc": "Tờ giấy note kẻ ngang vuông màu trắng #F4F2ED với đường kẻ xanh xám mảnh, dán dải băng keo washi xanh xô thơm bán trong suốt #D9DDD4 ở cạnh trên, chữ viết tay 'Sun, Sand / the Sea / & me' bằng mực tối #181B29.",
+   "spec": "PNG nền trong suốt 947×1051. Dùng ở kích thước 22–35% chiều rộng canvas; xoay -5° đến +5°. Nếu cần thêm chữ viết tay tiếng Việt mới, chỉ dùng font DFVN Pecita trên bản sao CSS của tờ giấy khi được duyệt.",
+   "when": "Ảnh scrapbook / seeding; nguồn đồ họa 5.",
+   "placement": "Dán đè lên góc ảnh hoặc đặt cạnh sản phẩm.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "film_strip",
+   "name": "Dải phim 3 khung hình",
+   "type": "frame",
+   "asset": "assets/rgt_26ss_chill_voyage__element__frame_film_strip_3.webp",
+   "desc": "Dải phim 35 mm dọc màu nâu sẫm #413739 có lỗ kéo phim hai bên và ba khung cửa sổ trong suốt.",
+   "spec": "PNG 867×1936. Các ô cửa sổ trong suốt: x 0.114–0.872 theo chiều rộng dải phim; y 0.111–0.355, 0.381–0.623, 0.650–0.895 theo chiều cao (đặt ảnh ở lớp dưới). Dùng ở tỉ lệ 18–28% chiều rộng canvas.",
+   "when": "Ảnh collage / visual seeding kết hợp ảnh chụp; nguồn đồ họa 6.",
+   "placement": "Đặt dọc sát mép cạnh bên, có thể tràn khỏi khung vẽ.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shell_line_icons",
+   "name": "Vỏ sò nét vẽ trắng (sò điệp, ốc xà cừ, cúc đá)",
+   "type": "icon",
+   "asset": "assets/rgt_26ss_chill_voyage__element__icon_shell_line_white_scallop.webp",
+   "variants": [
+    "assets/rgt_26ss_chill_voyage__element__icon_shell_line_white_conch.webp",
+    "assets/rgt_26ss_chill_voyage__element__icon_shell_line_white_ammonite.webp"
+   ],
+   "desc": "Hình vẽ nét trắng kiểu khắc bản của ba vỏ sò, nền trong suốt.",
+   "spec": "Mỗi PNG khoảng 1000–1030 × 970–1130 px. Đặt ở mức 8–15% chiều rộng canvas, chỉ dùng trên ảnh hoặc nền xanh (trắng trên nền trắng sẽ bị chìm).",
+   "when": "Trang trí trên ảnh chụp và các mảng màu xanh dương; nguồn đồ họa 1.",
+   "placement": "Rải thoáng quanh tiêu đề hoặc vùng trời/biển trống, tuyệt đối không đè lên mặt mẫu hay sản phẩm.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shell_stickers",
+   "name": "Sticker vỏ sò nét xám viền bế trắng",
+   "type": "sticker",
+   "asset": "assets/rgt_26ss_chill_voyage__element__sticker_shell_scallop.webp",
+   "variants": [
+    "assets/rgt_26ss_chill_voyage__element__sticker_shell_conch.webp",
+    "assets/rgt_26ss_chill_voyage__element__sticker_shell_ammonite.webp"
+   ],
+   "desc": "Cùng ba mẫu vỏ sò vẽ nét xám #898A8A, mỗi mẫu có viền sticker bế trắng dày.",
+   "spec": "PNG khoảng 1030–1080 × 1020–1140 px. Đặt ở mức 8–14% chiều rộng canvas; xoay góc tự do.",
+   "when": "Nền sáng (trời, cát, thẻ trắng) nơi icon trắng bị chìm; graphic source 2; quà tặng bảng sticker DIY",
+   "placement": "Rải 2–3 chi tiết quanh sản phẩm hoặc thẻ.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shell_badge",
+   "name": "Badge vỏ sò chuyển sắc xanh với chữ xếp tầng 'Chill Voyage'",
+   "type": "badge",
+   "asset": "assets/rgt_26ss_chill_voyage__element__badge_shell_chill_voyage.webp",
+   "desc": "Hình khối vỏ sò điệp tô chuyển sắc shell_badge_blue, hạt mịn, viền sáng mảnh 1px, chữ viết tay xếp tầng màu trắng bên trong và hai đốm lấp lánh nhỏ.",
+   "spec": "PNG 145×126 (kích thước gốc). Tỷ lệ SKU 1:1: x .053 y .082 w .144 h .125 = 156×135 px ở khổ 1080. GradientOverlay #89C3D6 → #679DD6 (88%) góc 90°; viền 1 px #89C3D6 → #FFFFFF; PatternOverlay Color Burn 8%. Trong file gốc có sẵn một layer ngày ẩn '14.09 - 06.10'.",
+   "when": "Dấu hiệu bộ sưu tập trên ảnh TMĐT / SKU tỷ lệ 1:1.",
+   "placement": "Góc trên-trái, cách mép trái khoảng 5% và mép trên khoảng 8%.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shell_shape",
+   "name": "Hình vỏ sò chuyển sắc xanh (trống)",
+   "type": "shape",
+   "asset": "assets/rgt_26ss_chill_voyage__element__shape_shell_gradient_blue.webp",
+   "desc": "Khung nền huy hiệu không chữ, dùng để ghép thêm nội dung khác.",
+   "spec": "PNG 144×125; dùng cùng hiệu ứng như shell_badge. Không phóng to quá ~1.3× (tránh bị mờ viền).",
+   "when": "Nền nhãn cho ngày tháng hoặc nhãn ngắn.",
+   "placement": "Đặt ở góc, tương tự shell_badge.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tab_ribbon",
+   "name": "Dải ruy băng xanh mờ dần hai đầu",
+   "type": "tab",
+   "asset": "assets/rgt_26ss_chill_voyage__element__tab_ribbon_gradient_blue.webp",
+   "desc": "Dải ngang dùng dải chuyển sắc ribbon_tab_blue, đậm nhất ở giữa và mờ dần sang trong suốt ở hai đầu; nhãn chữ in hoa trắng căn giữa trên dải.",
+   "spec": "PNG 709×66 px. Banner 4:5: x .204 y .075 w .591 h .044 (= 638×59 px @1080); nhãn dùng Be Vietnam Pro SemiBold 32 px trắng in hoa. Nhãn SKU 1:1 đặt tại y .136, cỡ 41 px.",
+   "when": "Dòng ngày ra mắt / sự kiện phía trên tiêu đề",
+   "placement": "Căn giữa theo chiều ngang, ngay dưới logo và phía trên tiêu đề chữ viết tay.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "glossy_pill",
+   "name": "Hình elip xanh dương bóng",
+   "type": "pill",
+   "asset": "assets/rgt_26ss_chill_voyage__element__pill_oval_glossy_blue.webp",
+   "desc": "Hình oval bóng đổ gradient xanh dương chéo #76ACD0 -> #5A8BB1 -> #3C678E, viền trắng, bóng đổ xám nhẹ.",
+   "spec": "244×124 PNG (ở 1000 = 264×134 ở 1080). Đổ bóng Linear Burn #808080 30%, khoảng cách 10, độ nhòe 10.",
+   "when": "Lớp nền cho tiêu đề quà tặng in nghiêng màu trắng ('Mua / Tặng 1').",
+   "placement": "Chồng lên mép trên thẻ quà tặng, căn giữa thẻ (SKU_1409.psd / GEL TINT / +Gift / TITLE).",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gift_card",
+   "name": "Thẻ trắng viền gradient xanh dương",
+   "type": "card",
+   "asset": "assets/rgt_26ss_chill_voyage__element__frame_gift_card_blue_stroke.webp",
+   "desc": "Khung chữ nhật bo góc, nền trong #F4F4F4 phủ hạt mịn, viền 5px card_stroke_blue, độ mờ layer 95%.",
+   "spec": "331×451 PNG. Tỷ lệ SKU 1:1: x .618 y .309 w .333 h .453 (= 360×489 ở 1080); đổ bóng #666666 20%, khoảng cách 10, nhòe 5. Sản phẩm bên trong tại x .64 y .391 w .291; chú thích Constantia 24 px #679ABD tại y .719.",
+   "when": "Hộp quà tặng / bộ sản phẩm / thông tin trong visual TMĐT; BN dùng 7 thẻ trắng theo lưới 3 + 4",
+   "placement": "1/3 bên phải ở tỷ lệ 1:1; lưới 40% phía dưới ở tỷ lệ 4:5.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gift_tab",
+   "name": "Tab tiêu đề xanh dương bo góc trên thẻ quà tặng",
+   "type": "tab",
+   "asset": "assets/rgt_26ss_chill_voyage__element__spec_gift_tab.webp",
+   "desc": "Tab xanh dương bo tròn cạnh trên đặt trên mép trên mỗi thẻ quà tặng BN, chữ in hoa đậm màu trắng và số màu vàng nhạt.",
+   "spec": "Banner: thẻ tab rộng khoảng 85% chiều rộng thẻ, cao khoảng 10% chiều cao thẻ (30–35 px ở 1080); tô chuyển sắc xanh dương gần #679DD6 -> #89C3D6 (ước lượng bằng mắt); chữ Be Vietnam Pro Bold 22.5 px trắng viết hoa toàn bộ, chữ số 31.5 px #F1E9A5. Các hàng thẻ đặt tại y .613–.762 và .775–.924.",
+   "when": "Các chương trình khuyến mãi có nhiều quà tặng.",
+   "placement": "Chính giữa cạnh trên của mỗi thẻ, đè lên viền.",
+   "svg": "assets/rgt_26ss_chill_voyage__element__spec_gift_tab.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "cta_button",
+   "name": "Nút CTA xanh đậm kèm biểu tượng giỏ hàng",
+   "type": "pill",
+   "asset": "assets/rgt_26ss_chill_voyage__element__spec_cta_button.webp",
+   "desc": "Khung chữ nhật bo góc màu xanh dương đậm bóng với icon giỏ hàng trắng bên trái, chữ 'MUA 1 TẶNG X' (chữ in hoa trắng + số màu #F1E9A5) và vệt sáng lóe ở góc trên phải.",
+   "spec": "Banner 4:5: x .628 y .945 w .289 h .042 (smart object [754,1418,1101,1481]); hiệu ứng flare chế độ Screen đè tại [988,1368,1105,1468]. Không đọc được mã tô chính xác trong smart object; dựng lại bằng các điểm chuyển sắc của glossy_pill_blue.",
+   "when": "Chỉ dùng cho banner sàn TMĐT.",
+   "placement": "Góc dưới phải, chữ chú thích nhỏ đặt bên trái.",
+   "svg": "assets/rgt_26ss_chill_voyage__element__spec_cta_button.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "starburst_flare",
+   "name": "Tia lóe sáng bốn cánh",
+   "type": "light",
+   "asset": "assets/rgt_26ss_chill_voyage__element__light_starburst_flare.webp",
+   "desc": "Ánh lấp lánh trắng với tia ngang/dọc dài và quầng sáng mềm.",
+   "spec": "230×201 PNG, CSS mix-blend-mode: screen. BN: [180,147,410,348] = x .15 y .098 w .192 h .134, đặt đè lên góc trên bên trái chữ C viết tay.",
+   "when": "Dùng kèm tiêu đề chữ viết tay; cũng đặt ở viền sản phẩm và góc nút CTA (nhóm BN LIGHT, chế độ SCREEN).",
+   "placement": "Góc trên-trái chữ C; 1–3 chi tiết nhỏ dọc theo mép bóng.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sparkle_small",
+   "name": "Họa tiết lấp lánh nhỏ",
+   "type": "light",
+   "asset": "assets/rgt_26ss_chill_voyage__element__light_sparkle_small.webp",
+   "desc": "Hạt sáng lấp lánh 4 cánh nhỏ màu trắng.",
+   "spec": "PNG 50×46 px, opacity 80% (layer gốc 204/255); hòa trộn screen.",
+   "when": "Bên trong huy hiệu vỏ sò và trên bao bì bóng",
+   "placement": "Dọc theo viền badge hoặc vùng highlight của bao bì.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "logo_tint",
+   "name": "Logo hince (chỉ dùng từ file master của thương hiệu)",
+   "type": "icon",
+   "asset": "assets/rgt_26ss_chill_voyage__element__spec_logo_tint.webp",
+   "variants": [
+    "assets/rgt_26ss_chill_voyage__element__logo_hince_white.webp"
+   ],
+   "desc": "Các file Chill Voyage đổi màu logotype; bộ kit chỉ giữ các màu chuẩn gốc của thương hiệu.",
+   "spec": "Dùng ../../../brand/assets/brand__logo__logotype_color.png trên nền sáng và brand__logo__logotype_white.png trên ảnh hoặc nền tối (đường dẫn tương đối theo từng đơn vị trong template: ../../brand/assets/). Vị trí theo logo_placement trong data.json của brand: 4x5 căn giữa trên (rộng 121, cách trên 45), 9x16 (cách trên 324). File nguồn có nhuộm màu logo #679ABD (BN ra mắt) hoặc #9BC1DA (SE SKU); chưa có file gốc cho các màu này (mở).",
+   "when": "Chỉ dùng khi chưa có sẵn file logo gốc của thương hiệu; giữ đúng kích thước nguồn, không phóng to.",
+   "placement": "Giữa trên (ảnh launch 4:5), góc trên-phải màu trắng trên ảnh (desc 01), góc dưới-trái màu trắng trên ảnh key-copy.",
+   "svg": "assets/rgt_26ss_chill_voyage__element__spec_logo_tint.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "sea_sparkle",
+   "name": "Nền mặt biển lấp lánh",
+   "type": "texture",
+   "asset": "assets/rgt_26ss_chill_voyage__texture__sea_sparkle.webp",
+   "desc": "Mặt nước xanh dương nhạt êm ả kèm các đốm bokeh sáng trắng.",
+   "spec": "2400×1547 RGB (thu nhỏ từ 5442×3508 CMYK, chuyển đổi sang sRGB bằng profile Japan Color 2001 Coated); sắc độ trung vị #C0DAEB. Có thể điều chỉnh sáng hơn (#D7E6EE) hoặc đậm hơn (#A8CFE5) theo BX_260416.pdf tr.8.",
+   "when": "Nền tràn viền cho moodboard, chữ viết tay trắng và hộp thông tin",
+   "placement": "Tràn viền (full bleed), phủ toàn trang bìa.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shore_wave",
+   "name": "Ảnh sóng biển trên cát",
+   "type": "texture",
+   "asset": "assets/rgt_26ss_chill_voyage__texture__shore_wave_sand.webp",
+   "desc": "Lớp bọt biển phơi sáng lâu mượt mà chạy chéo qua mặt nước xanh lam nhạt tới nền cát màu be.",
+   "spec": "2400×1634 RGB từ 5662×3855 CMYK (đã chuyển đổi ICC). Phần cát ở bên phải; bọt sóng chéo từ góc trên bên trái.",
+   "when": "Đồ họa hộp đơn / bao bì (BX_260416.pdf p7), nền tràn viền.",
+   "placement": "Tràn viền; giữ chữ script trắng nằm trên phần nền xanh.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "white_sand",
+   "name": "Bề mặt cát trắng",
+   "type": "texture",
+   "asset": "assets/rgt_26ss_chill_voyage__texture__white_sand.webp",
+   "desc": "Cát mịn trắng xám #F3F3F1 / #EBE9E4 chụp từ trên xuống.",
+   "spec": "1000x1000 RGB (kích thước nguồn SKU).",
+   "when": "Mặt sàn dưới sản phẩm trong khung 1:1 / 4:5",
+   "placement": "Phần dưới của canvas hoặc tràn viền (full bleed).",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "water_ripple",
+   "name": "Lớp phủ vòng gợn sóng nước",
+   "type": "texture",
+   "asset": "assets/rgt_26ss_chill_voyage__texture__water_ripple_rings.webp",
+   "desc": "Các vòng gợn sóng đồng tâm màu xám dịu, độ trong suốt cao (alpha tối đa 76).",
+   "spec": "PNG 994×935. File gốc gồm 3 lớp: DARKER_COLOR 40% (102/255), LINEAR_BURN 40%, LIGHTEN 80%. CSS: mix-blend-mode: darken; opacity .4–.6, chỉ dùng trên nền cát.",
+   "when": "Nền cát quanh sản phẩm (SKU 1:1).",
+   "placement": "Phía sau và quanh phần đế sản phẩm, một cụm lớn hơn đặt tràn ra ngoài góc khung.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "look_card_tab",
+   "name": "Tab tên look",
+   "type": "tab",
+   "asset": "assets/rgt_26ss_chill_voyage__element__spec_look_card_tab.webp",
+   "desc": "Khung chữ nhật chuyển sắc xanh lam nhạt đến trung bình, chữ serif in nghiêng viết hoa màu trắng (vd. 'ICY BLUE SMOKY LOOK') ở góc trên bên trái thẻ look.",
+   "spec": "Theo mẫu 02 của chủ sở hữu (466x584): x .019 y .014 w .515 h .066; gradient look_card_tab #7798B9 -> #ACCCDD; chữ Constantia Italic in hoa trắng, cao khoảng 60% chiều cao tab (căn theo mắt).",
+   "when": "Thẻ look (Look 1 Blue Voyage - layout mắt khói xanh băng; Look 2 Sand Vibe - layout hồng cát)",
+   "placement": "Góc trên-trái đè lên khung ảnh.",
+   "svg": "assets/rgt_26ss_chill_voyage__element__spec_look_card_tab.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "deck_section_tab",
+   "name": "Tab phân mục xanh dương đặc (trang brand book)",
+   "type": "tab",
+   "asset": "assets/rgt_26ss_chill_voyage__element__spec_deck_section_tab.webp",
+   "desc": "Hình chữ nhật màu đặc #77ACD4 áp sát mép trái trang, chữ nhãn màu trắng font Pretendard Medium.",
+   "spec": "BX_260416.pdf trang 2–10: kích thước khoảng 16% chiều rộng trang × 5% chiều cao trang tại x 0, y .09 (ước lượng bằng mắt); nhãn 10.9 px trên trang rộng 1080 px.",
+   "when": "Tiêu đề mục trên các trang guideline 16:9.",
+   "placement": "Góc trên-trái, căn sát lề trái.",
+   "svg": "assets/rgt_26ss_chill_voyage__element__spec_deck_section_tab.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shell_stickers_on_lid",
+   "name": "Sticker vỏ sò 3D bạc trên nắp cushion (trang trí DIY)",
+   "type": "product detail",
+   "asset": "assets/rgt_26ss_chill_voyage__product__ssmc_compact_shell_stickers.webp",
+   "desc": "Sticker vỏ sò, hóa thạch ammonite và ốc xà cừ màu bạc chrome dán trên nắp cushion đóng (SSMC xanh dương: 3 vỏ sò; CMPC hồng: 2 vỏ sò, asset assets/rgt_26ss_chill_voyage__product__cmpc_compact_shell_stickers.png).",
+   "spec": "Chỉ có sẵn trên ảnh tách nền hộp phấn (1121x1200); không có file sticker rời. Hiển thị hộp phấn đóng kích thước lớn (40–55% chiều rộng canvas) kèm bóng đổ tông lạnh mềm.",
+   "when": "Ảnh hero cushion, feed và visual seeding của phiên bản Chill Voyage.",
+   "placement": "Mặt nắp hướng thẳng người xem, logo đọc rõ; không cắt xén phần vỏ sò.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "cushion_puff",
+   "name": "Bông phấn lưới bạc kèm dây đeo hince trắng",
+   "type": "product prop",
+   "asset": "assets/rgt_26ss_chill_voyage__product__ssmc_puff.webp",
+   "desc": "Bông phấn giọt nước ánh bạc kim loại, dây ruy băng trắng in chữ 'hince' xám; phiên bản CMPC: assets/rgt_26ss_chill_voyage__product__cmpc_puff.png.",
+   "spec": "PNG 1200×1162; kích thước bằng 45–55% chiều rộng hộp phấn, xoay 5–10°, chồng lên góc dưới bên phải của hộp phấn.",
+   "when": "Thẻ SKU và ảnh feed cushion (bố cục thẻ trắng).",
+   "placement": "Góc dưới bên phải của hộp compact, đặt đè phía trước sản phẩm.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "crushed_powder_swatch",
+   "name": "Swatch phấn mắt tán mịn",
+   "type": "texture swatch",
+   "asset": "assets/rgt_26ss_chill_voyage__product__se_sand_vibe_swatch.webp",
+   "desc": "Vệt phấn nén nghiền đúng màu shade; bản bạc Chill Wave: assets/rgt_26ss_chill_voyage__product__se_chill_wave_swatch.png; Blue Voyage: assets/rgt_26ss_chill_voyage__product__se_blue_voyage_swatch.png.",
+   "spec": "Đặt phía sau hộp phấn (compact), kích thước bằng 1.2–1.4 lần chiều rộng hộp phấn, lệch lên trên-trái; chỉ dùng trên nền trắng hoặc xám nhạt.",
+   "when": "Thẻ SKU và bài feed Single Eyeshadow.",
+   "placement": "Phía sau và quanh hộp phấn, tuyệt đối không che lên ô phấn.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "new_tag",
+   "name": "Nhãn NEW",
+   "type": "tag",
+   "asset": "assets/rgt_26ss_chill_voyage__element__spec_new_tag.webp",
+   "spec": "SE: hình chữ nhật bo góc #709DC5, bán kính ~4 px @1000, chữ trắng Be Vietnam Pro Bold in hoa 'NEW', cao ~2% canvas, đặt bên trái tên màu. Lưới SSMC: thẻ pill bóng #5C8CB5 → xanh nhạt hơn kèm chữ trắng Constantia Italic 'New' trên mép trên thẻ.",
+   "desc": "Đánh dấu các màu mới trong bộ sưu tập này (cả 3 màu SE, SSMC 13 Pure và 19 Cream).",
+   "when": "Danh sách màu, lưới màu và thẻ NEW SKU.",
+   "placement": "Bên trái hoặc phía trên tên shade.",
+   "svg": "assets/rgt_26ss_chill_voyage__element__spec_new_tag.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pearl_tag",
+   "name": "Thẻ oval nhũ 'PEARL' (thẻ màu Mirror Dew Gloss)",
+   "type": "tag",
+   "asset": "assets/rgt_26ss_chill_voyage__element__spec_pearl_tag.webp",
+   "spec": "Hình oval nhũ bạc rộng ~20% chiều rộng canvas ở góc trên bên phải ảnh macro môi, nghiêng ~10°, chữ serif xám in hoa 'PEARL' (cỡ Constantia). Chưa tách sẵn: cắt từ SKU_MIRROR_DEW_GLOSS_09_SAND_KISS.png nếu cần.",
+   "desc": "Nhãn hiệu ứng bề mặt (finish) trên thẻ màu MDG 09/10.",
+   "when": "Chỉ dùng cho thẻ màu MDG",
+   "placement": "Góc trên-phải của ảnh cận cảnh môi.",
+   "svg": "assets/rgt_26ss_chill_voyage__element__spec_pearl_tag.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "foundation_smear",
+   "name": "Vệt/giọt kem nền phía sau cushion",
+   "type": "texture swatch",
+   "asset": "assets/rgt_26ss_chill_voyage__element__spec_foundation_smear.webp",
+   "spec": "Vệt kem nền màu be đặt phía sau hộp phấn trên các thẻ cushion nền trắng (vệt quẹt SSMC, giọt kem CMPC). Chưa có file tách nền sẵn: hạng mục mở.",
+   "desc": "Hiển thị màu shade trên các thẻ cushion.",
+   "when": "Thẻ SKU cushion trắng.",
+   "placement": "Phía sau hộp phấn, chạy chéo từ góc trên phải xuống góc dưới trái.",
+   "svg": "assets/rgt_26ss_chill_voyage__element__spec_foundation_smear.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shell_line_ammonite_hq",
+   "name": "Icon vỏ ốc Ammonite nét trắng (HQ)",
+   "type": "icon",
+   "asset": "assets/rgt_26ss_chill_voyage__element__icon_shell_line_white_ammonite.webp",
+   "desc": "Icon vẽ nét mảnh vỏ ốc xoắn màu trắng cắt từ PSD HQ Chill Voyage.",
+   "spec": "Chỉ dùng trên nền xanh biển / cát đậm Chill Voyage; rộng 48–96 px @1080.",
+   "when": "Điểm nhấn góc hoặc cạnh tiêu đề phụ Chill Voyage",
+   "placement": "Góc khối ảnh hoặc gần ngày/tiêu đề trên nền đậm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shell_line_conch_hq",
+   "name": "Icon vỏ ốc Conch nét trắng (HQ)",
+   "type": "icon",
+   "asset": "assets/rgt_26ss_chill_voyage__element__icon_shell_line_white_conch.webp",
+   "desc": "Icon vẽ nét mảnh vỏ ốc dài màu trắng cắt từ PSD HQ Chill Voyage.",
+   "spec": "Chỉ dùng trên nền xanh/đậm Chill Voyage; không mang sang dòng khác.",
+   "when": "Trang trí tinh tế trên Story/Feed Chill Voyage",
+   "placement": "Cạnh tem thư hoặc góc trống trên nền xanh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_shell_ammonite_hq",
+   "name": "Sticker vỏ ốc Ammonite (HQ)",
+   "type": "sticker",
+   "asset": "assets/rgt_26ss_chill_voyage__element__sticker_shell_ammonite.webp",
+   "desc": "Sticker vỏ ốc biển cắt nền từ bộ Chill Voyage HQ.",
+   "spec": "Đặt lớp L1/L2 làm đạo cụ phụ; tối đa 1–2 sticker/khung.",
+   "when": "Collage moodboard / Story hành trình Chill Voyage",
+   "placement": "Góc khung polaroid hoặc cạnh sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu Việt hóa sẵn dùng (26' CHILL VOYAGE)",
+   "type": "pill",
+   "asset": "assets/rgt_26ss_chill_voyage__element__kit_shade_pill.webp",
+   "svg": "assets/rgt_26ss_chill_voyage__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn mã màu kính mảnh sạch nét (SVG chỉnh chữ tự do) bổ trợ cho kho element HQ có sẵn khi cần thay nhanh mã màu tiếng Việt.",
+   "spec": "Nền trắng 95%, viền 1.1 px bám bảng màu thật, số Constantia lining-nums.",
+   "when": "Gắn mã màu trên bài swatch hoặc ảnh bán hàng mà không phải tách chữ Hàn",
+   "placement": "Góc dưới vùng sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "launch_bn_4x5",
+   "name": "Banner ra mắt (tiêu đề trên nền trời, sản phẩm trên cát, lưới quà tặng)",
+   "format": "4x5",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__launch_bn_4x5.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4333,
+     "y": 0.0296,
+     "w": 0.1333,
+     "h": 0.0296,
+     "px": [
+      468,
+      40,
+      144,
+      40
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "hince logo #679ABD (giữa trên, bám cột 6–7)"
+    },
+    {
+     "name": "thẻ tab",
+     "x": 0.2,
+     "y": 0.077,
+     "w": 0.6,
+     "h": 0.0296,
+     "px": [
+      216,
+      104,
+      648,
+      40
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "element tab_ribbon xanh phai 2 đầu + nhãn IN HOA trắng"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.2,
+     "y": 0.1422,
+     "w": 0.6,
+     "h": 0.1422,
+     "px": [
+      216,
+      192,
+      648,
+      192
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering Chill Voyage script (#679ABD, bám cột 3–10)"
+    },
+    {
+     "name": "Hiệu ứng lóe sáng",
+     "x": 0.1556,
+     "y": 0.1126,
+     "w": 0.1556,
+     "h": 0.1067,
+     "px": [
+      168,
+      152,
+      168,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "thành phần starburst_flare (chế độ hòa trộn Screen)",
+     "layer_note": "Lớp phủ screen góc trên trái chữ C (L4 trên L3 title)"
+    },
+    {
+     "name": "dòng phụ",
+     "x": 0.2,
+     "y": 0.2904,
+     "w": 0.3667,
+     "h": 0.0356,
+     "px": [
+      216,
+      392,
+      396,
+      48
+     ],
+     "grid_cols": "col 3–7",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Constantia Italic 18px #679ABD, 2 dòng đặt dưới chữ Chill (cột 3–7, né đỉnh thỏi balm ở cột 8)"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.0444,
+     "y": 0.3319,
+     "w": 0.9111,
+     "h": 0.2667,
+     "px": [
+      48,
+      448,
+      984,
+      360
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "dàn sản phẩm Chill Voyage + vỏ sò toàn khung 12 cột trên cát trắng"
+    },
+    {
+     "name": "Hàng quà tặng 1",
+     "x": 0.1222,
+     "y": 0.6104,
+     "w": 0.7556,
+     "h": 0.16,
+     "px": [
+      132,
+      824,
+      816,
+      216
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3 thẻ quà tặng hàng 1 (bo góc viền gradient xanh)"
+    },
+    {
+     "name": "Hàng quà tặng 2",
+     "x": 0.0444,
+     "y": 0.7822,
+     "w": 0.9111,
+     "h": 0.1481,
+     "px": [
+      48,
+      1056,
+      984,
+      200
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "4 thẻ quà tặng hàng 2 (full 12 cột)"
+    },
+    {
+     "name": "chữ chú thích nhỏ (fine_print)",
+     "x": 0.1,
+     "y": 0.9422,
+     "w": 0.4667,
+     "h": 0.0296,
+     "px": [
+      108,
+      1272,
+      504,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chú thích điều kiện khuyến mãi #679ABD"
+    },
+    {
+     "name": "CTA",
+     "x": 0.6222,
+     "y": 0.9363,
+     "w": 0.2778,
+     "h": 0.0415,
+     "px": [
+      672,
+      1264,
+      300,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "nút CTA xanh 'MUA 1 TẶNG X'"
+    }
+   ],
+   "rules": [
+    "Nền = gradient sky_sea_sand (đường chân trời biển ở mức 46%); sản phẩm đứng trên đường biển",
+    "Căn giữa tất cả thành phần theo trục dọc, trừ dòng phụ (căn trái ngay dưới chữ C).",
+    "Toàn bộ chữ dùng màu #679ABD hoặc trắng; không dùng màu đen"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1500
+   ]
+  },
+  {
+   "id": "launch_sku_1x1",
+   "name": "Ảnh SKU / e-commerce 1:1 (sản phẩm trên cát gợn sóng + thiệp quà tặng)",
+   "format": "1x1",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__launch_sku_1x1.webp",
+   "zones": [
+    {
+     "name": "phần đầu (header)",
+     "x": 0.2556,
+     "y": 0.0519,
+     "w": 0.4889,
+     "h": 0.0444,
+     "px": [
+      276,
+      56,
+      528,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "'hince - OFFICIAL STORE' màu #679ABD",
+     "layer_note": "Đặt lớp L4 chồng có chủ đích trên 'shell_props' (L3)"
+    },
+    {
+     "name": "huy hiệu (badge)",
+     "x": 0.0444,
+     "y": 0.0815,
+     "w": 0.1556,
+     "h": 0.1259,
+     "px": [
+      48,
+      88,
+      168,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "element shell_badge",
+     "layer_note": "Đặt lớp L4 chồng có chủ đích trên 'shell_props' (L3)"
+    },
+    {
+     "name": "thẻ tab",
+     "x": 0.2556,
+     "y": 0.1333,
+     "w": 0.4889,
+     "h": 0.037,
+     "px": [
+      276,
+      144,
+      528,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn tab chữ trắng IN HOA 41px trên tab_ribbon",
+     "layer_note": "L4 đặt trên: shell_props (L3)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.1,
+     "y": 0.2815,
+     "w": 0.4111,
+     "h": 0.5481,
+     "px": [
+      108,
+      304,
+      444,
+      592
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thỏi + đầu cọ R037/R038 kèm bóng đổ"
+    },
+    {
+     "name": "Tiêu đề quà tặng",
+     "x": 0.6963,
+     "y": 0.2667,
+     "w": 0.1815,
+     "h": 0.0889,
+     "px": [
+      752,
+      288,
+      196,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Constantia Italic 'Mua / Tặng 1' white on glossy_pill",
+     "layer_note": "L2 đặt trên: gift_card (L1)"
+    },
+    {
+     "name": "Thẻ quà tặng",
+     "x": 0.6148,
+     "y": 0.3111,
+     "w": 0.3407,
+     "h": 0.4519,
+     "px": [
+      664,
+      336,
+      368,
+      488
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "element gift_card"
+    },
+    {
+     "name": "Chú thích quà tặng",
+     "x": 0.7222,
+     "y": 0.7185,
+     "w": 0.1222,
+     "h": 0.0222,
+     "px": [
+      780,
+      776,
+      132,
+      24
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Constantia 24px #679ABD",
+     "layer_note": "L2 đặt trên: gift_card (L1)"
+    },
+    {
+     "name": "chữ chú thích nhỏ (fine_print)",
+     "x": 0.6667,
+     "y": 0.8889,
+     "w": 0.2889,
+     "h": 0.0963,
+     "px": [
+      720,
+      960,
+      312,
+      104
+     ],
+     "grid_cols": "col 9–12",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "chú thích nhỏ căn phải, độ mờ 80%",
+     "layer_note": "Đặt lớp L4 chồng có chủ đích trên 'shell_props' (L3)"
+    },
+    {
+     "name": "Phụ kiện vỏ sò",
+     "x": 0.0444,
+     "y": 0.0222,
+     "w": 0.9111,
+     "h": 0.9481,
+     "px": [
+      48,
+      24,
+      984,
+      1024
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "4 vỏ sò/sao biển thật ở các góc: [366,231,450,308] [474,841,683,967] [46,765,170,914] [820,19,951,163] (tọa độ artboard px)",
+     "layer_note": "L3 đặt trên: product (L2), gift_title (L2), gift_card (L1)"
+    }
+   ],
+   "rules": [
+    "Dùng nền vân cát kết hợp lớp phủ water_ripple (Darken 40%).",
+    "Sản phẩm và vỏ hộp: đổ bóng Linear Burn #A0A0A0 70%, distance 40, blur 10; vỏ hộp phủ thêm gradient xám lạnh (Color Burn 50%, #D9DADF / #F7F7F7 / #D9DADF, 109°).",
+    "Dùng chung một template cho mọi sản phẩm Chill Voyage (8 artboard trong SKU_1409.psd).",
+    "Một file artboard (SKU_CHILL_VOYAGE_LAUNCHING1409.psd) chứa layout này cho toàn bộ các dòng: GEL TINT, RADIANCE BALM (refs/rgt_26ss_chill_voyage__ref__tdrb_launch_sku_1x1.jpg), MIRROR DEW GLOSS (refs/rgt_26ss_chill_voyage__ref__mdg_launch_sku_1x1.jpg), MESH MATTE CUSHION (refs/rgt_26ss_chill_voyage__ref__ssmc_launch_sku_1x1.jpg), PINK CUSHION (refs/rgt_26ss_chill_voyage__ref__cmpc_launch_sku_1x1.jpg), NU BLUR MINI. Chỉ thay đổi sản phẩm và quà tặng; ngày mở bán và quà tặng tùy theo từng chiến dịch."
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "hero_desc_1x1",
+   "name": "Hero trang chi tiết (sản phẩm trong nước nông + tiêu đề dập nổi)",
+   "format": "1x1",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__desc_01_hero.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh nền cát dưới nước nông và vỏ ốc"
+    },
+    {
+     "name": "logo",
+     "x": 0.8,
+     "y": 0.037,
+     "w": 0.1,
+     "h": 0.0444,
+     "px": [
+      864,
+      40,
+      108,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Wordmark hince trắng góc trên phải",
+     "layer_note": "L4 đặt trên: background (L0)"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.2963,
+     "y": 0.1111,
+     "w": 0.4481,
+     "h": 0.6,
+     "px": [
+      320,
+      120,
+      484,
+      648
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "2 thỏi Raw Glow Gel Tint xanh nhạt",
+     "layer_note": "L2 đặt trên: background (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1,
+     "y": 0.8074,
+     "w": 0.8,
+     "h": 0.0741,
+     "px": [
+      108,
+      872,
+      864,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Raw Glow Gel Tint dập nổi",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "dòng phụ",
+     "x": 0.2,
+     "y": 0.9037,
+     "w": 0.6,
+     "h": 0.037,
+     "px": [
+      216,
+      976,
+      648,
+      40
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "2026 Chill Voyage Collection | 2 màu mới",
+     "layer_note": "L3 đặt trên: background (L0)"
+    }
+   ],
+   "rules": [
+    "Áp dụng cùng layout cho các trang Half-Moon Cheek và Mirror Dew Gloss 01_Chill_Voyage.",
+    "Ảnh lấp đầy khung; chữ đặt trên vùng cát sáng ở phía dưới."
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "keycopy_on_photo_3x4",
+   "name": "Câu chữ chủ đạo viết tay màu trắng trên ảnh (3 vị trí)",
+   "format": "3x4",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__deck_p05_keycopy_apply_a.webp",
+   "zones": [
+    {
+     "name": "Huy hiệu đầu trang",
+     "x": 0.0,
+     "y": 0.093,
+     "w": 0.1725,
+     "h": 0.0388,
+     "px": [
+      0,
+      96,
+      276,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Thanh nhãn xanh lá: Ví dụ áp dụng Key Copy"
+    },
+    {
+     "name": "Khung 1",
+     "x": 0.0,
+     "y": 0.2171,
+     "w": 0.3325,
+     "h": 0.6822,
+     "px": [
+      0,
+      224,
+      532,
+      704
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh chân dung panel trái"
+    },
+    {
+     "name": "Khung 2",
+     "x": 0.3325,
+     "y": 0.2171,
+     "w": 0.32,
+     "h": 0.6822,
+     "px": [
+      532,
+      224,
+      512,
+      704
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh chân dung panel giữa"
+    },
+    {
+     "name": "Khung 3",
+     "x": 0.6675,
+     "y": 0.2171,
+     "w": 0.3325,
+     "h": 0.6822,
+     "px": [
+      1068,
+      224,
+      532,
+      704
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh chân dung panel phải"
+    },
+    {
+     "name": "Chữ viết tay lớn phía dưới 1",
+     "x": 0.05,
+     "y": 0.7597,
+     "w": 0.2825,
+     "h": 0.1318,
+     "px": [
+      80,
+      784,
+      452,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Script trắng lớn Chill Voyage đáy panel 1",
+     "layer_note": "L3 đặt trên: panel_1 (L0)"
+    },
+    {
+     "name": "Chữ viết tay lớn phía dưới 2",
+     "x": 0.39,
+     "y": 0.7597,
+     "w": 0.2625,
+     "h": 0.1318,
+     "px": [
+      624,
+      784,
+      420,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Script trắng lớn Chill Voyage đáy panel 2",
+     "layer_note": "L3 đặt trên: panel_2 (L0)"
+    },
+    {
+     "name": "Chữ viết tay nhỏ bên phải",
+     "x": 0.87,
+     "y": 0.5271,
+     "w": 0.1025,
+     "h": 0.0698,
+     "px": [
+      1392,
+      544,
+      164,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Script trắng nhỏ Chill Voyage mép phải panel 3",
+     "layer_note": "L3 đặt trên: panel_3 (L0)"
+    }
+   ],
+   "rules": [
+    "Chọn một vị trí đặt chữ viết tay cho mỗi ảnh.",
+    "Chỉ dùng phiên bản logo chính màu trắng trên ảnh.",
+    "Các vùng tính theo tỷ lệ của khung ảnh (khoảng 3:4), đo bằng mắt trên trang 5–6 của BX_260416.pdf."
+   ],
+   "target_format": "3x4",
+   "grid": {
+    "id": "detail_wide",
+    "canvas": [
+     1600,
+     1032
+    ],
+    "columns": 12,
+    "col_width": 104,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 44,
+     "bottom": 48,
+     "left": 44
+    },
+    "baseline": 8,
+    "safe_zone": [
+     44,
+     48,
+     1556,
+     984
+    ]
+   },
+   "ref_size": [
+    1600,
+    1033
+   ]
+  },
+  {
+   "id": "shade_card_1x1",
+   "name": "Thẻ màu (cận cảnh môi + dải tên màu)",
+   "format": "1x1",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__shade_card_R037.webp",
+   "zones": [
+    {
+     "name": "Ảnh macro môi",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.7481,
+     "px": [
+      0,
+      0,
+      1080,
+      808
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh cận môi bóng macro trên nền da #FFD5D6 / #FAD2D2"
+    },
+    {
+     "name": "dải màu (band)",
+     "x": 0.0,
+     "y": 0.7481,
+     "w": 1.0,
+     "h": 0.2519,
+     "px": [
+      0,
+      808,
+      1080,
+      272
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải băng bán trong suốt theo màu shade"
+    },
+    {
+     "name": "Mã màu",
+     "x": 0.0444,
+     "y": 0.8222,
+     "w": 0.1333,
+     "h": 0.0296,
+     "px": [
+      48,
+      888,
+      144,
+      32
+     ],
+     "grid_cols": "col 1–2",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ có chân màu trắng 'R037'",
+     "layer_note": "L3 đặt trên: band (L0)"
+    },
+    {
+     "name": "tên màu (shade_name)",
+     "x": 0.0444,
+     "y": 0.8667,
+     "w": 0.3889,
+     "h": 0.0667,
+     "px": [
+      48,
+      936,
+      420,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ có chân đậm màu trắng 'Chilling Rose'",
+     "layer_note": "L3 đặt trên: band (L0)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.6963,
+     "y": 0.6889,
+     "w": 0.237,
+     "h": 0.2815,
+     "px": [
+      752,
+      744,
+      256,
+      304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bao bì xanh nhạt + đầu cọ (wand) chồng lên dải băng",
+     "layer_note": "L2 đặt trên: lip_macro (L0), band (L0)"
+    }
+   ],
+   "rules": [
+    "Mẫu dùng chung toàn dòng (ON MUTE R031/R032 dùng với nền hộp trắng); Chill Voyage chỉ đổi phần nền hộp sang xanh dương nhạt.",
+    "Vị trí ước lượng bằng mắt trên file PNG đã gộp lớp kích thước 800x800.",
+    "Mirror Dew Gloss 09/10 dùng chung mẫu thẻ màu (tham chiếu refs/rgt_26ss_chill_voyage__ref__mdg_shade_card_09.jpg): dải băng theo màu shade (#F7AA9D cho mã 09), mã '09' + tên 'SAND KISS' chữ serif in hoa màu trắng, tuýp son chuyển sắc + đầu cọ doe-foot đặt trên dải màu, thẻ pearl_tag ở góc trên bên phải."
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "look_card_4x5",
+   "name": "Thẻ Look (khung ảnh + hàng EYE / LIP / CHEEK)",
+   "format": "4x5",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__owner_look_card.webp",
+   "zones": [
+    {
+     "name": "Khung ảnh",
+     "x": 0.0444,
+     "y": 0.0178,
+     "w": 0.9111,
+     "h": 0.7644,
+     "px": [
+      48,
+      24,
+      984,
+      1032
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh người mẫu bo tròn lớn góc dưới bên trái (bán kính khoảng 10% chiều rộng)"
+    },
+    {
+     "name": "Thẻ tab Look",
+     "x": 0.0,
+     "y": 0.0119,
+     "w": 0.5333,
+     "h": 0.0711,
+     "px": [
+      0,
+      16,
+      576,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "element look_card_tab",
+     "layer_note": "L4 đặt trên: photo_panel (L0)"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.1,
+     "y": 0.6874,
+     "w": 0.6444,
+     "h": 0.16,
+     "px": [
+      108,
+      928,
+      696,
+      216
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3 ảnh tách nền sản phẩm đặt sát mép khung",
+     "layer_note": "L2 đặt trên: photo_panel (L0)"
+    },
+    {
+     "name": "các nhãn",
+     "x": 0.1,
+     "y": 0.8711,
+     "w": 0.6444,
+     "h": 0.0296,
+     "px": [
+      108,
+      1176,
+      696,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Các cột EYE / LIP / CHEEK tại vị trí x .11 / .37 / .59"
+    },
+    {
+     "name": "các tên",
+     "x": 0.1,
+     "y": 0.9126,
+     "w": 0.6444,
+     "h": 0.0356,
+     "px": [
+      108,
+      1232,
+      696,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên sản phẩm + tên màu, chữ sans-serif màu xám"
+    }
+   ],
+   "rules": [
+    "Vùng dưới cùng màu trắng xám nhạt #E4E8EE",
+    "Nguồn là ảnh chụp màn hình do chủ sở hữu cung cấp (trang look của hince.co.kr theo ghi chú web); đo bằng mắt thường, font chưa được xác minh.",
+    "Template templates/look_card_4x5.html: LIP = Raw Glow Gel Tint R037 (ảnh tách nền Nukki); các ô EYE / CHEEK của dòng khác giữ nhãn ô trống cho đến khi được cấp ảnh tách nền.",
+    "Ảnh mẫu trong template chỉ là ảnh giữ chỗ (refs/..model_look096_portrait.jpg); thay bằng ảnh look chính thức."
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    466,
+    584
+   ]
+  },
+  {
+   "id": "moodboard_16x9",
+   "name": "Trang moodboard",
+   "format": "16x9",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__deck_p03_moodboard.webp",
+   "zones": [
+    {
+     "name": "thẻ tab",
+     "x": 0.0,
+     "y": 0.0889,
+     "w": 0.25,
+     "h": 0.0519,
+     "px": [
+      0,
+      96,
+      480,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Thẻ tab trắng, chữ Constantia Italic #76AED5 'Chill Voyage Collection Mood Board'"
+    },
+    {
+     "name": "chữ viết tay (script)",
+     "x": 0.0708,
+     "y": 0.2,
+     "w": 0.3458,
+     "h": 0.1704,
+     "px": [
+      136,
+      216,
+      664,
+      184
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering chill_voyage_script màu trắng",
+     "layer_note": "L3 đặt trên: tiles (L0)"
+    },
+    {
+     "name": "Ô lưới",
+     "x": 0.3,
+     "y": 0.0,
+     "w": 0.7,
+     "h": 1.0,
+     "px": [
+      576,
+      0,
+      1344,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Các ô ảnh kích thước xen kẽ với khoảng cách mảnh: người mẫu + sản phẩm + vỏ sò"
+    },
+    {
+     "name": "Ghi chú",
+     "x": 0.7,
+     "y": 0.8296,
+     "w": 0.1667,
+     "h": 0.0889,
+     "px": [
+      1344,
+      896,
+      320,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "thành phần torn_paper_label đặt đè lên ô màu",
+     "layer_note": "L4 đặt trên: tiles (L0)"
+    }
+   ],
+   "rules": [
+    "Texture nền: sea_sparkle",
+    "Logo hince màu trắng đặt bên trong 1–2 ô gạch.",
+    "Ước lượng trực quan dựa trên BX_260416.pdf trang 3."
+   ],
+   "grid": {
+    "id": "16x9",
+    "canvas": [
+     1920,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 112,
+    "gutter": 32,
+    "margin": {
+     "top": 64,
+     "right": 112,
+     "bottom": 64,
+     "left": 112
+    },
+    "baseline": 8,
+    "safe_zone": [
+     112,
+     64,
+     1808,
+     1016
+    ]
+   },
+   "ref_size": [
+    1600,
+    1033
+   ]
+  },
+  {
+   "id": "hero_desc_cushion_1x1",
+   "name": "Hero Cushion (desc 01)",
+   "format": "1x1",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__ssmc_desc_01_hero.webp",
+   "for_lines": [
+    "ssmc",
+    "cmpc"
+   ],
+   "zones": [
+    {
+     "name": "Chữ viết tay góc trên trái",
+     "x": 0.0444,
+     "y": 0.037,
+     "w": 0.2111,
+     "h": 0.0963,
+     "px": [
+      48,
+      40,
+      228,
+      104
+     ],
+     "grid_cols": "col 1–3",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ script 'Chill Voyage' trắng + '2026 Summer Collection'"
+    },
+    {
+     "name": "logo",
+     "x": 0.8,
+     "y": 0.0519,
+     "w": 0.1556,
+     "h": 0.0519,
+     "px": [
+      864,
+      56,
+      168,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo hince trắng (source); kit: dùng brand master trắng trên ảnh"
+    },
+    {
+     "name": "gọn gàng",
+     "x": 0.2556,
+     "y": 0.1111,
+     "w": 0.5444,
+     "h": 0.5556,
+     "px": [
+      276,
+      120,
+      588,
+      600
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hộp phấn đóng nắp góc hơi từ trên xuống, có điểm lóe sáng ở viền"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1778,
+     "y": 0.763,
+     "w": 0.6444,
+     "h": 0.1481,
+     "px": [
+      192,
+      824,
+      696,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chữ serif 2 dòng dập nổi 'Second Skin / Mesh Matte Cushion'"
+    },
+    {
+     "name": "dòng phụ",
+     "x": 0.1481,
+     "y": 0.9185,
+     "w": 0.7296,
+     "h": 0.0593,
+     "px": [
+      160,
+      992,
+      788,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "dòng tính năng (chữ thông số trong bản gốc: cần thay thế)"
+    }
+   ],
+   "rules": [
+    "Nền: ảnh cát xanh xám nhạt với các vệt sáng kéo dài.",
+    "Dòng phụ ở file gốc chứa thông số SPF/tính năng: tuyệt đối không sao chép vào template; thay bằng câu trung tính hoặc [ƯU ĐÃI].",
+    "CMPC không có trang Description: dùng lại bố cục này với hộp phấn màu hồng (đang mở)"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "hero_desc_eyeshadow_1x1",
+   "name": "Hero Eyeshadow (desc 02, 3 hộp phấn)",
+   "format": "1x1",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__se_desc_02_hero.webp",
+   "for_lines": [
+    "se"
+   ],
+   "zones": [
+    {
+     "name": "Hộp phấn phía trên",
+     "x": 0.3556,
+     "y": 0.0593,
+     "w": 0.3333,
+     "h": 0.3185,
+     "px": [
+      384,
+      64,
+      360,
+      344
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Chill Wave"
+    },
+    {
+     "name": "Hộp phấn bên trái",
+     "x": 0.1778,
+     "y": 0.437,
+     "w": 0.3333,
+     "h": 0.3704,
+     "px": [
+      192,
+      472,
+      360,
+      400
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Sand Vibe"
+    },
+    {
+     "name": "Hộp phấn bên phải",
+     "x": 0.5111,
+     "y": 0.437,
+     "w": 0.3667,
+     "h": 0.3704,
+     "px": [
+      552,
+      472,
+      396,
+      400
+     ],
+     "grid_cols": "col 7–11",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Blue Voyage"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1,
+     "y": 0.8296,
+     "w": 0.8,
+     "h": 0.1037,
+     "px": [
+      108,
+      896,
+      864,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chữ dập nổi 'Single Eye Shadow'"
+    },
+    {
+     "name": "dòng phụ",
+     "x": 0.1778,
+     "y": 0.9407,
+     "w": 0.6444,
+     "h": 0.037,
+     "px": [
+      192,
+      1016,
+      696,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'2026 Chill Voyage Collection | 3 màu giới hạn'"
+    }
+   ],
+   "rules": [
+    "Nền: cát biển lấp lánh (texture sea_sparkle / white_sand), các hộp phấn đặt đứng theo bố cục tam giác với bóng đổ tông lạnh.",
+    "Blue Voyage đã có trong facts.json từ ngày 26/11: có thể hiển thị cả 3 hộp phấn"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "shade_card_eyeshadow_1x1",
+   "name": "Thẻ màu Eyeshadow (nền trắng)",
+   "format": "1x1",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__se_shade_card_sand_vibe.webp",
+   "for_lines": [
+    "se"
+   ],
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4333,
+     "y": 0.037,
+     "w": 0.1333,
+     "h": 0.0519,
+     "px": [
+      468,
+      40,
+      144,
+      56
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "logo hince (màu gốc #9BC1DA; kit: màu chuẩn thương hiệu)"
+    },
+    {
+     "name": "swatch màu",
+     "x": 0.0667,
+     "y": 0.1185,
+     "w": 0.8333,
+     "h": 0.7333,
+     "px": [
+      72,
+      128,
+      900,
+      792
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Phấn tán mịn theo từng tông màu"
+    },
+    {
+     "name": "gọn gàng",
+     "x": 0.2556,
+     "y": 0.2593,
+     "w": 0.4667,
+     "h": 0.4741,
+     "px": [
+      276,
+      280,
+      504,
+      512
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hộp phấn trong suốt, mặt phấn hướng thẳng",
+     "layer_note": "L2 đặt trên: swatch (L1)"
+    },
+    {
+     "name": "Chữ viết tay nhỏ",
+     "x": 0.4333,
+     "y": 0.8593,
+     "w": 0.1333,
+     "h": 0.037,
+     "px": [
+      468,
+      928,
+      144,
+      40
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Chữ viết tay 'Chill Voyage' cỡ nhỏ màu #679ABD"
+    },
+    {
+     "name": "tên màu (shade_name)",
+     "x": 0.3926,
+     "y": 0.9111,
+     "w": 0.2148,
+     "h": 0.0593,
+     "px": [
+      424,
+      984,
+      232,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ có chân 'Sand Vibe' màu #699BC0"
+    }
+   ],
+   "rules": [
+    "Nền trắng, không thêm chữ khác.",
+    "Biến thể Blue Voyage NEW: xem shade_card_eyeshadow_new_1x1"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "shade_card_eyeshadow_new_1x1",
+   "name": "Thẻ Eyeshadow NEW (giấy xám + ảnh cận mắt)",
+   "format": "1x1",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__se_shade_card_blue_voyage.webp",
+   "for_lines": [
+    "se"
+   ],
+   "zones": [
+    {
+     "name": "gọn gàng",
+     "x": 0.2556,
+     "y": 0.037,
+     "w": 0.5148,
+     "h": 0.6,
+     "px": [
+      276,
+      40,
+      556,
+      648
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hộp phấn đặt trên lớp phấn tán mịn, góc trên"
+    },
+    {
+     "name": "Thẻ NEW",
+     "x": 0.0444,
+     "y": 0.8,
+     "w": 0.1037,
+     "h": 0.037,
+     "px": [
+      48,
+      864,
+      112,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn NEW"
+    },
+    {
+     "name": "tên màu (shade_name)",
+     "x": 0.0444,
+     "y": 0.8741,
+     "w": 0.2111,
+     "h": 0.0296,
+     "px": [
+      48,
+      944,
+      228,
+      32
+     ],
+     "grid_cols": "col 1–3",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ hoa không chân màu đen 'BLUE VOYAGE'"
+    },
+    {
+     "name": "Ảnh cận cảnh mắt",
+     "x": 0.3556,
+     "y": 0.7481,
+     "w": 0.6,
+     "h": 0.2,
+     "px": [
+      384,
+      808,
+      648,
+      216
+     ],
+     "grid_cols": "col 5–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "2 ảnh cận cảnh mắt (mở / nhắm)"
+    }
+   ],
+   "rules": [
+    "Nền: giấy xám nhạt #F0F0F0 với họa tiết nét mảnh hình vỏ sò."
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "shade_card_cushion_white_1x1",
+   "name": "Thẻ màu Cushion (nền trắng)",
+   "format": "1x1",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__ssmc_shade_card_white_15.webp",
+   "for_lines": [
+    "ssmc",
+    "cmpc"
+   ],
+   "zones": [
+    {
+     "name": "Nhãn tên màu",
+     "x": 0.4111,
+     "y": 0.0593,
+     "w": 0.1778,
+     "h": 0.0444,
+     "px": [
+      444,
+      64,
+      192,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ hoa không chân '15 ROSY' màu #262626"
+    },
+    {
+     "name": "vệt chất (smear)",
+     "x": 0.0667,
+     "y": 0.2963,
+     "w": 0.8889,
+     "h": 0.5333,
+     "px": [
+      72,
+      320,
+      960,
+      576
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "vệt kem nền (SSMC) / giọt kem đặc (CMPC)"
+    },
+    {
+     "name": "gọn gàng",
+     "x": 0.1,
+     "y": 0.2,
+     "w": 0.5667,
+     "h": 0.6593,
+     "px": [
+      108,
+      216,
+      612,
+      712
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hộp phấn mở nắp, lộ phần lõi phấn",
+     "layer_note": "L2 đặt trên: smear (L1)"
+    },
+    {
+     "name": "Bông phấn",
+     "x": 0.5111,
+     "y": 0.4889,
+     "w": 0.3889,
+     "h": 0.3778,
+     "px": [
+      552,
+      528,
+      420,
+      408
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Bông phấn màu bạc ở lớp trước, góc dưới bên phải",
+     "layer_note": "Đặt lớp L3 chồng có chủ đích trên 'compact' (L2)"
+    }
+   ],
+   "rules": [
+    "CMPC dùng chung bố cục: refs/rgt_26ss_chill_voyage__ref__cmpc_shade_card_white_17.jpg",
+    "File CMPC '..._23_SAND.png' hiển thị '23 BEIGE': dùng tên đúng theo catalog là 23 Beige"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    750,
+    750
+   ]
+  },
+  {
+   "id": "shade_card_split_1x1",
+   "name": "Thẻ màu chia đôi (khung màu + khuôn mặt mẫu)",
+   "format": "1x1",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__tdrb_shade_card_split_TP005.webp",
+   "for_lines": [
+    "tdrb",
+    "ssmc",
+    "cmpc"
+   ],
+   "zones": [
+    {
+     "name": "Khung bảng màu",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.4889,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      528,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Màu shade / kết cấu sản phẩm"
+    },
+    {
+     "name": "Mã & Tên",
+     "x": 0.1481,
+     "y": 0.0593,
+     "w": 0.2074,
+     "h": 0.0889,
+     "px": [
+      160,
+      64,
+      224,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mã màu + tên màu 2 dòng font serif",
+     "layer_note": "L3 đặt trên: shade_panel (L0)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.1778,
+     "y": 0.2889,
+     "w": 0.1556,
+     "h": 0.5481,
+     "px": [
+      192,
+      312,
+      168,
+      592
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thỏi đứng thẳng (TDRB); hộp cushion đặt tại tọa độ 0.06,0.38,0.39,0.4",
+     "layer_note": "L2 đặt trên: shade_panel (L0)"
+    },
+    {
+     "name": "Khuôn mặt",
+     "x": 0.4889,
+     "y": 0.0,
+     "w": 0.5111,
+     "h": 1.0,
+     "px": [
+      528,
+      0,
+      552,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh cắt cận gương mặt đánh màu sản phẩm"
+    }
+   ],
+   "rules": [
+    "Phiên bản cushion: refs/rgt_26ss_chill_voyage__ref__ssmc_shade_card_split_15.jpg, refs/rgt_26ss_chill_voyage__ref__cmpc_shade_card_split_17.jpg",
+    "Có thể đây là template chung của dòng (kể cả các shade cơ bản), do phụ trách dòng sản phẩm quyết định; phần này chỉ bổ sung bộ Chill Voyage xanh dương."
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "shade_grid_cushion_1x1",
+   "name": "Lưới màu Cushion (desc 06)",
+   "format": "1x1",
+   "ref": "refs/rgt_26ss_chill_voyage__ref__ssmc_desc_06_shade_grid.webp",
+   "for_lines": [
+    "ssmc"
+   ],
+   "zones": [
+    {
+     "name": "phần đầu (header)",
+     "x": 0.1778,
+     "y": 0.0296,
+     "w": 0.6222,
+     "h": 0.1185,
+     "px": [
+      192,
+      32,
+      672,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề chính 2 dòng font Constantia, màu xanh dương"
+    },
+    {
+     "name": "lưới (grid)",
+     "x": 0.0667,
+     "y": 0.1926,
+     "w": 0.8667,
+     "h": 0.5778,
+     "px": [
+      72,
+      208,
+      936,
+      624
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Lưới 3x2 thẻ màu đào: mã màu, TÊN màu viết hoa, mô tả tiếng Việt 2 dòng; nhãn NEW ở màu 13 và 19"
+    },
+    {
+     "name": "Khung mẹo sử dụng",
+     "x": 0.0667,
+     "y": 0.7926,
+     "w": 0.8667,
+     "h": 0.1556,
+     "px": [
+      72,
+      856,
+      936,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Hộp tip kèm nhãn nhỏ"
+    }
+   ],
+   "rules": [
+    "Nền thẻ màu #FCDCC7, thẻ NEW có viền xanh dương",
+    "Phần mô tả là nội dung copy: viết câu ngắn mới, không đưa tuyên bố công dụng (claim)"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Thỏi R037/R038 vỏ xanh nhạt (#D9ECF5) đặt nằm hoặc dựng đứng trên cát trắng gợn sóng mịn, hoặc dưới làn nước nông trong suốt có ánh sáng khúc xạ; đạo cụ vỏ sò điệp, ốc biển và sao biển trắng thật; vệt swatch bóng theo màu shade. Ảnh tách nền (từ Nukki): assets/rgt_26ss_chill_voyage__product__R037_chilling_rose.png, assets/rgt_26ss_chill_voyage__product__R038_chilling_mauve.png (thân thỏi + cọ, 1867x2168), assets/rgt_26ss_chill_voyage__product__R037_swatch_smear.png, assets/rgt_26ss_chill_voyage__product__R038_swatch_smear.png (1440x2529), assets/rgt_26ss_chill_voyage__product__box_chill_voyage.png (hộp xanh, chưa xác nhận shade). Ảnh tách nền rollout (cạnh dài 1200): MDG assets/rgt_26ss_chill_voyage__product__mdg_09_sand_kiss.png, assets/rgt_26ss_chill_voyage__product__mdg_10_sand_pink.png; SE assets/rgt_26ss_chill_voyage__product__se_sand_vibe.png, assets/rgt_26ss_chill_voyage__product__se_chill_wave.png, assets/rgt_26ss_chill_voyage__product__se_blue_voyage.png + swatches; TDRB assets/rgt_26ss_chill_voyage__product__tdrb_TP001_clear.png, assets/rgt_26ss_chill_voyage__product__tdrb_TP005_shelly_pink.png; SSMC assets/rgt_26ss_chill_voyage__product__ssmc_21_ivory_open.png, assets/rgt_26ss_chill_voyage__product__ssmc_compact_shell_stickers.png, assets/rgt_26ss_chill_voyage__product__ssmc_puff.png; CMPC assets/rgt_26ss_chill_voyage__product__cmpc_compact_open.png, assets/rgt_26ss_chill_voyage__product__cmpc_compact_shell_stickers.png, assets/rgt_26ss_chill_voyage__product__cmpc_puff.png (file cushion chưa xác nhận shade); HMC assets/rgt_26ss_chill_voyage__product__hmc_08_dolce.png, assets/rgt_26ss_chill_voyage__product__hmc_09_bubble.png (hộp mở hé); swatch SE Blue Voyage assets/rgt_26ss_chill_voyage__product__se_blue_voyage_swatch.png.",
+  "model": "Các look concept: hince-look-088 = look xanh băng (Single Eyeshadow Blue Voyage / Chill Wave: bầu mắt nhũ xanh, môi bóng, nhắm mắt, tay đưa gần mặt cầm hộp phấn; ảnh tham chiếu refs/rgt_26ss_chill_voyage__ref__model_look088_blue_voyage.jpg); hince-look-096 = look hồng cát biển. Áo trắng hoặc xanh nhạt, vòng cổ dây đen mặt vỏ sò; hậu cảnh bãi biển và mặt biển.",
+  "background": "Bầu trời xanh nhạt #E5F3FA với đường chân trời biển mảnh, cát trắng xám; mặt nước lấp lánh ánh nắng; làn sóng biển mượt trên cát be; bãi biển vắng với chiếc ghế xanh dương (Mood_1).",
+  "light": "Ánh sáng ban ngày sáng mát, bóng đổ dịu, điểm lóe trắng và tia sáng hình sao trên các cạnh bóng; không dùng ánh nắng hoàng hôn ấm.",
+  "props": "Vỏ sò (ảnh thật và nét vẽ line-art), tem thư, dấu bưu điện, giấy ghi chú xé rách, giấy ghi chú dán băng keo washi, dải phim, ảnh polaroid, bưu thiếp, túi lưới bạc."
+ },
+ "copy_voice": "Tiếng Việt ngắn gọn, giàu chất thơ về làn gió hè mát lành, ánh bạc trên sóng biếc, chuyến đi mùa hè và những kỷ niệm (vd. 'Làn gió hè mát lành, ánh bạc lấp lánh trên từng con sóng biếc'). Giữ tiếng Anh cho tên BST 'Chill Voyage', tên màu và các chữ nhỏ chủ đề du lịch trên sticker (SUMMER MEMORY, A PIECE OF SUMMER). Các dòng bán hàng viết HOA toàn bộ (MỞ BÁN CHÍNH THỨC 14.09, MUA 1 TẶNG 1).",
+ "do": [
+  "Dùng PNG chữ viết tay (script) gốc: màu trắng trên nền xanh đậm/ảnh, màu #679ABD hoặc 542C trên nền xanh trời nhạt.",
+  "Dựng nền từ dải chuyển sắc trời-biển-cát hoặc ảnh mặt biển lấp lánh / sóng vỗ bờ.",
+  "Thêm 2–4 vật trang trí sổ tay du lịch (tem thư, dấu bưu điện, sticker, giấy xé, cuộn phim) và vỏ sò; xoay nhẹ góc nghiêng tự nhiên.",
+  "Giữ toàn bộ chữ màu #679ABD hoặc trắng; dùng Constantia Italic cho dòng tiếng Việt và Be Vietnam Pro SemiBold in hoa cho các tab.",
+  "Đặt sản phẩm trên cát hoặc dưới nước cùng vỏ sò thật và đổ bóng nhẹ.",
+  "Cushion: hiển thị hộp phấn đóng với sticker vỏ sò bạc kích thước lớn; bông phấn đặt phía trước cùng bóng đổ mềm tông lạnh",
+  "Phấn mắt: đặt hộp phấn trên vệt phấn nghiền cùng màu trên nền trắng; tên shade dùng font serif xanh dương bên dưới dòng script nhỏ"
+ ],
+ "dont": [
+  "Không đặt chữ viết tay trắng trên nền trắng hoặc nền vô sắc sáng; không đặt chữ viết tay xanh trên nền tối hoặc nền xanh cùng độ sáng (BX_260416.pdf tr.4).",
+  "Không dùng tông màu hoàng hôn ấm, chữ đen hoặc đổ bóng nặng.",
+  "Không tự đổi màu logo sang màu ngoài bảng màu bộ sưu tập (theo [Q01] đã duyệt 26/11/2026: mặc định Color/White/Black; riêng banner chiến dịch Chill Voyage được phép phủ #679ABD khi độ tương phản ≥ 3:1).",
+  "Không nhồi nhét chi tiết: tối đa 4 vật thể scrapbook mỗi ảnh, tuyệt đối không che lên mặt mẫu hoặc nhãn sản phẩm",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không chép các dòng thông số/claim từ trang chi tiết (SPF, TOP1, %, tỷ lệ hài lòng) vào template",
+  "Không tự đổi màu logo sang màu ngoài bảng màu bộ sưu tập (theo [Q01] đã duyệt 26/11/2026: mặc định Color/White/Black; riêng banner chiến dịch Chill Voyage được phép phủ #679ABD khi độ tương phản ≥ 3:1)."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__deck_p01_cover.webp",
+   "shows": "Trang bìa hướng dẫn: chữ viết tay trắng trên ảnh sóng biển, tiêu đề dùng font Constantia Italic"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__deck_p02_lineup.webp",
+   "shows": "Danh sách bộ sưu tập (11 sản phẩm) và kiểu tab phân mục nền xanh dương đặc"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__deck_p03_moodboard.webp",
+   "shows": "Moodboard: mặt biển lấp lánh, chữ viết tay trắng, các ô ảnh, mẩu giấy xé ghi chú."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__deck_p04_keycopy_guide.webp",
+   "shows": "Quy tắc key copy: chữ chính trắng / chữ phụ 542C, nền nên dùng và cần tránh, font tham chiếu."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__deck_p05_keycopy_apply_a.webp",
+   "shows": "Vị trí đặt chữ viết tay trắng trên ảnh mẫu."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__deck_p06_keycopy_apply_b.webp",
+   "shows": "Chữ viết tay trắng + logo trắng trên ảnh mẫu/sản phẩm."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__deck_p07_unitbox_graphic.webp",
+   "shows": "Đồ họa vỏ hộp trên nền ảnh sóng biển; các bộ sản phẩm nắp vỏ sò cho Olive Young."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__deck_p08_sea_background.webp",
+   "shows": "Nền lấp lánh ánh biển cùng các biến thể mật độ sáng/đậm."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__deck_p09_graphic_sources.webp",
+   "shows": "8 nguồn đồ họa chính thức (vỏ sò, sticker, cuộn phim, dấu bưu điện, tem)."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__deck_p10_seeding_kit.webp",
+   "shows": "Bộ seeding kit: ảnh ghép memory-box, poster A3, túi, bưu thiếp kèm tem và dấu bưu điện."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__launch_bn_4x5.webp",
+   "shows": "Banner ra mắt Việt Nam kích thước 1200x1500."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__launch_sku_1x1.webp",
+   "shows": "Ảnh SKU 1:1 kèm huy hiệu vỏ sò, thiệp quà tặng và nền cát gợn sóng"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__bn_title_lockup.webp",
+   "shows": "Cụm tiêu đề: hiệu ứng lóe sáng + chữ viết tay #679ABD + dòng phụ tiếng Việt dùng Constantia Italic."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__shade_card_R037.webp",
+   "shows": "Thẻ màu R037 Chilling Rose"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__shade_card_R038.webp",
+   "shows": "Thẻ màu R038 Chilling Mauve"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__home_pc_banner.webp",
+   "shows": "Banner trang chủ PC hincevn 1920x600 (chữ viết tay bên trái, lưới quà tặng bên phải)"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__desc_01_hero.webp",
+   "shows": "Hero trang chi tiết: sản phẩm trong nước kèm tiêu đề dập nổi"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__desc_03_color_chart.webp",
+   "shows": "Bảng màu cả dòng có gắn nhãn NEW cho R037/R038."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__desc_05_point1.webp",
+   "shows": "Trang POINT 1: nhãn viên nang xanh dương, tiêu đề serif màu #689BBF, bộ sản phẩm đặt trên cát"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__desc_06_point2_water.webp",
+   "shows": "Trang POINT 2: bao bì sản phẩm trong nước trên nền #E8F6FE"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__owner_look_card.webp",
+   "shows": "Ví dụ 02: thẻ ICY BLUE SMOKY LOOK"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__owner_script_title.webp",
+   "shows": "Ví dụ 03: chữ viết tay trắng kèm hiệu ứng lấp lánh trên nền xanh dương"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__mood_concept_contact.webp",
+   "shows": "Mood_1-3, Mood_4, ảnh concept 1-3 và ảnh người mẫu look-096."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__mdg_desc_01_hero.webp",
+   "shows": "Hero MDG mô tả 01: tiêu đề dập nổi trên nền cát san hô."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__mdg_shade_card_09.webp",
+   "shows": "Thẻ màu MDG 09 Sand Kiss kèm nhãn PEARL."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__mdg_launch_sku_1x1.webp",
+   "shows": "SKU ra mắt MDG (artboard dùng chung)."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__se_desc_01_model_keycopy.webp",
+   "shows": "SE desc 01: người mẫu trang điểm mắt xanh dương, chữ viết tay trắng và dòng phụ tiếng Việt ở dưới"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__se_desc_02_hero.webp",
+   "shows": "SE desc 02: 3 hộp phấn trên nền biển lấp lánh kèm tiêu đề dập nổi"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__se_desc_03_shades.webp",
+   "shows": "SE desc 03: ảnh cận cảnh mắt gắn nhãn NEW"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__se_shade_card_sand_vibe.webp",
+   "shows": "Thẻ màu trắng SE Sand Vibe"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__se_shade_card_blue_voyage.webp",
+   "shows": "Thẻ SE Blue Voyage NEW (nền giấy xám)"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__tdrb_launch_sku_1x1.webp",
+   "shows": "SKU ra mắt TDRB (artboard dùng chung)."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__tdrb_shade_card_split_TP005.webp",
+   "shows": "Thẻ chia đôi TDRB TP005."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__ssmc_desc_01_hero.webp",
+   "shows": "Trang mô tả SSMC 01 hero."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__ssmc_desc_06_shade_grid.webp",
+   "shows": "Trang mô tả SSMC 06 với lưới 6 màu."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__ssmc_shade_card_white_15.webp",
+   "shows": "Thẻ nền trắng SSMC 15 Rosy."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__ssmc_shade_card_split_15.webp",
+   "shows": "Thẻ chia đôi SSMC 15 Rosy."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__ssmc_launch_sku_1x1.webp",
+   "shows": "SKU ra mắt SSMC."
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__cmpc_shade_card_white_17.webp",
+   "shows": "Thẻ trắng CMPC 17 Light"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__cmpc_shade_card_split_17.webp",
+   "shows": "Thẻ chia đôi CMPC 17 Light"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__cmpc_launch_sku_1x1.webp",
+   "shows": "SKU ra mắt CMPC"
+  },
+  {
+   "file": "refs/rgt_26ss_chill_voyage__ref__model_look088_blue_voyage.webp",
+   "shows": "Ảnh chân dung concept look-088 (SE Concept Shot ..._look-088__model__6ab86a6befc74edf87ae.jpg); khung thẻ look tạm, đang chờ xác nhận bản quyền"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering chill_voyage_script (679abd)",
+    "element tab_ribbon",
+    "element starburst_flare",
+    "brand logo Color",
+    "texture white_sand",
+    "texture water_ripple",
+    "element postage_stamp",
+    "element postmark_stamp",
+    "element torn_paper_label",
+    "element shell_stickers",
+    "product R037 / R038"
+   ],
+   "for_lines": [
+    "rgt",
+    "mdg",
+    "tdrb"
+   ],
+   "note": "Dòng thỏi/tuýp: thay 2 ảnh PNG sản phẩm và chú thích (MDG 09/10, TDRB TP001/TP005 dáng thon hơn: rộng 150-200)."
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "texture sea_sparkle",
+    "lettering chill_voyage_script (white)",
+    "element starburst_flare",
+    "brand logo white",
+    "element film_strip",
+    "element oval_scalloped_sticker",
+    "element lined_note_card",
+    "element shell_line_icons",
+    "product R037 / R038",
+    "caption plate = element gift_card spec in CSS (white, 5px gradient stroke) + shade chip"
+   ],
+   "for_lines": [
+    "rgt",
+    "mdg",
+    "se",
+    "tdrb",
+    "ssmc",
+    "cmpc"
+   ],
+   "note": "Áp dụng mọi dòng: thay 2 ảnh sản phẩm (rộng 362), chip màu (mã HEX) và chú thích; phần trang trí scrapbook giữ dưới tọa độ y 1248."
+  },
+  {
+   "id": "look_card_4x5",
+   "format": "4x5",
+   "html": "templates/look_card_4x5.html",
+   "uses": [
+    "layout look_card_4x5",
+    "element look_card_tab (CSS)",
+    "texture white_sand (paper grain)",
+    "product se_blue_voyage (EYE)",
+    "product mdg_10_sand_pink (LIP)",
+    "product hmc_09_bubble (CHEEK)",
+    "ref model_look088_blue_voyage (placeholder)"
+   ]
+  },
+  {
+   "id": "feed_4x5_cushion",
+   "format": "4x5",
+   "html": "templates/feed_4x5_cushion.html",
+   "for_lines": [
+    "ssmc",
+    "cmpc"
+   ],
+   "uses": [
+    "layout hero_desc_cushion_1x1 (re-set 4:5)",
+    "brand logo Color",
+    "lettering chill_voyage_script (679abd)",
+    "texture white_sand",
+    "element shell_stickers_on_lid",
+    "element cushion_puff",
+    "element starburst_flare",
+    "element shell_stickers",
+    "shade chips (facts hex)"
+   ],
+   "note": "Pink Cushion: dùng product__cmpc_compact_shell_stickers + cmpc_puff, tiêu đề 'Cover Master / Pink Cushion', 4 chip màu 17 Light #F1D0B1, 21 Pure Ivory #ECC6A1, 22 Natural #E8C4A0, 23 Beige #D6B290."
+  },
+  {
+   "id": "feed_4x5_eyeshadow",
+   "format": "4x5",
+   "html": "templates/feed_4x5_eyeshadow.html",
+   "for_lines": [
+    "se"
+   ],
+   "uses": [
+    "layout shade_card_eyeshadow_1x1 + hero_desc_eyeshadow_1x1 title",
+    "brand logo Color",
+    "lettering chill_voyage_script (679abd)",
+    "element crushed_powder_swatch (3)",
+    "product se_blue_voyage / se_sand_vibe / se_chill_wave",
+    "element shell_stickers"
+   ]
+  }
+ ],
+ "product_type": "lip tint, lip gloss, eyeshadow, radiance balm stick, cushion foundation, cream blush",
+ "product_type_by_line": {
+  "rgt": "lip tint",
+  "mdg": "lip gloss",
+  "se": "eyeshadow (single pan, 2-tone)",
+  "tdrb": "radiance balm stick (cheek/highlight)",
+  "ssmc": "cushion foundation",
+  "cmpc": "cushion foundation",
+  "hmc": "cream-to-powder blush (half-moon compact)"
+ },
+ "use_when": "Thiết kế ảnh/video cho bộ sưu tập hè 26' Chill Voyage của hince (vỏ xanh watery, vỏ sò, biển - cát, tem thư): Raw Glow Gel Tint R037/R038, Mirror Dew Gloss 09/10, Single Eyeshadow Blue Voyage/Sand Vibe/Chill Wave, True Dimension Radiance Balm TP001/TP005, Second Skin Mesh Matte Cushion 13-23 và Cover Master Pink Cushion 17-23, Half-Moon Cheek 08/09 bản Chill Voyage; đọc LINE.md của dòng trước.",
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Pretendard (PSD tabs, fine print) is not in font_catalog: Be Vietnam Pro is used as substitute. OK?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Script fonts FilmotypeYale / ViktorScript are not installed (named only as references on BX p4). Substitute DFVN Indulge Script chosen by eye (alternative SVN-HC Yellowtail) - owner to approve.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Brief said the Chill Voyage SKU PSDs use MyriadPro and AppleGothic: in the visible text runs of both RGT PSDs (BN_1409, SKU_1409) only Constantia, Constantia-Italic, PretendardVariable (Regular/Medium/SemiBold/Bold) and TimesNewRomanPS (digits) appear; MyriadPro / AppleGothic / Gulim / Akkurat are probably defaults inside smart objects.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Fonts of the flattened PNGs are by eye only: desc 01 'Raw Glow Gel Tint' embossed title (v1: Constantia-Italic; might be another serif italic), desc POINT headlines, shade-card code/name, look card tab and labels.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Look card (owner example 02) is not in the local SYNDICATION files; web notes point to hince.co.kr/about/look/Chill_Voyage.html (Look 1 Blue Voyage - icy blue smoky; Look 2 Sand Vibe - sandy rose). Original file / fonts needed.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "PANTONE 542C: deck swatch renders #77ACD4, the 542C lettering PNG measures #71A6CA, VN launch files tint everything #679ABD. Which hex is official for new VN designs?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Stacked script (badge) exists only at 114x94 px; a larger original is needed for bigger badges.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "The 2 textures are downscaled to 2400 px (originals 5442x3508 and 5662x3855 CMYK). Need full-size RGB?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "R037 hex: catalog #C47A75 vs shade-card band #C07470; R038 catalog #D5838F vs band #D17E8A. Catalog hex used in 'shades'.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "The Nukki 'box_chill_voyage' is filed as shade-unconfirmed (blue box, no shade text visible).",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "SKU folder has hince_Raw_Glow_Gel_Tint_Chill_Voyage_SKU_R031.jpg / _R032.jpg, but R031 Vague / R032 Dim Allure belong to ON MUTE Collection in facts.json (white pack) - misnamed files? Not used here.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Odd Spring (tag hince:odd_spring, 2 PDFs in Half-Moon Cheek/Extra): internal shoot-plan decks 'Odd Spring Edition' (product 'Total 19컷', model 'Edition Model', dated 26/12/23), mood: dreamy, slightly unfamiliar, mysterious spring; web notes: ODD SPRING Edition 2026, key colour 'ODD ROSE', dot pattern + bright yellow limited pack. It is a separate collection, not in facts.json (RGT 'R034 ODD ROSE' also not in facts) - no unit made. Add to the catalog?",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Promo dates in the sources (MỞ BÁN 14.09, hidden '14.09 - 06.10' badge layer, Olive Young 2606 sets) are campaign-specific: confirm before reuse.",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Logo: sources tint the logotype #679ABD (launch BN) and #9BC1DA (SE SKU); brand master has no such file, so templates use Color (#A46C68) on light and White on photo. Owner: allow a Chill Voyage blue logo?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Single Eyeshadow shades have no code in facts.json or the TSV (code \"\").",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Cushion Nukki (SSMC closed compact + puff, all 3 CMPC files) are filed shade-unconfirmed; the closed lid is identical for every shade. Which file belongs to which shade?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "CMPC SKU file '..._23_SAND.png' shows '23 BEIGE' (catalog 23 Beige); CMPC 15 Fair (core) cards sit in the Chill Voyage folder: core or limited pack?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "No foundation smear/dollop cut-out and no loose shell-sticker file for cushions; PEARL tag not extracted.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Split shade card (TDRB/SSMC/CMPC _01) and white cushion card look like line-wide templates: line unit owners to confirm.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Look card: placeholder photo is concept look-088 (Concept Shot ..._look-088__model__6ab86a6befc74edf87ae.jpg), usage rights pending owner approval.",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Half-Moon Cheek 08 Dolce / 09 Bubble: facts.json has no hex (shades use the median of the Nukki textures); Nukki has both a coloured compact and a white-case compact filed Chill Voyage: which is the limited pack? HMC Chill Voyage Description/SKU pages not analysed for layouts (no HMC-specific template).",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Blue Voyage has no hex in facts.json.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (26' Chill Voyage): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lettering script 'Chill Voyage' (tùy chỉnh từ FilmotypeYale + ViktorScript): màu trắng trên nền biển sâu/ảnh chụp.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #6E9EC0 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (26' Chill Voyage): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (26' Chill Voyage): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (26' Chill Voyage): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

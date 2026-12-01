@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Cover Master Pink Cushion story 9x16</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* hince Cover Master Pink Cushion (line) - hero 1080x1920, layout hero_lettering_4x5 + ig_story_stack (data.json).
+     Content inside x 120-888, y 288-1248 (src2/_shared/FORMATS.json), axis x = 504.
+     Ground: near-white #FAF6F5 at the top (logo + lettering contrast) fading into the silk pink texture;
+     lower third = cropped floating compacts (decor, as in the VN IG story 250720). */
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-SemiBold.ttf"); font-weight: 600; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1920px; overflow: hidden;
+       background:
+         linear-gradient(180deg, rgba(250,246,245,0.94) 0%, rgba(250,246,245,0.82) 42%, rgba(250,246,245,0) 72%),
+         url("../assets/cmpc__texture__silk_pink_gradient_4x5.webp") center / cover no-repeat,
+         #EFC3C8; }
+  .abs { position: absolute; }
+  .d1 { left: -150px; top: 1340px; width: 640px; transform: rotate(-14deg); }
+  .d2 { left: 560px; top: 1480px; width: 760px; transform: rotate(12deg); }
+  .logo { left: 444px; top: 324px; width: 121px; }
+  .lettering { left: 184px; top: 384px; width: 640px; }
+  .kicker { left: 120px; width: 768px; top: 540px; text-align: center; color: #363636;
+            font: 600 43.2px/1.2 "Noto Sans"; letter-spacing: -0.02em; }
+  .head { left: 120px; width: 768px; top: 596px; text-align: center; color: #363636;
+          font: 600 97.2px/1.1 "Noto Sans"; letter-spacing: -0.02em; }
+  .prod { left: 316px; top: 726px; height: 520px; }  /* key product >= 320 px wide (376) */
+  .new { left: 640px; top: 760px; width: 160px; }
+
+html{overflow:hidden;background:#FFFFFF;}
+</style>
+</head>
+<body>
+<div class="c">
+  <img class="abs d1" src="../assets/cmpc__product__00_closed_front.webp" alt="">
+  <img class="abs d2" src="../assets/cmpc__product__00_closed_side.webp" alt="">
+  <img class="abs logo" src="../../../brand/assets/brand__logo__logotype_color.webp" alt="hince">
+  <img class="abs lettering" src="../assets/cmpc__lettering__cover_master_pink_cushion_h_pink.webp" alt="COVER MASTER Pink Cushion">
+  <div class="abs kicker">Yếu tố cốt lõi của cushion:</div>
+  <div class="abs head">ĐỘ CHE PHỦ</div>
+  <img class="abs prod" src="../assets/cmpc__product__00_open_with_puff.webp" alt="Cover Master Pink Cushion">
+  <img class="abs new" src="../assets/cmpc__element__pill_moi.webp" alt="MỚI">
+</div>
+</body>
+</html>

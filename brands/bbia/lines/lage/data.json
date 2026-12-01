@@ -1,0 +1,1123 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "lage",
+ "name": "BBIA Last Auto Gel Eyeliner",
+ "product_type": "gel eyeliner pencil",
+ "catalog": "BBIA/bbia_last_auto_gel_eyeliner",
+ "use_when": "Thiết kế ảnh/video cho BBIA Last Auto Gel Eyeliner bản core (01 Noir … 15 Salmon Beige, gồm 10 Wedding Peach) — hệ studio sáng + chiến dịch 'Cat or Rabbit? CABBIT?'. Edition riêng: Cool Nude → ed_cool_nude, AI → ed_ai, Watercolor → ed_watercolor, Cafe;in → og_cafe_in; bản Slim → lages.",
+ "aliases": [
+  "BBIA Last Auto Gel Eyeliner",
+  "Last Auto Gel Eyeliner",
+  "Auto Gel Eyeliner",
+  "gel eyeliner BBIA",
+  "kẻ mắt gel BBIA",
+  "chì kẻ mắt gel BBIA",
+  "kẻ mắt dạng gel",
+  "LAGE",
+  "last gel eyeliner",
+  "auto gel liner",
+  "BBIA eyeliner",
+  "Cat or Rabbit",
+  "CABBIT",
+  "CABBIT?",
+  "mắt mèo hay mắt thỏ",
+  "라스트 오토 젤 아이라이너",
+  "삐아 젤 아이라이너",
+  "01 Noir",
+  "02 Jazz",
+  "03 Rose Brown",
+  "04 Mellow Brown",
+  "05 Soul Brown",
+  "06 Choco Mousse",
+  "07 Rose Burn",
+  "08 Angel",
+  "09 Rose Gold",
+  "10 Wedding Peach",
+  "11 Linen Beige",
+  "12 Cream Beige",
+  "13 Peanut Beige",
+  "14 Almond Beige",
+  "15 Salmon Beige",
+  "noir",
+  "jazz",
+  "wedding peach",
+  "linen beige",
+  "salmon beige"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Noir",
+   "hex": "#161616",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[01] (catalog)",
+   "sku_bar": "#2D2B2C"
+  },
+  {
+   "code": "02",
+   "name": "Jazz",
+   "hex": "#392A21",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[02] (catalog)",
+   "sku_bar": "#3C2821"
+  },
+  {
+   "code": "03",
+   "name": "Rose Brown",
+   "hex": "#7B5249",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[03] (catalog)",
+   "sku_bar": "#8F4E48"
+  },
+  {
+   "code": "04",
+   "name": "Mellow Brown",
+   "hex": "#644136",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[04] (catalog)",
+   "sku_bar": "#75503D"
+  },
+  {
+   "code": "05",
+   "name": "Soul Brown",
+   "hex": "#795242",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[05] (catalog)",
+   "sku_bar": "#AF725D"
+  },
+  {
+   "code": "06",
+   "name": "Choco Mousse",
+   "hex": "#734B42",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[06] (catalog)",
+   "sku_bar": "#885945"
+  },
+  {
+   "code": "07",
+   "name": "Rose Burn",
+   "hex": "#844D40",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[07] (catalog)",
+   "sku_bar": "#8F4E48"
+  },
+  {
+   "code": "08",
+   "name": "Angel",
+   "hex": "#F0CCC6",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[08] (catalog)",
+   "sku_bar": "#FBD8D4"
+  },
+  {
+   "code": "09",
+   "name": "Rose Gold",
+   "hex": "#C48B63",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[09] (catalog)",
+   "sku_bar": "#F4CDAC"
+  },
+  {
+   "code": "10",
+   "name": "Wedding Peach",
+   "hex": "#DDAE9A",
+   "hex_from": "sampled: median pencil body of both Nukki 10-wedding-peach PNGs (#DEAF9B / #DBAD98); catalog has no hex (facts.json row added 26/11)",
+   "sku_bar": "#DB9F85"
+  },
+  {
+   "code": "11",
+   "name": "Linen Beige",
+   "hex": "#E6CBBF",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[11] (catalog)",
+   "sku_bar": "#FFE0D5"
+  },
+  {
+   "code": "12",
+   "name": "Cream Beige",
+   "hex": "#D4A789",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[12] (catalog)",
+   "sku_bar": "#F4D5B6"
+  },
+  {
+   "code": "13",
+   "name": "Peanut Beige",
+   "hex": "#C5AA98",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[13] (catalog)",
+   "sku_bar": "#B79A88"
+  },
+  {
+   "code": "14",
+   "name": "Almond Beige",
+   "hex": "#A68580",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[14] (catalog)",
+   "sku_bar": "#C59A94"
+  },
+  {
+   "code": "15",
+   "name": "Salmon Beige",
+   "hex": "#F4C3A4",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[15] (catalog)",
+   "sku_bar": "#FDD6B9"
+  }
+ ],
+ "story": "Last Auto Gel Eyeliner là chì kẻ mắt dạng gel vặn tự động của BBIA, thân bút mảnh cùng màu với ruột, chữ BBIA trắng dọc thân. Bản core 15 màu từ đen, nâu tới beige/hồng nhạt. Không có trang Description core: hình ảnh dựa vào ảnh concept studio (bút xếp hàng, đặt chéo, tỏa hình sao, nét vẽ thử) và chiến dịch 'Cat or Rabbit? CABBIT?' (2023, video 230104) — chữ bong bóng trắng/chrome, sticker mèo/thỏ ảnh thật, quầng airbrush hồng đất quanh người mẫu.",
+ "mood_keywords": [
+  "Studio tối giản",
+  "vui tươi, tinh nghịch",
+  "Mắt mèo",
+  "mắt thỏ ửng hồng",
+  "Hồng hoa hồng dịu",
+  "ánh kim chrome",
+  "dàn sản phẩm (line-up)"
+ ],
+ "signature": [
+  "Chữ 'Cat or Rabbit / CABBIT?' bong bóng (NectarineDEMO + KlenderDEMO): bản trắng viền xám đặt trên ảnh/quầng hồng, bản chrome 3D (PNG) trên nền sáng",
+  "Sticker mèo/thỏ ảnh thật cắt viền trắng mềm (9 con: mèo mướp, mèo xám, mèo đen con, thỏ trắng, thỏ cam, thỏ tai cụp…) đặt ở góc khung",
+  "Quầng airbrush hồng đất #AC8482 mờ dần ra trắng quanh người mẫu/chữ, nền studio trắng xám có bậc tường",
+  "Ảnh sản phẩm: bút đứng xếp hàng đủ dải màu trên gradient xám xanh #AFB2C3 → #F3F3F5; bút đặt chéo / tỏa hình sao kèm nét vẽ thử trên trắng #F9F9F9",
+  "SKU e-com mẫu chung BBIA: lockup official store, cặp bút (nắp/không nắp) + nét vẽ thử bên trái, thanh nhãn màu của shade + ảnh mắt bên phải",
+  "Dòng chữ chạy nhỏ 'CAT OR RABBIT CABBIT …' caps Helvetica Bold dưới chữ chính"
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Concept Shot/BBIA_Last_Auto_Gel_Eyeliner_Concept_Product_Graphic_source_cat_or_rabbit_cabbit_2D.psd",
+   "what": "CABBIT? lettering type layers (fonts, sizes) → research/_psd/BBIA/to_Gel_Eyeliner_Concept_Product_Graphic_source_cat_or_rabbit_cabbit_2D_e14874"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Concept Shot/BBIA_Last_Auto_Gel_Eyeliner_Concept_Product_Graphic_source_cat_or_rabbit_cabbit_3D.png",
+   "what": "chrome 3D CABBIT? lettering (transparent PNG 3840×2160)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Concept Shot/BBIA_Last_Auto_Gel_Eyeliner_Concept_Product_Graphic_source_cabbit_stickers_1.psd",
+   "what": "cat/rabbit photo stickers, layer '레이어 1' (colour) read with psd-tools; '레이어 2' is a grey halftone copy"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Concept Shot/*Graphic_source_230104_*.mp4",
+   "what": "4 campaign videos 2160×2700 (CAT 01/02, RABBIT 01/02): model + lettering + stickers + rose halo; frames taken as refs"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Concept Shot/BBIA_Last_Auto_Gel_Eyeliner_Concept_Product_01–15.jpg, Model_14–19.jpg",
+   "what": "studio product stills and model shots; colour samples of grounds"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/SKU/BBIA_Last_Auto_Gel_Eyeliner_01_NOIR … 15_SALMON_BEIGE_SKU_Single_SKU.jpg",
+   "what": "e-com single SKU per shade: label bar colour + geometry"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki (30 core PNG, no-collection)",
+   "what": "per shade: pencil tip out + capped"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Swatch",
+   "what": "BEFORE/AFTER eye, warm/cool tone eye makeup"
+  },
+  {
+   "file": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json",
+   "what": "15 core shades (10 Wedding Peach added 26/11, no hex), Kẻ mắt dạng gel, 0.3g"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#AC8482",
+   "from": "CABBIT video frame 230104__CAT_01 @2s, airbrush halo right of model (deepest point)",
+   "use": "Vầng sáng airbrush mờ dần sang trong suốt"
+  },
+  {
+   "role": "nền",
+   "hex": "#F9F9F9",
+   "from": "Concept_Product_04.jpg corners",
+   "use": "nền studio trắng cho bút chì đan chéo + nét vẽ tay"
+  },
+  {
+   "role": "nền",
+   "hex": "#F6F6F6",
+   "from": "Concept_Product_09.jpg top-left",
+   "use": "Ảnh tĩnh nền tia sáng (starburst)"
+  },
+  {
+   "role": "nền",
+   "hex": "#AFB2C3",
+   "from": "Concept_Product_02.jpg top-left (line-up)",
+   "use": "Đỉnh gradient xám xanh"
+  },
+  {
+   "role": "nền",
+   "hex": "#F3F3F5",
+   "from": "Concept_Product_02.jpg bottom",
+   "use": "Đáy chuyển sắc xám xanh / nền template"
+  },
+  {
+   "role": "nền",
+   "hex": "#8F95A4",
+   "from": "Concept_Product_06.jpg bottom corners",
+   "use": "Đầu tối của dải gradient xám sau hai cây chì bắt chéo"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1E4EE",
+   "from": "Concept_Product_11.jpg top-left",
+   "use": "nền hồng lilac (chưa xác nhận phiên bản, xem mục đang mở)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2D2D2D",
+   "from": "brand master typography (no core Description exists)",
+   "use": "Tiêu đề chính và dải chữ chạy tiếng Việt"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#2D2B2C",
+   "from": "SKU 01_NOIR label bar [550,325,861,374]",
+   "use": "Thanh nhãn 01 (chữ trắng)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#DB9F85",
+   "from": "SKU 10_WEDDING_PEACH label bar rows y328–372",
+   "use": "Thanh nhãn 10 (file gốc dùng chữ trắng; kit dùng #2D2B2C)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#161616",
+   "from": "facts.json 01 Noir",
+   "use": "01"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#DDAE9A",
+   "from": "Nukki 10-wedding-peach body sample",
+   "use": "10"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F4C3A4",
+   "from": "facts.json 15 Salmon Beige",
+   "use": "15"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Line-up studio xám xanh",
+   "stops": [
+    [
+     "#AFB2C3",
+     0
+    ],
+    [
+     "#F3F3F5",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Concept_Product_02.jpg (top → bottom)"
+  },
+  {
+   "name": "Quầng sáng airbrush hồng rose",
+   "stops": [
+    [
+     "#AC8482",
+     0
+    ],
+    [
+     "#AC8482",
+     45
+    ],
+    [
+     "#FFFFFF",
+     100
+    ]
+   ],
+   "angle": 0,
+   "type": "radial",
+   "from": "CABBIT video frames (halo behind model, soft edge)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Chữ hiển thị CABBIT",
+   "font_original": "NectarineDEMO-Regular",
+   "font_kit": "PNG only (lettering cabbit_white / cabbit_chrome); typed fallback Nunito ExtraBold",
+   "font_kit_file": "fonts/Nunito-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 318,
+   "tracking": -70,
+   "leading": 0.8,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "white fill + thin grey outline, soft outer glow (Screen 30%, 9 px); 'C' 1.29× the other letters, '?' 1.21×",
+   "sample": "CABBIT?",
+   "from": "cabbit_2D PSD type layers: C 372 px, a/b/b/i/t 288 px, ? 349 px on 1920×1080; word ≈83% of frame width in the 2160×2700 videos → ×1.10 at 1080 wide",
+   "note": "Quyết định B2: chỉ dùng PNG/SVG lettering gốc cho chữ CABBIT; chữ gõ tiếng Việt dùng Nunito ExtraBold / Comfortaa Bold."
+  },
+  {
+   "role": "Dòng dẫn nhập \"Cat or Rabbit\"",
+   "font_original": "KlenderDEMO-Regular",
+   "font_kit": "PNG only (inside cabbit lettering); typed fallback Comfortaa Bold",
+   "font_kit_file": "fonts/Comfortaa-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 87,
+   "tracking": -70,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "sits on top of 'abbit', overlapping the cap of C",
+   "sample": "Cat or Rabbit",
+   "from": "cabbit_2D PSD layer 'Cat or Rabbit' 83.2 px × scale 0.945 @1920 canvas → ×1.10",
+   "note": "Quyết định B2: chỉ dùng PNG/SVG lettering gốc cho chữ CABBIT; chữ gõ tiếng Việt dùng Nunito ExtraBold / Comfortaa Bold."
+  },
+  {
+   "role": "Dải chữ chạy (Ticker)",
+   "font_original": "HelveticaNeueLTStd-Bd",
+   "font_kit": "Roboto Bold",
+   "font_kit_file": "fonts/Roboto-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#2D2D2D",
+   "effects": "one repeating line under the lettering",
+   "sample": "CAT OR RABBIT CABBIT CAT OR RABBIT CABBIT",
+   "from": "cabbit_2D PSD layer '기본영어폰트' 20 px caps @1920 → ×1.10"
+  },
+  {
+   "role": "Nhãn mã SKU",
+   "font_original": "RobotoCondensed-Bold (shared BBIA SKU template)",
+   "font_kit": "Roboto Bold Condensed",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "centred on the shade-coloured bar 336×53 @1080; kit: #2D2B2C text on light bars (08–15 except 13/14)",
+   "sample": "10 WEDDING PEACH",
+   "from": "SKU 01_NOIR text rows y341–358 (cap 18 px @1000), bar [550,325,861,374]"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "none in core sources",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 56,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "centred; story: 2 lines (kit minimum 56 px for story headlines), feed: 52 px one line",
+   "sample": "Mắt mèo hay mắt thỏ?",
+   "from": "brand master 'headline VN' (60 px) — core line has no Description"
+  },
+  {
+   "role": "Nội dung tiếng Việt",
+   "font_original": "none in core sources",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 0,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Nét mảnh sắc như mắt mèo, hay mềm tròn như mắt thỏ",
+   "from": "brand master 'body'"
+  },
+  {
+   "role": "Mã màu dưới cây chì",
+   "font_original": "none (template choice, follows SKU label font)",
+   "font_kit": "Roboto Bold Condensed",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#2D2B2C",
+   "effects": "centred under each pencil of a line-up",
+   "sample": "10",
+   "from": "SKU label role (RobotoCondensed-Bold) applied to the Concept_Product_02 line-up"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "cabbit_white",
+   "text": "Cat or Rabbit CABBIT?",
+   "desc": "Chữ bong bóng 'CABBIT?' màu trắng viền xám mảnh, dòng nhỏ 'Cat or Rabbit' bên trên; đọc rõ trên ảnh, quầng hồng hoặc xám trung tính, không đặt trên nền trắng trơn.",
+   "asset": "assets/lage__lettering__cabbit_white.webp",
+   "variants": [],
+   "font_original": "NectarineDEMO-Regular + KlenderDEMO-Regular",
+   "recipe": "PNG 816×298 (ghép từ 8 lớp chữ xuất ra đúng vị trí trong PSD). Gõ chữ thay thế: Nunito ExtraBold 318 px 'CABBIT?' (chữ C 410 px), phía trên là Comfortaa Bold 87 px 'Cat or Rabbit', màu trắng, -webkit-text-stroke 2px #BDBDBD.",
+   "ai_prompt": "Puffy rounded bubble letters 'CABBIT?' in white with a thin grey outline, small bubbly 'Cat or Rabbit' on top, playful Y2K beauty campaign style.",
+   "when": "Key visual trên ảnh model hoặc quầng airbrush hồng.",
+   "dont": [
+    "Không đặt trên nền trắng trơn khi không có hiệu ứng vầng sáng (halo).",
+    "Không tự ý đổi màu."
+   ],
+   "svg": "assets/lage__lettering__cabbit_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 64 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "cabbit_chrome",
+   "text": "Cat or Rabbit CABBIT?",
+   "desc": "Cùng chữ đó thể hiện dạng 3D liquid-chrome với bóng đổ mềm, định dạng PNG nền trong suốt.",
+   "asset": "assets/lage__lettering__cabbit_chrome.webp",
+   "variants": [],
+   "font_original": "NectarineDEMO + KlenderDEMO, dựng 3D",
+   "recipe": "PNG 2400×939 cắt gọn từ file nguồn 3D. Không có phương án gõ chữ thay thế (bắt buộc dùng bản render).",
+   "ai_prompt": "Liquid chrome 3D bubble letters 'CABBIT?' with 'Cat or Rabbit' on top, silver reflections, transparent background.",
+   "when": "Nền sáng (studio trắng/xám), end card",
+   "dont": [
+    "Không đặt trên nền ảnh nhiều chi tiết (dễ bị mất nét viền).",
+    "Không kéo giãn"
+   ],
+   "svg": "assets/lage__lettering__cabbit_chrome.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 509 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "rose_halo",
+   "name": "Quầng sáng airbrush sắc hồng rose",
+   "type": "shape",
+   "asset": "assets/lage__element__spec_rose_halo.webp",
+   "desc": "Vệt phủ hồng đất dịu phía sau người mẫu hoặc cụm chữ, chuyển mờ dần sang trắng.",
+   "spec": "radial-gradient #AC8482 opacity 55–90% → trong suốt, bán kính 300–520 px @1080; 1–2 điểm mỗi khung, đặt lệch tâm",
+   "when": "Key visual CABBIT, story/feed",
+   "placement": "Phía sau chữ thiết kế hoặc ở các góc khung",
+   "from": "CABBIT video frames",
+   "svg": "assets/lage__element__spec_rose_halo.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "sticker_cat_tabby",
+   "name": "Sticker: mèo mướp",
+   "type": "sticker",
+   "asset": "assets/lage__element__sticker_cat_tabby.webp",
+   "desc": "Ảnh tách nền có viền trắng mềm.",
+   "spec": "Kích thước gốc 276×496; chỉ sử dụng ở kích thước ≤ kích thước gốc",
+   "when": "Các bố cục CABBIT",
+   "placement": "Tại các góc khung, đặt tựa trên mép dưới",
+   "from": "cabbit_stickers_1.psd 레이어 1",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_cat_white_lying",
+   "name": "Sticker: mèo trắng nằm",
+   "type": "sticker",
+   "asset": "assets/lage__element__sticker_cat_white_lying.webp",
+   "desc": "Ảnh cắt nền.",
+   "spec": "native 299×317",
+   "when": "Các bố cục CABBIT",
+   "placement": "corners",
+   "from": "cabbit_stickers_1.psd 레이어 1",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_cat_grey",
+   "name": "Sticker: mèo xám ngồi",
+   "type": "sticker",
+   "asset": "assets/lage__element__sticker_cat_grey.webp",
+   "desc": "Ảnh tách nền (chú mèo đen trong các video CAT).",
+   "spec": "native 226×444",
+   "when": "Các bố cục CABBIT",
+   "placement": "Cạnh người mẫu, sát mép dưới",
+   "from": "cabbit_stickers_1.psd 레이어 1; video CAT_02",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_kitten_black",
+   "name": "Sticker: mèo con đen",
+   "type": "sticker",
+   "asset": "assets/lage__element__sticker_kitten_black.webp",
+   "desc": "Ảnh cắt nền.",
+   "spec": "native 305×366",
+   "when": "Các bố cục CABBIT",
+   "placement": "corners",
+   "from": "cabbit_stickers_1.psd 레이어 1",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_rabbit_white",
+   "name": "Sticker: thỏ trắng",
+   "type": "sticker",
+   "asset": "assets/lage__element__sticker_rabbit_white.webp",
+   "desc": "Ảnh tách nền (chú thỏ trong các video RABBIT).",
+   "spec": "native 327×544",
+   "when": "Các bố cục CABBIT",
+   "placement": "vùng vai/góc ảnh người mẫu",
+   "from": "cabbit_stickers_1.psd 레이어 1; video RABBIT_01",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_rabbit_black_white",
+   "name": "Sticker: thỏ đen trắng",
+   "type": "sticker",
+   "asset": "assets/lage__element__sticker_rabbit_black_white.webp",
+   "desc": "Ảnh cắt nền.",
+   "spec": "native 269×348",
+   "when": "Các bố cục CABBIT",
+   "placement": "corners",
+   "from": "cabbit_stickers_1.psd 레이어 1",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_rabbit_orange",
+   "name": "Sticker: thỏ cam đứng",
+   "type": "sticker",
+   "asset": "assets/lage__element__sticker_rabbit_orange.webp",
+   "desc": "Ảnh cắt nền.",
+   "spec": "native 272×552",
+   "when": "Các bố cục CABBIT",
+   "placement": "corners",
+   "from": "cabbit_stickers_1.psd 레이어 1",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_rabbit_fluffy",
+   "name": "Sticker: thỏ trắng bông xù",
+   "type": "sticker",
+   "asset": "assets/lage__element__sticker_rabbit_fluffy.webp",
+   "desc": "Ảnh cắt nền.",
+   "spec": "native 336×441",
+   "when": "Các bố cục CABBIT",
+   "placement": "corners",
+   "from": "cabbit_stickers_1.psd 레이어 1",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_rabbit_lop",
+   "name": "Sticker: thỏ tai cụp nằm",
+   "type": "sticker",
+   "asset": "assets/lage__element__sticker_rabbit_lop.webp",
+   "desc": "Ảnh cắt nền.",
+   "spec": "native 501×450",
+   "when": "Các bố cục CABBIT",
+   "placement": "Mép dưới",
+   "from": "cabbit_stickers_1.psd 레이어 1",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sku_label_bar",
+   "name": "Thanh nhãn SKU (theo màu shade)",
+   "type": "pill",
+   "asset": "assets/lage__element__spec_sku_label_bar.webp",
+   "desc": "Thanh màu đúng sắc độ của sản phẩm kèm mã + tên chữ in hoa condensed, đặt phía trên ảnh mắt (template e-com dùng chung của BBIA).",
+   "spec": "@1080 khung vuông: thanh 336×53 tại (594, 351); ảnh mắt 337×236 bên dưới tại y 418; cặp chì kẻ x 286–381, y 175–891 kèm nét quệt màu phía sau; cụm logo bbia__logo__lockup_official_store_black.png ở trên cùng y 54–109. Màu thanh: shades[].sku_bar",
+   "when": "Ảnh SKU đơn trên sàn TMĐT, chip màu",
+   "placement": "Cột bên phải",
+   "from": "SKU singles 01–15 @1000: bar [550,325,861,374], eye [550,387,862,606]",
+   "svg": "assets/lage__element__spec_sku_label_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "swatch_scribble",
+   "name": "Nét vẽ swatch nguệch ngoạc",
+   "type": "texture",
+   "asset": "assets/lage__element__spec_swatch_scribble.webp",
+   "desc": "Nét zích zắc vẽ tay phóng khoáng đúng màu gel đặt sau hoặc bên cạnh cây chì.",
+   "spec": "Nét stroke 4–6 px @1080 theo mã HEX của màu son, dạng zíc-zắc tự nhiên 250–400 px; không xuất PNG sẵn — vẽ tay bằng brush hoặc tách từ ảnh SKU",
+   "when": "Ảnh SKU, ảnh tĩnh hai cây chì đặt chéo",
+   "placement": "Phía sau các cây chì",
+   "from": "SKU singles; Concept_Product_04/05",
+   "svg": "assets/lage__element__spec_swatch_scribble.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_liner_taper",
+   "name": "Thước mô phỏng độ mảnh nét (LAST AUTO GEL EY)",
+   "type": "shape",
+   "asset": "assets/lage__element__kit_liner_taper.webp",
+   "svg": "assets/lage__element__kit_liner_taper.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đồ họa 2 đường vuốt nhọn sạch gọn minh hoạ độ mảnh đầu bút/chì.",
+   "spec": "Nền trắng 1 px, tương phản cao.",
+   "when": "Giải thích kích cỡ đầu nét trên ảnh thông số kỹ thuật",
+   "placement": "Vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (LAST AUTO GEL EY)",
+   "type": "bar",
+   "asset": "assets/lage__element__kit_shade_index_bar.webp",
+   "svg": "assets/lage__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu chuẩn BBIA kèm viên swatch giúp phân biệt rõ từng sắc độ.",
+   "spec": "Khung mảnh 1.2 px góc vuông 0 px.",
+   "when": "Chú thích mã màu trên ảnh swatch tay / mắt",
+   "placement": "Chân ảnh swatch ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "cabbit_key_visual",
+   "name": "Key visual CABBIT (người mẫu + lettering + sticker)",
+   "format": "4x5",
+   "ref": "refs/lage__ref__cabbit_cat_white_lettering.webp",
+   "zones": [
+    {
+     "name": "người mẫu",
+     "x": 0.2778,
+     "y": 0.0415,
+     "w": 0.7222,
+     "h": 0.9585,
+     "px": [
+      300,
+      56,
+      780,
+      1294
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh chân dung người mẫu mặc trang phục đen"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.1,
+     "y": 0.0415,
+     "w": 0.3667,
+     "h": 0.9363,
+     "px": [
+      108,
+      56,
+      396,
+      1264
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ viền nét 'CABBIT' cỡ lớn đặt dọc bên trái",
+     "layer_note": "L3 đặt trên: model (L0)"
+    },
+    {
+     "name": "Sticker (góc trên phải)",
+     "x": 0.7222,
+     "y": 0.0474,
+     "w": 0.1556,
+     "h": 0.2726,
+     "px": [
+      780,
+      64,
+      168,
+      368
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Sticker mèo đen ở góc trên bên phải",
+     "layer_note": "L4 đặt trên: model (L0)"
+    },
+    {
+     "name": "Sticker (góc dưới trái)",
+     "x": 0.0444,
+     "y": 0.6104,
+     "w": 0.2333,
+     "h": 0.32,
+     "px": [
+      48,
+      824,
+      252,
+      432
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Sticker mèo đen ở góc dưới bên trái",
+     "layer_note": "L4 đặt trên: lettering (L3)"
+    }
+   ],
+   "rules": [
+    "Mỗi khung hình chỉ đặt một cụm lettering",
+    "Sticker tuyệt đối không che mắt"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1280,
+    1600
+   ]
+  },
+  {
+   "id": "sku_single",
+   "name": "SKU đơn e-commerce",
+   "format": "1x1",
+   "ref": "refs/lage__ref__sku_single_10_wedding_peach.webp",
+   "zones": [
+    {
+     "name": "cụm lockup",
+     "x": 0.2556,
+     "y": 0.0519,
+     "w": 0.4889,
+     "h": 0.0519,
+     "px": [
+      276,
+      56,
+      528,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Cụm lockup gian hàng chính hãng"
+    },
+    {
+     "name": "các cây chì",
+     "x": 0.1222,
+     "y": 0.163,
+     "w": 0.2333,
+     "h": 0.6667,
+     "px": [
+      132,
+      176,
+      252,
+      720
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Chì đóng nắp & mở nắp lộ đầu chì, kèm vệt swatch vẽ tay"
+    },
+    {
+     "name": "Thanh nhãn",
+     "x": 0.5667,
+     "y": 0.3259,
+     "w": 0.3111,
+     "h": 0.0444,
+     "px": [
+      612,
+      352,
+      336,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "element sku_label_bar"
+    },
+    {
+     "name": "ảnh mắt",
+     "x": 0.5667,
+     "y": 0.3852,
+     "w": 0.3111,
+     "h": 0.2222,
+     "px": [
+      612,
+      416,
+      336,
+      240
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ảnh cận mắt macro đánh màu sản phẩm"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "Thanh màu lấy đúng màu của shade"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "lineup_still",
+   "name": "Dàn sản phẩm chì kẻ",
+   "format": "16x9",
+   "ref": "refs/lage__ref__concept_lineup_grey.webp",
+   "zones": [
+    {
+     "name": "các cây chì",
+     "x": 0.2083,
+     "y": 0.3778,
+     "w": 0.5833,
+     "h": 0.6222,
+     "px": [
+      400,
+      408,
+      1120,
+      672
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hàng 19 cây kẻ mắt dựng thẳng đứng"
+    }
+   ],
+   "rules": [
+    "Nền chuyển sắc xám xanh",
+    "Giãn cách đều nhau"
+   ],
+   "grid": {
+    "id": "16x9",
+    "canvas": [
+     1920,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 112,
+    "gutter": 32,
+    "margin": {
+     "top": 64,
+     "right": 112,
+     "bottom": 64,
+     "left": 112
+    },
+    "baseline": 8,
+    "safe_zone": [
+     112,
+     64,
+     1808,
+     1016
+    ]
+   },
+   "ref_size": [
+    1600,
+    1067
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki: bút chì mảnh, thân trùng màu chì, chữ BBIA trắng chạy dọc; có đủ bản lộ ngòi và đóng nắp cho từng màu (30 file)",
+  "model": "Mẫu chiến dịch HQ Hàn Quốc, trang phục trắng/đen, tay tạo khung quanh mặt; ảnh macro mắt BEFORE/AFTER và look theo tông ấm/lạnh.",
+  "background": "studio trắng/xám nhạt với mảng tường bậc; gradient xám xanh; quầng airbrush hồng cho CABBIT",
+  "light": "Ánh sáng beauty dịu đều; có một ảnh tĩnh chiếu tia sáng gắt lên bục đá cẩm thạch (Concept_Product_03)",
+  "props": "Nhãn dán ảnh mèo/thỏ, nét quẹt swatch nguệch ngoạc, khối đá cẩm thạch"
+ },
+ "copy_voice": "VN ngắn, vui, chơi chữ mèo/thỏ ('Mắt mèo hay mắt thỏ?'); giữ EN cho 'Cat or Rabbit', 'CABBIT?' và tên shade.",
+ "do": [
+  "Tên shade đúng catalog (01 Noir … 15 Salmon Beige, 10 Wedding Peach)",
+  "Thanh nhãn SKU dùng đúng màu shade",
+  "Chữ CABBIT trắng chỉ đặt trên ảnh hoặc quầng hồng; nền trắng dùng bản chrome",
+  "Sticker giữ kích thước ≤ gốc"
+ ],
+ "dont": [
+  "Không dùng chữ trắng trên thanh nhãn màu sáng (08, 11, 15…) như file gốc",
+  "Không ghép edition (Cool Nude, AI, Watercolor, Cafe;in) vào bảng màu core",
+  "Không dùng chữ tiếng Hàn",
+  "Không đặt sticker che mắt người mẫu"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lage__ref__cabbit_cat_white_lettering.webp",
+   "shows": "Video CAT: người mẫu, chữ CABBIT? màu trắng phía dưới, sticker mèo, quầng sáng hồng"
+  },
+  {
+   "file": "refs/lage__ref__cabbit_cat_vertical_lettering.webp",
+   "shows": "Video CAT: chữ xếp dọc theo mép trái, sticker mèo đen"
+  },
+  {
+   "file": "refs/lage__ref__cabbit_rabbit_white_outfit.webp",
+   "shows": "Video RABBIT: trang phục trắng, sticker thỏ và chữ hiệu ứng chrome ở phía trên"
+  },
+  {
+   "file": "refs/lage__ref__cabbit_chrome_lettering.webp",
+   "shows": "Chữ nổi ánh kim loại \"CABBIT?\" đặt đè lên ảnh model"
+  },
+  {
+   "file": "refs/lage__ref__cabbit_sticker_sheet.webp",
+   "shows": "Bảng sticker: 4 mèo + 5 thỏ"
+  },
+  {
+   "file": "refs/lage__ref__concept_lineup_grey.webp",
+   "shows": "Tất cả các màu đặt đứng trên nền chuyển sắc xám xanh"
+  },
+  {
+   "file": "refs/lage__ref__concept_pedestal_light.webp",
+   "shows": "Các cây chì đặt trên bệ đá cẩm thạch có tia sáng chiếu"
+  },
+  {
+   "file": "refs/lage__ref__concept_crossed_swatch.webp",
+   "shows": "Chì kẻ đặt chéo kèm nét swatch nguệch ngoạc trên nền trắng"
+  },
+  {
+   "file": "refs/lage__ref__concept_cross_grey_gradient.webp",
+   "shows": "hai cây chì bắt chéo trên nền gradient trắng → xám"
+  },
+  {
+   "file": "refs/lage__ref__concept_starburst.webp",
+   "shows": "Các cây chì xếp tỏa tia trên nền trắng"
+  },
+  {
+   "file": "refs/lage__ref__concept_pink_lilac.webp",
+   "shows": "Ảnh tĩnh nền hồng tử đinh hương kèm bảng mắt (chưa xác nhận phiên bản)"
+  },
+  {
+   "file": "refs/lage__ref__sku_single_01_noir.webp",
+   "shows": "SKU lẻ 01 Noir: thanh tối màu, chữ trắng"
+  },
+  {
+   "file": "refs/lage__ref__sku_single_08_angel.webp",
+   "shows": "SKU lẻ 08 Angel: thanh rất sáng với chữ trắng (độ tương phản thấp)"
+  },
+  {
+   "file": "refs/lage__ref__sku_single_10_wedding_peach.webp",
+   "shows": "SKU lẻ 10 Wedding Peach: thanh màu #DB9F85"
+  },
+  {
+   "file": "refs/lage__ref__swatch_before.webp",
+   "shows": "Ảnh mắt BEFORE"
+  },
+  {
+   "file": "refs/lage__ref__swatch_after.webp",
+   "shows": "Ảnh mắt AFTER"
+  },
+  {
+   "file": "refs/lage__ref__swatch_warm_tone_makeup.webp",
+   "shows": "trang điểm mắt tông ấm"
+  },
+  {
+   "file": "refs/lage__ref__model_pencil_near_eye.webp",
+   "shows": "Người mẫu cầm chì gần mắt trên nền studio trắng"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering cabbit_chrome",
+    "type ticker",
+    "type headline VN",
+    "element rose_halo",
+    "products 01 / 03 / 10 tip-out in a starburst",
+    "element sku_label_bar as chips",
+    "stickers kitten_black + rabbit_white",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering cabbit_white on rose_halo",
+    "type ticker",
+    "type headline VN",
+    "layout lineup_still (15 core pencils)",
+    "type shade code under pencil",
+    "stickers cat_grey / rabbit_fluffy / rabbit_white in the lower area",
+    "brand logo black"
+   ]
+  }
+ ],
+ "cabbit_font_rule": "Font DEMO CABBIT (NectarineDEMO, KlenderDEMO) chỉ dùng PNG/SVG lettering đã cắt; chữ gõ lại dùng Nunito ExtraBold / Comfortaa Bold (quyết định B2).",
+ "resolved_decisions": [
+  {
+   "topic": "B2_DEMO_CABBIT",
+   "question": "Font CABBIT là bản DEMO (NectarineDEMO, KlenderDEMO) và không có trong font_catalog — có bản quyền thương mại không? Kit chỉ dùng PNG + fallback Nunito/Comfortaa",
+   "decision": "Đóng theo quyết định chủ B2: Font DEMO CABBIT chỉ dùng PNG/SVG lettering đã cắt; chữ gõ lại dùng Nunito ExtraBold / Comfortaa Bold.",
+   "source": "OPEN_ANSWERS_lead.md §B2"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "10 Wedding Peach: catalog không có hex; em lấy #DDAE9A từ thân bút Nukki — cần xác nhận",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "SKU gốc in chữ trắng trên thanh màu sáng (08 Angel, 11, 12, 15…) rất khó đọc — kit đổi sang chữ #2D2B2C, có được không?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B2_DEMO_CABBIT",
+   "question": "Ảnh người mẫu chiến dịch CABBIT và Model_14–19 là người mẫu HQ Hàn — có được dùng lại cho SNS VN không?",
+   "decision": "Đóng theo quyết định chủ B2: Font DEMO CABBIT chỉ dùng PNG/SVG lettering đã cắt; chữ gõ lại dùng Nunito ExtraBold / Comfortaa Bold.",
+   "source": "OPEN_ANSWERS_lead.md §B2"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Concept_Product_07/11–15 (nền hồng) chưa rõ thuộc core hay edition nào",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Không có Description core: chữ VN theo brand master, chưa có trang VN nào của line để đối chiếu",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Last Auto Gel Eyeliner): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Chữ 'Cat or Rabbit / CABBIT?' bong bóng (NectarineDEMO + KlenderDEMO): bản trắng viền xám đặt trên ảnh/quầng h.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #DB9F85 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Last Auto Gel Eyeliner): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Last Auto Gel Eyeliner): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Last Auto Gel Eyeliner): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

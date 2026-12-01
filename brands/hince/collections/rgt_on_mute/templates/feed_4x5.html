@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>ON MUTE feed 4x5 R031</title>
+<!-- Layout look_frame (5a416d / 04_인플루언서_발색 / con / 31_베이크, unit y 10740–11700, x1.08) + pills/description from 02_colors. -->
+<style>
+*{font-variant-numeric:lining-nums!important}
+@font-face{font-family:"OM Inter";font-weight:400;src:url("../../../fonts/DFVN Inter-Regular.otf") format("opentype")}
+@font-face{font-family:"OM Inter";font-weight:500;src:url("../../../fonts/DFVN Inter-Medium.otf") format("opentype")}
+@font-face{font-family:"OM Inter";font-weight:600;src:url("../../../fonts/DFVN Inter-SemiBold.otf") format("opentype")}
+:root{--ink:#001111;--pill:#252525;--name:#222222;--text:#666666}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;background:#F8F8F8}
+.canvas{position:relative;width:1080px;height:1350px;overflow:hidden;background:#F8F8F8;font-family:"OM Inter",sans-serif}
+.abs{position:absolute;display:block}
+.grain{left:0;top:0;width:1080px;height:1350px;object-fit:cover;opacity:.4;pointer-events:none}
+/* pale vertical key graphic, left edge, ColorOverlay #D0DADD, opacity 20% (51/255) */
+.edge{left:-106px;top:11px;width:353px;opacity:.2}
+/* gel ribbon = Nukki smear rotated -60deg, centre (831,754), behind the frame */
+.smear{left:561px;top:281px;width:541px;transform:rotate(-60deg);transform-origin:50% 50%}
+.frame{left:42px;top:140px;width:678px;height:860px;border-radius:0 149px 0 149px;overflow:hidden;background:#E6E7E9}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.product{left:610px;top:530px;height:540px}
+.heading{left:43px;top:54px;font-size:70px;line-height:81px;color:var(--ink);text-transform:uppercase;white-space:nowrap}
+.heading b{font-weight:600}.heading span{font-weight:500}
+.logo{right:43px;top:70px;width:157px}
+.pills{position:absolute;left:43px;top:1040px;display:flex;gap:5px}
+.pill{height:57px;padding:0 20px;min-width:171px;display:flex;align-items:center;justify-content:center;background:var(--pill);color:#fff;
+  font-weight:500;font-size:31px;line-height:1;border-radius:12px 0 12px 0;white-space:nowrap}
+.desc{position:absolute;left:45px;top:1124px;font-size:36px;line-height:60px;white-space:nowrap}
+.desc b{font-weight:500;color:var(--name)}
+.desc .bar{display:inline-block;width:2px;height:.78em;background:var(--name);margin:0 .32em;vertical-align:-.06em}
+.desc span{font-weight:400;color:var(--text)}
+.switch{left:770px;top:1211px;width:271px}
+/* signature 1: echo lettering, ink on light, paired with the switch */
+.title{left:43px;top:1200px;width:520px}
+
+html{overflow:hidden;background:#F8F8F8;}
+</style>
+</head>
+<body>
+<div class="canvas">
+  <img class="abs grain" src="../assets/rgt_on_mute__texture__noise_grain.webp" alt="">
+  <img class="abs edge" src="../assets/rgt_on_mute__lettering__on_mute_echo_mist_vertical_ccw.webp" alt="">
+  <img class="abs smear" src="../assets/rgt_on_mute__texture__smear_r031_vague.webp" alt="">
+  <!-- photo slot: refs photo (look-201, R031 Vague) — usage rights open, see data.json -->
+  <div class="abs frame"><img src="../refs/rgt_on_mute__ref__photo_model_r031_portrait.webp" alt=""></div>
+  <img class="abs product" src="../assets/rgt_on_mute__product__R031_vague_shadow.webp" alt="R031 Vague">
+
+  <p class="abs heading"><b>31.</b> <span>Vague</span></p>
+  <img class="abs logo" src="../assets/rgt_on_mute__element__logo_hince_ink.webp" alt="hince">
+
+  <div class="pills"><p class="pill">#Tông Ấm</p><p class="pill">#Màu trầm</p></div>
+  <p class="desc"><b>VAGUE</b><i class="bar"></i><span>Be hồng trầm, phảng phất sắc hồng</span></p>
+  <img class="abs title" src="../assets/rgt_on_mute__lettering__on_mute_echo_ink.webp" alt="ON MUTE">
+  <img class="abs switch" src="../assets/rgt_on_mute__element__switch_on_mute.webp" alt="ON | MUTE">
+</div>
+</body>
+</html>

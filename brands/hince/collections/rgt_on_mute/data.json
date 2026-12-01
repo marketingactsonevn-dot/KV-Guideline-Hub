@@ -1,0 +1,1923 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "rgt_on_mute",
+ "name": "ON MUTE Collection",
+ "product_type": "lip tint",
+ "use_when": "Thiết kế cho ON MUTE Collection của hince Raw Glow Gel Tint (màu R031–R033) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+ "aliases": [
+  "ON MUTE",
+  "On Mute",
+  "ON MUTE Edition",
+  "on mute edition",
+  "온뮤트",
+  "온뮤트 컬렉션",
+  "26 On Mute",
+  "R031",
+  "Vague",
+  "R031 Vague",
+  "베이그",
+  "VAUGE (spelling in source files)",
+  "R032",
+  "Dim Allure",
+  "R032 Dim Allure",
+  "딤얼루어",
+  "R033",
+  "Depth",
+  "R033 Depth",
+  "뎁스",
+  "3 màu mới"
+ ],
+ "applies_to_lines": [
+  "rgt"
+ ],
+ "shades": [
+  {
+   "code": "R031",
+   "name": "Vague",
+   "hex": "#C2837C",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[19] (undertone Neutral)"
+  },
+  {
+   "code": "R032",
+   "name": "Dim Allure",
+   "hex": "#AE7277",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[20] (undertone Cool)"
+  },
+  {
+   "code": "R033",
+   "name": "Depth",
+   "hex": "#955659",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[21] (undertone Cool)"
+  }
+ ],
+ "story": "Tắt mọi ồn ào. Bật chính mình. Khi mọi ồn ào lắng xuống, sắc màu của bạn cất tiếng — ON MUTE là 3 màu mới của Raw Glow Gel Tint: dải sắc độ trầm, dịu, như âm thanh được vặn nhỏ. (Câu chữ lấy nguyên từ file mô tả VN 5a416d; bản EN trong deck: \"Muted Sound — Muted Color\", \"Mute the noise, Unmute myself\".)",
+ "mood_keywords": [
+  "trầm dịu",
+  "tắt tiếng / mute",
+  "lắng dịu",
+  "trầm",
+  "Xám xanh băng giá",
+  "Nhiễu hạt phim",
+  "blur / nhòe",
+  "đen trắng + polka dot",
+  "steel / kim loại xám"
+ ],
+ "signature": [
+  "Chữ hiệu ứng vọng ON MUTE: font sans hình học in hoa, mỗi ký tự lặp lại 5 lớp theo độ mờ tăng dần (20/40/60/80/100%) để mép trên và dưới mờ dần theo nhịp sóng âm lắng xuống; dùng màu mực #001111 trên nền sáng, màu trắng trên nền xanh băng (assets lettering on_mute_echo_*).",
+  "Nút gạt dạng viên thuốc 'ON | MUTE' kiểu iOS đặt nút tròn ở vị trí MUTE, đi kèm icon loa gạch chéo màu trắng làm mờ mềm ('Volume') — ẩn dụ tắt tiếng luôn được thể hiện như một thành phần UI thực thụ.",
+  "Nền xám lạnh chuyển xanh băng (#D9DFE5–#EEF2F5 tông sáng, #A8AFB5–#828B92 tông tối) phủ hạt phim (layer noise 40% + Pattern Overlay 'noise 1' 5–10%) và các vệt nhòe mờ nhẹ.",
+  "Đồ họa chữ chủ đạo 'ON MUTE' khổ lớn màu trắng dùng làm watermark cắt cúp (vòng cung chữ O góc trên trái độ mờ 38%, hoặc đặt dọc theo mép trang độ mờ 20%).",
+  "Bo góc chéo đối xứng: khung ảnh chỉ bo 149 px ở hai góc đối diện; thẻ hashtag chỉ bo 12 px ở góc trên-trái và dưới-phải.",
+  "Các chi tiết ánh kim xám than–thép: huy hiệu tròn BEST, tab NEW và khung chip NEW tô gradient #282831 → #83A6AD/#C4C4C4 kèm viền trắng 2 px; tiêu đề in hoa tô gradient thép #7C8A8D → #284147 có vát cạnh mềm.",
+  "Vệt gel theo màu shade tan mờ dạng blur ('muted colour'), đặt xoay chéo phía sau sản phẩm."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_01_Full_5a416d",
+   "what": "fid 5a416d = VN detail page 01 (1000x16632, original /Volumes/.../Description/..._ON_MUTE_01_Full.psb): lettering vector, intro, mood/switch section, edition cards, influencer look frames, 22-colour grid with NEW chips; all fonts, sizes, effects"
+  },
+  {
+   "file": "research/_psd/hince/..._ON_MUTE_02_Full_1c46cd",
+   "what": "fid 1c46cd = detail page 02: NEW tabs in 07_Colorchart (#282831→#83A6AD), NEW type Pretendard-SemiBold 22.9 / Constantia 16"
+  },
+  {
+   "file": "research/_psd/hince/..._ON_MUTE_03_Full_b2fc21",
+   "what": "fid b2fc21 = detail page 03: colour group NEW tab gradient #414146→#559CC1, Constantia 19.8"
+  },
+  {
+   "file": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_04_Full_37fd67",
+   "what": "fid 37fd67 = detail page 04 (flattened): closing block y 4560–7240 with photo strip captions GLOW GEL TINT / ON MUTE, MUTED TONES, SENSORIAL VEIL SOFTENED COLOR"
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_ON_MUTE_Collection_Extra_31_33_ON_MUTE_39b0e7",
+   "what": "fid 39b0e7 = ON MUTE.pdf deck (21 p, 1920x1080 pt): cover (white lettering + Constantia-Italic subtitle + white logo on icy blue), p3 3D teaser MUTE | OFF switch card, visual contents"
+  },
+  {
+   "file": "research/_psd/hince/ollection_Extra_31_33_ON_MUTE_PTD_On_Mute_Collection_Intro_Deck_edited_3a90c0",
+   "what": "fid 3a90c0 = intro deck (20 p, 720x405 pt): p2 Muted Sound — Muted Color, p4 dark statement, p7 Mute the noise, Unmute myself, p18 seeding kit, p20 moodboard; pptx media image2 (deck lettering), image3 (white logo), image11 (3D switch card)"
+  },
+  {
+   "file": "research/_psd/hince/ (VC training ebc97b, model plan 1a3929, product plan 38247d, USP f9383b, description pdf 960307)",
+   "what": "same visuals as the decks; product plan props (remote control, retro telephone, voice recorder)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki/",
+   "what": "product cut-outs and shade smear textures for R031/R032/R033 (on-mute-collection); the PSD gel ribbons are these same smear PNGs (pixel-identical), rotated -60°"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Concept Shot/",
+   "what": "look-201 model shots (R031 Vague), look-202 lip shots, VAUGE line shots (icy blue, remote control prop)"
+  },
+  {
+   "file": "On_Mute_Collection_C (concept board pptx, media image2/image20)",
+   "what": "iOS-style Volume / Mute HUD reference that the speaker icon comes from"
+  },
+  {
+   "file": "research/hince/hince_raw_glow_gel_tint/desc__on_mute_collection__v1_*.jpg, v2_1.jpg",
+   "what": "v1 overview sheets of the same detail pages"
+  },
+  {
+   "file": "research/_ig/instagram_notes.md",
+   "what": "no ON MUTE observations in the notes"
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#001111",
+   "from": "5a416d / 01 / 01_도비라 / Title / Title / 벡터 스마트 오브젝트 (ColorOverlay) + Title / logo (ColorOverlay) + 04_인플루언서_발색 / con / 31_베이크 / tt (text colour)",
+   "use": "Màu chữ cho lettering ON MUTE trên nền sáng, logo, tiêu đề chính tiếng Việt, tiêu đề look"
+  },
+  {
+   "role": "nền",
+   "hex": "#D9DFE5",
+   "from": "5a416d preview.jpg sample (30,30) — intro bg",
+   "use": "xám băng nhạt, góc trên bên trái hero"
+  },
+  {
+   "role": "nền",
+   "hex": "#EEF2F5",
+   "from": "5a416d preview.jpg sample (960,400) — intro bg",
+   "use": "trắng xanh băng nhạt, phía phải hero"
+  },
+  {
+   "role": "nền",
+   "hex": "#EDF5F8",
+   "from": "39b0e7 page_01.jpg sample (60,60) — deck cover",
+   "use": "Nền xanh băng deck/bìa (màu phông nền liền mạch)"
+  },
+  {
+   "role": "nền",
+   "hex": "#E9F4F7",
+   "from": "39b0e7 page_01.jpg sample (1350,100)",
+   "use": "Xanh băng, sắc độ thứ hai của bìa"
+  },
+  {
+   "role": "nền",
+   "hex": "#A8AFB5",
+   "from": "5a416d preview.jpg sample (500,3470) — 02_Mood top",
+   "use": "Section mood tối màu, phần trên"
+  },
+  {
+   "role": "nền",
+   "hex": "#828B92",
+   "from": "5a416d preview.jpg sample (300,4000) — 02_Mood mid",
+   "use": "Section mood tối màu, phần dưới (vùng đặt chữ trắng)"
+  },
+  {
+   "role": "nền",
+   "hex": "#69747B",
+   "from": "5a416d / 01 / 02_Mood / 그라데이션 복사 2/3/4 (fill, PatternOverlay noise 1 10% scale 67)",
+   "use": "Dải gradient bóng dịu trong section mood tối"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#7E888E",
+   "from": "5a416d / 02_Mood / 레이어 12 복사, 레이어 1773 (blur smudges)",
+   "use": "Vệt loang làm mờ"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8F8F8",
+   "from": "5a416d preview.jpg sample (500,10150) — 04_인플루언서_발색 bg",
+   "use": "nền gần trắng của các trang look"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5F6F8",
+   "from": "5a416d preview.jpg sample (500,14050) — 05_22colors bg",
+   "use": "nền lưới gần trắng"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#252525",
+   "from": "5a416d / 02_colors / colors(1~3) / 1 / text / # / 사각형 1216 (shape composite)",
+   "use": "Nền pill hashtag, chữ trắng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#222222",
+   "from": "5a416d / 02_colors / colors(1~3) / 1 / text (run 1)",
+   "use": "Tên màu trong dòng mô tả"
+  },
+  {
+   "role": "chữ",
+   "hex": "#666666",
+   "from": "5a416d / 02_colors / colors(1~3) / 1 / text (run 3); 02_colors / title / title (sub)",
+   "use": "Mô tả / chữ phụ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#454545",
+   "from": "5a416d / 02_colors / title / title 'Raw Glow Gel Tint'; 04_인플루언서_발색 / Title (sub)",
+   "use": "tên dòng sản phẩm, phụ đề phần"
+  },
+  {
+   "role": "chữ",
+   "hex": "#788082",
+   "from": "5a416d / 01 / 01_도비라 / Title 'Raw Glow Gel Tint  I  3 màu mới'",
+   "use": "dòng thông tin phụ dưới tiêu đề hero"
+  },
+  {
+   "role": "chữ",
+   "hex": "#8E919B",
+   "from": "39b0e7 deck shade captions (Constantia, 'R031 VAUGE')",
+   "use": "Màu xám chú thích shade trên deck"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5E5E5E",
+   "from": "39b0e7 deck section labels (Constantia 31.8 pt)",
+   "use": "Nhãn phân mục trên deck"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D0DADD",
+   "from": "5a416d / 04_인플루언서_발색 / bg / 키그래픽 [-98,10713,229,12223] (ColorOverlay)",
+   "use": "đồ họa key dọc màu nhạt ở mép trái"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A6B9C4",
+   "from": "5a416d / 02_Mood / Title / icon / icon_스위치 (OuterGlow 27% blur 21)",
+   "use": "Ánh sáng lạnh quanh công tắc trên nền tối"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E0B4AB",
+   "from": "5a416d preview.jpg sample (700,7850) — card 1 gel block",
+   "use": "Ô màu R031 theo bản in thực tế (sáng hơn mã HEX trong catalog)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CE9C9B",
+   "from": "5a416d preview.jpg sample (700,8350) — card 2 gel block",
+   "use": "Ô màu R032 theo bản in thực tế"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#B98583",
+   "from": "5a416d preview.jpg sample (700,8870) — card 3 gel block",
+   "use": "Ô màu R033 theo bản in thực tế"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D15D61",
+   "from": "5a416d / 02_colors / colors(1~3) / 1 / img '#31 VAGUE' (OuterGlow multiply 38% blur 11)",
+   "use": "vầng sáng ấm sau nhãn màu trắng trên ảnh môi"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "steel_title",
+   "stops": [
+    [
+     "#7C8A8D",
+     0
+    ],
+    [
+     "#284147",
+     43
+    ]
+   ],
+   "angle": 90,
+   "css": "linear-gradient(180deg,#7C8A8D 0%,#284147 43%) clipped to text",
+   "from": "5a416d / 02_colors / title / title 'on mute edition' GradientOverlay (reversed, scale 96) + BevelEmboss inner smooth: highlight screen #FFFFFF 24%, shadow multiply #000000 59%, depth 43, size 3, soften 3, angle 120, altitude 58; same on 04_인플루언서_발색 / Title"
+  },
+  {
+   "name": "metal_band",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#A9B4B7",
+     52
+    ],
+    [
+     "#FFFFFF",
+     99
+    ]
+   ],
+   "angle": 180,
+   "css": "linear-gradient(90deg,#FFFFFF 0%,#A9B4B7 52%,#FFFFFF 99%)",
+   "from": "5a416d / 02_colors / title / bar / bg GradientOverlay scale 95"
+  },
+  {
+   "name": "edition_ground",
+   "stops": [
+    [
+     "#F0F1F2",
+     0
+    ],
+    [
+     "#FFFFFF",
+     58
+    ]
+   ],
+   "angle": 48,
+   "css": "linear-gradient(42deg,#F0F1F2 0%,#FFFFFF 58%)",
+   "from": "5a416d / 02_colors bg GradientOverlay scale 71"
+  },
+  {
+   "name": "grid_ground",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#F4F5F7",
+     58
+    ]
+   ],
+   "angle": 48,
+   "css": "linear-gradient(42deg,#FFFFFF 0%,#F4F5F7 58%)",
+   "from": "5a416d / 05_22colors bg GradientOverlay"
+  },
+  {
+   "name": "badge_charcoal",
+   "stops": [
+    [
+     "#282831",
+     27
+    ],
+    [
+     "#C4C4C4",
+     100
+    ]
+   ],
+   "angle": 138,
+   "css": "linear-gradient(312deg,#282831 27%,#C4C4C4 100%)",
+   "from": "5a416d / 02_colors / colors(1~3) / 1 / 딱지 / bg 복사 GradientOverlay scale 150"
+  },
+  {
+   "name": "new_steel_teal",
+   "stops": [
+    [
+     "#282831",
+     27
+    ],
+    [
+     "#83A6AD",
+     100
+    ]
+   ],
+   "angle": 138,
+   "css": "linear-gradient(312deg,#282831 27%,#83A6AD 100%)",
+   "from": "5a416d / 05_22colors / con / NEW 딱지 / NEW / 사각형 1142 복사 (frame stroke) and 사각형 1218 복사 2 (tab); 1c46cd NEW tabs"
+  },
+  {
+   "name": "new_steel_blue",
+   "stops": [
+    [
+     "#414146",
+     1
+    ],
+    [
+     "#559CC1",
+     95
+    ]
+   ],
+   "angle": 159,
+   "css": "linear-gradient(291deg,#414146 1%,#559CC1 95%)",
+   "from": "b2fc21 / 08_COLOR GROUP NEW tab GradientOverlay"
+  },
+  {
+   "name": "best_text",
+   "stops": [
+    [
+     "#D3E2E4",
+     16
+    ],
+    [
+     "#FFFFFF",
+     70
+    ]
+   ],
+   "angle": -47,
+   "css": "linear-gradient(137deg,#D3E2E4 16%,#FFFFFF 70%) clipped to text",
+   "from": "5a416d / 02_colors / colors(1~3) / 1 / 딱지 / BEST GradientOverlay"
+  },
+  {
+   "name": "icy_hero_ground",
+   "stops": [
+    [
+     "#D9DFE5",
+     0
+    ],
+    [
+     "#EEF2F5",
+     60
+    ]
+   ],
+   "angle": null,
+   "css": "linear-gradient(160deg,#D9DFE5 0%,#EEF2F5 60%)",
+   "from": "built from samples 5a416d preview (30,30) and (960,400); the real bg is a shape + noise + mist layer (01_도비라 / bg) — direction is an estimate"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập",
+   "font_original": "PNG only (vector .ai smart object, font unknown)",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "upper",
+   "color": "#001111",
+   "effects": "built-in 5-step opacity echo; ColorOverlay #001111",
+   "sample": "ON MUTE",
+   "from": "5a416d / 01 / 01_도비라 / Title / Title / 벡터 스마트 오브젝트 [118,268,882,433]"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Inter Regular",
+   "font_kit_file": "fonts/DFVN Inter-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 51,
+   "tracking": 10,
+   "leading": 1.64,
+   "case": "sentence",
+   "color": "#001111",
+   "effects": "group opacity 90%",
+   "sample": "Tắt mọi ồn ào. Bật chính mình",
+   "from": "5a416d / 01 / 01_도비라 / Title / Title (47 px, leading 77.2)"
+  },
+  {
+   "role": "tiêu đề phụ",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Inter Regular",
+   "font_kit_file": "fonts/DFVN Inter-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 39,
+   "tracking": -10,
+   "leading": 2.14,
+   "case": "sentence",
+   "color": "#001111",
+   "effects": "none",
+   "sample": "Khi mọi ồn ào lắng xuống, sắc màu của bạn cất tiếng",
+   "from": "5a416d / 01 / 01_도비라 / Title / Title (36 px)"
+  },
+  {
+   "role": "chú thích",
+   "font_original": "Pretendard-Regular + Pretendard-Light (divider 'I')",
+   "font_kit": "Inter Regular / Inter Light",
+   "font_kit_file": "fonts/DFVN Inter-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 0,
+   "leading": 1.95,
+   "case": "title",
+   "color": "#788082",
+   "effects": "none",
+   "sample": "Raw Glow Gel Tint  I  3 màu mới",
+   "from": "5a416d / 01 / 01_도비라 / Title (35 px)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (trên nền tối)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Inter Regular",
+   "font_kit_file": "fonts/DFVN Inter-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 5,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "DropShadow #3A3F44 59% blur 10",
+   "sample": "Âm thanh lắng dịu —\nSắc màu trầm",
+   "from": "5a416d / 01 / 02_Mood / Title / Title (60 px, leading 80)"
+  },
+  {
+   "role": "Văn bản thân bài (trên nền tối)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Inter Regular",
+   "font_kit_file": "fonts/DFVN Inter-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 39,
+   "tracking": -10,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Xóa nhòa mọi tạp âm,\nnhững gam màu dịu lặng khẽ len vào cảm xúc",
+   "from": "5a416d / 01 / 02_Mood / Title / Title (36 px, leading 54)"
+  },
+  {
+   "role": "Đoạn thơ EN (chữ nền trang trí)",
+   "font_original": "Pretendard-Thin",
+   "font_kit": "Inter Thin",
+   "font_kit_file": "fonts/DFVN Inter-Thin.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 30,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "layer opacity 15% (38/255), blend LUMINOSITY, right aligned",
+   "sample": "When the noise fades,\nyour color speaks.\nA sensorial spectrum of muted tones.\nGlow that layers into a full, voluminous shine.\nExperience hince’s beloved \nRaw Glow Gel Tint in ON MUTE Edition.",
+   "from": "5a416d / 01 / 02_Mood / Title / tt (22 px, leading 32) — the 'full, voluminous shine' line is product wording, keep it out of new copy"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Inter SemiBold",
+   "font_kit_file": "fonts/DFVN Inter-SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 135,
+   "tracking": -15,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "steel_title gradient",
+   "effects": "GradientOverlay steel_title + BevelEmboss (see gradients)",
+   "sample": "on mute\nedition",
+   "from": "5a416d / 02_colors / title / title (125 px, caps via text, leading 125)"
+  },
+  {
+   "role": "Tiêu đề mục (tiếng Việt)",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Inter Medium",
+   "font_kit_file": "fonts/DFVN Inter-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 130,
+   "tracking": -10,
+   "leading": 1.08,
+   "case": "upper",
+   "color": "steel_title gradient",
+   "effects": "GradientOverlay steel_title + BevelEmboss",
+   "sample": "CẢM HỨNG\nPHONG CÁCH",
+   "from": "5a416d / 04_인플루언서_발색 / Title (120 px, leading 130)"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Regular + Pretendard-Bold (emphasis)",
+   "font_kit": "Inter Regular / Inter Bold",
+   "font_kit_file": "fonts/DFVN Inter-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": 0,
+   "leading": 1.55,
+   "case": "sentence",
+   "color": "#454545",
+   "effects": "none",
+   "sample": "Lấy cảm hứng từ\n3 phong cách khác biệt của ON MUTE",
+   "from": "5a416d / 04_인플루언서_발색 / Title (40 px, leading 62; '3 phong cách khác biệt' in Bold)"
+  },
+  {
+   "role": "tên dòng sản phẩm",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 78,
+   "tracking": -25,
+   "leading": 1.42,
+   "case": "title",
+   "color": "#454545",
+   "effects": "none",
+   "sample": "Raw Glow Gel Tint",
+   "from": "5a416d / 02_colors / title / title (72 px)"
+  },
+  {
+   "role": "Nhãn (dải băng)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "OuterGlow color burn #0C1010 40% blur 10",
+   "sample": "3 MÀU MỚI",
+   "from": "5a416d / 02_colors / title / bar (45 px)"
+  },
+  {
+   "role": "Tên màu (tiêu đề look)",
+   "font_original": "Pretendard-SemiBold (number) + Pretendard-Medium (name)",
+   "font_kit": "Inter SemiBold / Inter Medium",
+   "font_kit_file": "fonts/DFVN Inter-SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 70,
+   "tracking": 0,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#001111",
+   "effects": "none",
+   "sample": "31. VAGUE",
+   "from": "5a416d / 04_인플루언서_발색 / con / 31_베이크 / tt (65 px, leading 75)"
+  },
+  {
+   "role": "Mã màu (trên ảnh)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Inter SemiBold",
+   "font_kit_file": "fonts/DFVN Inter-SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 48,
+   "tracking": 10,
+   "leading": 1.02,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "OuterGlow multiply #D15D61 38% blur 11",
+   "sample": "#31 VAGUE",
+   "from": "5a416d / 02_colors / colors(1~3) / 1 / img (44 px)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Inter Medium",
+   "font_kit_file": "fonts/DFVN Inter-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 31,
+   "tracking": 0,
+   "leading": 1.46,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "on pill #252525",
+   "sample": "#Tông Ấm",
+   "from": "5a416d / 02_colors / colors(1~3) / 1 / text / # / # (29 px)"
+  },
+  {
+   "role": "mô tả",
+   "font_original": "Pretendard-Medium (name) + NotoSansCJKkr-Regular ('ㅣ') + Pretendard-Regular (text)",
+   "font_kit": "Inter Medium / Inter Regular; divider drawn as a CSS bar (kit Noto Regular has no U+3163)",
+   "font_kit_file": "fonts/DFVN Inter-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": 0,
+   "leading": 1.67,
+   "case": "sentence",
+   "color": "#222222 name / #666666 text",
+   "effects": "none",
+   "sample": "VAUGEㅣBe hồng trầm, phảng phất sắc hồng",
+   "from": "5a416d / 02_colors / colors(1~3) / 1 / text (33 px) — source spells VAUGE; write VAGUE (facts.json: Vague)"
+  },
+  {
+   "role": "Chữ trong huy hiệu (badge)",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Inter Medium",
+   "font_kit_file": "fonts/DFVN Inter-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -10,
+   "leading": 0.84,
+   "case": "upper",
+   "color": "best_text gradient",
+   "effects": "OuterGlow #E8EAEB 80% blur 8",
+   "sample": "BEST",
+   "from": "5a416d / 02_colors / colors(1~3) / 1 / 딱지 / BEST (40 px)"
+  },
+  {
+   "role": "Thẻ tab (NEW)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": 0,
+   "leading": 1.6,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "OuterGlow #9B6B85 or #2F4758 35% blur 5",
+   "sample": "NEW",
+   "from": "5a416d / 05_22colors / con / NEW 딱지 / NEW / NEW (18.6 px); 1c46cd uses Constantia 16 and Pretendard-SemiBold 22.9 tr -20"
+  },
+  {
+   "role": "Mã màu (chip màu dạng lưới)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 0,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "DropShadow; name line 27 px",
+   "sample": "32\nDIM ALLURE",
+   "from": "5a416d / 05_22colors / con / img / 32 딤얼루어 (20.1 + 25.1 px)"
+  },
+  {
+   "role": "Tiêu đề phụ deck (tiếng Anh)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 18,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Raw Glow Gel Tint On Mute Collection / Visual Contents",
+   "from": "39b0e7 page 1 spans (31.8 pt on a 1920 pt wide page → 18 px at 1080 wide)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "on_mute_echo",
+   "text": "ON MUTE",
+   "desc": "Chữ hoa sans hình học vẽ vector (O tròn, đỉnh M nhọn, U và E cắt thẳng). Mỗi ký tự xếp chồng 5 lớp ở độ mờ 20/40/60/80/100%, mỗi lớp cắt hẹp dần 1.84 pt ở mép trên và dưới (chiều cao chữ hoa 52.65 pt) để cạnh ngang tỏa ra 4 tầng mờ dần như tiếng vang, còn nét dọc giữ sắc nét. Không viền, không bóng.",
+   "asset": "assets/rgt_on_mute__lettering__on_mute_echo_ink.webp",
+   "variants": [
+    "assets/rgt_on_mute__lettering__on_mute_echo_white.webp",
+    "assets/rgt_on_mute__lettering__on_mute_echo_white_vertical_cw.webp",
+    "assets/rgt_on_mute__lettering__on_mute_echo_mist_vertical_ccw.webp",
+    "assets/rgt_on_mute__lettering__on_mute_deck_white_shadow.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Vector Smart Object .ai; không ghi tên font gốc)",
+   "recipe": "File PNG 1943x422 xuất ở tỷ lệ 8x từ vector gốc. Nếu phải dựng lại: chữ hoa sans hình học (font gần nhất trong kit: Inter Medium, tracking 0); nhân bản thành 5 lớp với opacity 20/40/60/80/100 %, dịch phần clip của mỗi lớp opacity thấp hơn lên/xuống +3.5% chiều cao chữ hoa; màu #001111 (trên nền sáng) hoặc #FFFFFF (trên nền xanh băng/tối).",
+   "ai_prompt": "The words ON MUTE in clean geometric sans-serif capitals, solid near-black teal #001111, with a stepped echo effect: the top and bottom edges of every letter repeat in four thin stacked bands that fade from 80% to 20% opacity, like a sound wave being muted; flat vector, no shadow, no outline, transparent background.",
+   "when": "Mọi key visual ON MUTE: tiêu đề hero căn giữa phía trên dưới logo hince (màu mực trên nền sáng); màu trắng trên bìa xanh băng; bản trắng phóng đại làm key graphic nền (crop 38% góc trên trái, 20% chiều dọc ở mép trang). Bản trắng có bóng mờ xám nhẹ trong deck dùng riêng cho bìa xanh băng.",
+   "dont": [
+    "Không gõ lại 'ON MUTE' bằng font chữ thường.",
+    "không thêm viền, gradient hay hiệu ứng phát sáng",
+    "không đổi màu ngoài #001111 / #FFFFFF / #D0DADD (bản viền dọc)",
+    "Không kéo giãn hoặc xoay, ngoại trừ trường hợp đặt dọc 90° sát mép."
+   ],
+   "svg": "assets/rgt_on_mute__lettering__on_mute_echo_ink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#001111), 10 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_on_mute__lettering__on_mute_echo_white.svg",
+    "assets/rgt_on_mute__lettering__on_mute_echo_white_vertical_cw.svg",
+    "assets/rgt_on_mute__lettering__on_mute_echo_mist_vertical_ccw.svg",
+    "assets/rgt_on_mute__lettering__on_mute_deck_white_shadow.svg"
+   ],
+   "ink_tone": "dark",
+   "dark_stage_asset": "assets/rgt_on_mute__lettering__on_mute_echo_white.webp"
+  },
+  {
+   "id": "on_mute_edition_steel",
+   "text": "ON MUTE EDITION",
+   "desc": "Tiêu đề chữ hoa 2 dòng, tô gradient thép chuyển từ xanh xám nhạt ở trên xuống xanh teal đậm tại mức 43% chiều cao, có hiệu ứng vát cạnh (bevel) mỏng mềm (highlight trắng 24%, bóng đen 59%).",
+   "asset": "assets/rgt_on_mute__lettering__on_mute_edition_steel.webp",
+   "variants": [],
+   "font_original": "Pretendard-SemiBold 125 px + Gradient Overlay steel_title + Bevel & Emboss (chữ gõ trực tiếp tại lớp 02_colors / title / title)",
+   "recipe": "Inter SemiBold, viết hoa, tracking -15, leading 1.0, căn giữa; tô linear-gradient(180deg,#7C8A8D 0%,#284147 43%) cắt theo chữ; thêm viền sáng trong 1 px trắng ở mép trên (24%) và bóng trong tối 2 px ở mép dưới (59%). File PNG là bản tổng hợp từ psd-tools nên chưa hiển thị hiệu ứng bevel.",
+   "ai_prompt": "Two-line uppercase sans-serif title 'ON MUTE / EDITION', brushed steel gradient from cool light grey #7C8A8D at the top to deep teal #284147, very subtle embossed bevel, on transparent background, clean and minimal.",
+   "when": "Tiêu đề mục phía trên 3 thẻ shade, có dải kim loại '3 MÀU MỚI' ở trên và 'Raw Glow Gel Tint' ở dưới.",
+   "dont": [
+    "Không dùng làm logotype chính — phần chữ echo lettering mới là logotype"
+   ],
+   "svg": "assets/rgt_on_mute__lettering__on_mute_edition_steel.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#284047), 13 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "switch_on_mute",
+   "name": "Công tắc gạt ON | MUTE (dạng pill kiểu iOS)",
+   "type": "icon",
+   "asset": "assets/rgt_on_mute__element__switch_on_mute.webp",
+   "desc": "Thanh viên thuốc bo tròn màu xám nhạt với hai nhãn ON (xám) và MUTE (tối #586060), nút trượt trắng nổi đặt ở vị trí MUTE kèm đổ bóng mềm.",
+   "spec": "339×112 px kích thước gốc (smart object icon công tắc); đặt tại 280×92 trên trang 1000 → 302×99 ở 1080. Trên nền mood tối dùng chế độ hòa trộn COLOR_BURN + Outer Glow #A6B9C4 27% blur 21 để tạo cảm giác nút công tắc chìm tối; trên nền sáng giữ chế độ Normal. Chưa xác định font chữ nhãn bên trong PNG.",
+   "when": "Bên dưới tiêu đề/nội dung trong bố cục mood; dùng làm ký hiệu 'mute' đặt cạnh sản phẩm.",
+   "placement": "Căn thẳng mép trái với cột chữ, dưới phần nội dung (02_Mood: x 0.062, y 0.654 của khung cắt 4:5)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "icon_volume_mute",
+   "name": "Biểu tượng loa tắt tiếng 'Volume' nét mềm",
+   "type": "icon",
+   "asset": "assets/rgt_on_mute__element__icon_volume_mute.webp",
+   "desc": "Biểu tượng loa trắng có gạch chéo và ba vạch sóng âm, chữ 'Volume' phía trên, toàn bộ làm mờ Gaussian (hiệu ứng kính mờ), lấy từ HUD âm lượng iOS trên bảng concept.",
+   "spec": "571×667 px; đặt kích thước 243×289 px trên trang 1000 (→ 262×312 px @1080) với opacity 45% (115/255) trên nền xám đậm.",
+   "when": "Khu vực mood tối, góc trên bên trái phía trên tiêu đề tiếng Việt; không để nét sắc.",
+   "placement": "góc trên trái của cột chữ, x 0.076 y 0.11 (crop 4:5)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_best",
+   "name": "Đĩa tròn kim loại BEST",
+   "type": "badge",
+   "asset": "assets/rgt_on_mute__element__badge_best.webp",
+   "desc": "Hình tròn gradient từ xám than sang bạc, viền ngoài trắng 2 px, đổ bóng, chữ BEST ánh thép nhạt chuyển sắc.",
+   "spec": "143×144 px (→ 154 px ở khổ 1080); GradientOverlay badge_charcoal góc 138° tỷ lệ 150; viền ngoài 2 px #FFFFFF; DropShadow #654D5A 70% khoảng cách 3 độ mờ 3; kiểu chữ xem mục typography 'badge text'.",
+   "when": "Chỉ dùng cho màu được thương hiệu đánh dấu BEST trong file gốc (thẻ R031). Đây là thông tin xếp hạng: tuyệt đối không đưa vào mẫu mới/template nếu chưa có xác nhận từ chủ dự án.",
+   "placement": "chồng lên góc trên phải của thẻ màu",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_disc_metal",
+   "name": "Đĩa kim loại trơn (đĩa BEST không chữ)",
+   "type": "badge",
+   "asset": "assets/rgt_on_mute__element__badge_disc_metal.webp",
+   "desc": "Cùng đĩa tròn với badge_best nhưng bỏ phần chữ.",
+   "spec": "Giống badge_best; điền nhãn 1–2 từ tùy chọn bằng font Inter Medium viết hoa, tracking -10, gradient trắng→#D3E2E4.",
+   "when": "vd. 'NEW' hoặc mã số màu.",
+   "placement": "Góc thẻ",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_hashtag",
+   "name": "Pill hashtag vát góc chéo",
+   "type": "pill",
+   "asset": "assets/rgt_on_mute__element__pill_hashtag.webp",
+   "desc": "Hình chữ nhật màu than #252525, chỉ bo tròn góc trên trái và dưới phải.",
+   "spec": "158×53 trên trang khổ 1000 → 171×57 ở khổ 1080; bo góc ≈ 12 px ở trên-trái + dưới-phải, 0 ở trên-phải + dưới-trái; chữ Inter Medium 31 px trắng căn giữa; khoảng cách giữa các pill 5 px.",
+   "when": "Hai thẻ pill cho mỗi màu bên dưới bảng màu / khung look: #Tông Ấm #Màu trầm (R031), #Tông lạnh #Màu trầm (R032), #Trung tính #Màu đậm (R033).",
+   "placement": "Căn trái dưới thẻ, phía trên dòng mô tả",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tab_new",
+   "name": "Tab góc NEW",
+   "type": "tab",
+   "asset": "assets/rgt_on_mute__element__tab_new.webp",
+   "desc": "Tab nhỏ chuyển sắc xanh thép-teal, góc trên-trái vuông, góc dưới-phải bo tròn, chữ 'NEW' in hoa màu trắng font Constantia.",
+   "spec": "69×36 px → 75×39 px @1080; chuyển sắc new_steel_teal 138°; chữ Constantia 20 px in hoa + OuterGlow 35% blur 5.",
+   "when": "Đánh dấu 3 màu ON MUTE trong bảng lưới đủ 22 màu",
+   "placement": "Sát góc trên bên trái của khung chip",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "frame_new_chip",
+   "name": "Khung chip màu NEW",
+   "type": "frame",
+   "asset": "assets/rgt_on_mute__element__frame_new_chip.webp",
+   "desc": "Viền khung chữ nhật 6 px chuyển sắc xanh thép pha teal có tab NEW ở góc; bên trong để trống (đặt ảnh môi + khối màu vào trong).",
+   "spec": "183×258 → 198×279 ở 1080; viền 6 px gradient new_steel_teal; chip bên trong gồm ảnh môi ở 0–63% phía trên, mảng màu phẳng bên dưới kèm mã + tên màu font Constantia trắng.",
+   "when": "Lưới 22 màu của dòng sản phẩm khi hiển thị các màu ON MUTE trong line",
+   "placement": "thay cho ô màu trơn của màu ON MUTE trong lưới",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "band_metal_3_mau_moi",
+   "name": "Metal label band '3 MÀU MỚI'",
+   "type": "tab",
+   "asset": "assets/rgt_on_mute__element__band_metal_3_mau_moi.webp",
+   "desc": "Dải phẳng bản rộng, hai đầu trắng chuyển dần vào tông xám thép lạnh #A9B4B7 ở giữa, chữ in hoa trắng font Constantia.",
+   "spec": "515×87 px → 556×94 px @1080; chuyển sắc metal_band; chữ Constantia 49 px; hiệu ứng phát sáng Color Burn #0C1010 40% blur 10 trên chữ không có trong PNG (psd-tools) — xem ref desc_edition_cards để đúng giao diện thực tế.",
+   "when": "Phía trên tiêu đề mục hiệu ứng thép.",
+   "placement": "Căn giữa, phía trên tiêu đề 46 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "logo_hince",
+   "name": "Logo hince (phiên bản dùng trong ON MUTE)",
+   "type": "shape",
+   "asset": "assets/rgt_on_mute__element__logo_hince_ink.webp",
+   "desc": "Wordmark serif của hince: màu trắng trên nền deck xanh băng, #001111 trên hero nền sáng. Quy tắc thuộc bộ chuẩn thương hiệu (src2/hince/brand)",
+   "spec": "Bản trắng = file media image3 trong deck PPTX (267×80); bản mực tối = cùng artwork đổi màu bằng Color Overlay #001111 (logo tiêu đề [417,140,583,192] → rộng 179 px @1080).",
+   "when": "Chính giữa phía trên dòng chữ ON MUTE.",
+   "placement": "Căn giữa, khoảng cách tới chữ ≈ 0.8x chiều cao logo",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "logo_hince_white",
+   "name": "Logo hince màu trắng",
+   "type": "shape",
+   "asset": "assets/rgt_on_mute__element__logo_hince_white.webp",
+   "desc": "Phiên bản màu trắng trích từ bộ slide/deck.",
+   "spec": "267x80",
+   "when": "Trên nền xanh băng (icy blue) / trên ảnh",
+   "placement": "as logo_hince",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "noise_grain",
+   "name": "Đám mây nhiễu hạt film",
+   "type": "texture",
+   "asset": "assets/rgt_on_mute__texture__noise_grain.webp",
+   "desc": "Hạt nhiễu (noise) xám (#ACACAC) với độ mờ dạng mây mềm (alpha 7–90).",
+   "spec": "2532×2671; phủ lên mọi nền ở mức opacity 40% (102/255); các nền còn áp dụng Pattern Overlay 'noise 1' ở 5–10%, tỷ lệ 57–67.",
+   "when": "Luôn sử dụng trên cả nền sáng và nền tối",
+   "placement": "Tràn lề toàn phần, phía trên mặt nền, bên dưới chữ và sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "mist_gradient_arc",
+   "name": "Chuyển sắc sương mờ kèm đường cung",
+   "type": "texture",
+   "asset": "assets/rgt_on_mute__texture__mist_gradient_arc.webp",
+   "desc": "Nền chuyển sắc xanh xám dịu kèm đường cong lớn mờ và lớp hạt noise nhẹ.",
+   "spec": "1354×1429; đặt trong phần hero tại tọa độ [-177, -332, 1177, 1097] của trang khổ 1000.",
+   "when": "Phần trên nền hero",
+   "placement": "vùng phía trên sau logo và chữ",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "blur_smudge",
+   "name": "Vệt nhòe blur",
+   "type": "texture",
+   "asset": "assets/rgt_on_mute__texture__blur_smudge.webp",
+   "desc": "Vệt xám làm mờ mềm nằm ngang (nhóm màu #7E888E).",
+   "spec": "1222x336, alpha ≤166.",
+   "when": "Phần mood tối, cạnh icon / sản phẩm",
+   "placement": "Phía sau các thành phần, tuyệt đối không đè lên chữ",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gel_strokes_fade",
+   "name": "3 vệt gel chuyển mờ dần",
+   "type": "texture",
+   "asset": "assets/rgt_on_mute__texture__gel_strokes_fade_3shades.webp",
+   "desc": "Ba vệt gel bóng (Vague, Dim Allure, Depth) xếp chéo tầng; phần đuôi bên phải tan dần vào hiệu ứng nhòe mờ thể hiện tinh thần 'màu trầm dịu'.",
+   "spec": "1595×1530; có PatternOverlay noise 10% trong file PSD.",
+   "when": "Tổng quan mood / bảng màu",
+   "placement": "Đặt cạnh hoặc sau sản phẩm theo góc chéo",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_r031",
+   "name": "Vệt gel R031 Vague",
+   "type": "texture",
+   "asset": "assets/rgt_on_mute__texture__smear_r031_vague.webp",
+   "desc": "Ảnh tách nền (Nukki) vệt chất liệu; các dải 'flat texture' trong file PSD được xoay từ chính file này.",
+   "spec": "1455×2545 (cắt gọn từ 3890×3890). Ở look 31, xoay -60° với tỷ lệ 0.344 so với file gốc 3890, tâm đặt tại (769, 11401) của trang khổ 1000, phía sau khung.",
+   "when": "Khung nổi bật màu",
+   "placement": "Phía sau khung ảnh và sản phẩm, tràn mép phải",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_r032",
+   "name": "Vệt gel R032 Dim Allure",
+   "type": "texture",
+   "asset": "assets/rgt_on_mute__texture__smear_r032_dim_allure.webp",
+   "desc": "as smear_r031",
+   "spec": "1455x2545",
+   "when": "Khung nổi bật màu",
+   "placement": "Look 32 tràn qua mép trái (bố cục đảo ngược)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_r033",
+   "name": "Vệt gel R033 Depth",
+   "type": "texture",
+   "asset": "assets/rgt_on_mute__texture__smear_r033_depth.webp",
+   "desc": "as smear_r031",
+   "spec": "1455x2545",
+   "when": "Khung nổi bật màu",
+   "placement": "as look 31",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "frame_diagonal_round",
+   "name": "Khung ảnh bo tròn hai góc đối diện",
+   "type": "frame",
+   "asset": "assets/rgt_on_mute__element__spec_frame_diagonal_round.webp",
+   "desc": "Ảnh cắt theo khung chữ nhật đứng, chỉ bo tròn hai góc đối diện chéo nhau.",
+   "spec": "625×793 px trên trang 1000 → 675×856 px @1080; bo góc 138 → 149 px ở góc trên phải + dưới trái (look 31, 33, khung bên trái) hoặc trên trái + dưới phải (look 32, khung bên phải); có một bản sao hòa trộn HARD_LIGHT 10–36% phủ lên phần dưới (không đọc được mã màu tô — xem mục open). CSS: border-radius: 0 149px 0 149px.",
+   "when": "Ảnh look của influencer / model",
+   "placement": "x 0.04 chiều rộng, dưới tiêu đề look; xen kẽ trái/phải theo từng màu",
+   "svg": "assets/rgt_on_mute__element__spec_frame_diagonal_round.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "card_shade_edition",
+   "name": "Thẻ màu: ảnh môi + khối màu gel phẳng",
+   "type": "card",
+   "asset": "assets/rgt_on_mute__element__spec_card_shade_edition.webp",
+   "desc": "Thẻ rộng chia đôi: bên trái là ảnh cận môi, bên phải là nền texture gel bóng phẳng của shade với mã màu trắng đặt đè lên; viền 1 px #CACACA.",
+   "spec": "Khung ảnh [43,7770,439,8083] + khung gel [437,7770,957,8083] trên trang 1000 px (→ 428×338 + 562×338 @1080); nhãn '#31 VAGUE' xem mục typography; huy hiệu tròn BEST chỉ đặt ở góc trên bên phải thẻ 1.",
+   "when": "Phần giới thiệu edition / màu sắc",
+   "placement": "3 thẻ xếp dọc, mỗi thẻ kèm 2 nhãn pill + dòng mô tả bên dưới",
+   "svg": "assets/rgt_on_mute__element__spec_card_shade_edition.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_on_mute_switch",
+   "name": "Thanh gạt tối giản ON | MUTE (Switch Pill HQ)",
+   "type": "pill",
+   "asset": "assets/rgt_on_mute__element__kit_on_mute_switch.webp",
+   "svg": "assets/rgt_on_mute__element__kit_on_mute_switch.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Biểu tượng thanh gạt iOS tối giản ở trạng thái MUTE — dấu ấn đồ họa cốt lõi được ghi nhận trong KV gốc ON MUTE HQ.",
+   "spec": "Nền xám lạnh #EEF2F5 bo tròn hoàn toàn, nút gạt đen mực bên phải chữ MUTE trắng.",
+   "when": "Đặt làm điểm nhấn nhận diện duy nhất trên Story / Feed / Thumbnail ON MUTE",
+   "placement": "Đầu hoặc chân khối chữ, căn giữa lưới cột ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu ON MUTE",
+   "type": "pill",
+   "asset": "assets/rgt_on_mute__element__kit_shade_pill.webp",
+   "svg": "assets/rgt_on_mute__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu kính mảnh tông xám lạnh giữ độ tương phản sắc gọn đúng tinh thần ON MUTE.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px, số Constantia lining-nums.",
+   "when": "Ghi mã màu R031–R035 trên ảnh swatch / sàn TMĐT",
+   "placement": "Góc dưới vùng sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_intro",
+   "name": "Intro hero — logo, lettering lặp bóng, dòng tiếng Việt, ảnh",
+   "format": "9x16",
+   "ref": "refs/rgt_on_mute__ref__desc_intro_hero.webp",
+   "zones": [
+    {
+     "name": "Đồ họa chủ đạo",
+     "x": 0.0,
+     "y": 0.0609,
+     "w": 0.274,
+     "h": 0.2796,
+     "px": [
+      0,
+      136,
+      274,
+      624
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Đường sóng vòng cung bán trong suốt nhẹ trên nền nhạt góc trên trái"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.3405,
+     "w": 1.0,
+     "h": 0.6595,
+     "px": [
+      0,
+      760,
+      1000,
+      1472
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh chân dung người mẫu cầm thỏi và thoa Raw Glow Gel Tint"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.102,
+     "y": 0.1147,
+     "w": 0.796,
+     "h": 0.0789,
+     "px": [
+      102,
+      256,
+      796,
+      176
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề hiển thị hiệu ứng lặp 'ON MUTE'",
+     "layer_note": "L3 đặt trên: key graphic (L0)"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.18,
+     "y": 0.2043,
+     "w": 0.64,
+     "h": 0.0358,
+     "px": [
+      180,
+      456,
+      640,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tắt mọi ồn ào. Bật chính mình",
+     "layer_note": "L3 đặt trên: key graphic (L0)"
+    },
+    {
+     "name": "tiêu đề phụ",
+     "x": 0.04,
+     "y": 0.2473,
+     "w": 0.92,
+     "h": 0.0287,
+     "px": [
+      40,
+      552,
+      920,
+      64
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Khi mọi ồn ào lắng xuống, sắc màu của bạn cất tiếng",
+     "layer_note": "L3 đặt trên: key graphic (L0)"
+    },
+    {
+     "name": "thông tin phụ (meta)",
+     "x": 0.258,
+     "y": 0.2867,
+     "w": 0.484,
+     "h": 0.0215,
+     "px": [
+      258,
+      640,
+      484,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Raw Glow Gel Tint | 3 màu mới",
+     "layer_note": "L3 đặt trên: key graphic (L0)"
+    },
+    {
+     "name": "logo",
+     "x": 0.414,
+     "y": 0.0538,
+     "w": 0.172,
+     "h": 0.0358,
+     "px": [
+      414,
+      120,
+      172,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "chữ thương hiệu hince wordmark"
+    }
+   ],
+   "rules": [
+    "Các vùng đo trên phần cắt phía trên 1000×1778 của trang mở đầu 5a416d",
+    "Vùng đồ họa chính chỉ tính phần hiển thị trong khung: phần chữ nghệ thuật rộng gấp 6.617 lần chiều rộng canvas, tràn khỏi mép trái 58.8% và mép trên 11.9%, kéo dài vượt xa mép phải (tới 603%), nên chỉ có các đường cong của chữ cái đầu tiên nằm trong khung hình.",
+    "Căn giữa tất cả thành phần theo trục dọc.",
+    "Khi xuất khổ 9:16, dời cụm nội dung xuống để logo bắt đầu tại y ≥ 288 và nằm gọn trong vùng x 120–888 (tâm 540, nửa chiều rộng ≤ 348)."
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2232
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2192
+    ]
+   },
+   "ref_size": [
+    718,
+    1600
+   ]
+  },
+  {
+   "id": "mood_dark",
+   "name": "Dark mood — icon tắt tiếng, dòng tiếng Việt, nút gạt, sản phẩm đặt chéo",
+   "format": "4x5",
+   "ref": "refs/rgt_on_mute__ref__desc_mood_switch.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền chuyển sắc xám đá tối tạo mood"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.4889,
+     "y": 0.4207,
+     "w": 0.5111,
+     "h": 0.4089,
+     "px": [
+      528,
+      568,
+      552,
+      552
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Đầu cọ son tint và nắp trắng đặt chéo từ bên phải",
+     "layer_note": "L2 đặt trên: background (L0)"
+    },
+    {
+     "name": "Thân chai sản phẩm",
+     "x": 0.0,
+     "y": 0.8593,
+     "w": 0.4111,
+     "h": 0.1407,
+     "px": [
+      0,
+      1160,
+      444,
+      190
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Phần cổ lọ son tint mở nắp ở góc dưới trái",
+     "layer_note": "L2 đặt trên: background (L0)"
+    },
+    {
+     "name": "Đoạn thơ cảm xúc",
+     "x": 0.4889,
+     "y": 0.1422,
+     "w": 0.4667,
+     "h": 0.1719,
+     "px": [
+      528,
+      192,
+      504,
+      232
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn thơ gợi cảm xúc tiếng Anh tinh tế ở góc trên phải",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.0741,
+     "y": 0.3793,
+     "w": 0.5926,
+     "h": 0.1244,
+     "px": [
+      80,
+      512,
+      640,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Âm thanh lắng dịu — Sắc màu trầm",
+     "layer_note": "L3 đặt trên: background (L0), product (L2)"
+    },
+    {
+     "name": "body",
+     "x": 0.0741,
+     "y": 0.5274,
+     "w": 0.7037,
+     "h": 0.083,
+     "px": [
+      80,
+      712,
+      760,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Xóa nhòa mọi tạp âm, những gam màu dịu lặng khẽ len vào cảm xúc",
+     "layer_note": "L3 đặt trên: background (L0), product (L2)"
+    },
+    {
+     "name": "Biểu tượng",
+     "x": 0.1,
+     "y": 0.1778,
+     "w": 0.2333,
+     "h": 0.1719,
+     "px": [
+      108,
+      240,
+      252,
+      232
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Biểu tượng đồ họa loa tắt tiếng",
+     "layer_note": "L4 đặt trên: background (L0)"
+    },
+    {
+     "name": "Nút gạt minh họa",
+     "x": 0.1,
+     "y": 0.6578,
+     "w": 0.2556,
+     "h": 0.0593,
+     "px": [
+      108,
+      888,
+      276,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nút pill chuyển đổi ON / MUTE",
+     "layer_note": "L4 đặt trên: background (L0)"
+    }
+   ],
+   "rules": [
+    "Crop 5a416d y 3440–4690 (1000x1250 = 4:5).",
+    "Nền chuyển sắc #A8AFB5 → #828B92 kèm hạt grain và vệt mờ; toàn bộ chữ màu trắng, đặt ở cột trái.",
+    "Sản phẩm được cắt sát mép canvas — không hiển thị nguyên khối tại đây."
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1250
+   ]
+  },
+  {
+   "id": "edition_cards",
+   "name": "Edition — dải kim loại, tiêu đề thép, 3 thẻ màu",
+   "format": "4x5",
+   "ref": "refs/rgt_on_mute__ref__desc_edition_cards.webp",
+   "zones": [
+    {
+     "name": "dải màu (band)",
+     "x": 0.258,
+     "y": 0.0625,
+     "w": 0.484,
+     "h": 0.0344,
+     "px": [
+      258,
+      160,
+      484,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "band_metal_3_mau_moi"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.224,
+     "y": 0.1156,
+     "w": 0.544,
+     "h": 0.0844,
+     "px": [
+      224,
+      296,
+      544,
+      216
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering on_mute_edition_steel"
+    },
+    {
+     "name": "tên dòng sản phẩm",
+     "x": 0.196,
+     "y": 0.2281,
+     "w": 0.608,
+     "h": 0.0219,
+     "px": [
+      196,
+      584,
+      608,
+      56
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên dòng sản phẩm 'Raw Glow Gel Tint'"
+    },
+    {
+     "name": "phụ (sub)",
+     "x": 0.04,
+     "y": 0.2812,
+     "w": 0.92,
+     "h": 0.0375,
+     "px": [
+      40,
+      720,
+      920,
+      96
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả phụ (#666666)"
+    },
+    {
+     "name": "các thẻ (card)",
+     "x": 0.04,
+     "y": 0.3375,
+     "w": 0.92,
+     "h": 0.5969,
+     "px": [
+      40,
+      864,
+      920,
+      1528
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "3x card_shade_edition + nhãn pill + mô tả"
+    }
+   ],
+   "rules": [
+    "Là một phần của toàn bộ cụm 02_colors (1000×2558, y 6854–9412); đây là module của trang chi tiết chứ không phải bài đăng 4:5 đơn lẻ — khi làm bài đăng, chỉ dùng dải nền + tiêu đề + một thẻ.",
+    "Nền chuyển sắc edition_ground."
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2560
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2520
+    ]
+   },
+   "ref_size": [
+    625,
+    1600
+   ]
+  },
+  {
+   "id": "look_frame",
+   "name": "Tiêu điểm sắc màu — tiêu đề, khung chéo, vệt swatch, sản phẩm",
+   "format": "1x1",
+   "ref": "refs/rgt_on_mute__ref__desc_look_frames_a.webp",
+   "zones": [
+    {
+     "name": "Khung",
+     "x": 0.037,
+     "y": 0.4083,
+     "w": 0.6074,
+     "h": 0.3833,
+     "px": [
+      40,
+      784,
+      656,
+      736
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Khung ảnh người mẫu bo góc cho 31. VAGUE"
+    },
+    {
+     "name": "khung 2 (frame 2)",
+     "x": 0.3556,
+     "y": 0.8917,
+     "w": 0.6074,
+     "h": 0.1083,
+     "px": [
+      384,
+      1712,
+      656,
+      208
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Phần trên khung ảnh người mẫu bo góc tiếp theo cho 32. DIM ALLURE"
+    },
+    {
+     "name": "vệt chất (smear)",
+     "x": 0.6,
+     "y": 0.5083,
+     "w": 0.363,
+     "h": 0.2958,
+     "px": [
+      648,
+      976,
+      392,
+      568
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Vệt chất son tint bóng màu nâu ánh tím sau thân chai",
+     "layer_note": "L1 đặt trên: frame (L0)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.6,
+     "y": 0.5917,
+     "w": 0.3037,
+     "h": 0.2292,
+     "px": [
+      648,
+      1136,
+      328,
+      440
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Chai Raw Glow Gel Tint và nắp cọ mở",
+     "layer_note": "L2 đặt trên: frame (L0), smear (L1)"
+    },
+    {
+     "name": "Tiêu đề mục",
+     "x": 0.1111,
+     "y": 0.0792,
+     "w": 0.7778,
+     "h": 0.2417,
+     "px": [
+      120,
+      152,
+      840,
+      464
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "CẢM HỨNG PHONG CÁCH heading and 3 phong cách subtitle"
+    },
+    {
+     "name": "Tiêu đề màu 1",
+     "x": 0.037,
+     "y": 0.3542,
+     "w": 0.3407,
+     "h": 0.0417,
+     "px": [
+      40,
+      680,
+      368,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "31. VAGUE"
+    },
+    {
+     "name": "Tiêu đề màu 2",
+     "x": 0.4778,
+     "y": 0.8417,
+     "w": 0.4778,
+     "h": 0.0333,
+     "px": [
+      516,
+      1616,
+      516,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "32. DIM ALLURE"
+    }
+   ],
+   "rules": [
+    "Khối = 5a416d y 10740–11700 (look 31, 1000x960).",
+    "Vùng đồ họa chính ở mép chỉ tính phần hiển thị: chữ dọc (chiếm 0.327 chiều rộng) tràn mép trái 9.8%, tràn mép trên 2.8% và kéo dài xuống dưới khối (tổng chiều cao bằng 157% chiều cao khối)",
+    "Look 32 lật gương bố cục đó (tiêu đề căn phải, khung đặt bên phải, bo góc trên-trái và dưới-phải, vệt màu hướng sang trái).",
+    "Nền #F8F8F8 + hiệu ứng hạt grain 40%."
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    811,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Raw Glow Gel Tint mở nắp: thân tuýp trắng mờ đặt tách rời nắp/đầu cọ, dải nhãn màu mauve in chữ hince; đổ bóng mềm (#6E6667 15%, khoảng cách 20, độ mờ 20, góc 138°). Chỉ dùng ảnh tách nền Nukki: assets/rgt_on_mute__product__R031_vague.png, assets/rgt_on_mute__product__R032_dim_allure.png, assets/rgt_on_mute__product__R033_depth.png (không bóng) và các file tương ứng có hậu tố _shadow (file Nukki kèm sẵn bóng), cắt gọn từ kích thước 3000x3000.",
+  "model": "Một model (look-201) tóc đen thẳng rất dài, váy trắng chấm bi đen, ánh nhìn điềm tĩnh; ảnh cận môi với chất son bóng tông trầm nhẹ; chèn ảnh selfie của influencer trong khung look.",
+  "background": "Phông nền liền mạch xanh băng / xám lạnh (#EDF5F8–#D9DFE5) kèm hạt grain và blur; xám mood tối #828B92; trắng ngà #F8F8F8 cho các trang shade; ảnh GIF trượt ván / dải ảnh đen trắng làm điểm ngắt nhịp.",
+  "light": "Ánh sáng mềm, tông lạnh, high-key, tương phản thấp; nhấn điểm bắt sáng bóng trên môi và chất gel.",
+  "props": "Điều khiển từ xa, điện thoại cổ điển, máy ghi âm (cảnh line shot 'remote'); các nút UI (công tắc tắt tiếng, thanh âm lượng HUD)."
+ },
+ "copy_voice": "Ngắn, nhịp đôi đối nhau như tắt/bật, ồn ào/lắng (\"Tắt mọi ồn ào. Bật chính mình\"). Từ vựng âm thanh: ồn ào, tạp âm, lắng dịu, cất tiếng, mute. Giữ EN: ON MUTE, Muted Sound — Muted Color, MUTED TONES. Không cảm thán, không emoji. Mô tả màu bằng 'trầm / dịu / đậm / Mauve / Be hồng'.",
+ "do": [
+  "Dùng PNG lettering hiệu ứng echo làm tiêu đề; dùng màu mực (ink) trên nền sáng, màu trắng trên nền xanh băng (icy blue)",
+  "Luôn thêm hiệu ứng hạt (noise_grain mức 40%) cho mọi lớp nền.",
+  "Thể hiện ý tưởng 'mute' bằng bộ asset icon công tắc / loa thật.",
+  "Chỉ bo tròn hai góc đối diện trên các khung và thẻ pill.",
+  "Dùng đúng tên shade: R031 Vague, R032 Dim Allure, R033 Depth (có thể viết hoa toàn bộ: VAGUE, DIM ALLURE, DEPTH)"
+ ],
+ "dont": [
+  "Không dùng màu sáng hay bão hòa cao, không dùng nền be ấm — bảng màu luôn giữ tông xám lạnh / xanh băng",
+  "Không dùng icon sắc nét: icon loa luôn phải làm mờ",
+  "Không bao giờ viết VAUGE (lỗi chính tả từ file gốc)",
+  "Không đưa huy hiệu BEST, số % hay thứ hạng vào các mẫu mới",
+  "Không bo tròn cả bốn góc của khung hoặc thẻ pill"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rgt_on_mute__ref__desc_intro_hero.webp",
+   "shows": "Bố cục hero: logo, chữ lặp hiệu ứng mực, headline/dòng phụ/meta tiếng Việt, ảnh mẫu, đường cong đồ họa trắng"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__desc_mood_top.webp",
+   "shows": "Ảnh dàn sản phẩm trên nền xám xanh ngay sau phần hero"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__desc_mood_switch.webp",
+   "shows": "Mood tối: biểu tượng tắt tiếng làm mờ, thơ EN độ mờ 15%, tiêu đề VN trắng, nút gạt ON|MUTE, sản phẩm đặt chéo"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__desc_mood_model.webp",
+   "shows": "Khối ảnh người mẫu kèm nét quệt chất gel"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__desc_edition_cards.webp",
+   "shows": "Dải kim loại, tiêu đề thép, 3 thẻ màu, huy hiệu tròn BEST, nhãn pill và dòng mô tả"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__desc_look_frames_a.webp",
+   "shows": "Tiêu đề \"CẢM HỨNG PHONG CÁCH\" hiệu ứng thép, khung look 31 (bo góc trên phải + dưới trái) kèm vệt chất kem và sản phẩm, phần mở đầu look 32"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__desc_look_frames_b.webp",
+   "shows": "Look 32 lật đối xứng và look 33, đồ họa key màu trắng dọc"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__desc_new_chips.webp",
+   "shows": "Lưới 22 màu có khung chip NEW và tab trên 3 màu ON MUTE"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__desc_closing.webp",
+   "shows": "Khối kết trang 04 kèm dải ảnh có chú thích"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__deck_cover.webp",
+   "shows": "chữ lettering trắng + phụ đề Constantia-Italic + logo trắng trên nền xanh băng"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__deck_3d_switch_teaser.webp",
+   "shows": "Thẻ teaser nút gạt 3D MUTE | OFF"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__deck_switch_card_3d.webp",
+   "shows": "Thẻ nút gạt 3D tỉ lệ 9:16 (pptx image11)"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__intro_muted_sound.webp",
+   "shows": "Chữ Muted Sound — Muted Color trên nền xám hạt grain kèm icon tắt tiếng"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__intro_dark_statement.webp",
+   "shows": "Trang tuyên ngôn nền tối với chữ ON MUTE màu trắng"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__intro_mute_the_noise.webp",
+   "shows": "Mute the noise, Unmute myself"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__intro_seeding_kit.webp",
+   "shows": "Chữ ON MUTE trên túi và hộp seeding"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__intro_moodboard.webp",
+   "shows": "moodboard"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__concept_volume_hud.webp",
+   "shows": "Tham chiếu HUD âm lượng / tắt tiếng iOS phía sau icon loa"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__photo_model_r031_portrait.webp",
+   "shows": "Ô ảnh: chân dung look-201 (R031 Vague)"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__photo_model_r031_product.webp",
+   "shows": "Ô ảnh: look-201 cầm sản phẩm"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__photo_model_r031_arms.webp",
+   "shows": "Ô ảnh: look-201 khoanh tay"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__photo_lip_r031.webp",
+   "shows": "Ô ảnh: cận cảnh môi màu R031"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__photo_line_shot_1.webp",
+   "shows": "Ô ảnh: 3 thỏi son trên nền xanh băng"
+  },
+  {
+   "file": "refs/rgt_on_mute__ref__photo_line_shot_remote.webp",
+   "shows": "Ô ảnh: các thỏi son phối cùng phụ kiện điều khiển từ xa"
+  }
+ ],
+ "templates": [
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout hero_intro",
+    "lettering on_mute_echo (ink + white key graphic)",
+    "element logo_hince",
+    "element switch_on_mute",
+    "texture noise_grain",
+    "texture mist_gradient_arc",
+    "photo slot photo_model_r031_product"
+   ]
+  },
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout look_frame",
+    "lettering on_mute_echo ink (bottom-left, paired with the switch)",
+    "lettering on_mute_echo vertical",
+    "element frame_diagonal_round",
+    "element pill_hashtag",
+    "element switch_on_mute",
+    "element logo_hince",
+    "texture smear_r031",
+    "texture noise_grain",
+    "product R031 vague shadow",
+    "photo slot photo_model_r031_portrait"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Font of the ON MUTE vector lettering is not named in any file — only the PNG/vector exists",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Pretendard (all body roles) is not on this machine; Inter (full VN) is used as the nearest kit font — confirm or supply Pretendard",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Source files spell R031 as 'VAUGE' (5a416d description line, decks 'R031 VAUGE'); facts.json says Vague — confirm Vague is correct",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "Korean / Vietnamese launch date of ON MUTE is not in the files",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Printed gel block colours (#E0B4AB/#CE9C9B/#B98583, samples) are lighter than the catalog hex (#C2837C/#AE7277/#955659) — which to use for flat colour fills?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Hero ground colours, mood ground and icy blue are preview samples, not layer fills (bg shapes have no readable fill)",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Fill colour of the HARD_LIGHT overlay copy over the look frames (사각형 607 복사) is not readable",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Photo-strip caption font in 04 (GLOW GEL TINT / ON MUTE, MUTED TONES …) is flattened — font unknown",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font of the ON / MUTE labels inside the switch PNG is unknown",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "May the look-201 model photos and line shots (refs photo_*) be used in new posts/ads? Templates use them as photo slots",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "May the 'MUTE | OFF' 3D switch (deck p3, pptx image11) be used, or only the ON | MUTE switch from the VN page?",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Opacity rules for the white key graphic beyond the two uses seen (38% top-left hero, 20% vertical edges) are not stated",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Concept Shot has 'ON_MUTE_8_Concept_1–3_Rare_Peach' files — shade naming looks wrong, not used",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "BEST badge marks R031 in the source — is that still valid, and may it appear in new designs?",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (ON MUTE Collection): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: ON MUTE echo lettering: geometric sans caps, each letter repeated 5 times with stepped opacity (20/40/60/80/10.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #455056 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (ON MUTE Collection): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (ON MUTE Collection): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (ON MUTE Collection): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

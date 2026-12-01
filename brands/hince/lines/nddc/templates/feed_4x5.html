@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>New Depth Dual Color Stick feed 4x5</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* hince New Depth Dual Color Stick (line) - layout color_chart as a 4-column lineup, 1080x1350.
+     Source: Ảnh Chính PSB (fid ..._242261) artboard 3: ground Rectangle 7 #FCF9F6, 'Color Chart' Constantia 50@800 -> 67.5 #C27B5B,
+     shade labels Akkurat 20 / Akkurat-Bold 24 @800 -> Noto Sans 27 / Bold 32.4, tracking -20, colour per stick (01/02 #C27B5B, 03 #AB715A, 04 #A16259).
+     Swatch strokes = layers 5 / 싱글섀도우 / 0X_Glitter_2 (matched by layer name). Pill #CF846E (2 / 799) white Noto Sans Bold.
+     Copy 'KẺ MẮT 2 ĐẦU ĐA NĂNG' from Long Ver 01 VN hero. */
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constan.ttf"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Bold.ttf"); font-weight: 700; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #FCF9F6; }
+  .abs { position: absolute; }
+  .logo { left: 480px; top: 45px; width: 121px; }
+  .title { left: 90px; width: 900px; top: 122px; text-align: center; color: #C27B5B; font: 400 68px/1.1 "Constantia"; }
+  .col { position: absolute; top: 236px; width: 230px; text-align: center; }
+  .col .prod { display: block; height: 600px; margin: 0 auto; }
+  .col .sw { display: block; width: 200px; height: 110px; object-fit: contain; margin: 18px auto 0; }
+  .col .code { margin-top: 26px; font: 400 27px/1.2 "Noto Sans"; letter-spacing: -0.02em; }
+  .col .name { margin-top: 4px; font: 700 32px/1.2 "Noto Sans"; letter-spacing: -0.02em; text-transform: uppercase; }
+  .k1 { left: 80px; } .k2 { left: 310px; } .k3 { left: 540px; } .k4 { left: 770px; }
+  .warm { color: #C27B5B; } .c3 { color: #AB715A; } .c4 { color: #A16259; }
+  .pill { left: 320px; width: 440px; top: 1222px; height: 60px; border-radius: 30px; background: #CF846E; color: #FFFFFF;
+          font: 700 30px/60px "Noto Sans"; letter-spacing: -0.02em; text-align: center; }
+
+html{overflow:hidden;background:#FCF9F6;}
+</style>
+</head>
+<body>
+<div class="c">
+  <img class="abs logo" src="../../../brand/assets/brand__logo__logotype_black.webp" alt="hince">
+  <div class="abs title">Color Chart</div>
+  <div class="col k1 warm"><img class="prod" src="../assets/nddc__product__01_warm_volume_liner.webp" alt=""><img class="sw" src="../assets/nddc__element__swatch_stroke_01.webp" alt=""><div class="code">01</div><div class="name">Warm<br>Volume Liner</div></div>
+  <div class="col k2 warm"><img class="prod" src="../assets/nddc__product__02_cool_volume_liner.webp" alt=""><img class="sw" src="../assets/nddc__element__swatch_stroke_02.webp" alt=""><div class="code">02</div><div class="name">Cool<br>Volume Liner</div></div>
+  <div class="col k3 c3"><img class="prod" src="../assets/nddc__product__03_warm_shade_liner.webp" alt=""><img class="sw" src="../assets/nddc__element__swatch_stroke_03.webp" alt=""><div class="code">03</div><div class="name">Warm<br>Shade Liner</div></div>
+  <div class="col k4 c4"><img class="prod" src="../assets/nddc__product__04_cool_shade_liner.webp" alt=""><img class="sw" src="../assets/nddc__element__swatch_stroke_04.webp" alt=""><div class="code">04</div><div class="name">Cool<br>Shade Liner</div></div>
+  <div class="abs pill">KẺ MẮT 2 ĐẦU ĐA NĂNG</div>
+</div>
+</body>
+</html>

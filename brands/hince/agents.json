@@ -1,0 +1,4129 @@
+{
+ "schema": "bcpp-kv-agents-v1",
+ "brand": "hince",
+ "version": "v4",
+ "entrypoints": {
+  "workflow": "START_HERE.md",
+  "llms_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/llms.txt",
+  "index_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/index.json",
+  "index_md": "INDEX.md",
+  "formats_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/_shared/FORMATS.json",
+  "formats_md": "FORMATS.md",
+  "brand_master_md": "brand/BRAND.md",
+  "brand_master_json": "brand/data.json",
+  "search_cli": "find.py",
+  "brand_portal": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/",
+  "llms_full_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/llms-full.txt",
+  "agents_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/agents.json",
+  "start_here_md": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/START_HERE.md",
+  "i18n_ui": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/_i18n/ui.json",
+  "i18n_unit_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/_i18n/{lang}/{unit_id}.json",
+  "browser_api": "window.KVAgentAPI"
+ },
+ "design_workflow": [
+  "1. Resolve target unit via `python3 find.py \"<brief>\" --json` (or `shade_lookup`/`alias_lookup` below, or site `?q=<brief>`).",
+  "2. Open `BOARD.webp` of the matched unit + parent line to anchor visual direction.",
+  "3. Read in inheritance order: `brand/BRAND.md` -> `lines/<id>/LINE.md` -> `collections/<id>/COLLECTION.md` (collection overrides line; line overrides brand).",
+  "4. Snap every zone to `_shared/FORMATS.json` 8px design grids & platform safe zones (`L0` background to `L4` overlay).",
+  "5. Use authentic `assets/*.svg` and `assets/*.webp` (never retype lettering; follow `graphic_system` density caps & forbidden rules).",
+  "6. Start from `templates/*.html`, preserve `html{overflow:hidden;background:...}`, render and visually inspect before delivery."
+ ],
+ "counts": {
+  "units_total": 43,
+  "lines": 25,
+  "collections": 17
+ },
+ "shade_lookup": {
+  "10": [
+   "nbm_nu_blur",
+   "rgt_26ss_chill_voyage",
+   "nb",
+   "nbm"
+  ],
+  "13": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "15": [
+   "rgt_26ss_chill_voyage",
+   "cmpc",
+   "ssgc",
+   "ssmc"
+  ],
+  "17": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "cmpc",
+   "sscc",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "19": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "21": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "cmpc",
+   "sscc",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "22": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "cmpc",
+   "sscc",
+   "ssf"
+  ],
+  "23": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "cmpc",
+   "sscc",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "01": [
+   "c_24fw",
+   "nbm_nu_blur",
+   "ndep_all_about_attitude",
+   "arep",
+   "hmc",
+   "mdg",
+   "nb",
+   "nbm",
+   "nddc",
+   "ndep",
+   "ssmm",
+   "vbo"
+  ],
+  "dejavu": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "02": [
+   "c_24fw",
+   "nbm_nu_blur",
+   "ndep_all_about_attitude",
+   "arep",
+   "hmc",
+   "mdg",
+   "nb",
+   "nbm",
+   "nddc",
+   "ndep",
+   "ssmm",
+   "vbo"
+  ],
+  "newsilhouette": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "03": [
+   "c_24fw",
+   "nbm_nu_blur",
+   "ndep_the_narrative",
+   "arep",
+   "hmc",
+   "mdg",
+   "nb",
+   "nbm",
+   "nddc",
+   "ndep",
+   "ssmm"
+  ],
+  "fadeout": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "04": [
+   "c_24fw",
+   "nbm_nu_blur",
+   "ndep_the_narrative",
+   "rgt_blue_dive",
+   "arep",
+   "hmc",
+   "mdg",
+   "nb",
+   "nbm",
+   "nddc",
+   "ndep",
+   "ssmm"
+  ],
+  "momentary": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "05": [
+   "c_24fw",
+   "mewl_the_beginning",
+   "nbm_nu_blur",
+   "rgt_blue_dive",
+   "arep",
+   "hmc",
+   "mdg",
+   "nb",
+   "nbm",
+   "ndep",
+   "ssmm"
+  ],
+  "unrefined": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "september": [
+   "c_24fw",
+   "arep"
+  ],
+  "lateautumn": [
+   "c_24fw",
+   "arep"
+  ],
+  "fallinrose": [
+   "c_24fw",
+   "arep"
+  ],
+  "g001": [
+   "c_signature",
+   "sbs"
+  ],
+  "clear": [
+   "c_signature",
+   "rgt_26ss_chill_voyage",
+   "sbs"
+  ],
+  "g002": [
+   "c_signature",
+   "sbs"
+  ],
+  "graybrown": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "g003": [
+   "c_signature",
+   "sbs"
+  ],
+  "darkbrown": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "g004": [
+   "c_signature",
+   "sbs"
+  ],
+  "naturalbrown": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "g006": [
+   "c_signature",
+   "sbs"
+  ],
+  "lightbrown": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "p001": [
+   "c_signature",
+   "sbp"
+  ],
+  "coolgray": [
+   "c_signature",
+   "sbp"
+  ],
+  "p002": [
+   "c_signature",
+   "sbp"
+  ],
+  "p003": [
+   "c_signature",
+   "sbp"
+  ],
+  "p004": [
+   "c_signature",
+   "sbp"
+  ],
+  "p005": [
+   "c_signature",
+   "sbp"
+  ],
+  "redbrown": [
+   "c_signature",
+   "sbp"
+  ],
+  "p006": [
+   "c_signature",
+   "sbp"
+  ],
+  "porcelain": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "ivory": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "beige": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "cmpc",
+   "ssap",
+   "ssf"
+  ],
+  "sand": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "fair": [
+   "c_the_moment",
+   "cmpc",
+   "sscc"
+  ],
+  "light": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "tdrb_glow_up",
+   "cmpc",
+   "sscc"
+  ],
+  "medium": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "natural": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "cmpc",
+   "sscc"
+  ],
+  "w0011": [
+   "mewl_pink_reason"
+  ],
+  "blushed": [
+   "mewl_pink_reason"
+  ],
+  "w0012": [
+   "mewl_pink_reason"
+  ],
+  "cherished": [
+   "mewl_pink_reason"
+  ],
+  "w0013": [
+   "mewl_pink_reason"
+  ],
+  "addicted": [
+   "mewl_pink_reason"
+  ],
+  "w001": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "newallure": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w002": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "borderless": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w003": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "harmonious": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w004": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "ambient": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w005": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "influence": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w006": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "refined": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w007": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "gifted": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w008": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "classical": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w009": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "raremoment": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "newbeginning": [
+   "mewl_the_beginning",
+   "ndep"
+  ],
+  "06": [
+   "mewl_the_beginning",
+   "nbm_nu_blur",
+   "hmc",
+   "mdg",
+   "nb",
+   "nbm",
+   "ndep"
+  ],
+  "chanceon": [
+   "mewl_the_beginning",
+   "ndep"
+  ],
+  "near": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "dear": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "nuallure": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "figray": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "hug": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "nurose": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "07": [
+   "nbm_nu_blur",
+   "hmc",
+   "mdg",
+   "nb",
+   "nbm"
+  ],
+  "heart": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "08": [
+   "nbm_nu_blur",
+   "rgt_26ss_chill_voyage",
+   "hmc",
+   "mdg",
+   "nb",
+   "nbm"
+  ],
+  "wild": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "09": [
+   "nbm_nu_blur",
+   "rgt_26ss_chill_voyage",
+   "hmc",
+   "nb",
+   "nbm"
+  ],
+  "cold": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "leather": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "gentleandfirm": [
+   "ndep_all_about_attitude",
+   "ndep"
+  ],
+  "offbalance": [
+   "ndep_all_about_attitude",
+   "ndep"
+  ],
+  "likeascene": [
+   "ndep_the_narrative",
+   "ndep"
+  ],
+  "thenarrative": [
+   "ndep_the_narrative",
+   "ndep"
+  ],
+  "r001": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "bare": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "r002": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "rawrose": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "r003": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "rawpricot": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "r004": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "fever": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "r005": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "hibiscus": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "r006": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "rawgrape": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "r007": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "chill": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "r016": [
+   "rgt_25ss_milky_soap"
+  ],
+  "rawberry": [
+   "rgt_25ss_milky_soap"
+  ],
+  "r017": [
+   "rgt_25ss_milky_soap",
+   "rgt_mini"
+  ],
+  "rawpeach": [
+   "rgt_25ss_milky_soap",
+   "rgt_mini"
+  ],
+  "r037": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "chillingrose": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "r038": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "chillingmauve": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "sandkiss": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "sandpink": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "sandvibe": [
+   "rgt_26ss_chill_voyage",
+   "se"
+  ],
+  "chillwave": [
+   "rgt_26ss_chill_voyage",
+   "se"
+  ],
+  "tp001": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "tp005": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "shellypink": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "pure": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "rosy": [
+   "rgt_26ss_chill_voyage",
+   "ssgc",
+   "ssmc"
+  ],
+  "cream": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "pureivory": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "bluevoyage": [
+   "rgt_26ss_chill_voyage",
+   "se"
+  ],
+  "dolce": [
+   "rgt_26ss_chill_voyage",
+   "hmc"
+  ],
+  "bubble": [
+   "rgt_26ss_chill_voyage",
+   "hmc"
+  ],
+  "r008": [
+   "rgt_blue_dive",
+   "rgt_mini"
+  ],
+  "rare": [
+   "rgt_blue_dive",
+   "rgt_mini"
+  ],
+  "r009": [
+   "rgt_blue_dive",
+   "rgt_mini"
+  ],
+  "rawlilac": [
+   "rgt_blue_dive",
+   "rgt_mini"
+  ],
+  "r010": [
+   "rgt_blue_dive",
+   "rgt_mini"
+  ],
+  "rawcherry": [
+   "rgt_blue_dive",
+   "rgt_mini"
+  ],
+  "heatherblue": [
+   "rgt_blue_dive",
+   "arep"
+  ],
+  "rosefuzz": [
+   "rgt_blue_dive",
+   "arep"
+  ],
+  "r031": [
+   "rgt_on_mute"
+  ],
+  "vague": [
+   "rgt_on_mute"
+  ],
+  "r032": [
+   "rgt_on_mute"
+  ],
+  "dimallure": [
+   "rgt_on_mute"
+  ],
+  "r033": [
+   "rgt_on_mute"
+  ],
+  "depth": [
+   "rgt_on_mute"
+  ],
+  "r011": [
+   "rgt_raw_crush"
+  ],
+  "chai": [
+   "rgt_raw_crush"
+  ],
+  "r012": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "rawfig": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "r013": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "pinkpepper": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "r014": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "rawcoco": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "r015": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "bite": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "r026": [
+   "rgt_rose_presso"
+  ],
+  "rosepresso": [
+   "rgt_rose_presso"
+  ],
+  "r027": [
+   "rgt_rose_presso"
+  ],
+  "allurerose": [
+   "rgt_rose_presso"
+  ],
+  "lightpeach": [
+   "sstb_light_up",
+   "sstb"
+  ],
+  "mutedgreen": [
+   "sstb_light_up",
+   "sstb"
+  ],
+  "palelavender": [
+   "sstb_light_up",
+   "sstb"
+  ],
+  "lt001": [
+   "tdrb_glow_up"
+  ],
+  "tp002": [
+   "tdrb_glow_up"
+  ],
+  "dawnray": [
+   "tdrb_glow_up"
+  ],
+  "tp003": [
+   "tdrb_glow_up"
+  ],
+  "tenderroom": [
+   "tdrb_glow_up"
+  ],
+  "freckle": [
+   "hmc"
+  ],
+  "sweets": [
+   "hmc"
+  ],
+  "lilacmoon": [
+   "hmc"
+  ],
+  "ribbon": [
+   "hmc"
+  ],
+  "rosymoon": [
+   "hmc"
+  ],
+  "alluremoon": [
+   "hmc"
+  ],
+  "trench": [
+   "hmc"
+  ],
+  "nudew": [
+   "mdg"
+  ],
+  "kind": [
+   "mdg"
+  ],
+  "dewpeach": [
+   "mdg"
+  ],
+  "youth": [
+   "mdg"
+  ],
+  "posy": [
+   "mdg"
+  ],
+  "dewrose": [
+   "mdg"
+  ],
+  "soul": [
+   "mdg"
+  ],
+  "unknown": [
+   "mdg"
+  ],
+  "warmvolumeliner": [
+   "nddc"
+  ],
+  "coolvolumeliner": [
+   "nddc"
+  ],
+  "warmshadeliner": [
+   "nddc"
+  ],
+  "coolshadeliner": [
+   "nddc"
+  ],
+  "ap001": [
+   "ssap"
+  ],
+  "lavender": [
+   "ssap"
+  ],
+  "ap002": [
+   "ssap"
+  ],
+  "lt003": [
+   "tdrb"
+  ],
+  "gleaming": [
+   "tdrb"
+  ],
+  "tp006": [
+   "tdrb"
+  ],
+  "lilmauve": [
+   "tdrb"
+  ],
+  "kingsberry": [
+   "vbo"
+  ],
+  "mandarin": [
+   "vbo"
+  ]
+ },
+ "alias_lookup": {
+  "24fwcollection": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "c24fw": [
+   "c_24fw"
+  ],
+  "24fw": [
+   "c_24fw",
+   "rgt_raw_crush",
+   "ssmm"
+  ],
+  "fw2024": [
+   "c_24fw"
+  ],
+  "fw24": [
+   "c_24fw"
+  ],
+  "fallwinter2024": [
+   "c_24fw"
+  ],
+  "thudong2024": [
+   "c_24fw"
+  ],
+  "bstthudonghince": [
+   "c_24fw"
+  ],
+  "everysecond0000": [
+   "c_24fw",
+   "arep",
+   "ssmm"
+  ],
+  "everysecond": [
+   "c_24fw"
+  ],
+  "meltingmatte": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "slimstickmeltingmatte": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "allroundpalette": [
+   "c_24fw",
+   "arep"
+  ],
+  "allroundeyepalette": [
+   "c_24fw",
+   "arep"
+  ],
+  "bangmatallround": [
+   "c_24fw"
+  ],
+  "bangphanmat5mauhince": [
+   "c_24fw"
+  ],
+  "01dejavu": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "02newsilhouette": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "03fadeout": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "04momentary": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "05unrefined": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "dejavu": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "newsilhouette": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "fadeout": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "momentary": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "unrefined": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "sm001": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "sm002": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "sm003": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "sm004": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "sm005": [
+   "c_24fw",
+   "ssmm"
+  ],
+  "01september": [
+   "c_24fw",
+   "arep"
+  ],
+  "02lateautumn": [
+   "c_24fw",
+   "arep"
+  ],
+  "03fallinrose": [
+   "c_24fw",
+   "arep"
+  ],
+  "september": [
+   "c_24fw",
+   "arep"
+  ],
+  "lateautumn": [
+   "c_24fw",
+   "arep"
+  ],
+  "fallinrose": [
+   "c_24fw",
+   "arep"
+  ],
+  "signaturecollection": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "csignature": [
+   "c_signature"
+  ],
+  "hincesignaturecollection": [
+   "c_signature"
+  ],
+  "signature": [
+   "c_signature"
+  ],
+  "signatureme": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "signaturelook": [
+   "c_signature"
+  ],
+  "signaturebrow": [
+   "c_signature",
+   "sbs"
+  ],
+  "bomayhince": [
+   "c_signature"
+  ],
+  "combokemayhince": [
+   "c_signature"
+  ],
+  "browduo": [
+   "c_signature"
+  ],
+  "시그니처컬렉션": [
+   "c_signature"
+  ],
+  "시그니처룩": [
+   "c_signature"
+  ],
+  "시그니처브로우": [
+   "c_signature"
+  ],
+  "signaturebrowshaper": [
+   "c_signature",
+   "sbs"
+  ],
+  "signaturebrowpencil": [
+   "c_signature",
+   "sbp"
+  ],
+  "g001": [
+   "c_signature",
+   "sbs"
+  ],
+  "clear": [
+   "c_signature",
+   "rgt_26ss_chill_voyage",
+   "sbs",
+   "tdrb"
+  ],
+  "g002": [
+   "c_signature",
+   "sbs"
+  ],
+  "graybrown": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "g003": [
+   "c_signature",
+   "sbs"
+  ],
+  "darkbrown": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "g004": [
+   "c_signature",
+   "sbs"
+  ],
+  "naturalbrown": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "g006": [
+   "c_signature",
+   "sbs"
+  ],
+  "lightbrown": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "p001": [
+   "c_signature",
+   "sbp"
+  ],
+  "coolgray": [
+   "c_signature",
+   "sbp"
+  ],
+  "p002": [
+   "c_signature",
+   "sbp"
+  ],
+  "p003": [
+   "c_signature",
+   "sbp"
+  ],
+  "p004": [
+   "c_signature",
+   "sbp"
+  ],
+  "p005": [
+   "c_signature",
+   "sbp"
+  ],
+  "redbrown": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "p006": [
+   "c_signature",
+   "sbp"
+  ],
+  "xamnau": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "naudam": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "nautunhien": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "nausang": [
+   "c_signature",
+   "sbp",
+   "sbs"
+  ],
+  "xamlanh": [
+   "c_signature",
+   "sbp"
+  ],
+  "naudo": [
+   "c_signature",
+   "sbp"
+  ],
+  "khongmau": [
+   "c_signature",
+   "sbs"
+  ],
+  "themomentcollection": [
+   "c_the_moment"
+  ],
+  "cthemoment": [
+   "c_the_moment"
+  ],
+  "themoment": [
+   "c_the_moment"
+  ],
+  "hincethemoment": [
+   "c_the_moment"
+  ],
+  "momentcollection": [
+   "c_the_moment"
+  ],
+  "bosuutapthemoment": [
+   "c_the_moment"
+  ],
+  "bstthemoment": [
+   "c_the_moment"
+  ],
+  "ownyourmoment": [
+   "c_the_moment"
+  ],
+  "enrichyourmoments": [
+   "c_the_moment"
+  ],
+  "khoanhkhacthemynghia": [
+   "c_the_moment"
+  ],
+  "secondskinbaseline": [
+   "c_the_moment",
+   "sscc",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "secondskinfoundation": [
+   "c_the_moment",
+   "ssf"
+  ],
+  "secondskincoverconcealer": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "kemnenchekhuyetdiemhince": [
+   "c_the_moment"
+  ],
+  "bodoisecondskin": [
+   "c_the_moment"
+  ],
+  "ssf": [
+   "c_the_moment",
+   "ssf"
+  ],
+  "sscc": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "17porcelain": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "21ivory": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "cmpc",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "22beige": [
+   "c_the_moment",
+   "ssf"
+  ],
+  "23sand": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "17fair": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "21light": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "22medium": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "23natural": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "porcelain": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "ivory": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "beige": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "cmpc",
+   "ssap",
+   "ssf"
+  ],
+  "sand": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "ssf",
+   "ssgc",
+   "ssmc"
+  ],
+  "fair": [
+   "c_the_moment",
+   "cmpc",
+   "sscc"
+  ],
+  "light": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "tdrb_glow_up",
+   "cmpc",
+   "sscc",
+   "tdrb"
+  ],
+  "medium": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "natural": [
+   "c_the_moment",
+   "rgt_26ss_chill_voyage",
+   "cmpc",
+   "sscc"
+  ],
+  "포슬린": [
+   "c_the_moment",
+   "ssf"
+  ],
+  "아이보리": [
+   "c_the_moment",
+   "ssf"
+  ],
+  "베이지": [
+   "c_the_moment",
+   "ssf"
+  ],
+  "라이트": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "미디엄": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "내추럴": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "trangsu": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "sang": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "trungbinh": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "tunhien": [
+   "c_the_moment",
+   "sscc"
+  ],
+  "pinkreason": [
+   "mewl_pink_reason"
+  ],
+  "mewlpinkreason": [
+   "mewl_pink_reason"
+  ],
+  "pinkreasons": [
+   "mewl_pink_reason"
+  ],
+  "hincepinkreason": [
+   "mewl_pink_reason"
+  ],
+  "pinkreasoncollection": [
+   "mewl_pink_reason"
+  ],
+  "waterliquidglowpinkreason": [
+   "mewl_pink_reason"
+  ],
+  "waterglowpinkreason": [
+   "mewl_pink_reason"
+  ],
+  "moodenhancerwaterliquidglowpinkreason": [
+   "mewl_pink_reason"
+  ],
+  "sontintvohonghince": [
+   "mewl_pink_reason"
+  ],
+  "sonhincevohong": [
+   "mewl_pink_reason"
+  ],
+  "newpinkpackage": [
+   "mewl_pink_reason"
+  ],
+  "pinkreson": [
+   "mewl_pink_reason"
+  ],
+  "dayglow": [
+   "mewl_pink_reason"
+  ],
+  "fresh": [
+   "mewl_pink_reason"
+  ],
+  "fit": [
+   "mewl_pink_reason"
+  ],
+  "free": [
+   "mewl_pink_reason"
+  ],
+  "freshfitfree": [
+   "mewl_pink_reason"
+  ],
+  "w0011": [
+   "mewl_pink_reason",
+   "mewl"
+  ],
+  "blushed": [
+   "mewl_pink_reason",
+   "mewl"
+  ],
+  "w0011blushed": [
+   "mewl_pink_reason"
+  ],
+  "w0012": [
+   "mewl_pink_reason",
+   "mewl"
+  ],
+  "cherished": [
+   "mewl_pink_reason",
+   "mewl"
+  ],
+  "w0012cherished": [
+   "mewl_pink_reason"
+  ],
+  "w0013": [
+   "mewl_pink_reason",
+   "mewl"
+  ],
+  "addicted": [
+   "mewl_pink_reason",
+   "mewl"
+  ],
+  "w0013addicted": [
+   "mewl_pink_reason"
+  ],
+  "w011": [
+   "mewl_pink_reason",
+   "mewl"
+  ],
+  "w012": [
+   "mewl_pink_reason",
+   "mewl"
+  ],
+  "w013": [
+   "mewl_pink_reason",
+   "mewl"
+  ],
+  "behongtrungtinh": [
+   "mewl_pink_reason"
+  ],
+  "hongtunhien": [
+   "mewl_pink_reason"
+  ],
+  "hongdosanho": [
+   "mewl_pink_reason"
+  ],
+  "thebeginningcollection": [
+   "mewl_the_beginning"
+  ],
+  "mewlthebeginning": [
+   "mewl_the_beginning"
+  ],
+  "thebeginning": [
+   "mewl_the_beginning"
+  ],
+  "beginningcollection": [
+   "mewl_the_beginning"
+  ],
+  "hincethebeginning": [
+   "mewl_the_beginning"
+  ],
+  "bstthebeginning": [
+   "mewl_the_beginning"
+  ],
+  "bosuutapthebeginning": [
+   "mewl_the_beginning"
+  ],
+  "sukhoidaumoi": [
+   "mewl_the_beginning"
+  ],
+  "2022ss": [
+   "mewl_the_beginning"
+  ],
+  "22ss": [
+   "mewl_the_beginning"
+  ],
+  "riseshineopen": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "moodenhancerwaterliquidglow": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "waterliquidglow": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "newdeptheyeshadowpalette": [
+   "mewl_the_beginning",
+   "ndep_all_about_attitude",
+   "ndep_the_narrative",
+   "ndep"
+  ],
+  "newdepth": [
+   "mewl_the_beginning",
+   "ndep"
+  ],
+  "ndep": [
+   "mewl_the_beginning",
+   "ndep"
+  ],
+  "yellowcoralpalette": [
+   "mewl_the_beginning"
+  ],
+  "w001": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "newallure": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w002": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "borderless": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w003": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "harmonious": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w004": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "ambient": [
+   "mewl_the_beginning",
+   "ndep_all_about_attitude",
+   "mewl"
+  ],
+  "w005": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "influence": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w006": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "refined": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w007": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "gifted": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w008": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "classical": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "w009": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "raremoment": [
+   "mewl_the_beginning",
+   "mewl"
+  ],
+  "newbeginning": [
+   "mewl_the_beginning",
+   "ndep"
+  ],
+  "05newbeginning": [
+   "mewl_the_beginning",
+   "ndep"
+  ],
+  "chanceon": [
+   "mewl_the_beginning",
+   "ndep"
+  ],
+  "06chanceon": [
+   "mewl_the_beginning",
+   "ndep"
+  ],
+  "songdongiam": [
+   "mewl_the_beginning"
+  ],
+  "camxucivotan": [
+   "mewl_the_beginning"
+  ],
+  "sieuthucirucro": [
+   "mewl_the_beginning"
+  ],
+  "phanxa": [
+   "mewl_the_beginning"
+  ],
+  "nublur": [
+   "nbm_nu_blur",
+   "nb"
+  ],
+  "nbmnublur": [
+   "nbm_nu_blur"
+  ],
+  "nublurminilaunching": [
+   "nbm_nu_blur"
+  ],
+  "nublurminilaunch": [
+   "nbm_nu_blur"
+  ],
+  "mobannublurmini": [
+   "nbm_nu_blur"
+  ],
+  "누블러미니런칭": [
+   "nbm_nu_blur"
+  ],
+  "near": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "dear": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "nuallure": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "figray": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "hug": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "nurose": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "heart": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "wild": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "cold": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "leather": [
+   "nbm_nu_blur",
+   "nb",
+   "nbm"
+  ],
+  "allaboutattitudecollection": [
+   "ndep_all_about_attitude"
+  ],
+  "ndepallaboutattitude": [
+   "ndep_all_about_attitude"
+  ],
+  "allaboutattitude": [
+   "ndep_all_about_attitude"
+  ],
+  "attitude": [
+   "ndep_all_about_attitude"
+  ],
+  "myownattitude": [
+   "ndep_all_about_attitude"
+  ],
+  "bstallaboutattitude": [
+   "ndep_all_about_attitude"
+  ],
+  "bosuutapallaboutattitude": [
+   "ndep_all_about_attitude"
+  ],
+  "hinceattitude": [
+   "ndep_all_about_attitude"
+  ],
+  "newdepth5th": [
+   "ndep_all_about_attitude"
+  ],
+  "hince5thpalette": [
+   "ndep_all_about_attitude"
+  ],
+  "01gentleandfirm": [
+   "ndep_all_about_attitude",
+   "ndep"
+  ],
+  "gentleandfirm": [
+   "ndep_all_about_attitude",
+   "ndep"
+  ],
+  "gentlefirm": [
+   "ndep_all_about_attitude",
+   "ndep"
+  ],
+  "warmpalette01": [
+   "ndep_all_about_attitude"
+  ],
+  "02offbalance": [
+   "ndep_all_about_attitude",
+   "ndep"
+  ],
+  "offbalance": [
+   "ndep_all_about_attitude",
+   "ndep"
+  ],
+  "coolpalette02": [
+   "ndep_all_about_attitude"
+  ],
+  "lowkey": [
+   "ndep_all_about_attitude"
+  ],
+  "deepglow": [
+   "ndep_all_about_attitude"
+  ],
+  "heavyduty": [
+   "ndep_all_about_attitude"
+  ],
+  "creed": [
+   "ndep_all_about_attitude"
+  ],
+  "standout": [
+   "ndep_all_about_attitude"
+  ],
+  "mellowup": [
+   "ndep_all_about_attitude"
+  ],
+  "clearcut": [
+   "ndep_all_about_attitude"
+  ],
+  "hardline": [
+   "ndep_all_about_attitude"
+  ],
+  "sleekdown": [
+   "ndep_all_about_attitude"
+  ],
+  "beartowear": [
+   "ndep_all_about_attitude"
+  ],
+  "outdare": [
+   "ndep_all_about_attitude"
+  ],
+  "careless": [
+   "ndep_all_about_attitude"
+  ],
+  "fastlane": [
+   "ndep_all_about_attitude"
+  ],
+  "slipout": [
+   "ndep_all_about_attitude"
+  ],
+  "upfront": [
+   "ndep_all_about_attitude"
+  ],
+  "lowrider": [
+   "ndep_all_about_attitude"
+  ],
+  "uncommon": [
+   "ndep_all_about_attitude"
+  ],
+  "liberty": [
+   "ndep_all_about_attitude"
+  ],
+  "bangphanmathincenewdepth": [
+   "ndep_all_about_attitude",
+   "ndep_the_narrative"
+  ],
+  "thenarrativecollection": [
+   "ndep_the_narrative"
+  ],
+  "ndepthenarrative": [
+   "ndep_the_narrative"
+  ],
+  "thenarrative": [
+   "ndep_the_narrative",
+   "ndep"
+  ],
+  "narrative": [
+   "ndep_the_narrative"
+  ],
+  "narrativecollection": [
+   "ndep_the_narrative"
+  ],
+  "bstnarrative": [
+   "ndep_the_narrative"
+  ],
+  "bosuutapnarrative": [
+   "ndep_the_narrative"
+  ],
+  "touchtoyourscene": [
+   "ndep_the_narrative"
+  ],
+  "bstthudong2021": [
+   "ndep_the_narrative"
+  ],
+  "newdepth9th": [
+   "ndep_the_narrative"
+  ],
+  "hince9thpalette": [
+   "ndep_the_narrative"
+  ],
+  "baretobold": [
+   "ndep_the_narrative"
+  ],
+  "03likeascene": [
+   "ndep_the_narrative",
+   "ndep"
+  ],
+  "likeascene": [
+   "ndep_the_narrative",
+   "ndep"
+  ],
+  "04thenarrative": [
+   "ndep_the_narrative"
+  ],
+  "thenarrativepalette": [
+   "ndep_the_narrative"
+  ],
+  "flatout": [
+   "ndep_the_narrative"
+  ],
+  "buildup": [
+   "ndep_the_narrative"
+  ],
+  "chaste": [
+   "ndep_the_narrative"
+  ],
+  "selfportrait": [
+   "ndep_the_narrative"
+  ],
+  "intensity": [
+   "ndep_the_narrative"
+  ],
+  "untied": [
+   "ndep_the_narrative"
+  ],
+  "takeaction": [
+   "ndep_the_narrative"
+  ],
+  "deepdown": [
+   "ndep_the_narrative"
+  ],
+  "24ssrawglowcollection": [
+   "rgt_24ss_raw_glow"
+  ],
+  "rgt24ssrawglow": [
+   "rgt_24ss_raw_glow"
+  ],
+  "24ss": [
+   "rgt_24ss_raw_glow"
+  ],
+  "2024ss": [
+   "rgt_24ss_raw_glow"
+  ],
+  "hince2024ssrawglowcollection": [
+   "rgt_24ss_raw_glow"
+  ],
+  "rawglowcollection": [
+   "rgt_24ss_raw_glow"
+  ],
+  "bstrawglow2024": [
+   "rgt_24ss_raw_glow"
+  ],
+  "rawglow24ss": [
+   "rgt_24ss_raw_glow"
+  ],
+  "rawsunlit": [
+   "rgt_24ss_raw_glow"
+  ],
+  "rawflutter": [
+   "rgt_24ss_raw_glow"
+  ],
+  "r001bare": [
+   "rgt_24ss_raw_glow"
+  ],
+  "r002rawrose": [
+   "rgt_24ss_raw_glow"
+  ],
+  "r003rawpricot": [
+   "rgt_24ss_raw_glow"
+  ],
+  "r004fever": [
+   "rgt_24ss_raw_glow"
+  ],
+  "r005hibiscus": [
+   "rgt_24ss_raw_glow"
+  ],
+  "r006rawgrape": [
+   "rgt_24ss_raw_glow"
+  ],
+  "r007chill": [
+   "rgt_24ss_raw_glow"
+  ],
+  "r001": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "bare": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "r002": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "rawrose": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "r003": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "rawpricot": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "r004": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "fever": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "r005": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "hibiscus": [
+   "rgt_24ss_raw_glow",
+   "rgt"
+  ],
+  "r006": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "rawgrape": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "r007": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "chill": [
+   "rgt_24ss_raw_glow",
+   "rgt",
+   "rgt_mini"
+  ],
+  "25ssmilkysoapcollection": [
+   "rgt_25ss_milky_soap"
+  ],
+  "rgt25ssmilkysoap": [
+   "rgt_25ss_milky_soap"
+  ],
+  "milkysoap": [
+   "rgt_25ss_milky_soap"
+  ],
+  "milkysoapcollection": [
+   "rgt_25ss_milky_soap"
+  ],
+  "밀키솝": [
+   "rgt_25ss_milky_soap"
+  ],
+  "25ssmilkysoap": [
+   "rgt_25ss_milky_soap"
+  ],
+  "softmilky": [
+   "rgt_25ss_milky_soap"
+  ],
+  "popupseongsu": [
+   "rgt_25ss_milky_soap"
+  ],
+  "r016": [
+   "rgt_25ss_milky_soap",
+   "rgt"
+  ],
+  "rawberry": [
+   "rgt_25ss_milky_soap"
+  ],
+  "16rawberry": [
+   "rgt_25ss_milky_soap"
+  ],
+  "로베리": [
+   "rgt_25ss_milky_soap"
+  ],
+  "r017": [
+   "rgt_25ss_milky_soap",
+   "rgt",
+   "rgt_mini"
+  ],
+  "rawpeach": [
+   "rgt_25ss_milky_soap",
+   "rgt_mini"
+  ],
+  "17rawpeach": [
+   "rgt_25ss_milky_soap"
+  ],
+  "로피치": [
+   "rgt_25ss_milky_soap"
+  ],
+  "refreshingglowtint": [
+   "rgt_25ss_milky_soap"
+  ],
+  "26chillvoyage": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "rgt26sschillvoyage": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "chillvoyage": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "chillvoyagecollection": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "26summerchillvoyagecollection": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "hince26summerchillvoyage": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "26썸머칠보야지컬렉션": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "칠보야지": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "r037": [
+   "rgt_26ss_chill_voyage",
+   "rgt"
+  ],
+  "chillingrose": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "r037chillingrose": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "r038": [
+   "rgt_26ss_chill_voyage",
+   "rgt"
+  ],
+  "chillingmauve": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "r038chillingmauve": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "bluevoyage": [
+   "rgt_26ss_chill_voyage",
+   "se"
+  ],
+  "sandvibe": [
+   "rgt_26ss_chill_voyage",
+   "se"
+  ],
+  "chillvoyagelimitededition": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "chillvoyagelimitedpackage": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "bstchillvoyage": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "bosuutapchillvoyage": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "hincehe2026": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "chilvoyage": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "chillvoyge": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "hincerawglowgeltint": [
+   "rgt_26ss_chill_voyage",
+   "rgt"
+  ],
+  "rawglowgeltint": [
+   "rgt_26ss_chill_voyage",
+   "rgt"
+  ],
+  "songeltinthince": [
+   "rgt_26ss_chill_voyage",
+   "rgt"
+  ],
+  "rawglow": [
+   "rgt_26ss_chill_voyage",
+   "rgt"
+  ],
+  "37chillingrose": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "38chillingmauve": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "hincemirrordewgloss": [
+   "rgt_26ss_chill_voyage",
+   "mdg"
+  ],
+  "mirrordewgloss": [
+   "rgt_26ss_chill_voyage",
+   "mdg"
+  ],
+  "sonbonghince": [
+   "rgt_26ss_chill_voyage",
+   "mdg"
+  ],
+  "mdg": [
+   "rgt_26ss_chill_voyage",
+   "mdg"
+  ],
+  "sandkiss": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "09sandkiss": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "sandpink": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "10sandpink": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "hincesingleeyeshadow": [
+   "rgt_26ss_chill_voyage",
+   "se"
+  ],
+  "singleeyeshadow": [
+   "rgt_26ss_chill_voyage",
+   "se"
+  ],
+  "phanmathince": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "phanmatdonhince": [
+   "rgt_26ss_chill_voyage",
+   "se"
+  ],
+  "chillwave": [
+   "rgt_26ss_chill_voyage",
+   "se"
+  ],
+  "hincetruedimensionradiancebalm": [
+   "rgt_26ss_chill_voyage",
+   "tdrb"
+  ],
+  "truedimensionradiancebalm": [
+   "rgt_26ss_chill_voyage",
+   "tdrb"
+  ],
+  "radiancebalm": [
+   "rgt_26ss_chill_voyage",
+   "tdrb"
+  ],
+  "saphighlighthince": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "sapbatsanghince": [
+   "rgt_26ss_chill_voyage",
+   "tdrb"
+  ],
+  "tdrb": [
+   "rgt_26ss_chill_voyage",
+   "tdrb"
+  ],
+  "tp001": [
+   "rgt_26ss_chill_voyage",
+   "tdrb"
+  ],
+  "tp001clear": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "tp005": [
+   "rgt_26ss_chill_voyage",
+   "tdrb"
+  ],
+  "shellypink": [
+   "rgt_26ss_chill_voyage",
+   "tdrb"
+  ],
+  "tp005shellypink": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "hincesecondskinmeshmattecushion": [
+   "rgt_26ss_chill_voyage",
+   "ssmc"
+  ],
+  "secondskinmeshmattecushion": [
+   "rgt_26ss_chill_voyage",
+   "ssmc"
+  ],
+  "secondskinmeshandmattecushion": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "meshmattecushion": [
+   "rgt_26ss_chill_voyage",
+   "ssmc"
+  ],
+  "cushionxanhhince": [
+   "rgt_26ss_chill_voyage",
+   "ssmc"
+  ],
+  "phannuochincexanh": [
+   "rgt_26ss_chill_voyage",
+   "ssmc"
+  ],
+  "bluecushion": [
+   "rgt_26ss_chill_voyage",
+   "ssmc"
+  ],
+  "poreblurcushion": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "ssmc": [
+   "rgt_26ss_chill_voyage",
+   "ssmc"
+  ],
+  "13pure": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "15rosy": [
+   "rgt_26ss_chill_voyage",
+   "ssgc",
+   "ssmc"
+  ],
+  "19cream": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "pure": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "rosy": [
+   "rgt_26ss_chill_voyage",
+   "ssgc",
+   "ssmc"
+  ],
+  "cream": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "hincecovermasterpinkcushion": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "covermasterpinkcushion": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "pinkcushion": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "cushionhonghince": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "phannuochincehong": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "cmpc": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "17light": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "21pureivory": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "22natural": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "23beige": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "pureivory": [
+   "rgt_26ss_chill_voyage",
+   "cmpc"
+  ],
+  "hincehalfmooncheek": [
+   "rgt_26ss_chill_voyage",
+   "hmc"
+  ],
+  "halfmooncheek": [
+   "rgt_26ss_chill_voyage",
+   "hmc"
+  ],
+  "mahonghince": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "makemhince": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "phanmahince": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "hmc": [
+   "rgt_26ss_chill_voyage",
+   "hmc"
+  ],
+  "08dolce": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "09bubble": [
+   "rgt_26ss_chill_voyage"
+  ],
+  "dolce": [
+   "rgt_26ss_chill_voyage",
+   "hmc"
+  ],
+  "bubble": [
+   "rgt_26ss_chill_voyage",
+   "hmc"
+  ],
+  "bluedivecollection": [
+   "rgt_blue_dive"
+  ],
+  "rgtbluedive": [
+   "rgt_blue_dive"
+  ],
+  "bluedive": [
+   "rgt_blue_dive"
+  ],
+  "bluediveedition": [
+   "rgt_blue_dive"
+  ],
+  "bosuutapbluedive": [
+   "rgt_blue_dive"
+  ],
+  "bstbluedive": [
+   "rgt_blue_dive"
+  ],
+  "rawglowgeltintbluedive": [
+   "rgt_blue_dive"
+  ],
+  "songeltinthincerawglowgeltintbluedive": [
+   "rgt_blue_dive"
+  ],
+  "r008": [
+   "rgt_blue_dive",
+   "rgt",
+   "rgt_mini"
+  ],
+  "rare": [
+   "rgt_blue_dive",
+   "rgt_mini"
+  ],
+  "r008rare": [
+   "rgt_blue_dive"
+  ],
+  "08rare": [
+   "rgt_blue_dive"
+  ],
+  "r009": [
+   "rgt_blue_dive",
+   "rgt",
+   "rgt_mini"
+  ],
+  "rawlilac": [
+   "rgt_blue_dive",
+   "rgt_mini"
+  ],
+  "r009rawlilac": [
+   "rgt_blue_dive"
+  ],
+  "09rawlilac": [
+   "rgt_blue_dive"
+  ],
+  "r010": [
+   "rgt_blue_dive",
+   "rgt",
+   "rgt_mini"
+  ],
+  "rawcherry": [
+   "rgt_blue_dive",
+   "rgt_mini"
+  ],
+  "r010rawcherry": [
+   "rgt_blue_dive"
+  ],
+  "10rawcherry": [
+   "rgt_blue_dive"
+  ],
+  "rawchery": [
+   "rgt_blue_dive"
+  ],
+  "r010rawchery": [
+   "rgt_blue_dive"
+  ],
+  "hinceallroundeyepalettebluedive": [
+   "rgt_blue_dive"
+  ],
+  "allroundeyepalettebluedive": [
+   "rgt_blue_dive"
+  ],
+  "allroundeyepallette": [
+   "rgt_blue_dive"
+  ],
+  "bluediveeditionallroundeyepalette": [
+   "rgt_blue_dive"
+  ],
+  "bangphanmat5mauhinceallroundeyepalette": [
+   "rgt_blue_dive"
+  ],
+  "bangphanmathincebluedive": [
+   "rgt_blue_dive"
+  ],
+  "bangmathincebluedive": [
+   "rgt_blue_dive"
+  ],
+  "arepbluedive": [
+   "rgt_blue_dive"
+  ],
+  "04heatherblue": [
+   "rgt_blue_dive",
+   "arep"
+  ],
+  "heatherblue": [
+   "rgt_blue_dive",
+   "arep"
+  ],
+  "05rosefuzz": [
+   "rgt_blue_dive",
+   "arep"
+  ],
+  "rosefuzz": [
+   "rgt_blue_dive",
+   "arep"
+  ],
+  "onmutecollection": [
+   "rgt_on_mute"
+  ],
+  "rgtonmute": [
+   "rgt_on_mute"
+  ],
+  "onmute": [
+   "rgt_on_mute"
+  ],
+  "onmuteedition": [
+   "rgt_on_mute"
+  ],
+  "온뮤트": [
+   "rgt_on_mute"
+  ],
+  "온뮤트컬렉션": [
+   "rgt_on_mute"
+  ],
+  "26onmute": [
+   "rgt_on_mute"
+  ],
+  "r031": [
+   "rgt_on_mute",
+   "rgt"
+  ],
+  "vague": [
+   "rgt_on_mute"
+  ],
+  "r031vague": [
+   "rgt_on_mute"
+  ],
+  "베이그": [
+   "rgt_on_mute"
+  ],
+  "vaugespellinginsourcefiles": [
+   "rgt_on_mute"
+  ],
+  "r032": [
+   "rgt_on_mute",
+   "rgt"
+  ],
+  "dimallure": [
+   "rgt_on_mute"
+  ],
+  "r032dimallure": [
+   "rgt_on_mute"
+  ],
+  "딤얼루어": [
+   "rgt_on_mute"
+  ],
+  "r033": [
+   "rgt_on_mute",
+   "rgt"
+  ],
+  "depth": [
+   "rgt_on_mute"
+  ],
+  "r033depth": [
+   "rgt_on_mute"
+  ],
+  "3maumoi": [
+   "rgt_on_mute"
+  ],
+  "rawcrushcollection": [
+   "rgt_raw_crush"
+  ],
+  "rgtrawcrush": [
+   "rgt_raw_crush"
+  ],
+  "rawcrush": [
+   "rgt_raw_crush"
+  ],
+  "bosuutaprawcrush": [
+   "rgt_raw_crush"
+  ],
+  "로우크러쉬": [
+   "rgt_raw_crush"
+  ],
+  "2024fwrawglowcollection": [
+   "rgt_raw_crush"
+  ],
+  "r011": [
+   "rgt_raw_crush",
+   "rgt"
+  ],
+  "chai": [
+   "rgt_raw_crush"
+  ],
+  "r012": [
+   "rgt_raw_crush",
+   "rgt",
+   "rgt_mini"
+  ],
+  "rawfig": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "r013": [
+   "rgt_raw_crush",
+   "rgt",
+   "rgt_mini"
+  ],
+  "pinkpepper": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "r014": [
+   "rgt_raw_crush",
+   "rgt",
+   "rgt_mini"
+  ],
+  "rawcoco": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "r015": [
+   "rgt_raw_crush",
+   "rgt",
+   "rgt_mini"
+  ],
+  "bite": [
+   "rgt_raw_crush",
+   "rgt_mini"
+  ],
+  "sunghoon": [
+   "rgt_raw_crush"
+  ],
+  "enhypensunghoon": [
+   "rgt_raw_crush"
+  ],
+  "rosepressocollection": [
+   "rgt_rose_presso"
+  ],
+  "rgtrosepresso": [
+   "rgt_rose_presso"
+  ],
+  "rosepresso": [
+   "rgt_rose_presso"
+  ],
+  "roseespresso": [
+   "rgt_rose_presso"
+  ],
+  "로즈프레소": [
+   "rgt_rose_presso"
+  ],
+  "hincerosepressocollection": [
+   "rgt_rose_presso"
+  ],
+  "25fw": [
+   "rgt_rose_presso"
+  ],
+  "dewyglowtint": [
+   "rgt_rose_presso"
+  ],
+  "r026": [
+   "rgt_rose_presso",
+   "rgt"
+  ],
+  "26rosepresso": [
+   "rgt_rose_presso"
+  ],
+  "r027": [
+   "rgt_rose_presso",
+   "rgt"
+  ],
+  "allurerose": [
+   "rgt_rose_presso"
+  ],
+  "27allurerose": [
+   "rgt_rose_presso"
+  ],
+  "얼루어로즈": [
+   "rgt_rose_presso"
+  ],
+  "hongque": [
+   "rgt_rose_presso"
+  ],
+  "lightupcollection": [
+   "sstb_light_up"
+  ],
+  "sstblightup": [
+   "sstb_light_up"
+  ],
+  "lightup": [
+   "sstb_light_up"
+  ],
+  "lightupyourday": [
+   "sstb_light_up"
+  ],
+  "bstlightup": [
+   "sstb_light_up"
+  ],
+  "bosuutaplightup": [
+   "sstb_light_up"
+  ],
+  "hincelightup": [
+   "sstb_light_up"
+  ],
+  "secondskintoneupbaselightupcollection": [
+   "sstb_light_up"
+  ],
+  "toneupbaselightup": [
+   "sstb_light_up"
+  ],
+  "라이트업컬렉션": [
+   "sstb_light_up"
+  ],
+  "lightpeach": [
+   "sstb_light_up",
+   "sstb"
+  ],
+  "mutedgreen": [
+   "sstb_light_up",
+   "sstb"
+  ],
+  "palelavender": [
+   "sstb_light_up",
+   "sstb"
+  ],
+  "hongdaonhat": [
+   "sstb_light_up",
+   "sstb"
+  ],
+  "xanhlanhat": [
+   "sstb_light_up",
+   "sstb"
+  ],
+  "timlavender": [
+   "sstb_light_up",
+   "ssap",
+   "sstb"
+  ],
+  "glowupcollection": [
+   "tdrb_glow_up"
+  ],
+  "tdrbglowup": [
+   "tdrb_glow_up"
+  ],
+  "glowup": [
+   "tdrb_glow_up"
+  ],
+  "glowuphince": [
+   "tdrb_glow_up"
+  ],
+  "hinceglowup": [
+   "tdrb_glow_up"
+  ],
+  "truedimensionradiancebalmglowup": [
+   "tdrb_glow_up"
+  ],
+  "radiancebalmglowup": [
+   "tdrb_glow_up"
+  ],
+  "innerglowfinish": [
+   "tdrb_glow_up"
+  ],
+  "innerglow": [
+   "tdrb_glow_up",
+   "tdrb"
+  ],
+  "toasangtubentrong": [
+   "tdrb_glow_up"
+  ],
+  "cangbongcomau": [
+   "tdrb_glow_up"
+  ],
+  "naturalglow": [
+   "tdrb_glow_up"
+  ],
+  "easyglow": [
+   "tdrb_glow_up"
+  ],
+  "multiglow": [
+   "tdrb_glow_up"
+  ],
+  "lt001": [
+   "tdrb_glow_up",
+   "tdrb"
+  ],
+  "tp002": [
+   "tdrb_glow_up",
+   "tdrb"
+  ],
+  "dawnray": [
+   "tdrb_glow_up",
+   "tdrb"
+  ],
+  "tp003": [
+   "tdrb_glow_up",
+   "tdrb"
+  ],
+  "tenderroom": [
+   "tdrb_glow_up",
+   "tdrb"
+  ],
+  "thoibatsanghinceglowup": [
+   "tdrb_glow_up"
+  ],
+  "hinceallroundeyepalette": [
+   "arep"
+  ],
+  "arep": [
+   "arep"
+  ],
+  "bangphanmat5ohince": [
+   "arep"
+  ],
+  "bangmat5mauhince": [
+   "arep"
+  ],
+  "phanmatallround": [
+   "arep"
+  ],
+  "toneontonecolor": [
+   "arep"
+  ],
+  "makeupmathangngay": [
+   "arep"
+  ],
+  "nhuthachanhbac": [
+   "arep"
+  ],
+  "maunhumoi": [
+   "arep"
+  ],
+  "covermaster": [
+   "cmpc"
+  ],
+  "pinkcushionhince": [
+   "cmpc"
+  ],
+  "phannuoccovermaster": [
+   "cmpc"
+  ],
+  "cushioncovermaster": [
+   "cmpc"
+  ],
+  "covermastercushion": [
+   "cmpc"
+  ],
+  "커버마스터핑크쿠션": [
+   "cmpc"
+  ],
+  "핑크쿠션": [
+   "cmpc"
+  ],
+  "15fair": [
+   "cmpc"
+  ],
+  "ultimatecoverage": [
+   "cmpc"
+  ],
+  "hybridcushion": [
+   "cmpc"
+  ],
+  "stayputcover": [
+   "cmpc"
+  ],
+  "taptapcover": [
+   "cmpc"
+  ],
+  "silkylightcolor": [
+   "cmpc"
+  ],
+  "petalpuff": [
+   "cmpc"
+  ],
+  "cushionlai": [
+   "cmpc"
+  ],
+  "halfmoon": [
+   "hmc"
+  ],
+  "mahonghalfmoon": [
+   "hmc"
+  ],
+  "mahongbannguyethince": [
+   "hmc"
+  ],
+  "mahongkemhince": [
+   "hmc"
+  ],
+  "phanmakemhince": [
+   "hmc"
+  ],
+  "mahongkemhieuungblur": [
+   "hmc"
+  ],
+  "creamyblur": [
+   "hmc"
+  ],
+  "allnewcreamyblur": [
+   "hmc"
+  ],
+  "freckle": [
+   "hmc"
+  ],
+  "sweets": [
+   "hmc"
+  ],
+  "lilacmoon": [
+   "hmc"
+  ],
+  "ribbon": [
+   "hmc"
+  ],
+  "rosymoon": [
+   "hmc"
+  ],
+  "alluremoon": [
+   "hmc"
+  ],
+  "trench": [
+   "hmc"
+  ],
+  "coolbest": [
+   "hmc"
+  ],
+  "warmbest": [
+   "hmc"
+  ],
+  "bmpick": [
+   "hmc"
+  ],
+  "hincekingsberryvitanightcream": [
+   "kvn"
+  ],
+  "kvn": [
+   "kvn"
+  ],
+  "kingsberryvitanightcream": [
+   "kvn"
+  ],
+  "kingsberryvita": [
+   "kvn"
+  ],
+  "kingsberrynightcream": [
+   "kvn"
+  ],
+  "kingsberrycream": [
+   "kvn"
+  ],
+  "kemduongdemhince": [
+   "kvn"
+  ],
+  "kemdemkingsberry": [
+   "kvn"
+  ],
+  "킹스베리비타나이트크림": [
+   "kvn"
+  ],
+  "berryglassskin": [
+   "kvn"
+  ],
+  "mirrordew": [
+   "mdg"
+  ],
+  "dewgloss": [
+   "mdg"
+  ],
+  "mirrorgloss": [
+   "mdg"
+  ],
+  "sonbongduongmoihince": [
+   "mdg"
+  ],
+  "sonbongguonghince": [
+   "mdg"
+  ],
+  "sonbongmirrordew": [
+   "mdg"
+  ],
+  "hincemirrordew": [
+   "mdg"
+  ],
+  "hincegloss": [
+   "mdg"
+  ],
+  "mirrodewgloss": [
+   "mdg"
+  ],
+  "미러듀글로스": [
+   "mdg"
+  ],
+  "nudew": [
+   "mdg"
+  ],
+  "kind": [
+   "mdg"
+  ],
+  "dewpeach": [
+   "mdg"
+  ],
+  "youth": [
+   "mdg"
+  ],
+  "posy": [
+   "mdg"
+  ],
+  "dewrose": [
+   "mdg"
+  ],
+  "soul": [
+   "mdg"
+  ],
+  "unknown": [
+   "mdg"
+  ],
+  "01nudew": [
+   "mdg"
+  ],
+  "02kind": [
+   "mdg"
+  ],
+  "03dewpeach": [
+   "mdg"
+  ],
+  "04youth": [
+   "mdg"
+  ],
+  "05posy": [
+   "mdg"
+  ],
+  "06dewrose": [
+   "mdg"
+  ],
+  "07soul": [
+   "mdg"
+  ],
+  "08unknown": [
+   "mdg"
+  ],
+  "lighttone": [
+   "mdg"
+  ],
+  "middletone": [
+   "mdg"
+  ],
+  "deeptone": [
+   "mdg"
+  ],
+  "colorchart": [
+   "mdg"
+  ],
+  "dewscoop": [
+   "mdg"
+  ],
+  "bongguongdinhcao": [
+   "mdg"
+  ],
+  "luotemmuotmin": [
+   "mdg"
+  ],
+  "hincemoodenhancerwaterliquidglow": [
+   "mewl"
+  ],
+  "mewl": [
+   "mewl"
+  ],
+  "waterglow": [
+   "mewl"
+  ],
+  "waterglowtint": [
+   "mewl"
+  ],
+  "waterliquidglowtint": [
+   "mewl"
+  ],
+  "moodenhancerwater": [
+   "mewl"
+  ],
+  "waterliquid": [
+   "mewl"
+  ],
+  "sontintbonghince": [
+   "mewl"
+  ],
+  "sontintbongwaterliquidglow": [
+   "mewl"
+  ],
+  "sonhincevotrang": [
+   "mewl"
+  ],
+  "hincewaterglow": [
+   "mewl"
+  ],
+  "hinceliquidglow": [
+   "mewl"
+  ],
+  "무드인핸서워터리퀴드글로우": [
+   "mewl"
+  ],
+  "워터리퀴드글로우": [
+   "mewl"
+  ],
+  "w001newallure": [
+   "mewl"
+  ],
+  "w002borderless": [
+   "mewl"
+  ],
+  "w003harmonious": [
+   "mewl"
+  ],
+  "w004ambient": [
+   "mewl"
+  ],
+  "w005influence": [
+   "mewl"
+  ],
+  "w006refined": [
+   "mewl"
+  ],
+  "w007gifted": [
+   "mewl"
+  ],
+  "w008classical": [
+   "mewl"
+  ],
+  "w009raremoment": [
+   "mewl"
+  ],
+  "mini": [
+   "mewl",
+   "rgt_mini"
+  ],
+  "w001newalluremini": [
+   "mewl"
+  ],
+  "w003harmoniousmini": [
+   "mewl"
+  ],
+  "hincenublurtint": [
+   "nb"
+  ],
+  "nublurtint": [
+   "nb"
+  ],
+  "nublurtinthince": [
+   "nb"
+  ],
+  "sonnublur": [
+   "nb"
+  ],
+  "sonkemlihincenublur": [
+   "nb"
+  ],
+  "sontintlihincenublur": [
+   "nb"
+  ],
+  "sonblurhince": [
+   "nb"
+  ],
+  "누블러틴트": [
+   "nb"
+  ],
+  "누블러": [
+   "nb"
+  ],
+  "umpah": [
+   "nb"
+  ],
+  "notthevelvet": [
+   "nb"
+  ],
+  "itsnublur": [
+   "nb"
+  ],
+  "whynu": [
+   "nb"
+  ],
+  "nublurmilkychanger": [
+   "nb"
+  ],
+  "01near": [
+   "nb",
+   "nbm"
+  ],
+  "02dear": [
+   "nb",
+   "nbm"
+  ],
+  "03nuallure": [
+   "nb",
+   "nbm"
+  ],
+  "04figray": [
+   "nb",
+   "nbm"
+  ],
+  "05hug": [
+   "nb",
+   "nbm"
+  ],
+  "06nurose": [
+   "nb",
+   "nbm"
+  ],
+  "07heart": [
+   "nb",
+   "nbm"
+  ],
+  "08wild": [
+   "nb",
+   "nbm"
+  ],
+  "09cold": [
+   "nb",
+   "nbm"
+  ],
+  "10leather": [
+   "nb",
+   "nbm"
+  ],
+  "누얼루어": [
+   "nb"
+  ],
+  "휘그레이": [
+   "nb"
+  ],
+  "누로즈": [
+   "nb"
+  ],
+  "와일드": [
+   "nb"
+  ],
+  "hincenublurtintmini": [
+   "nbm"
+  ],
+  "nbm": [
+   "nbm"
+  ],
+  "nublurtintmini": [
+   "nbm"
+  ],
+  "nublurmini": [
+   "nbm"
+  ],
+  "sonmininublur": [
+   "nbm"
+  ],
+  "16g": [
+   "nbm"
+  ],
+  "누블러틴트미니": [
+   "nbm"
+  ],
+  "hincenewdepthdualcolorstick": [
+   "nddc"
+  ],
+  "nddc": [
+   "nddc"
+  ],
+  "newdepthdualcolorstick": [
+   "nddc"
+  ],
+  "dualcolorstick": [
+   "nddc"
+  ],
+  "dualstick": [
+   "nddc"
+  ],
+  "butmat2dauhince": [
+   "nddc"
+  ],
+  "kemat2dau": [
+   "nddc"
+  ],
+  "kemat2daudanang": [
+   "nddc"
+  ],
+  "butnhubongmathince": [
+   "nddc"
+  ],
+  "butkebongmat": [
+   "nddc"
+  ],
+  "aegyosalstick": [
+   "nddc"
+  ],
+  "aegyosalliner": [
+   "nddc"
+  ],
+  "trendingitem": [
+   "nddc"
+  ],
+  "multiuse": [
+   "nddc"
+  ],
+  "doimatsacnet": [
+   "nddc"
+  ],
+  "nhanhgondedang": [
+   "nddc"
+  ],
+  "definedeyes": [
+   "nddc"
+  ],
+  "quickeasy": [
+   "nddc"
+  ],
+  "01warmvolumeliner": [
+   "nddc"
+  ],
+  "warmvolumeliner": [
+   "nddc"
+  ],
+  "warmvolume": [
+   "nddc"
+  ],
+  "02coolvolumeliner": [
+   "nddc"
+  ],
+  "coolvolumeliner": [
+   "nddc"
+  ],
+  "coolvolume": [
+   "nddc"
+  ],
+  "03warmshadeliner": [
+   "nddc"
+  ],
+  "warmshadeliner": [
+   "nddc"
+  ],
+  "warmshade": [
+   "nddc"
+  ],
+  "04coolshadeliner": [
+   "nddc"
+  ],
+  "coolshadeliner": [
+   "nddc"
+  ],
+  "coolshade": [
+   "nddc"
+  ],
+  "volumeliner": [
+   "nddc"
+  ],
+  "shadeliner": [
+   "nddc"
+  ],
+  "5mmcoloringstick": [
+   "nddc"
+  ],
+  "3mmdefiningliner": [
+   "nddc"
+  ],
+  "dauke5mm": [
+   "nddc"
+  ],
+  "daukedinhhinh3mm": [
+   "nddc"
+  ],
+  "hincenewdeptheyeshadowpalette": [
+   "ndep"
+  ],
+  "newdepthpalette": [
+   "ndep"
+  ],
+  "bangphanmathince": [
+   "ndep"
+  ],
+  "bangmathince": [
+   "ndep"
+  ],
+  "phanmathince10o": [
+   "ndep"
+  ],
+  "bangphanmatnewdepth": [
+   "ndep"
+  ],
+  "hincepalette": [
+   "ndep"
+  ],
+  "hinceeyepalette10mau": [
+   "ndep"
+  ],
+  "뉴뎁스아이섀도우팔레트": [
+   "ndep"
+  ],
+  "뉴뎁스팔레트": [
+   "ndep"
+  ],
+  "newdeptpalette": [
+   "ndep"
+  ],
+  "newdeptheyeshadow": [
+   "ndep"
+  ],
+  "hinceporeshotblurprimer": [
+   "psbp"
+  ],
+  "psbp": [
+   "psbp"
+  ],
+  "poreshotblurprimer": [
+   "psbp"
+  ],
+  "poreshotprimer": [
+   "psbp"
+  ],
+  "poreshot": [
+   "psbp"
+  ],
+  "blurprimer": [
+   "psbp"
+  ],
+  "aiblurprimer": [
+   "psbp"
+  ],
+  "oilcontrolprimer": [
+   "psbp"
+  ],
+  "kemlothince": [
+   "psbp"
+  ],
+  "kemlotlammolochanlonghince": [
+   "psbp"
+  ],
+  "kemlotmolochanlong": [
+   "psbp"
+  ],
+  "kemlotblurhince": [
+   "psbp"
+  ],
+  "kemlotjellyhince": [
+   "psbp"
+  ],
+  "primerhince": [
+   "psbp"
+  ],
+  "포어샷블러프라이머": [
+   "psbp"
+  ],
+  "포어샷": [
+   "psbp"
+  ],
+  "kemlothieuungai": [
+   "psbp"
+  ],
+  "chatthachmomin": [
+   "psbp"
+  ],
+  "khoanensieubam": [
+   "psbp"
+  ],
+  "smoothbluraiskin": [
+   "psbp"
+  ],
+  "jellyblurtexture": [
+   "psbp"
+  ],
+  "perfectprebaseline": [
+   "psbp"
+  ],
+  "poreshotblurprimmer": [
+   "psbp"
+  ],
+  "poreshortblurprimer": [
+   "psbp"
+  ],
+  "rgt": [
+   "rgt"
+  ],
+  "로글로우젤틴트": [
+   "rgt"
+  ],
+  "로글로우": [
+   "rgt"
+  ],
+  "geltint": [
+   "rgt"
+  ],
+  "hincerawglowgeltintmini": [
+   "rgt_mini"
+  ],
+  "rgtmini": [
+   "rgt_mini"
+  ],
+  "rawglowgeltintmini": [
+   "rgt_mini"
+  ],
+  "rawglowmini": [
+   "rgt_mini"
+  ],
+  "sonminihince": [
+   "rgt_mini"
+  ],
+  "geltintmini": [
+   "rgt_mini"
+  ],
+  "2ml": [
+   "rgt_mini"
+  ],
+  "로글로우젤틴트미니": [
+   "rgt_mini"
+  ],
+  "로글로우미니": [
+   "rgt_mini"
+  ],
+  "hincesignaturebrowpencil": [
+   "sbp"
+  ],
+  "sbp": [
+   "sbp"
+  ],
+  "browpencil": [
+   "sbp"
+  ],
+  "chikemayhince": [
+   "sbp"
+  ],
+  "chimayhince": [
+   "sbp"
+  ],
+  "chikemay2dauhince": [
+   "sbp"
+  ],
+  "signaturepencil": [
+   "sbp"
+  ],
+  "시그니처브로우펜슬": [
+   "sbp"
+  ],
+  "브로우펜슬": [
+   "sbp"
+  ],
+  "nauxam": [
+   "sbp"
+  ],
+  "refill": [
+   "sbp"
+  ],
+  "loithaythe": [
+   "sbp"
+  ],
+  "hincesignaturebrowshaper": [
+   "sbs"
+  ],
+  "sbs": [
+   "sbs"
+  ],
+  "browshaper": [
+   "sbs"
+  ],
+  "shaper": [
+   "sbs"
+  ],
+  "gelchaimayhince": [
+   "sbs"
+  ],
+  "gelmayhince": [
+   "sbs"
+  ],
+  "mascaramayhince": [
+   "sbs"
+  ],
+  "chuotmayhince": [
+   "sbs"
+  ],
+  "signatureshaper": [
+   "sbs"
+  ],
+  "시그니처브로우쉐이퍼": [
+   "sbs"
+  ],
+  "브로우쉐이퍼": [
+   "sbs"
+  ],
+  "쉐이퍼": [
+   "sbs"
+  ],
+  "maunauxam": [
+   "sbs"
+  ],
+  "nauden": [
+   "sbs"
+  ],
+  "maunauden": [
+   "sbs"
+  ],
+  "maunautunhien": [
+   "sbs"
+  ],
+  "maunausang": [
+   "sbs"
+  ],
+  "donau": [
+   "sbs"
+  ],
+  "singleeyeshadowhince": [
+   "se"
+  ],
+  "phanmat1ohince": [
+   "se"
+  ],
+  "phanmatdon2in1": [
+   "se"
+  ],
+  "phanmatvosohince": [
+   "se"
+  ],
+  "hincesecondskinairypowder": [
+   "ssap"
+  ],
+  "ssap": [
+   "ssap"
+  ],
+  "secondskinairypowder": [
+   "ssap"
+  ],
+  "airypowder": [
+   "ssap"
+  ],
+  "airypowderhince": [
+   "ssap"
+  ],
+  "secondskinairy": [
+   "ssap"
+  ],
+  "airyfix": [
+   "ssap"
+  ],
+  "featherypowder": [
+   "ssap"
+  ],
+  "phanphuhince": [
+   "ssap"
+  ],
+  "phanphuairypowder": [
+   "ssap"
+  ],
+  "phanphunhenhulongvu": [
+   "ssap"
+  ],
+  "phanphukiemdauhince": [
+   "ssap"
+  ],
+  "phanphucomauhince": [
+   "ssap"
+  ],
+  "phannenhince": [
+   "ssap"
+  ],
+  "phanphunenhince": [
+   "ssap"
+  ],
+  "세컨스킨에어리파우더": [
+   "ssap"
+  ],
+  "에어리파우더": [
+   "ssap"
+  ],
+  "ap001": [
+   "ssap"
+  ],
+  "ap001lavender": [
+   "ssap"
+  ],
+  "01lavender": [
+   "ssap"
+  ],
+  "lavender": [
+   "ssap"
+  ],
+  "lavendar": [
+   "ssap"
+  ],
+  "lavander": [
+   "ssap"
+  ],
+  "oaihuong": [
+   "ssap"
+  ],
+  "ap002": [
+   "ssap"
+  ],
+  "ap002beige": [
+   "ssap"
+  ],
+  "02beige": [
+   "ssap"
+  ],
+  "maube": [
+   "ssap"
+  ],
+  "airypowderpuff": [
+   "ssap"
+  ],
+  "bongphanairypowder": [
+   "ssap"
+  ],
+  "blurfix": [
+   "ssap"
+  ],
+  "tonecover": [
+   "ssap"
+  ],
+  "correctingcolor": [
+   "ssap"
+  ],
+  "hincesecondskincoverconcealer": [
+   "sscc"
+  ],
+  "secondskinconcealer": [
+   "sscc"
+  ],
+  "kemchekhuyetdiemhincesecondskin": [
+   "sscc"
+  ],
+  "kemchekhuyetdiemsecondskin": [
+   "sscc"
+  ],
+  "kemchekhuyetdiemhince": [
+   "sscc"
+  ],
+  "chekhuyetdiemhince": [
+   "sscc"
+  ],
+  "hinceconcealer": [
+   "sscc"
+  ],
+  "hincecoverconcealer": [
+   "sscc"
+  ],
+  "hcsscc": [
+   "sscc"
+  ],
+  "hcsscc17r": [
+   "sscc"
+  ],
+  "hcsscc21r": [
+   "sscc"
+  ],
+  "hcsscc22r": [
+   "sscc"
+  ],
+  "hcsscc23r": [
+   "sscc"
+  ],
+  "hincesecondskinfoundation": [
+   "ssf"
+  ],
+  "kemnenhincesecondskin": [
+   "ssf"
+  ],
+  "kemnensecondskin": [
+   "ssf"
+  ],
+  "kemnenhincesecondskinfoundation40ml": [
+   "ssf"
+  ],
+  "kemnenhince": [
+   "ssf"
+  ],
+  "hincefoundation": [
+   "ssf"
+  ],
+  "kemnenthuhai": [
+   "ssf"
+  ],
+  "hcssf": [
+   "ssf"
+  ],
+  "secondskinfondation": [
+   "ssf"
+  ],
+  "seconskinfoundation": [
+   "ssf"
+  ],
+  "hcssf17r": [
+   "ssf"
+  ],
+  "hcssf21r": [
+   "ssf"
+  ],
+  "hcssf22r": [
+   "ssf"
+  ],
+  "hcssf23r": [
+   "ssf"
+  ],
+  "hincesecondskinglowcushion": [
+   "ssgc"
+  ],
+  "ssgc": [
+   "ssgc"
+  ],
+  "secondskinglowcushion": [
+   "ssgc"
+  ],
+  "glowcushionhince": [
+   "ssgc"
+  ],
+  "glowcushion": [
+   "ssgc"
+  ],
+  "cushionhince": [
+   "ssgc"
+  ],
+  "cushioncangbonghince": [
+   "ssgc"
+  ],
+  "cushionbonghince": [
+   "ssgc"
+  ],
+  "phannuochince": [
+   "ssgc"
+  ],
+  "phannuocsecondskin": [
+   "ssgc"
+  ],
+  "phannuoccangbonghince": [
+   "ssgc"
+  ],
+  "cushionngoctrai": [
+   "ssgc"
+  ],
+  "cushionsecondskinglow": [
+   "ssgc"
+  ],
+  "hcssgc": [
+   "ssgc"
+  ],
+  "secondskinglowcusion": [
+   "ssgc"
+  ],
+  "seconskinglowcushion": [
+   "ssgc"
+  ],
+  "blendslikeadream": [
+   "ssgc"
+  ],
+  "pearlyglow": [
+   "ssgc"
+  ],
+  "dewycushion": [
+   "ssgc"
+  ],
+  "fitglow": [
+   "ssgc"
+  ],
+  "hcssgc15r": [
+   "ssgc"
+  ],
+  "hcssgc17r": [
+   "ssgc"
+  ],
+  "hcssgc21r": [
+   "ssgc"
+  ],
+  "hcssgc23r": [
+   "ssgc"
+  ],
+  "secondskinmattemeshcushion": [
+   "ssmc"
+  ],
+  "meshmatte": [
+   "ssmc"
+  ],
+  "meshandmattecushion": [
+   "ssmc"
+  ],
+  "mattecushionhince": [
+   "ssmc"
+  ],
+  "cushionlihince": [
+   "ssmc"
+  ],
+  "phannuoclihince": [
+   "ssmc"
+  ],
+  "cushionluoihince": [
+   "ssmc"
+  ],
+  "hincecushion": [
+   "ssmc"
+  ],
+  "ssmmc": [
+   "ssmc"
+  ],
+  "hcssmmc": [
+   "ssmc"
+  ],
+  "meshmatecushion": [
+   "ssmc"
+  ],
+  "meshmattcushion": [
+   "ssmc"
+  ],
+  "hcssmmc15r": [
+   "ssmc"
+  ],
+  "hcssmmc17r": [
+   "ssmc"
+  ],
+  "hcssmmc21r": [
+   "ssmc"
+  ],
+  "hcssmmc23r": [
+   "ssmc"
+  ],
+  "hinceslimstickmeltingmatte": [
+   "ssmm"
+  ],
+  "ssmm": [
+   "ssmm"
+  ],
+  "slimstick": [
+   "ssmm"
+  ],
+  "meltingmatteslimstick": [
+   "ssmm"
+  ],
+  "sonthoihince": [
+   "ssmm"
+  ],
+  "sonthoilihince": [
+   "ssmm"
+  ],
+  "sonkemlitiendung": [
+   "ssmm"
+  ],
+  "sonlislimhince": [
+   "ssmm"
+  ],
+  "sonslimstick": [
+   "ssmm"
+  ],
+  "hinceslimstick": [
+   "ssmm"
+  ],
+  "hincemeltingmatte": [
+   "ssmm"
+  ],
+  "slimstickmatte": [
+   "ssmm"
+  ],
+  "meltingmat": [
+   "ssmm"
+  ],
+  "슬림스틱멜팅매트": [
+   "ssmm"
+  ],
+  "멜팅매트": [
+   "ssmm"
+  ],
+  "sm001dejavu": [
+   "ssmm"
+  ],
+  "sm002newsilhouette": [
+   "ssmm"
+  ],
+  "sm003fadeout": [
+   "ssmm"
+  ],
+  "sm004momentary": [
+   "ssmm"
+  ],
+  "sm005unrefined": [
+   "ssmm"
+  ],
+  "hincesecondskintoneupbase": [
+   "sstb"
+  ],
+  "sstb": [
+   "sstb"
+  ],
+  "secondskintoneupbase": [
+   "sstb"
+  ],
+  "toneupbase": [
+   "sstb"
+  ],
+  "toneupbasehince": [
+   "sstb"
+  ],
+  "hincetoneup": [
+   "sstb"
+  ],
+  "kemlotnangtonghince": [
+   "sstb"
+  ],
+  "kemlotnangtonehince": [
+   "sstb"
+  ],
+  "kemnangtonehince": [
+   "sstb"
+  ],
+  "kemchongnangnangtonehince": [
+   "sstb"
+  ],
+  "kemlothieuchinhmaudahince": [
+   "sstb"
+  ],
+  "toneupsunbase": [
+   "sstb"
+  ],
+  "everydaysunbase": [
+   "sstb"
+  ],
+  "litfromwithin": [
+   "sstb"
+  ],
+  "세컨스킨톤업베이스": [
+   "sstb"
+  ],
+  "톤업베이스": [
+   "sstb"
+  ],
+  "hongdaonhatsang": [
+   "sstb"
+  ],
+  "hongdao": [
+   "sstb"
+  ],
+  "fordullness": [
+   "sstb"
+  ],
+  "xanhladiunhe": [
+   "sstb"
+  ],
+  "forredness": [
+   "sstb"
+  ],
+  "palelavende": [
+   "sstb"
+  ],
+  "timnhatlavender": [
+   "sstb"
+  ],
+  "forsallowness": [
+   "sstb"
+  ],
+  "toneupsample": [
+   "sstb"
+  ],
+  "toneupbasemini": [
+   "sstb"
+  ],
+  "radiancebalmhince": [
+   "tdrb"
+  ],
+  "volumeglowstick": [
+   "tdrb"
+  ],
+  "glowstickhince": [
+   "tdrb"
+  ],
+  "thoibatsanghince": [
+   "tdrb"
+  ],
+  "highlighterhince": [
+   "tdrb"
+  ],
+  "mahongthoihince": [
+   "tdrb"
+  ],
+  "saptrangdiemhince": [
+   "tdrb"
+  ],
+  "shellyglow": [
+   "tdrb"
+  ],
+  "newcolors": [
+   "tdrb"
+  ],
+  "new3colors": [
+   "tdrb"
+  ],
+  "lt003": [
+   "tdrb"
+  ],
+  "gleaming": [
+   "tdrb"
+  ],
+  "tp006": [
+   "tdrb"
+  ],
+  "lilmauve": [
+   "tdrb"
+  ],
+  "hincevitabarriernourishinglipoil": [
+   "vbo"
+  ],
+  "vbo": [
+   "vbo"
+  ],
+  "vitabarrier": [
+   "vbo"
+  ],
+  "vitabarriernourishinglipoil": [
+   "vbo"
+  ],
+  "vitabarrierlipoil": [
+   "vbo"
+  ],
+  "lipoilhince": [
+   "vbo"
+  ],
+  "dauduongmoihince": [
+   "vbo"
+  ],
+  "dauduongmoicangmong": [
+   "vbo"
+  ],
+  "비타배리어너리싱립오일": [
+   "vbo"
+  ],
+  "01kingsberry": [
+   "vbo"
+  ],
+  "02mandarin": [
+   "vbo"
+  ],
+  "kingsberrylipoil": [
+   "vbo"
+  ],
+  "mandarinlipoil": [
+   "vbo"
+  ],
+  "kingsberry": [
+   "vbo"
+  ],
+  "mandarin": [
+   "vbo"
+  ]
+ },
+ "hub_root": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/",
+ "live_site": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/",
+ "data_root": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/",
+ "release_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261201/hince-KV-Guideline-Kit-v4.zip",
+ "search_url_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/?q={query}",
+ "languages": [
+  "vi",
+  "en",
+  "ko"
+ ],
+ "default_language": "vi",
+ "canonical_ai_language": "vi",
+ "lang_url_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/?lang={vi|en|ko}"
+}

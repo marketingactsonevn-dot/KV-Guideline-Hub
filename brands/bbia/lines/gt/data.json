@@ -1,0 +1,1811 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "gt",
+ "name": "BBIA Glow Tint",
+ "catalog": "BBIA/bbia_glow_tint",
+ "product_type": "gloss lip tint (square glass bottle, rose cylindrical cap, 4g)",
+ "use_when": "Thiết kế ảnh/video cho BBIA Glow Tint bản core (00–05, 11–13, 22, 28–30); MLBB/Choco/Watercolor Edition và Global Version dùng unit edition riêng.",
+ "aliases": [
+  "BBIA Glow Tint",
+  "Glow Tint",
+  "GLOW TINT",
+  "GlOW Tint",
+  "glowtint",
+  "glow tint BBIA",
+  "son tint bóng BBIA",
+  "son bóng BBIA Glow",
+  "BBIA Glow",
+  "New Glow",
+  "NEW GLOW",
+  "The New Glow",
+  "New Glow Tint",
+  "2025 New Glow Tint",
+  "Water Gloss",
+  "Water Ink Tint",
+  "Daily Glow",
+  "#DAILY GLOW",
+  "Glow Tint NEW 3 Colors",
+  "Glow Tint 3 màu mới",
+  "BBIA Glow Series",
+  "Glo Tint",
+  "Glow Tin",
+  "Glowtint BBIA",
+  "BBIA GT",
+  "GT",
+  "00 Rosy",
+  "01 Chai",
+  "02 Vintage",
+  "03 Mauve",
+  "04 Cinnamon",
+  "05 Vin Chaud",
+  "11 Nudy",
+  "12 Coco",
+  "13 Maroon",
+  "22 Blush",
+  "28 Chilling",
+  "29 Dreamy",
+  "30 Cozy",
+  "Rosy",
+  "Chai",
+  "Vintage",
+  "Mauve",
+  "Cinnamon",
+  "Vin Chaud",
+  "Nudy",
+  "Coco",
+  "Maroon",
+  "Blush",
+  "Chilling",
+  "Dreamy",
+  "Cozy",
+  "28 Chilling Bottle",
+  "29 Dreamy Bottle",
+  "30 Cozy Bottle",
+  "#11 Nudy Bottles",
+  "#00 Rosy Bottle"
+ ],
+ "shades": [
+  {
+   "code": "00",
+   "name": "Rosy",
+   "hex": "#C56776",
+   "brightness": "MID",
+   "desc_vn": "Hồng MLBB dịu, cân bằng giữa nhẹ nhàng và tươi tắn"
+  },
+  {
+   "code": "01",
+   "name": "Chai",
+   "hex": "#D67464",
+   "brightness": "MID",
+   "desc_vn": "Be đào mềm mại"
+  },
+  {
+   "code": "02",
+   "name": "Vintage",
+   "hex": "#C7545E",
+   "brightness": "MID",
+   "desc_vn": "MLBB hồng cổ điển, không bao giờ chán"
+  },
+  {
+   "code": "03",
+   "name": "Mauve",
+   "hex": "#B0415D",
+   "brightness": "MID",
+   "desc_vn": "Mauve quyến rũ, bí ẩn"
+  },
+  {
+   "code": "04",
+   "name": "Cinnamon",
+   "hex": "#902D2C",
+   "brightness": "LOW",
+   "desc_vn": "Nâu gỗ khói lãng mạn, độc đáo"
+  },
+  {
+   "code": "05",
+   "name": "Vin Chaud",
+   "hex": "#AB333E",
+   "brightness": "LOW",
+   "desc_vn": "Đỏ cherry trầm mang sắc rượu cổ điển"
+  },
+  {
+   "code": "11",
+   "name": "Nudy",
+   "hex": "#CA858D",
+   "brightness": "HIGH",
+   "desc_vn": "Be nude tông trung"
+  },
+  {
+   "code": "12",
+   "name": "Coco",
+   "hex": "#9E4D42",
+   "brightness": "LOW",
+   "desc_vn": "Nâu chocolate đậm"
+  },
+  {
+   "code": "13",
+   "name": "Maroon",
+   "hex": "#8C3C54",
+   "brightness": "LOW",
+   "desc_vn": "Nâu mận đậm"
+  },
+  {
+   "code": "22",
+   "name": "Blush",
+   "hex": "#F58181",
+   "brightness": null,
+   "desc_vn": null
+  },
+  {
+   "code": "28",
+   "name": "Chilling",
+   "hex": "#D26973",
+   "brightness": "MID",
+   "desc_vn": "Hồng đỏ trung tính",
+   "new": true
+  },
+  {
+   "code": "29",
+   "name": "Dreamy",
+   "hex": "#C26177",
+   "brightness": "MID",
+   "desc_vn": "Hồng mauve tông trung thanh lịch",
+   "new": true
+  },
+  {
+   "code": "30",
+   "name": "Cozy",
+   "hex": "#D38176",
+   "brightness": "MID",
+   "desc_vn": "Nâu be tông trung, mềm mại",
+   "new": true
+  }
+ ],
+ "shades_note": "Code, name, hex from research/BBIA/bbia_glow_tint/facts.json (core). brightness + desc_vn from the newest page VIE_03 (artboard 컬추_05, LOW/MID/HIGH Brightness groups, Pretendard Regular 30 white captions). The 2025 page VIE_01 has shorter older captions (e.g. 00 'Màu hồng nhẹ MLBB tự nhiên', 01 'Màu đào be dịu nhẹ', 28 page VIE_02 'Sắc đỏ hồng trung tính, phù hợp dùng mỗi ngày') — they are baked into the panel PNGs. 22 Blush has no description, panel or Nukki file. Source pages write 28–30 as '#28 Chilling Bottle'; keep the facts name '28 Chilling' unless the page style needs 'Bottle'.",
+ "story": "Son tint bóng thuộc dòng BBIA Glow Series với thiết kế lọ thủy tinh vuông và nắp trụ đồng màu son, gồm hai lớp nhận diện: (1) 2025 'THE NEW GLOW' — nền trắng / xanh băng nhạt #F7FBFF, tiêu đề Didone 'THE NEW GLOW' màu nâu đen #231916, thông điệp 'NEW LIP / NEW ME' font Pretendard ExtraBold phối đỏ #AE2538 và đen, mô tả Pretendard nét mảnh, tên màu serif Times '00 Rosy', lọ son xếp chéo cùng đầu cọ đọng giọt son; (2) 11/2025 'GlOW Tint NEW 3 Colors' (28 Chilling, 29 Dreamy, 30 Cozy) — nền hồng đất chuyển sắc #C1848A → #F4CCCB, chữ 'GlOW Tint' serif mảnh màu trắng điểm ngôi sao lấp lánh, tiêu đề Pretendard SemiBold nâu mận #421D1D, nhãn 'Point 01' serif đặt trong khung oval gợn sóng hồng #EDB2BA, pill 'NEW' #982B41, lọ son lơ lửng cạnh giọt nước trong suốt và bố cục line-up hình chữ S.",
+ "mood_keywords": [
+  "bóng nước (water gloss)",
+  "Đơn sắc hồng khô",
+  "Editorial serif Didone",
+  "Chai thủy tinh trong suốt",
+  "Bố cục chai lơ lửng",
+  "Lấp lánh",
+  "Căng bóng hằng ngày",
+  "Ánh sáng studio dịu nhẹ"
+ ],
+ "signature": [
+  "Hai lettering PNG: 'THE NEW GLOW' didone nâu đen #231916 (bản 2025) và 'GlOW Tint' serif mảnh có chữ l thường (bản 3 màu mới) — trắng trên nền hồng đất, nâu mận #411D1D trên nền sáng",
+  "Nền hồng đất đơn sắc: gradient #C1848A → #DBA5A6 → #F4CCCB (trên → dưới) cho bản 3 màu mới; nền #FDF1F0 / #FCDFDF cho trang mô tả; bản 2025 dùng trắng + xanh băng #F7FBFF và đáy tím nhạt #E4DFE7",
+  "Chữ nâu mận #421D1D (Pretendard SemiBold tiêu đề, Regular thân) thay cho đen ở bản mới; bản 2025 dùng đen #000000 + đỏ #AE2538",
+  "Tên màu serif Times '#28 Chilling' + mô tả Pretendard nhỏ bên dưới; nhãn 'Point 01' / 'Notice' serif OldStyle #B94E5C trong oval gợn sóng #EDB2BA",
+  "Thẻ màu: ảnh môi bóng macro + ảnh cận vệt son tròn, xếp cạnh nhau; pill đỏ mận 'NEW' #982B41 chữ #FBF0F2 cho 28–30",
+  "Lọ vuông nắp trụ cùng màu son, đặt nghiêng / bay lơ lửng hoặc xếp hàng chéo hình chữ S; cây cọ có giọt son"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Glow_Tint_Description_VIE_WORKING_FILE_VIE_01_5cc56c",
+   "what": "PSD 2025 'THE NEW GLOW' (artboards 1000 wide → ×1.08): lettering 014, NEW LIP/New Me 009/010, wand 012, shade panels 022–132, artboards 000/016/078/153"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Glow_Tint_Description_VIE_WORKING_FILE_VIE_02_e20342",
+   "what": "PSD 3 màu mới 28–30 (artboards not exported): panels 009/015/021, header NEW Colors 029, text styles"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Glow_Tint_Description_VIE_WORKING_FILE_VIE_03_3ebea3",
+   "what": "PSD trang mô tả mới nhất: GlOW Tint lettering 124, Point oval 116, brightness headers 021/064/101, notice 125, artboard 06 (102), S-curve 123, brightness captions"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Glow Tint/Description",
+   "what": "Rendered pages (read only): EC_CUT_28_30 cover/panels/floating bottles, VIE_03_2 25 Colors Chart, 30_Cozy EC_CUT_28, SHORT_VER_28_30 Short_Ver_04 → refs"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Glow Tint/Nukki",
+   "what": "Bottle + texture cut-outs 00–05, 11–13, 28–30 (no 22 Blush)"
+  },
+  {
+   "file": "research/BBIA/bbia_glow_tint/facts.json",
+   "what": "shade codes, names, hex, collections, volume 4g"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#C1848A",
+   "from": "EC_CUT_28_30 VN_01_01 cover (x 15, y 0)",
+   "use": "đỉnh gradient hồng đất bản 3 màu mới"
+  },
+  {
+   "role": "nền",
+   "hex": "#DBA5A6",
+   "from": "EC_CUT_28_30 VN_01_01 cover (x 15, y 900)",
+   "use": "giữa gradient"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4CCCB",
+   "from": "EC_CUT_28_30 VN_01_01 cover (y 1749)",
+   "use": "đáy gradient / sàn"
+  },
+  {
+   "role": "nền",
+   "hex": "#FDF1F0",
+   "from": "VIE_03 artboard 06 export 102 (x 30, y 20)",
+   "use": "nền trang mô tả mới"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCDFDF",
+   "from": "VIE_03 artboard 06 export 102 (x 30, y 2000–4500)",
+   "use": "khối hồng nhạt"
+  },
+  {
+   "role": "nền",
+   "hex": "#FEF0EF",
+   "from": "EC_CUT_28_30_03 panels page (x 20, y 20)",
+   "use": "nền thẻ màu NEW Colors"
+  },
+  {
+   "role": "nền",
+   "hex": "#F7FBFF",
+   "from": "VIE_01 artboard 000 (x 30, y 1600 / 3000)",
+   "use": "nền xanh băng bản 2025"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "VIE_01 artboard 000 (y 3700)",
+   "use": "nền trắng bản 2025"
+  },
+  {
+   "role": "nền",
+   "hex": "#E4DFE7",
+   "from": "VIE_01 artboard 000 (x 30, y 4500)",
+   "use": "đáy tím nhạt khối #Water Gloss"
+  },
+  {
+   "role": "nền",
+   "hex": "#D8CFDB",
+   "from": "VIE_01 artboard 000 (x 30, y 4800)",
+   "use": "đáy tím nhạt đậm"
+  },
+  {
+   "role": "chữ",
+   "hex": "#421D1D",
+   "from": "VIE_02/VIE_03 text styles (headline, shade name, body)",
+   "use": "chữ chính bản mới"
+  },
+  {
+   "role": "chữ",
+   "hex": "#411D1D",
+   "from": "VIE_03 export 124 GlOW Tint lettering (dominant pixel)",
+   "use": "lettering trên nền sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#231916",
+   "from": "VIE_01 export 014 THE NEW GLOW lettering (dominant pixel)",
+   "use": "lettering 2025"
+  },
+  {
+   "role": "chữ",
+   "hex": "#000000",
+   "from": "VIE_01 text styles (Pretendard body / Times shade name)",
+   "use": "chữ bản 2025"
+  },
+  {
+   "role": "chữ",
+   "hex": "#393435",
+   "from": "VIE_03 brightness group titles",
+   "use": "tiêu đề nhóm LOW/MID/HIGH"
+  },
+  {
+   "role": "chữ",
+   "hex": "#999999",
+   "from": "VIE_03 colour chart axes (UniversLTStd-Ex 16)",
+   "use": "trục bảng màu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#AE2538",
+   "from": "VIE_01 NEW LIP / New Me text style",
+   "use": "chữ NEW đỏ"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#982B41",
+   "from": "EC_CUT_28_30_03 NEW pill (x 72–197, y 225–280, dominant)",
+   "use": "Nhãn pill NEW"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#FBF0F2",
+   "from": "VIE_02 NEW_NEW text style (Pretendard-Black)",
+   "use": "chữ trong pill NEW"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B94E5C",
+   "from": "VIE_03 'Point 02' / 'Notice' OldStyle text style",
+   "use": "nhãn Point / Notice"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#CC5868",
+   "from": "VIE_02 'Color Shade' OldStyle text style",
+   "use": "nhãn Color Shade"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EDB2BA",
+   "from": "VIE_03 export 116 Point oval (dominant pixel)",
+   "use": "oval gợn sóng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#BD495E",
+   "from": "VIE_03 colour chart #28 Chilling label",
+   "use": "nhãn màu mới trên bảng màu"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D26973",
+   "from": "facts.json 28 Chilling",
+   "use": "màu 28"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C26177",
+   "from": "facts.json 29 Dreamy",
+   "use": "màu 29"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D38176",
+   "from": "facts.json 30 Cozy",
+   "use": "màu 30"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Bìa hồng đất (dusty rose)",
+   "stops": [
+    [
+     "#C1848A",
+     0
+    ],
+    [
+     "#BE8083",
+     17
+    ],
+    [
+     "#CA888A",
+     34
+    ],
+    [
+     "#DBA5A6",
+     51
+    ],
+    [
+     "#E4B5B4",
+     69
+    ],
+    [
+     "#F2C5C4",
+     86
+    ],
+    [
+     "#F4CCCB",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "EC_CUT_28_30 VN_01_01 cover, left/right edge samples every 300 px"
+  },
+  {
+   "name": "Ánh băng bóng mới (new glow ice)",
+   "stops": [
+    [
+     "#F7FBFF",
+     0
+    ],
+    [
+     "#FFFFFF",
+     50
+    ],
+    [
+     "#E4DFE7",
+     82
+    ],
+    [
+     "#D8CFDB",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "VIE_01 artboard 000 samples y 1600 → 4800"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề dòng sản phẩm 2025",
+   "font_original": "custom didone lettering (smart object 'title')",
+   "font_kit": "PNG lettering the_new_glow_black; no kit equivalent",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 196,
+   "tracking": 0,
+   "leading": 0.9,
+   "case": "upper",
+   "color": "#231916",
+   "effects": "always the PNG; Baskerville only as emergency fallback",
+   "sample": "THE NEW GLOW",
+   "from": "VIE_01 export 014 (740×181 at 1000 wide)"
+  },
+  {
+   "role": "Tiêu đề dòng sản phẩm mới",
+   "font_original": "custom thin serif lettering 'GlOW Tint' (vector smart object)",
+   "font_kit": "PNG lettering glow_tint_white / glow_tint_maroon; no kit equivalent",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 86,
+   "tracking": 0,
+   "leading": 1,
+   "case": "as is (GlOW Tint)",
+   "color": "#FFFFFF",
+   "effects": "white on dusty rose with 2 four-point sparkle stars; maroon #411D1D on light grounds",
+   "sample": "GlOW Tint",
+   "from": "VIE_03 export 124 + EC_CUT_28_30 cover"
+  },
+  {
+   "role": "Lời giới thiệu hero",
+   "font_original": "Pretendard-ExtraLight 40 + Pretendard-Regular for 'New Glow'",
+   "font_kit": "Be Vietnam Pro ExtraLight + Regular",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraLight.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -0.025,
+   "leading": 1,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "one line under the lettering",
+   "sample": "Sự khởi đầu mới đầy tỏa sáng của tôi New Glow",
+   "from": "VIE_01 artboard TEST_0115 / 01 text style"
+  },
+  {
+   "role": "Chữ hiển thị thông điệp",
+   "font_original": "Pretendard-ExtraBold 100 (NEW LIP) / Pretendard-Bold 100 (New Me)",
+   "font_kit": "Be Vietnam Pro ExtraBold / Bold",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraBold.ttf; fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 108,
+   "tracking": -0.02,
+   "leading": 1,
+   "case": "upper",
+   "color": "#AE2538",
+   "effects": "first word red #AE2538, second black; two stacked lines; PNG lettering new_lip_red_black / new_me_red_black; colours: #AE2538 + #000000",
+   "sample": "NEW LIP\nNEW ME",
+   "from": "VIE_01 02_TEXT text styles"
+  },
+  {
+   "role": "Dòng thông tin",
+   "font_original": "Pretendard-SemiBold 36 + Regular 36",
+   "font_kit": "Be Vietnam Pro SemiBold + Regular",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 39,
+   "tracking": -0.01,
+   "leading": 1.67,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "number part SemiBold; underline rule below in source",
+   "sample": "15 sắc màu được thay bao bì mới",
+   "from": "VIE_01 02_TEXT"
+  },
+  {
+   "role": "Dòng mô tả cảm quan",
+   "font_original": "Pretendard-Regular 42",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 45,
+   "tracking": -0.04,
+   "leading": 1.67,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "",
+   "sample": "Bóng sáng mượt mà, ẩm mịn như làn nước",
+   "from": "VIE_01 artboard TEST_0115 / 03"
+  },
+  {
+   "role": "Dòng hashtag",
+   "font_original": "Pretendard-Bold 50",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -0.025,
+   "leading": 1.4,
+   "case": "title",
+   "color": "#000000",
+   "effects": "two hashtags separated by two spaces",
+   "sample": "#Water Gloss  #Water Ink Tint",
+   "from": "VIE_01 artboard TEST_0115 / 03"
+  },
+  {
+   "role": "Tiêu đề chính phân mục",
+   "font_original": "Pretendard-Regular 56 (line 1) + Pretendard-SemiBold 60 (line 2)",
+   "font_kit": "Be Vietnam Pro Regular + SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -0.04,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#421D1D",
+   "effects": "centered, second line heavier; colours: #000000 (2025) / #421D1D (new)",
+   "sample": "Với màu sắc có độ sáng cao\nTạo cảm giác tự nhiên",
+   "from": "VIE_01 05_고명도 + VIE_03 tt_point2 (SemiBold 60 #421D1D)"
+  },
+  {
+   "role": "Tên màu (serif)",
+   "font_original": "TimesNewRomanPSMT 60",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -0.01,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#000000",
+   "effects": "capital letters are separate runs in source; set plainly; colours: #000000 / #421D1D",
+   "sample": "#28 Chilling",
+   "from": "VIE_01 컬러발색 + VIE_02 28_칠링보틀"
+  },
+  {
+   "role": "Mô tả màu (shade)",
+   "font_original": "Pretendard-Regular 36 (30 white on photo in VIE_03)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 39,
+   "tracking": -0.03,
+   "leading": 1.83,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "one line under the shade name; colours: #000000 / #421D1D",
+   "sample": "Hồng đỏ trung tính",
+   "from": "VIE_01 컬러발색 + VIE_03 기존컬러"
+  },
+  {
+   "role": "Nhãn mục (serif)",
+   "font_original": "TimesNewRomanPSMT 60.3 ('15 Color Chart') / 42 ('POINT 01', 'Lưu ý')",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 0,
+   "leading": 0.82,
+   "case": "title / upper for POINT",
+   "color": "#000000",
+   "effects": "number + word, the word partly italic in source",
+   "sample": "Color Chart",
+   "from": "VIE_01 포인트01_TEXT"
+  },
+  {
+   "role": "Tiêu đề siêu nhỏ (micro header)",
+   "font_original": "Pretendard-Regular 26",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28,
+   "tracking": -0.01,
+   "leading": 1.9,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "left '2025 / NEW GLOW TINT', centre '*', right 'HIGH - BRIGHTNESS' + 3 small squares",
+   "sample": "2025 NEW GLOW TINT  *  MID - BRIGHTNESS",
+   "from": "VIE_01 05_고명도"
+  },
+  {
+   "role": "Nhãn biểu đồ / bảng màu",
+   "font_original": "Pretendard-Medium 21.1 (#code) / 15.8 (NAME); new chart Pretendard-Light/Medium 16 in shade colour",
+   "font_kit": "Be Vietnam Pro Medium / Light",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23,
+   "tracking": 0.01,
+   "leading": 0.83,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "code over name next to a swatch dot; new shades Bold + NEW pill; colours: #000000 / shade colour",
+   "sample": "#28\nCHILLING",
+   "from": "VIE_01 15_color chart + VIE_03 컬러맵"
+  },
+  {
+   "role": "Trục biểu đồ / bảng màu",
+   "font_original": "UniversLTStd-Ex 16",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 17,
+   "tracking": 0,
+   "leading": 3.5,
+   "case": "upper",
+   "color": "#999999",
+   "effects": "LIGHT / DARK / COOL / WARM at axis ends",
+   "sample": "LIGHT DARK COOL WARM",
+   "from": "VIE_03 컬러차트 그래프"
+  },
+  {
+   "role": "Thông số trên trang bìa",
+   "font_original": "UniversLTStd-Ex 32",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35,
+   "tracking": -0.02,
+   "leading": 1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "centered under GlOW Tint",
+   "sample": "NEW 3 Colors",
+   "from": "VIE_02 글로우틴트_컬추_01 BBIA / 01"
+  },
+  {
+   "role": "Tagline (serif)",
+   "font_original": "OldStyle1HPLHS 32 / 28",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 35,
+   "tracking": -0.02,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "low-contrast footer line on photos; colours: #FFFFFF / #EAE2E4",
+   "sample": "Gloss that rises like water, clear with a drop",
+   "from": "VIE_02 컬추_01 + VIE_03 컬추_10"
+  },
+  {
+   "role": "nhãn điểm nổi bật",
+   "font_original": "OldStyle1HPLHS 34 (Point) / 40 (Notice)",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 37,
+   "tracking": 0.01,
+   "leading": 1,
+   "case": "title",
+   "color": "#B94E5C",
+   "effects": "inside the wavy oval element oval_point_wavy",
+   "sample": "Point 01",
+   "from": "VIE_03 tt_point2 / 노티스"
+  },
+  {
+   "role": "Nhãn khối màu",
+   "font_original": "OldStyle1HPLHS 46 ('Color Shade') / TimesNewRomanPSMT 46+30 ('NEW / Colors', 'LOW / Brightness')",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 50,
+   "tracking": 0,
+   "leading": 0.87,
+   "case": "upper word + title word",
+   "color": "#CC5868",
+   "effects": "big word over small word, 3 small squares in shade colours on the left; colours: #CC5868 / #421D1D / #393435",
+   "sample": "MID\nBrightness",
+   "from": "VIE_02 Group 11 + VIE_03 저명도 타이틀"
+  },
+  {
+   "role": "Tiêu đề phụ nhóm",
+   "font_original": "Pretendard-Light 36 + Medium 36",
+   "font_kit": "Be Vietnam Pro Light + Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 39,
+   "tracking": -0.015,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#393435",
+   "effects": "right of the block label; colours: #393435 / #421D1D",
+   "sample": "Phong cách tươi tắn hằng ngày\n(Tông sáng trung bình)",
+   "from": "VIE_03 저명도 타이틀 + VIE_02 타이틀"
+  },
+  {
+   "role": "Văn bản thân bài (bản mới)",
+   "font_original": "Pretendard-Regular 40",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -0.035,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#421D1D",
+   "effects": "centered under the headline",
+   "sample": "Kết cấu nhẹ, mịn cùng độ lên màu nhẹ nhàng",
+   "from": "VIE_03 tt_point2"
+  },
+  {
+   "role": "Huy hiệu NEW",
+   "font_original": "Pretendard-Black 38 (30.7 / 15.5 on charts)",
+   "font_kit": "Be Vietnam Pro Black",
+   "font_kit_file": "fonts/BeVietnamPro-Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": -0.015,
+   "leading": 1,
+   "case": "upper",
+   "color": "#FBF0F2",
+   "effects": "on pill #982B41, radius = half height",
+   "sample": "NEW",
+   "from": "VIE_02 NEW_NEW + EC_CUT_28_30_03 pill colour"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "the_new_glow_black",
+   "text": "THE NEW GLOW",
+   "desc": "Chữ 'THE' cỡ nhỏ đặt phía trên chữ 'NEW GLOW' kiểu Didone rộng tương phản cao với chữ 'G' có nét lượn swash, màu nâu gần như đen.",
+   "asset": "assets/gt__lettering__the_new_glow_black.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (Smart Object 'title')",
+   "recipe": "Chỉ dùng file PNG trên nền trắng hoặc xanh băng (#231916). Không có phiên bản chữ trắng trong file nguồn.",
+   "ai_prompt": "Fashion didone wordmark 'THE NEW GLOW', small THE above, high contrast serifs, swash G, near-black #231916, transparent background",
+   "svg": "assets/gt__lettering__the_new_glow_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#231916), 16 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  },
+  {
+   "id": "glow_tint_white",
+   "text": "GlOW Tint",
+   "desc": "Wordmark serif hiện đại nét mảnh với chữ 'l' thường và chữ 'O' bản rộng; phiên bản màu trắng chuyển từ vector màu maroon (giữ nguyên alpha, đặt RGB thành trắng).",
+   "asset": "assets/gt__lettering__glow_tint_white.webp",
+   "variants": [
+    "assets/gt__lettering__glow_tint_maroon.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Vector Smart Object)",
+   "recipe": "Bản trắng kèm 2 sao lấp lánh trên bìa màu hồng bụi (dusty rose); bản màu đỏ nâu #411D1D trên nền #FDF1F0 / #FCDFDF. Kích thước gốc rộng 497 px — giữ ≤ 560 px tại 1080.",
+   "ai_prompt": "Thin elegant serif wordmark 'GlOW Tint' with lowercase l, white, transparent background, small four-point sparkle stars nearby",
+   "svg": "assets/gt__lettering__glow_tint_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 10 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/gt__lettering__glow_tint_maroon.svg"
+   ],
+   "ink_tone": "light",
+   "light_stage_asset": "assets/gt__lettering__glow_tint_maroon.webp"
+  },
+  {
+   "id": "new_lip_new_me",
+   "text": "NEW LIP / NEW ME",
+   "desc": "Hai cụm chữ: 'NEW' màu đỏ #AE2538 kết hợp 'LIP' / 'ME' màu đen, dùng font Pretendard ExtraBold / Bold.",
+   "asset": "assets/gt__lettering__new_lip_red_black.webp",
+   "variants": [
+    "assets/gt__lettering__new_me_red_black.webp"
+   ],
+   "font_original": "Pretendard-ExtraBold / Pretendard-Bold 100",
+   "recipe": "Xếp chồng NEW LIP trên NEW ME, căn trái, khoảng cách 24 px ở khung 1080; hoặc gõ chữ trực tiếp bằng Be Vietnam Pro ExtraBold 108 px, tracking -0.02.",
+   "ai_prompt": "",
+   "svg": "assets/gt__lettering__new_lip_red_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 4 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/gt__lettering__new_me_red_black.svg"
+   ],
+   "ink_tone": "deep_color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "panel_shade",
+   "name": "Bảng màu (môi + swatch)",
+   "type": "card",
+   "asset": "assets/gt__element__panel_shade_28_chilling.webp",
+   "variants": [
+    "assets/gt__element__panel_shade_00_rosy.webp",
+    "assets/gt__element__panel_shade_01_chai.webp",
+    "assets/gt__element__panel_shade_02_vintage.webp",
+    "assets/gt__element__panel_shade_03_mauve.webp",
+    "assets/gt__element__panel_shade_04_cinnamon.webp",
+    "assets/gt__element__panel_shade_05_vin_chaud.webp",
+    "assets/gt__element__panel_shade_11_nudy.webp",
+    "assets/gt__element__panel_shade_12_coco.webp",
+    "assets/gt__element__panel_shade_13_maroon.webp",
+    "assets/gt__element__panel_shade_29_dreamy.webp",
+    "assets/gt__element__panel_shade_30_cozy.webp"
+   ],
+   "desc": "Ảnh cận môi bóng (trái ~62%) + cận chất son hình tròn (phải), chú thích '00 Rosy / mô tả' gắn sẵn phía dưới trên nền trong suốt. Chú thích theo phiên bản trang (VIE_01 cho 00–13, VIE_02 cho 28–30).",
+   "spec": "@1080: 864×~570 (thu xuống rộng 800 trong kit; 1000 trong file gốc). Khối ảnh là hình chữ nhật cạnh cứng — trên story cần mask/làm mềm mép ảnh hoặc đặt trong thẻ trắng",
+   "when": "Giới thiệu màu / lưới màu",
+   "placement": "xếp chồng hết chiều ngang, cách nhau 40–60 px",
+   "from": "VIE_01 groups 022–132, VIE_02 groups 009/015/021",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "header_brightness",
+   "name": "Tiêu đề nhóm độ sáng",
+   "type": "header",
+   "asset": "assets/gt__element__header_brightness_mid.webp",
+   "variants": [
+    "assets/gt__element__header_brightness_low.webp",
+    "assets/gt__element__header_brightness_high.webp"
+   ],
+   "desc": "3 small squares + serif 'MID / Brightness' + Pretendard Light sub '(Tông sáng trung bình)', #393435.",
+   "spec": "@1080: ~800×92",
+   "when": "Phía trên nhóm bảng màu sắp xếp theo độ sáng (LOW 04 05 12 13 / MID 00 01 02 03 28 29 30 / HIGH 11)",
+   "placement": "Căn trái tại x 54, phía trên panel đầu tiên 40 px",
+   "from": "VIE_03 exports 021 / 064 / 101",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "header_new_colors",
+   "name": "Tiêu đề NEW Colors",
+   "type": "header",
+   "asset": "assets/gt__element__header_new_colors.webp",
+   "desc": "3 ô vuông + chữ serif 'NEW / Colors' + 3 dòng giới thiệu font Pretendard, màu #421D1D.",
+   "spec": "@1080: ~900×145",
+   "when": "Phía trên khối màu 28–30",
+   "placement": "trên trái",
+   "from": "VIE_02 export 029",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "oval_point_wavy",
+   "name": "Hình bầu dục gợn sóng cho nhãn Point",
+   "type": "frame",
+   "asset": "assets/gt__element__oval_point_wavy.webp",
+   "desc": "Khung oval viền lượn sóng màu hồng nhạt #EDB2BA bao quanh chữ 'Point 01' / 'Notice'.",
+   "spec": "@1080: 180×94, nhãn căn giữa bên trong (Baskerville 37 #B94E5C)",
+   "when": "Nhãn phân khu trên các trang mới",
+   "placement": "Căn giữa phía trên headline section, cách 30 px",
+   "from": "VIE_03 export 116",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "applicator_wand",
+   "name": "Đầu cọ kèm giọt son bóng",
+   "type": "product detail",
+   "asset": "assets/gt__element__applicator_wand.webp",
+   "desc": "Nắp, thân cọ trong suốt và đầu cọ doe-foot đọng giọt son bóng màu đỏ nâu maroon, nền trong suốt.",
+   "spec": "@1080: 227×745 đặt thẳng đứng; có thể đặt chéo làm chi tiết trang trí",
+   "when": "Điểm nhấn kết cấu / đầu cọ, khối NEW LIP",
+   "placement": "Chính giữa khối trắng hoặc đặt chéo trên vùng nền dưới",
+   "from": "VIE_01 export 012",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "notice_scent",
+   "name": "Thông báo thay đổi mùi hương",
+   "type": "notice",
+   "asset": "assets/gt__element__notice_scent_mango_peach.webp",
+   "desc": "Hộp trắng kèm emoji xoài → đào + dòng chữ 'Mùi hương đã được thay đổi từ xoài sang đào.' font Pretendard Light #421D1D.",
+   "spec": "@1080: 743×184",
+   "when": "Chỉ dùng trong khối lưu ý (dữ kiện từ trang gốc)",
+   "placement": "Dưới nhãn oval 'Notice'",
+   "from": "VIE_03 export 125",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_new",
+   "name": "nhãn pill NEW",
+   "type": "badge",
+   "spec": "@1080: viên pill 96×40, bo góc 20, nền #982B41, 'NEW' Be Vietnam Pro Black 24–41 #FBF0F2; trên bảng màu dùng 40×18",
+   "desc": "Chỉ đánh dấu các màu 28 Chilling, 29 Dreamy, 30 Cozy.",
+   "when": "Các màu mới 28–30 trên panel, nhãn và bảng màu",
+   "placement": "góc trên trái của ảnh môi, lùi vào 12 px",
+   "from": "VIE_02 NEW_NEW + EC_CUT_28_30_03",
+   "asset": "assets/gt__element__spec_badge_new.webp",
+   "svg": "assets/gt__element__spec_badge_new.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "sparkle_star",
+   "name": "Ngôi sao lấp lánh",
+   "type": "ornament",
+   "spec": "Ngôi sao 4 cánh (CSS clip-path polygon 50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%), trắng 50–60% opacity, 28–40 px; đặt một ngôi sao bên trái chữ và một ở góc dưới phải.",
+   "desc": "Hai hạt sáng lấp lánh trắng dịu đặt cạnh dòng chữ 'GlOW Tint' trên ảnh bìa.",
+   "when": "Ảnh bìa / tiêu đề feed trên nền hồng đất dusty rose",
+   "placement": "≈ (117, 187) và (900, 362) trên ảnh bìa 1000×1750",
+   "from": "EC_CUT_28_30 VN_01_01 cover",
+   "asset": "assets/gt__element__spec_sparkle_star.webp",
+   "svg": "assets/gt__element__spec_sparkle_star.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "micro_header_bar",
+   "name": "Thanh tiêu đề nhỏ 2025",
+   "type": "header",
+   "spec": "Đường kẻ mảnh toàn chiều rộng #000 1 px, bên dưới là 3 cụm chữ 28 px (trái '2025 / NEW GLOW TINT', giữa '*', phải 'MID - BRIGHTNESS') + ba ô vuông 14 px theo màu shade.",
+   "desc": "Đường chỉ mục kiểu editorial phía trên mỗi nhóm độ sáng trong trang 2025.",
+   "when": "Chỉ dùng cho look 'THE NEW GLOW' 2025",
+   "placement": "x 54–1026, phía trên các chai 40 px",
+   "from": "VIE_01 05_고명도 / 05_저명도",
+   "asset": "assets/gt__element__spec_micro_header_bar.webp",
+   "svg": "assets/gt__element__spec_micro_header_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "water_drop_sphere",
+   "name": "Giọt nước trong suốt",
+   "type": "ornament",
+   "spec": "Khối cầu thủy tinh trong suốt có điểm sáng hồng nhạt, 200–260 px, đặt cạnh các chai lơ lửng; chưa có asset riêng trong kit (smart object) — dựng lại bằng radial gradient rgba(255,255,255,.7) → trong suốt và viền trắng 1 px.",
+   "desc": "Giọt nước trong suốt đặt cạnh các chai lơ lửng (hiệu ứng độ bóng dâng như nước).",
+   "when": "Ảnh hero chai sản phẩm bay lơ lửng",
+   "placement": "Chạm vào nắp chai bên dưới",
+   "from": "VIE_04 artboard 06 / EC_CUT_28_30 VN_06_01",
+   "asset": "assets/gt__element__spec_water_drop_sphere.webp",
+   "svg": "assets/gt__element__spec_water_drop_sphere.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_color_chart",
+   "name": "Bản đồ sắc độ 4 góc (GLOW TINT)",
+   "type": "chart",
+   "asset": "assets/gt__element__kit_color_chart.webp",
+   "svg": "assets/gt__element__kit_color_chart.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục 0.8 px SÁNG/TỐI/ẤM/LẠNH kèm viên màu 45° kế thừa trực tiếp từ Color Chart BBIA HQ.",
+   "spec": "Nền trắng sạch thoáng, không thừa đường kẻ.",
+   "when": "Trang so sánh màu sắc giúp khách chọn đúng sắc độ phù hợp tông da",
+   "placement": "Chính giữa ảnh 4:5 hoặc 1:1 ở lớp L2"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (GLOW TINT)",
+   "type": "bar",
+   "asset": "assets/gt__element__kit_shade_index_bar.webp",
+   "svg": "assets/gt__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45° chuẩn BBIA.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chú thích mã màu trên bài swatch môi hoặc ảnh SKU",
+   "placement": "Dưới chân ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "cover_new_3_colors",
+   "name": "Cover: GlOW Tint + người mẫu (3 màu mới)",
+   "format": "custom",
+   "ref": "refs/gt__ref__v2_cover_new_3_colors.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4556,
+     "y": 0.0417,
+     "w": 0.1222,
+     "h": 0.0292,
+     "px": [
+      492,
+      80,
+      132,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA trắng"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1556,
+     "y": 0.1208,
+     "w": 0.6667,
+     "h": 0.0792,
+     "px": [
+      168,
+      232,
+      720,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering glow_tint_white"
+    },
+    {
+     "name": "thông số",
+     "x": 0.3556,
+     "y": 0.2125,
+     "w": 0.2667,
+     "h": 0.025,
+     "px": [
+      384,
+      408,
+      288,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ 'NEW 3 Colors' font Univers Ext"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.0,
+     "y": 0.2625,
+     "w": 1.0,
+     "h": 0.6208,
+     "px": [
+      0,
+      504,
+      1080,
+      1192
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Người mẫu nằm trên sàn cùng các lọ màu 28–30"
+    },
+    {
+     "name": "tagline",
+     "x": 0.2111,
+     "y": 0.9333,
+     "w": 0.5667,
+     "h": 0.0208,
+     "px": [
+      228,
+      1792,
+      612,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Tagline (serif)"
+    }
+   ],
+   "rules": [
+    "Tỷ lệ tính theo bìa 1000×1750",
+    "Nền bìa chuyển sắc hồng bụi dusty rose",
+    "Không đặt chữ đè lên khuôn mặt người mẫu"
+   ],
+   "target_format": "custom",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    914,
+    1600
+   ]
+  },
+  {
+   "id": "title_lineup_2025",
+   "name": "THE NEW GLOW + dàn sản phẩm xếp chéo",
+   "format": "custom",
+   "ref": "refs/gt__ref__title_new_glow_lineup.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.1222,
+     "y": 0.0356,
+     "w": 0.737,
+     "h": 0.1481,
+     "px": [
+      132,
+      48,
+      796,
+      200
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering the_new_glow_black"
+    },
+    {
+     "name": "phần mở đầu (intro)",
+     "x": 0.1,
+     "y": 0.237,
+     "w": 0.8,
+     "h": 0.0356,
+     "px": [
+      108,
+      320,
+      864,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "dòng giới thiệu mở đầu hero"
+    },
+    {
+     "name": "dàn sản phẩm (lineup)",
+     "x": 0.0,
+     "y": 0.3319,
+     "w": 1.0,
+     "h": 0.6681,
+     "px": [
+      0,
+      448,
+      1080,
+      902
+     ],
+     "grid_cols": "full bleed",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hai hàng chai xếp chéo"
+    }
+   ],
+   "rules": [
+    "Chia theo tỷ lệ của khối 1000×1210",
+    "Nền chuyển từ xanh băng sang trắng",
+    "Thân chai tràn ra ngoài mép dưới bên phải"
+   ],
+   "target_format": "custom",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1210
+   ]
+  },
+  {
+   "id": "statement_new_lip",
+   "name": "NEW LIP NEW ME + đầu cọ",
+   "format": "custom",
+   "ref": "refs/gt__ref__new_lip_new_me_wand.webp",
+   "zones": [
+    {
+     "name": "Nhóm chai phía trên",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.4333,
+     "h": 0.3022,
+     "px": [
+      0,
+      0,
+      468,
+      408
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hàng chai cắt nối từ khối phía trên"
+    },
+    {
+     "name": "câu tuyên ngôn (statement)",
+     "x": 0.4593,
+     "y": 0.0474,
+     "w": 0.4,
+     "h": 0.1541,
+     "px": [
+      496,
+      64,
+      432,
+      208
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering new_lip_new_me"
+    },
+    {
+     "name": "Thông tin nổi bật",
+     "x": 0.4593,
+     "y": 0.2193,
+     "w": 0.4407,
+     "h": 0.0356,
+     "px": [
+      496,
+      296,
+      476,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "dòng thông số thực tế + đường kẻ mảnh"
+    },
+    {
+     "name": "Đầu cọ",
+     "x": 0.4111,
+     "y": 0.403,
+     "w": 0.2852,
+     "h": 0.5452,
+     "px": [
+      444,
+      544,
+      308,
+      736
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "element applicator_wand"
+    }
+   ],
+   "rules": [
+    "Chia theo tỷ lệ của khối 1000×1210",
+    "nền trắng"
+   ],
+   "target_format": "custom",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1210
+   ]
+  },
+  {
+   "id": "shade_panels",
+   "name": "Nhóm độ sáng + các bảng màu sắc độ",
+   "format": "custom",
+   "ref": "refs/gt__ref__shade_panels_mid.webp",
+   "zones": [
+    {
+     "name": "Khung ảnh 1",
+     "x": 0.04,
+     "y": 0.0,
+     "w": 0.92,
+     "h": 0.144,
+     "px": [
+      40,
+      0,
+      920,
+      296
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Cặp ảnh môi + vệt son bóng hàng trên (00 Rosy)"
+    },
+    {
+     "name": "Tên 1",
+     "x": 0.414,
+     "y": 0.1595,
+     "w": 0.172,
+     "h": 0.0389,
+     "px": [
+      414,
+      328,
+      172,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên màu '00 Rosy'"
+    },
+    {
+     "name": "Mô tả 1",
+     "x": 0.274,
+     "y": 0.2101,
+     "w": 0.452,
+     "h": 0.0311,
+     "px": [
+      274,
+      432,
+      452,
+      64
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả màu cho 00 Rosy"
+    },
+    {
+     "name": "Khung ảnh",
+     "x": 0.04,
+     "y": 0.2802,
+     "w": 0.92,
+     "h": 0.2296,
+     "px": [
+      40,
+      576,
+      920,
+      472
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Cặp ảnh môi và vệt son bóng ở hàng giữa (01 Chai)"
+    },
+    {
+     "name": "tên",
+     "x": 0.414,
+     "y": 0.5253,
+     "w": 0.172,
+     "h": 0.0389,
+     "px": [
+      414,
+      1080,
+      172,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên màu '01 Chai'"
+    },
+    {
+     "name": "mô tả",
+     "x": 0.352,
+     "y": 0.5759,
+     "w": 0.296,
+     "h": 0.0272,
+     "px": [
+      352,
+      1184,
+      296,
+      56
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả màu cho 01 Chai"
+    },
+    {
+     "name": "Khung ảnh 3",
+     "x": 0.04,
+     "y": 0.6381,
+     "w": 0.92,
+     "h": 0.2335,
+     "px": [
+      40,
+      1312,
+      920,
+      480
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Cặp ảnh môi + vệt son bóng ở hàng dưới (02 Vintage)"
+    },
+    {
+     "name": "Tên 3",
+     "x": 0.392,
+     "y": 0.8833,
+     "w": 0.232,
+     "h": 0.0428,
+     "px": [
+      392,
+      1816,
+      232,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên màu '02 Vintage'"
+    },
+    {
+     "name": "Mô tả 3",
+     "x": 0.336,
+     "y": 0.9339,
+     "w": 0.328,
+     "h": 0.0311,
+     "px": [
+      336,
+      1920,
+      328,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả màu cho 02 Vintage"
+    }
+   ],
+   "rules": [
+    "Tỷ lệ tính theo một khung 1000×650",
+    "Các panel xếp chồng trên nền trắng, sắp theo thứ tự LOW / MID / HIGH"
+   ],
+   "target_format": "custom",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2056
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2016
+    ]
+   },
+   "ref_size": [
+    777,
+    1600
+   ]
+  },
+  {
+   "id": "point_section",
+   "name": "Nhãn Point + tiêu đề lớn + ảnh",
+   "format": "custom",
+   "ref": "refs/gt__ref__v2_point01_coats.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.52,
+     "px": [
+      0,
+      0,
+      1000,
+      832
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh nền chuyển sắc hồng với các thỏi son tint lơ lửng"
+    },
+    {
+     "name": "nhãn",
+     "x": 0.414,
+     "y": 0.57,
+     "w": 0.172,
+     "h": 0.055,
+     "px": [
+      414,
+      912,
+      172,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn oval 'Point 01'"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.18,
+     "y": 0.66,
+     "w": 0.64,
+     "h": 0.085,
+     "px": [
+      180,
+      1056,
+      640,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề chính tiếng Việt in đậm 2 dòng"
+    },
+    {
+     "name": "body",
+     "x": 0.18,
+     "y": 0.775,
+     "w": 0.64,
+     "h": 0.08,
+     "px": [
+      180,
+      1240,
+      640,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn mô tả nội dung 2 dòng"
+    },
+    {
+     "name": "Ảnh phía dưới",
+     "x": 0.04,
+     "y": 0.91,
+     "w": 0.92,
+     "h": 0.09,
+     "px": [
+      40,
+      1456,
+      920,
+      144
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Mép trên của ảnh môi ở cạnh dưới"
+    }
+   ],
+   "rules": [
+    "Tỷ lệ tính theo phần cắt 1000×1600",
+    "#FDF1F0 / #FCDFDF ground",
+    "Không đưa các cam kết về độ bền/số giờ giữ màu (Point 03 gốc là nội dung claim)"
+   ],
+   "target_format": "custom",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1600
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1560
+    ]
+   },
+   "ref_size": [
+    1000,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai thủy tinh vuông trong suốt chứa son bóng có màu, nắp trụ đồng màu son, chữ BBIA trắng; đầu cọ vát kèm giọt son bóng",
+  "model": "Mẫu Hàn tóc đen dài, áo cổ yếm trắng (2025) / váy len hồng nhạt trên nền sàn hồng (3 màu mới).",
+  "background": "Xanh băng / trắng (2025); studio đơn sắc hồng đất (mới)",
+  "light": "Ánh sáng studio đánh thẳng dịu nhẹ, bóng đổ nhẹ trên sàn",
+  "props": "Khối cầu giọt nước trong suốt, dàn sản phẩm theo đường cong chữ S trên nền trắng"
+ },
+ "copy_voice": "Nhẹ, gợi cảm giác: 'bóng sáng mượt mà, ẩm mịn như làn nước', 'đẹp mỗi ngày', 'vibe hằng ngày vừa sang vừa tự nhiên'; tên màu kèm mô tả tông ngắn. Không hứa độ bền theo giờ.",
+ "do": [
+  "Dùng PNG GlOW Tint trắng trên nền hồng đất, maroon trên nền sáng",
+  "Chữ nâu mận #421D1D cho bản mới, đen + đỏ #AE2538 cho bản 2025 — không trộn hai bản trong một KV",
+  "Pill NEW chỉ cho 28 / 29 / 30",
+  "Tên màu đúng facts (28 Chilling); mô tả lấy từ desc_vn",
+  "[Q10] Dùng hệ 2025 THE NEW GLOW (trắng / xanh băng) làm chuẩn nhận diện core mặc định của BBIA Glow Tint."
+ ],
+ "dont": [
+  "Không dùng 'Màu sắc bền lâu, luôn rạng rỡ theo thời gian' / 'Sau 2 tiếng' (claim Point 03) khi chưa duyệt",
+  "Không ghi '15 sắc màu' / '25 Colors' trong KV core — con số gồm cả MLBB, Choco, Watercolor, Global",
+  "Không dùng chứng nhận V-Label / WeVegan (chỉ áp dụng #14–#18 / #19)",
+  "Không dùng 'BEST' khi chưa duyệt",
+  "Không đặt chữ lên mặt người mẫu"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/gt__ref__hero_model.webp",
+   "shows": "Ảnh hero 2025: người mẫu áo cổ yếm trắng + chai sản phẩm lơ lửng, tông xanh băng"
+  },
+  {
+   "file": "refs/gt__ref__title_new_glow_lineup.webp",
+   "shows": "Chữ thiết kế THE NEW GLOW, dòng giới thiệu, hàng chai xếp chéo"
+  },
+  {
+   "file": "refs/gt__ref__new_lip_new_me_wand.webp",
+   "shows": "NEW LIP / NEW ME đỏ + đen, dòng thông số, đầu cọ son"
+  },
+  {
+   "file": "refs/gt__ref__water_gloss_bottles.webp",
+   "shows": "NEW GLOW: 2 thỏi son trên nền tím lilac, dòng mô tả cảm giác + #Water Gloss #Water Ink Tint"
+  },
+  {
+   "file": "refs/gt__ref__color_chart_15.webp",
+   "shows": "Bố cục rải '15 Color Chart' 2025 (gồm MLBB 14–18, Choco 19) + tiêu đề phụ nhỏ"
+  },
+  {
+   "file": "refs/gt__ref__shade_panels_mid.webp",
+   "shows": "Các khung màu 00 Rosy, 01 Chai, 02 Vintage (chú thích 2025)"
+  },
+  {
+   "file": "refs/gt__ref__shade_panels_low.webp",
+   "shows": "'Với màu sắc nổi bật' + panels 04, 05, 12, 13 + swatch arm"
+  },
+  {
+   "file": "refs/gt__ref__v2_cover_new_3_colors.webp",
+   "shows": "Trang bìa hồng tro: chữ GlOW Tint trắng kèm hiệu ứng lấp lánh, NEW 3 Colors, model ngồi sàn và tagline"
+  },
+  {
+   "file": "refs/gt__ref__v2_daily_glow_model.webp",
+   "shows": "#DAILY GLOW serif headline, hashtags, model close-up on rose"
+  },
+  {
+   "file": "refs/gt__ref__v2_new_colors_panels.webp",
+   "shows": "Header NEW Colors + các khung 28 / 29 / 30 gắn pill NEW"
+  },
+  {
+   "file": "refs/gt__ref__v2_floating_bottles.webp",
+   "shows": "Các chai sản phẩm lơ lửng kèm giọt nước trong trên nền hồng"
+  },
+  {
+   "file": "refs/gt__ref__v2_color_chart.webp",
+   "shows": "Biểu đồ phân tán '25 Colors Chart' LIGHT/DARK/WARM/COOL (toàn bộ bộ sưu tập), nhãn NEW ở 28–30"
+  },
+  {
+   "file": "refs/gt__ref__v2_s_curve_lineup.webp",
+   "shows": "Hàng chai sản phẩm xếp đường cong chữ S trên nền trắng"
+  },
+  {
+   "file": "refs/gt__ref__v2_point01_coats.webp",
+   "shows": "Hình bầu dục Point 01, tiêu đề chính và ảnh môi màu #28 Chilling"
+  },
+  {
+   "file": "refs/gt__ref__v2_model_30_cozy.webp",
+   "shows": "Người mẫu thoa son bóng + thẻ swatch '30 Cozy Bottle'"
+  },
+  {
+   "file": "refs/gt__ref__color_chart_1x1.webp",
+   "shows": "COLOR CHART 1:1 bản rút gọn (28–30)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gradient dusty rose cover",
+    "lettering glow_tint_white",
+    "element sparkle_star",
+    "cover spec",
+    "products 29, 28, 30 (group 641 px) + textures",
+    "element badge_new",
+    "shade name serif + shade desc",
+    "brand logo white"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient new glow ice",
+    "lettering the_new_glow_black",
+    "hero intro",
+    "products 00, 03, 05 back row + 11, 02 front row (group 633 px)",
+    "hashtag line",
+    "element applicator_wand + textures as floor decoration",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "22 Blush: không có Nukki, panel hay mô tả trong trang — còn bán không, có ảnh không?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "BLOCKER_Q10",
+   "question": "Hai bản nhận diện (2025 THE NEW GLOW trắng/xanh băng và 3 màu mới hồng đất) — bản nào là chuẩn hiện tại cho KV core?",
+   "decision": "Đã chốt (26/11/2026): Chọn bản 2025 THE NEW GLOW (trắng/xanh băng) mới nhất làm hệ nhận diện core mặc định cho BBIA Glow Tint.",
+   "source": "Chủ duyệt 26/11/2026 (Q10)"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Tên 28–30 trên trang là '#28 Chilling Bottle' nhưng facts là '28 Chilling' — KV dùng tên nào?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "Mô tả màu có 2 phiên bản (VIE_01 ngắn, VIE_03 mới) — kit lấy VIE_03, đúng chưa?",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Lettering 'GlOW Tint' chỉ có bản 497 px (smart object vector) — có file vector/AI gốc để in lớn không?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Ảnh người mẫu chỉ có trong trang render / smart object — có ảnh gốc dùng cho KV mới không?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "APPROVED_Q10",
+   "question": "[Q10] BBIA Glow Tint có 2 hệ nhận diện core trên SSD (2025 THE NEW GLOW trắng/xanh băng vs bản 3 màu mới hồng đất): chốt bản nào làm chuẩn core mặc định? (Đề xuất mặc định: Chọn bản 2025 THE NEW GLOW trắng/xanh băng mới nhất làm chuẩn core.)",
+   "decision": "Đã chốt (26/11/2026): Chọn bản 2025 THE NEW GLOW (trắng/xanh băng) mới nhất làm hệ nhận diện core mặc định cho BBIA Glow Tint.",
+   "source": "Chủ duyệt 26/11/2026 (Q10)"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Glow Tint): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Hai lettering PNG: 'THE NEW GLOW' didone nâu đen #231916 (bản 2025) và 'GlOW Tint' serif mảnh có chữ l thường .",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #AE2538 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Glow Tint): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Glow Tint): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Glow Tint): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

@@ -1,0 +1,3368 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "og_cafe_in",
+ "name": "Cafe;in Edition",
+ "aliases": [
+  "Cafe;in Edition",
+  "Café;in Edition",
+  "CAFÉ;IN EDITION",
+  "cafein",
+  "cafe in",
+  "cafe;in",
+  "BBIA Cafe;in",
+  "13 Latte Syrup",
+  "14 Maple Syrup",
+  "15 Espresso Syrup",
+  "Latte Syrup",
+  "Maple Syrup",
+  "Espresso Syrup",
+  "#13",
+  "#14",
+  "#15",
+  "카페인 에디션",
+  "BBIA Last Velvet Tint Cafe;in",
+  "Last Velvet Tint Café;in",
+  "LVT Cafe;in",
+  "son kem nhung BBIA Café;in",
+  "Son kem nhung lì Last Velvet Tint",
+  "V55 Cream Shot",
+  "V56 Double Shot",
+  "Cream Shot",
+  "Double Shot",
+  "V55",
+  "V56",
+  "Nâu cam sữa",
+  "Nâu cà phê đậm đà",
+  "BBIA Ready To Wear Eye Palette Cafe;in",
+  "RTW Eye Palette 10",
+  "Ready To Wear Eye Palette 10 Custom Coffee",
+  "10 Custom Coffee",
+  "Custom Coffee",
+  "Coffee Brown Palette",
+  "bảng phấn mắt 6 ô BBIA Café;in",
+  "Bảng Phấn Mắt 6 ô Custom Coffee",
+  "Latte",
+  "Vanilla",
+  "Cinnamon",
+  "Mocha",
+  "Caramel",
+  "Espresso",
+  "BBIA Last Auto Gel Eyeliner Cafe;in",
+  "Last Auto Gel Eyeliner Café;in",
+  "kẻ mắt gel BBIA Café;in",
+  "Kẻ mắt dạng gel Last Auto",
+  "25 Milk Beige",
+  "26 Maple Beige",
+  "27 Mocha Burn",
+  "Milk Beige",
+  "Maple Beige",
+  "Mocha Burn",
+  "Be Sữa Tươi",
+  "Be Maple Ấm",
+  "Nâu Mocha Trầm",
+  "#25",
+  "#26",
+  "#27",
+  "#10",
+  "Decaffeine Look",
+  "Signature Latte Look",
+  "Double Shot Look",
+  "Daily Latte Mood",
+  "cafe in eyeliner",
+  "cafein palette"
+ ],
+ "applies_to_lines": [
+  "og",
+  "lvt",
+  "rtwep",
+  "lage"
+ ],
+ "shades": [
+  {
+   "line": "og",
+   "code": "13",
+   "name": "Latte Syrup",
+   "hex": "#BB9084",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[13]"
+  },
+  {
+   "line": "og",
+   "code": "14",
+   "name": "Maple Syrup",
+   "hex": "#C28E7E",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[14]"
+  },
+  {
+   "line": "og",
+   "code": "15",
+   "name": "Espresso Syrup",
+   "hex": "#AA877C",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[15]"
+  },
+  {
+   "line": "lvt",
+   "code": "V55",
+   "name": "Cream Shot",
+   "hex": "#BB7B69",
+   "hex_from": "research/BBIA/bbia_last_velvet_tint/facts.json shades[V55]",
+   "desc_vi": "Nâu ấm pha một giọt kem dịu nhẹ",
+   "desc_from": "BBIA_Last_Velvet_Tint_Cafe_in_Edition_Description_VIE_VN_CAFEIN_all_181b5b / (VN)CAFÉIN_Last_Velvet_Tint / 컬러차트 / COLOR CHART / #13 / txt / Nâu ấm pha một giọt kem dịu nhẹ @bbox[545, 10140, 916, 10167]"
+  },
+  {
+   "line": "lvt",
+   "code": "V56",
+   "name": "Double Shot",
+   "hex": "#C07062",
+   "hex_from": "research/BBIA/bbia_last_velvet_tint/facts.json shades[V56]",
+   "desc_vi": "Nâu trầm pha thêm chút hồng trầm",
+   "desc_from": "BBIA_Last_Velvet_Tint_Cafe_in_Edition_Description_VIE_VN_CAFEIN_all_181b5b / (VN)CAFÉIN_Last_Velvet_Tint / 컬러차트 / COLOR CHART / #14 / txt / Nâu trầm pha thêm chút hồng trầm @bbox[546, 10446, 934, 10473]"
+  },
+  {
+   "line": "rtwep",
+   "code": "10",
+   "name": "Custom Coffee",
+   "hex": "#EACBB3",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[10]",
+   "desc_vi": "Từ sắc milky mềm mại đến nâu espresso trầm ấm — Coffee Brown Palette",
+   "desc_from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 컬러차트 / 상단_txt / Từ sắc milky mềm mại đến nâu espresso trầm ấm @bbox[276, 7529, 724, 7620]",
+   "pans": [
+    "#01 Latte",
+    "#02 Vanilla",
+    "#03 Cinnamon",
+    "#04 Mocha",
+    "#05 Caramel",
+    "#06 Espresso"
+   ],
+   "pans_from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 컬러차트 / COLOR CHART / all / #01 / txt / #01 Latte @bbox[547, 9921, 682, 9940] … #06 @y11436"
+  },
+  {
+   "line": "lage",
+   "code": "25",
+   "name": "Milk Beige",
+   "hex": "#F9F5F1",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[25]",
+   "desc_vi": "Be Sữa Tươi",
+   "desc_from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / Daily Latte Mood / COLOR CHART / COLOR CHART / #13 / txt / 25 Milk Beige Be Sữa Tươi @bbox[546, 6023, 741, 6075]"
+  },
+  {
+   "line": "lage",
+   "code": "26",
+   "name": "Maple Beige",
+   "hex": "#D5A8A0",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[26]",
+   "desc_vi": "Be Maple Ấm",
+   "desc_from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / Daily Latte Mood / COLOR CHART / COLOR CHART / #14 / txt / 26 Maple Beige Be Maple Ấm @bbox[546, 6326, 770, 6382]"
+  },
+  {
+   "line": "lage",
+   "code": "27",
+   "name": "Mocha Burn",
+   "hex": "#B89D92",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[27]",
+   "desc_vi": "Nâu Mocha Trầm",
+   "desc_from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / Daily Latte Mood / COLOR CHART / COLOR CHART / #02 / txt / 27 Mocha Burn Nâu Mocha Trầm @bbox[546, 6624, 772, 6676]"
+  }
+ ],
+ "story": "Café;in Edition là BST nâu cà phê Thu – Đông 2025 của Over Glaze, chỉ có tại BBIA: ba sắc Latte, Maple, Espresso như một tách cà phê cho đôi môi. Trang thiết kế đọc như một quán cà phê buổi sáng — nền kem ấm, chữ nâu espresso, hạt cà phê, cốc giấy, thanh 'Caffeine → Charge' và thẻ 'mức độ rang'. Edition mở rộng sang 3 dòng khác cùng hệ cà phê: Last Velvet Tint (V55 Cream Shot, V56 Double Shot), Ready To Wear Eye Palette 10 Custom Coffee (6 ô Latte → Espresso) và Last Auto Gel Eyeliner (25 Milk Beige, 26 Maple Beige, 27 Mocha Burn) — cùng nền kem, nâu espresso #804C3B, script Birthstone và chân trang 'CAFÉ;IN EDITION · BBIA · Phối màu độc quyền bởi BBIA'.",
+ "mood_keywords": [
+  "Buổi sáng quán cà phê",
+  "Nâu espresso trên nền kem ấm",
+  "#DailyMood",
+  "cấp độ rang cà phê",
+  "Nạp năng lượng caffeine",
+  "Thu–Đông ấm áp",
+  "Cốc giấy màu be và hạt cà phê",
+  "Bảng màu nâu cà phê",
+  "Từ latte đến espresso",
+  "Cảm hứng latte hằng ngày"
+ ],
+ "signature": [
+  "Wordmark 2 dòng CAFÉ;IN / EDITION dùng font Univers Black Extended màu nâu espresso #804C3B, căn sát góc trên trái trên nền ảnh kem ấm (#E6E2D9).",
+  "Dải băng màu nâu espresso #804D3C tràn ngang toàn khung (cao ≈73 px ở khổ rộng 1000 px) có logo BBIA trắng căn giữa, khép lại phần hero.",
+  "Ngôn ngữ cà phê dưới dạng giao diện UI: thẻ Roasting Level kèm tab dọc màu nâu 'Độc quyền', thanh trượt Caffeine → Charge với nút kéo hình ly giấy, và 1/2/3 hạt cà phê đánh số cho các trang POINT.",
+  "Thin Birthstone script captions in brown (#15 Espresso Syrup, Caffeine, Charge, Mức độ rang) beside heavy extended sans titles",
+  "Các vệt swatch bóng xếp chồng chéo kèm tên màu chữ viết tay; trên các ô ảnh môi gắn pill 'NEW' nâu hoặc pill 'BEST' trắng.",
+  "Đạo cụ: ly cà phê giấy, hạt cà phê, sách, kính mắt, áo sơ mi kem và vải satin nâu; người mẫu dưới ánh sáng ban ngày dịu nhẹ",
+  "Same Café;in system on every line page: cream/greige ground, POINT 01–03 with bean icons, espresso #804C3B accents, Birthstone script footer row",
+  "Bảng mắt: tiêu đề sans mở rộng '#10 Custom Coffee' phía trên hình bầu dục nâu 'NEW COLOR'; 6 ô màu đặt tên theo đồ uống cà phê (#01 Latte … #06 Espresso) trình bày theo lưới swatch 2×3 có tên trên từng ô, kèm 3 công thức 'Look' (Decaffeine / Signature Latte / Double Shot), mỗi công thức phối 3 ô màu.",
+  "Chì kẻ mắt gel: cụm 'BỘ MÀU MỚI' kèm ảnh tĩnh vật tách cà phê; mỗi hàng màu gồm ô cận cảnh mắt + pill NEW + mã màu + tên tiếng Việt + nét vẽ uốn lượn của chì kẻ; lưới 4 công dụng đánh số bằng chấm tròn nâu; dải nâu '26 MÀU | KẺ MẮT ĐA NĂNG' đặt trên nền tĩnh vật giấy có chữ 'BBIA' viết bằng chì kẻ mắt.",
+  "Velvet tint: dùng cùng bố cục với trang Over Glaze (ô ảnh môi kèm nhãn NEW + tên màu + mô tả, thanh Cấp độ rang) với tiêu đề LAST VELVET TINT."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1",
+   "what": "Only source of this edition (1000×23697 PSB): hero, #Shade card, swatches, color chart, lip tiles, POINT 01–03, Notice, outro. All fonts, sizes and layer paths below."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Description/BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN__FULL.psb",
+   "what": "original PSB (read only); psd-tools exports of lettering and elements"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/",
+   "what": "bottle cut-outs and gloss smear textures for 13/14/15"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Concept Shot/",
+   "what": "cafein_01–06, Model_cafein_01/02 — props and light (not copied)"
+  },
+  {
+   "file": "research/BBIA/bbia_over_glaze/facts.json",
+   "what": "collection and shade names, hexes"
+  },
+  {
+   "file": "research/BBIA/bbia_over_glaze/dossier.md",
+   "what": "v1 notes (pill colours, chart axes, footer)"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Velvet_Tint_Cafe_in_Edition_Description_VIE_VN_CAFEIN_all_181b5b",
+   "what": "Last Velvet Tint Café;in Description 1000×26316: intro, Cấp độ rang, Decaffeine Look, LAST VELVET TINT, MÀU SẮC MỚI, V55/V56 tiles, POINT 01–03, colour chart"
+  },
+  {
+   "file": "research/_psd/BBIA/IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542",
+   "what": "Ready To Wear Eye Palette Café;in Description 1000×34473: intro, Roasting Level, #10 Custom Coffee, pan list #01–#06, POINT 01–03 (Look 1–3, MATTE/GLITTER), colour chart, 2×3 pan swatch grids; some intro lines still Korean"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819",
+   "what": "Last Auto Gel Eyeliner Café;in Description 1000×28274: Decaffeine Look, BỘ MÀU MỚI, Daily Latte Mood, shade rows 25–27, POINT 01–03, 26 MÀU band, colour chart"
+  },
+  {
+   "file": "SYNDICATION/BBIA/BBIA Last Velvet Tint/Nukki/ · BBIA Ready To Wear Eye Palette/Nukki/ · BBIA Last Auto Gel Eyeliner/Nukki/",
+   "what": "cut-outs of V55/V56, 10 Custom Coffee (+6 pan swatches), 25/26/27 (+ squiggles)"
+  },
+  {
+   "file": "research/BBIA/bbia_last_velvet_tint/facts.json · bbia_ready_to_wear_eye_palette/facts.json · bbia_last_auto_gel_eyeliner/facts.json",
+   "what": "shade codes, names, hexes"
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "what": "VN product types for aliases (Son kem nhung lì, Bảng Phấn Mắt 6 ô, Kẻ mắt dạng gel)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#E6E2D9",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / preview.jpg pixel sample intro y 0–1800 (Background photo)",
+   "use": "Nền kem hero; nền trang mặc định"
+  },
+  {
+   "role": "nền",
+   "hex": "#DED5CC",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / preview.jpg pixel sample section y≈2000–5400",
+   "use": "các phần màu be ấm; đáy dải gradient"
+  },
+  {
+   "role": "nền",
+   "hex": "#DDDDDB",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / preview.jpg pixel sample section y≈7400–9500",
+   "use": "Section xám lạnh"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCD5CD",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / preview.jpg pixel sample section y≈9500–11500",
+   "use": "Section sản phẩm"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4EFEA",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / preview.jpg pixel sample color chart card y≈11650–12700",
+   "use": "Thẻ COLOR CHART"
+  },
+  {
+   "role": "nền",
+   "hex": "#E9E4DE",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / preview.jpg pixel sample POINT 01 y≈16900–18500",
+   "use": "Nền trang POINT"
+  },
+  {
+   "role": "nền",
+   "hex": "#F2EEE3",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / preview.jpg pixel sample Notice y≈21300–22200",
+   "use": "Trang lưu ý (Notice)"
+  },
+  {
+   "role": "nền",
+   "hex": "#E9E5DC",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / preview.jpg pixel sample outro y≈22300–23600",
+   "use": "phần kết (outro)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#804D3C",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 인트로 / 띠 (band, 1004×73)",
+   "use": "Dải tràn ngang, thẻ pill, tab"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#804C3B",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 인트로 / txt / CAFÉ;IN EDITION @bbox[59, 206, 677, 426]",
+   "use": "wordmark, tên màu, nhãn POINT, chữ nhấn mạnh, caption chữ viết tay"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2D2D2D",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 제품소구 / 상단_txt / 상단_txt / Over Glaze @bbox[254, 2065, 746, 2114]",
+   "use": "Tiêu đề OVER GLAZE và thân bài"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#764C46",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / #Shade / 컨텐츠 / 발색 / #15 Espresso Syrup Nâu Espresso @bbox[88, 6245, 418, 6312]",
+   "use": "Nhãn thẻ màu, ngôi sao nét viền"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#643C39",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / POINT 01 / #15 Espresso Syrup @bbox[349, 18416, 519, 18472]",
+   "use": "Chú thích chữ script màu espresso đậm nhất"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5E5B5A",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 컬러차트 / COLOR CHART / color chart / 표 / LINE / 차트 / SÁNG @bbox[469, 11746, 531, 11763]",
+   "use": "Nhãn trục biểu đồ"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#BB9084",
+   "from": "facts.json 13 Latte Syrup",
+   "use": "Chip màu shade"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C28E7E",
+   "from": "facts.json 14 Maple Syrup",
+   "use": "Chip màu shade"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#AA877C",
+   "from": "facts.json 15 Espresso Syrup",
+   "use": "Chip màu shade"
+  },
+  {
+   "role": "Nhãn look / dấu chấm dẫn",
+   "hex": "#966B5E",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / POINT 02 / look 01 / txt / Decaffeine Look········· @bbox[475, 14745, 779, 14769] (leader run) + BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / 룩북 / LOOK 1 / txt / Decaffeine Look @bbox[672, 1416, 907, 1435]",
+   "use": "Màu nâu phụ cho tên look và đường chấm dẫn"
+  },
+  {
+   "role": "Nhãn ô phấn (ô sáng)",
+   "hex": "#111111",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 컬러차트 / 발색_all / 10 커스텀 커피 / 라떼 / Latte Nền sữa mịn màng,mềm mại như lớp milk foam   @bbox[99, 19686, 433, 19786]",
+   "use": "tên ô phấn trên ô Latte/Vanilla; chữ trắng #FFFFFF trên các ô từ Cinnamon → Espresso"
+  },
+  {
+   "role": "chú thích gợi ý sử dụng",
+   "hex": "#141414",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / POINT 01 / 포인트1 / 01 / Bọng mắt cười ánh đào @bbox[118, 7671, 428, 7697]",
+   "use": "Chú thích in hoa phía trên ảnh hướng dẫn kẻ mắt"
+  },
+  {
+   "role": "tên màu tiếng Việt (cỡ nhỏ)",
+   "hex": "#252525",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / POINT 01 / 포인트1 / 02 / Be Maple Ấm Nâu Mocha Trầm @bbox[586, 8049, 771, 8121]",
+   "use": "Tên màu tiếng Việt đặt cạnh chấm mã màu"
+  },
+  {
+   "role": "nền trang bảng màu",
+   "hex": "#E5E2DD",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / preview.jpg pixel sample x30 y12000 (also BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 x40 y6900)",
+   "use": "nền trơn của trang nội dung bảng màu / kẻ mắt"
+  },
+  {
+   "role": "Nền mục màu mới",
+   "hex": "#D8CBBC",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / preview.jpg pixel sample x500 y7200",
+   "use": "nền xám be ấm sau '#10 Custom Coffee'"
+  },
+  {
+   "role": "Thanh Before/After kẻ mắt",
+   "hex": "#966B5C",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / preview.jpg pixel sample x500 y10000 (POINT 02 bar)",
+   "use": "Thanh tiến trình nâu dưới ảnh mắt trước/sau"
+  },
+  {
+   "role": "dải màu chì kẻ",
+   "hex": "#804D3C",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / 제품컷 / 바 / 사각형 6 복사 3 @bbox[-20, 14595, 1020, 14697] (export fill sample #804C3B; preview #804D3C)",
+   "use": "Dải tràn ngang có đầu bo trắng ở hai bên"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "page_cream_to_beige (template)",
+   "stops": [
+    [
+     "#E6E2D9",
+     0
+    ],
+    [
+     "#E6E2D9",
+     60
+    ],
+    [
+     "#DED5CC",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / preview.jpg pixel sample hero top vs section y≈2000 (two flat samples; the source has no gradient layer)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập (chữ nghệ thuật)",
+   "font_original": "UniversLTStd-BlackEx",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 140.4,
+   "tracking": -50,
+   "leading": 0.77,
+   "case": "upper",
+   "color": "#804C3B",
+   "effects": "none; live type in the PSD, shipped as PNG; nearest kit font SVN-Univers Extended Black; secondary line(s) of the same role at 97.2 px (at 1080)",
+   "sample": "CAFÉ;IN / EDITION",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 인트로 / txt / CAFÉ;IN EDITION @bbox[59, 206, 677, 426]"
+  },
+  {
+   "role": "Dòng dẫn hero",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.2,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "hashtag run in #804C3B",
+   "sample": "Khi bạn cần một liều caffeine để khơi lại năng lượng, … #DailyMood",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 인트로 / txt / Khi bạn cần một liều caffeine để khơi lại năng lượng, một ngụm  @bbox[58, 95, 913, 159]"
+  },
+  {
+   "role": "Tên sản phẩm",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -25,
+   "leading": 0.92,
+   "case": "upper",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Over Glaze",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 제품소구 / 상단_txt / 상단_txt / Over Glaze @bbox[254, 2065, 746, 2114]"
+  },
+  {
+   "role": "Phụ đề / nội dung chính",
+   "font_original": "Pretendard-Regular + Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.29,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "emphasis run Pretendard-Bold #804C3B (→ Be Vietnam Pro Bold)",
+   "sample": "Café;in Edition Thu - Đông 2025 / BST độc quyền – Chỉ có tại BBIA",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 제품소구 / 상단_txt / 상단_txt / Café;in Edition Thu - Đông 2025 BST độc quyền – Chỉ có tại BBIA @bbox[260, 2158, 744, 2237]"
+  },
+  {
+   "role": "Tên màu (hero / mục chính)",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -25,
+   "leading": 0.78,
+   "case": "title",
+   "color": "#804C3B",
+   "effects": "none",
+   "sample": "#15 Espresso Syrup",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / 인트로 / #15 Espresso Syrup @bbox[271, 2420, 730, 2458]"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54.0,
+   "tracking": -25,
+   "leading": 0.8,
+   "case": "title",
+   "color": "#804C3B",
+   "effects": "none",
+   "sample": "#Shade",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / #Shade / txt / #Shade @bbox[395, 5621, 606, 5659]"
+  },
+  {
+   "role": "Tiêu đề phụ của mục (tiếng Anh)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -25,
+   "leading": 1.33,
+   "case": "title",
+   "color": "#804C3B",
+   "effects": "none",
+   "sample": "Espresso Coffee Glaze",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / #Shade / txt / Espresso Coffee Glaze @bbox[303, 5764, 697, 5792]"
+  },
+  {
+   "role": "Chú thích kiểu viết tay (script)",
+   "font_original": "Birthstone-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": 0.88,
+   "case": "title",
+   "color": "#804C3B",
+   "effects": "Birthstone has no full VN in the kit; DFVN Indulge Script is the VN substitute; secondary line(s) of the same role at 27.0 px, 21.6 px (at 1080)",
+   "sample": "Caffeine · #15 Espresso Syrup · Mức độ rang",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / #Shade / 발색 / Caffeine @bbox[70, 7270, 142, 7297] ; BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / #Shade / 컨텐츠 / 박스 / Roasting Level / Mức độ rang @bbox[593, 6107, 665, 6126]"
+  },
+  {
+   "role": "Chú thích vệt swatch",
+   "font_original": "Birthstone-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 10,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#804C3B",
+   "effects": "#15 caption in #643C39",
+   "sample": "#13 Latte Syrup",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / POINT 01 / #13 Latte Syrup  @bbox[195, 17354, 291, 17469]"
+  },
+  {
+   "role": "Nhãn tab (thẻ màu)",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24.8,
+   "tracking": -25,
+   "leading": 1.74,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "white on brown vertical tab",
+   "sample": "Độc quyền",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / #Shade / 컨텐츠 / 박스 / Độc quyền @bbox[885, 5977, 908, 6118]"
+  },
+  {
+   "role": "Nhãn thẻ màu",
+   "font_original": "SVN-UniversExtended-Bold + SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -50,
+   "leading": 1.33,
+   "case": "title",
+   "color": "#764C46",
+   "effects": "second line Regular 27, tracking 0; secondary line(s) of the same role at 29.2 px (at 1080)",
+   "sample": "#15 Espresso Syrup / Nâu Espresso",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / #Shade / 컨텐츠 / 발색 / #15 Espresso Syrup Nâu Espresso @bbox[88, 6245, 418, 6312]"
+  },
+  {
+   "role": "Nhãn ô màu son môi",
+   "font_original": "SVN-UniversExtended-Bold + SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#2D2D2D",
+   "effects": "VN descriptor line Regular 23; secondary line(s) of the same role at 24.8 px (at 1080)",
+   "sample": "#15 Espresso Syrup / Nâu Espresso",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 컬러차트 / COLOR CHART / 발색_all / #15 / txt / #15 Espresso Syrup Nâu Espresso @bbox[536, 13039, 822, 13092]"
+  },
+  {
+   "role": "Mô tả ô màu son môi",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": -50,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Sắc nâu Espresso trầm sâu, đậm hương…",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 컬러차트 / COLOR CHART / 발색_all / #15 / txt / Sắc nâu Espresso trầm sâu, đậm hương cà phê    @bbox[535, 13117, 809, 13174]"
+  },
+  {
+   "role": "Nhãn pill NEW",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": 0,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "white on brown pill",
+   "sample": "NEW",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 컬러차트 / COLOR CHART / 발색_all / #13 / new_엠블럼 / NEW @bbox[110, 13275, 169, 13290]"
+  },
+  {
+   "role": "Nhãn pill BEST",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.7,
+   "tracking": 0,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#804C3B",
+   "effects": "brown on white pill",
+   "sample": "BEST",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 컬러차트 / COLOR CHART / 발색_all / #02 / new_엠블럼 / BEST @bbox[530, 13742, 592, 13757]"
+  },
+  {
+   "role": "Chữ trên sticker",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -25,
+   "leading": 0.77,
+   "case": "sentence",
+   "color": "#804C3B",
+   "effects": "die-cut sticker look: outer stroke in cream, see open",
+   "sample": "Độc quyền",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 컬러차트 / COLOR CHART / 발색_all / #15 / txt / Độc quyền @bbox[534, 12979, 675, 13009]"
+  },
+  {
+   "role": "Nhãn POINT",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.71,
+   "case": "upper",
+   "color": "#804C3B",
+   "effects": "none",
+   "sample": "POINT 01",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / POINT 01 / POINT 01 @bbox[409, 17034, 592, 17060]"
+  },
+  {
+   "role": "Tiêu đề chính POINT",
+   "font_original": "Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 59.4,
+   "tracking": 0,
+   "leading": 1.09,
+   "case": "upper",
+   "color": "#2D2D2D",
+   "effects": "POINT 02 uses leading 70",
+   "sample": "#Espresso Brown Color",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / POINT 01 / #Espresso Brown Color @bbox[129, 17196, 875, 17237]"
+  },
+  {
+   "role": "Dòng phụ POINT",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -10,
+   "leading": 1.71,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Sắc thái trầm lắng, gợi cảm.",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / POINT 01 / Sắc thái trầm lắng, gợi cảm. @bbox[291, 17133, 709, 17170]"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": 2.0,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "15 màu / 4.5g",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 제품소구 / 상단_txt / 15 màu / 4.5g @bbox[413, 7707, 586, 7737]"
+  },
+  {
+   "role": "Tiêu đề bảng màu / biểu đồ",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48.6,
+   "tracking": -25,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "COLOR CHART",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 컬러차트 / COLOR CHART / color chart / COLOR CHART @bbox[302, 11615, 698, 11649]"
+  },
+  {
+   "role": "Trục biểu đồ / bảng màu",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 19.4,
+   "tracking": 0,
+   "leading": 2.15,
+   "case": "upper",
+   "color": "#5E5B5A",
+   "effects": "none",
+   "sample": "SÁNG · TỐI · ẤM · LẠNH",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 컬러차트 / COLOR CHART / color chart / 표 / LINE / 차트 / SÁNG @bbox[469, 11746, 531, 11763]"
+  },
+  {
+   "role": "Nhãn shade trên bảng màu",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 17.3,
+   "tracking": -25,
+   "leading": 1.12,
+   "case": "title",
+   "color": "#111111",
+   "effects": "none",
+   "sample": "01 Peach Syrup",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 컬러차트 / COLOR CHART / color chart / 표 / COLOR / 01 / 01 Peach Syrup @bbox[386, 11851, 491, 11867]"
+  },
+  {
+   "role": "Nhãn siêu nhỏ cho swatch",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 17.3,
+   "tracking": -50,
+   "leading": 1.56,
+   "case": "title",
+   "color": "#643C3A",
+   "effects": "none",
+   "sample": "#15 Espresso Syrup",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / POINT 02 / #15 Espresso Syrup @bbox[749, 19693, 921, 19708]"
+  },
+  {
+   "role": "Tiêu đề lưu ý",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54.0,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#804C3B",
+   "effects": "none",
+   "sample": "Notice",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / Notice / Notice @bbox[70, 21338, 290, 21376]"
+  },
+  {
+   "role": "Chữ script chân trang",
+   "font_original": "Birthstone-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.5,
+   "tracking": -10,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#804C3B",
+   "effects": "group 하단_txt carries a ColorOverlay that renders it charcoal #2D2D2D in the export — see open; secondary line(s) of the same role at 37.7 px (at 1080)",
+   "sample": "CAFÉ;IN EDITION · BBIA · Phối màu độc quyền bởi BBIA",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / 인트로 / 하단_txt / CAFÉ;IN EDITION @bbox[70, 5388, 171, 5405] ; BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / 인트로 / 하단_txt / 삐아 / BBIA @bbox[469, 5385, 529, 5405]"
+  },
+  {
+   "role": "Tiêu đề sản phẩm son tint",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -50,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "LAST VELVET TINT",
+   "from": "BBIA_Last_Velvet_Tint_Cafe_in_Edition_Description_VIE_VN_CAFEIN_all_181b5b / (VN)CAFÉIN_Last_Velvet_Tint / 본품소구 / 상단_txt / LAST VELVET TINT @bbox[182, 5788, 815, 5833]"
+  },
+  {
+   "role": "Tên màu trên ô son tint",
+   "font_original": "UniversLTStd-BoldEx + Pretendard-Regular",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "as is",
+   "color": "#2D2D2D",
+   "effects": "descriptor line in Be Vietnam Pro Regular, tracking 0; secondary line(s) of the same role at 27.0 px (at 1080)",
+   "sample": "V55 Cream Shot / Nâu ấm pha một giọt kem dịu nhẹ",
+   "from": "BBIA_Last_Velvet_Tint_Cafe_in_Edition_Description_VIE_VN_CAFEIN_all_181b5b / (VN)CAFÉIN_Last_Velvet_Tint / 컬러차트 / COLOR CHART / #13 / txt / V55 Cream Shot  @bbox[544, 10093, 785, 10112]"
+  },
+  {
+   "role": "Nhãn mức độ rang",
+   "font_original": "Birthstone-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -10,
+   "leading": 0.9,
+   "case": "as is",
+   "color": "#804C3B",
+   "effects": "Birthstone has no full VN in the kit; DFVN Indulge Script stands in",
+   "sample": "Cấp độ rang",
+   "from": "BBIA_Last_Velvet_Tint_Cafe_in_Edition_Description_VIE_VN_CAFEIN_all_181b5b / (VN)CAFÉIN_Last_Velvet_Tint / 제품컷 / Cấp độ rang @bbox[59, 3625, 182, 3657]"
+  },
+  {
+   "role": "Tiêu đề sản phẩm bảng màu",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -25,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#2D2D2D",
+   "effects": "two lines centred",
+   "sample": "READY TO WEAR / EYE PALETTE",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 본품소구 / 상단_txt / READY TO WEAR EYE PALETTE @bbox[167, 5789, 835, 5912]"
+  },
+  {
+   "role": "Chữ 'NEW COLOR' trong khung oval bảng màu",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.3,
+   "tracking": -50,
+   "leading": 1.19,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "white on element pill_new_color_blank (#804C3B oval 283×63 at 1000)",
+   "sample": "NEW COLOR",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 컬러차트 / 상단_txt / new_엠블럼 / NEW COLOR @bbox[393, 7334, 609, 7356]"
+  },
+  {
+   "role": "Tiêu đề màu bảng palette",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -25,
+   "leading": 0.92,
+   "case": "as is",
+   "color": "#804C3B",
+   "effects": "'#' glyph set at 55 px (59.4 at 1080) with tracking −125",
+   "sample": "#10 Custom Coffee",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 컬러차트 / 상단_txt / #10 Custom Coffee @bbox[152, 7401, 849, 7450]"
+  },
+  {
+   "role": "Phụ đề bảng màu",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -25,
+   "leading": 1.25,
+   "case": "as is",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Từ sắc milky mềm mại / đến nâu espresso trầm ấm",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 컬러차트 / 상단_txt / Từ sắc milky mềm mại đến nâu espresso trầm ấm @bbox[276, 7529, 724, 7620]"
+  },
+  {
+   "role": "Chữ phụ nhấn mạnh bảng màu",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54.0,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "as is",
+   "color": "#804C3B",
+   "effects": "none",
+   "sample": "Coffee Brown Palette",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 컬러차트 / 상단_txt / Coffee Brown Palette @bbox[267, 7648, 733, 7686]"
+  },
+  {
+   "role": "Tên ô màu (danh sách)",
+   "font_original": "UniversLTStd-BoldEx + Pretendard-Regular",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "as is",
+   "color": "#2D2D2D",
+   "effects": "descriptor in Be Vietnam Pro Regular, leading 30–33; secondary line(s) of the same role at 27.0 px (at 1080)",
+   "sample": "#01 Latte / Nền sữa mịn màng, mềm mại như lớp milk foam.",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 컬러차트 / COLOR CHART / all / #01 / txt / #01 Latte @bbox[547, 9921, 682, 9940]"
+  },
+  {
+   "role": "Nhãn ô màu dạng tile",
+   "font_original": "UniversLTStd-Ex + Pretendard-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -25,
+   "leading": 1.32,
+   "case": "as is",
+   "color": "#111111",
+   "effects": "#111111 on Latte/Vanilla, #FFFFFF on Cinnamon/Mocha/Caramel/Espresso; descriptor in Be Vietnam Pro Regular; secondary line(s) of the same role at 25.9 px (at 1080)",
+   "sample": "Latte / Nền sữa mịn màng",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 컬러차트 / 발색_all / 10 커스텀 커피 / 라떼 / Latte Nền sữa mịn màng,mềm mại như lớp milk foam   @bbox[99, 19686, 433, 19786]"
+  },
+  {
+   "role": "Tiêu đề công thức look",
+   "font_original": "Pretendard-SemiBold + Birthstone-Regular",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": 2.0,
+   "case": "as is",
+   "color": "#804C3B",
+   "effects": "dotted leader in DFVN Indulge Script #966B5E",
+   "sample": "Decaffeine Look·········",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / POINT 02 / look 01 / txt / Decaffeine Look········· @bbox[475, 14745, 779, 14769]"
+  },
+  {
+   "role": "Thẻ tag look (chữ viết tay)",
+   "font_original": "Birthstone-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 10,
+   "leading": 0.75,
+   "case": "as is",
+   "color": "#804C3B",
+   "effects": "inside a thin brown outline oval",
+   "sample": "Look1",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / POINT 02 / look 01 / txt / look01 / Look1 @bbox[815, 14747, 882, 14770]"
+  },
+  {
+   "role": "Danh sách ô màu của look",
+   "font_original": "Birthstone-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": 10,
+   "leading": 1.5,
+   "case": "as is",
+   "color": "#804C3B",
+   "effects": "none",
+   "sample": "01 Latte / 02 Vanilla / 03 Cinnamon",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / POINT 02 / look 01 / txt / 01 Latte 02 Vanilla 03 Cinnamon @bbox[682, 14921, 763, 14993]"
+  },
+  {
+   "role": "Mô tả look",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23.8,
+   "tracking": -10,
+   "leading": 1.14,
+   "case": "as is",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Tăng cảm giác tươi tắn với những gam beige dịu nhẹ",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / POINT 02 / look 01 / txt / Tăng cảm giác tươi tắn với những gam beige dịu nhẹ @bbox[474, 14795, 901, 14842]"
+  },
+  {
+   "role": "Chip chất liệu",
+   "font_original": "UniversLTStd-BlackEx",
+   "font_kit": "SVN-Univers Extended Black",
+   "font_kit_file": "fonts/SVN-Univers Extended Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -50,
+   "leading": 1.03,
+   "case": "upper",
+   "color": "#804C3B",
+   "effects": "inside element material_chip_oval; GLITTER at 28 px",
+   "sample": "MATTE",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / POINT 03 / MATTE / 미니 / MATTE @bbox[108, 16855, 239, 16878]"
+  },
+  {
+   "role": "Tiêu đề màu mới chì kẻ mắt",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -25,
+   "leading": 0.92,
+   "case": "upper",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "BỘ MÀU MỚI",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / NEW COLOR / 상단_txt / bộ màu mới @bbox[243, 1845, 755, 1918]"
+  },
+  {
+   "role": "Tên sản phẩm chì kẻ mắt",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48.6,
+   "tracking": -25,
+   "leading": 1.33,
+   "case": "as is",
+   "color": "#804C3B",
+   "effects": "none",
+   "sample": "Last Auto Gel Eyeliner",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / NEW COLOR / 상단_txt / Last Auto Gel Eyeliner @bbox[213, 1935, 792, 1977]"
+  },
+  {
+   "role": "Hashtag chì kẻ mắt",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": 0,
+   "leading": 1.71,
+   "case": "as is",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "#Basic Color #Daily Liner #Multi-liner",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / NEW COLOR / 상단_txt / #Basic Color #Daily Liner #Multi-liner @bbox[213, 2034, 790, 2067]"
+  },
+  {
+   "role": "Tiêu đề mood chì kẻ mắt",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -25,
+   "leading": 0.92,
+   "case": "as is",
+   "color": "#804C3B",
+   "effects": "none",
+   "sample": "Daily Latte Mood",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / Daily Latte Mood / Daily Latte Mood @bbox[179, 3947, 821, 4006]"
+  },
+  {
+   "role": "Hàng màu chì kẻ",
+   "font_original": "SVN-UniversExtended-Bold + Regular",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "as is",
+   "color": "#2D2D2D",
+   "effects": "Vietnamese name in SVN-Univers Extended Regular, tracking 0, leading 33; secondary line(s) of the same role at 24.8 px (at 1080)",
+   "sample": "25 Milk Beige / Be Sữa Tươi",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / Daily Latte Mood / COLOR CHART / COLOR CHART / #13 / txt / 25 Milk Beige Be Sữa Tươi @bbox[546, 6023, 741, 6075]"
+  },
+  {
+   "role": "Tiêu đề POINT chì kẻ mắt",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48.6,
+   "tracking": 0,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#2D2D2D",
+   "effects": "liner pages use Univers Extended for POINT headlines (Over Glaze uses Pretendard Bold)",
+   "sample": "KẺ MẮT ĐA NĂNG",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / POINT 01 / KẺ MẮT ĐA NĂNG @bbox[250, 7410, 751, 7459]"
+  },
+  {
+   "role": "Tiêu đề phụ POINT chì kẻ mắt",
+   "font_original": "SVN-UniversExtended-Bold + Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.6,
+   "tracking": -10,
+   "leading": 1.25,
+   "case": "as is",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Đa công dụng: Kẻ viền mắt, đổ bóng, bọng mắt cười và nhấn khoé mắt",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / POINT 01 / Đa công dụng: Kẻ viền mắt, đổ bóng, bọng mắt cười và nhấn khoé  @bbox[160, 7495, 840, 7569]"
+  },
+  {
+   "role": "chú thích gợi ý sử dụng",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -30,
+   "leading": null,
+   "case": "upper",
+   "color": "#141414",
+   "effects": "none",
+   "sample": "Bọng mắt cười ánh đào",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / POINT 01 / 포인트1 / 01 / Bọng mắt cười ánh đào @bbox[118, 7671, 428, 7697]"
+  },
+  {
+   "role": "Số mã trên chấm tròn",
+   "font_original": "UniversLTStd-Cn",
+   "font_kit": "Roboto Condensed",
+   "font_kit_file": "fonts/Roboto-Condensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.1,
+   "tracking": -25,
+   "leading": 1.9,
+   "case": "as is",
+   "color": "#FFFFFF",
+   "effects": "white digits in a brown (#804C3B) circle ≈ 30 px; Univers Condensed is not in the kit",
+   "sample": "26",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / POINT 01 / 포인트1 / 02 / 26 @bbox[540, 8049, 561, 8067] (x540)"
+  },
+  {
+   "role": "Tên màu cạnh chấm mã",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -30,
+   "leading": 2.62,
+   "case": "as is",
+   "color": "#252525",
+   "effects": "none",
+   "sample": "Be Maple Ấm / Nâu Mocha Trầm",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / POINT 01 / 포인트1 / 02 / Be Maple Ấm Nâu Mocha Trầm @bbox[586, 8049, 771, 8121]"
+  },
+  {
+   "role": "Nhãn Trước / Sau (Before/After)",
+   "font_original": "Pretendard-Regular / SemiBold",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22.7,
+   "tracking": -15,
+   "leading": 2.86,
+   "case": "upper",
+   "color": "#804C3B",
+   "effects": "After in SemiBold",
+   "sample": "Before · After",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / POINT 02 / 포인트2 / Before @bbox[92, 10032, 168, 10049]"
+  },
+  {
+   "role": "Chữ trên dải băng (in hoa)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26.8,
+   "tracking": 0,
+   "leading": 0.94,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "one label at each end of the #804D3C band, 41 px from the edge",
+   "sample": "26 MÀU · KẺ MẮT ĐA NĂNG",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / 제품컷 / 바 / 26 MÀU @bbox[41, 14632, 154, 14655]"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "cafe_in_edition",
+   "text": "CAFÉ;IN EDITION",
+   "desc": "Hai dòng xếp chồng căn trái: 'CAFÉ;IN' (có dấu sắc trên chữ É, dấu chấm phẩy giữa CAFÉ và IN) nằm trên chữ 'EDITION' cỡ nhỏ hơn (bằng 69% dòng 1). Dùng font Univers Black Extended, tracking rất khít (-50), màu nâu espresso đặc #804C3B, không viền, không đổ bóng, không chất liệu. Đặt ở góc trên bên trái phía trên người mẫu, dưới đoạn dẫn mảnh 2 dòng.",
+   "asset": "assets/og_cafe_in__lettering__cafe_in_edition.webp",
+   "variants": [
+    "assets/og_cafe_in__lettering__cafe_in_edition_outro.webp"
+   ],
+   "font_original": "UniversLTStd-BlackEx 130/90 px, tracking -50, leading 100 cho phần mở đầu \"CAFÉ;IN EDITION\" (file BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1, cụm CAFEIN_Over_Glaze); phần kết 80/60, tracking -25 (cùng file, cụm Outro)",
+   "recipe": "SVN-Univers Extended Black; dòng 1 'CAFÉ;IN' rộng 13 % khung hình (140 px ở khung 1080), dòng 2 'EDITION' cỡ 0.69× dòng 1; tracking -50; khoảng cách dòng 0.77× cỡ dòng 1; tô màu #804C3B; căn trái; không thêm chi tiết khác.",
+   "ai_prompt": "Two-line wordmark 'CAFÉ;IN' above 'EDITION', ultra-black extended grotesque sans (Univers 93 Black Extended), very tight letter spacing, second line about two thirds the size, flush left, flat solid espresso-brown #804C3B, no outline, no shadow, transparent background.",
+   "when": "Hero / cover / outro cho mọi thiết kế Café;in; mỗi layout dùng một lần, đặt góc trên trái (hero) hoặc dưới ảnh bên trái (outro).",
+   "dont": [
+    "Không gõ lại bằng font chữ viết tay (script).",
+    "không đổi sang màu đen hoặc vàng gold",
+    "không căn giữa đè lên khuôn mặt",
+    "Không lược bỏ dấu sắc trên chữ É hoặc dấu chấm phẩy"
+   ],
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 인트로 / txt / CAFÉ;IN EDITION @bbox[59, 206, 677, 426]",
+   "svg": "assets/og_cafe_in__lettering__cafe_in_edition.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#804C3B), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/og_cafe_in__lettering__cafe_in_edition_outro.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "band_bbia",
+   "name": "Dải màu espresso kèm logo BBIA",
+   "type": "divider",
+   "asset": "assets/og_cafe_in__element__band_bbia.webp",
+   "desc": "Dải màu nâu phẳng tràn chiều ngang với wordmark BBIA màu trắng căn giữa — kiểu dải giấy bọc ly cà phê kết thúc ảnh hero",
+   "spec": "1004×73 ở khổ 1000 → toàn chiều rộng × 79 px ở khổ 1080; nền #804D3C; logo BBIA trắng căn giữa, chiếm ≈ 16% chiều rộng dải",
+   "when": "Phía dưới ảnh hero / trang bìa",
+   "placement": "Tràn lề toàn phần, dưới ảnh và phía trên tiêu đề OVER GLAZE",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 인트로 / 띠 @bbox[-2, 1844, 1002, 1917]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "wavy_underline",
+   "name": "Đường gạch chân gợn sóng vẽ tay",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__element__wavy_underline.webp",
+   "desc": "Nét bút lượn sóng mảnh màu nâu.",
+   "spec": "242×15 ở 1000 (261×16 ở 1080), phủ màu #764C46.",
+   "when": "Dưới dòng nhấn mạnh 'Chỉ có tại BBIA'",
+   "placement": "Ngay dưới các từ nhấn mạnh, cùng chiều rộng",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 제품소구 / 상단_txt / 상단_txt / Vector Smart Object @bbox[508, 2238, 750, 2253]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "star_outline",
+   "name": "Ngôi sao lấp lánh nét viền",
+   "type": "icon",
+   "asset": "assets/og_cafe_in__element__star_outline.webp",
+   "desc": "Hình vẽ nguệch ngoạc ngôi sao 4 cánh nét viền nhỏ.",
+   "spec": "31×33 at 1000 (33×36 at 1080), #764C46",
+   "when": "Đi kèm đường gạch chân lượn sóng",
+   "placement": "cuối bên phải cụm chữ gạch chân, nhích lên nhẹ",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 제품소구 / 상단_txt / 상단_txt / Vector Smart Object @bbox[751, 2201, 782, 2234]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "coffee_bean_1",
+   "name": "Icon hạt cà phê ×1",
+   "type": "icon",
+   "asset": "assets/og_cafe_in__element__coffee_bean_1.webp",
+   "desc": "Hạt cà phê rang, màu nâu phẳng #804838.",
+   "spec": "33×35 at 1000 (36×38 at 1080)",
+   "when": "Ký hiệu POINT 01",
+   "placement": "Căn giữa phía trên 'POINT 01'",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / POINT 01 / Vector Smart Object @bbox[483, 16974, 516, 17009]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "coffee_beans_2",
+   "name": "Icon hạt cà phê ×2",
+   "type": "icon",
+   "asset": "assets/og_cafe_in__element__coffee_beans_2.webp",
+   "desc": "Hai hạt cà phê xếp thành hàng ngang.",
+   "spec": "77×35 at 1000",
+   "when": "Ký hiệu POINT 02",
+   "placement": "Căn giữa phía trên 'POINT 02'",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / POINT 02 / 커피콩 @bbox[462, 18818, 539, 18853]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "coffee_beans_3",
+   "name": "Icon hạt cà phê ×3",
+   "type": "icon",
+   "asset": "assets/og_cafe_in__element__coffee_beans_3.webp",
+   "desc": "Ba hạt cà phê xếp thành hàng ngang.",
+   "spec": "119×35 at 1000",
+   "when": "Ký hiệu POINT 03; đồng thời dùng làm chi tiết trang trí nhỏ",
+   "placement": "Căn giữa phía trên 'POINT 03'",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / POINT 03 / 커피콩 @bbox[441, 19946, 560, 19981]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "footer_row",
+   "name": "Hàng chân trang phiên bản",
+   "type": "divider",
+   "asset": "assets/og_cafe_in__element__footer_row.webp",
+   "desc": "one line: script CAFÉ;IN EDITION — oval BBIA stamp — 'Phối màu độc quyền bởi BBIA', thin rules between",
+   "spec": "859×58 @1000; chữ hoa Birthstone 19.9 + logo BBIA oval 34.9; xuất màu than chì (lớp phủ nhóm #2D2D2D)",
+   "when": "Cuối một mục / cuối trang",
+   "placement": "Căn giữa, lề hai bên 7%",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / 인트로 / 하단_txt @bbox[70, 5366, 929, 5424]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "oval_bbia_stamp",
+   "name": "Con dấu BBIA hình bầu dục",
+   "type": "stamp",
+   "asset": "assets/og_cafe_in__element__oval_bbia_stamp.webp",
+   "desc": "thin outlined oval with script BBIA inside, like a café stamp",
+   "spec": "130×58 at 1000",
+   "when": "Phần kết, giữa chân trang",
+   "placement": "Căn giữa trong hàng footer",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / 인트로 / 하단_txt @bbox[70, 5366, 929, 5424] + CAFEIN_Over_Glaze / 에스프레소당 / 인트로 / 하단_txt / 삐아 @bbox[436, 5366, 564, 5424]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_card_roast",
+   "name": "Thẻ màu Roasting Level",
+   "type": "card",
+   "asset": "assets/og_cafe_in__element__shade_card_roast.webp",
+   "desc": "Thẻ bo góc trắng bán trong suốt kiểu thẻ menu quán cà phê: tab dọc màu nâu 'Độc quyền' ở mép trái, chữ viết tay '#15 Espresso Syrup', các hàng 'Mức độ rang / Màu sắc / Bóng / Lì' kèm thanh chấm mức độ.",
+   "spec": "357×392 px @1000 (386×423 px @1080); thẻ tông #EDEAE5 bán trong suốt; tab #804C3B với chữ SVN-Univers Extended Bold 23 px trắng.",
+   "when": "Phần màu, đặt cạnh ảnh cận môi",
+   "placement": "chồng lên mép phải của ảnh môi, căn bằng mép trên",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / #Shade / 컨텐츠 / 박스 @bbox[560, 5933, 917, 6325]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "caffeine_slider",
+   "name": "Thanh trượt Caffeine → Charge",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__element__caffeine_slider.webp",
+   "desc": "Thanh tiến trình dài màu nâu với nút kéo hình sticker ly cà phê giấy, chữ viết tay 'Caffeine' bên trái và 'Charge' bên phải",
+   "spec": "Thanh 862 × 41 px #804D3C, sticker nút trượt ≈84 × 80 px, chú thích Birthstone 30 px #804C3B; tổng cụm 863 × 114 px ở khung 1000.",
+   "when": "Dưới swatch để thể hiện độ sâu / độ đậm màu",
+   "placement": "Toàn chiều rộng nội dung, bên dưới hàng swatch",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 에스프레소당 / #Shade / 발색 @bbox[60, 6476, 938, 7297] + CAFEIN_Over_Glaze / 에스프레소당 / #Shade / 발색 / Rectangle 522 copy @bbox[69, 7215, 931, 7256] + CAFEIN_Over_Glaze / 에스프레소당 / #Shade / 발색 / 스티커_1 @bbox[70, 7187, 154, 7267] + CAFEIN_Over_Glaze / 에스프레소당 / #Shade / 발색 / Caffeine @bbox[70, 7270, 142, 7297] + CAFEIN_Over_Glaze / 에스프레소당 / #Shade / 발색 / Charge @bbox[867, 7270, 929, 7297]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "new_pill",
+   "name": "nhãn pill NEW",
+   "type": "pill",
+   "asset": "assets/og_cafe_in__element__new_pill.webp",
+   "desc": "Viên nang nâu chữ 'NEW' trắng.",
+   "spec": "Hình viên thuốc ≈ 100×42 px tại 1000; nền #804C3B; chữ trắng SVN-Univers Extended Bold 20 px.",
+   "when": "Các ô màu mới (13/14/15)",
+   "placement": "góc trên trái của ô môi hoặc cạnh tên màu",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 컬러차트 / COLOR CHART / 발색_all / #13 / new_엠블럼 @bbox[89, 13259, 191, 13305]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "best_pill",
+   "name": "Nhãn pill BEST",
+   "type": "pill",
+   "asset": "assets/og_cafe_in__element__best_pill.webp",
+   "desc": "Thẻ pill trắng, chữ BEST màu nâu.",
+   "spec": "≈ 100×44 px tại 1000; nền trắng; chữ Univers BoldEx 20.1 px #804C3B.",
+   "when": "Ô Best-seller (theo bố cục nguồn)",
+   "placement": "góc trên trái của ô ảnh môi",
+   "from": "BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / 컬러차트 / COLOR CHART / 발색_all / #02 / new_엠블럼 @bbox[511, 13726, 612, 13773]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "doc_quyen_sticker",
+   "name": "'Độc quyền' die-cut sticker text",
+   "type": "sticker",
+   "asset": "assets/og_cafe_in__element__spec_doc_quyen_sticker.webp",
+   "desc": "Chữ 'Độc quyền' màu nâu có viền kem dày, kiểu sticker cắt bế đặt trên ô ảnh môi.",
+   "spec": "Be Vietnam Pro SemiBold 32 px ở 1080, #804C3B, viền ngoài ≈3 px màu kem (ước tính #FBF5EC) + nét viền mảnh màu nâu ngoài cùng; khung bbox 141×30 px ở 1000 (chữ \"Độc quyền\" trong bảng màu #15 của BBIA Over Glaze Cafe;in Edition, @bbox[534, 12979, 675, 13009]).",
+   "when": "on lip tiles of the 3 Café;in shades",
+   "placement": "Góc trên bên phải ô, cho phép nghiêng nhẹ",
+   "svg": "assets/og_cafe_in__element__spec_doc_quyen_sticker.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "swatch_dieline_sticker",
+   "name": "Sticker swatch cắt bế viền",
+   "type": "sticker",
+   "asset": "assets/og_cafe_in__element__spec_swatch_dieline_sticker.webp",
+   "desc": "Vệt son bóng có đường viền nâu dày 20 px bao quanh, dạng sticker bế viền",
+   "spec": "Viền stroke 20 px #643C3A quanh vệt bôi (BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN_FULL_3689f1 / CAFEIN_Over_Glaze / POINT 01); dùng kèm các file texture PNG",
+   "when": "Các trang POINT",
+   "placement": "các vệt son xếp chồng chéo, mỗi vệt kèm chú thích chữ viết tay",
+   "svg": "assets/og_cafe_in__element__spec_swatch_dieline_sticker.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "color_chart_card",
+   "name": "Thẻ COLOR CHART",
+   "type": "card",
+   "asset": "assets/og_cafe_in__element__spec_color_chart_card.webp",
+   "desc": "Thẻ nền nhạt chứa biểu đồ 2 trục SÁNG/TỐI (dọc) × ẤM/LẠNH (ngang); các chấm màu + nhãn tên; các màu Café;in gắn nhãn NEW và 'Độc quyền'",
+   "spec": "Thẻ nền #F4EFEA; trục đồ thị dùng SVN-Univers Extended Regular 18 px viết hoa #5E5B5A; nhãn Be Vietnam Pro 16 px #111111; pill NEW 15 px.",
+   "when": "Trang bảng màu toàn dòng",
+   "placement": "Căn giữa, chiều rộng 80% (xem refs/og_cafe_in__ref__color_chart.jpg)",
+   "svg": "assets/og_cafe_in__element__spec_color_chart_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "product_13",
+   "name": "Thân chai màu 13",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__product__13_latte_syrup.webp",
+   "desc": "Ảnh cắt nền (Nukki) chai sản phẩm (226×576)",
+   "spec": "Dùng tỷ lệ ≤ 1.2× (ảnh gốc kích thước nhỏ)",
+   "when": "Mọi bố cục",
+   "placement": "Đặt đứng, bộ ba xếp hơi chồng nhẹ",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_13",
+   "name": "Vệt son bóng số 13",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__13_latte_syrup.webp",
+   "desc": "Vệt son bóng tách nền Nukki kèm ánh sáng highlight (1050×1600)",
+   "spec": "Xoay −6° đến −12°, xếp chồng theo đường chéo",
+   "when": "Các bố cục POINT / swatch",
+   "placement": "Bên cạnh hoặc phía sau chai, kèm chú thích chữ viết tay",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_14",
+   "name": "Thân chai màu 14",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__product__14_maple_syrup.webp",
+   "desc": "Ảnh cắt nền (Nukki) chai sản phẩm (226×576)",
+   "spec": "Dùng tỷ lệ ≤ 1.2× (ảnh gốc kích thước nhỏ)",
+   "when": "Mọi bố cục",
+   "placement": "Đặt đứng, bộ ba xếp hơi chồng nhẹ",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_14",
+   "name": "Vệt son bóng số 14",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__14_maple_syrup.webp",
+   "desc": "Vệt son bóng tách nền Nukki kèm ánh sáng highlight (1050×1600)",
+   "spec": "Xoay −6° đến −12°, xếp chồng theo đường chéo",
+   "when": "Các bố cục POINT / swatch",
+   "placement": "Bên cạnh hoặc phía sau chai, kèm chú thích chữ viết tay",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_15",
+   "name": "Thân chai màu 15",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__product__15_espresso_syrup.webp",
+   "desc": "Ảnh cắt nền (Nukki) chai sản phẩm (226×576)",
+   "spec": "Dùng tỷ lệ ≤ 1.2× (ảnh gốc kích thước nhỏ)",
+   "when": "Mọi bố cục",
+   "placement": "Đặt đứng, bộ ba xếp hơi chồng nhẹ",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_15",
+   "name": "Vệt son bóng số 15",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__15_espresso_syrup.webp",
+   "desc": "Vệt son bóng tách nền Nukki kèm ánh sáng highlight (1050×1600)",
+   "spec": "Xoay −6° đến −12°, xếp chồng theo đường chéo",
+   "when": "Các bố cục POINT / swatch",
+   "placement": "Bên cạnh hoặc phía sau chai, kèm chú thích chữ viết tay",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_lvt_v55",
+   "name": "Thỏi son Last Velvet Tint V55",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__product__lvt_v55_cream_shot.webp",
+   "desc": "Ảnh tách nền (nukki) chai thủy tinh mờ dáng vuông, nắp bạc (431×1200).",
+   "spec": "use ≤ 1.0×",
+   "when": "Mọi bố cục lvt",
+   "placement": "đứng thẳng; ghép cặp V55 + V56 chồng lên nhau 20–40 px",
+   "from": "SYNDICATION/BBIA/BBIA Last Velvet Tint/Nukki/bbia__bbia-last-velvet-tint__v55-cream-shot__bbia-cafe-in-edition__no-pack__product__d6d7e3d760a58f2b855a.png (cropped to alpha bbox [110, 126, 809, 2071], resized to 431×1200)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_lvt_v55",
+   "name": "Vệt son velvet V55",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__lvt_v55_cream_shot.webp",
+   "desc": "Vệt kem nhung lì (967×1000)",
+   "spec": "rotate −10° to −20°",
+   "when": "Bố cục swatch / POINT",
+   "placement": "Phía sau hoặc bên cạnh chai",
+   "from": "SYNDICATION/BBIA/BBIA Last Velvet Tint/Nukki/bbia__bbia-last-velvet-tint__v55-cream-shot__bbia-cafe-in-edition__no-pack__texture__c2c55bfd01325bdab0ca.png (cropped to alpha bbox [294, 227, 1276, 1243], resized to 967×1000)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_lvt_v56",
+   "name": "Thỏi son Last Velvet Tint V56",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__product__lvt_v56_double_shot.webp",
+   "desc": "Ảnh tách nền (nukki) chai sản phẩm (431×1200).",
+   "spec": "use ≤ 1.0×",
+   "when": "Mọi bố cục lvt",
+   "placement": "standing",
+   "from": "SYNDICATION/BBIA/BBIA Last Velvet Tint/Nukki/bbia__bbia-last-velvet-tint__v56-double-shot__bbia-cafe-in-edition__no-pack__product__a7a274fae00db634de14.png (cropped to alpha bbox [110, 126, 809, 2071], resized to 431×1200)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_lvt_v56",
+   "name": "Vệt son velvet V56",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__lvt_v56_double_shot.webp",
+   "desc": "Vệt son nhung lì (967×1000).",
+   "spec": "rotate −10° to −20°",
+   "when": "Bố cục swatch",
+   "placement": "Phía sau hoặc bên cạnh chai",
+   "from": "SYNDICATION/BBIA/BBIA Last Velvet Tint/Nukki/bbia__bbia-last-velvet-tint__v56-double-shot__bbia-cafe-in-edition__no-pack__texture__431823cf65002a14044d.png (cropped to alpha bbox [294, 227, 1276, 1243], resized to 967×1000)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_rtwep_10",
+   "name": "Bảng phấn mắt Eye Palette 10 Custom Coffee (đóng nắp)",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__product__rtwep_10_custom_coffee.webp",
+   "desc": "Bảng phấn 6 ô góc nhìn từ trên xuống qua nắp trong suốt, thấy rõ chữ in BBIA (1400×1004).",
+   "spec": "Xoay −6° đến −12° cho bố cục hero; giữ bố cục ô phấn dễ nhìn",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Nửa trái của feed; chiếm 55–60% chiều rộng",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__10-custom-coffee__bbia-cafe-in-edition__no-pack__product__e10c72f24f84f380571e.png (cropped to alpha bbox [195, 506, 4721, 3752], resized to 1400×1004)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_rtwep_10_lid_open",
+   "name": "Bảng mắt Eye Palette 10 (mở nắp)",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__product__rtwep_10_custom_coffee_lid_open.webp",
+   "desc": "Cùng bảng màu, mở nắp (1400×1068).",
+   "spec": "Góc chụp phẳng từ trên xuống (flat-lay).",
+   "when": "Ảnh cận ô phấn",
+   "placement": "centred",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__10-custom-coffee__bbia-cafe-in-edition__no-pack__product__e032b189b6ce06c63321.png (cropped to alpha bbox [122, 158, 5047, 3914], resized to 1400×1068)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "mini_palette_10",
+   "name": "Icon bảng mắt mini số 10",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__element__rtwep_mini_palette_10.webp",
+   "desc": "Bảng màu nhỏ mở nắp (175×125 trên khung 1000) đặt cạnh mỗi công thức Look.",
+   "spec": "width 160–190 at 1080",
+   "when": "Các hàng công thức phối look",
+   "placement": "Dưới đoạn chữ look, căn trái",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / POINT 02 / look 01 / 삐아_투_웨어_아이_팔레트_10_커스텀_커피_01 @bbox[476, 14877, 651, 15002]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_new_color_blank",
+   "name": "Khung elip NEW COLOR (trống)",
+   "type": "badge",
+   "asset": "assets/og_cafe_in__element__pill_new_color_blank.webp",
+   "desc": "Hình bầu dục đặc màu nâu espresso (283×63 trên khung 1000), chữ đặt dạng live text.",
+   "spec": "Chữ 'NEW COLOR' dùng font SVN-Univers Extended Bold 32 px màu trắng, căn giữa",
+   "when": "Tiêu đề màu mới của palette",
+   "placement": "Căn giữa phía trên tên màu",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 컬러차트 / 상단_txt / new_엠블럼 / Ellipse 885 @bbox[359, 7312, 645, 7378]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "material_chip_oval",
+   "name": "Thẻ oval chất liệu",
+   "type": "badge",
+   "asset": "assets/og_cafe_in__element__material_chip_oval.webp",
+   "desc": "Hình bầu dục trắng viền nâu mảnh (169×73 trên khung 1000).",
+   "spec": "Chữ MATTE / GLITTER dùng font SVN-Univers Extended Black 32 px #804C3B, căn giữa",
+   "when": "So sánh kết cấu (POINT 03)",
+   "placement": "Dưới ảnh swatch, bên trái",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / POINT 03 / MATTE / 미니 / Ellipse 1 @bbox[88, 16828, 259, 16905]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_rtwep_10_pan_01",
+   "name": "Swatch ô phấn #01 Latte",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__rtwep_10_pan_01_latte.webp",
+   "desc": "Swatch phấn vỡ của ô màu #01 Latte (≈420–510×800)",
+   "spec": "Đặt thẳng đứng, không xoay; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới hoặc cạnh bảng màu, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__10-custom-coffee__bbia-cafe-in-edition__no-pack__texture__b980a56f88340f435ac0.png (cropped to alpha bbox [260, 133, 2331, 4158], resized to 412×800); pan name matched by colour to the palette grid (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_rtwep_10_pan_02",
+   "name": "Swatch ô phấn #02 Vanilla",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__rtwep_10_pan_02_vanilla.webp",
+   "desc": "Swatch phấn vỡ của ô màu #02 Vanilla (≈420–510×800)",
+   "spec": "Đặt thẳng đứng, không xoay; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới hoặc cạnh bảng màu, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__10-custom-coffee__bbia-cafe-in-edition__no-pack__texture__422346bf4edb139e63a4.png (cropped to alpha bbox [248, 259, 2319, 4284], resized to 412×800); pan name matched by colour to the palette grid (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_rtwep_10_pan_03",
+   "name": "Swatch ô phấn #03 Cinnamon",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__rtwep_10_pan_03_cinnamon.webp",
+   "desc": "Swatch phấn vỡ của ô màu #03 Cinnamon (≈420–510×800)",
+   "spec": "Đặt thẳng đứng, không xoay; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới hoặc cạnh bảng màu, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__10-custom-coffee__bbia-cafe-in-edition__no-pack__texture__e7ff1b60e7a4a2e414af.png (cropped to alpha bbox [0, 560, 2261, 4313], resized to 482×800); pan name matched by colour to the palette grid (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_rtwep_10_pan_04",
+   "name": "Swatch ô phấn #04 Mocha",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__rtwep_10_pan_04_mocha.webp",
+   "desc": "Swatch phấn vỡ của ô màu #04 Mocha (≈420–510×800)",
+   "spec": "Đặt thẳng đứng, không xoay; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới hoặc cạnh bảng màu, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__10-custom-coffee__bbia-cafe-in-edition__no-pack__texture__820e9d4ae164305566b0.png (cropped to alpha bbox [260, 133, 2331, 4158], resized to 412×800); pan name matched by colour to the palette grid (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_rtwep_10_pan_05",
+   "name": "Swatch ô phấn #05 Caramel",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__rtwep_10_pan_05_caramel.webp",
+   "desc": "Swatch phấn vỡ của ô màu #05 Caramel (≈420–510×800)",
+   "spec": "Đặt thẳng đứng, không xoay; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới hoặc cạnh bảng màu, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__10-custom-coffee__bbia-cafe-in-edition__no-pack__texture__4cfb69811903e0bf7120.png (cropped to alpha bbox [0, 560, 2261, 4313], resized to 482×800); pan name matched by colour to the palette grid (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_rtwep_10_pan_06",
+   "name": "Swatch ô phấn #06 Espresso",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__rtwep_10_pan_06_espresso.webp",
+   "desc": "Swatch phấn vỡ của ô màu #06 Espresso (≈420–510×800)",
+   "spec": "Đặt thẳng đứng, không xoay; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới hoặc cạnh bảng màu, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__10-custom-coffee__bbia-cafe-in-edition__no-pack__texture__0fd94033a3e1dc7ab014.png (cropped to alpha bbox [24, 344, 2286, 3886], resized to 511×800); pan name matched by colour to the palette grid (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_lage_25",
+   "name": "Chì kẻ mắt gel 25 Milk Beige (đóng nắp)",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__product__lage_25_milk_beige.webp",
+   "desc": "Chì vặn dáng mảnh đóng nắp, in chữ BBIA (≈99×1600)",
+   "spec": "Xoay 20–40° hoặc đặt thẳng đứng thành hàng 3 món",
+   "when": "Các bố cục kẻ mắt / kẻ môi",
+   "placement": "Chéo ngang nửa bên trái",
+   "from": "SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki/bbia__bbia-last-auto-gel-eyeliner__25-milk-beige__bbia-cafe-in-edition__no-pack__product__0fc7a2912ab1cd6240f1.png (cropped to alpha bbox [86, 122, 491, 6639], resized to 99×1600)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_lage_25",
+   "name": "Nét vẽ uốn lượn 25 Milk Beige",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__lage_25_milk_beige.webp",
+   "desc": "Nét vẽ tay uốn lượn của bút kẻ (rộng ≈540–620)",
+   "spec": "width 220–320 at 1080",
+   "when": "Các hàng màu",
+   "placement": "Bên phải tên màu, theo cấu trúc hàng gốc",
+   "from": "SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki/bbia__bbia-last-auto-gel-eyeliner__25-milk-beige__bbia-cafe-in-edition__no-pack__texture__9139e8dc6d286e18f2eb.png (cropped to alpha bbox [42, 42, 659, 326], resized to 617×284)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_lage_26",
+   "name": "Chì kẻ mắt gel 26 Maple Beige (đóng nắp)",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__product__lage_26_maple_beige.webp",
+   "desc": "Chì vặn dáng mảnh đóng nắp, in chữ BBIA (≈99×1600)",
+   "spec": "Xoay 20–40° hoặc đặt thẳng đứng thành hàng 3 món",
+   "when": "Các bố cục kẻ mắt / kẻ môi",
+   "placement": "Chéo ngang nửa bên trái",
+   "from": "SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki/bbia__bbia-last-auto-gel-eyeliner__26-maple-beige__bbia-cafe-in-edition__no-pack__product__7a67a72e2f0cb187f9f6.png (cropped to alpha bbox [86, 122, 491, 6639], resized to 99×1600)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_lage_26",
+   "name": "Nét vẽ uốn lượn 26 Maple Beige",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__lage_26_maple_beige.webp",
+   "desc": "Nét vẽ tay uốn lượn của bút kẻ (rộng ≈540–620)",
+   "spec": "width 220–320 at 1080",
+   "when": "Các hàng màu",
+   "placement": "Bên phải tên màu, theo cấu trúc hàng gốc",
+   "from": "SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki/bbia__bbia-last-auto-gel-eyeliner__26-maple-beige__bbia-cafe-in-edition__no-pack__texture__e1253d0130e3d2502347.png (cropped to alpha bbox [14, 18, 552, 245], resized to 538×227)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_lage_27",
+   "name": "Chì kẻ mắt gel 27 Mocha Burn (đóng nắp)",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__product__lage_27_mocha_burn.webp",
+   "desc": "Chì vặn dáng mảnh đóng nắp, in chữ BBIA (≈99×1600)",
+   "spec": "Xoay 20–40° hoặc đặt thẳng đứng thành hàng 3 món",
+   "when": "Các bố cục kẻ mắt / kẻ môi",
+   "placement": "Chéo ngang nửa bên trái",
+   "from": "SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki/bbia__bbia-last-auto-gel-eyeliner__27-mocha-burn__bbia-cafe-in-edition__no-pack__product__04effb23770371e7bbcc.png (cropped to alpha bbox [86, 122, 491, 6639], resized to 99×1600)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_lage_27",
+   "name": "Nét vẽ uốn lượn 27 Mocha Burn",
+   "type": "texture",
+   "asset": "assets/og_cafe_in__texture__lage_27_mocha_burn.webp",
+   "desc": "Nét vẽ tay uốn lượn của bút kẻ (rộng ≈540–620)",
+   "spec": "width 220–320 at 1080",
+   "when": "Các hàng màu",
+   "placement": "Bên phải tên màu, theo cấu trúc hàng gốc",
+   "from": "SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki/bbia__bbia-last-auto-gel-eyeliner__27-mocha-burn__bbia-cafe-in-edition__no-pack__texture__0fff922e5fe6f089ce46.png (cropped to alpha bbox [14, 18, 552, 245], resized to 538×227)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_lage_26_open",
+   "name": "Chì kẻ mắt gel số 26 (mở nắp)",
+   "type": "shape",
+   "asset": "assets/og_cafe_in__product__lage_26_maple_beige_open.webp",
+   "desc": "Cùng cây kẻ mắt mở nắp, lộ đầu chì gel (100×1600).",
+   "spec": "Xoay cùng góc với phiên bản có nắp",
+   "when": "Bố cục hướng dẫn sử dụng",
+   "placement": "Bên cạnh bút kẻ mắt đóng nắp",
+   "from": "SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki/bbia__bbia-last-auto-gel-eyeliner__26-maple-beige__bbia-cafe-in-edition__no-pack__product__e7a785fcc49987afb4df.png (cropped to alpha bbox [68, 87, 473, 6575], resized to 100×1600)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pan_swatch_grid",
+   "name": "Lưới ô phấn màu 2×3",
+   "type": "frame",
+   "desc": "6 ô ảnh chữ nhật texture ô phấn chia 2 cột (trái #01–#03, phải #04–#06), đặt tên màu + mô tả tiếng Việt trên từng ô.",
+   "spec": "Lưới 836 × 640 px ở khung 1000 (mỗi ô 418 × 213 px); nhãn dùng kiểu chữ 'pan tile label' (chữ tối trên #01/#02, chữ trắng trên #03–#06).",
+   "when": "Phần màu palette",
+   "placement": "Toàn chiều rộng nội dung bên dưới ảnh bảng phấn",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / 컬러차트 / 발색_all / 10 커스텀 커피 / 라떼 / Latte Nền sữa mịn màng,mềm mại như lớp milk foam   @bbox[99, 19686, 433, 19786] … Espresso @y20118",
+   "asset": "assets/og_cafe_in__element__spec_pan_swatch_grid.webp",
+   "svg": "assets/og_cafe_in__element__spec_pan_swatch_grid.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "look_recipe_row",
+   "name": "Hàng công thức look",
+   "type": "frame",
+   "desc": "Bên trái: ô ảnh cận cảnh mắt (346×278 trên khổ 1000); bên phải: tiêu đề look + đường chấm dẫn + hình bầu dục chữ viết tay 'LookN', mô tả một dòng, bảng màu mini + tên 3 ô màu",
+   "spec": "Các hàng cách nhau 325 px @1000; khung ô màu #FFFFFF",
+   "when": "Bảng phấn POINT 02",
+   "placement": "3 hàng xếp dọc",
+   "from": "IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 / CAFÉIN_Ready_To_Wear_Eye_Palette_Mini / POINT 02 / look 01 / txt / Decaffeine Look········· @bbox[475, 14745, 779, 14769]",
+   "asset": "assets/og_cafe_in__element__spec_look_recipe_row.webp",
+   "svg": "assets/og_cafe_in__element__spec_look_recipe_row.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "liner_shade_row",
+   "name": "Hàng màu chì kẻ",
+   "type": "frame",
+   "desc": "Bên trái: ô ảnh cận cảnh mắt (≈330×220 trên khổ 1000); bên phải: nhãn pill NEW, mã + tên màu (Bold), tên tiếng Việt (Regular), nội dung mô tả, nét lượn sóng ở cuối dòng tên màu bên phải",
+   "spec": "Các hàng cách nhau ≈300 px @1000",
+   "when": "Bảng màu eyeliner",
+   "placement": "3 hàng xếp dọc, nền #E5E2DD",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / Daily Latte Mood / COLOR CHART / COLOR CHART / #13 / txt / 25 Milk Beige Be Sữa Tươi @bbox[546, 6023, 741, 6075]",
+   "asset": "assets/og_cafe_in__element__spec_liner_shade_row.webp",
+   "svg": "assets/og_cafe_in__element__spec_liner_shade_row.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "use_case_grid",
+   "name": "Lưới 4 công dụng",
+   "type": "frame",
+   "desc": "Lưới ảnh 2×2 (448×360 trên khổ 1000), mỗi ảnh có thanh tiêu đề chữ in hoa phía trên cùng chấm mã màu + tên tiếng Việt bên dưới.",
+   "spec": "Chú thích dùng kiểu chữ 'use-case caption'; các chấm tròn theo quy chuẩn 'code dot number'.",
+   "when": "Mục POINT 01 của eyeliner",
+   "placement": "Toàn chiều rộng, rãnh 4 px",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / POINT 01 / 포인트1 / 01 / Bọng mắt cười ánh đào @bbox[118, 7671, 428, 7697]",
+   "asset": "assets/og_cafe_in__element__spec_use_case_grid.webp",
+   "svg": "assets/og_cafe_in__element__spec_use_case_grid.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "liner_band",
+   "name": "dải màu chì kẻ",
+   "type": "frame",
+   "desc": "Dải màu #804D3C tràn chiều ngang cao 102 px (trên khổ 1000) với nhãn chữ in hoa màu trắng ở hai đầu",
+   "spec": "Nhãn áp dụng theo quy chuẩn chữ 'band caps'",
+   "when": "Phần ảnh sản phẩm eyeliner",
+   "placement": "mép trên của ảnh",
+   "from": "BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / 제품컷 / 바 @bbox[-20, 14595, 1020, 14697]",
+   "asset": "assets/og_cafe_in__element__spec_liner_band.webp",
+   "svg": "assets/og_cafe_in__element__spec_liner_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu Việt hóa sẵn dùng (CAFE;IN EDITION)",
+   "type": "bar",
+   "asset": "assets/og_cafe_in__element__kit_shade_index_bar.webp",
+   "svg": "assets/og_cafe_in__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh mã màu Swiss 1.2 px kèm viên swatch 45° (SVG sẵn dùng) bổ trợ kho element HQ khi cần xuất nhanh bài swatch tiếng Việt.",
+   "spec": "Góc vuông 0 px, đọc rõ trên màn hình di động.",
+   "when": "Gắn mã màu trên Feed swatch hoặc ảnh SKU mà không cần sửa chữ Hàn",
+   "placement": "Chân khung ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_intro",
+   "name": "Cover: câu dẫn + wordmark trên ảnh mẫu, dải băng, khối tiêu đề",
+   "format": "9x16",
+   "ref": "refs/og_cafe_in__ref__hero.webp",
+   "zones": [
+    {
+     "name": "Đoạn dẫn",
+     "x": 0.04,
+     "y": 0.0408,
+     "w": 0.858,
+     "h": 0.0306,
+     "px": [
+      40,
+      96,
+      858,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn lead 2 dòng, #DailyMood màu nâu",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.04,
+     "y": 0.0884,
+     "w": 0.624,
+     "h": 0.0952,
+     "px": [
+      40,
+      208,
+      624,
+      224
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering cafe_in_edition",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.7857,
+     "px": [
+      0,
+      0,
+      1000,
+      1848
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Người mẫu cầm ly cà phê giấy dưới ánh nắng ấm; chữ đặt trên mảng tường sáng"
+    },
+    {
+     "name": "dải màu (band)",
+     "x": 0.0,
+     "y": 0.7857,
+     "w": 1.0,
+     "h": 0.0306,
+     "px": [
+      0,
+      1848,
+      1000,
+      72
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "element band_bbia"
+    },
+    {
+     "name": "khối tiêu đề",
+     "x": 0.258,
+     "y": 0.8605,
+     "w": 0.484,
+     "h": 0.0782,
+     "px": [
+      258,
+      2024,
+      484,
+      184
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "OVER GLAZE + 'Café;in Edition … Chỉ có tại BBIA' + wavy underline + star"
+    }
+   ],
+   "rules": [
+    "Kích thước trang đo thực tế 1000×2350 (ảnh hero + khối tiêu đề)",
+    "Wordmark luôn đặt ở góc trên-trái, tuyệt đối không đè lên khuôn mặt",
+    "Dải màu chạy tràn lề toàn khung"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2352
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2312
+    ]
+   },
+   "ref_size": [
+    681,
+    1600
+   ]
+  },
+  {
+   "id": "shade_section",
+   "name": "#Shade: lip close-up + Roasting card + swatches + slider",
+   "format": "9x16",
+   "ref": "refs/og_cafe_in__ref__shade_card.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2963,
+     "y": 0.0917,
+     "w": 0.4037,
+     "h": 0.0375,
+     "px": [
+      320,
+      176,
+      436,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#Shade (BoldEx 50 brown)"
+    },
+    {
+     "name": "phụ (sub)",
+     "x": 0.2111,
+     "y": 0.1333,
+     "w": 0.5889,
+     "h": 0.0625,
+     "px": [
+      228,
+      256,
+      636,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Một dòng tiếng Việt và 'Espresso Coffee Glaze'"
+    },
+    {
+     "name": "ảnh môi",
+     "x": 0.0593,
+     "y": 0.25,
+     "w": 0.5185,
+     "h": 0.2,
+     "px": [
+      64,
+      480,
+      560,
+      384
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh cận môi"
+    },
+    {
+     "name": "thẻ màu (shade card)",
+     "x": 0.5778,
+     "y": 0.2542,
+     "w": 0.3407,
+     "h": 0.2042,
+     "px": [
+      624,
+      488,
+      368,
+      392
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "element shade_card_roast"
+    },
+    {
+     "name": "các swatch màu",
+     "x": 0.0593,
+     "y": 0.5417,
+     "w": 0.8815,
+     "h": 0.3292,
+     "px": [
+      64,
+      1040,
+      952,
+      632
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "1 lớp / 2 lớp swatches"
+    },
+    {
+     "name": "thanh trượt (slider)",
+     "x": 0.0667,
+     "y": 0.9083,
+     "w": 0.8667,
+     "h": 0.0625,
+     "px": [
+      72,
+      1744,
+      936,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "element caffeine_slider"
+    }
+   ],
+   "rules": [
+    "section 1000×1900",
+    "Thẻ luôn đặt chồng lên ảnh, không để lơ lửng tách rời"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    842,
+    1600
+   ]
+  },
+  {
+   "id": "point_page",
+   "name": "Trang POINT đánh số hình hạt đậu và vệt swatch xếp chồng",
+   "format": "9x16",
+   "ref": "refs/og_cafe_in__ref__point01.webp",
+   "zones": [
+    {
+     "name": "Biểu tượng hạt (Bean)",
+     "x": 0.4778,
+     "y": 0.0708,
+     "w": 0.0556,
+     "h": 0.0208,
+     "px": [
+      516,
+      136,
+      60,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "coffee_bean_1/2/3"
+    },
+    {
+     "name": "Nhãn POINT",
+     "x": 0.4,
+     "y": 0.1,
+     "w": 0.2,
+     "h": 0.0292,
+     "px": [
+      432,
+      192,
+      216,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ in hoa 'POINT 0n' màu nâu"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.1111,
+     "y": 0.1292,
+     "w": 0.7926,
+     "h": 0.1,
+     "px": [
+      120,
+      248,
+      856,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng phụ + tiêu đề chính IN HOA font Pretendard-Bold 55"
+    },
+    {
+     "name": "các vệt chất (smear)",
+     "x": 0.2111,
+     "y": 0.2792,
+     "w": 0.5889,
+     "h": 0.6792,
+     "px": [
+      228,
+      536,
+      636,
+      1304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "3 vệt son bóng xếp chồng chéo + chú thích Birthstone"
+    }
+   ],
+   "rules": [
+    "page 1000×1700",
+    "Tiêu đề viết hoa toàn bộ màu đen; chỉ nhãn POINT dùng màu nâu"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    941,
+    1600
+   ]
+  },
+  {
+   "id": "lip_tiles",
+   "name": "Lưới ô màu môi kèm pill",
+   "format": "1x1",
+   "ref": "refs/og_cafe_in__ref__lip_tiles_new.webp",
+   "zones": [
+    {
+     "name": "Ô ảnh",
+     "x": 0.1,
+     "y": 0.0296,
+     "w": 0.3889,
+     "h": 0.2815,
+     "px": [
+      108,
+      32,
+      420,
+      304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ô môi #15 Espresso Syrup"
+    },
+    {
+     "name": "Nhãn pill 15",
+     "x": 0.1,
+     "y": 0.037,
+     "w": 0.1,
+     "h": 0.0444,
+     "px": [
+      108,
+      40,
+      108,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pill NEW trên ô #15",
+     "layer_note": "L4 đặt trên: tile (L1)"
+    },
+    {
+     "name": "nhãn",
+     "x": 0.5111,
+     "y": 0.1037,
+     "w": 0.3889,
+     "h": 0.1778,
+     "px": [
+      552,
+      112,
+      420,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Độc quyền / #15 Espresso Syrup + chấm màu"
+    },
+    {
+     "name": "Ô ảnh 13",
+     "x": 0.1,
+     "y": 0.3704,
+     "w": 0.3889,
+     "h": 0.2667,
+     "px": [
+      108,
+      400,
+      420,
+      288
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ô môi #13 Latte Syrup"
+    },
+    {
+     "name": "Nhãn pill 13",
+     "x": 0.1,
+     "y": 0.3778,
+     "w": 0.1,
+     "h": 0.0444,
+     "px": [
+      108,
+      408,
+      108,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pill NEW trên ô #13",
+     "layer_note": "L4 đặt trên: tile 13 (L1)"
+    },
+    {
+     "name": "Ô ảnh 14",
+     "x": 0.4889,
+     "y": 0.3704,
+     "w": 0.4111,
+     "h": 0.2667,
+     "px": [
+      528,
+      400,
+      444,
+      288
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ô môi #14 Maple Syrup"
+    },
+    {
+     "name": "Nhãn pill 14",
+     "x": 0.5111,
+     "y": 0.3778,
+     "w": 0.0963,
+     "h": 0.0444,
+     "px": [
+      552,
+      408,
+      104,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pill NEW trên ô #14",
+     "layer_note": "L4 đặt trên: tile 14 (L1)"
+    },
+    {
+     "name": "Nhãn 13",
+     "x": 0.1,
+     "y": 0.6519,
+     "w": 0.3889,
+     "h": 0.0963,
+     "px": [
+      108,
+      704,
+      420,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#13 Latte Syrup + chấm màu"
+    },
+    {
+     "name": "Nhãn 14",
+     "x": 0.4889,
+     "y": 0.6519,
+     "w": 0.4111,
+     "h": 0.0963,
+     "px": [
+      528,
+      704,
+      444,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#14 Maple Syrup + chấm màu"
+    },
+    {
+     "name": "Ô ảnh dưới trái",
+     "x": 0.1,
+     "y": 0.7926,
+     "w": 0.3889,
+     "h": 0.2074,
+     "px": [
+      108,
+      856,
+      420,
+      224
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ô môi hàng dưới trái"
+    },
+    {
+     "name": "Ô ảnh dưới phải",
+     "x": 0.4889,
+     "y": 0.7926,
+     "w": 0.4111,
+     "h": 0.2074,
+     "px": [
+      528,
+      856,
+      444,
+      224
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ô môi hàng dưới phải"
+    },
+    {
+     "name": "Nhãn pill BEST",
+     "x": 0.5111,
+     "y": 0.8,
+     "w": 0.0963,
+     "h": 0.037,
+     "px": [
+      552,
+      864,
+      104,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pill BEST trên ô dưới phải",
+     "layer_note": "L4 đặt trên: tile bottom R (L1)"
+    }
+   ],
+   "rules": [
+    "2 cột, khe hở (gutter) ≈ 3% chiều rộng",
+    "Nhãn căn trái bên dưới từng ô"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1100
+   ]
+  },
+  {
+   "id": "feed_4x5_template",
+   "name": "Template feed 4:5",
+   "format": "4x5",
+   "ref": "refs/og_cafe_in__ref__hero.webp",
+   "zones": [
+    {
+     "name": "dòng dẫn (lead)",
+     "x": 0.04,
+     "y": 0.0408,
+     "w": 0.858,
+     "h": 0.0476,
+     "px": [
+      40,
+      96,
+      858,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Copy mở đầu #DailyMood"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.04,
+     "y": 0.0986,
+     "w": 0.624,
+     "h": 0.102,
+     "px": [
+      40,
+      232,
+      624,
+      240
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "CAFÉ;IN EDITION",
+     "layer_note": "L3 đặt trên: model photo (L0)"
+    },
+    {
+     "name": "ảnh người mẫu",
+     "x": 0.0,
+     "y": 0.1905,
+     "w": 1.0,
+     "h": 0.5782,
+     "px": [
+      0,
+      448,
+      1000,
+      1360
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh mẫu nữ cầm ly cà phê BBIA"
+    },
+    {
+     "name": "dải màu (band)",
+     "x": 0.0,
+     "y": 0.7687,
+     "w": 1.0,
+     "h": 0.0408,
+     "px": [
+      0,
+      1808,
+      1000,
+      96
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Dải nâu phân cách"
+    },
+    {
+     "name": "logo",
+     "x": 0.43,
+     "y": 0.7789,
+     "w": 0.14,
+     "h": 0.0204,
+     "px": [
+      430,
+      1832,
+      140,
+      48
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA trắng trên dải nâu",
+     "layer_note": "L4 đặt trên: band (L1)"
+    },
+    {
+     "name": "khối tiêu đề",
+     "x": 0.258,
+     "y": 0.8605,
+     "w": 0.546,
+     "h": 0.0884,
+     "px": [
+      258,
+      2024,
+      546,
+      208
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "OVER GLAZE / Café;in Edition Thu - Đông 2025"
+    }
+   ],
+   "rules": [
+    "xem templates/feed_4x5.html",
+    "Xếp chồng lead → wordmark → tên màu, không chồng lấn",
+    "Chú thích chữ viết tay đặt trên nền sạch cạnh hoặc dưới vệt chất, tuyệt đối không đè lên vệt",
+    "story_9x16: sản phẩm chiếm khoảng 44% khung nội dung; dưới y1248 chỉ có nền, vệt chất mờ dần và hạt cà phê"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2352
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2312
+    ]
+   },
+   "ref_size": [
+    681,
+    1600
+   ]
+  },
+  {
+   "id": "palette_new_color",
+   "name": "Bảng mắt màu mới: oval NEW COLOR, #10 Custom Coffee, dòng phụ, ảnh bảng phấn",
+   "format": "detail page",
+   "ref": "refs/og_cafe_in__ref__rtwep_new_color.webp",
+   "zones": [
+    {
+     "name": "nhãn pill + tiêu đề",
+     "x": 0.152,
+     "y": 0.0306,
+     "w": 0.696,
+     "h": 0.0578,
+     "px": [
+      152,
+      72,
+      696,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn oval NEW COLOR + #10 Custom Coffee"
+    },
+    {
+     "name": "phụ (sub)",
+     "x": 0.274,
+     "y": 0.1088,
+     "w": 0.452,
+     "h": 0.0714,
+     "px": [
+      274,
+      256,
+      452,
+      168
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề phụ palette + Coffee Brown Palette"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.2007,
+     "w": 1.0,
+     "h": 0.7993,
+     "px": [
+      0,
+      472,
+      1000,
+      1880
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Người mẫu cầm bảng màu trên nền xám be ấm"
+    }
+   ],
+   "rules": [
+    "section 1000×2350 at 1000 on #D8CBBC",
+    "Tiêu đề căn giữa; đường nhấn màu #804C3B"
+   ],
+   "target_format": "detail page",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2352
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2312
+    ]
+   },
+   "ref_size": [
+    681,
+    1600
+   ]
+  },
+  {
+   "id": "palette_pan_list",
+   "name": "Danh sách ô phấn: ô ảnh mắt + tên ô #0n + mô tả + chấm màu",
+   "format": "detail page",
+   "ref": "refs/og_cafe_in__ref__rtwep_pan_list.webp",
+   "zones": [
+    {
+     "name": "Ô ảnh mắt",
+     "x": 0.072,
+     "y": 0.0412,
+     "w": 0.42,
+     "h": 0.8801,
+     "px": [
+      72,
+      88,
+      420,
+      1880
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "6 ảnh cận cảnh mắt"
+    },
+    {
+     "name": "các tên",
+     "x": 0.544,
+     "y": 0.0412,
+     "w": 0.416,
+     "h": 0.8801,
+     "px": [
+      544,
+      88,
+      416,
+      1880
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#01 Latte … #06 Espresso + descriptor + small pan dot"
+    }
+   ],
+   "rules": [
+    "Tên màu giữ chính xác như danh sách ô màu gốc",
+    "footer row CAFÉ;IN EDITION · BBIA · CUSTOM-BLENDED BY BBIA"
+   ],
+   "target_format": "detail page",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2136
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2096
+    ]
+   },
+   "ref_size": [
+    748,
+    1600
+   ]
+  },
+  {
+   "id": "liner_shade_rows",
+   "name": "Hàng màu chì kẻ 25–27",
+   "format": "detail page",
+   "ref": "refs/og_cafe_in__ref__lage_shades.webp",
+   "zones": [
+    {
+     "name": "Ô lưới",
+     "x": 0.0667,
+     "y": 0.0611,
+     "w": 0.3444,
+     "h": 0.8,
+     "px": [
+      72,
+      88,
+      372,
+      1152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "3 ô ảnh mắt"
+    },
+    {
+     "name": "chữ",
+     "x": 0.4111,
+     "y": 0.0611,
+     "w": 0.5444,
+     "h": 0.8,
+     "px": [
+      444,
+      88,
+      588,
+      1152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nhãn NEW + tên màu + tên tiếng Việt + nét lượn sóng"
+    }
+   ],
+   "rules": [
+    "ground #E5E2DD",
+    "Vietnamese names: Be Sữa Tươi / Be Maple Ấm / Nâu Mocha Trầm"
+   ],
+   "target_format": "detail page",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1300
+   ]
+  },
+  {
+   "id": "feed_4x5_palette_template",
+   "name": "Template feed 4:5 — bảng màu mắt 10",
+   "format": "4x5",
+   "ref": "refs/og_cafe_in__ref__rtwep_new_color.webp",
+   "zones": [
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.352,
+     "y": 0.0306,
+     "w": 0.296,
+     "h": 0.0306,
+     "px": [
+      352,
+      72,
+      296,
+      72
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn pill NEW COLOR"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.118,
+     "y": 0.0612,
+     "w": 0.764,
+     "h": 0.1293,
+     "px": [
+      118,
+      144,
+      764,
+      304
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#10 Custom Coffee + mô tả + Coffee Brown Palette"
+    },
+    {
+     "name": "ảnh người mẫu",
+     "x": 0.0,
+     "y": 0.2211,
+     "w": 1.0,
+     "h": 0.7789,
+     "px": [
+      0,
+      520,
+      1000,
+      1832
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh mẫu nữ cầm bảng phấn mắt"
+    },
+    {
+     "name": "bảng màu (palette)",
+     "x": 0.57,
+     "y": 0.4388,
+     "w": 0.39,
+     "h": 0.1803,
+     "px": [
+      570,
+      1032,
+      390,
+      424
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng mắt 6 ô trên tay mẫu",
+     "layer_note": "L2 đặt trên: model photo (L0)"
+    }
+   ],
+   "rules": [
+    "Xem templates/feed_4x5_palette.html",
+    "Tên các ô màu giữ chính xác theo nguồn gốc (Latte, Vanilla, Cinnamon, Mocha, Caramel, Espresso)",
+    "Không giữ các dòng chữ mở đầu tiếng Hàn từ file PSD"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2352
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2312
+    ]
+   },
+   "ref_size": [
+    681,
+    1600
+   ]
+  },
+  {
+   "id": "feed_4x5_eyeliner_template",
+   "name": "Template feed 4:5 — chì kẻ mắt gel 25–27",
+   "format": "4x5",
+   "ref": "refs/og_cafe_in__ref__lage_new_color.webp",
+   "zones": [
+    {
+     "name": "tiêu đề chính",
+     "x": 0.18,
+     "y": 0.0192,
+     "w": 0.64,
+     "h": 0.0994,
+     "px": [
+      180,
+      48,
+      640,
+      248
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "BỘ MÀU MỚI / Last Auto Gel Eyeliner + hashtags"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.141,
+     "w": 1.0,
+     "h": 0.5577,
+     "px": [
+      0,
+      352,
+      1000,
+      1392
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh tách cà phê và bàn kem"
+    },
+    {
+     "name": "Bút kẻ",
+     "x": 0.04,
+     "y": 0.1506,
+     "w": 0.92,
+     "h": 0.5288,
+     "px": [
+      40,
+      376,
+      920,
+      1320
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3 bút kẻ mắt đặt cạnh tách cà phê",
+     "layer_note": "L2 đặt trên: photo (L0)"
+    },
+    {
+     "name": "body",
+     "x": 0.102,
+     "y": 0.6891,
+     "w": 0.796,
+     "h": 0.0609,
+     "px": [
+      102,
+      1720,
+      796,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn mô tả 3 sắc kẻ tạo khói",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "tiêu đề phụ (sub-headline)",
+     "x": 0.18,
+     "y": 0.8397,
+     "w": 0.64,
+     "h": 0.1218,
+     "px": [
+      180,
+      2096,
+      640,
+      304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Daily Latte Mood + mô tả"
+    }
+   ],
+   "rules": [
+    "Xem templates/feed_4x5_eyeliner.html",
+    "Last Velvet Tint dùng chung mẫu templates/feed_4x5.html, chỉ thay ảnh thỏi son và vệt màu (giữ nguyên bố cục dòng tint)."
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2496
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2456
+    ]
+   },
+   "ref_size": [
+    640,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai Over Glaze (thủy tinh vuông trong suốt, nắp bạc, chữ BBIA in trắng) với màu son 13/14/15; dùng vệt son bóng làm ảnh minh họa chất son",
+  "model": "Mẫu K-beauty tươi tắn, tóc búi cao mái thưa, áo sơ mi kem và lụa nâu; cầm cốc cà phê giấy hoặc đưa chai sản phẩm gần môi",
+  "background": "tường và nền giấy kem ấm/greige (#E6E2D9 / #DED5CC), không dùng màu bão hòa cao",
+  "light": "Ánh sáng ban ngày qua cửa sổ dịu nhẹ, độ tương phản thấp, hơi ấm",
+  "props": "Cốc giấy mang đi, hạt cà phê, chồng sách, kính mắt, máy ảnh, tai nghe"
+ },
+ "copy_voice": "Gần gũi như một quán cà phê buổi sáng: câu ngắn 1–2 dòng, ẩn dụ cà phê (một tách espresso trên môi, liều caffeine năng lượng). Giữ tiếng Anh cho tên màu, 'Over Glaze', 'POINT', '#Shade', '#DailyMood'. Được dùng claim có trong thiết kế HQ gốc (dịch sang tiếng Việt theo catalog TSV); không tự thêm claim ngoài nguồn HQ.",
+ "do": [
+  "Chỉ giữ màu nâu espresso (#804C3B) làm màu nhấn duy nhất.",
+  "Kết hợp một tiêu đề sans-serif dáng rộng nét đậm với một chú thích chữ viết tay nét mảnh.",
+  "Sử dụng các vật dụng chủ đề cà phê (ly, hạt cà phê, thẻ rang, thanh trượt) làm giao diện.",
+  "Giữ nền kem dịu mắt và ấm áp.",
+  "Bảng mắt: ghi đúng tên từng ô màu (Latte, Vanilla, Cinnamon, Mocha, Caramel, Espresso) và giữ nguyên thứ tự 2×3.",
+  "Kẻ mắt: ghép mỗi tên màu kèm tên tiếng Việt và nét vẽ lượn sóng tương ứng."
+ ],
+ "dont": [
+  "Không dùng các điểm nhấn màu hồng/đỏ từ những phiên bản Over Glaze khác.",
+  "Không dùng sticker chỉ dành cho thị trường Hàn '☕Only 삐아샵' trong layout Việt Nam.",
+  "Không dùng hiệu ứng ép kim vàng (gold foil) hoặc màu đen.",
+  "Không đặt wordmark đè lên khuôn mặt",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không đưa các khung review, số liệu doanh số ('10 triệu sản phẩm'), giải thưởng, tuyên bố 'kháng nước' hay thuần chay (vegan) từ trang eyeliner/bảng mắt.",
+  "Không sử dụng các dòng giới thiệu tiếng Hàn từ PSD bảng mắt (chưa từng được dịch sang tiếng Việt)."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/og_cafe_in__ref__hero.webp",
+   "shows": "cover: lead, CAFÉ;IN EDITION, model, brown BBIA band, OVER GLAZE title block (y0–2350)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__shade_card.webp",
+   "shows": "#Shade section: Roasting Level card with Độc quyền tab, swatches, Caffeine slider (y5450–7350)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__color_chart.webp",
+   "shows": "COLOR CHART card with SÁNG/TỐI/ẤM/LẠNH axes (y11550–12750)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__lip_tiles_new.webp",
+   "shows": "Các ô màu môi kèm nhãn pill NEW/BEST và tem 'Độc quyền' (y12850–13950)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__point01.webp",
+   "shows": "POINT 01: biểu tượng hạt cà phê, tiêu đề chính và 3 vệt chất sản phẩm xếp chồng kèm chú thích chữ viết tay (y16850–18550)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__point03.webp",
+   "shows": "POINT 03 với 3 hạt cà phê (y19850–21300)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__outro.webp",
+   "shows": "Chữ biểu trưng kết, câu chốt viết tay + logo BBIA hình bầu dục (y22300–end)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__lvt_product.webp",
+   "shows": "Last Velvet Tint product page: LAST VELVET TINT, 32 màu / 5g, bottles still life (BBIA_Last_Velvet_Tint_Cafe_in_Edition_Description_VIE_VN_CAFEIN_all_181b5b y5700–7700)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__lvt_shades.webp",
+   "shows": "Ô màu môi V55 / V56 kèm nhãn NEW, tên màu và mô tả (BBIA_Last_Velvet_Tint_Cafe_in_Edition_Description_VIE_VN_CAFEIN_all_181b5b y9800–10750)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__rtwep_new_color.webp",
+   "shows": "Mục NEW COLOR #10 Custom Coffee (IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 y7250–9600)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__rtwep_pan_list.webp",
+   "shows": "Danh sách ô màu #01 Latte … #06 Espresso kèm ảnh swatch mắt (IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 y9640–11780)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__rtwep_looks.webp",
+   "shows": "POINT 02 công thức trang điểm Look 1–3 (IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 y14700–15700)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__rtwep_swatch_grid.webp",
+   "shows": "10 Custom Coffee lưới swatch 2×3 ô phấn (IA_Ready_To_Wear_Eye_Palette_Cafe_in_Edition_Description_VIE_VN_CAFEIN_a7a542 y19380–20300)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__lage_new_color.webp",
+   "shows": "BỘ MÀU MỚI coffee-cup still life + Daily Latte Mood (BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 y1800–4300)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__lage_shades.webp",
+   "shows": "Các hàng màu chì kẻ mắt 25–27 (BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 y5700–7000)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__lage_uses.webp",
+   "shows": "Lưới 4 công dụng kèm chấm mã màu (BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 y7600–8700)"
+  },
+  {
+   "file": "refs/og_cafe_in__ref__lage_band.webp",
+   "shows": "26 MÀU band + BBIA written in liner on paper with beans (BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 y14550–15700)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering cafe_in_edition",
+    "element band_bbia",
+    "element new_pill",
+    "element wavy_underline",
+    "element star_outline",
+    "element coffee_beans_3",
+    "element coffee_bean_1",
+    "product 13/14/15",
+    "texture 13/14/15"
+   ],
+   "product_type": "lip gloss (also lip tint: swap in lvt bottles/smears)"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering cafe_in_edition",
+    "element band_bbia",
+    "element new_pill",
+    "element wavy_underline",
+    "element coffee_beans_2",
+    "product 13/14/15",
+    "texture 13/15"
+   ],
+   "product_type": "lip gloss"
+  },
+  {
+   "id": "feed_4x5_palette",
+   "format": "4x5",
+   "html": "templates/feed_4x5_palette.html",
+   "product_type": "eye palette",
+   "uses": [
+    "brand logo black",
+    "element pill_new_color_blank",
+    "product rtwep 10",
+    "6 pan swatches 10",
+    "look_recipe_row (text only)",
+    "element coffee_beans_2",
+    "element footer_row"
+   ]
+  },
+  {
+   "id": "feed_4x5_eyeliner",
+   "format": "4x5",
+   "html": "templates/feed_4x5_eyeliner.html",
+   "product_type": "gel eyeliner",
+   "uses": [
+    "brand logo black",
+    "element new_pill",
+    "products lage 25/26/27",
+    "squiggles 25/26/27",
+    "liner_shade_row",
+    "liner_band (CSS)",
+    "element coffee_beans_2"
+   ]
+  }
+ ],
+ "catalog": null,
+ "product_type": "lip gloss / lip tint / eye palette / gel eyeliner",
+ "use_when": "Thiết kế cho Café;in Edition (Thu–Đông 2025) của BBIA: Over Glaze 13–15, Last Velvet Tint V55–V56, Ready To Wear Eye Palette 10 Custom Coffee, Last Auto Gel Eyeliner 25–27, hoặc chiến dịch chung của edition; đọc LINE.md của dòng sản phẩm trước.",
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Birthstone (script captions) has no Vietnamese in the kit — DFVN Indulge Script is used as substitute; approve or supply a VN Birthstone-like script?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Footer row group 하단_txt exports charcoal (#2D2D2D ColorOverlay) while its text runs are brown #804C3B — which colour is intended?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "'Độc quyền' sticker: the exact cream stroke colour/width was not read (psd-tools rendered the stroke wrongly); spec is estimated — confirm or allow a crop with background",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "'☕Only 삐아샵' (Korean, POINT 01) — assumed excluded from VN designs; confirm",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "'Café;in Edition Thu - Đông 2025' (season) is taken from the PSD text; confirm it is still current wording",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Band fill #804D3C vs text #804C3B differ by 1 unit — treat as one colour?",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Nukki bottle PNGs are only 226×576 px; a larger cut-out is needed for big hero layouts",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "BEST pill appears on non-Café;in shades in the source; may it be used on 13/14/15?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Eyeliner colour chart in the PSD labels a tile '26 Cream Beige' (BBIA_Last_Auto_Gel_Eyeliner_Cafe_in_Edition_Description_VIE_VN_CAFEIN_700819 / CAFÉIN_Last_Auto_Gel_Eyeliner / 컬러차트 / 전호수 / 그룹 34 / 그룹 34 복사 / 26 Cream Beige @bbox[541, 16690, 817, 16718]) while facts.json and the shade rows say 26 Maple Beige — leftover from core 12 Cream Beige? (data uses Maple Beige)",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Shade codes 13/14/15 exist in both Over Glaze (Café;in) and Last Auto Gel Eyeliner core (Peanut/Almond/Salmon Beige): always write the line with the code",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Eye palette pan swatches: Nukki texture files carry no pan name; names were matched by colour to the palette grid (#01–#03 top row, #04–#06 bottom) — confirm",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "Eye palette Café;in Description PSD still has Korean intro/lookbook lines (y90, y2164, y4004); is there a Vietnamese version of those slots?",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Last Velvet Tint and Eyeliner have no own Café;in lettering; the Over Glaze CAFÉ;IN EDITION lettering is reused — confirm it may sit on lvt/rtwep/lage designs",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Univers Condensed (code dots) is not in the kit; Roboto Condensed stands in",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Cafe;in Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Wordmark 2 dòng CAFÉ;IN / EDITION dùng font Univers Black Extended, màu nâu espresso #804C3B, canh sát góc trên bên trái trên nền.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #804D3C với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Cafe;in Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Cafe;in Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Cafe;in Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" width="320" height="270"><defs><path id="harc" d="M 96 68 A 60 44 0 0 1 206 72" fill="none"/></defs>
+    <path d="M150 202 C150 202 74 152 74 104 C74 78 94 60 118 60 C134 60 144 70 150 82 C156 70 166 60 182 60 C206 60 226 78 226 104 C226 152 150 202 150 202 Z" fill="#FDEDF1" fill-opacity="0.50" stroke="#F26C8B" stroke-width="1.2" stroke-dasharray="4 3.5"/>
+    <text font-family="'Constantia', Georgia, serif" font-style="italic" font-size="14" fill="#F26C8B" letter-spacing="1.2"><textPath href="#harc" startOffset="50%" text-anchor="middle">Hearting · Edition</textPath></text>
+    <polyline points="210,152 266,208 266,248" fill="none" stroke="#F26C8B" stroke-opacity="0.72" stroke-width="1"/>
+    <circle cx="210" cy="152" r="2.6" fill="#F26C8B"/>
+    </svg>
