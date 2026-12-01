@@ -1,0 +1,1285 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "rgt_mini",
+ "name": "hince Raw Glow Gel Tint Mini",
+ "product_type": "lip tint",
+ "catalog": "hince/hince_raw_glow_gel_tint_mini",
+ "extends": "rgt",
+ "use_when": "Thiết kế cho hince Raw Glow Gel Tint Mini (bản mini, set mini): đọc LINE.md của Raw Glow Gel Tint trước, file này chỉ ghi điểm khác.",
+ "aliases": [
+  "Raw Glow Gel Tint Mini",
+  "raw glow mini",
+  "rgt mini",
+  "son mini hince",
+  "gel tint mini",
+  "2ml",
+  "로 글로우 젤 틴트 미니",
+  "로글로우 미니",
+  "MINI",
+  "R002",
+  "R004",
+  "R006",
+  "R007",
+  "R008",
+  "R009",
+  "R010",
+  "R012",
+  "R013",
+  "R014",
+  "R015",
+  "R017",
+  "Raw Rose",
+  "Fever",
+  "Raw Grape",
+  "Chill",
+  "Rare",
+  "Raw Lilac",
+  "Raw Cherry",
+  "Raw Fig",
+  "Pink Pepper",
+  "Raw Coco",
+  "Bite",
+  "Raw Peach"
+ ],
+ "applies_to_lines": [],
+ "inherits": "rgt",
+ "inherits_note": "Everything not written here follows lines/rgt (Constantia titles, jelly POINT pill, shade sphere, coat bar, LƯU Ý style, product pair rule). This file lists only what is different for the 2ml Mini plus its own signature.",
+ "shades": [
+  {
+   "code": "R002",
+   "name": "Raw Rose",
+   "hex": "#C14E6B",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "R004",
+   "name": "Fever",
+   "hex": "#CC2939",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "R006",
+   "name": "Raw Grape",
+   "hex": "#A84258",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "R007",
+   "name": "Chill",
+   "hex": "#A32B43",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "R008",
+   "name": "Rare",
+   "hex": "#B4575F",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "R009",
+   "name": "Raw Lilac",
+   "hex": "#E26080",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "R010",
+   "name": "Raw Cherry",
+   "hex": "#C13C62",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "R012",
+   "name": "Raw Fig",
+   "hex": "#AC3A47",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "R013",
+   "name": "Pink Pepper",
+   "hex": "#E2465D",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "R014",
+   "name": "Raw Coco",
+   "hex": "#9B4B4C",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "R015",
+   "name": "Bite",
+   "hex": "#9F1634",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  },
+  {
+   "code": "R017",
+   "name": "Raw Peach",
+   "hex": "#F8797B",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint_mini/facts.json (catalog)"
+  }
+ ],
+ "story": "Raw Glow Gel Tint Mini là phiên bản 2ml của Raw Glow Gel Tint (bản full-size 4ml): cùng chất gel và đầu cọ, thân son nhỏ gọn, 12 màu chọn lọc từ các bộ sưu tập. Thiết kế của Mini tươi và 'ngọt' hơn bản gốc: chữ RAW GLOW đi kèm chữ MINI dạng thạch hồng đậm có các giọt bong bóng, hồng tươi #ED6A83 thay cho hồng phấn, nhiều pill thạch bóng.",
+ "mood_keywords": [
+  "nhỏ gọn",
+  "Bong bóng tươi vui",
+  "Hồng kẹo ngọt",
+  "vui tươi, tinh nghịch",
+  "Giọt thạch",
+  "tươi mới",
+  "Kích thước bỏ túi"
+ ],
+ "signature": [
+  "Lockup RAW GLOW + MINI: chữ jelly rgt màu hồng nhạt, theo sau (xếp ngang) hoặc nằm dưới (xếp chồng, góc dưới phải) chữ 'MINI' jelly hồng đậm hơn kèm 3 giọt jelly '•:' phía trước — luôn dùng file PNG gốc",
+  "Dùng màu hồng kẹo tươi hơn #ED6A83 cho tiêu đề serif Constantia Bold in hoa với tracking sát (-50 đến -75), thay cho màu hồng phấn #DC97A3 của dòng rgt.",
+  "Các pill jelly bổ sung: pill ra mắt 'Chính thức ra mắt!', pill hashtag '#RefreshingGlowTint', pill NEW — đều áp dụng công thức pill rgt (đổ bóng #D07E8C, phát sáng trong, vát cạnh bevel) với sắc hồng đậm hơn",
+  "Huy hiệu bầu dục '12 Màu': hình elip thạch hồng có vòng viền trắng mảnh bên trong và chữ số font Constantia.",
+  "Ô SKU shade vuông: nền vệt swatch tràn viền theo màu shade, logo 'hince' căn giữa phía trên, khung ảnh môi, số nét mảnh cỡ lớn + tên viết hoa Constantia, tag MAIN / WARM BEST, cặp sản phẩm mini ở góc dưới bên phải",
+  "Cặp lọ mini (đóng nắp + mở cọ) tách từ file PSD Mini Nukki; thân lọ ngắn và tròn hơn bản full-size, phủ sắc màu theo từng shade"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220",
+   "what": "Mini Description 01 (1000 x 27372): launch hero, Best 12 section, color chart, POINT pages, all Mini type roles; vector smart objects 'title' and 'mini' rendered to PNG"
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_02_VN_b2c2a0",
+   "what": "Mini Description 02 (1000 x 6560): NEW jelly pill + 'Mini' title, size comparison, notice, stacked lockup export 019 ('로글로우 미니 서브_핑크')"
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_b32e03",
+   "what": "PDF version of the Mini Description (pages 01-03), same content"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Nukki/hince_Raw_Glow_Gel_Tint_Mini_Product_Mini_Product.psd",
+   "what": "Mini product cut-outs: groups '01'-'25' (closed + open layer each) + shared shadow layers '레이어 2'; group number = shade number, checked against the bottle colours in SKU_Color_xx.png"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Description/",
+   "what": "SKU_Color_02...17.png (shade squares), Short_Ver_01-05.png, SKU_MAIN.png (flattened, no PSD)"
+  },
+  {
+   "file": "research/hince/hince_raw_glow_gel_tint_mini/facts.json",
+   "what": "catalog: 12 shades, 2ml"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Nukki/hince_Raw_Glow_Gel_Tint_Mini_R002_Raw_Rose_Texture_01_Lilac.png; ..._R013_Pink_Pepper_Texture_02_Dạng_Tròn.png; hince__hince-raw-glow-gel-tint-mini__<code>-<slug>__...__product__*.png",
+   "what": "Mini textures (R009 smear, R013 sphere) and the 12 named Mini product PNGs (replace the PSD-group exports; body colour diff <= 2.6/255)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#ED6A83",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 03_Point_01~03 / Point_01 / 그룹 109 / title (HIỆU ỨNG / RAW-GLOW) and Mini02 / 04 / title / title / Mini",
+   "use": "Tiêu đề phụ và chữ 'Mini'"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F07C9C",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 1. 도비라 / Main txt / title / txt (MINI run)",
+   "use": "Chữ MINI trong dòng tên sản phẩm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EE758C",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 03_Point_01~03 / Point_01 / 그룹 109 / title (bóng mượt và căng mọng run)",
+   "use": "Từ nhấn in đậm trong nội dung"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EB6676",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / 발색+제형 / title&line / Color Chart",
+   "use": "Tiêu đề Color Chart và đường kẻ mảnh"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#EA3E73",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / colors / colors / Best Colors / title (RAW GLOW GEL TINT MINI)",
+   "use": "Tiêu đề tên sản phẩm hồng đậm trên section Best 12"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E0005A",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / colors / colors / Best Colors / text (Best 12)",
+   "use": "Chỉ dùng cho 'Best 12'"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E70067",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / 컬러차트 / colors / 9 / 09 / new / NEW",
+   "use": "Chữ tag NEW trên biểu đồ"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D14A50",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / 컬러차트 / colors / 2 / 2 / tt / MAIN",
+   "use": "Chữ trên tag MAIN / WARM BEST / COOL BEST"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FDFFCA",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Description/hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_SKU_Color_02.png (measured pixel median of the MAIN tag)",
+   "use": "Màu nền tag MAIN (kem nhạt); các tag khác dùng màu trắng"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#D07E8C",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 1. 도비라 / Main txt / title / txet / 사각형 516 복사 4 (DropShadow)",
+   "use": "Bóng đổ jelly pill (cùng công thức với rgt)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2A2A2A",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 1. 도비라 / Main txt / title / txt (hince Raw Glow Gel Tint)",
+   "use": "chữ chính (đậm hơn rgt #484848)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4A4141",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 3. 메인 / Main txt / Hiệu ứng căng bóng đ...",
+   "use": "chữ body tối ấm trên các trang ảnh"
+  },
+  {
+   "role": "chữ",
+   "hex": "#DC6284",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 4. 미니 틴트 / img / 제품 / txt / Full size",
+   "use": "Dung tích in đậm (4ml / 2ml)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCEDF0",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / preview.jpg pixel median at y 700 (hero gradient 사각형 1, fill not readable in meta)",
+   "use": "cuối nền hero màu hồng nhạt (đỉnh là #FFFFFF)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Mini hero chuyển trắng sang hồng",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#FCEDF0",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 1. 도비라 / img / 사각형 1 (colours measured on preview.jpg at y 20 and y 700)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề chính tiếng Việt (serif in hoa)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 109.7,
+   "tracking": -50,
+   "leading": 1.39,
+   "case": "upper",
+   "color": "#ED6A83",
+   "effects": "none",
+   "sample": "HIỆU ỨNG / RAW-GLOW",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 03_Point_01~03 / Point_01 / 그룹 109 / title"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (serif in hoa, dài)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 98.7,
+   "tracking": -75,
+   "leading": 1.55,
+   "case": "upper",
+   "color": "#ED6A83",
+   "effects": "none",
+   "sample": "MÀU SẮC TRONG VEO / & TƯƠI TẮN",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 03_Point_01~03 / Point_02 / MÀU SẮC TRONG VEO & TƯƠI TẮN"
+  },
+  {
+   "role": "Từ 'Mini' trong tiêu đề dòng sản phẩm",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 152.9,
+   "tracking": 0,
+   "leading": 0.82,
+   "case": "title",
+   "color": "#ED6A83",
+   "effects": "NEW jelly pill centred above it",
+   "sample": "Mini",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_02_VN_b2c2a0 / 04 / title / title / Mini"
+  },
+  {
+   "role": "Dòng tên sản phẩm",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 57.6,
+   "tracking": -20,
+   "leading": 1.63,
+   "case": "title (chữ hince luôn viết thường)",
+   "color": "#2A2A2A",
+   "effects": "'MINI' at 76.8 px #F07C9C caps on the same baseline",
+   "sample": "hince Raw Glow Gel Tint MINI",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 1. 도비라 / Main txt / title / txt"
+  },
+  {
+   "role": "Nhãn viên thuốc (ra mắt)",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 65.9,
+   "tracking": -25,
+   "leading": 1.61,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "inside element pill_launch_jelly",
+   "sample": "Chính thức ra mắt!",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 1. 도비라 / Main txt / title / txet / Chính thức ra mắt!"
+  },
+  {
+   "role": "Nhãn viên thuốc (hashtag)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 82.3,
+   "tracking": -25,
+   "leading": 1.66,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "inside element pill_hashtag_jelly",
+   "sample": "#RefreshingGlowTint",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 3. 메인 / Main txt / title / #RefreshingGlowTint"
+  },
+  {
+   "role": "Nhãn viên thuốc ('NEW')",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 42.6,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "inside element pill_new_jelly (rgt uses a flat Akkurat NEW pill)",
+   "sample": "NEW",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_02_VN_b2c2a0 / 04 / title / title / new / NEW"
+  },
+  {
+   "role": "Nội dung tiếng Việt",
+   "font_original": "NotoSansCJKkr-Regular + NotoSansCJKkr-Bold highlight",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 1.52,
+   "case": "sentence",
+   "color": "#2A2A2A",
+   "effects": "highlight run Noto Sans CJK KR Bold #EE758C",
+   "sample": "Chỉ có bóng mượt và căng mọng / Không bết dính",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 03_Point_01~03 / Point_01 / 그룹 109 / title (body)"
+  },
+  {
+   "role": "So sánh dung tích",
+   "font_original": "Akkurat + Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Regular / Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 42,
+   "tracking": -25,
+   "leading": 2.25,
+   "case": "sentence",
+   "color": "#2A2A2A",
+   "effects": "volume in bold #DC6284",
+   "sample": "Full size 4ml / Mini 2ml",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 4. 미니 틴트 / img / 제품 / txt / Full size"
+  },
+  {
+   "role": "badge numeral ('12 Màu')",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 86.4,
+   "tracking": 10,
+   "leading": 0.32,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "'Màu' 40.6 px below; the run is Constantia Regular but renders slanted in the source (layer transform), so use the PNG badge rather than live text; font-variant-numeric: lining-nums (brand master: Constantia always lining figures; CSS `*{font-variant-numeric:lining-nums!important}` because a `font:` shorthand resets it)",
+   "sample": "12 / Màu",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / colors / colors / Best Colors / title (12 Màu)"
+  },
+  {
+   "role": "Tiêu đề mục (Best 12)",
+   "font_original": "Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 60.4,
+   "tracking": 0,
+   "leading": 1.65,
+   "case": "upper",
+   "color": "#E0005A",
+   "effects": "on a jelly band (DropShadow #C94158 95%)",
+   "sample": "Best 12",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / colors / colors / Best Colors / text / Best 12"
+  },
+  {
+   "role": "Mã màu (bảng màu)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40.4,
+   "tracking": 0,
+   "leading": 0.9,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "number only ('02'), name below in Akkurat-Bold 22 px white; font-variant-numeric: lining-nums (brand master: Constantia always lining figures; CSS `*{font-variant-numeric:lining-nums!important}` because a `font:` shorthand resets it)",
+   "sample": "02",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / 컬러차트 / colors / 2 / 2 / 02"
+  },
+  {
+   "role": "Tên màu (bảng màu)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -25,
+   "leading": 1.65,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "under the italic number",
+   "sample": "Raw Rose",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / 컬러차트 / colors / 2 / 2 / Raw Rose"
+  },
+  {
+   "role": "Chữ trên tag (MAIN / BEST)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22.2,
+   "tracking": -20,
+   "leading": 0.91,
+   "case": "upper",
+   "color": "#D14A50",
+   "effects": "in a small rounded white tag (사각형 594, stroke 1.39 px); MAIN tag fill #FDFFCA on SKU squares",
+   "sample": "MAIN",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / 컬러차트 / colors / 2 / 2 / tt / MAIN"
+  },
+  {
+   "role": "Tiêu đề đầu biểu đồ",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 10,
+   "leading": 1.6,
+   "case": "title",
+   "color": "#EB6676",
+   "effects": "right side 'Raw Glow Gel Tint Mini' 24.7 px, hairline under both (element divider_color_chart_title)",
+   "sample": "Color Chart",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / 발색+제형 / title&line / Color Chart"
+  },
+  {
+   "role": "Tiêu đề ghi chú (Notes)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54.6,
+   "tracking": -5,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#DC97A3",
+   "effects": "numbered notes: number #DC97A3, text #555555 Noto Sans CJK KR 27.3 px",
+   "sample": "LƯU Ý",
+   "from": "hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_02_VN_b2c2a0 / 05 / Notice / con / title / LƯU Ý"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "raw_glow_mini_row",
+   "text": "RAW GLOW •: MINI",
+   "desc": "Cụm lockup một dòng: chữ jelly 'RAW GLOW' màu hồng nhạt (trung vị #EAB0BA) cao khoảng 55% chiều cao chữ hoa của chữ jelly 'MINI' lớn hơn, hồng đậm hơn (trung vị #DE7F9B), theo sau 'MINI' là ba giọt jelly (một lớn, hai nhỏ). Vector smart object xuất ở 2400 px.",
+   "asset": "assets/rgt_mini__lettering__raw_glow_mini_row.webp",
+   "variants": [
+    "assets/rgt_mini__lettering__raw_glow_mini_stacked.webp",
+    "assets/rgt_mini__lettering__mini_bubbles.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Vector Smart Object .ai tại nhóm lớp 03_Point_01~03 / Point_01 / danh sách điểm nổi bật / title)",
+   "recipe": "Lettering RAW GLOW của rgt + chữ MINI vẽ cùng phong cách thạch (jelly), MINI cao gấp 1.8×, màu #DE7F9B, kèm 3 giọt bóng kích thước nhỏ dần.",
+   "ai_prompt": "Logo lockup 'RAW GLOW' in small pale-pink glossy jelly bubbly letters followed by a bigger 'MINI' in deeper candy-pink glossy jelly letters and three tiny jelly droplets, gummy translucent material with white highlights, isolated on transparent background",
+   "when": "Tiêu đề mục và banner khổ ngang cho bản Mini.",
+   "dont": [
+    "Không gõ lại 'MINI' bằng font chữ thường.",
+    "Không tách rời 'RAW GLOW' khỏi 'MINI' trong các thiết kế dòng Mini."
+   ],
+   "svg": "assets/rgt_mini__lettering__raw_glow_mini_row.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E088A1), 14 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_mini__lettering__raw_glow_mini_stacked.svg",
+    "assets/rgt_mini__lettering__mini_bubbles.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "raw_glow_mini_stacked",
+   "text": "RAW GLOW / •: MINI",
+   "desc": "Cụm lockup xếp tầng: 'RAW GLOW' ở trên (chữ jelly hồng nhạt), '•: MINI' cỡ nhỏ hồng đậm hơn căn phải bên dưới 'GLOW'. Bản xuất gốc 434×115 px (smart object dạng file liên kết nên không thể lấy ở độ phân giải cao hơn). Có thể thấy bản gộp phẳng lớn gấp 2× ở phần đầu Mini01 (xem ref launch_hero_4x5).",
+   "asset": "assets/rgt_mini__lettering__raw_glow_mini_stacked.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (Linked Smart Object tiêu đề phụ màu hồng bản mini Raw Glow)",
+   "recipe": "Giống raw_glow_mini_row, dòng MINI căn phải bên dưới chữ GLOW với chiều cao bằng 45%.",
+   "ai_prompt": "Stacked logo: 'RAW GLOW' in pale-pink glossy jelly bubbly letters, below it right-aligned a small deeper-pink jelly 'MINI' with three droplets before it, isolated on transparent background",
+   "when": "Hero / bìa bản Mini (căn giữa phía trên), rộng tối đa ~430 px trên khổ 1080 px cho đến khi có file lớn hơn",
+   "dont": [
+    "Không phóng to quá mức ~110%.",
+    "Không bao giờ gõ lại bằng font chữ."
+   ],
+   "svg": "assets/rgt_mini__lettering__raw_glow_mini_stacked.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#ECABB6), 11 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "mini_bubbles",
+   "text": "MINI •:",
+   "desc": "Chữ 'MINI' đứng riêng kiểu jelly hồng kẹo đậm (trung vị #E28BA2) kèm ba giọt nước phía sau; vector smart object 'mini' xuất ở 1600 px.",
+   "asset": "assets/rgt_mini__lettering__mini_bubbles.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (Vector Smart Object tại cụm chữ bong bóng 'mini' phần swatch màu chính)",
+   "recipe": "Chữ MINI vẽ theo phong cách jelly của RAW GLOW, màu #E28BA2, kèm ba giọt nước.",
+   "ai_prompt": "The word MINI in glossy candy-pink jelly 3D bubbly letters with three small jelly droplets, gummy translucent material, white highlights, isolated on transparent background",
+   "when": "Sticker bóng thoại, so sánh kích thước, điểm nhấn nhỏ.",
+   "dont": [
+    "Không bao giờ gõ lại bằng font chữ."
+   ],
+   "svg": "assets/rgt_mini__lettering__mini_bubbles.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E38DA4), 7 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "pill_launch_jelly",
+   "name": "Pill jelly ra mắt",
+   "type": "pill",
+   "asset": "assets/rgt_mini__element__pill_launch_jelly.webp",
+   "desc": "Viên nang thạch hồng bản rộng với chữ trắng 'Chính thức ra mắt!'; tách nền từ bản preview Mini01 (gốc 1000 px) và phục hồi lại phần chữ trắng.",
+   "spec": "649×123 px @1080 (601×114 px @1000 [187,538,788,652]), bo góc ~0.25 chiều cao (vuông hơn viên rgt POINT), nền hồng, DropShadow #D07E8C 86% d2 s3, InnerGlow trắng 27% s13, Bevel s5, Satin #FDB3C0 67% d23. Chữ Noto Sans CJK KR Bold 65.9 px màu trắng.",
+   "when": "Dòng tin ra mắt / sự kiện ngay dưới cụm logo",
+   "placement": "Căn giữa, cách phía dưới dòng tên sản phẩm 40 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_hashtag_jelly",
+   "name": "Pill jelly hashtag",
+   "type": "pill",
+   "asset": "assets/rgt_mini__element__pill_hashtag_jelly.webp",
+   "desc": "Nhãn viên thuốc jelly hồng bo tròn dài '#RefreshingGlowTint'.",
+   "spec": "888×152 px @1080 ([90,3605,912,3746] @1000), bo tròn tối đa, áp dụng cùng hiệu ứng jelly (DropShadow #D07E8C 43%). Chữ Akkurat-Bold 82.3 px màu trắng.",
+   "when": "Hashtag / câu chiến dịch đặt trên ảnh người mẫu",
+   "placement": "Căn giữa ở 1/3 trên của phần ảnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_new_jelly",
+   "name": "Pill jelly NEW",
+   "type": "pill",
+   "asset": "assets/rgt_mini__element__pill_new_jelly.webp",
+   "desc": "Thẻ pill hiệu ứng jelly nhỏ với chữ 'NEW' màu trắng, font Constantia Bold.",
+   "spec": "177×68 px ở 1080 ([418,111,582,174] ở 1000), bo tròn tối đa, hiệu ứng jelly. Chữ Constantia Bold 42.6 px trắng.",
+   "when": "Phía trên chữ 'Mini' / các màu mới",
+   "placement": "Căn giữa phía trên tiêu đề",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_12_colors",
+   "name": "'12 Màu' oval badge",
+   "type": "badge",
+   "asset": "assets/rgt_mini__element__badge_12_colors_oval.webp",
+   "desc": "Hình elip ngang chất jelly hồng, vòng trong nét mảnh trắng, số '12' lớn và chữ 'Màu' bên dưới bằng font Constantia trắng.",
+   "spec": "~258×188 px @1080 ([684,7000,932,7187] @1000), gradient hồng, Drop Shadow #EB667E, viền trắng 1 px lùi vào trong ~8 px. Chữ Constantia 86.4 / 40.6 px màu trắng.",
+   "when": "Bên cạnh tiêu đề Best 12 / dải màu",
+   "placement": "Phía trên-phải tiêu đề mục màu",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tab_dashed_outline",
+   "name": "Nhãn viền nét đứt",
+   "type": "tab",
+   "asset": "assets/rgt_mini__element__tab_dashed_outline.webp",
+   "desc": "Khung chữ nhật bo góc viền nét đứt trắng, bên trong trống (để đặt nhãn ngắn màu trắng).",
+   "spec": "240×66 px ở 1080 (khung [601,5982,825,6046] ở 1000), viền nét đứt trắng ~2 px, không tô nền.",
+   "when": "Nhãn kênh / phiên bản nhỏ trên ảnh",
+   "placement": "Đặt đè lên ảnh sản phẩm, gần thân sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "divider_color_chart_title",
+   "name": "Đường kẻ tiêu đề Color Chart",
+   "type": "divider",
+   "asset": "assets/rgt_mini__element__divider_color_chart_title.webp",
+   "desc": "Chữ 'Color Chart' bên trái và 'Raw Glow Gel Tint Mini' bên phải bằng font Constantia màu hồng san hô, đặt trên đường kẻ mảnh toàn chiều ngang.",
+   "spec": "Rộng 965 px ở khung 1080 (893 px ở khung 1000), nét mảnh 1 px #EB6676, chữ Constantia 41 / 24.7 px #EB6676.",
+   "when": "Phía trên mọi bảng màu",
+   "placement": "Lề hai bên 52 px, phía trên biểu đồ 40 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "mini_product_pair",
+   "name": "Cặp sản phẩm mini",
+   "type": "card",
+   "asset": "assets/rgt_mini__product__R002_raw_rose.webp",
+   "desc": "Chai mini đóng nắp + thân mở kèm đầu cọ, thân son nhuộm theo màu shade, đổ bóng xám dịu. Gồm 12 file tương ứng 12 màu Mini (rgt_mini__product__R0xx_<slug>.png).",
+   "spec": "1327×1559 mỗi file, cùng khung tọa độ (bbox) trên mọi file (xếp chồng các lớp để chuyển màu).",
+   "when": "Mọi thiết kế phiên bản Mini",
+   "placement": "Góc dưới phải ở khung vuông SKU; căn giữa ở trang hero/sản phẩm",
+   "variants": [
+    "assets/rgt_mini__product__R002_raw_rose.webp",
+    "assets/rgt_mini__product__R004_fever.webp",
+    "assets/rgt_mini__product__R006_raw_grape.webp",
+    "assets/rgt_mini__product__R007_chill.webp",
+    "assets/rgt_mini__product__R008_rare.webp",
+    "assets/rgt_mini__product__R009_raw_lilac.webp",
+    "assets/rgt_mini__product__R010_raw_cherry.webp",
+    "assets/rgt_mini__product__R012_raw_fig.webp",
+    "assets/rgt_mini__product__R013_pink_pepper.webp",
+    "assets/rgt_mini__product__R014_raw_coco.webp",
+    "assets/rgt_mini__product__R015_bite.webp",
+    "assets/rgt_mini__product__R017_raw_peach.webp"
+   ],
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tag_main_best",
+   "name": "Nhãn MAIN / WARM BEST",
+   "type": "tab",
+   "asset": "assets/rgt_mini__element__spec_tag_main_best.webp",
+   "desc": "Các thẻ tag bo góc nhỏ đặt phía trên tên shade trên ô SKU vuông và bảng màu.",
+   "spec": "Chiều cao ~33 px ở khổ 1080 (194×43 ở khổ 1000 trên bảng), bo góc 6 px, nền trắng (MAIN: #FDFFCA), viền 1.39 px, chữ Akkurat-Bold 22 px #D14A50 IN HOA tracking -20, padding 10 px, khoảng cách giữa các tag 10 px.",
+   "when": "Chỉ dùng cho các màu có nhãn từ thương hiệu (MAIN, WARM / COOL / NEUTRAL / GLOBAL BEST, NEW)",
+   "placement": "Phía trên tên màu, căn thẳng lề trái với tên màu",
+   "svg": "assets/rgt_mini__element__spec_tag_main_best.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "mini_shade_sphere",
+   "name": "Khối cầu màu chất jelly cỡ nhỏ",
+   "type": "texture",
+   "asset": "assets/rgt_mini__texture__R013_pink_pepper_sphere.webp",
+   "desc": "Glossy jelly sphere of R013 Pink Pepper, Mini-only shade (Mini Nukki 'R013_Pink_Pepper_Texture_02_Dạng_Tròn').",
+   "spec": "1270×1271 px cắt gọn từ file PNG Nukki 3000 px; áp dụng cùng quy cách như rgt shade_sphere.",
+   "when": "Chấm màu, ô chọn màu, chi tiết trang trí nền dưới khung 9:16 cho R013",
+   "placement": "Nền hồng nhạt / trắng; chỉ đặt cạnh nhãn R013",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "mini_shade_smear",
+   "name": "Vệt gel nhỏ",
+   "type": "texture",
+   "asset": "assets/rgt_mini__texture__R009_raw_lilac_smear.webp",
+   "desc": "Vệt swatch chất gel có ánh bóng trắng mềm ở giữa; màu trung vị #E05E7D = R009 Raw Lilac catalog #E26080.",
+   "spec": "2211×1466 px đã cắt viền. Tâm trắng bán trong suốt: chỉ dùng trên nền sáng (#FFFFFF–#FCEDF0), không dùng trên nền tối.",
+   "when": "Phần đáy khung 9:16 (templates/story_9x16.html: rộng 1260 px, xoay -8 deg, cắt sát cạnh dưới)",
+   "placement": "Bên dưới hộp nội dung, đặt trực tiếp trên nền không đè thành phần khác",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_jelly_pill",
+   "name": "Pill bóng 3D chuẩn dòng (RAW GLOW GEL TIN)",
+   "type": "pill",
+   "asset": "assets/rgt_mini__element__kit_jelly_pill.webp",
+   "svg": "assets/rgt_mini__element__kit_jelly_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Pill bóng 3D thanh lịch chuẩn dòng Raw Glow / Water Liquid Glow HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (RAW GLOW GEL TIN)",
+   "type": "pill",
+   "asset": "assets/rgt_mini__element__kit_shade_pill.webp",
+   "svg": "assets/rgt_mini__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "mini_launch_hero",
+   "name": "Hero ra mắt (lockup + tên + pill + người mẫu)",
+   "format": "4x5",
+   "ref": "refs/rgt_mini__ref__launch_hero_4x5.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền chuyển sắc từ trắng sang #FCEDF0, ảnh model đặt từ y 0.55"
+    },
+    {
+     "name": "cụm lockup",
+     "x": 0.0815,
+     "y": 0.1244,
+     "w": 0.8444,
+     "h": 0.1837,
+     "px": [
+      88,
+      168,
+      912,
+      248
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Xếp chồng hai dòng RAW GLOW / •: MINI",
+     "layer_note": "L4 đặt trên: background (L0)"
+    },
+    {
+     "name": "tên sản phẩm",
+     "x": 0.1222,
+     "y": 0.3615,
+     "w": 0.7556,
+     "h": 0.0415,
+     "px": [
+      132,
+      488,
+      816,
+      56
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "hince Raw Glow Gel Tint MINI",
+     "layer_note": "L2 đặt trên: background (L0)"
+    },
+    {
+     "name": "Nhãn ra mắt dạng viên",
+     "x": 0.1778,
+     "y": 0.4326,
+     "w": 0.6222,
+     "h": 0.0889,
+     "px": [
+      192,
+      584,
+      672,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "pill_launch_jelly",
+     "layer_note": "L4 đặt trên: background (L0)"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.0,
+     "y": 0.5511,
+     "w": 1.0,
+     "h": 0.4489,
+     "px": [
+      0,
+      744,
+      1080,
+      606
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Gương mặt / môi người mẫu cùng phiên bản Mini",
+     "layer_note": "Đặt lớp L1 chồng có chủ đích trên 'background' (L0)"
+    }
+   ],
+   "rules": [
+    "Thông số đo trên phần đầu Mini01 1000x1250 (fid hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220): lockup [78,156,929,382], tên sản phẩm [141,451,859,503], pill [187,538,788,652]",
+    "Căn giữa mọi thành phần"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1250
+   ]
+  },
+  {
+   "id": "mini_sku_square",
+   "name": "Ô vuông SKU màu mini",
+   "format": "1x1",
+   "ref": "refs/rgt_mini__ref__mini_sku_single.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền màu shade kèm vệt gel bóng chéo"
+    },
+    {
+     "name": "logo",
+     "x": 0.4111,
+     "y": 0.0519,
+     "w": 0.1778,
+     "h": 0.0519,
+     "px": [
+      444,
+      56,
+      192,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Wordmark hince trắng căn giữa trên",
+     "layer_note": "L4 đặt trên: background (L0)"
+    },
+    {
+     "name": "ảnh môi",
+     "x": 0.1,
+     "y": 0.1407,
+     "w": 0.8,
+     "h": 0.6074,
+     "px": [
+      108,
+      152,
+      864,
+      656
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh macro môi thoa son bóng đóng khung sáng",
+     "layer_note": "L1 đặt trên: background (L0)"
+    },
+    {
+     "name": "cặp sản phẩm",
+     "x": 0.6667,
+     "y": 0.6667,
+     "w": 0.2333,
+     "h": 0.2815,
+     "px": [
+      720,
+      720,
+      252,
+      304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Cặp thỏi mini đóng + mở nắp với đầu cọ",
+     "layer_note": "L2 đặt trên: background (L0), lip photo (L1)"
+    },
+    {
+     "name": "mã số màu (shade)",
+     "x": 0.1,
+     "y": 0.8074,
+     "w": 0.1556,
+     "h": 0.1407,
+     "px": [
+      108,
+      872,
+      168,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Số màu lớn '02'",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "Các nhãn",
+     "x": 0.2778,
+     "y": 0.8074,
+     "w": 0.2889,
+     "h": 0.0519,
+     "px": [
+      300,
+      872,
+      312,
+      56
+     ],
+     "grid_cols": "col 4–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn pill MAIN / WARM BEST",
+     "layer_note": "L4 đặt trên: background (L0)"
+    },
+    {
+     "name": "Tên màu (shade)",
+     "x": 0.2778,
+     "y": 0.8667,
+     "w": 0.2889,
+     "h": 0.0963,
+     "px": [
+      300,
+      936,
+      312,
+      104
+     ],
+     "grid_cols": "col 4–7",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "RAW ROSE / Màu Hồng Ấm",
+     "layer_note": "L3 đặt trên: background (L0)"
+    }
+   ],
+   "rules": [
+    "File PNG đã gộp lớp, không có PSD: khối chữ trắng đo tại x 94–519, y 829–951 trên SKU_Color_02.png; các vùng khác ước lượng bằng mắt",
+    "Font của chữ số và mô tả phụ chưa được xác minh (xem mục đang mở)"
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    398,
+    398
+   ]
+  },
+  {
+   "id": "mini_point_page",
+   "name": "Trang POINT (nhãn pill + tiêu đề serif in hoa cỡ lớn)",
+   "format": "4x5",
+   "ref": "refs/rgt_mini__ref__mini_point_single.webp",
+   "zones": [
+    {
+     "name": "Nhãn pill POINT",
+     "x": 0.414,
+     "y": 0.0615,
+     "w": 0.172,
+     "h": 0.0462,
+     "px": [
+      414,
+      96,
+      172,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pill jelly 'POINT 1' căn giữa trên"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.196,
+     "y": 0.1385,
+     "w": 0.608,
+     "h": 0.1641,
+     "px": [
+      196,
+      216,
+      608,
+      256
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "HIỆU ỨNG RAW-GLOW (Constantia Bold 2 dòng)"
+    },
+    {
+     "name": "body",
+     "x": 0.118,
+     "y": 0.3282,
+     "w": 0.764,
+     "h": 0.1641,
+     "px": [
+      118,
+      512,
+      764,
+      256
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chỉ có bóng mướt và căng mọng / Không bết dính / #RAW GLOW"
+    },
+    {
+     "name": "hình ảnh chủ đạo (visual)",
+     "x": 0.0,
+     "y": 0.5385,
+     "w": 1.0,
+     "h": 0.4615,
+     "px": [
+      0,
+      840,
+      1000,
+      720
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh cận môi bóng ướt đang thoa cọ gel"
+    }
+   ],
+   "rules": [
+    "Chuyển thể từ Mini01 Point 01–03 (pill y 17998, tiêu đề 18092–18325, nội dung 18404–18540); tính theo tỷ lệ của module, không đo trên file 4:5"
+   ],
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1560
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1520
+    ]
+   },
+   "ref_size": [
+    294,
+    458
+   ],
+   "target_format": "4x5"
+  }
+ ],
+ "imagery": {
+  "product": "Cặp mini (đóng + mở nắp) kèm bóng đổ xám; hàng 5–12 thỏi mini xếp thẳng đứng trên nền trắng.",
+  "model": "Cận cảnh môi bóng phong cách K-beauty tương tự dòng Raw Glow Gel Tint; môi thường chụp cùng đầu cọ chạm nhẹ lên môi",
+  "background": "Chuyển sắc từ trắng sang #FCEDF0 ở trang Description; vệt màu phủ kín theo shade trên các ô vuông SKU",
+  "light": "Sáng, dịu nhẹ, tông sáng cao (high-key)",
+  "props": "Giọt thạch jelly, khung bóng thoại, chai full-size đặt cạnh bản mini để so sánh kích thước."
+ },
+ "copy_voice": "Như rgt nhưng vui và gần hơn: nhiều câu cảm thán ngắn ('Chính thức ra mắt!', 'Mini!'), nhấn kích thước nhỏ gọn và so sánh Full size 4ml / Mini 2ml. Giữ MINI viết hoa, hashtag tiếng Anh. Không dùng thành tích bán hàng / giải thưởng trong mẫu của mình (nguồn có, nhưng là claim).",
+ "do": [
+  "Luôn dùng cụm lockup RAW GLOW + MINI cho thiết kế bản Mini, tuyệt đối không dùng RAW GLOW đứng một mình",
+  "Dùng #ED6A83 cho headline và #2A2A2A cho chữ nội dung",
+  "Hiển thị cặp sản phẩm mini đúng tên shade từ bộ 12 file PNG sản phẩm.",
+  "Dùng nhãn pill hiệu ứng thạch (jelly) cho các dòng ra mắt / hashtag / NEW",
+  "Bật số thẳng hàng (lining figures) cho mọi đoạn chữ Constantia có số (R002, 02, POINT 1, 00.00%): tuyệt đối không để kiểu số mặc định lệch dòng như 'Ro02'.",
+  "Với khổ 9:16, giữ nội dung nằm trong content box [120,288,888,1248] nhưng để nền (gradient + texture cắt biên) phủ kín toàn bộ khung 1080x1920, bao gồm cả phần một phần ba dưới."
+ ],
+ "dont": [
+  "Dùng ảnh cắt sản phẩm rgt bản full-size cho bản Mini (khác dáng chai)",
+  "Dùng mã hex của bản mini cho bản full-size hoặc ngược lại — catalog khác nhau (vd: R002 Mini #C14E6B so với bản full-size #C04647)",
+  "Không chép huy hiệu giải thưởng Glowpick hoặc số liệu bán hàng từ file gốc vào thiết kế",
+  "Không gõ lại chữ MINI hay RAW GLOW bằng font chữ"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rgt_mini__ref__launch_hero_4x5.webp",
+   "shows": "Phần đầu Mini01: lockup xếp tầng, tên sản phẩm kèm chữ MINI hồng, pill jelly ra mắt trên nền chuyển trắng sang hồng"
+  },
+  {
+   "file": "refs/rgt_mini__ref__best_colors_section.webp",
+   "shows": "Best 12 section: 12 Màu oval badge, mini line-up, shade names"
+  },
+  {
+   "file": "refs/rgt_mini__ref__size_compare_new_pill.webp",
+   "shows": "Mini02: pill jelly NEW + tiêu đề 'Mini', so sánh bản full-size và bản mini"
+  },
+  {
+   "file": "refs/rgt_mini__ref__description_01_overview.webp",
+   "shows": "toàn bộ trang Mini01 theo 5 cột: thứ tự phần và nhịp màu sắc"
+  },
+  {
+   "file": "refs/rgt_mini__ref__sku_color_set_1x1.webp",
+   "shows": "12 ô vuông SKU theo màu"
+  },
+  {
+   "file": "refs/rgt_mini__ref__short_ver_set_1x1.webp",
+   "shows": "Ảnh vuông bản ngắn + ảnh chính SKU MAIN"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout mini_launch_hero",
+    "lettering raw_glow_mini_row",
+    "element pill_launch_jelly",
+    "element mini_product_pair",
+    "element badge_12_colors",
+    "gradient mini hero white to pink"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout mini_point_page",
+    "lettering raw_glow_mini_stacked",
+    "element pill_new_jelly",
+    "element mini_product_pair",
+    "element tag_main_best",
+    "type headline VN (serif caps)",
+    "element mini_shade_smear"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B4_VECTOR",
+   "question": "The stacked lockup smart object '로글로우 미니 서브_핑크' and the hero white lockup '로글로우 미니 메인_화이트' are linked files not inside the PSD; is there a high-resolution PNG/AI of the stacked lockup?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Catalog hex for Mini shades differs from full-size for the same code (R002 #C14E6B vs #C04647). Which is correct for design colour chips?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Mini SKU squares (SKU_Color_xx.png) have no PSD: the big number font and the VN descriptor font are not verified (look like a light grotesque and a sans).",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Mini Nukki PSD groups '01'-'25' were mapped to shade numbers by bottle colour against SKU_Color_xx.png; please confirm group = shade code.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Mini textures (sphere / smear) in the Mini Nukki folder are pixel-identical to the full-size ones (checked for R002), so none are duplicated here - confirm Mini may reuse full-size textures.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "'Best 12' uses Pretendard-Bold, which is not in the font catalog; Be Vietnam Pro Bold is the stand-in.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Nukki file 'R002_Raw_Rose_Texture_01_Lilac.png' measures #E05E7D (= R009 Raw Lilac #E26080), so it is used as the R009 smear; 'Texture_01_Lilac_1.png' measures #C5526E (closer to R002). Confirm which shade each file is.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Raw Glow Gel Tint Mini): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lockup RAW GLOW + MINI: chữ jelly rgt màu hồng nhạt xếp nối tiếp (dạng hàng ngang) hoặc gạch dưới (dạng xếp chồng, góc dưới phải...",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #E70067 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Raw Glow Gel Tint Mini): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Raw Glow Gel Tint Mini): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Raw Glow Gel Tint Mini): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

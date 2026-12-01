@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>ed_watercolor · feed_4x5</title>
+<!-- 1080×1350. Edition intro as a feed: paper ground + blooms at the edges, centred title stack
+     (flower 116–171 → Tô sắc xuân 186–234 → Watercolor Edition 252–328 → line list 346–372),
+     official family shot at 1.3× (image 116–1023, products ≈420–796) masked on all 4 sides so its own
+     pink-white ground melts into the paper (no visible rectangle), olive NEW chip,
+     THE COLOR of BLOOM 832–880 + body 900–1092, frosted Look Item card 1128–1278.
+     Logo black top-centre [494,51,92,25.5] (brand logo_placement 4x5). -->
+<style>
+@font-face{font-family:"Be Vietnam Pro";font-weight:300;src:url("../../../fonts/BeVietnamPro-Light.ttf")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;src:url("../../../fonts/BeVietnamPro-Regular.ttf")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:500;src:url("../../../fonts/BeVietnamPro-Medium.ttf")}
+@font-face{font-family:"SVN-Univers Extended";font-weight:400;src:url("../../../fonts/SVN-Univers%20Extended%20Regular.ttf")}
+:root{--paper:#F9F7F8;--pink:#DFB0C0;--ink:#393435}
+html,body{margin:0;padding:0;background:var(--paper)}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--paper);font-family:"Be Vietnam Pro",sans-serif;color:var(--ink)}
+.a{position:absolute;display:block}
+/* the photo is opaque left/right: feather 4 sides (two masks intersected) */
+.fam{left:-45px;top:116px;width:1170px;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%),linear-gradient(180deg,transparent 0,#000 28%,#000 82%,transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%),linear-gradient(180deg,transparent 0,#000 28%,#000 82%,transparent 100%);
+  mask-composite:intersect}
+/* line list: source colour #CFB6BE is too light on paper; ink at 70 % keeps the caption readable */
+.lines{left:0;width:1080px;top:346px;text-align:center;font-family:"SVN-Univers Extended";font-size:21px;letter-spacing:-0.02em;line-height:1.25;color:var(--ink);opacity:.7;white-space:nowrap}
+.body{left:0;width:1080px;top:900px;margin:0;text-align:center;font-size:32px;font-weight:300;line-height:1.5;letter-spacing:-0.02em;white-space:nowrap}
+.body b{font-weight:500}
+.card{left:60px;top:1128px;width:960px;height:150px}
+.li{left:112px;top:1184px;width:220px}
+.div{left:362px;top:1180px;width:1px;height:46px;background:var(--ink);opacity:.6}
+.list{left:392px;top:1177px;font-size:21px;line-height:1.45;letter-spacing:-0.03em;text-transform:uppercase;color:var(--ink);opacity:.75;white-space:nowrap}
+
+html{overflow:hidden;background:var(--paper);}
+</style>
+</head>
+<body>
+<div class="c">
+  <!-- watercolour blooms bleed off the edges (decoration) -->
+  <img class="a" src="../assets/ed_watercolor__element__texture_bloom_pink.webp" style="left:-130px;top:-90px;width:470px" alt="">
+  <img class="a" src="../assets/ed_watercolor__element__texture_bloom_peach.webp" style="left:830px;top:-60px;width:360px;transform:rotate(8deg)" alt="">
+  <img class="a" src="../assets/ed_watercolor__element__texture_wash_warm.webp" style="left:-200px;top:760px;width:520px;opacity:.75" alt="">
+  <img class="a" src="../assets/ed_watercolor__element__texture_wash_cool.webp" style="left:700px;top:700px;width:620px;opacity:.7" alt="">
+
+  <!-- official family shot under the type, 4-side feather -->
+  <img class="a fam" src="../assets/ed_watercolor__element__photo_family_lineup.webp" alt="Watercolor Edition family">
+
+  <img class="a" src="../../../brand/assets/bbia__logo__black.webp" style="left:494px;top:51px;width:92px" alt="BBIA">
+
+  <img class="a" src="../assets/ed_watercolor__element__icon_flower_asterisk.webp" style="left:513px;top:116px;width:54px" alt="">
+  <img class="a" src="../assets/ed_watercolor__lettering__to_sac_xuan.webp" style="left:390px;top:186px;width:300px" alt="Tô sắc xuân">
+  <img class="a" src="../assets/ed_watercolor__lettering__watercolor_edition.webp" style="left:130px;top:252px;width:820px" alt="Watercolor Edition">
+  <div class="a lines">Last Eye Palette | Ready To Wear Downy Cheek | Glow Tint | Last Auto Gel Eyeliner</div>
+  <img class="a" src="../assets/ed_watercolor__element__pill_new_olive.webp" style="left:900px;top:394px;width:100px" alt="NEW">
+
+  <img class="a" src="../assets/ed_watercolor__lettering__the_color_of_bloom.webp" style="left:260px;top:832px;width:560px" alt="THE COLOR of BLOOM">
+  <p class="a body">Mắt – má – môi<br>Lớp chồng lớp, sắc độ đậm dần<br>nhưng vẫn giữ được độ trong suốt<br><b>Trang điểm sắc nước lấy cảm hứng từ mùa xuân</b></p>
+
+  <img class="a card" src="../assets/ed_watercolor__element__card_look_item.webp" alt="">
+  <img class="a li" src="../assets/ed_watercolor__lettering__look_item_cool.webp" alt="Look Item">
+  <div class="a div"></div>
+  <div class="a list">Last Eye Palette #04 #05 | Downy Cheek #11 #12<br>Glow Tint #20 #21 | Auto Gel Eyeliner #21 – #24</div>
+</div>
+</body>
+</html>

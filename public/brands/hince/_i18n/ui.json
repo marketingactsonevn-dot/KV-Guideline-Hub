@@ -1,0 +1,1544 @@
+{
+  "langs": [
+    {
+      "code": "vi",
+      "label": "VI",
+      "name": "Tiếng Việt"
+    },
+    {
+      "code": "en",
+      "label": "EN",
+      "name": "English"
+    },
+    {
+      "code": "ko",
+      "label": "한국어",
+      "name": "한국어"
+    }
+  ],
+  "ui": {
+    "subtitle_hince": {
+      "vi": "Sổ tay hình ảnh & thiết kế",
+      "en": "Visual & Design Guideline",
+      "ko": "비주얼 & 디자인 가이드북"
+    },
+    "subtitle_bbia": {
+      "vi": "BRAND IDENTITY & KV GUIDEBOOK",
+      "en": "BRAND IDENTITY & KV GUIDEBOOK",
+      "ko": "브랜드 아이덴티티 & KV 가이드북"
+    },
+    "search_placeholder_hince": {
+      "vi": "Tìm dòng, collection, mã màu… (vd: \"chill voyage\", \"R003\")",
+      "en": "Search line, collection, shade… (e.g. \"chill voyage\", \"R003\")",
+      "ko": "라인, 컬렉션, 컬러 코드 검색… (예: \"chill voyage\", \"R003\")"
+    },
+    "search_placeholder_bbia": {
+      "vi": "Tìm dòng, edition, mã màu… (vd: \"over glaze 14\", \"watercolor 21\")",
+      "en": "Search line, edition, shade… (e.g. \"over glaze 14\", \"watercolor 21\")",
+      "ko": "라인, 에디션, 컬러 코드 검색… (예: \"over glaze 14\", \"watercolor 21\")"
+    },
+    "top_catalog": {
+      "vi": "Thư viện",
+      "en": "Catalog",
+      "ko": "카탈로그"
+    },
+    "top_ai": {
+      "vi": "AI Agent",
+      "en": "AI Agent",
+      "ko": "AI 에이전트"
+    },
+    "top_dl_kit": {
+      "vi": "Tải Kit AI (.zip)",
+      "en": "Download AI Kit (.zip)",
+      "ko": "AI 키트 다운로드 (.zip)"
+    },
+    "lang_aria": {
+      "vi": "Chọn ngôn ngữ",
+      "en": "Select language",
+      "ko": "언어 선택"
+    },
+    "menu_open": {
+      "vi": "Mở mục lục",
+      "en": "Open menu",
+      "ko": "목차 열기"
+    },
+    "search_clear": {
+      "vi": "Xoá tìm kiếm",
+      "en": "Clear search",
+      "ko": "검색어 지우기"
+    },
+    "toc_sec_1": {
+      "vi": "I · Khám phá & Nền tảng",
+      "en": "I · Overview & Foundation",
+      "ko": "I · 개요 및 파운데이션"
+    },
+    "toc_brand_master": {
+      "vi": "Brand Master",
+      "en": "Brand Master",
+      "ko": "브랜드 마스터"
+    },
+    "toc_brand_meta": {
+      "vi": "Logo · Màu",
+      "en": "Logo · Color",
+      "ko": "로고 · 컬러"
+    },
+    "toc_catalog": {
+      "vi": "Thư viện trực quan",
+      "en": "Visual Catalog",
+      "ko": "비주얼 카탈로그"
+    },
+    "toc_formats": {
+      "vi": "Design Grid & Khổ ảnh",
+      "en": "Design Grid & Formats",
+      "ko": "디자인 그리드 & 규격"
+    },
+    "toc_ai_guide": {
+      "vi": "Giao thức AI Agent",
+      "en": "AI Agent Protocol",
+      "ko": "AI 에이전트 프로토콜"
+    },
+    "toc_sec_2": {
+      "vi": "II · Dòng sản phẩm",
+      "en": "II · Product Lines",
+      "ko": "II · 제품 라인"
+    },
+    "toc_sec_3": {
+      "vi": "III · Bộ sưu tập & Edition",
+      "en": "III · Collections & Editions",
+      "ko": "III · 컬렉션 & 에디션"
+    },
+    "toc_footer_counts": {
+      "vi": "{lines} dòng sản phẩm · {cols} bộ sưu tập",
+      "en": "{lines} product lines · {cols} collections",
+      "ko": "{lines}개 제품 라인 · {cols}개 컬렉션"
+    },
+    "cat_lip": {
+      "vi": "Môi · Lip",
+      "en": "Lip",
+      "ko": "립 · Lip"
+    },
+    "cat_eye": {
+      "vi": "Mắt & Mày · Eye & Brow",
+      "en": "Eye & Brow",
+      "ko": "아이 & 브로우"
+    },
+    "cat_cheek": {
+      "vi": "Má & Tạo khối · Cheek",
+      "en": "Cheek & Face",
+      "ko": "치크 & 컨투어"
+    },
+    "cat_base": {
+      "vi": "Nền & Phấn · Base",
+      "en": "Base & Cushion",
+      "ko": "베이스 & 쿠션"
+    },
+    "cat_other": {
+      "vi": "Dưỡng da & Khác",
+      "en": "Skincare & Other",
+      "ko": "스킨케어 & 기타"
+    },
+    "kind_line": {
+      "vi": "Dòng SP",
+      "en": "Line",
+      "ko": "라인"
+    },
+    "kind_collection": {
+      "vi": "Bộ sưu tập",
+      "en": "Collection",
+      "ko": "컬렉션"
+    },
+    "kind_line_long": {
+      "vi": "dòng sản phẩm",
+      "en": "product line",
+      "ko": "제품 라인"
+    },
+    "kind_collection_long": {
+      "vi": "bộ sưu tập",
+      "en": "collection",
+      "ko": "컬렉션"
+    },
+    "kind_line_kicker": {
+      "vi": "DÒNG SẢN PHẨM",
+      "en": "PRODUCT LINE",
+      "ko": "제품 라인"
+    },
+    "kind_collection_kicker": {
+      "vi": "BỘ SƯU TẬP · COLLECTION",
+      "en": "COLLECTION · EDITION",
+      "ko": "컬렉션 · 에디션"
+    },
+    "brand_title_hince": {
+      "vi": "Brand Master · Sổ tay nhận diện",
+      "en": "Brand Master · Identity Handbook",
+      "ko": "브랜드 마스터 · 아이덴티티 가이드북"
+    },
+    "brand_title_bbia": {
+      "vi": "BRAND IDENTITY & KV MASTER",
+      "en": "BRAND IDENTITY & KV MASTER",
+      "ko": "브랜드 아이덴티티 & KV 마스터"
+    },
+    "crumb_library": {
+      "vi": "Thư viện",
+      "en": "Catalog",
+      "ko": "카탈로그"
+    },
+    "crumb_lines": {
+      "vi": "Dòng sản phẩm",
+      "en": "Product Lines",
+      "ko": "제품 라인"
+    },
+    "crumb_cols": {
+      "vi": "Bộ sưu tập",
+      "en": "Collections",
+      "ko": "컬렉션"
+    },
+    "loading": {
+      "vi": "Đang mở hồ sơ…",
+      "en": "Loading dossier…",
+      "ko": "가이드를 불러오는 중…"
+    },
+    "not_found_title": {
+      "vi": "Không tìm thấy hồ sơ",
+      "en": "Dossier Not Found",
+      "ko": "문서를 찾을 수 없습니다"
+    },
+    "not_found_body": {
+      "vi": "Không có hồ sơ mang mã",
+      "en": "No dossier found for ID",
+      "ko": "해당 ID의 문서가 없습니다:"
+    },
+    "open_catalog": {
+      "vi": "Mở thư viện trực quan",
+      "en": "Open Visual Catalog",
+      "ko": "비주얼 카탈로그 열기"
+    },
+    "open_catalog_short": {
+      "vi": "Mở thư viện sản phẩm",
+      "en": "Browse Catalog",
+      "ko": "제품 카탈로그 보기"
+    },
+    "load_error": {
+      "vi": "Lỗi nạp hồ sơ",
+      "en": "Failed to Load Dossier",
+      "ko": "문서 로드 오류"
+    },
+    "read_more": {
+      "vi": "Đọc đầy đủ mô tả ↓",
+      "en": "Read full description ↓",
+      "ko": "전체 설명 보기 ↓"
+    },
+    "read_less": {
+      "vi": "Thu gọn ↑",
+      "en": "Show less ↑",
+      "ko": "접기 ↑"
+    },
+    "rel_base_line": {
+      "vi": "Dòng gốc:",
+      "en": "Base line:",
+      "ko": "기본 라인:"
+    },
+    "rel_applies": {
+      "vi": "Áp dụng cho dòng:",
+      "en": "Applies to lines:",
+      "ko": "적용 라인:"
+    },
+    "rel_cols": {
+      "vi": "Bộ sưu tập liên quan:",
+      "en": "Related collections:",
+      "ko": "관련 컬렉션:"
+    },
+    "metric_lines": {
+      "vi": "{n} dòng SP",
+      "en": "{n} lines",
+      "ko": "{n}개 라인"
+    },
+    "metric_cols": {
+      "vi": "{n} bộ sưu tập",
+      "en": "{n} collections",
+      "ko": "{n}개 컬렉션"
+    },
+    "metric_graphics": {
+      "vi": "{n} đồ họa chuẩn",
+      "en": "{n} core graphics",
+      "ko": "{n}개 핵심 그래픽"
+    },
+    "metric_sample_layouts": {
+      "vi": "{n} layout mẫu",
+      "en": "{n} sample layouts",
+      "ko": "{n}개 샘플 레이아웃"
+    },
+    "metric_shades": {
+      "vi": "{n} màu catalog",
+      "en": "{n} catalog shades",
+      "ko": "카탈로그 {n}컬러"
+    },
+    "metric_layouts": {
+      "vi": "{n} layout 8px",
+      "en": "{n} 8px layouts",
+      "ko": "8px 레이아웃 {n}종"
+    },
+    "metric_elements": {
+      "vi": "{n} element",
+      "en": "{n} elements",
+      "ko": "엘리먼트 {n}개"
+    },
+    "metric_svg": {
+      "vi": "{n} SVG",
+      "en": "{n} SVGs",
+      "ko": "SVG {n}개"
+    },
+    "metric_templates": {
+      "vi": "{n} template HTML",
+      "en": "{n} HTML templates",
+      "ko": "HTML 템플릿 {n}종"
+    },
+    "btn_board": {
+      "vi": "Xem Board tổng quan",
+      "en": "View Overview Board",
+      "ko": "오버뷰 보드 보기"
+    },
+    "btn_brief_ai": {
+      "vi": "Chép Brief AI ▾",
+      "en": "Copy AI Brief ▾",
+      "ko": "AI 브리프 복사 ▾"
+    },
+    "brief_menu_head": {
+      "vi": "Chọn khổ để chép prompt cho AI Agent",
+      "en": "Select format to copy AI Agent brief",
+      "ko": "AI 에이전트용 브리프 규격 선택"
+    },
+    "fmt_9x16": {
+      "vi": "Story · TikTok · Reels",
+      "en": "Story · TikTok · Reels",
+      "ko": "스토리 · 틱톡 · 릴스"
+    },
+    "fmt_4x5": {
+      "vi": "Feed Instagram · Facebook",
+      "en": "Instagram · Facebook Feed",
+      "ko": "인스타그램 · 페이스북 피드"
+    },
+    "fmt_1x1": {
+      "vi": "Ảnh chính Shopee · Lazada",
+      "en": "Shopee · Lazada Main Image",
+      "ko": "이커머스 대표 이미지 (1:1)"
+    },
+    "fmt_16x9": {
+      "vi": "Thumbnail YouTube",
+      "en": "YouTube Thumbnail",
+      "ko": "유튜브 썸네일"
+    },
+    "btn_design_grid": {
+      "vi": "Design Grid 8 px",
+      "en": "8 px Design Grid",
+      "ko": "8px 디자인 그리드"
+    },
+    "btn_all_chapters": {
+      "vi": "Xem trọn hồ sơ",
+      "en": "View All Chapters",
+      "ko": "전체 보기"
+    },
+    "btn_tab_chapters": {
+      "vi": "Xem theo chương",
+      "en": "View by Chapter",
+      "ko": "챕터별 보기"
+    },
+    "ch_overview_brand_tab": {
+      "vi": "Nhận diện & Logo",
+      "en": "Identity & Logo",
+      "ko": "아이덴티티 & 로고"
+    },
+    "ch_overview_tab": {
+      "vi": "Tổng quan & Màu",
+      "en": "Overview & Color",
+      "ko": "개요 & 컬러"
+    },
+    "ch_overview_brand_title": {
+      "vi": "Triết lý, Logo & Bảng màu",
+      "en": "Philosophy, Logo & Palette",
+      "ko": "브랜드 철학, 로고 & 컬러 팔레트"
+    },
+    "ch_overview_title": {
+      "vi": "Tổng quan & Hệ màu",
+      "en": "Overview & Color System",
+      "ko": "개요 & 컬러 시스템"
+    },
+    "ch_overview_brand_sub": {
+      "vi": "Nền tảng thương hiệu, quy tắc sử dụng logo và hệ màu chuẩn.",
+      "en": "Brand foundation, logo usage standards, and core color palette.",
+      "ko": "브랜드 핵심 가치, 로고 사용 규정 및 공식 컬러 시스템."
+    },
+    "ch_overview_sub": {
+      "vi": "Tinh thần cốt lõi, dải màu sản phẩm chuẩn catalog và bảng màu thiết kế.",
+      "en": "Core visual mood, catalog shade lineup, and design color tokens.",
+      "ko": "핵심 무드, 카탈로그 기준 쉐이드 라인업 및 디자인 컬러 팔레트."
+    },
+    "ch_type_tab": {
+      "vi": "Chữ & Lettering",
+      "en": "Type & Lettering",
+      "ko": "타이포 & 레터링"
+    },
+    "ch_type_title": {
+      "vi": "Lettering & Typography",
+      "en": "Lettering & Typography",
+      "ko": "레터링 & 타이포그래피"
+    },
+    "ch_type_sub": {
+      "vi": "So sánh lettering trên nền sáng/tối, file SVG vector và thử gõ trực tiếp trên bộ font chuẩn.",
+      "en": "Compare lettering on light/dark stages, download SVG vectors, and live-test approved fonts.",
+      "ko": "밝은/어두운 배경 레터링 비교, SVG 벡터 다운로드 및 공식 폰트 실시간 테스트."
+    },
+    "ch_layout_tab": {
+      "vi": "Layout ({n})",
+      "en": "Layouts ({n})",
+      "ko": "레이아웃 ({n})"
+    },
+    "ch_layout_title": {
+      "vi": "Layout & Design Grid 8 px",
+      "en": "Layouts & 8 px Design Grid",
+      "ko": "레이아웃 & 8px 디자인 그리드"
+    },
+    "ch_layout_sub": {
+      "vi": "Sơ đồ phân vùng bám lưới chuẩn, tách lớp L0–L4 và đặt song song ảnh tham chiếu cùng tỉ lệ.",
+      "en": "8 px grid-snapped zone diagrams (L0–L4 layers) paired side-by-side with HQ references.",
+      "ko": "8px 그리드 기반 영역 설계(L0–L4 레이어) 및 동일 비율 HQ 레퍼런스 비교."
+    },
+    "ch_assets_tab": {
+      "vi": "Đồ họa & Mẫu",
+      "en": "Graphics & Templates",
+      "ko": "그래픽 & 템플릿"
+    },
+    "ch_assets_title": {
+      "vi": "Hệ đồ họa, Element & Template",
+      "en": "Graphic System, Elements & Templates",
+      "ko": "그래픽 시스템, 엘리먼트 & 템플릿"
+    },
+    "ch_assets_sub": {
+      "vi": "Quy tắc sử dụng đồ họa, thư viện element HQ & Vector SVG sẵn dùng và template HTML.",
+      "en": "Graphic usage rules, HQ cutout & SVG element library, and verified HTML templates.",
+      "ko": "그래픽 운영 규정, HQ 원본·SVG 엘리먼트 라이브러리 및 검증된 HTML 템플릿."
+    },
+    "ch_rules_tab": {
+      "vi": "Quy chuẩn Do / Don't",
+      "en": "Do / Don't Rules",
+      "ko": "Do / Don't 규정"
+    },
+    "ch_rules_title": {
+      "vi": "Quy chuẩn áp dụng",
+      "en": "Application Guidelines",
+      "ko": "디자인 적용 규정"
+    },
+    "ch_rules_sub": {
+      "vi": "Nguyên tắc nên làm, điều cần tránh, phong cách hình ảnh và giọng văn.",
+      "en": "Dos, don'ts, photography direction, and copywriting tone of voice.",
+      "ko": "권장 사항, 금지 사항, 포토그래피 스타일 및 카피 톤앤매너."
+    },
+    "scope_label": {
+      "vi": "Phạm vi áp dụng hồ sơ:",
+      "en": "Dossier scope:",
+      "ko": "적용 범위:"
+    },
+    "sig_kicker": {
+      "vi": "Dấu ấn nhận diện cốt lõi · Signature",
+      "en": "Core Visual Signatures",
+      "ko": "핵심 비주얼 시그니처"
+    },
+    "sig_more": {
+      "vi": "Xem thêm {n} ghi chú nhận diện chi tiết",
+      "en": "Show {n} more signature details",
+      "ko": "세부 시그니처 {n}개 더 보기"
+    },
+    "shades_kicker": {
+      "vi": "Bảng màu sản phẩm theo catalog TSV ({n} màu)",
+      "en": "Catalog Shade Lineup ({n} shades)",
+      "ko": "카탈로그 공식 컬러 라인업 ({n}컬러)"
+    },
+    "click_copy_shade": {
+      "vi": "bấm để chép mã màu",
+      "en": "click to copy shade",
+      "ko": "클릭하여 컬러 코드 복사"
+    },
+    "palette_kicker": {
+      "vi": "Bảng màu nhận diện",
+      "en": "Design Color Palette",
+      "ko": "브랜드/KV 컬러 팔레트"
+    },
+    "click_copy_hex": {
+      "vi": "bấm ô màu để chép mã HEX",
+      "en": "click any swatch to copy HEX",
+      "ko": "스와치 클릭 시 HEX 복사"
+    },
+    "btn_copy_css": {
+      "vi": "Chép CSS Tokens",
+      "en": "Copy CSS Tokens",
+      "ko": "CSS 토큰 복사"
+    },
+    "palette_more": {
+      "vi": "Xem thêm {n} sắc độ bổ trợ trong bảng màu",
+      "en": "Show {n} supporting palette colors",
+      "ko": "보조 컬러 {n}개 더 보기"
+    },
+    "grad_kicker": {
+      "vi": "Dải chuyển sắc · Gradient",
+      "en": "Gradients",
+      "ko": "그라데이션"
+    },
+    "click_copy_grad": {
+      "vi": "bấm để chép CSS linear-gradient",
+      "en": "click to copy CSS linear-gradient",
+      "ko": "클릭하여 CSS linear-gradient 복사"
+    },
+    "logo_kicker": {
+      "vi": "Hệ thống Logo & Quy tắc khoảng trống",
+      "en": "Logo System & Clearspace",
+      "ko": "로고 시스템 & 여백 규정"
+    },
+    "logo_ratio": {
+      "vi": "Tỉ lệ chuẩn",
+      "en": "Aspect Ratio",
+      "ko": "표준 비율"
+    },
+    "logo_clearspace": {
+      "vi": "Vùng an toàn (Clearspace)",
+      "en": "Clearspace",
+      "ko": "최소 여백 (Clearspace)"
+    },
+    "logo_min_size": {
+      "vi": "Kích thước tối thiểu",
+      "en": "Minimum Size",
+      "ko": "최소 크기"
+    },
+    "logo_pos_kicker": {
+      "vi": "Vị trí đặt logo theo khổ ảnh",
+      "en": "Logo Placement by Format",
+      "ko": "규격별 로고 배치 기준"
+    },
+    "th_format": {
+      "vi": "Khổ",
+      "en": "Format",
+      "ko": "규격"
+    },
+    "th_position": {
+      "vi": "Vị trí",
+      "en": "Position",
+      "ko": "위치"
+    },
+    "th_width": {
+      "vi": "Bề rộng",
+      "en": "Width",
+      "ko": "너비 비율"
+    },
+    "th_margin": {
+      "vi": "Lề chuẩn",
+      "en": "Margin",
+      "ko": "여백"
+    },
+    "th_platform_note": {
+      "vi": "Ghi chú nền tảng",
+      "en": "Platform Notes",
+      "ko": "플랫폼 참고"
+    },
+    "let_kicker": {
+      "vi": "Lettering & Đồ họa chữ",
+      "en": "Lettering & Wordmarks",
+      "ko": "레터링 & 워드마크"
+    },
+    "let_hint": {
+      "vi": "so sánh trực tiếp trên nền sáng và nền tối",
+      "en": "compare directly on light & dark stages",
+      "ko": "밝은 배경과 어두운 배경 비교"
+    },
+    "let_source": {
+      "vi": "Nguồn chữ:",
+      "en": "Type source:",
+      "ko": "원본 서체:"
+    },
+    "svg_orig": {
+      "vi": "SVG gốc",
+      "en": "Original SVG",
+      "ko": "원본 SVG"
+    },
+    "svg_trace": {
+      "vi": "SVG vector hoá",
+      "en": "Vectorized SVG",
+      "ko": "벡터화 SVG"
+    },
+    "dl_svg": {
+      "vi": "Tải SVG",
+      "en": "Download SVG",
+      "ko": "SVG 다운로드"
+    },
+    "stage_light": {
+      "vi": "Nền sáng",
+      "en": "Light stage",
+      "ko": "밝은 배경"
+    },
+    "stage_dark": {
+      "vi": "Nền tối",
+      "en": "Dark stage",
+      "ko": "어두운 배경"
+    },
+    "let_no_asset": {
+      "vi": "Chưa tách file asset riêng — xem công thức dựng bên dưới.",
+      "en": "No standalone asset cutout — see recreation recipe below.",
+      "ko": "개별 에셋 파일 없음 — 아래 제작 가이드 참고."
+    },
+    "label_when": {
+      "vi": "Khi dùng:",
+      "en": "When to use:",
+      "ko": "사용 시점:"
+    },
+    "let_more": {
+      "vi": "Cách dựng lại, Prompt AI & Biến thể file",
+      "en": "Recreation Recipe, AI Prompt & File Variants",
+      "ko": "제작 가이드, AI 프롬프트 & 파일 변형"
+    },
+    "label_recipe": {
+      "vi": "Cách dựng lại:",
+      "en": "Recreation recipe:",
+      "ko": "제작 방법:"
+    },
+    "label_svg_note": {
+      "vi": "Ghi chú SVG:",
+      "en": "SVG note:",
+      "ko": "SVG 참고:"
+    },
+    "btn_copy_prompt": {
+      "vi": "Chép Prompt",
+      "en": "Copy Prompt",
+      "ko": "프롬프트 복사"
+    },
+    "label_variants": {
+      "vi": "Biến thể:",
+      "en": "Variants:",
+      "ko": "변형 파일:"
+    },
+    "typo_kicker": {
+      "vi": "Hệ thống Typography",
+      "en": "Typography System",
+      "ko": "타이포그래피 시스템"
+    },
+    "typo_hint": {
+      "vi": "font đã duyệt trong kit ({n} vai trò)",
+      "en": "approved kit fonts ({n} roles)",
+      "ko": "승인된 키트 폰트 ({n}개 역할)"
+    },
+    "typo_tester_ph": {
+      "vi": "Gõ thử câu bất kỳ để xem ngay trên toàn bộ font chuẩn của hồ sơ…",
+      "en": "Type any headline to preview across all approved fonts in this dossier…",
+      "ko": "문구를 입력하여 모든 지정 폰트 스타일을 실시간으로 확인하세요…"
+    },
+    "typo_reset": {
+      "vi": "Khôi phục mẫu gốc",
+      "en": "Reset sample",
+      "ko": "기본 문구 복원"
+    },
+    "typo_more": {
+      "vi": "Xem đầy đủ thêm {n} vai trò chữ phụ",
+      "en": "Show {n} additional type roles",
+      "ko": "보조 타이포 역할 {n}개 더 보기"
+    },
+    "presets_hince": {
+      "vi": [
+        "Căng bóng trong veo, chuẩn sắc Hàn Quốc",
+        "R037 Chilling Rose · 26' Chill Voyage",
+        "1234567890 · Lining Nums"
+      ],
+      "en": [
+        "Mood-Narrative Beauty, Refined & Dewy",
+        "R037 Chilling Rose · 26' Chill Voyage",
+        "1234567890 · Lining Nums"
+      ],
+      "ko": [
+        "투명하게 차오르는 무드 내러티브 글로우",
+        "R037 칠링 로즈 · 26' 칠 보야지",
+        "1234567890 · 리니어 숫자"
+      ]
+    },
+    "presets_bbia": {
+      "vi": [
+        "BỀN MÀU CẢ NGÀY · BE BRAVE AS I AM",
+        "09 Apricot Plop · Phủ bóng căng mọng",
+        "CHÍNH HÃNG TỪ HÀN QUỐC"
+      ],
+      "en": [
+        "LONG-LASTING COLOR · BE BRAVE AS I AM",
+        "09 Apricot Plop · Juicy Mirror Glaze",
+        "OFFICIAL K-BEAUTY EDITION"
+      ],
+      "ko": [
+        "하루 종일 선명한 컬러 · BE BRAVE AS I AM",
+        "09 애프리콧 플롭 · 탱글 광택 오버 글레이즈",
+        "공식 브랜드 가이드북"
+      ]
+    },
+    "layer_0": {
+      "vi": "L0 Nền / Ảnh",
+      "en": "L0 Background / Photo",
+      "ko": "L0 배경 / 사진"
+    },
+    "layer_1": {
+      "vi": "L1 Vệt / Thẻ",
+      "en": "L1 Texture / Card",
+      "ko": "L1 텍스처 / 카드"
+    },
+    "layer_2": {
+      "vi": "L2 Sản phẩm",
+      "en": "L2 Product",
+      "ko": "L2 제품"
+    },
+    "layer_3": {
+      "vi": "L3 Chữ / Title",
+      "en": "L3 Copy / Title",
+      "ko": "L3 타이포 / 타이틀"
+    },
+    "layer_4": {
+      "vi": "L4 Logo / Nhãn",
+      "en": "L4 Logo / Badge",
+      "ko": "L4 로고 / 배지"
+    },
+    "grid_meta_fmt": {
+      "vi": "Grid <strong>{id}</strong> · {W}×{H} px · {cols} cột × {cw} px · gutter {gt} px · lề {mt}/{mr}/{mb}/{ml} · baseline {bl} px",
+      "en": "Grid <strong>{id}</strong> · {W}×{H} px · {cols} cols × {cw} px · gutter {gt} px · margin {mt}/{mr}/{mb}/{ml} · baseline {bl} px",
+      "ko": "그리드 <strong>{id}</strong> · {W}×{H} px · {cols}컬럼 × {cw} px · 거터 {gt} px · 여백 {mt}/{mr}/{mb}/{ml} · 베이스라인 {bl} px"
+    },
+    "tgl_grid": {
+      "vi": "Lớp lưới",
+      "en": "Grid overlay",
+      "ko": "그리드 표시"
+    },
+    "tgl_zones": {
+      "vi": "Khung vùng",
+      "en": "Zone frames",
+      "ko": "영역 프레임"
+    },
+    "btn_copy_layout": {
+      "vi": "Chép JSON Layout",
+      "en": "Copy Layout JSON",
+      "ko": "레이아웃 JSON 복사"
+    },
+    "fig_wireframe": {
+      "vi": "Sơ đồ bám Design Grid (phân lớp L0–L4)",
+      "en": "Design Grid Wireframe (L0–L4 Layers)",
+      "ko": "디자인 그리드 와이어프레임 (L0–L4)"
+    },
+    "fig_ref": {
+      "vi": "Ảnh tham chiếu thực tế cùng tỉ lệ",
+      "en": "HQ Reference Visual (Same Ratio)",
+      "ko": "실제 HQ 레퍼런스 이미지 (동일 비율)"
+    },
+    "no_ref": {
+      "vi": "Chưa có ảnh ref",
+      "en": "No reference image",
+      "ko": "레퍼런스 이미지 없음"
+    },
+    "zone_table_sum": {
+      "vi": "Bảng toạ độ chi tiết ({n} vùng · di chuột để soi trên sơ đồ)",
+      "en": "Zone Coordinates ({n} zones · hover to highlight)",
+      "ko": "영역별 좌표 상세 ({n}개 영역 · 마우스 오버 시 강조)"
+    },
+    "th_zone": {
+      "vi": "Vùng",
+      "en": "Zone",
+      "ko": "영역"
+    },
+    "th_layer": {
+      "vi": "Lớp",
+      "en": "Layer",
+      "ko": "레이어"
+    },
+    "th_coords": {
+      "vi": "x, y · w×h (px)",
+      "en": "x, y · w×h (px)",
+      "ko": "x, y · w×h (px)"
+    },
+    "th_snap": {
+      "vi": "Bám lưới",
+      "en": "Grid Snap",
+      "ko": "그리드 스냅"
+    },
+    "th_content": {
+      "vi": "Nội dung & thứ tự lớp",
+      "en": "Content & Layer Order",
+      "ko": "콘텐츠 & 레이어 순서"
+    },
+    "gs_kicker": {
+      "vi": "Hệ đồ họa & Quy tắc sử dụng Element",
+      "en": "Graphic System & Element Rules",
+      "ko": "그래픽 시스템 & 엘리먼트 규정"
+    },
+    "gs_hint": {
+      "vi": "chuẩn hóa theo nhận diện riêng của hồ sơ",
+      "en": "tailored to this dossier's KV identity",
+      "ko": "본 KV 아이덴티티 맞춤 표준화"
+    },
+    "gs_format_prefix": {
+      "vi": "Khổ {k}",
+      "en": "{k} Format",
+      "ko": "{k} 규격"
+    },
+    "gs_layers_h": {
+      "vi": "Quy tắc phân lớp L0–L4 & Phối nền",
+      "en": "L0–L4 Layering & Surface Pairing",
+      "ko": "L0–L4 레이어 & 배경 조합 규정"
+    },
+    "gs_surface_lbl": {
+      "vi": "Nền sáng / tối:",
+      "en": "Light / dark surface:",
+      "ko": "밝은 / 어두운 배경:"
+    },
+    "gs_combos_h": {
+      "vi": "Combo đề xuất áp dụng",
+      "en": "Recommended Combos",
+      "ko": "추천 조합 가이드"
+    },
+    "gs_forb_h": {
+      "vi": "Cấm kỵ đồ họa",
+      "en": "Graphic Don'ts",
+      "ko": "그래픽 금지 사항"
+    },
+    "el_kicker": {
+      "vi": "Thư viện Element & Đồ họa sẵn dùng ({n} tài nguyên · {svg} SVG vector)",
+      "en": "Element & Graphic Asset Library ({n} assets · {svg} SVG vectors)",
+      "ko": "엘리먼트 & 그래픽 라이브러리 ({n}개 에셋 · SVG {svg}개)"
+    },
+    "el_all_origins": {
+      "vi": "Tất cả nguồn ({n})",
+      "en": "All sources ({n})",
+      "ko": "전체 출처 ({n})"
+    },
+    "orig_hq": {
+      "vi": "HQ gốc",
+      "en": "HQ Original",
+      "ko": "HQ 원본"
+    },
+    "orig_kit": {
+      "vi": "Kit UI SVG",
+      "en": "Kit UI SVG",
+      "ko": "키트 UI SVG"
+    },
+    "orig_spec": {
+      "vi": "Spec Vector",
+      "en": "Spec Vector",
+      "ko": "스펙 벡터"
+    },
+    "el_all_types": {
+      "vi": "Mọi loại ({n})",
+      "en": "All types ({n})",
+      "ko": "전체 유형 ({n})"
+    },
+    "el_spec_sum": {
+      "vi": "Quy cách & vị trí",
+      "en": "Spec & Placement",
+      "ko": "규격 & 배치"
+    },
+    "el_lbl_spec": {
+      "vi": "Spec:",
+      "en": "Spec:",
+      "ko": "스펙:"
+    },
+    "el_lbl_when": {
+      "vi": "Khi dùng:",
+      "en": "Usage:",
+      "ko": "용도:"
+    },
+    "el_lbl_place": {
+      "vi": "Vị trí:",
+      "en": "Placement:",
+      "ko": "배치:"
+    },
+    "el_show_all": {
+      "vi": "Hiện đầy đủ toàn bộ {n} element",
+      "en": "Show all {n} elements",
+      "ko": "전체 {n}개 엘리먼트 모두 보기"
+    },
+    "tpl_kicker": {
+      "vi": "Template HTML sẵn dùng",
+      "en": "Ready-to-Use HTML Templates",
+      "ko": "실사용 HTML 템플릿"
+    },
+    "tpl_hint": {
+      "vi": "đã render kiểm chứng bằng Chrome headless",
+      "en": "verified with headless Chrome rendering",
+      "ko": "헤드리스 크롬 렌더링 검증 완료"
+    },
+    "btn_dl_html": {
+      "vi": "Tải HTML",
+      "en": "Download HTML",
+      "ko": "HTML 다운로드"
+    },
+    "btn_copy_code": {
+      "vi": "Chép mã",
+      "en": "Copy Code",
+      "ko": "코드 복사"
+    },
+    "btn_open": {
+      "vi": "Mở",
+      "en": "Open",
+      "ko": "열기"
+    },
+    "refs_sum": {
+      "vi": "Thư viện ảnh tham chiếu gốc HQ ({n} ảnh)",
+      "en": "HQ Reference Gallery ({n} images)",
+      "ko": "HQ 원본 레퍼런스 갤러리 ({n}장)"
+    },
+    "do_head": {
+      "vi": "Nên thực hiện",
+      "en": "Do",
+      "ko": "권장 사항 (Do)"
+    },
+    "dont_head": {
+      "vi": "Cần tránh",
+      "en": "Don't",
+      "ko": "금지 사항 (Don't)"
+    },
+    "imagery_kicker": {
+      "vi": "Phong cách hình ảnh & Ánh sáng",
+      "en": "Photography & Lighting Style",
+      "ko": "포토그래피 & 조명 스타일"
+    },
+    "voice_kicker": {
+      "vi": "Giọng văn & Cách dùng từ",
+      "en": "Copywriting & Tone of Voice",
+      "ko": "카피라이팅 & 톤앤매너"
+    },
+    "status_open_h": {
+      "vi": "Câu hỏi chặn việc đang mở:",
+      "en": "Open blocking questions:",
+      "ko": "미해결 확인 사항:"
+    },
+    "status_closed": {
+      "vi": "Trạng thái hồ sơ: <strong>Đã chốt đầy đủ (0 câu hỏi chặn việc còn mở)</strong> — cập nhật theo 12 quyết định Q01–Q12.",
+      "en": "Dossier status: <strong>Fully approved (0 blocking open questions)</strong> — updated with owner decisions Q01–Q12.",
+      "ko": "문서 상태: <strong>최종 확정 완료 (미해결 이슈 0건)</strong> — Q01–Q12 최종 결정 사항 반영."
+    },
+    "decisions_sum": {
+      "vi": "Nhật ký {n} quyết định đã đóng & nguồn đối chiếu",
+      "en": "Log of {n} resolved decisions & sources",
+      "ko": "확정된 결정 사항 {n}건 및 출처"
+    },
+    "th_topic": {
+      "vi": "Chủ đề",
+      "en": "Topic",
+      "ko": "항목"
+    },
+    "th_decision": {
+      "vi": "Quyết định áp dụng",
+      "en": "Decision Applied",
+      "ko": "적용 결정"
+    },
+    "th_source": {
+      "vi": "Căn cứ",
+      "en": "Reference",
+      "ko": "근거 출처"
+    },
+    "cat_kicker": {
+      "vi": "THƯ VIỆN TRỰC QUAN · {n} HỒ SƠ",
+      "en": "VISUAL CATALOG · {n} DOSSIERS",
+      "ko": "비주얼 카탈로그 · 총 {n}개 문서"
+    },
+    "cat_title_hince": {
+      "vi": "Thư viện <span class=\"sep\">:</span> <span class=\"t2\">{lines} Dòng &amp; {cols} Bộ sưu tập</span>",
+      "en": "Catalog <span class=\"sep\">:</span> <span class=\"t2\">{lines} Lines &amp; {cols} Collections</span>",
+      "ko": "카탈로그 <span class=\"sep\">:</span> <span class=\"t2\">{lines}개 라인 &amp; {cols}개 컬렉션</span>"
+    },
+    "cat_title_bbia": {
+      "vi": "THƯ VIỆN {lines} DÒNG &amp; {cols} BỘ SƯU TẬP",
+      "en": "{lines} LINES &amp; {cols} COLLECTIONS CATALOG",
+      "ko": "{lines}개 라인 &amp; {cols}개 컬렉션 카탈로그"
+    },
+    "cat_lead": {
+      "vi": "Lọc nhanh toàn bộ dòng sản phẩm và bộ sưu tập của {brand} bằng hình ảnh, dải màu và nhóm ngành hàng. Nhấn <code>⌘K</code> hoặc <code>/</code> bất cứ lúc nào để tìm theo mã màu hay tên màu.",
+      "en": "Browse every {brand} product line and collection visually by category, palette, or keyword. Press <code>⌘K</code> or <code>/</code> anytime to search by shade code or name.",
+      "ko": "{brand}의 모든 제품 라인과 컬렉션을 이미지, 컬러 팔레트, 카테고리별로 빠르게 탐색하세요. 언제든 <code>⌘K</code> 또는 <code>/</code>를 눌러 컬러 코드나 제품명으로 검색할 수 있습니다."
+    },
+    "cat_flt_all": {
+      "vi": "Tất cả ({n})",
+      "en": "All ({n})",
+      "ko": "전체 ({n})"
+    },
+    "cat_flt_lines": {
+      "vi": "Dòng SP ({n})",
+      "en": "Lines ({n})",
+      "ko": "제품 라인 ({n})"
+    },
+    "cat_flt_cols": {
+      "vi": "Bộ sưu tập ({n})",
+      "en": "Collections ({n})",
+      "ko": "컬렉션 ({n})"
+    },
+    "cat_input_ph": {
+      "vi": "Lọc nhanh tên dòng, mã màu…",
+      "en": "Quick filter line, shade code…",
+      "ko": "라인명, 컬러 코드 빠른 필터…"
+    },
+    "cat_link_dossier": {
+      "vi": "Hồ sơ",
+      "en": "Dossier",
+      "ko": "가이드"
+    },
+    "cat_link_layout": {
+      "vi": "Layout",
+      "en": "Layouts",
+      "ko": "레이아웃"
+    },
+    "cat_link_assets": {
+      "vi": "Đồ họa",
+      "en": "Graphics",
+      "ko": "그래픽"
+    },
+    "cat_card_meta": {
+      "vi": "{shades}{layouts} layout · {els} element",
+      "en": "{shades}{layouts} layouts · {els} elements",
+      "ko": "{shades}레이아웃 {layouts} · 엘리먼트 {els}"
+    },
+    "cat_card_shades": {
+      "vi": "{n} màu · ",
+      "en": "{n} shades · ",
+      "ko": "{n}컬러 · "
+    },
+    "fmt_kicker": {
+      "vi": "NỀN TẢNG THIẾT KẾ · HỆ LƯỚI 8 PX",
+      "en": "DESIGN FOUNDATION · 8 PX GRID SYSTEM",
+      "ko": "디자인 파운데이션 · 8px 그리드 시스템"
+    },
+    "fmt_title_hince": {
+      "vi": "Design Grid <span class=\"sep\">:</span> <span class=\"t2\">Khổ ảnh &amp; Safe Zone</span>",
+      "en": "Design Grid <span class=\"sep\">:</span> <span class=\"t2\">Formats &amp; Safe Zones</span>",
+      "ko": "디자인 그리드 <span class=\"sep\">:</span> <span class=\"t2\">규격 &amp; 세이프 존</span>"
+    },
+    "fmt_title_bbia": {
+      "vi": "DESIGN GRID &amp; KHỔ ẢNH CHUẨN",
+      "en": "DESIGN GRID &amp; STANDARD FORMATS",
+      "ko": "디자인 그리드 & 표준 규격"
+    },
+    "fmt_lead": {
+      "vi": "Toàn bộ ấn phẩm của {brand} bám hệ lưới cột và bước nhảy dọc baseline 8 px dưới đây. Chỉ chồng lớp khi có chủ đích và ghi rõ tầng <code>L0</code>–<code>L4</code>.",
+      "en": "All {brand} visuals follow the column grids and 8 px vertical baseline below. Overlap zones only intentionally with explicit <code>L0</code>–<code>L4</code> layer order.",
+      "ko": "모든 {brand} 비주얼 제작물은 아래 컬럼 그리드와 8px 베이스라인을 따릅니다. 의도적인 중첩 시 반드시 <code>L0</code>–<code>L4</code> 레이어 순서를 명시하세요."
+    },
+    "fmt_ch1_t": {
+      "vi": "Hệ lưới chuẩn theo 6 khổ ảnh",
+      "en": "Standard Grids Across 6 Formats",
+      "ko": "6대 표준 규격별 그리드"
+    },
+    "fmt_ch1_s": {
+      "vi": "Mọi khoảng cách đều là bội số 8 px; khung nét đứt xanh dương là vùng an toàn hiển thị.",
+      "en": "All spacing snaps to 8 px multiples; dashed blue marks the display safe zone.",
+      "ko": "모든 간격은 8px 배수 기준이며 파란색 점선은 노출 안전 영역(Safe Zone)입니다."
+    },
+    "fmt_ch2_t": {
+      "vi": "Vùng an toàn 9:16",
+      "en": "9:16 Safe Zones",
+      "ko": "9:16 세이프 존"
+    },
+    "fmt_ch2_s": {
+      "vi": "Áp dụng cho TikTok, Instagram Reels / Stories và YouTube Shorts (1080×1920 px).",
+      "en": "Applies to TikTok, Instagram Reels / Stories, and YouTube Shorts (1080×1920 px).",
+      "ko": "틱톡, 인스타그램 릴스/스토리, 유튜브 쇼츠(1080×1920 px) 적용 기준."
+    },
+    "fmt_ch3_t": {
+      "vi": "Sàn TMĐT 1:1 & Thumbnail YouTube 16:9",
+      "en": "1:1 E-Commerce & 16:9 YouTube Thumbnail",
+      "ko": "1:1 이커머스 & 16:9 유튜브 썸네일"
+    },
+    "fmt_ch3_s": {
+      "vi": "Lazada áp dụng chung luật ảnh chính 1:1 của Shopee theo quyết định Q03.",
+      "en": "Lazada follows Shopee's 1:1 main image rule per decision Q03.",
+      "ko": "결정 Q03에 따라 Lazada는 Shopee 1:1 대표 이미지 규정을 동일 적용합니다."
+    },
+    "fmt_dt_cols": {
+      "vi": "Hệ cột",
+      "en": "Columns",
+      "ko": "컬럼"
+    },
+    "fmt_dt_margin": {
+      "vi": "Lề T/R/B/L",
+      "en": "Margin T/R/B/L",
+      "ko": "여백 상/우/하/좌"
+    },
+    "fmt_dt_formula": {
+      "vi": "Công thức",
+      "en": "Formula",
+      "ko": "계산식"
+    },
+    "fmt_cols_val": {
+      "vi": "{c} cột × {w} px · gutter {g} px",
+      "en": "{c} cols × {w} px · gutter {g} px",
+      "ko": "{c}컬럼 × {w} px · 거터 {g} px"
+    },
+    "th_platform": {
+      "vi": "Nền tảng",
+      "en": "Platform",
+      "ko": "플랫폼"
+    },
+    "th_top": {
+      "vi": "Trên",
+      "en": "Top",
+      "ko": "상단"
+    },
+    "th_bottom": {
+      "vi": "Dưới",
+      "en": "Bottom",
+      "ko": "하단"
+    },
+    "th_left": {
+      "vi": "Trái",
+      "en": "Left",
+      "ko": "좌측"
+    },
+    "th_right": {
+      "vi": "Phải",
+      "en": "Right",
+      "ko": "우측"
+    },
+    "th_note": {
+      "vi": "Ghi chú",
+      "en": "Notes",
+      "ko": "비고"
+    },
+    "th_channel": {
+      "vi": "Sàn",
+      "en": "Marketplace",
+      "ko": "채널"
+    },
+    "th_spec": {
+      "vi": "Quy chuẩn",
+      "en": "Specification",
+      "ko": "규격 기준"
+    },
+    "th_status": {
+      "vi": "Trạng thái",
+      "en": "Status",
+      "ko": "상태"
+    },
+    "fmt_grid_3x4": {
+      "vi": "Lưới profile 3:4:",
+      "en": "3:4 Profile Grid:",
+      "ko": "3:4 프로필 그리드:"
+    },
+    "fmt_yt_16x9": {
+      "vi": "YouTube 16:9:",
+      "en": "YouTube 16:9:",
+      "ko": "YouTube 16:9:"
+    },
+    "ai_kicker": {
+      "vi": "AI AGENT INTERFACE · MACHINE-READABLE PROTOCOL",
+      "en": "AI AGENT INTERFACE · MACHINE-READABLE PROTOCOL",
+      "ko": "AI 에이전트 인터페이스 · 머신 리더블 프로토콜"
+    },
+    "ai_title_hince": {
+      "vi": "Hướng dẫn AI Agent <span class=\"sep\">:</span> <span class=\"t2\">Tra cứu &amp; Thiết kế</span>",
+      "en": "AI Agent Guide <span class=\"sep\">:</span> <span class=\"t2\">Query &amp; Design</span>",
+      "ko": "AI 에이전트 가이드 <span class=\"sep\">:</span> <span class=\"t2\">조회 &amp; 디자인</span>"
+    },
+    "ai_title_bbia": {
+      "vi": "GIAO THỨC CHO AI AGENT",
+      "en": "AI AGENT PROTOCOL",
+      "ko": "AI 에이전트 프로토콜"
+    },
+    "ai_lead": {
+      "vi": "Sổ tay {brand} được cấu trúc song song cho cả người và AI Agent (Claude, Codex, Antigravity, Gemini, AI local). Bản <code>VI</code> là nguồn chuẩn cho AI; các gói dịch <code>_i18n/en/</code> và <code>_i18n/ko/</code> tách riêng để không làm nhiễu token.",
+      "en": "The {brand} handbook is architected for both humans and AI Agents (Claude, Codex, Antigravity, Gemini, local agents). Vietnamese is the canonical AI source, while <code>_i18n/en/</code> and <code>_i18n/ko/</code> packs stay isolated to prevent token bloat.",
+      "ko": "{brand} 가이드북은 디자이너와 AI 에이전트(Claude, Codex, Antigravity, Gemini 등) 모두를 위해 설계되었습니다. <code>VI</code>가 AI 기준 원본이며, <code>_i18n/en/</code>·<code>_i18n/ko/</code> 번역 팩은 분리되어 토큰 간섭 없이 선택 로드됩니다."
+    },
+    "ai_ch1_t": {
+      "vi": "Điểm vào máy đọc trực tiếp (Zero-JS HTTP)",
+      "en": "Direct Machine-Readable Endpoints (Zero-JS HTTP)",
+      "ko": "직접 조회 엔드포인트 (Zero-JS HTTP)"
+    },
+    "ai_ch1_s": {
+      "vi": "Agent chỉ cần đọc 1–2 file tĩnh là nắm trọn chỉ mục, mã màu, lưới 8 px và đường dẫn tài nguyên SVG/WebP.",
+      "en": "Agents fetch 1–2 static files to access the full index, shade lookup, 8 px grids, and SVG/WebP paths.",
+      "ko": "정적 파일 1~2개만 읽으면 전체 인덱스, 쉐이드 매핑, 8px 그리드, SVG/WebP 경로를 즉시 파악할 수 있습니다."
+    },
+    "ai_ep_llms": {
+      "vi": "Chỉ mục chuẩn llmstxt.org kèm mã màu & liên kết mọi unit",
+      "en": "Standard llmstxt.org index with shade codes & all unit links",
+      "ko": "컬러 코드 및 전체 유닛 링크가 포함된 llmstxt.org 표준 인덱스"
+    },
+    "ai_ep_llms_full": {
+      "vi": "Bản tổng hợp gọn toàn bộ brand trong 1 file text duy nhất",
+      "en": "Compact single-fetch full-brand context pack",
+      "ko": "단일 텍스트 파일로 압축된 전체 브랜드 컨텍스트"
+    },
+    "ai_ep_agents": {
+      "vi": "Manifest máy đọc có sẵn bảng tra <code>shade_lookup</code>, <code>alias_lookup</code> &amp; gói <code>_i18n</code>",
+      "en": "Machine manifest with <code>shade_lookup</code>, <code>alias_lookup</code> &amp; <code>_i18n</code> packs",
+      "ko": "<code>shade_lookup</code>·<code>alias_lookup</code> 및 <code>_i18n</code> 경로 포함 매니페스트"
+    },
+    "ai_ep_index": {
+      "vi": "Dữ liệu tìm kiếm chuẩn 1:1 với <code>find.py</code> / <code>find.js</code>",
+      "en": "Search index with 1:1 parity against <code>find.py</code> / <code>find.js</code>",
+      "ko": "<code>find.py</code> / <code>find.js</code>와 1:1 일치하는 검색 인덱스"
+    },
+    "ai_ep_start": {
+      "vi": "Quy trình 6 bước bắt buộc &amp; luật chủ đã duyệt",
+      "en": "Mandatory 6-step workflow &amp; owner-approved rules",
+      "ko": "필수 6단계 디자인 프로세스 및 승인 규정"
+    },
+    "ai_ep_formats": {
+      "vi": "Thông số Design Grid 8 px &amp; safe zone mọi nền tảng",
+      "en": "8 px Design Grid specs &amp; safe zones for all platforms",
+      "ko": "전 플랫폼 8px 디자인 그리드 및 세이프 존 규격"
+    },
+    "ai_url_tip": {
+      "vi": "<strong>Truy vấn trực tiếp qua URL:</strong> mở <code>?q=&lt;tên dòng / collection / mã màu&gt;</code> (kèm <code>&amp;lang=en|ko|vi</code> nếu cần) để tự động chạy <code>find.js</code>, nhảy tới đúng hồ sơ và xuất JSON vào <code>&lt;script id=\"kv-search-result\"&gt;</code>.<br><strong>Browser Agent API:</strong> gọi <code>window.KVAgentAPI.search(q)</code> hoặc <code>await window.KVAgentAPI.getBrief(unitId, \"9x16\")</code>.",
+      "en": "<strong>Direct URL query:</strong> open <code>?q=&lt;line / collection / shade&gt;</code> (optionally <code>&amp;lang=en|ko|vi</code>) to auto-run <code>find.js</code>, open the matched dossier, and emit JSON into <code>&lt;script id=\"kv-search-result\"&gt;</code>.<br><strong>Browser Agent API:</strong> call <code>window.KVAgentAPI.search(q)</code> or <code>await window.KVAgentAPI.getBrief(unitId, \"9x16\")</code>.",
+      "ko": "<strong>URL 직접 쿼리:</strong> <code>?q=&lt;라인 / 컬렉션 / 컬러 코드&gt;</code> (필요 시 <code>&amp;lang=ko|en|vi</code> 추가)로 접속하면 <code>find.js</code>가 자동 실행되어 해당 문서를 열고 <code>&lt;script id=\"kv-search-result\"&gt;</code>에 JSON을 출력합니다.<br><strong>브라우저 에이전트 API:</strong> <code>window.KVAgentAPI.search(q)</code> 또는 <code>await window.KVAgentAPI.getBrief(unitId, \"9x16\")</code> 호출."
+    },
+    "ai_ch2_t": {
+      "vi": "Trình thử tìm kiếm AI (Chuẩn 1:1 find.py)",
+      "en": "Live AI Search Tester (1:1 find.py Parity)",
+      "ko": "실시간 AI 검색 테스터 (find.py 1:1 일치)"
+    },
+    "ai_ch2_s": {
+      "vi": "Gõ yêu cầu thiết kế bất kỳ để xem chính xác JSON kết quả và thứ tự file AI Agent cần đọc.",
+      "en": "Enter any design brief query to inspect exact JSON match output and inheritance reading order.",
+      "ko": "디자인 요청 문구를 입력하여 정확한 JSON 매칭 결과와 AI 참조 파일 순서를 확인하세요."
+    },
+    "ai_btn_run": {
+      "vi": "Chạy truy vấn",
+      "en": "Run Query",
+      "ko": "쿼리 실행"
+    },
+    "ai_btn_copy": {
+      "vi": "Chép JSON",
+      "en": "Copy JSON",
+      "ko": "JSON 복사"
+    },
+    "ai_ch3_t": {
+      "vi": "Tải gói Offline Kit v4 cho AI Agent",
+      "en": "Download Offline Kit v4 for AI Agents",
+      "ko": "AI 에이전트용 오프라인 키트 v4 다운로드"
+    },
+    "ai_ch3_s": {
+      "vi": "Bao gồm toàn bộ Markdown, JSON, font Việt hóa, ảnh nén WebP alpha, vector SVG, template HTML, find.py và tools/render.py.",
+      "en": "Includes all Markdown, JSON, fonts, alpha WebP assets, SVG vectors, HTML templates, find.py, and tools/render.py.",
+      "ko": "모든 Markdown, JSON, 폰트, 투명 WebP 에셋, SVG 벡터, HTML 템플릿, find.py 및 tools/render.py 포함."
+    },
+    "ai_btn_zip": {
+      "vi": "Tải {brand} KV Guideline Kit v4 (.zip)",
+      "en": "Download {brand} KV Guideline Kit v4 (.zip)",
+      "ko": "{brand} KV 가이드라인 키트 v4 (.zip) 다운로드"
+    },
+    "folio_prev": {
+      "vi": "← Trang trước",
+      "en": "← Previous",
+      "ko": "← 이전 문서"
+    },
+    "folio_next": {
+      "vi": "Trang tiếp →",
+      "en": "Next →",
+      "ko": "다음 문서 →"
+    },
+    "folio_page": {
+      "vi": "Trang {i} / {n}",
+      "en": "Page {i} / {n}",
+      "ko": "{i} / {n} 페이지"
+    },
+    "folio_copy_json": {
+      "vi": "Chép JSON",
+      "en": "Copy JSON",
+      "ko": "JSON 복사"
+    },
+    "sr_recent": {
+      "vi": "VỪA XEM GẦN ĐÂY",
+      "en": "RECENTLY VIEWED",
+      "ko": "최근 본 문서"
+    },
+    "sr_quick": {
+      "vi": "ĐIỀU HƯỚNG NHANH",
+      "en": "QUICK NAVIGATION",
+      "ko": "빠른 이동"
+    },
+    "sr_suggest": {
+      "vi": "GỢI Ý TÌM NHANH (MÃ MÀU / DÒNG / BST)",
+      "en": "SAMPLE QUERIES (SHADE / LINE / COLLECTION)",
+      "ko": "추천 검색어 (컬러 코드 / 라인 / 컬렉션)"
+    },
+    "sr_best": {
+      "vi": "KẾT QUẢ CHÍNH XÁC NHẤT",
+      "en": "BEST MATCH",
+      "ko": "최적 검색 결과"
+    },
+    "sr_open": {
+      "vi": "Mở hồ sơ",
+      "en": "Open Dossier",
+      "ko": "문서 열기"
+    },
+    "sr_matched_shades": {
+      "vi": "Màu khớp:",
+      "en": "Matched shades:",
+      "ko": "일치 컬러:"
+    },
+    "sr_pick_line": {
+      "vi": "Chọn dòng:",
+      "en": "Choose line:",
+      "ko": "라인 선택:"
+    },
+    "sr_applies_line": {
+      "vi": "Dòng áp dụng:",
+      "en": "Applies to:",
+      "ko": "적용 라인:"
+    },
+    "sr_ai_chain": {
+      "vi": "THỨ TỰ ĐỌC CHO AI:",
+      "en": "AI READ ORDER:",
+      "ko": "AI 참조 순서:"
+    },
+    "sr_also": {
+      "vi": "HỒ SƠ GẦN KHỚP",
+      "en": "CLOSE MATCHES",
+      "ko": "유사 문서"
+    },
+    "sr_line_cols": {
+      "vi": "BỘ SƯU TẬP CỦA DÒNG",
+      "en": "COLLECTIONS FOR THIS LINE",
+      "ko": "해당 라인 컬렉션"
+    },
+    "sr_empty": {
+      "vi": "Không tìm thấy hồ sơ phù hợp.",
+      "en": "No matching dossier found.",
+      "ko": "일치하는 문서를 찾을 수 없습니다."
+    },
+    "cmd_foot_keys": {
+      "vi": "↑↓ chọn · Enter mở · Esc đóng",
+      "en": "↑↓ select · Enter open · Esc close",
+      "ko": "↑↓ 이동 · Enter 열기 · Esc 닫기"
+    },
+    "cmd_foot_parity": {
+      "vi": "Chuẩn tìm kiếm 1:1 find.py",
+      "en": "1:1 find.py search parity",
+      "ko": "find.py 1:1 검색 엔진"
+    },
+    "search_hit_lbl": {
+      "vi": "Khớp truy vấn",
+      "en": "Matched query",
+      "ko": "검색 일치"
+    },
+    "search_hit_order": {
+      "vi": "Đọc theo thứ tự:",
+      "en": "Read order:",
+      "ko": "참조 순서:"
+    },
+    "lb_download": {
+      "vi": "Tải ảnh",
+      "en": "Download",
+      "ko": "이미지 저장"
+    },
+    "toast_copied": {
+      "vi": "Đã sao chép",
+      "en": "Copied",
+      "ko": "복사되었습니다"
+    },
+    "toast_brief": {
+      "vi": "Đã chép Brief AI ({fmt})",
+      "en": "Copied AI Brief ({fmt})",
+      "ko": "AI 브리프 복사 완료 ({fmt})"
+    },
+    "toast_css": {
+      "vi": "Đã chép CSS Tokens",
+      "en": "Copied CSS Tokens",
+      "ko": "CSS 토큰 복사 완료"
+    },
+    "toast_layout": {
+      "vi": "Đã chép JSON layout {id}",
+      "en": "Copied layout JSON {id}",
+      "ko": "레이아웃 JSON 복사 완료 {id}"
+    },
+    "toast_html": {
+      "vi": "Đã chép mã nguồn HTML template",
+      "en": "Copied HTML template source",
+      "ko": "HTML 템플릿 코드 복사 완료"
+    },
+    "toast_html_err": {
+      "vi": "Không đọc được file HTML",
+      "en": "Unable to read HTML file",
+      "ko": "HTML 파일을 읽을 수 없습니다"
+    },
+    "toast_json": {
+      "vi": "Đã chép JSON hồ sơ",
+      "en": "Copied dossier JSON",
+      "ko": "문서 JSON 복사 완료"
+    },
+    "toast_ai_json": {
+      "vi": "Đã chép JSON kết quả truy vấn",
+      "en": "Copied query result JSON",
+      "ko": "검색 결과 JSON 복사 완료"
+    }
+  },
+  "imagery_keys": {
+    "light": {
+      "vi": "Ánh sáng",
+      "en": "Lighting",
+      "ko": "조명"
+    },
+    "lighting": {
+      "vi": "Ánh sáng",
+      "en": "Lighting",
+      "ko": "조명"
+    },
+    "background": {
+      "vi": "Phông nền",
+      "en": "Background",
+      "ko": "배경"
+    },
+    "model": {
+      "vi": "Người mẫu",
+      "en": "Model",
+      "ko": "모델"
+    },
+    "product": {
+      "vi": "Sản phẩm",
+      "en": "Product",
+      "ko": "제품 연출"
+    },
+    "mood": {
+      "vi": "Không khí",
+      "en": "Mood",
+      "ko": "무드"
+    },
+    "framing": {
+      "vi": "Bố cục khung hình",
+      "en": "Framing",
+      "ko": "프레이밍"
+    },
+    "color": {
+      "vi": "Màu sắc ảnh",
+      "en": "Color grading",
+      "ko": "색감 보정"
+    },
+    "color_grading": {
+      "vi": "Chỉnh màu",
+      "en": "Color grading",
+      "ko": "색감 보정"
+    },
+    "props": {
+      "vi": "Đạo cụ",
+      "en": "Props",
+      "ko": "소품"
+    },
+    "swatch": {
+      "vi": "Ảnh swatch",
+      "en": "Swatch shots",
+      "ko": "발색 컷"
+    },
+    "texture": {
+      "vi": "Chất liệu & bề mặt",
+      "en": "Texture",
+      "ko": "텍스처"
+    },
+    "retouch": {
+      "vi": "Hậu kỳ / Retouch",
+      "en": "Retouching",
+      "ko": "리터칭"
+    },
+    "casting": {
+      "vi": "Chọn mẫu",
+      "en": "Casting",
+      "ko": "캐스팅"
+    },
+    "angle": {
+      "vi": "Góc máy",
+      "en": "Camera angle",
+      "ko": "촬영 앵글"
+    },
+    "composition": {
+      "vi": "Bố cục",
+      "en": "Composition",
+      "ko": "구도"
+    },
+    "style": {
+      "vi": "Phong cách",
+      "en": "Style",
+      "ko": "스타일"
+    },
+    "avoid": {
+      "vi": "Tránh",
+      "en": "Avoid",
+      "ko": "지양 사항"
+    },
+    "note": {
+      "vi": "Ghi chú",
+      "en": "Notes",
+      "ko": "참고"
+    }
+  },
+  "el_types": {
+    "badge": {
+      "vi": "nhãn / badge",
+      "en": "badge",
+      "ko": "배지"
+    },
+    "card": {
+      "vi": "thẻ / card",
+      "en": "card",
+      "ko": "카드"
+    },
+    "divider": {
+      "vi": "đường chia",
+      "en": "divider",
+      "ko": "구분선"
+    },
+    "frame": {
+      "vi": "khung ảnh",
+      "en": "frame",
+      "ko": "프레임"
+    },
+    "icon": {
+      "vi": "biểu tượng",
+      "en": "icon",
+      "ko": "아이콘"
+    },
+    "line": {
+      "vi": "nét mảnh",
+      "en": "line",
+      "ko": "라인"
+    },
+    "mark": {
+      "vi": "ký hiệu",
+      "en": "mark",
+      "ko": "마크"
+    },
+    "pill": {
+      "vi": "nhãn pill",
+      "en": "pill",
+      "ko": "필 태그"
+    },
+    "sticker": {
+      "vi": "sticker",
+      "en": "sticker",
+      "ko": "스티커"
+    },
+    "swatch": {
+      "vi": "vệt màu",
+      "en": "swatch",
+      "ko": "스와치"
+    },
+    "tab": {
+      "vi": "thẻ tab",
+      "en": "tab",
+      "ko": "탭"
+    },
+    "texture": {
+      "vi": "chất liệu",
+      "en": "texture",
+      "ko": "텍스처"
+    },
+    "ui": {
+      "vi": "giao diện UI",
+      "en": "UI",
+      "ko": "UI"
+    },
+    "chart": {
+      "vi": "biểu đồ",
+      "en": "chart",
+      "ko": "차트"
+    },
+    "khác": {
+      "vi": "khác",
+      "en": "other",
+      "ko": "기타"
+    }
+  }
+}

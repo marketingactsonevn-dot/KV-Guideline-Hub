@@ -1,0 +1,1549 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "sstb",
+ "name": "hince Second Skin Tone Up Base",
+ "catalog": "hince/hince_second_skin_tone_up_base",
+ "product_type": "tone-up base (primer + sunscreen)",
+ "use_when": "Thiết kế ảnh/video cho kem lót nâng tông hince Second Skin Tone Up Base, 3 màu Light Peach, Muted Green, Pale Lavender (cả dòng ra mắt trong Light Up Collection).",
+ "aliases": [
+  "Second Skin Tone Up Base",
+  "hince Second Skin Tone Up Base",
+  "Tone Up Base",
+  "tone up base hince",
+  "hince tone up",
+  "Second Skin Tone-Up Base",
+  "SECOND SKIN TONE UP BASE",
+  "kem lót nâng tông hince",
+  "kem lót nâng tone hince",
+  "kem nâng tone hince",
+  "kem chống nắng nâng tone hince",
+  "kem lót hiệu chỉnh màu da hince",
+  "tone up sunbase",
+  "Everyday Sunbase",
+  "#LitFromWithin",
+  "#EverydaySunbase",
+  "세컨스킨 톤업 베이스",
+  "톤업 베이스",
+  "sstb",
+  "Light Peach",
+  "light peach",
+  "Hồng đào nhạt",
+  "Hồng đào nhạt sáng",
+  "hồng đào",
+  "For Dullness",
+  "Muted Green",
+  "muted green",
+  "Xanh lá nhạt",
+  "xanh lá dịu nhẹ",
+  "For Redness",
+  "Pale Lavender",
+  "pale lavender",
+  "Palelavender",
+  "Palelavende",
+  "Tím lavender",
+  "tím nhạt lavender",
+  "For Sallowness",
+  "Light Up Collection",
+  "Light Up your day",
+  "Tone Up Sample",
+  "tone up base mini"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "",
+   "name": "Light Peach",
+   "hex": "#F5D7C7",
+   "hex_from": "research/hince/hince_second_skin_tone_up_base/facts.json (catalog)"
+  },
+  {
+   "code": "",
+   "name": "Muted Green",
+   "hex": "#D5E1CD",
+   "hex_from": "research/hince/hince_second_skin_tone_up_base/facts.json (catalog)"
+  },
+  {
+   "code": "",
+   "name": "Pale Lavender",
+   "hex": "#E8E7F4",
+   "hex_from": "research/hince/hince_second_skin_tone_up_base/facts.json (catalog)"
+  }
+ ],
+ "shades_note": "No shade codes in facts/TSV; shade names are the keys. TSV use per shade: Light Peach 'Dành cho da xỉn màu', Muted Green 'Dành cho da mẩn đỏ', Pale Lavender 'Dành cho da tái nhợt'. Description VN descriptors (tabs): Hồng đào nhạt sáng / Xanh lá nhạt / Tím lavender - use them only next to the catalog name. All 3 shades belong to the Light Up Collection (= the line launch), see collections/sstb_light_up.",
+ "story": "Second Skin Tone Up Base là kem lót nâng tông kiêm chống nắng của hince với 3 màu hiệu chỉnh (hồng đào, xanh lá, tím lavender) cho từng vấn đề màu da. Ngôn ngữ thiết kế là bầu trời xanh đậm tương phản với mảng hồng san hô, các tấm nền pastel theo màu từng shade với góc bo rất lớn, chữ serif hồng đất (Palatino) có hình thoi nhỏ phía trên, pill POINT hồng san hô và chai vuông màu trắng sữa.",
+ "mood_keywords": [
+  "xanh da trời",
+  "Hồng san hô",
+  "Bộ ba sắc pastel",
+  "Ánh nắng tự nhiên",
+  "tươi mới",
+  "serif tạp chí",
+  "Vân kem xoáy bóng mượt"
+ ],
+ "signature": [
+  "Xanh da trời đậm (mảng #2A5E99, nền trời #0B59A1) đặt đối lập với hồng san hô #F8D5CB / #E4B2AE: bố cục trang luôn chia nửa xanh, nửa hồng.",
+  "Các panel màu pastel theo ba tông — đào #F8D5CB, bạc hà #E0EEE5, oải hương #E3E0F1 — bo tròn rất lớn ở một góc (r ≈ 0.32 W trên panel xanh/kem, ≈ 0.18 W trên panel màu).",
+  "Tiêu đề serif màu san hô trầm (#CC726B / #D78B85, Palatino → kit Constantia Bold) có hình thoi dẹt nhỏ màu san hô phía trên",
+  "Thẻ viên thuốc màu san hô: tab 'POINT1' #DA7D6F và thẻ tính năng IN HOA #DD9C93 dùng chữ trắng Noto Sans Bold.",
+  "Hệ thống 3 màu: mỗi màu có một tông nền riêng (tab, panel, swatch) và màu tiêu đề riêng (#CC726B đào, #4C5750 xanh lá, #5A5886 oải hương)",
+  "Lọ vuông trắng sữa (tên màu in trên nhãn màu nhỏ) bay lơ lửng hoặc xếp chồng trên những dải kem pastel bóng mịn",
+  "Hero mở bán: lettering 'Light Up your day' kết hợp serif + nghiêng màu trắng trên nền ảnh bầu trời (file lettering nằm trong unit này, bối cảnh mở bán thuộc collection sstb_light_up)."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2",
+   "what": "VN Description (update 05/06/2023), 3 artboards 1000 wide: 72 text layers (fonts, sizes, colours), panel shapes, Light Up your day vector, artboard composites for crops"
+  },
+  {
+   "file": "research/_psd/hince/Light_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_4212e8",
+   "what": "PDF of the same Description (outlined text, used for overview only)"
+  },
+  {
+   "file": "research/_psd/hince/e_Second_Skin_Tone_Up_Base_Light_Up_Collection_SKU_A_nh_Chi_nh_800x800_c1ad34",
+   "what": "SKU NOTICE image: Akkurat 34/21 px #000000 (EN notice)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Tone Up Base/Nukki/*light-up-collection*",
+   "what": "per-shade bottle and swatch cut-outs (+ Light Peach mini tube)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Tone Up Base/Concept Shot/hince_Second_Skin_Tone_Up_Base_Light_Up_Collection_Concept_Product_hc2_1807_R2.jpg",
+   "what": "glossy 3-shade cream swirl photo used as the pastel ground (also the bg of 'Nâng tone da' page)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Tone Up Base/SKU/*update_070324*.png",
+   "what": "SKU system: model on blue + bottle on white + rose footer band; 3-shade card with 'Light Peach / For Dullness' italic labels"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#2A5E99",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 언제써 / vv / 사각형 633 (pixel layer fill)",
+   "use": "Khung 'When to Use?', các khung hero xanh dương"
+  },
+  {
+   "role": "nền",
+   "hex": "#0B59A1",
+   "from": "artboard 1 composite pixel (30,1600) - sky in panel 02",
+   "use": "Tông xanh trời sâu của ảnh; đồng bộ với các khung ảnh"
+  },
+  {
+   "role": "nền",
+   "hex": "#7C9ACE",
+   "from": "artboard 1 composite pixel (30,30) - hero sky",
+   "use": "Nền trời dịu của hero ra mắt"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8D5CB",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 03 / 이미지 / 사각형 612 and 2 / 01 / bg / 사각형 526",
+   "use": "Bảng hồng coral, bảng Light Peach và tab"
+  },
+  {
+   "role": "nền",
+   "hex": "#E4B2AE",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 01 / bg / 사각형 624",
+   "use": "Nền hồng đậm hơn phía sau các bảng shade"
+  },
+  {
+   "role": "nền",
+   "hex": "#E0EEE5",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 01 / 그린 / 사각형 526 복사",
+   "use": "Khung màu Muted Green"
+  },
+  {
+   "role": "nền",
+   "hex": "#E3E0F1",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 01 / 라벤더 / 사각형 526 복사 2",
+   "use": "Khung mảng Pale Lavender (bo tròn góc dưới phải)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FBEFE4",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 3 / 어떤게씀 / bgb",
+   "use": "Bảng hướng dẫn dùng màu kem (bo góc trên phải)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D9ECCF",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 03 / 3단 / 사각형 611 복사",
+   "use": "Tab Muted Green"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#DBDBEA",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 03 / 3단 / 사각형 611 복사 2",
+   "use": "Tab Pale Lavender"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#DA7D6F",
+   "from": "artboard 2 composite pixel (460,4770) - POINT1 pill",
+   "use": "Các tab POINT"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#DD9C93",
+   "from": "artboard 1 composite pixel (100,4846) - 'NÂNG TONE' pill",
+   "use": "Thẻ pill nêu điểm nổi bật"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#CC726B",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 01 / 톤업 / 'Nâng tone da' (PalatinoLinotype-Bold)",
+   "use": "Tiêu đề serif, tiêu đề Light Peach"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#D78B85",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 02 / 포인트1 / 'Kết cấu dạng tinh chất lỏng nhẹ'; diamond pixel (500,240)",
+   "use": "Tiêu đề POINT và họa tiết hình thoi"
+  },
+  {
+   "role": "chữ",
+   "hex": "#45363E",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 01 / 'Có 3 màu khác nhau…' (NotoSans)",
+   "use": "body"
+  },
+  {
+   "role": "chữ",
+   "hex": "#61605F",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 'SECOND SKIN TONE UP BASE' (Constantia)",
+   "use": "Tên sản phẩm, dòng SPF, nhãn BEFORE/AFTER"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4C5750",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 01 / 'Cho da mẩn đỏ'",
+   "use": "Tiêu đề Muted Green"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5A5886",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 01 / 'Cho da tái nhạt'",
+   "use": "Tiêu đề Pale Lavender"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DB9990",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / '#LitFromWithin #EverydaySunbase' (Akkurat-Bold)",
+   "use": "EN hashtags"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F5D7C7",
+   "from": "facts.json Light Peach",
+   "use": "Cam đào nhạt (Light Peach)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D5E1CD",
+   "from": "facts.json Muted Green",
+   "use": "Xanh lá dịu (Muted Green)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E8E7F4",
+   "from": "facts.json Pale Lavender",
+   "use": "Tím oải hương nhạt (Pale Lavender)"
+  }
+ ],
+ "gradients": [],
+ "typography": [
+  {
+   "role": "Tiêu đề phân mục (font serif)",
+   "font_original": "PalatinoLinotype-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 75.6,
+   "tracking": -20,
+   "leading": 0.84,
+   "case": "sentence",
+   "color": "#CC726B",
+   "effects": "rhombus ornament 60×22 px #D78B85 centred 28 px above",
+   "sample": "Nâng tone da",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 01 / 톤업 / 'Nâng tone da' (70 px)"
+  },
+  {
+   "role": "Tiêu đề điểm nhấn (serif)",
+   "font_original": "PalatinoLinotype-Bold / PalatinoLinotype-Roman",
+   "font_kit": "Constantia Bold / Regular",
+   "font_kit_file": "fonts/constanb.ttf; fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#D78B85",
+   "effects": "Roman for 2-line titles ('Kem chống nắng / nâng tone hằng ngày')",
+   "sample": "Kết cấu dạng tinh chất lỏng nhẹ",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 02 / 포인트1 (60 px)"
+  },
+  {
+   "role": "Câu dẫn một dòng (serif)",
+   "font_original": "PalatinoLinotype-Roman",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 63.9,
+   "tracking": -20,
+   "leading": 0.91,
+   "case": "sentence",
+   "color": "#CA7569",
+   "effects": "none",
+   "sample": "Tất cả trong 1",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 03 / 이미지 / 'Tất cả trong 1' (59.2 px)"
+  },
+  {
+   "role": "Dòng dẫn nhập kicker (serif nghiêng)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.4,
+   "tracking": -20,
+   "leading": 1.7,
+   "case": "lower",
+   "color": "#D57D68",
+   "effects": "none",
+   "sample": "second skin tone up base",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 03 / 이미지 (30.9 px)"
+  },
+  {
+   "role": "tên sản phẩm",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 59.5,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#61605F",
+   "effects": "SPF line above: Constantia 46.4 px 'SPF 50+ PA++++'",
+   "sample": "SECOND SKIN TONE UP BASE",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 02 / 'SECOND SKIN TONE UP BASE' (55.1 px)"
+  },
+  {
+   "role": "Hashtag tiếng Anh",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold (EN only text)",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.6,
+   "tracking": -20,
+   "leading": 2.2,
+   "case": "upper",
+   "color": "#DB9990",
+   "effects": "2 hashtags separated by 2 spaces",
+   "sample": "#LitFromWithin  #EverydaySunbase",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / bbox 200,3276 (32 px)"
+  },
+  {
+   "role": "Dòng dẫn hero",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.8,
+   "tracking": -60,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "on sky photo",
+   "sample": "Light Up Collection",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 01 (35.9 px)"
+  },
+  {
+   "role": "Tiêu đề phụ hero",
+   "font_original": "NotoSans",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49.7,
+   "tracking": -20,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "on sky photo",
+   "sample": "Làm cho ngày mới của bạn / trở nên tươi sáng hơn",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 01 (46 px)"
+  },
+  {
+   "role": "Tiêu đề chính trên khung xanh dương",
+   "font_original": "KintoSans-Medium / KintoSans-Bold",
+   "font_kit": "Be Vietnam Pro Medium / Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf; fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 69.1,
+   "tracking": -20,
+   "leading": 1.26,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "'When to Use' variant: Bold 52.9 px, leading 1.47",
+   "sample": "Rực rỡ với làn da / căng bóng trẻ trung",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 02 (64 px) and 언제써 (49 px)"
+  },
+  {
+   "role": "Dòng phụ trên khung xanh dương",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": -20,
+   "leading": 1.75,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "key words highlighted: #0B589F text on a white box (like a text marker)",
+   "sample": "Nâng tone và làm đều màu da bạn một cách tự nhiên",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 02 (36 px)"
+  },
+  {
+   "role": "Dòng dẫn nhập trên khung xanh dương",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.5,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "When to Use?",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 언제써 (28.2 px)"
+  },
+  {
+   "role": "body",
+   "font_original": "NotoSans / NotoSans-Bold",
+   "font_kit": "Noto Sans Regular / Bold",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf; fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.6,
+   "tracking": -20,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#45363E",
+   "effects": "key phrase Bold",
+   "sample": "Có 3 màu khác nhau giúp giải quyết các vấn đề về da",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 01 (33 px)"
+  },
+  {
+   "role": "Tiêu đề màu",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 45.4,
+   "tracking": -20,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#CC726B",
+   "effects": "colour per shade: Light Peach #CC726B, Muted Green #4C5750, Pale Lavender #5A5886",
+   "sample": "Cho da xỉn màu",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 01 (42 px)"
+  },
+  {
+   "role": "Tên màu (in nghiêng)",
+   "font_original": "Merriweather-LightItalic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41.7,
+   "tracking": -20,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#CC726B",
+   "effects": "per shade #CC726B / #658074 / #5A5886; SKU card uses the EN catalog name in the same style ('Light Peach / For Dullness')",
+   "sample": "Màu hồng đào nhạt",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 01 (38.6 px)"
+  },
+  {
+   "role": "Nhãn tab màu",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.7,
+   "tracking": -20,
+   "leading": 0.94,
+   "case": "sentence",
+   "color": "#C89F75",
+   "effects": "source colour #C89F75 on all 3 tabs is low contrast - templates use the shade heading colours",
+   "sample": "Hồng đào nhạt sáng",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 03 (34 px)"
+  },
+  {
+   "role": "Nhãn pill POINT",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.1,
+   "tracking": 20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on #DA7D6F capsule",
+   "sample": "POINT1",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 02 (26 px)"
+  },
+  {
+   "role": "Thẻ viên thuốc tính năng",
+   "font_original": "NotoSans-SemiBold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on #DD9C93 capsule",
+   "sample": "NÂNG TONE",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 03 / 이미지 (20 px)"
+  },
+  {
+   "role": "Nhãn Trước / Sau (Before/After)",
+   "font_original": "NotoSansKR-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.5,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#61605F",
+   "effects": "BEFORE bar #E2E1E1, AFTER bar #F6D3CD, 69 px tall",
+   "sample": "BEFORE / AFTER",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 1 / 언제써 / ba (28.2 px; bars 사각형 635)"
+  },
+  {
+   "role": "Chú thích cuối trang",
+   "font_original": "NotoSans",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": 0,
+   "leading": 1.58,
+   "case": "sentence",
+   "color": "#818181",
+   "effects": "none",
+   "sample": "*Kết quả có thể khác nhau tùy từng loại da",
+   "from": "ht_Up_Collection_Description_VIE_VIE_Descriptions_Update_05_06_2023_VN_bba1e2 / 2 / 02 (24 px)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "light_up_your_day",
+   "text": "Light Up your day",
+   "desc": "Chữ thiết kế ra mắt: 'Light' dùng serif cao hẹp tương phản mạnh, 'Up' dùng chữ nghiêng nét lượn lớn, 'your day' nghiêng nhỏ hơn lồng phía dưới và chồng lên nét đuôi chữ 'g'. Màu trắng phẳng, không hiệu ứng.",
+   "asset": "assets/sstb__lettering__light_up_your_day_white.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (Vector Smart Object, xuất ở kích thước 473×226 px)",
+   "recipe": "Không có font trùng khớp trong kit; nếu PNG quá nhỏ, xuất lại vector smart object từ file PSD Description ở mức 4×.",
+   "ai_prompt": "The words 'Light Up' in white: 'Light' tall condensed didone serif, 'Up' large swash italic, 'your day' small italic underneath overlapping the g descender, transparent background",
+   "when": "Ảnh launch / hero trên nền ảnh trời hoặc san hô.",
+   "dont": [
+    "Tuyệt đối không gõ lại chữ.",
+    "Chỉ dùng màu trắng — đặt trên ảnh nền trời hoặc mã màu #2A5E99.",
+    "chiều rộng tối đa ~520 px khi chưa có bản xuất lớn hơn"
+   ],
+   "svg": "assets/sstb__lettering__light_up_your_day_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 15 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "rhombus",
+   "name": "Họa tiết hình thoi màu san hô",
+   "type": "divider",
+   "asset": "assets/sstb__element__spec_rhombus.webp",
+   "desc": "Hình thoi ngang dẹt nhỏ đặt phía trên mỗi tiêu đề mục dùng font serif.",
+   "spec": "60×22 px @1080 (56×20 px @1000), nền #D78B85, clip-path polygon(50% 0, 100% 50%, 50% 100%, 0 50%); căn giữa, đặt phía trên chiều cao chữ hoa tiêu đề 28 px.",
+   "when": "Above section titles (Nâng tone da, Chi tiết sản phẩm, Phù hợp với màu da gốc của bạn)",
+   "placement": "Căn giữa theo trục tiêu đề",
+   "svg": "assets/sstb__element__spec_rhombus.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "point_pill",
+   "name": "Nhãn pill POINT",
+   "type": "pill",
+   "asset": "assets/sstb__element__spec_point_pill.webp",
+   "desc": "Khung viên thuốc màu san hô kèm chữ trắng đậm 'POINT1'.",
+   "spec": "162×52 px ở 1080, bo góc 26 px, nền #DA7D6F, chữ Noto Sans Bold 28.1 px trắng, tracking +20.",
+   "when": "Phía trên mỗi tiêu đề chi tiết sản phẩm",
+   "placement": "Căn giữa, cách phía trên tiêu đề điểm nổi bật 16 px",
+   "svg": "assets/sstb__element__spec_point_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "feature_pills",
+   "name": "Hàng pill tính năng",
+   "type": "pill",
+   "asset": "assets/sstb__element__spec_feature_pills.webp",
+   "desc": "Hàng 4 nhãn viên nang màu san hô với chữ in hoa trắng (NÂNG TONE · HIỆU CHỈNH SẮC TỐ DA · CHỐNG NẮNG · LỚP NỀN TRANG ĐIỂM).",
+   "spec": "Chiều cao 44 px, padding 0 18 px, bo góc 22 px, nền #DD9C93, khoảng cách 12 px, chữ Noto Sans SemiBold 21.6 px trắng IN HOA.",
+   "when": "Bên dưới dòng 'Tất cả trong 1'",
+   "placement": "Hàng căn giữa bên dưới dòng chữ serif",
+   "svg": "assets/sstb__element__spec_feature_pills.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "panel_big_corner",
+   "name": "Panel bo tròn lớn một góc",
+   "type": "shape",
+   "asset": "assets/sstb__element__spec_panel_big_corner.webp",
+   "desc": "Bảng phẳng toàn chiều rộng (xanh #2A5E99, kem #FBEFE4 hoặc màu tint của shade) chỉ bo tròn một góc với bán kính rất lớn.",
+   "spec": "Khung xanh dương và kem: bo góc ≈345 px ở 1080 (≈320 ở 1000) tại góc trên-phải hoặc dưới-phải; khung shade: bo góc dưới-phải ≈195 px; các góc còn lại giữ vuông.",
+   "when": "Nền phân khu, nền story",
+   "placement": "Tràn viền, bo góc ở cạnh phải",
+   "svg": "assets/sstb__element__spec_panel_big_corner.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_tabs",
+   "name": "3 thẻ tab mã màu",
+   "type": "tab",
+   "asset": "assets/sstb__element__spec_shade_tabs.webp",
+   "desc": "Ba khối màu bằng nhau đặt cạnh nhau (mỗi khối một shade), khối cuối bo tròn góc dưới-phải, tên shade căn giữa.",
+   "spec": "Mỗi tab rộng 1/3 W × cao 177 px @1080; màu nền #F8D5CB / #D9ECCF / #DBDBEA; tab cuối border-bottom-right-radius 43 px; nhãn Noto Sans Bold 36.7 px dùng màu tiêu đề shade.",
+   "when": "Bên dưới hàng sản phẩm 3 màu",
+   "placement": "Ngay bên dưới 3 cột sản phẩm",
+   "svg": "assets/sstb__element__spec_shade_tabs.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "before_after_bars",
+   "name": "Thanh BEFORE / AFTER",
+   "type": "tab",
+   "asset": "assets/sstb__element__spec_before_after_bars.webp",
+   "desc": "Các thanh nhãn phẳng dưới hai ảnh khuôn mặt đặt cạnh nhau.",
+   "spec": "Mỗi bên rộng một nửa trừ khoảng hở 15 px, cao 69 px; BEFORE #E2E1E1, AFTER #F6D3CD; chữ Noto Sans Bold 30.5 px #61605F.",
+   "when": "Kết quả trước/sau (cần brand duyệt nội dung cam kết)",
+   "placement": "Ngay dưới từng ảnh",
+   "svg": "assets/sstb__element__spec_before_after_bars.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_swatch",
+   "name": "Ảnh tách nền vệt màu",
+   "type": "texture",
+   "asset": "assets/sstb__texture__light_peach_swatch.webp",
+   "desc": "Swatch kem bóng theo từng shade (Light Peach, Muted Green, Pale Lavender), phần đuôi chuyển mờ.",
+   "spec": "Ảnh tách nền ≤1024 px; phần đuôi có bóng xám mềm: chỉ dùng trên nền sáng.",
+   "when": "Visual màu sản phẩm, đặt cạnh chai",
+   "placement": "Phía sau hoặc bên cạnh chai, phần đuôi hướng ra ngoài",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pastel_swirl_ground",
+   "name": "Nền xoáy kem pastel",
+   "type": "texture",
+   "asset": "assets/sstb__texture__pastel_swirl_ground.webp",
+   "desc": "Ảnh concept kem màu đào, bạc hà và oải hương hòa quyện trên nền hồng — phông nền cho bộ 3 màu.",
+   "spec": "Ảnh 1024×1024, dùng background-size: cover.",
+   "when": "Story / phông nền cho visual toàn bộ bảng màu",
+   "placement": "Tràn viền toàn khung",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bottle",
+   "name": "Ảnh tách nền chai vuông",
+   "type": "card",
+   "asset": "assets/sstb__product__light_peach_bottle.webp",
+   "desc": "Chai vuông trắng sữa không vòi nhấn, logo chữ hince màu san hô, nhãn màu nhỏ đúng tông từng màu sản phẩm; mỗi màu một chai + tuýp mini Light Peach.",
+   "spec": "Tỷ lệ khung 0.47; không đổi màu thân chai; chỉ nhận diện màu qua nhãn nhỏ — luôn ghi rõ tên shade trong nội dung chữ.",
+   "when": "Mọi hình ảnh sản phẩm",
+   "placement": "Đặt thẳng đứng, thả nổi hoặc xếp chồng",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_skin_ruler",
+   "name": "Thước 4 tông da tối giản (SECOND SKIN TONE)",
+   "type": "chart",
+   "asset": "assets/sstb__element__kit_skin_ruler.webp",
+   "svg": "assets/sstb__element__kit_skin_ruler.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thước đối chiếu 4 sắc độ da gọn sạch chuẩn Constantia lining-nums giúp khách chọn tông nền nhanh.",
+   "spec": "Nền trắng 96%, viền mảnh 1 px, không thừa đường kẻ.",
+   "when": "Hướng dẫn chọn tông da trên Feed, Story hoặc ảnh phụ sàn TMĐT",
+   "placement": "Nửa dưới bố cục ở lớp L3"
+  },
+  {
+   "id": "kit_frosted_3point",
+   "name": "Thẻ 3 chỉ số kính mờ (SECOND SKIN TONE)",
+   "type": "card",
+   "asset": "assets/sstb__element__kit_frosted_3point.webp",
+   "svg": "assets/sstb__element__kit_frosted_3point.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thẻ nền trắng kính mờ 01 · 02 · 03 học theo chuẩn detail page hince Hàn — trình bày độ che phủ, độ ẩm, độ bám.",
+   "spec": "Bo 18 px, số Constantia mảnh, vạch ngăn 0.9 px.",
+   "when": "Chân ảnh người mẫu hoặc ảnh cận lớp nền trên da",
+   "placement": "Chân bố cục 4:5 hoặc 1:1 ở lớp L2/L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_launch",
+   "name": "Hero ra mắt trên ảnh nền trời",
+   "format": "9x16",
+   "ref": "refs/sstb__ref__hero_light_up_your_day.webp",
+   "zones": [
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.3556,
+     "y": 0.05,
+     "w": 0.2815,
+     "h": 0.025,
+     "px": [
+      384,
+      96,
+      304,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "kicker hero 'Light Up Collection'",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "phụ (sub)",
+     "x": 0.2333,
+     "y": 0.0875,
+     "w": 0.5444,
+     "h": 0.0792,
+     "px": [
+      252,
+      168,
+      588,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tiêu đề phụ hero 2 dòng",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.2667,
+     "y": 0.8,
+     "w": 0.4556,
+     "h": 0.1458,
+     "px": [
+      288,
+      1536,
+      492,
+      280
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "light_up_your_day",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh model khoác vải voan trắng trên nền trời"
+    }
+   ],
+   "rules": [
+    "Đo trên artboard 1, vùng y 0–1549 (1000×1549, tỷ lệ giữa 3:4 và 9:16): neo phần kicker/dòng phụ lên đỉnh, phần chữ nghệ thuật xuống đáy.",
+    "Toàn bộ chữ màu trắng trên nền trời"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    1000,
+    1549
+   ]
+  },
+  {
+   "id": "blue_panel_product",
+   "name": "Khung xanh dương + người mẫu + tên sản phẩm",
+   "format": "9x16",
+   "ref": "refs/sstb__ref__blue_panel_title.webp",
+   "zones": [
+    {
+     "name": "tiêu đề chính",
+     "x": 0.1111,
+     "y": 0.05,
+     "w": 0.7556,
+     "h": 0.0792,
+     "px": [
+      120,
+      96,
+      816,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề in hoa 2 dòng trên mảng xanh"
+    },
+    {
+     "name": "phụ (sub)",
+     "x": 0.0815,
+     "y": 0.15,
+     "w": 0.837,
+     "h": 0.0333,
+     "px": [
+      88,
+      288,
+      904,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ phụ có nhấn sáng trên mảng xanh"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.2,
+     "w": 1.0,
+     "h": 0.6,
+     "px": [
+      0,
+      384,
+      1080,
+      1152
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Người mẫu cầm lọ sản phẩm trên nền trời và cam san hô"
+    },
+    {
+     "name": "Chỉ số SPF + Tên sản phẩm",
+     "x": 0.1111,
+     "y": 0.8667,
+     "w": 0.7481,
+     "h": 0.0583,
+     "px": [
+      120,
+      1664,
+      808,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng chỉ số SPF + tên sản phẩm màu trắng"
+    },
+    {
+     "name": "hashtag",
+     "x": 0.2111,
+     "y": 0.975,
+     "w": 0.5889,
+     "h": 0.0167,
+     "px": [
+      228,
+      1872,
+      636,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Hashtag tiếng Anh"
+    }
+   ],
+   "rules": [
+    "Đo trên artboard 1, vùng y 1549–3330 (1000×1781 ≈ 9:16).",
+    "Góc dưới bên phải của khung bo tròn r ≈ 0.32 W"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    898,
+    1600
+   ]
+  },
+  {
+   "id": "three_shades",
+   "name": "Thẻ all-in-one + 3 cột màu + các tab",
+   "format": "4x5",
+   "ref": "refs/sstb__ref__all_in_one_shade_tabs.webp",
+   "zones": [
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.352,
+     "y": 0.0283,
+     "w": 0.296,
+     "h": 0.0141,
+     "px": [
+      352,
+      64,
+      296,
+      32
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng dẫn nhập kicker (serif nghiêng)"
+    },
+    {
+     "name": "Thẻ ảnh",
+     "x": 0.04,
+     "y": 0.0636,
+     "w": 0.92,
+     "h": 0.576,
+     "px": [
+      40,
+      144,
+      920,
+      1304
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "3 chai trên bối cảnh tông san hô"
+    },
+    {
+     "name": "Dòng chữ serif + nhãn pill",
+     "x": 0.04,
+     "y": 0.5654,
+     "w": 0.92,
+     "h": 0.0671,
+     "px": [
+      40,
+      1280,
+      920,
+      152
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "'Tất cả trong 1' + feature pills",
+     "layer_note": "L4 đặt trên: photo card (L0)"
+    },
+    {
+     "name": "Bố cục 3 cột",
+     "x": 0.0,
+     "y": 0.7138,
+     "w": 1.0,
+     "h": 0.2155,
+     "px": [
+      0,
+      1616,
+      1000,
+      488
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Cận cảnh thân chai trên nền sắc độ từng màu"
+    },
+    {
+     "name": "Thẻ tab",
+     "x": 0.0,
+     "y": 0.9258,
+     "w": 1.0,
+     "h": 0.0742,
+     "px": [
+      0,
+      2096,
+      1000,
+      168
+     ],
+     "grid_cols": "full bleed",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "shade_tabs",
+     "layer_note": "L4 đặt trên: 3 columns (L3)"
+    }
+   ],
+   "rules": [
+    "Đo trên artboard 1, vùng y 3470–5733 (1000×2263).",
+    "Nền màu san hô #F8D5CB"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2264
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2224
+    ]
+   },
+   "ref_size": [
+    707,
+    1600
+   ]
+  },
+  {
+   "id": "shade_panel",
+   "name": "Khung màu (mỗi màu một khung)",
+   "format": "1x1",
+   "ref": "refs/sstb__ref__shade_panels.webp",
+   "zones": [
+    {
+     "name": "Khung 1",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.3754,
+     "px": [
+      0,
+      0,
+      1000,
+      856
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Peach shade panel (Cho da xỉn màu)"
+    },
+    {
+     "name": "Khung 2",
+     "x": 0.0,
+     "y": 0.3754,
+     "w": 1.0,
+     "h": 0.3053,
+     "px": [
+      0,
+      856,
+      1000,
+      696
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Mint green shade panel (Cho da mẩn đỏ)"
+    },
+    {
+     "name": "Khung 3",
+     "x": 0.0,
+     "y": 0.6807,
+     "w": 1.0,
+     "h": 0.3193,
+     "px": [
+      0,
+      1552,
+      1000,
+      728
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Lavender shade panel (Cho da tái nhạt)"
+    },
+    {
+     "name": "Cụm ảnh 1",
+     "x": 0.04,
+     "y": 0.1263,
+     "w": 0.92,
+     "h": 0.1439,
+     "px": [
+      40,
+      288,
+      920,
+      328
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cặp 2 ảnh đánh má tông đào",
+     "layer_note": "L1 đặt trên: panel 1 (L0)"
+    },
+    {
+     "name": "Cụm ảnh 2",
+     "x": 0.04,
+     "y": 0.4316,
+     "w": 0.92,
+     "h": 0.1439,
+     "px": [
+      40,
+      984,
+      920,
+      328
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cặp 2 ảnh đánh má tông xanh mint",
+     "layer_note": "L1 đặt trên: panel 2 (L0)"
+    },
+    {
+     "name": "Cụm ảnh 3",
+     "x": 0.04,
+     "y": 0.7333,
+     "w": 0.92,
+     "h": 0.1474,
+     "px": [
+      40,
+      1672,
+      920,
+      336
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cặp 2 ảnh đánh má màu Lavender",
+     "layer_note": "L1 đặt trên: panel 3 (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.04,
+     "y": 0.0035,
+     "w": 0.92,
+     "h": 0.0632,
+     "px": [
+      40,
+      8,
+      920,
+      144
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Diamond mark + Phù hợp với màu da gốc của bạn",
+     "layer_note": "L3 đặt trên: panel 1 (L0)"
+    },
+    {
+     "name": "Tiêu đề 1",
+     "x": 0.336,
+     "y": 0.0912,
+     "w": 0.328,
+     "h": 0.0281,
+     "px": [
+      336,
+      208,
+      328,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Cho da xỉn màu",
+     "layer_note": "L3 đặt trên: panel 1 (L0)"
+    },
+    {
+     "name": "Tên in nghiêng 1",
+     "x": 0.336,
+     "y": 0.2807,
+     "w": 0.328,
+     "h": 0.0246,
+     "px": [
+      336,
+      640,
+      328,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Màu hồng đào nhạt",
+     "layer_note": "L3 đặt trên: panel 1 (L0)"
+    },
+    {
+     "name": "nội dung 1 (body 1)",
+     "x": 0.118,
+     "y": 0.3088,
+     "w": 0.764,
+     "h": 0.0456,
+     "px": [
+      118,
+      704,
+      764,
+      104
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả ô màu đào",
+     "layer_note": "L3 đặt trên: panel 1 (L0)"
+    },
+    {
+     "name": "Tiêu đề 2",
+     "x": 0.336,
+     "y": 0.3965,
+     "w": 0.328,
+     "h": 0.0281,
+     "px": [
+      336,
+      904,
+      328,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Cho da mẩn đỏ",
+     "layer_note": "L3 đặt trên: panel 2 (L0)"
+    },
+    {
+     "name": "Tên in nghiêng 2",
+     "x": 0.352,
+     "y": 0.586,
+     "w": 0.296,
+     "h": 0.0246,
+     "px": [
+      352,
+      1336,
+      296,
+      56
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Màu xanh nhạt",
+     "layer_note": "L3 đặt trên: panel 2 (L0)"
+    },
+    {
+     "name": "nội dung 2 (body 2)",
+     "x": 0.224,
+     "y": 0.614,
+     "w": 0.56,
+     "h": 0.0456,
+     "px": [
+      224,
+      1400,
+      560,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả ô màu xanh mint",
+     "layer_note": "L3 đặt trên: panel 2 (L0)"
+    },
+    {
+     "name": "Tiêu đề 3",
+     "x": 0.336,
+     "y": 0.7018,
+     "w": 0.328,
+     "h": 0.0246,
+     "px": [
+      336,
+      1600,
+      328,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Cho da tái nhạt",
+     "layer_note": "L3 đặt trên: panel 3 (L0)"
+    },
+    {
+     "name": "Tên in nghiêng 3",
+     "x": 0.352,
+     "y": 0.8912,
+     "w": 0.296,
+     "h": 0.0246,
+     "px": [
+      352,
+      2032,
+      296,
+      56
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Màu tím lavender",
+     "layer_note": "L3 đặt trên: panel 3 (L0)"
+    },
+    {
+     "name": "nội dung 3 (body 3)",
+     "x": 0.102,
+     "y": 0.9193,
+     "w": 0.78,
+     "h": 0.0456,
+     "px": [
+      102,
+      2096,
+      780,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả trên mảng màu Lavender",
+     "layer_note": "L3 đặt trên: panel 3 (L0)"
+    }
+   ],
+   "rules": [
+    "Đo trên các khối shade ở artboard 2 (mỗi khối ≈ 1000×705).",
+    "Màu phủ khung trùng với màu shade (#F8D5CB / #E0EEE5 / #E3E0F1), khung cuối bo tròn góc dưới bên phải"
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2280
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2240
+    ]
+   },
+   "ref_size": [
+    702,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai vuông trắng sữa với logo hince màu san hô và nhãn nhỏ đồng màu shade; các vệt kem pastel bóng mượt.",
+  "model": "Gương mặt K-beauty tươi tắn, da căng bóng, môi đỏ, tóc búi gọn, áo lông trắng mềm; thường cầm chai gần đường quai hàm.",
+  "background": "Bầu trời xanh đậm trong trẻo, tường bối cảnh uốn cong hồng san hô, vệt kem xoáy pastel",
+  "light": "Ánh nắng gắt sáng rõ với bóng đổ sắc nét (ảnh bầu trời); ánh sáng studio dịu cho bộ ảnh sản phẩm",
+  "props": "Vải trắng xuyên thấu, tường giấy hồng uốn cong, đá (theo concept)"
+ },
+ "copy_voice": "VN tươi, ngắn, hướng vào vấn đề da ('Da xỉn màu, trang điểm dễ trôi?') rồi giải pháp theo từng màu; tiêu đề serif mềm ('Nâng tone da'), câu hỏi 'When to Use?' giữ EN; hashtag EN #LitFromWithin #EverydaySunbase. SPF, kết quả test chỉ ghi khi brand cho phép.",
+ "do": [
+  "Luôn kết hợp xanh trời và hồng san hô trong mọi bố cục.",
+  "Áp dụng màu nền nhạt (tint) và màu tiêu đề riêng cho từng shade",
+  "Dùng ký hiệu hình thoi + tiêu đề serif cho phần mở đầu mỗi mục",
+  "Luôn ghi kèm tên màu theo catalog (Light Peach / Muted Green / Pale Lavender) khi có hiển thị chai sản phẩm.",
+  "Đặt lọ thẳng đứng, sạch sẽ trên nền pastel hoặc nền trắng."
+ ],
+ "dont": [
+  "Không xáo trộn ngẫu nhiên 3 sắc độ — thứ tự luôn là Light Peach, Muted Green, Pale Lavender",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Dùng màu tab #C89F75 cho chữ trên nền nhạt (độ tương phản thấp)",
+  "Không gõ lại dòng chữ 'Light Up your day'",
+  "Dùng copy tiếng Hàn từ bảng KR"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/sstb__ref__hero_light_up_your_day.webp",
+   "shows": "Hero ra mắt: nền trời, vải voan mỏng, kicker + dòng phụ màu trắng, chữ 'Light Up your day'"
+  },
+  {
+   "file": "refs/sstb__ref__blue_panel_title.webp",
+   "shows": "Mảng nền xanh dương, tiêu đề viết hoa, phụ đề tô sáng, model cầm chai, cụm SPF + SECOND SKIN TONE UP BASE và hashtag"
+  },
+  {
+   "file": "refs/sstb__ref__all_in_one_shade_tabs.webp",
+   "shows": "coral panel, 'Tất cả trong 1', feature pills, 3 shade columns + tabs"
+  },
+  {
+   "file": "refs/sstb__ref__when_to_use_before_after.webp",
+   "shows": "Khung xanh 'When to Use?' bo góc lớn kèm thanh trước/sau"
+  },
+  {
+   "file": "refs/sstb__ref__tone_up_swatch_face.webp",
+   "shows": "rhombus + 'Nâng tone da' on pastel swirl, 3 swatches on cheek"
+  },
+  {
+   "file": "refs/sstb__ref__shade_panels.webp",
+   "shows": "Các khung theo từng màu (đào, bạc hà, oải hương) kèm tiêu đề và tên màu in nghiêng"
+  },
+  {
+   "file": "refs/sstb__ref__point_sections.webp",
+   "shows": "Chi tiết sản phẩm, POINT1/POINT2 pills, serif point titles, texture photos"
+  },
+  {
+   "file": "refs/sstb__ref__how_to_steps.webp",
+   "shows": "Khung màu kem bo tròn góc trên phải kèm hướng dẫn STEP 1–3"
+  },
+  {
+   "file": "refs/sstb__ref__base_line_routine.webp",
+   "shows": "Chu trình SECOND SKIN BASE LINE với kem nền và che khuyết điểm"
+  },
+  {
+   "file": "refs/sstb__ref__sku_three_shades.webp",
+   "shows": "SKU 3 màu: tên màu chữ nghiêng kèm chú thích For Dullness / Redness / Sallowness"
+  },
+  {
+   "file": "refs/sstb__ref__sku_model.webp",
+   "shows": "SKU: mẫu trên nền xanh, chai trên nền trắng, chân trang màu hồng hoa"
+  },
+  {
+   "file": "refs/sstb__ref__concept_stack_pastel_sky.webp",
+   "shows": "Ảnh concept: các chai xếp chồng trên nền trời hồng tím tử đinh hương"
+  },
+  {
+   "file": "refs/sstb__ref__concept_pink_set.webp",
+   "shows": "Ảnh concept: 3 chai sản phẩm trên bục cong màu san hô"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout three_shades",
+    "element rhombus",
+    "element feature_pills",
+    "element shade_tabs",
+    "element bottle (3 shades)",
+    "type serif italic kicker / section title serif / body / feature pill / shade tab label (heading colours)",
+    "brand logo color"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "element panel_big_corner (blue)",
+    "texture pastel_swirl_ground",
+    "element shade_swatch x3",
+    "element bottle (3 shades)",
+    "type blue panel kicker / blue panel headline / blue panel sub (highlight) / serif italic kicker for shade names",
+    "brand logo white (on #2A5E99)"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B4_VECTOR",
+   "question": "'Light Up your day' exists only as a 473 px export of a vector smart object: is there an AI/SVG master?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Palatino Linotype and Kinto Sans are not in the kit: confirm Constantia Bold / Be Vietnam Pro as substitutes.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "SPF 50+ PA++++, UV and dermatology test lines: allowed in social posts?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "Shade tab names in the Description changed between versions (Hồng đào nhạt → Hồng đào nhạt sáng): which VN descriptor is current?",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Second Skin Tone Up Base): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Deep sky blue (#2A5E99 panel, #0B59A1 sky) set against coral pink #F8D5CB / #E4B2AE: half of the page is alway.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #0B59A1 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Second Skin Tone Up Base): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Second Skin Tone Up Base): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Second Skin Tone Up Base): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

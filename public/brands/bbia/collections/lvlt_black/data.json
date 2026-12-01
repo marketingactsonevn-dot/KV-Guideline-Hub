@@ -1,0 +1,1460 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "lvlt_black",
+ "name": "Black Edition",
+ "catalog": "BBIA/bbia_last_velvet_lip_tint",
+ "product_type": "lip tint (velvet matte, black tube)",
+ "use_when": "Thiết kế KV ra mắt / pre-order / teaser / khuyến mãi sàn cho BBIA Last Velvet Lip Tint Black Edition (tuýp đen, 10 màu 01–39); hệ chữ, nền bạc, tuýp và COLOR CHART lấy từ line lvlt — đọc lines/lvlt trước.",
+ "aliases": [
+  "Black Edition",
+  "BBIA Black Edition",
+  "black edition",
+  "blackedition",
+  "BBIA Last Velvet Lip Tint Black Edition",
+  "Last Velvet Lip Tint Black Edition",
+  "Last Velvet Black Edition",
+  "Last Velvet Tint Black Edition",
+  "LVLT Black",
+  "LVLT BLACK",
+  "LVLT BLACK LAUNCHING",
+  "lvlt black edition",
+  "son BBIA vỏ đen",
+  "son BBIA tuýp đen",
+  "son kem lì BBIA Black Edition",
+  "BBIA bản đen",
+  "phiên bản đen",
+  "Sự trở lại của huyền thoại",
+  "huyền thoại trở lại",
+  "Last Velvet Lip Tint Reborn",
+  "RENEWAL",
+  "Coming Soon July 2026",
+  "LVLT pre-order",
+  "BBIA pre-order 03.07",
+  "mở bán 06-31.07",
+  "Pink Pouch",
+  "quà Pink Pouch",
+  "블랙 에디션",
+  "라스트 벨벳 립 틴트 블랙",
+  "01 Extra Pure",
+  "02 Extra Bounce",
+  "04 Extra Mood",
+  "12 Sweet Boss",
+  "14 Chill Boss",
+  "15 Edge Boss",
+  "23 Romantic Note",
+  "24 Trendy Note",
+  "25 Final Note",
+  "39 Feign Longing",
+  "Extra Pure",
+  "Extra Bounce",
+  "Extra Mood",
+  "Sweet Boss",
+  "Chill Boss",
+  "Edge Boss",
+  "Romantic Note",
+  "Trendy Note",
+  "Final Note",
+  "Feign Longing",
+  "BA-LVTR"
+ ],
+ "applies_to_lines": [
+  "lvlt"
+ ],
+ "shades": [
+  {
+   "line": "lvlt",
+   "code": "01",
+   "name": "Extra Pure",
+   "hex": "#ED6872",
+   "hex_from": "research/BBIA/bbia_last_velvet_lip_tint/facts.json"
+  },
+  {
+   "line": "lvlt",
+   "code": "02",
+   "name": "Extra Bounce",
+   "hex": "#E23C33",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "lvlt",
+   "code": "04",
+   "name": "Extra Mood",
+   "hex": "#D44D40",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "lvlt",
+   "code": "12",
+   "name": "Sweet Boss",
+   "hex": "#B24832",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "lvlt",
+   "code": "14",
+   "name": "Chill Boss",
+   "hex": "#A9383B",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "lvlt",
+   "code": "15",
+   "name": "Edge Boss",
+   "hex": "#87242A",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "lvlt",
+   "code": "23",
+   "name": "Romantic Note",
+   "hex": "#BD6B62",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "lvlt",
+   "code": "24",
+   "name": "Trendy Note",
+   "hex": "#AF5455",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "lvlt",
+   "code": "25",
+   "name": "Final Note",
+   "hex": "#8F493D",
+   "hex_from": "facts.json"
+  },
+  {
+   "line": "lvlt",
+   "code": "39",
+   "name": "Feign Longing",
+   "hex": "#863B34",
+   "hex_from": "facts.json"
+  }
+ ],
+ "story": "Black Edition là tên catalog của toàn bộ 10 màu Last Velvet Lip Tint (tuýp đen ombre đỏ) — về hình ảnh nó chính là look của line lvlt. Đợt ra mắt 07/2026 thêm một lớp chiến dịch: teaser đen 'COMING SOON' với khe cửa phát sáng đỏ, pre-order 03.07, mở bán 06–31.07 'Sự trở lại của huyền thoại', Best Sellers 14 + 24, quà Pink Pouch, giá placeholder '1XXK' và nút MUA NGAY.",
+ "mood_keywords": [
+  "Huyền thoại trở lại",
+  "Đen và đỏ nhung",
+  "Studio ánh bạc",
+  "Teaser tối với ánh sáng đỏ",
+  "Ưu đãi ra mắt",
+  "Túi quà tặng"
+ ],
+ "signature": [
+  "Dùng nguyên look của line lvlt (nền bạc, tuýp đen ombre, Univers Extended đen than, đỏ nhung #9F2929) — Black Edition không có hệ màu riêng",
+  "Teaser tối: nền đen #0A0605–#110B0B, khe cửa dọc phát sáng đỏ (#B73734 sàn, #904A48 viền), tuýp nghiêng trong vệt sáng; chữ serif CAPS xám #696A6F, câu nhấn đỏ #802222, 'COMING SOON' bạc ánh kim có tia sáng",
+  "Thanh ngày đỏ feather 'CHÍNH THỨC MỞ BÁN | 06 - 31.07' chữ trắng CAPS ngay trên tiêu đề 1 dòng LAST VELVET LIP TINT (Univers Extended Bold)",
+  "Ruy băng dọc 'RENEWAL' đỏ #9F2929 dán dọc thân tuýp trái; nút MUA NGAY đỏ có bóng đen lệch 7 px trái-dưới",
+  "Ba pill bầu dục đỏ nhung ghi lợi ích (chữ trắng 2 dòng) + 'SỰ TRỞ LẠI CỦA / HUYỀN THOẠI' CAPS đậm",
+  "'Best Sellers' serif nghiêng đỏ + 2 ô môi 14/24 có tam giác số góc phải trên",
+  "Tim đỏ 'Quà' (serif nghiêng trắng, viền trắng) trên túi Pink Pouch; khối giá 'Giá gốc' gạch + 'CHỈ CÒN 1XXK' đỏ cỡ lớn"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/et_Tint_Black_Edition_Extra_LAUNCHING_SIS_LVLT_BLACK_LAUNCHING_06_3107_577382",
+   "what": "KV mở bán 1200² (SIS): title, date strip, pills, Best Sellers, Quà, giá, MUA NGAY, RENEWAL ribbon — type + exports"
+  },
+  {
+   "file": "research/_psd/BBIA/k_Edition_Extra_LAUNCHING_web_Home_LVLT_BLACK_LAUNCHING_06_3107_Mobile_fa15b1",
+   "what": "Bản 1200×1500 (4:5) cùng hệ — layout feed"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Velvet_Tint_Black_Edition_Extra_LAUNCHING_SIS_SKU_LVLT_BLACK_LAUNCHING_06_3107_728bfd",
+   "what": "Ảnh SKU 1000²: dải header OFFICIAL STORE + ngày + 'Chính thức mở bán', viền đỏ"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Velvet_Tint_Black_Edition_Extra_LVLT_BLACK_VIDEO_FRAME_01_9e42ae",
+   "what": "Khung video 1200²: nửa phải 'VIDEO HERE', cột pill dọc, title 2 dòng"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Velvet_Tint_Black_Edition_Extra_LVLT_BLACK_VIDEO_FRAME_02_cacd91",
+   "what": "Khung video 02: bộ tuýp, Quà, giá, MUA NGAY, BBIA | Shopee Mall"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Velvet_Tint_Black_Edition_Extra_LVLT_BLACK_VIDEO_FRAME_03_b5329c",
+   "what": "Khung video 03: rosette giá 290K→1XXK, strip RENEWAL, quà 'Mua 1 tặng 1 Pink Pouch'"
+  },
+  {
+   "file": "research/_psd/BBIA/k_Edition_Extra_LAUNCHING_web_Home_BBIAvn_LVLT_BLACK_LAUNCHING_06_3107_f78718",
+   "what": "Banner web home 1920×600"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Velvet Tint/Extra/BBIA_Last_Velvet_Tint_Black_Edition_Extra_COMING_LVLT_BLACK_ComingSoon_in_July_2026.jpg",
+   "what": "Teaser COMING SOON 1200×1500 (chỉ có JPG/PNG, không PSD) — màu đo trên ảnh"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Velvet Tint/Extra/BBIA_Last_Velvet_Tint_Black_Edition_Extra_PRE_ORDER_LVLT_BLACK_PRE_ODER_0307.jpg",
+   "what": "KV pre-order 1200² (JPG): chữ PRE-ORDER đỏ, Best Sellers môi tròn có số"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP/BBIA Pink Pouch/BBIA_Pink_Pouch_2026_Photo_2026_01.png",
+   "what": "Ảnh quà Pink Pouch (nền trắng, đã tách nền)"
+  },
+  {
+   "file": "src2/BBIA/lines/lvlt",
+   "what": "Line look (type roles, palette, elements) mà collection này dùng lại"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#DEDFE1",
+   "from": "LAUNCHING_SIS_LVLT_BLACK (JPG 1200², sample x600 y20)",
+   "use": "nền bạc trên cùng (như line)"
+  },
+  {
+   "role": "nền",
+   "hex": "#E9E9EB",
+   "from": "LAUNCHING_SIS_LVLT_BLACK (JPG, dải sàn dưới y1150)",
+   "use": "dải sàn sáng phía dưới chứa giá + CTA"
+  },
+  {
+   "role": "nền",
+   "hex": "#0A0605",
+   "from": "COMING_LVLT_BLACK_ComingSoon (JPG, x1000 y300)",
+   "use": "nền teaser"
+  },
+  {
+   "role": "nền",
+   "hex": "#110B0B",
+   "from": "COMING_LVLT_BLACK_ComingSoon (JPG, x300 y150)",
+   "use": "mặt tường teaser"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B73734",
+   "from": "COMING_LVLT_BLACK_ComingSoon (JPG, sàn trước khe cửa x600 y1290)",
+   "use": "vệt sáng đỏ trên sàn"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#904A48",
+   "from": "COMING_LVLT_BLACK_ComingSoon (JPG, mép khe cửa x600 y1236)",
+   "use": "viền khe sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#696A6F",
+   "from": "COMING_LVLT_BLACK_ComingSoon (JPG, 'BEHIND THE DOOR')",
+   "use": "chữ serif CAPS xám trên đen"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#802222",
+   "from": "COMING_LVLT_BLACK_ComingSoon (JPG, 'NEW SECRET.')",
+   "use": "câu nhấn đỏ trên đen"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A3282A",
+   "from": "COMING_LVLT_BLACK_ComingSoon (JPG, 'JULY 2026')",
+   "use": "dòng ngày dưới COMING SOON"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#9F2929",
+   "from": "SIS 577382 / BG / GIA / 1XXK; Best Sellers; MUA NGAY / bg",
+   "use": "giá, Best Sellers, nút CTA, strip"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#252322",
+   "from": "SIS 577382 / MAIN TITLE / LAST VELVET LIP TINT",
+   "use": "tiêu đề 1 dòng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#303030",
+   "from": "SIS 577382 / BG / POINT ('Sự trở lại của huyền thoại'); +GIFT",
+   "use": "câu nhấn, tên quà"
+  },
+  {
+   "role": "chữ",
+   "hex": "#878787",
+   "from": "SIS 577382 / BG / GIA ('Giá gốc: 290K')",
+   "use": "giá gốc gạch ngang"
+  },
+  {
+   "role": "chữ",
+   "hex": "#555555",
+   "from": "SIS 577382 / BG (dòng điều kiện quà)",
+   "use": "chữ điều kiện nhỏ"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#B55151",
+   "from": "VIDEO_FRAME_01 9e42ae / BG / POINT (export 001, pill centre)",
+   "use": "pill velvet (texture đỏ nhung, sáng hơn ở viền trái #BD5D5A)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F4A3A3",
+   "from": "GWP Pink Pouch photo (vải hồng, đo trên ảnh)",
+   "use": "màu túi quà Pink Pouch — chỉ dùng cho quà"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Ánh sáng đỏ teaser (sàn)",
+   "stops": [
+    [
+     "#B73734",
+     0
+    ],
+    [
+     "#5C1A1B",
+     45
+    ],
+    [
+     "#0A0605",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "COMING_LVLT_BLACK_ComingSoon (JPG, sampled x600 y1290 → x400 y1350 → edges)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề chiến dịch (1 dòng)",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 59,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#252322",
+   "effects": "none",
+   "sample": "LAST VELVET LIP TINT",
+   "from": "SIS 577382 / MAIN TITLE / LAST VELVET LIP TINT (65 px @1200)"
+  },
+  {
+   "role": "Tiêu đề 2 dòng (khung video)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold (or line PNG lvlt__lettering__last_velvet_lip_tint_charcoal)",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 45,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "none",
+   "sample": "LAST VELVET\nLIP TINT",
+   "from": "VIDEO_FRAME_02 cacd91 / MAIN / LAST VELVET LIP TINT (49.9 px @1200)"
+  },
+  {
+   "role": "Dải ngày tháng",
+   "font_original": "PretendardVariable-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on element strip_date_red; the '|' divider in Regular",
+   "sample": "Chính thức mở bán | 06 - 31.07",
+   "from": "SIS 577382 / MAIN TITLE / day (23.6 px @1200)"
+  },
+  {
+   "role": "Câu hook (\"huyền thoại trở lại\")",
+   "font_original": "PretendardVariable-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": -10,
+   "leading": 1.12,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "line 1 20 px in source (use ≥ 24 px in feed templates) in #9F2929 (red, measured on the 4:5 JPG), line 2 30 px #303030",
+   "sample": "Sự trở lại của\nhuyền thoại",
+   "from": "SIS 577382 / BG / POINT (22 / 33 px @1200)"
+  },
+  {
+   "role": "Nhãn Best Sellers",
+   "font_original": "TimesNewRomanPS-ItalicMT",
+   "font_kit": "PNG lettering best_sellers_serif_red; fallback SFU Baskerville Book Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 0.67,
+   "case": "title",
+   "color": "#9F2929",
+   "effects": "'Best' 54 px, 'Sellers' 36 px indented under",
+   "sample": "Best\n     Sellers",
+   "from": "SIS 577382 / BG / +SW / Best Sellers (60 / 40 px @1200)"
+  },
+  {
+   "role": "Nhãn giá",
+   "font_original": "PretendardVariable-Bold / Regular",
+   "font_kit": "Be Vietnam Pro Bold / Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37,
+   "tracking": 0,
+   "leading": 1.11,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "'Giá gốc: 290K' 18 px Regular #878787 with line-through above 'CHỈ CÒN'",
+   "sample": "Chỉ còn",
+   "from": "SIS 577382 / BG / GIA (40.6 / 20 px @1200)"
+  },
+  {
+   "role": "Chữ số giá bán",
+   "font_original": "PretendardVariable-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 108,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#9F2929",
+   "effects": "unit 'K' at 72 px on the same baseline; keep the placeholder until the price is approved",
+   "sample": "1XXK",
+   "from": "SIS 577382 / BG / GIA / 1XXK (119.8 / 79.8 px @1200)"
+  },
+  {
+   "role": "Nút CTA",
+   "font_original": "PretendardVariable-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on element button_cta_red_blank (red #9F2929 + black offset shadow)",
+   "sample": "MUA NGAY",
+   "from": "SIS 577382 / MUA NGAY (45 px @1200)"
+  },
+  {
+   "role": "Tên quà tặng",
+   "font_original": "PretendardVariable-SemiBold / Medium",
+   "font_kit": "Be Vietnam Pro SemiBold / Medium",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23,
+   "tracking": 0,
+   "leading": 0.72,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "line 2 '*Số lượng có hạn' 20 px Medium sentence case",
+   "sample": "Pink Pouch\n*Số lượng có hạn",
+   "from": "SIS 577382 / BG / +GIFT (25 / 22 px @1200)"
+  },
+  {
+   "role": "Chú thích nhỏ",
+   "font_original": "PretendardVariable-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 16,
+   "tracking": 0,
+   "leading": 1.11,
+   "case": "sentence",
+   "color": "#555555",
+   "effects": "centred under the price row",
+   "sample": "Quà hiển thị trong giỏ hàng - Mỗi đơn hàng chỉ nhận 01 quà tặng",
+   "from": "SIS 577382 / BG (18 px @1200)"
+  },
+  {
+   "role": "Ngày ở phần đầu mục SKU",
+   "font_original": "PretendardVariable-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -75,
+   "leading": 1.38,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "'THÁNG 7' 27 px under; right side 'CHÍNH THỨC / MỞ BÁN' 27 px caps",
+   "sample": "06 - 31\nTHÁNG 7",
+   "from": "SIS_SKU 728bfd / DAY (40 / 25 px @1000)"
+  },
+  {
+   "role": "Chữ teaser serif viết hoa",
+   "font_original": "unknown serif (JPG only — Times/Didone-like caps)",
+   "font_kit": "SFU Baskerville Book Regular (substitute)",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": 60,
+   "leading": 1.85,
+   "case": "upper",
+   "color": "#696A6F",
+   "effects": "last line in #802222; right block 'THE / SECRET / IS ALMOST / YOURS' right-aligned with 'SECRET' at ~2× size",
+   "sample": "BEHIND\nTHE DOOR\nLIES A\nNEW SECRET.",
+   "from": "COMING_LVLT_BLACK_ComingSoon (JPG, measured: cap height ≈ 20 px @1200)"
+  },
+  {
+   "role": "Tiêu đề teaser",
+   "font_original": "unknown serif (JPG only)",
+   "font_kit": "PNG lettering coming_soon_silver; fallback SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 62,
+   "tracking": 40,
+   "leading": 1.05,
+   "case": "upper",
+   "color": "#FFF3F3",
+   "effects": "metallic silver (white → #9A9A9F vertical), small four-point glints on the O and N; date line 'JULY 2026' 24 px #A3282A",
+   "sample": "COMING\nSOON",
+   "from": "COMING_LVLT_BLACK_ComingSoon (JPG, box 820–1140 × 965–1090 @1200)"
+  },
+  {
+   "role": "Tiêu đề chính đặt trước (Pre-order)",
+   "font_original": "unknown bold sans (JPG only, Pretendard-like)",
+   "font_kit": "PNG lettering pre_order_red; fallback Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 90,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#9F2929",
+   "effects": "under it 'LAST VELVET LIP TINT' bold caps #252322 ~29 px",
+   "sample": "PRE-ORDER",
+   "from": "PRE_ORDER_LVLT_BLACK_PRE_ODER_0307 (JPG, box 640–1150 × 262–345 @1200)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "coming_soon_silver",
+   "text": "COMING SOON",
+   "desc": "Chữ serif in hoa 2 dòng 'COMING / SOON', căn phải, hiệu ứng bạc kim loại ánh dọc dịu nhẹ kèm các tia lấp lánh nhỏ hình ngôi sao trên nền gần đen.",
+   "asset": "assets/lvlt_black__lettering__coming_soon_silver.webp",
+   "variants": [],
+   "font_original": "Font serif chưa xác định (JPG đã gộp layer)",
+   "recipe": "Tách nền từ JPG (sáng trên tối, un-premultiplied); chỉ dùng trên nền #0A0605–#1A1A1A. Dựng lại: SFU Baskerville Book 62 px viết hoa, tracking 40, tô linear-gradient(#FFFFFF, #B9B9BE 60%, #8E8E93), 2–3 đốm sáng 4 cánh màu trắng 18 px tại chữ O và N; dòng 'JULY 2026' 24 px #A3282A căn phải bên dưới.",
+   "ai_prompt": "Luxury teaser headline 'COMING SOON' in two lines, high-contrast classic serif all caps, brushed silver metallic fill, tiny sparkle glints, right aligned, on pure black",
+   "when": "Chỉ dùng cho bài teaser / đếm ngược.",
+   "dont": [
+    "Tuyệt đối không đặt trên nền sáng.",
+    "Không thêm hiệu ứng phát sáng đỏ cho chữ"
+   ],
+   "svg": "assets/lvlt_black__lettering__coming_soon_silver.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#D9D3D7), 12 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "pre_order_red",
+   "text": "PRE-ORDER",
+   "desc": "Chữ hoa grotesque nét dày màu đỏ nhung #9F2929, một dòng.",
+   "asset": "assets/lvlt_black__lettering__pre_order_red.webp",
+   "variants": [],
+   "font_original": "Font sans-serif đậm chưa xác định (JPG)",
+   "recipe": "Be Vietnam Pro Bold 90 px viết hoa, #9F2929, tracking 0; dòng 'LAST VELVET LIP TINT' đặt bên dưới bằng SVN-Univers Extended Bold 29 px #252322.",
+   "ai_prompt": "Bold sans-serif all caps 'PRE-ORDER' in deep velvet red #9F2929, flat, transparent background",
+   "when": "Chỉ dùng cho KV giai đoạn pre-order.",
+   "dont": [
+    "Không thêm viền hoặc đổ bóng."
+   ],
+   "svg": "assets/lvlt_black__lettering__pre_order_red.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#9F2929), 6 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "best_sellers_serif_red",
+   "text": "Best Sellers",
+   "desc": "Chữ serif nghiêng 'Best' kèm 'Sellers' nhỏ hơn lồng vào phía dưới bên phải, màu đỏ nhung.",
+   "asset": "assets/lvlt_black__lettering__best_sellers_serif_red.webp",
+   "variants": [],
+   "font_original": "TimesNewRomanPS-ItalicMT 60 / 40 px @1200",
+   "recipe": "SFU Baskerville Book Italic 54 px 'Best' + 36 px 'Sellers' thụt vào 24 px, #9F2929.",
+   "ai_prompt": "Elegant italic serif 'Best' above smaller 'Sellers', deep red #9F2929, transparent background",
+   "when": "Bên cạnh hai ảnh swatch son best-seller (14 Chill Boss, 24 Trendy Note).",
+   "dont": [
+    "Không ghép đôi với các màu shade khác khi chưa được duyệt"
+   ],
+   "svg": "assets/lvlt_black__lettering__best_sellers_serif_red.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#9F2929), 7 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "ribbon_renewal_vertical",
+   "name": "Dải ruy-băng RENEWAL dọc",
+   "type": "tab",
+   "asset": "assets/lvlt_black__element__ribbon_renewal_vertical.webp",
+   "desc": "Thẻ dọc hẹp màu đỏ nhung có chữ 'RENEWAL' xoay 90°, dán bên trái thân tuýp.",
+   "spec": "@1080: 32×118 px, nền #9F2929, chữ trắng Univers Extended Bold ~12 px xoay -90°",
+   "when": "Trên thỏi son chính trong KV ra mắt",
+   "placement": "1/3 phía trên của tuýp bên trái, cách mép phải 6 px",
+   "from": "SIS 577382 / BG / nukki / NEW / 사각형 826 + RENEWAL (exports 000, 001)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "strip_date_red",
+   "name": "Dải ngày tháng",
+   "type": "tab",
+   "asset": "assets/lvlt_black__element__strip_date_red.webp",
+   "desc": "Thanh đỏ nhung mảnh làm mờ viền (cùng hệ với dải POINT của dòng) chứa ngày mở bán.",
+   "spec": "@1080: 428×34 px màu #9F2929, làm mềm hai đầu; chữ Be Vietnam Pro SemiBold 21 px màu trắng viết hoa căn giữa",
+   "when": "Phía trên tiêu đề chiến dịch",
+   "placement": "Căn giữa, phía trên tiêu đề 16 px",
+   "from": "SIS 577382 / MAIN TITLE / day / 사각형 826 (export 011)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_velvet",
+   "name": "Nhãn pill ưu điểm velvet",
+   "type": "pill",
+   "asset": "assets/lvlt_black__element__pill_velvet_min_li.webp",
+   "desc": "Khung viên thuốc oval chất liệu nhung đỏ (mép trái sáng hơn #BD5D5A, tâm #B55151), chữ trắng 2 dòng. File PNG hiện có chứa chữ 'Mịn lì nhẹ môi'; các pill khác cần dựng lại (pill thứ 3 bản gốc ghi 'Bền màu lâu trôi' — đây là câu claim cần lưu ý).",
+   "spec": "@1080: hình elip 138×100 px, nền radial-gradient(circle at 30% 40%, #C26462, #B55151 55%, #A8484A), chữ Be Vietnam Pro Medium 20 px màu trắng căn giữa 2 dòng; xếp 3 pill thành hàng ngang cách nhau 9 px hoặc cột dọc cách nhau 14 px",
+   "when": "Hàng công dụng dưới tiêu đề (chỉ dùng từ khóa kết cấu: 'Mịn lì / nhẹ môi', 'Velvet / chuẩn sắc')",
+   "placement": "hàng bên trái câu hook 'Sự trở lại của huyền thoại'",
+   "from": "VIDEO_FRAME_01 9e42ae / BG / POINT (export 001); SIS 577382 / BG / POINT (export 008)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_lips_corner",
+   "name": "Swatch môi kèm số ở góc",
+   "type": "card",
+   "asset": "assets/lvlt_black__element__swatch_lips_14_chill_boss.webp",
+   "desc": "Ảnh cắt cận môi kèm tam giác vuông màu đỏ nhung ở góc trên phải chứa số màu son màu trắng.",
+   "spec": "@1080: mỗi ảnh 196×135 px, cách nhau 7 px; tam giác cạnh 34 px màu #9F2929, số Be Vietnam Pro 14 px màu trắng; dùng file _14_chill_boss và _24_trendy_note",
+   "when": "Khối Best Sellers",
+   "placement": "bên phải dòng chữ Best Sellers",
+   "from": "SIS 577382 / BG / +SW / 14, 24 (exports 004, 005)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_qua_heart",
+   "name": "'Quà' heart sticker",
+   "type": "sticker",
+   "asset": "assets/lvlt_black__element__sticker_qua_heart.webp",
+   "desc": "Hình trái tim đỏ đặt nghiêng có viền trắng và chữ serif nghiêng trắng 'Quà', dạng sticker nhãn quà tặng.",
+   "spec": "@1080: 116×104 px, xoay ~-12°; chồng lên góc trên bên trái của ảnh quà tặng 30%",
+   "when": "Mọi thông điệp quà tặng kèm khi mua hàng",
+   "placement": "góc trên trái của Pink Pouch",
+   "from": "SIS 577382 / BG / +GIFT / +QUÀ (export 002)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gwp_pink_pouch",
+   "name": "Quà tặng Pink Pouch",
+   "type": "card",
+   "asset": "assets/lvlt_black__element__gwp_pink_pouch.webp",
+   "desc": "Túi vải canvas dáng phong bì màu hồng có logo BBIA trắng và nơ ruy băng màu kem (quà tặng kèm).",
+   "spec": "@1080: show 300–380 px wide; label 'PINK POUCH' + '*Số lượng có hạn' centred under",
+   "when": "Khối quà tặng trong KV ra mắt / khuyến mãi",
+   "placement": "cột phải, dưới mục Best Sellers",
+   "from": "GWP/BBIA Pink Pouch/BBIA_Pink_Pouch_2026_Photo_2026_01.png (border flood-keyed)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "button_cta_red",
+   "name": "Nút MUA NGAY",
+   "type": "pill",
+   "asset": "assets/lvlt_black__element__button_cta_red_blank.webp",
+   "desc": "Hình chữ nhật phẳng màu đỏ nhung góc vuông, bóng đổ đen đặc lệch trái và dưới. _blank = không chữ; button_mua_ngay.png = file gốc có chữ.",
+   "spec": "@1080: 288×69 px, nền #9F2929, đổ bóng #111111 lệch -7 px trục X / +7 px trục Y, không bo góc; chữ Be Vietnam Pro Bold 41 px màu trắng",
+   "when": "Mọi KV khuyến mãi / cuối video",
+   "placement": "Góc dưới-phải trên dải nền sáng dưới cùng, thẳng hàng baseline của giá",
+   "from": "SIS 577382 / MUA NGAY / bg, bg copy, Shape 2, Shape 3 (exports 015–018)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_price_rosette",
+   "name": "Thẻ giá hình hoa rosette",
+   "type": "badge",
+   "asset": "assets/lvlt_black__element__badge_price_rosette.webp",
+   "desc": "Huy hiệu hoa thị đỏ viền lượn sóng treo trên dây, giá '290K' gạch ngang và '1XXK' trắng in đậm.",
+   "spec": "@1080: 158×217 px tính cả dây treo; xoay -8°; giá hiển thị chỉ là nội dung giữ chỗ",
+   "when": "Khung video / sticker giảm giá",
+   "placement": "đè lên góc dưới phải của cụm tuýp",
+   "from": "VIDEO_FRAME_03 b5329c / Vector Smart Object (export 002)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "teaser_door_light",
+   "name": "Ánh sáng đỏ khe cửa",
+   "type": "light",
+   "asset": "assets/lvlt_black__element__spec_teaser_door_light.webp",
+   "desc": "Hai mảng tường đen có khe hở dọc ở giữa; ánh sáng đỏ hắt ra từ khe hở chiếu xuống sàn bóng và viền sáng thân tuýp.",
+   "spec": "@1080 (4:5): khe hở x 440–640, cao hết cỡ tới y 1110; viền khe 2 px #904A48; ánh sáng sàn radial-gradient(ellipse 420×140 at 540 1160, #B73734 0%, #5C1A1B 45%, rgba(10,6,5,0) 75%); mảng tường #110B0B (trái) / #0A0605 (phải); watermark chữ serif lớn 'velvet' mờ màu trắng 4%",
+   "when": "Chỉ dùng cho teaser / coming-soon",
+   "placement": "Căn giữa; thân tuýp nghiêng khoảng -25° trong khoảng trống",
+   "from": "COMING_LVLT_BLACK_ComingSoon (JPG, measured)",
+   "svg": "assets/lvlt_black__element__spec_teaser_door_light.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "official_store_header",
+   "name": "Dải tiêu đề OFFICIAL STORE (SKU)",
+   "type": "frame",
+   "asset": "assets/lvlt_black__element__spec_official_store_header.webp",
+   "desc": "Ảnh SKU đóng khung đỏ nhung: tab trắng ghi ngày ở trên bên trái, bảng đen ở giữa có cụm chữ trắng 'BBIA | OFFICIAL STORE', chữ 'CHÍNH THỨC MỞ BÁN' bên phải.",
+   "spec": "@1080 (1:1): viền 8 px #9F2929; bảng giữa 440×86 px #111111 bo hai góc dưới 40 px; khối ngày đặt tại x 54, y 37",
+   "when": "Chỉ dùng cho ảnh chính SKU trên Shopee/Lazada",
+   "placement": "mép trên",
+   "from": "SIS_SKU 728bfd / DAY + official store (export 009); white lockup is not in the brand master — see open",
+   "svg": "assets/lvlt_black__element__spec_official_store_header.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_color_chart",
+   "name": "Bản đồ sắc độ 4 góc (BLACK EDITION)",
+   "type": "chart",
+   "asset": "assets/lvlt_black__element__kit_color_chart.webp",
+   "svg": "assets/lvlt_black__element__kit_color_chart.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục 0.8 px SÁNG/TỐI/ẤM/LẠNH kèm viên màu 45° kế thừa trực tiếp từ Color Chart BBIA HQ.",
+   "spec": "Nền trắng sạch thoáng, không thừa đường kẻ.",
+   "when": "Trang so sánh màu sắc giúp khách chọn đúng sắc độ phù hợp tông da",
+   "placement": "Chính giữa ảnh 4:5 hoặc 1:1 ở lớp L2"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (BLACK EDITION)",
+   "type": "bar",
+   "asset": "assets/lvlt_black__element__kit_shade_index_bar.webp",
+   "svg": "assets/lvlt_black__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45° chuẩn BBIA.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chú thích mã màu trên bài swatch môi hoặc ảnh SKU",
+   "placement": "Dưới chân ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "launch_1x1",
+   "name": "KV ra mắt dạng vuông (SIS)",
+   "format": "1x1",
+   "ref": "refs/lvlt_black__ref__launch_sis_1x1.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4333,
+     "y": 0.0519,
+     "w": 0.1333,
+     "h": 0.0222,
+     "px": [
+      468,
+      56,
+      144,
+      24
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA đen"
+    },
+    {
+     "name": "Dải ngày tháng",
+     "x": 0.2963,
+     "y": 0.0963,
+     "w": 0.4,
+     "h": 0.0296,
+     "px": [
+      320,
+      104,
+      432,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "strip_date_red + date"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1481,
+     "y": 0.1407,
+     "w": 0.7037,
+     "h": 0.0444,
+     "px": [
+      160,
+      152,
+      760,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề chiến dịch 1 dòng"
+    },
+    {
+     "name": "nhãn pill + câu dẫn (hook)",
+     "x": 0.2296,
+     "y": 0.2,
+     "w": 0.5926,
+     "h": 0.0741,
+     "px": [
+      248,
+      216,
+      640,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "3 pill_velvet + hook 'Sự trở lại của huyền thoại'"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.0444,
+     "y": 0.2963,
+     "w": 0.4667,
+     "h": 0.5037,
+     "px": [
+      48,
+      320,
+      504,
+      544
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bộ ba tuýp + đầu cọ, ruy-băng RENEWAL trên tuýp bên trái"
+    },
+    {
+     "name": "Sản phẩm bán chạy",
+     "x": 0.4333,
+     "y": 0.3111,
+     "w": 0.5,
+     "h": 0.1259,
+     "px": [
+      468,
+      336,
+      540,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Mục Best Sellers + 2 ảnh môi",
+     "layer_note": "L4 đặt trên: products (L2)"
+    },
+    {
+     "name": "quà tặng",
+     "x": 0.5667,
+     "y": 0.4815,
+     "w": 0.3333,
+     "h": 0.2815,
+     "px": [
+      612,
+      520,
+      360,
+      304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Quà heart + Pink Pouch + label"
+    },
+    {
+     "name": "giá + CTA",
+     "x": 0.1222,
+     "y": 0.8519,
+     "w": 0.7556,
+     "h": 0.0741,
+     "px": [
+      132,
+      920,
+      816,
+      80
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Khối giá bên trái, nút MUA NGAY bên phải"
+    },
+    {
+     "name": "Chú thích nhỏ",
+     "x": 0.2556,
+     "y": 0.9481,
+     "w": 0.4889,
+     "h": 0.0296,
+     "px": [
+      276,
+      1024,
+      528,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "điều kiện nhận quà"
+    }
+   ],
+   "rules": [
+    "Nền chuyển sắc bạc đồng bộ với đường line; dải nền phía dưới từ y 0.8 sáng hơn",
+    "Chữ tối trên nền sáng cho toàn bộ bố cục; chỉ dải băng, pill và nút bấm dùng chữ trắng"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "id": "launch_4x5",
+   "name": "KV ra mắt 4:5 (trang chủ mobile)",
+   "format": "4x5",
+   "ref": "refs/lvlt_black__ref__launch_mobile_4x5.webp",
+   "zones": [
+    {
+     "name": "Logo + Dải băng + Tiêu đề",
+     "x": 0.1481,
+     "y": 0.1422,
+     "w": 0.7037,
+     "h": 0.1007,
+     "px": [
+      160,
+      192,
+      760,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Cùng bố cục xếp chồng như bản 1x1, dịch xuống 150 px @1200"
+    },
+    {
+     "name": "nhãn pill + câu dẫn (hook)",
+     "x": 0.2296,
+     "y": 0.2607,
+     "w": 0.5926,
+     "h": 0.0593,
+     "px": [
+      248,
+      352,
+      640,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "nhãn pill + câu dẫn (hook)"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.1,
+     "y": 0.3556,
+     "w": 0.4111,
+     "h": 0.4207,
+     "px": [
+      108,
+      480,
+      444,
+      568
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bộ ba sản phẩm dạng tuýp"
+    },
+    {
+     "name": "Sản phẩm bán chạy + Quà tặng",
+     "x": 0.4333,
+     "y": 0.3496,
+     "w": 0.5,
+     "h": 0.3615,
+     "px": [
+      468,
+      472,
+      540,
+      488
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Best Sellers, Quà, pouch",
+     "layer_note": "L4 đặt trên: products (L2)"
+    },
+    {
+     "name": "giá + CTA",
+     "x": 0.1222,
+     "y": 0.7822,
+     "w": 0.7556,
+     "h": 0.0593,
+     "px": [
+      132,
+      1056,
+      816,
+      80
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Giá + nút MUA NGAY"
+    }
+   ],
+   "rules": [
+    "fractions of 1200×1500"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1500
+   ]
+  },
+  {
+   "id": "teaser_4x5",
+   "name": "Teaser COMING SOON",
+   "format": "4x5",
+   "ref": "refs/lvlt_black__ref__coming_soon_teaser.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.0444,
+     "y": 0.0474,
+     "w": 0.1111,
+     "h": 0.0237,
+     "px": [
+      48,
+      64,
+      120,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA (dùng asset trắng chuẩn thương hiệu)"
+    },
+    {
+     "name": "Nội dung bên trái",
+     "x": 0.0444,
+     "y": 0.1659,
+     "w": 0.2111,
+     "h": 0.1185,
+     "px": [
+      48,
+      224,
+      228,
+      160
+     ],
+     "grid_cols": "col 1–3",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng chữ teaser font serif IN HOA, dòng cuối màu đỏ"
+    },
+    {
+     "name": "Cửa + Tuýp sản phẩm",
+     "x": 0.3556,
+     "y": 0.0,
+     "w": 0.2333,
+     "h": 0.7407,
+     "px": [
+      384,
+      0,
+      252,
+      1000
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hiệu ứng teaser_door_light + tuýp sản phẩm đặt nghiêng"
+    },
+    {
+     "name": "Nội dung bên phải",
+     "x": 0.7444,
+     "y": 0.4089,
+     "w": 0.2111,
+     "h": 0.1304,
+     "px": [
+      804,
+      552,
+      228,
+      176
+     ],
+     "grid_cols": "col 10–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ 'THE / SECRET / IS ALMOST / YOURS' căn phải"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.6667,
+     "y": 0.6459,
+     "w": 0.2889,
+     "h": 0.1185,
+     "px": [
+      720,
+      872,
+      312,
+      160
+     ],
+     "grid_cols": "col 9–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering coming_soon_silver và JULY 2026"
+    }
+   ],
+   "rules": [
+    "Không đưa giá, thẻ pill hay quà tặng vào ảnh teaser",
+    "Trên nền đen chỉ sử dụng các màu xám, bạc và đỏ"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1500
+   ]
+  },
+  {
+   "id": "video_frame_1x1",
+   "name": "Khung video (sản phẩm bên trái, video bên phải)",
+   "format": "1x1",
+   "ref": "refs/lvlt_black__ref__video_frame_02.webp",
+   "zones": [
+    {
+     "name": "Thương hiệu",
+     "x": 0.5889,
+     "y": 0.0444,
+     "w": 0.263,
+     "h": 0.0296,
+     "px": [
+      636,
+      48,
+      284,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Cụm logo 'BBIA | Shopee Mall' (lockup sàn)"
+    },
+    {
+     "name": "Ngày + Tiêu đề",
+     "x": 0.0444,
+     "y": 0.0444,
+     "w": 0.3889,
+     "h": 0.1259,
+     "px": [
+      48,
+      48,
+      420,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dải ngày + tiêu đề 2 dòng"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.0444,
+     "y": 0.3111,
+     "w": 0.3889,
+     "h": 0.437,
+     "px": [
+      48,
+      336,
+      420,
+      472
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Dàn sản phẩm dạng tuýp"
+    },
+    {
+     "name": "Video",
+     "x": 0.5407,
+     "y": 0.1037,
+     "w": 0.4148,
+     "h": 0.8,
+     "px": [
+      584,
+      112,
+      448,
+      864
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Khung video (bo góc 24 px)"
+    },
+    {
+     "name": "giá + CTA",
+     "x": 0.0444,
+     "y": 0.8074,
+     "w": 0.8,
+     "h": 0.1407,
+     "px": [
+      48,
+      872,
+      864,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "price, Quà + pouch, MUA NGAY",
+     "layer_note": "L4 đặt trên: video (L3)"
+    }
+   ],
+   "rules": [
+    "Nửa bên phải là khung phát video trực tiếp"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1200,
+    1200
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Cùng ảnh tách nền Nukki của dòng sản phẩm (lvlt_black__product__*), thường gồm 3 thỏi + đầu cọ; gắn ruy-băng RENEWAL ở ảnh đầu tiên",
+  "model": "Không có trong các file đã trích xuất; có ảnh concept trên SSD (look-054/055) nhưng không sử dụng",
+  "background": "Studio tông bạc (bản ra mắt) hoặc nền đen có luồng sáng đỏ khe cửa (teaser)",
+  "light": "Teaser: nguồn sáng đỏ đơn chiếu qua khe cửa, viền sáng đỏ trên thân thỏi",
+  "props": "Chỉ áp dụng quà tặng kèm (GWP) Pink Pouch"
+ },
+ "copy_voice": "Hook 'Sự trở lại của huyền thoại'; câu ngắn CAPS; giá luôn dạng placeholder '1XXK' / [ƯU ĐÃI]; CTA 'MUA NGAY' → dùng [CTA] trong template; teaser viết EN serif ('BEHIND THE DOOR LIES A NEW SECRET.').",
+ "do": [
+  "Mở line lvlt để lấy tiêu đề, palette và COLOR CHART",
+  "Teaser chỉ đen + đỏ + bạc; KV bán hàng dùng nền bạc",
+  "Dùng pill chỉ cho từ mô tả chất son (mịn lì, velvet)",
+  "Giữ thứ tự khối: ngày → tiêu đề → pill → sản phẩm / Best Sellers / quà → giá + CTA"
+ ],
+ "dont": [
+  "Không dùng pill 'Bền màu lâu trôi' (claim)",
+  "Không ghi giá thật hay ngày bán khi chưa có duyệt — dùng [ƯU ĐÃI]",
+  "Không dùng logo xám như teaser gốc — logo trắng brand master trên nền đen",
+  "Không dùng lockup OFFICIAL STORE trắng tự cắt (không có trong brand master)"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lvlt_black__ref__coming_soon_teaser.webp",
+   "shows": "teaser: ánh sáng khe cửa, tuýp nghiêng, copy serif, COMING SOON JULY 2026"
+  },
+  {
+   "file": "refs/lvlt_black__ref__pre_order_1x1.webp",
+   "shows": "KV đặt trước: chữ PRE-ORDER đỏ, đầu cọ + vệt son, ảnh môi Best Sellers dáng tròn, nhãn pill, giá và nút MUA NGAY"
+  },
+  {
+   "file": "refs/lvlt_black__ref__launch_sis_1x1.webp",
+   "shows": "launch KV square: date strip, title, pills, hook, trio, Best Sellers, Quà + pouch, price, CTA"
+  },
+  {
+   "file": "refs/lvlt_black__ref__launch_mobile_4x5.webp",
+   "shows": "Cùng hệ bố cục ở tỷ lệ 4:5"
+  },
+  {
+   "file": "refs/lvlt_black__ref__launch_sku_official_store.webp",
+   "shows": "Ảnh chính SKU với header OFFICIAL STORE và viền đỏ"
+  },
+  {
+   "file": "refs/lvlt_black__ref__video_frame_02.webp",
+   "shows": "khung video: sản phẩm bên trái, VIDEO HERE bên phải, giá/quà tặng/CTA ở dưới"
+  },
+  {
+   "file": "refs/lvlt_black__ref__video_frame_03.webp",
+   "shows": "khung video kèm huy hiệu giá và dải RENEWAL"
+  },
+  {
+   "file": "refs/lvlt_black__ref__web_home_banner.webp",
+   "shows": "banner trang chủ web 1920×600"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "line gradient silver",
+    "element strip_date_red",
+    "campaign title",
+    "element pill_velvet (rebuilt)",
+    "products 14, 24 + wand 02",
+    "element ribbon_renewal_vertical",
+    "lettering best_sellers_serif_red",
+    "element swatch_lips_corner 14/24",
+    "element sticker_qua_heart",
+    "element gwp_pink_pouch",
+    "element button_cta_red",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "element teaser_door_light",
+    "products 01, 14, 02, 24, 39 standing on the floor (group 677 px) + faint reflection",
+    "lettering coming_soon_silver",
+    "teaser serif caps",
+    "brand logo white"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Black Edition = toàn bộ 10 màu Last Velvet Lip Tint trong catalog: có phiên bản 'không Black Edition' nào của tuýp này không, hay đây chỉ là tên bao bì mới?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Pill thứ 3 'Bền màu lâu trôi' và 'Velvet chuẩn sắc' có nằm trong claim được duyệt không?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Ngày (pre-order 03.07, mở bán 06–31.07/2026), giá gốc 290K và quà Pink Pouch — còn dùng cho thiết kế mới không?",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Teaser COMING SOON chỉ có JPG (không PSD): font serif gốc là gì? Có cần bản tiếng Việt?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Logo trên teaser gốc là xám #5F6065 và SKU dùng lockup 'BBIA | OFFICIAL STORE' trắng — có cần thêm vào brand master không?",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "31 Dating Scandal (có trên trang Reborn, 'Coming soon') có thuộc Black Edition không?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Black Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Giữ nguyên diện mạo của dòng lvlt (nền bạc, tuýp đen ombre, chữ Univers Extended đen than, đỏ nhung #9F2929) — Black.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #1E1B1A với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Black Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Black Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Black Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

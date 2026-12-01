@@ -1,0 +1,1254 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "rtwl",
+ "name": "BBIA Ready To Wear Water Lipstick",
+ "product_type": "son thỏi tint bóng (water tint lipstick)",
+ "catalog": "BBIA/bbia_ready_to_wear_water_lipstick",
+ "use_when": "Thiết kế ảnh/video cho son thỏi tint bóng BBIA Ready To Wear Water Lipstick, cả dòng 5 màu hoặc một màu. Dòng này không có màu core: 01–03 thuộc Flower Market (ed_flower_market), 04 thuộc Apricot Edition (ed_apricot), 05 thuộc Cool Nude Edition (ed_cool_nude) — bài theo chủ đề edition thì đọc thêm collection đó; bài dòng/sản phẩm dùng hệ chung ở đây.",
+ "aliases": [
+  "BBIA Ready To Wear Water Lipstick",
+  "Ready To Wear Water Lipstick",
+  "Ready to Wear Water Lipstick",
+  "RTW Water Lipstick",
+  "Water Lipstick",
+  "water lipstick BBIA",
+  "son thỏi tint bóng BBIA",
+  "son thỏi BBIA Ready To Wear",
+  "son nước BBIA",
+  "레디 투 웨어 워터 립스틱",
+  "삐아 레디 투 웨어 워터 립스틱",
+  "rtwl",
+  "Tone nude dịu dàng",
+  "Sắc nude nhẹ nhàng",
+  "01",
+  "Wet Mandarine",
+  "01 Wet Mandarine",
+  "Wet Mandarin",
+  "02",
+  "Wet Rose",
+  "02 Wet Rose",
+  "03",
+  "Wet Camellia",
+  "03 Wet Camellia",
+  "04",
+  "Wet Apricot",
+  "04 Wet Apricot",
+  "05",
+  "Wet Plum",
+  "05 Wet Plum"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Wet Mandarine",
+   "hex": "#A5625D",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[01] (catalog; collection Flower Market)"
+  },
+  {
+   "code": "02",
+   "name": "Wet Rose",
+   "hex": "#A5565E",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[02] (catalog; collection Flower Market)"
+  },
+  {
+   "code": "03",
+   "name": "Wet Camellia",
+   "hex": "#A14947",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[03] (catalog; collection Flower Market)"
+  },
+  {
+   "code": "04",
+   "name": "Wet Apricot",
+   "hex": "#A45F54",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[04] (catalog; collection Apricot Edition)"
+  },
+  {
+   "code": "05",
+   "name": "Wet Plum",
+   "hex": "#8E556D",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[05] (catalog; collection Cool Nude Edition)"
+  }
+ ],
+ "story": "Ready To Wear Water Lipstick là son thỏi tint bóng 'mặc là đẹp': lớp son mọng nước, màu nude trong trẻo 'tựa sương mai'. Trang VN 2025 kể bằng ngôn ngữ nhẹ, sáng: tên serif màu hồng đất đặt trên ảnh model mờ dần vào nền hồng–oải hương, nhãn Univers Extended in hoa, thỏi son vỏ hồng ánh kim nắp trong đi cùng vệt son bóng của đúng màu.",
+ "mood_keywords": [
+  "sương mai",
+  "nude trong trẻo",
+  "pastel hồng oải hương",
+  "serif thanh lịch",
+  "Chữ in hoa Univers Extended",
+  "thỏi son nắp trong",
+  "vệt son bóng nước",
+  "thẻ màu kiểu Pantone"
+ ],
+ "signature": [
+  "Tên dòng serif 2 dòng canh giữa màu hồng đất #A84F5B: 'Ready to Wear' nghiêng + 'Water Lipstick' đứng, cỡ lớn hơn, đặt ở chân ảnh model nơi ảnh tan vào nền hồng nhạt; dòng phụ serif nhỏ cùng màu bên dưới",
+  "Nền pastel hồng–oải hương rất nhạt (#FBF4FB → #F3E7F1 → #F2E5EC) xen mảng trắng; độ tương phản thấp, không có khối màu đậm",
+  "Nhãn section Univers Extended in hoa: 'KEY POINT', 'COLOR LINE UP', 'COLOR CHART' (Bold, hồng đất) và 'POINT 01' (Regular, hồng đất) trên headline Pretendard SemiBold hồng đất",
+  "Mỗi màu = thỏi son vỏ hồng ánh kim + vệt son bóng nước hình trái tim/nét cọ của đúng màu, thỏi đứng thẳng trước vệt; lineup xếp 3 + 2, tên '01 / WET MANDARINE' Univers Ext Bold dưới mỗi cặp",
+  "Thẻ màu kiểu Pantone: thẻ kem #FBF7F5, ô vuông texture son, '02 / WET ROSE' Univers Ext Bold in hoa, dải màu shade ở đáy thẻ",
+  "Danh sách KEY POINT: tiêu đề in hoa + '(SON MÔI)' bên phải, gạch đậm 2 px #161012, các dòng đánh số '01 02 03' nhỏ ngăn bằng gạch mảnh"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2",
+   "what": "VN Description 2025 1000×17239: intro model + tên serif, Key Point, Color line up, model + thẻ màu, Color chart 5 dòng, Point 01–03, tên mờ + bục, V-LABEL, Lưu ý, outro"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Description/BBIA_Ready_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick.psd",
+   "what": "PSD gốc (600 MB): lấy file gốc của smart object vệt son 01/02/04/05 (3100–3740 px) và vệt 03 trong Color chart; nhóm thẻ màu 컬러칩"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Nukki",
+   "what": "Nukki thỏi son 01–05 mở nắp (741×3035) + 1 thỏi đóng nắp trong (shade-unconfirmed) + 1 vệt son (= vệt 05 Wet Plum)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Concept Shot",
+   "what": "Concept_Product_01–04 (thỏi son trên nền hồng, bục tròn, nằm trên vệt son) + ảnh model look 052/053"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Swatch",
+   "what": "swatch tay 5 màu, swatch tay 3 lớp, môi macro"
+  },
+  {
+   "file": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json",
+   "what": "tên shade, hex, collection (Flower Market / Apricot Edition / Cool Nude Edition), 3g, 'Son thỏi tint bóng'"
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#A84F5B",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 00 인트로 / txt / Ready to Wear Water Lipstick",
+   "use": "tên dòng serif, nhãn section, headline Point, dòng phụ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#323232",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 01 포인트 / 01 소개 / Tone nude dịu dàng",
+   "use": "headline intro, Key Point, nhãn lineup, body"
+  },
+  {
+   "role": "chữ",
+   "hex": "#111111",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 04_컬러차트 / 01 / txt / 01 Wet Mandarine",
+   "use": "tên màu + mô tả trong Color chart, spec lineup"
+  },
+  {
+   "role": "chữ",
+   "hex": "#939393",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 04_컬러차트 / 5 màu | 3g",
+   "use": "spec dưới COLOR CHART"
+  },
+  {
+   "role": "chữ",
+   "hex": "#A7A7A7",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 03_포인트3 / 이미지 / Màu son có thể có chút khác biệt…",
+   "use": "chú thích nhỏ"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E8C0C2",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / (VN)2025_RTW_Water_Lipstick / Sắc nude nhẹ nhàng",
+   "use": "chữ serif hồng phấn trên ảnh model (vùng tối)"
+  },
+  {
+   "role": "đường kẻ",
+   "hex": "#161012",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / preview.jpg (500,3297), 01 포인트 / 01 소개 / box 복사",
+   "use": "gạch 2 px dưới tiêu đề KEY POINT"
+  },
+  {
+   "role": "đường kẻ",
+   "hex": "#5F5458",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / preview.jpg (500,3486), 01 포인트 / 01 소개 / box 복사",
+   "use": "gạch mảnh 1 px giữa các dòng Key Point"
+  },
+  {
+   "role": "nền",
+   "hex": "#FBF4FB",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / preview.jpg (20,1300)",
+   "use": "chân ảnh intro, nền sáng nhất"
+  },
+  {
+   "role": "nền",
+   "hex": "#F3E7F1",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / preview.jpg (20,1750)",
+   "use": "nền hồng–oải hương dưới tên dòng"
+  },
+  {
+   "role": "nền",
+   "hex": "#F2E5EC",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / preview.jpg (20,3300)",
+   "use": "nền khối Key Point"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / preview.jpg (20,4300)",
+   "use": "nền Color line up, Color chart, Point"
+  },
+  {
+   "role": "nền",
+   "hex": "#EDD9E4",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / preview.jpg (20,14300), 04 / Rectangle 1",
+   "use": "nền bục sản phẩm (đoạn tên mờ)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FBF7F5",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 03_모델 / 컬러칩 / Rectangle 693 copy (thẻ, điểm 5,5 của nhóm)",
+   "use": "thẻ màu Pantone"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#AF454B",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / preview.jpg (150,6475), 03_모델 / 컬러칩",
+   "use": "dải màu đáy thẻ 02 Wet Rose (thẻ khác dùng hex catalog của shade)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#A5625D",
+   "from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[01]",
+   "use": "01 Wet Mandarine"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#A5565E",
+   "from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[02]",
+   "use": "02 Wet Rose"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#A14947",
+   "from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[03]",
+   "use": "03 Wet Camellia"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#A45F54",
+   "from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[04]",
+   "use": "04 Wet Apricot"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#8E556D",
+   "from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[05]",
+   "use": "05 Wet Plum"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Chuyển mờ mở đầu (intro fade)",
+   "stops": [
+    [
+     "#FBF4FB",
+     0
+    ],
+    [
+     "#F3E7F1",
+     55
+    ],
+    [
+     "#F2E5EC",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / preview.jpg (20,1300) (20,1750) (20,3300)"
+  },
+  {
+   "name": "Bục trưng bày blush",
+   "stops": [
+    [
+     "#FEFEFE",
+     0
+    ],
+    [
+     "#EDD9E4",
+     55
+    ],
+    [
+     "#F0D8E5",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / preview.jpg (20,13600) (20,14300) (20,14900)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề dòng sản phẩm (serif)",
+   "font_original": "MatrixIIOT-Reg",
+   "font_kit": "PNG only (lettering ready_to_wear_water_lipstick_rose); gõ lại: SFU Baskerville Book Italic + Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF; fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 129,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#A84F5B",
+   "effects": "2 dòng canh giữa: 'Ready to Wear' nghiêng 108 px, 'Water Lipstick' đứng 129 px",
+   "sample": "Ready to Wear\rWater Lipstick",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 00 인트로 / txt / Ready to Wear Water Lipstick"
+  },
+  {
+   "role": "Dòng phụ dưới tiêu đề (serif)",
+   "font_original": "PlayfairDisplay-Regular",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 0,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#A84F5B",
+   "effects": "một dòng nhỏ dưới tên",
+   "sample": "Sắc nude nhẹ nhàng, tôn vẻ đẹp môi tự nhiên",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 00 인트로 / txt / Sắc nude nhẹ nhàng, tôn vẻ đẹp môi tự nhiên"
+  },
+  {
+   "role": "Chú thích trên ảnh (serif)",
+   "font_original": "PlayfairDisplay-Regular",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#E8C0C2",
+   "effects": "2 dòng so le canh phải trên vùng tối của ảnh model",
+   "sample": "Sắc nude nhẹ nhàng\rtôn vẻ đẹp tinh tế",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / (VN)2025_RTW_Water_Lipstick / Sắc nude nhẹ nhàng"
+  },
+  {
+   "role": "kicker (dòng dẫn trên)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#323232",
+   "effects": "trên headline intro",
+   "sample": "Sắc màu trong trẻo tựa sương mai",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / (VN)2025_RTW_Water_Lipstick / Sắc màu trong trẻo tựa sương mai"
+  },
+  {
+   "role": "Tiêu đề chính mở đầu",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 76,
+   "tracking": -25,
+   "leading": 1.14,
+   "case": "sentence",
+   "color": "#323232",
+   "effects": "canh giữa",
+   "sample": "Tone nude dịu dàng",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 01 포인트 / 01 소개 / Tone nude dịu dàng"
+  },
+  {
+   "role": "Tên dòng + số lượng màu",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#323232",
+   "effects": "ngăn bằng '  |  '",
+   "sample": "Ready To Wear Water Lipstick  |  5 màu",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / (VN)2025_RTW_Water_Lipstick / Ready To Wear Water Lipstick | 5 màu"
+  },
+  {
+   "role": "Nhãn phân mục",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold (hoặc PNG color_line_up_rose / color_chart_rose)",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 0,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#A84F5B",
+   "effects": "canh giữa, spec Univers Ext Regular bên dưới",
+   "sample": "color line up",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 02 컬러라인 / color line up"
+  },
+  {
+   "role": "thông số",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#111111",
+   "effects": "'|' nhỏ hơn (26 px) ở giữa",
+   "sample": "5 màu  |  3g",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 02 컬러라인 / 5 màu | 3g"
+  },
+  {
+   "role": "Tiêu đề Key Point",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#323232",
+   "effects": "canh trái; '(SON MÔI)' 32 px canh phải cùng dòng; gạch 2 px #161012 bên dưới",
+   "sample": "Key Point",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 01 포인트 / 01 소개 / box 복사 / Key Point"
+  },
+  {
+   "role": "Số thứ tự danh sách",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#323232",
+   "effects": "đứng trước mỗi dòng Key Point",
+   "sample": "01",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 01 포인트 / 01 소개 / box 복사 / 01"
+  },
+  {
+   "role": "Mục danh sách",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": -25,
+   "leading": 2.42,
+   "case": "sentence",
+   "color": "#323232",
+   "effects": "mỗi dòng cách nhau bằng gạch mảnh #5F5458",
+   "sample": "Son thỏi mọng nước với lớp tint màu",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 01 포인트 / 01 소개 / box 복사 / Son thỏi mọng nước với lớp tint màu"
+  },
+  {
+   "role": "Nhãn màu (line-up / chip màu)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -10,
+   "leading": 1.3,
+   "case": "title",
+   "color": "#323232",
+   "effects": "mã 22 px dòng trên, tên 32 px dòng dưới, canh giữa dưới cặp thỏi + vệt; trong thẻ màu viết hoa 24 px",
+   "sample": "01\rWet Mandarine",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 02 컬러라인 / 이미지 / 그룹 26 / 이미지"
+  },
+  {
+   "role": "Tên shade trên bảng màu",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -25,
+   "leading": 1.14,
+   "case": "title",
+   "color": "#111111",
+   "effects": "dưới cặp ảnh môi + ô texture",
+   "sample": "02 Wet Rose",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 04_컬러차트 / 01 복사 8 / txt / 02 Wet Rose"
+  },
+  {
+   "role": "Ghi chú shade trên bảng màu",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": -25,
+   "leading": 1.43,
+   "case": "sentence",
+   "color": "#111111",
+   "effects": "bắt đầu bằng '| ' ngay sau tên màu",
+   "sample": "| Màu hoa hồng trung tính",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 04_컬러차트 / 01 복사 8 / txt / | Màu hoa hồng trung tính"
+  },
+  {
+   "role": "nhãn điểm nổi bật",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -25,
+   "leading": 1.25,
+   "case": "upper",
+   "color": "#A84F5B",
+   "effects": "canh giữa trên headline Point",
+   "sample": "Point 01",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 03_포인트1 / Point 01"
+  },
+  {
+   "role": "Tiêu đề điểm nổi bật",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -25,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#A84F5B",
+   "effects": "2 dòng canh giữa",
+   "sample": "Son thỏi mọng nước với\rlớp tint màu",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 03_포인트1 / Son thỏi mọng nước với lớp tint màu"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": -25,
+   "leading": 1.67,
+   "case": "sentence",
+   "color": "#323232",
+   "effects": "canh giữa dưới headline",
+   "sample": "Sở hữu lớp bóng trong như nước cùng tint màu tự nhiên,",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 03_포인트1 / Sở hữu lớp bóng trong như nước…"
+  },
+  {
+   "role": "Nhãn trên ảnh",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#FFFFFF",
+   "effects": "trắng trên ảnh swatch tay, dưới từng vệt",
+   "sample": "1 lớp",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 03_포인트2 / 이미지 / 이미지 / txt / 1 lớp"
+  },
+  {
+   "role": "Số thứ tự swatch (serif)",
+   "font_original": "PlayfairDisplay-Regular",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 31,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trắng cạnh đầu mỗi vệt swatch trên tay",
+   "sample": "01",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 03_포인트3 / 이미지 / 이미지 / Group 1 / 01"
+  },
+  {
+   "role": "Chú thích cuối trang",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": -30,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#A7A7A7",
+   "effects": "canh giữa dưới ảnh",
+   "sample": "Màu son có thể có chút khác biệt so với thực tế,",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 03_포인트3 / 이미지 / Màu son có thể có chút khác biệt…"
+  },
+  {
+   "role": "Tiêu đề lưu ý",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#111111",
+   "effects": "canh giữa",
+   "sample": "Lưu ý",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 06노티스 / notice / txt / Lưu ý"
+  },
+  {
+   "role": "Nội dung lưu ý",
+   "font_original": "Pretendard-Regular (+ SemiBold số)",
+   "font_kit": "Be Vietnam Pro Regular; Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28,
+   "tracking": -25,
+   "leading": 1.54,
+   "case": "sentence",
+   "color": "#111111",
+   "effects": "số '01.' SemiBold treo bên trái",
+   "sample": "01.  Sản phẩm có kết cấu mềm và có thể gãy nếu vặn lên quá nhiều.",
+   "from": "eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 06노티스 / notice / txt / TXT"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "ready_to_wear_water_lipstick",
+   "text": "Ready to Wear / Water Lipstick",
+   "desc": "Tên dòng serif hồng đất 2 dòng canh giữa: 'Ready to Wear' nghiêng nhỏ hơn, 'Water Lipstick' đứng lớn.",
+   "asset": "assets/rtwl__lettering__ready_to_wear_water_lipstick_rose.webp",
+   "variants": [],
+   "font_original": "MatrixIIOT-Reg 99.8 / 119.8 px @1000",
+   "recipe": "SFU Baskerville Book Italic 108 px + SFU Baskerville Book Regular 129 px, #A84F5B, tracking -0.03em / 0, line-height 1.0, canh giữa",
+   "ai_prompt": "Elegant rose-brown serif wordmark, 'Ready to Wear' in italic above 'Water Lipstick' in larger roman, centred, transparent background",
+   "when": "Cover, trang mở đầu, end card.",
+   "dont": [
+    "không đổi sang chữ không chân",
+    "không đặt lên ảnh tối (màu hồng đất mất tương phản)"
+   ],
+   "svg": "assets/rtwl__lettering__ready_to_wear_water_lipstick_rose.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#A84F5B), 27 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "section_labels",
+   "text": "COLOR LINE UP / COLOR CHART",
+   "desc": "Nhãn section Univers Extended Bold in hoa hồng đất.",
+   "asset": "assets/rtwl__lettering__color_line_up_rose.webp",
+   "variants": [
+    "assets/rtwl__lettering__color_chart_rose.webp"
+   ],
+   "font_original": "UniversLTStd-BoldEx 60 px @1000",
+   "recipe": "SVN-Univers Extended Bold 65 px caps #A84F5B, canh giữa",
+   "ai_prompt": "Rose-brown wide extended bold caps 'COLOR LINE UP', transparent background",
+   "when": "đầu bảng màu, lineup",
+   "dont": [
+    "không dùng cho tiếng Việt có dấu trong PNG — gõ lại bằng SVN-Univers"
+   ],
+   "svg": "assets/rtwl__lettering__color_line_up_rose.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#A84F5B), 6 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rtwl__lettering__color_chart_rose.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "stick_smear_pair",
+   "name": "Cặp thỏi son + vệt son",
+   "type": "sticker",
+   "asset": "assets/rtwl__product__02_wet_rose_texture.webp",
+   "desc": "Vệt son bóng của đúng màu (file rtwl__product__0N_<shade>_texture.png) đặt sau, thỏi son mở nắp (rtwl__product__0N_<shade>.png) đứng thẳng phía trước, lệch giữa vệt.",
+   "spec": "@1080: vệt rộng ~330 px, thỏi rộng ~62 px (cao ~255 px), chân thỏi thấp hơn đáy vệt ~10 px; nhãn 01 / tên canh giữa cách đáy 20 px",
+   "when": "lineup, bài một màu",
+   "placement": "lineup 3 + 2 trên nền trắng hoặc hồng nhạt",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "color_chip",
+   "name": "Thẻ màu kiểu Pantone",
+   "type": "card",
+   "asset": "assets/rtwl__element__spec_color_chip.webp",
+   "desc": "Thẻ kem #FBF7F5 có ô vuông texture son phía trên, mã + tên in hoa Univers Ext Bold phía dưới, dải màu shade ở mép đáy.",
+   "spec": "@1080: thẻ 193×254, ô texture 168×162 cách mép 13 px, chữ 24 px #323232 2 dòng, dải đáy cao 6 px màu shade; bóng đổ rất nhẹ",
+   "when": "cạnh ảnh model hoặc thỏi son để gọi tên màu",
+   "placement": "góc dưới trái ảnh model (Description) hoặc cạnh sản phẩm",
+   "svg": "assets/rtwl__element__spec_color_chip.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "key_point_list",
+   "name": "Danh sách KEY POINT",
+   "type": "frame",
+   "asset": "assets/rtwl__element__spec_key_point_list.webp",
+   "desc": "Tiêu đề in hoa Univers Ext Bold + chú thích '(SON MÔI)' canh phải, gạch đậm bên dưới, các dòng đánh số ngăn bằng gạch mảnh.",
+   "spec": "@1080: rộng 930, gạch đầu 2 px #161012, gạch dòng 1 px #5F5458, mỗi dòng cao ~101 px, số 24 px + chữ BVP Medium 41 px",
+   "when": "tóm tắt điểm chính",
+   "placement": "trên nền hồng #F2E5EC, dưới ảnh sản phẩm",
+   "svg": "assets/rtwl__element__spec_key_point_list.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "chart_row",
+   "name": "Dòng Color chart",
+   "type": "card",
+   "asset": "assets/rtwl__element__spec_chart_row.webp",
+   "desc": "Ảnh môi macro (trái) + ô texture son (phải) bằng nhau, liền nhau, tên màu + '| mô tả' bên dưới canh trái.",
+   "spec": "@1080: hai ô 489×327 liền nhau (tổng 975), chữ cách đáy ô 38 px",
+   "when": "bảng màu chi tiết",
+   "placement": "xếp dọc 5 dòng, cách nhau 480 px",
+   "svg": "assets/rtwl__element__spec_chart_row.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "v_label_badge",
+   "name": "Huy hiệu V-LABEL VEGAN",
+   "type": "badge",
+   "asset": "assets/rtwl__element__v_label_vegan_badge.webp",
+   "desc": "Huy hiệu chứng nhận V-LABEL International + nhãn VEGAN vàng, nằm cạnh đoạn chữ giải thích.",
+   "spec": "@1080: 162×216; đặt trên nền trắng, không đổi màu",
+   "when": "chỉ trên trang chi tiết, khi chứng nhận được xác nhận còn hiệu lực",
+   "placement": "trái đoạn chữ, khối cách ly bằng gạch mảnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_color_chart",
+   "name": "Bản đồ sắc độ 4 góc (READY TO WEAR WA)",
+   "type": "chart",
+   "asset": "assets/rtwl__element__kit_color_chart.webp",
+   "svg": "assets/rtwl__element__kit_color_chart.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục 0.8 px SÁNG/TỐI/ẤM/LẠNH kèm viên màu 45° kế thừa trực tiếp từ Color Chart BBIA HQ.",
+   "spec": "Nền trắng sạch thoáng, không thừa đường kẻ.",
+   "when": "Trang so sánh màu sắc giúp khách chọn đúng sắc độ phù hợp tông da",
+   "placement": "Chính giữa ảnh 4:5 hoặc 1:1 ở lớp L2"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (READY TO WEAR WA)",
+   "type": "bar",
+   "asset": "assets/rtwl__element__kit_shade_index_bar.webp",
+   "svg": "assets/rtwl__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45° chuẩn BBIA.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chú thích mã màu trên bài swatch môi hoặc ảnh SKU",
+   "placement": "Dưới chân ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Cấu trúc trang chi tiết (VN 2025)",
+   "format": "detail_1000w",
+   "ref": "refs/rtwl__ref__hero_intro_title.webp",
+   "zones": [
+    {
+     "name": "phần mở đầu (intro)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1000,
+      2152
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh model cầm thỏi son chạm môi full-bleed"
+    },
+    {
+     "name": "logo",
+     "x": 0.768,
+     "y": 0.0297,
+     "w": 0.13,
+     "h": 0.0297,
+     "px": [
+      768,
+      64,
+      130,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA đen góc trên phải",
+     "layer_note": "L4 đặt trên: intro (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.118,
+     "y": 0.6803,
+     "w": 0.764,
+     "h": 0.1338,
+     "px": [
+      118,
+      1464,
+      764,
+      288
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Ready to Wear Water Lipstick + subline nhỏ",
+     "layer_note": "L3 đặt trên: intro (L0)"
+    },
+    {
+     "name": "dòng phụ",
+     "x": 0.196,
+     "y": 0.8699,
+     "w": 0.608,
+     "h": 0.1004,
+     "px": [
+      196,
+      1872,
+      608,
+      216
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Sắc màu trong trẻo tựa sương mai / Tone nude dịu dàng / 5 màu",
+     "layer_note": "L3 đặt trên: intro (L0)"
+    }
+   ],
+   "rules": [
+    "Nền chỉ pastel hồng–oải hương hoặc trắng",
+    "Chữ hồng đất #A84F5B cho tên, nhãn, headline; #323232 cho chữ thường"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2152
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2112
+    ]
+   },
+   "ref_size": [
+    744,
+    1600
+   ]
+  },
+  {
+   "id": "feed_one_shade",
+   "name": "Feed 4:5 — một màu + key point",
+   "format": "4x5",
+   "ref": "refs/rtwl__ref__key_point_box.webp",
+   "zones": [
+    {
+     "name": "sản phẩm",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.9,
+     "h": 0.5481,
+     "px": [
+      0,
+      0,
+      972,
+      592
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thỏi son mở nắp đính giọt nước trên nền vệt son bóng"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1,
+     "y": 0.6,
+     "w": 0.8,
+     "h": 0.0444,
+     "px": [
+      108,
+      648,
+      864,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "KEY POINT và nhãn (SON MÔI)"
+    },
+    {
+     "name": "Điểm nhấn chính (Key point)",
+     "x": 0.0667,
+     "y": 0.6593,
+     "w": 0.8667,
+     "h": 0.2815,
+     "px": [
+      72,
+      712,
+      936,
+      304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "3 dòng điểm nổi bật 01–03 ngăn cách bởi đường kẻ ngang"
+    }
+   ],
+   "rules": [
+    "Một màu mỗi bài",
+    "Không dùng huy hiệu V-LABEL trên bài feed"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1050
+   ]
+  },
+  {
+   "id": "story_line_up",
+   "name": "Story 9:16 — dàn màu sắc",
+   "format": "9x16",
+   "ref": "refs/rtwl__ref__color_line_up.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2,
+     "y": 0.1278,
+     "w": 0.6,
+     "h": 0.05,
+     "px": [
+      216,
+      184,
+      648,
+      72
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề COLOR LINE UP"
+    },
+    {
+     "name": "thông số",
+     "x": 0.3926,
+     "y": 0.2,
+     "w": 0.2148,
+     "h": 0.0278,
+     "px": [
+      424,
+      288,
+      232,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "5 màu | 3g"
+    },
+    {
+     "name": "hàng 1",
+     "x": 0.1,
+     "y": 0.3111,
+     "w": 0.8,
+     "h": 0.2111,
+     "px": [
+      108,
+      448,
+      864,
+      304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hàng trên 3 thỏi son + vệt swatch 01–03"
+    },
+    {
+     "name": "Nhãn 1",
+     "x": 0.0667,
+     "y": 0.5222,
+     "w": 0.8333,
+     "h": 0.05,
+     "px": [
+      72,
+      752,
+      900,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên 01 Wet Mandarine, 02 Wet Rose, 03 Wet Camellia"
+    },
+    {
+     "name": "hàng 2",
+     "x": 0.1,
+     "y": 0.6222,
+     "w": 0.5667,
+     "h": 0.1889,
+     "px": [
+      108,
+      896,
+      612,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Hàng dưới 2 thỏi son + vệt swatch 04–05"
+    },
+    {
+     "name": "Nhãn 2",
+     "x": 0.1,
+     "y": 0.8167,
+     "w": 0.5222,
+     "h": 0.0444,
+     "px": [
+      108,
+      1176,
+      564,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên 04 Wet Apricot, 05 Wet Plum"
+    }
+   ],
+   "rules": [
+    "Chữ và sản phẩm trong x 120–888, y 288–1248; nhóm sản phẩm ≥ 620 px, khối chữ + sản phẩm phủ ≥ 70% chiều cao box"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1459
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "thỏi son vỏ hồng ánh kim, nắp trong suốt; Nukki mở nắp đứng thẳng, hoặc đóng nắp; vệt son bóng nước hình trái tim/nét cọ",
+  "model": "nữ Hàn tóc đen mái thưa, da sáng, môi bóng nude; ảnh model tan dần vào nền hồng nhạt",
+  "background": "pastel hồng–oải hương, trắng, bục tròn hồng (concept 03)",
+  "light": "sáng mềm, ít bóng, highlight trắng nhỏ trên môi và vệt son",
+  "props": "nắp son trong, bục tròn, swatch tay"
+ },
+ "copy_voice": "VN nhẹ nhàng, thơ: 'Sắc màu trong trẻo tựa sương mai', 'Tone nude dịu dàng', 'Sắc nude nhẹ nhàng, tôn vẻ đẹp môi tự nhiên'; mô tả màu ngắn sau '|' ('Màu hoa hồng trung tính'); giữ EN cho tên dòng, tên shade và nhãn section.",
+ "do": [
+  "Mỗi màu luôn đi cặp thỏi son + vệt son của đúng màu",
+  "Giữ nền pastel rất nhạt, chữ hồng đất",
+  "Gọi tên màu bằng mã + tên catalog (vd '02 Wet Rose')"
+ ],
+ "dont": [
+  "Không đặt chữ hồng đất lên ảnh tối",
+  "Không dùng nền màu đậm hay gradient gắt",
+  "Không dùng hình riêng của edition (Flower Market / Apricot / Cool Nude) khi làm bài dòng chung",
+  "Không đưa %, thành phần hay kết quả vào chữ thiết kế"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rtwl__ref__hero_intro_title.webp",
+   "shows": "intro: ảnh model tan vào nền hồng, tên serif, headline 'Tone nude dịu dàng'"
+  },
+  {
+   "file": "refs/rtwl__ref__key_point_box.webp",
+   "shows": "thỏi son nắp trong + KEY POINT list trên nền hồng"
+  },
+  {
+   "file": "refs/rtwl__ref__color_line_up.webp",
+   "shows": "COLOR LINE UP: 5 cặp thỏi + vệt son 3 + 2"
+  },
+  {
+   "file": "refs/rtwl__ref__model_color_chip.webp",
+   "shows": "ảnh model + caption serif + thẻ màu 02 WET ROSE"
+  },
+  {
+   "file": "refs/rtwl__ref__color_chart_rows.webp",
+   "shows": "COLOR CHART: ảnh môi + ô texture + tên '| mô tả'"
+  },
+  {
+   "file": "refs/rtwl__ref__point01_header.webp",
+   "shows": "POINT 01: nhãn Univers + headline hồng đất + ảnh môi macro"
+  },
+  {
+   "file": "refs/rtwl__ref__point02_layer_count.webp",
+   "shows": "POINT 02: swatch tay 1 lớp / 2 lớp / 3~4 lớp"
+  },
+  {
+   "file": "refs/rtwl__ref__point03_arm_swatch.webp",
+   "shows": "POINT 03: swatch tay 5 màu có số serif trắng"
+  },
+  {
+   "file": "refs/rtwl__ref__ghost_title_podium.webp",
+   "shows": "tên serif mờ + thỏi son trên bục hồng"
+  },
+  {
+   "file": "refs/rtwl__ref__vegan_notice.webp",
+   "shows": "V-LABEL + Lưu ý 2 ảnh"
+  },
+  {
+   "file": "refs/rtwl__ref__outro_model.webp",
+   "shows": "outro: model + tên serif nhỏ canh phải"
+  },
+  {
+   "file": "refs/rtwl__ref__concept_podium_clear_cap.webp",
+   "shows": "concept: thỏi son + nắp trong trên bục hồng"
+  },
+  {
+   "file": "refs/rtwl__ref__concept_stick_on_smear.webp",
+   "shows": "concept: thỏi son nằm trên vệt son"
+  },
+  {
+   "file": "refs/rtwl__ref__swatch_arm_5.webp",
+   "shows": "swatch tay 5 màu (ảnh gốc)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering ready_to_wear_water_lipstick",
+    "element stick_smear_pair (02)",
+    "element color_chip",
+    "element key_point_list",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering ready_to_wear_water_lipstick",
+    "lettering color_line_up",
+    "element stick_smear_pair ×5",
+    "type kicker + headline intro",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Dòng không có màu core: cả 5 màu thuộc 3 edition (Flower Market 01–03, Apricot 04, Cool Nude 05). Bài dòng chung dùng hệ ở đây hay luôn theo edition (BC3)?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Description dùng cùng một file vệt son cho 02 Wet Rose và 03 Wet Camellia ở phần lineup; vệt 03 riêng chỉ có trong Color chart và nhỏ (1096×634). Asset 02 = vệt chung, 03 = vệt Color chart — cần vệt 02/03 gốc riêng.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "MatrixII (tên dòng) và Playfair (dòng phụ) không có trong kit; đang thay bằng SFU Baskerville Book (font brand BBIA). Xác nhận thay thế.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Nukki thỏi đóng nắp và vệt son lẻ trên SSD ghi shade-unconfirmed; vệt lẻ trùng vệt 05 Wet Plum. Thỏi đóng nắp đã ship với tên capped_shade_unconfirmed.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Huy hiệu V-LABEL: có được dùng ngoài trang chi tiết không, chứng nhận áp dụng cho cả 5 màu?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Ready To Wear Water Lipstick): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Tên dòng serif 2 dòng canh giữa màu hồng đất #A84F5B: 'Ready to Wear' nghiêng + 'Water Lipstick' đứng, cỡ lớn .",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #AF454B với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Ready To Wear Water Lipstick): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Ready To Wear Water Lipstick): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Ready To Wear Water Lipstick): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

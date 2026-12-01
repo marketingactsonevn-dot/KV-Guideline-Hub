@@ -1,0 +1,857 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "ed_apricot",
+ "name": "Apricot Edition",
+ "catalog": "BBIA/bbia_ready_to_wear_eye_palette",
+ "catalogs": [
+  "BBIA/bbia_ready_to_wear_water_lipstick",
+  "BBIA/bbia_ready_to_wear_eye_palette"
+ ],
+ "product_type": "eye palette + lipstick (edition shades of two lines)",
+ "use_when": "Thiết kế ảnh/video cho BBIA Apricot Edition: bảng mắt Ready To Wear Eye Palette 05 Apricot Blush và son Ready To Wear Water Lipstick 04 Wet Apricot.",
+ "aliases": [
+  "Apricot Edition",
+  "BBIA Apricot Edition",
+  "BBIA Apricot",
+  "Apricot Collection",
+  "Apricot Editon",
+  "Aprincot Edition",
+  "Apricot Ed",
+  "살구 에디션",
+  "삐아 살구 에디션",
+  "살구",
+  "phiên bản quả mơ",
+  "phiên bản Apricot",
+  "BST quả mơ",
+  "quả mơ",
+  "màu mơ",
+  "BBIA Ready To Wear Eye Palette",
+  "Ready To Wear Eye Palette",
+  "RTW Eye Palette",
+  "bảng mắt BBIA Ready To Wear",
+  "bảng phấn mắt BBIA",
+  "BBIA Ready To Wear Water Lipstick",
+  "Ready To Wear Water Lipstick",
+  "RTW Water Lipstick",
+  "son thỏi BBIA Ready To Wear",
+  "05 Apricot Blush",
+  "Apricot Blush",
+  "살구 블러쉬",
+  "05 살구 블러쉬",
+  "04 Wet Apricot",
+  "Wet Apricot",
+  "Wet Aprikot",
+  "웻 애프리콧",
+  "rtwep 05",
+  "rtwl 04",
+  "Fresh Apricot",
+  "Apricot Tea",
+  "Apricot Color",
+  "Dried Apricot",
+  "Apricot Flower",
+  "Apricot Seeds"
+ ],
+ "applies_to_lines": [
+  "rtwl",
+  "rtwep"
+ ],
+ "shades": [
+  {
+   "line": "rtwep",
+   "code": "05",
+   "name": "Apricot Blush",
+   "hex": "#FFBEA7",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[05]",
+   "accent": "#DB8162",
+   "desc_vi": "Tông cam mơ xinh xắn",
+   "pans": [
+    "Fresh Apricot",
+    "Apricot Tea",
+    "Apricot Color",
+    "Dried Apricot",
+    "Apricot Flower",
+    "Apricot Seeds"
+   ]
+  },
+  {
+   "line": "rtwl",
+   "code": "04",
+   "name": "Wet Apricot",
+   "hex": "#A45F54",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[04]",
+   "desc_vi": "Cam sáng"
+  }
+ ],
+ "story": "Apricot Edition (ra mắt 14/03/2023) giữ trọn sắc trong của quả mơ, tươi mọng như sắp ứa nước. Bộ sưu tập gồm Ready To Wear Eye Palette 05 Apricot Blush, Ready To Wear Water Lipstick 04 Wet Apricot, sơn móng ×3 và má phấn ×3, kèm quà tặng dây buộc tóc; trên SSD hiện chỉ lưu bảng mắt và son. Cảnh KV: bảng mắt đặt trên đĩa gốm trắng cùng quả mơ sấy, nền đào ấm và phấn vụn.",
+ "mood_keywords": [
+  "quả mơ",
+  "mơ sấy",
+  "đào ấm",
+  "trong veo",
+  "tươi mọng",
+  "xuân",
+  "gốm trắng"
+ ],
+ "signature": [
+  "Chữ 'Apricot Edition' serif tương phản cao, chữ thường có nét nghiêng xen kẽ, màu cam mơ #EA6E29, đặt giữa dưới logo BBIA — chỉ có trong SKU bảng mắt",
+  "Cảnh KV: bảng mắt 05 mở trên đĩa gốm trắng #E6CFBA giữa quả mơ sấy #D27B3C / #B05930, nền đào #F2CCAE, phấn vụn rơi",
+  "Nhãn màu SKU: hình tròn màu nhấn #DB8162 với số trắng '05', tên 'Apricot Blush' Univers Extended Bold cùng màu, dòng phụ READY TO WEAR EYE PALETTE #2B2B2B",
+  "Lưới 2×3 ô màu phẳng theo các pan 'Apricot …' (Fresh Apricot → Apricot Seeds), tên pan serif trắng",
+  "Son 04 Wet Apricot với vệt son cam trong (#D06A50) nằm ngang"
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_05_Apricot_Blush_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
+   "what": "SKU 1000×1000: 'Apricot Edition' lettering (y131–190, x323–671) and shade label (y774–874). Named 'Apple_Edition' by mistake — the whole SKU folder carries that name."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Description/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_No_model_RTW_Eye_Palette_ColorChart__VN_03.jpg",
+   "what": "Description page 1000×7386: Apricot Blush hero 189–1740, header 1863–2185, chips 2291–3041, swatch strip 3091–3491. Flat JPG, fonts by eye."
+  },
+  {
+   "file": "research/_psd/BBIA/eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2",
+   "what": "RTWL 2025 Description PSD: line-up and colour chart row 04, label fonts, 04 smear smart object (line-level, not Apricot-specific)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Nukki/bbia__bbia-ready-to-wear-water-lipstick__04-wet-apricot__bbia-apricot-edition__no-pack__product__473b751e8c4268954ef2.png",
+   "what": "lipstick cut-out 741×3035"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__05-apricot-blush__bbia-apricot-edition__no-pack__product__6dbc8fc6a719f9b8f711.png",
+   "what": "palette cut-out 4917×3748 (closed lid, front)"
+  },
+  {
+   "file": "research/_web/bbia_official.md",
+   "what": "press release 2023-03-14 (concept, product list, scrunchie GWP, KR names)"
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "what": "VN descriptors; collection 'Apricot Edition' for both lines"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#DB8162",
+   "from": "SKU 05_Apricot_Blush PNG, median of the label circle x251–351 y774–874",
+   "use": "Hình tròn, tên shade, tiêu đề mục (#D98060 trong trang chi tiết)"
+  },
+  {
+   "role": "chữ đồ họa (lettering)",
+   "hex": "#EA6E29",
+   "from": "assets/ed_apricot__lettering__apricot_edition.png ink (darkest-ink key of SKU 05 y131–190; anti-aliased median #EB7635)",
+   "use": "Wordmark Apricot Edition"
+  },
+  {
+   "role": "nền",
+   "hex": "#F2CCAE",
+   "from": "assets/ed_apricot__element__photo_dried_apricots.jpg sample x0.7–0.95 y0.05–0.18",
+   "use": "Nền mặc định (phông nền đào)"
+  },
+  {
+   "role": "nền",
+   "hex": "#EEC7A8",
+   "from": "Description _03 Apricot hero backdrop, second sample",
+   "use": "phần dưới của các dải chuyển màu"
+  },
+  {
+   "role": "chi tiết trái cây",
+   "hex": "#D27B3C",
+   "from": "photo_dried_apricots.jpg sample x0.08–0.16 y0.6–0.68 (dried apricot)",
+   "use": "Cam trái cây; dùng làm điểm nhấn trang trí"
+  },
+  {
+   "role": "chi tiết trái cây",
+   "hex": "#B05930",
+   "from": "photo_dried_apricots.jpg sample x0.05–0.15 y0.02–0.08 (apricot in shade)",
+   "use": "Cam mơ đậm; chỉ dùng cho điểm nhấn nhỏ"
+  },
+  {
+   "role": "Bề mặt nền",
+   "hex": "#E6CFBA",
+   "from": "photo_dried_apricots.jpg sample x0.3–0.36 y0.83–0.86 (ceramic plate)",
+   "use": "tấm nền / các panel sáng"
+  },
+  {
+   "role": "chất liệu / kết cấu (texture)",
+   "hex": "#D06A50",
+   "from": "RTWL PSD smart object '04 웻 애프리콧 제형' mean colour",
+   "use": "Vệt chất son Wet Apricot"
+  },
+  {
+   "role": "chữ",
+   "hex": "#101010",
+   "from": "Description _03 header body copy",
+   "use": "Chữ nội dung trên nền đào"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2B2B2B",
+   "from": "SKU sub line y844–858",
+   "use": "Dòng phụ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#323232",
+   "from": "research/_psd/…9bedb2 meta.json 02 컬러라인 labels",
+   "use": "nhãn thỏi son"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#F3C7B4",
+   "from": "Description _03 chip Fresh Apricot",
+   "use": "Ô sáng nhất trên lưới chip"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#FEBEA8",
+   "from": "Description _03 chip Apricot Color",
+   "use": "Màu chủ đạo lưới chip màu"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#A4806D",
+   "from": "Description _03 chip Apricot Seeds",
+   "use": "Ô đậm nhất trên lưới chip"
+  }
+ ],
+ "chip_grid": {
+  "05 Apricot Blush": [
+   [
+    "Fresh Apricot",
+    "#F3C7B4",
+    "Ngọc trai trắng lì"
+   ],
+   [
+    "Apricot Tea",
+    "#D9AB96",
+    "Be kem sữa"
+   ],
+   [
+    "Apricot Color",
+    "#FEBEA8",
+    "Mơ sữa nhạt"
+   ],
+   [
+    "Dried Apricot",
+    "#BB8C78",
+    "Nâu nhạt nhẹ nhàng"
+   ],
+   [
+    "Apricot Flower",
+    "#CF9581",
+    "Vàng san hô lấp lánh"
+   ],
+   [
+    "Apricot Seeds",
+    "#A4806D",
+    "Nâu trung tính"
+   ]
+  ],
+  "from": "Description _03 chips (500×250 each); names/descriptors as printed"
+ },
+ "gradients": [
+  {
+   "name": "peach_backdrop (template)",
+   "stops": [
+    [
+     "#F2CCAE",
+     0
+    ],
+    [
+     "#EEC7A8",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "two backdrop samples of the Apricot hero; the source has no gradient layer"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Wordmark phiên bản (chữ nghệ thuật)",
+   "font_original": "high-contrast serif, mixed roman/italic letters (SKU art only)",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 64,
+   "tracking": 0,
+   "leading": 1,
+   "case": "title",
+   "color": "#EA6E29",
+   "effects": "none; cap height ≈45 px at 1000 (size estimated); nearest kit serif SFU Baskerville Book Italic for a Vietnamese line",
+   "sample": "Apricot Edition",
+   "from": "SKU 05_Apricot_Blush PNG bbox [323,131,671,190]"
+  },
+  {
+   "role": "Tên màu SKU",
+   "font_original": "Univers Extended Bold look-alike (flat PNG)",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1,
+   "case": "title",
+   "color": "#DB8162",
+   "effects": "cap height 36 px at 1000",
+   "sample": "Apricot Blush",
+   "from": "SKU 05 PNG y789–825, x380–765"
+  },
+  {
+   "role": "Dòng phụ SKU",
+   "font_original": "plain sans caps (flat PNG)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23,
+   "tracking": 20,
+   "leading": 1,
+   "case": "upper",
+   "color": "#2B2B2B",
+   "effects": "cap height 15 px at 1000; tracking estimated",
+   "sample": "READY TO WEAR EYE PALETTE",
+   "from": "SKU 05 PNG y844–858"
+  },
+  {
+   "role": "Nhãn số đóng vòng tròn",
+   "font_original": "light sans numerals (flat PNG)",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44,
+   "tracking": 0,
+   "leading": 1,
+   "case": "numeric",
+   "color": "#FFFFFF",
+   "effects": "white on a 108 px accent circle",
+   "sample": "05",
+   "from": "SKU 05 PNG circle x251–351 y774–874"
+  },
+  {
+   "role": "Tiêu đề phân mục (số + tên)",
+   "font_original": "Baskerville-like serif numerals + sans caps (flat JPG)",
+   "font_kit": "SFU Baskerville Book Medium + Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookMedium.TTF; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40.5,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#D98060",
+   "effects": "cap height 27 px at 1000",
+   "sample": "05 APRICOT BLUSH",
+   "from": "Description _03 header y1863–2185"
+  },
+  {
+   "role": "body",
+   "font_original": "sans regular (flat JPG)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.37,
+   "case": "sentence",
+   "color": "#101010",
+   "effects": "flush left x≈77 at 1000",
+   "sample": "Bảng mắt với đủ các tone màu, từ màu bên trong đến vỏ quả mơ",
+   "from": "Description _03 header body copy"
+  },
+  {
+   "role": "Chú thích ảnh hero",
+   "font_original": "serif italic number + serif name, white (flat JPG)",
+   "font_kit": "SFU Baskerville Book Italic + Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF; fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "centred at the photo bottom; white only on the photo",
+   "sample": "05 Apricot Blush",
+   "from": "Description _03 hero caption ending y≈1683"
+  },
+  {
+   "role": "Tên ô phấn/chip + mô tả",
+   "font_original": "serif pan name + sans descriptor, white (flat JPG)",
+   "font_kit": "SFU Baskerville Book Regular + Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "descriptor 26 px under the name",
+   "sample": "Fresh Apricot / Ngọc trai trắng lì",
+   "from": "Description _03 chips y2291–3041"
+  },
+  {
+   "role": "Nhãn thỏi son",
+   "font_original": "UniversLTStd-BoldEx 20/30 at 1000, tracking -10 (line-up); UniversLTStd-Ex 35 + Pretendard-Light 28 (chart)",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#323232",
+   "effects": "number 21.6 px over the name; chart variant uses SVN-Univers Extended Regular 37.8 + Be Vietnam Pro Light 30.2 descriptor '| Màu quả mơ trong veo'",
+   "sample": "04 / Wet Apricot",
+   "from": "research/_psd/BBIA/eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 02 컬러라인, 04_컬러차트 / 04"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "apricot_edition",
+   "text": "Apricot Edition",
+   "desc": "Một dòng viết hoa chữ cái đầu, serif tương phản cao với một số ký tự nghiêng (chữ 'A' và một số chữ thường hơi nghiêng), màu cam mơ đặc, căn giữa dưới logo BBIA. Không viền, không texture. Chỉ có bản raster (rộng ≈350 px trên khổ 1000), tách nền và upscale 3×.",
+   "asset": "assets/ed_apricot__lettering__apricot_edition.webp",
+   "font_original": "Display serif chưa xác định (chỉ có bản raster)",
+   "recipe": "Phép xấp xỉ cho kích thước mới: SFU Baskerville Book Italic, màu #EA6E29 — không phải font gốc.",
+   "ai_prompt": "the words Apricot Edition in one line of elegant high-contrast serif with a few italic letters, apricot orange on peach, centred",
+   "when": "Tiêu đề edition trên mọi layout Apricot.",
+   "dont": [
+    "Không tự ý đổi màu.",
+    "Không đặt lên ảnh mơ sấy vì màu cam sẽ bị chìm",
+    "Không phóng to vượt quá chiều rộng ~650 px"
+   ],
+   "svg": "assets/ed_apricot__lettering__apricot_edition.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#EA6E29), 22 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "shade_label_rtwep_05",
+   "name": "Nhãn màu SKU 05 Apricot Blush",
+   "type": "label",
+   "asset": "assets/ed_apricot__element__shade_label_rtwep_05_apricot_blush.webp",
+   "desc": "Hình tròn màu nhấn chứa số '05' trắng, tên 'Apricot Blush' theo màu nhấn, dòng phụ 'READY TO WEAR EYE PALETTE'.",
+   "spec": "Hình tròn Ø100 px ở khung 1000 (#DB8162) + tên 54 px (khung 1080) + phụ đề 23 px.",
+   "when": "Dưới bảng phấn",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_dried_apricots",
+   "name": "Ảnh KV — bảng phấn đặt trên đĩa cùng mơ sấy khô",
+   "type": "photo",
+   "asset": "assets/ed_apricot__element__photo_dried_apricots.webp",
+   "desc": "Bảng màu 05 mở nắp đặt trên đĩa gốm trắng cùng mơ sấy, nền màu đào, phấn tán vụn (đã cắt bỏ phần chú thích)",
+   "spec": "1000×1401; đặt trong khung panel hoặc tràn viền (full-bleed), dùng object-fit: cover",
+   "when": "Hero / bảng thông tin",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "chip_grid",
+   "name": "Lưới chip ô phấn 2×3",
+   "type": "swatch",
+   "spec": "6 ô màu phẳng 500×250 px @1000; tô màu từ chip_grid; tên ô màu SFU Baskerville 41 px trắng tại x36, mô tả 26 px trắng.",
+   "desc": "Dựng lại bằng CSS",
+   "when": "Chi tiết màu",
+   "asset": "assets/ed_apricot__element__spec_chip_grid.webp",
+   "svg": "assets/ed_apricot__element__spec_chip_grid.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "label_circle",
+   "name": "Hình tròn số màu",
+   "type": "badge",
+   "spec": "Hình tròn 108 px ở khung 1080, nền #DB8162, số màu trắng font Be Vietnam Pro Light 44 px.",
+   "desc": "Dành cho layout thực tế",
+   "when": "Cạnh tên màu",
+   "asset": "assets/ed_apricot__element__spec_label_circle.webp",
+   "svg": "assets/ed_apricot__element__spec_label_circle.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ 8 ô phấn mắt tối giản (APRICOT EDITION)",
+   "type": "frame",
+   "asset": "assets/ed_apricot__element__kit_pan_grid.webp",
+   "svg": "assets/ed_apricot__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ 8 ô màu đánh số mảnh 0.8 px trình bày công thức phối màu mắt gọn sạch.",
+   "spec": "Nền trắng thoáng, màu ô lấy từ bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) hoặc ảnh phụ sàn",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã bảng màu (APRICOT EDITION)",
+   "type": "bar",
+   "asset": "assets/ed_apricot__element__kit_shade_index_bar.webp",
+   "svg": "assets/ed_apricot__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn Swiss 1.2 px kèm viên swatch 45° đọc nhanh trên di động.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chân ảnh bảng phấn mắt trên sàn và social",
+   "placement": "Phần dưới bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "sku_edition_card",
+   "name": "Thẻ SKU: logo, wordmark phiên bản, bảng màu, nhãn màu",
+   "format": "1x1",
+   "ref": "refs/ed_apricot__ref__sku_rtwep_05_apricot_blush.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4333,
+     "y": 0.0519,
+     "w": 0.1333,
+     "h": 0.037,
+     "px": [
+      468,
+      56,
+      144,
+      40
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA đen"
+    },
+    {
+     "name": "biểu trưng chữ (wordmark)",
+     "x": 0.3333,
+     "y": 0.1333,
+     "w": 0.3333,
+     "h": 0.0593,
+     "px": [
+      360,
+      144,
+      360,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering apricot_edition"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.2,
+     "y": 0.2741,
+     "w": 0.6,
+     "h": 0.4519,
+     "px": [
+      216,
+      296,
+      648,
+      488
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Mặt trước bảng phấn trên nền trắng"
+    },
+    {
+     "name": "nhãn",
+     "x": 0.2556,
+     "y": 0.7704,
+     "w": 0.5074,
+     "h": 0.1037,
+     "px": [
+      276,
+      832,
+      548,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element shade_label_rtwep_05"
+    }
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "rtwep_shade_section",
+   "name": "Khối chi tiết: hero tông mơ, header, lưới chip, dải swatch",
+   "format": "1000 wide, 3302 tall",
+   "ref": "refs/ed_apricot__ref__rtwep_05_section.webp",
+   "zones": [
+    {
+     "name": "phần đầu (header)",
+     "x": 0.0593,
+     "y": 0.0708,
+     "w": 0.4185,
+     "h": 0.1292,
+     "px": [
+      64,
+      136,
+      452,
+      248
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "05 APRICOT BLUSH + mô tả bảng mắt"
+    },
+    {
+     "name": "ảnh chủ đạo (hero)",
+     "x": 0.5111,
+     "y": 0.0083,
+     "w": 0.3704,
+     "h": 0.2208,
+     "px": [
+      552,
+      16,
+      400,
+      424
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng phấn mắt 05 Apricot Blush + bột phấn"
+    },
+    {
+     "name": "huy hiệu (badge)",
+     "x": 0.7926,
+     "y": 0.0208,
+     "w": 0.0889,
+     "h": 0.0875,
+     "px": [
+      856,
+      40,
+      96,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Tem chứng nhận V-Label VEGAN",
+     "layer_note": "L4 đặt trên: hero photo (L2)"
+    },
+    {
+     "name": "các ô màu (chip)",
+     "x": 0.0,
+     "y": 0.2708,
+     "w": 1.0,
+     "h": 0.45,
+     "px": [
+      0,
+      520,
+      1080,
+      864
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Grid 2x3 kết cấu và tên 6 ô màu mắt"
+    },
+    {
+     "name": "dải swatch màu",
+     "x": 0.0,
+     "y": 0.7417,
+     "w": 1.0,
+     "h": 0.25,
+     "px": [
+      0,
+      1424,
+      1080,
+      480
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Dải 6 vệt swatch trên da"
+    }
+   ],
+   "target_format": "1000 wide, 3302 tall",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    947,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "RTW Eye Palette 05 (vỏ acrylic trong suốt) mở nắp; RTW Water Lipstick 04 kèm vệt son cam nằm ngang",
+  "background": "phông liền mạch màu đào ấm #F2CCAE; SKU trên nền trắng",
+  "props": "Mơ sấy khô, đĩa gốm trắng, phấn mắt tán vụn",
+  "light": "Ánh sáng ban ngày ấm dịu, bóng đổ nhẹ về bên phải",
+  "model": "Không có trong các file của phiên bản"
+ },
+ "copy_voice": "Tươi và ngọt như một miếng mơ: câu ngắn, ẩn dụ trái cây (vỏ quả mơ, mơ sấy, trong veo). Giữ tiếng Anh cho tên màu và tên pan 'Apricot …'. Được dùng claim có trong thiết kế HQ gốc (dịch sang tiếng Việt theo catalog TSV); không tự thêm claim ngoài nguồn HQ.",
+ "do": [
+  "Dùng nền màu đào #F2CCAE và ảnh quả mơ sấy làm hình chủ đạo (hero)",
+  "Giữ wordmark màu cam trên nền đào nhạt hoặc nền trắng.",
+  "Tô hình tròn và tên shade bằng màu #DB8162",
+  "Hiển thị thỏi son kèm vệt son quẹt ngang."
+ ],
+ "dont": [
+  "Không dùng concept Apple Edition (táo đỏ) — các file SKU chỉ bị đặt nhầm tên",
+  "Không tự vẽ clip-art trái cây; chỉ sử dụng ảnh chụp mơ sấy thật có sẵn",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3)."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ed_apricot__ref__sku_rtwep_05_apricot_blush.webp",
+   "shows": "SKU 05: logo, tên Apricot Edition, bảng phấn và nhãn màu"
+  },
+  {
+   "file": "refs/ed_apricot__ref__rtwep_05_hero.webp",
+   "shows": "Ảnh hero Apricot kèm chú thích màu trắng"
+  },
+  {
+   "file": "refs/ed_apricot__ref__rtwep_05_section.webp",
+   "shows": "tiêu đề đầu trang, lưới ô màu, dải swatch"
+  },
+  {
+   "file": "refs/ed_apricot__ref__rtwl_lineup_04.webp",
+   "shows": "Dòng sản phẩm RTWL 2025: 04 Wet Apricot kèm vệt chất kem và nhãn tên"
+  },
+  {
+   "file": "refs/ed_apricot__ref__rtwl_chart_04.webp",
+   "shows": "Bảng màu RTWL hàng 04"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering apricot_edition",
+    "element photo_dried_apricots",
+    "element shade_label_rtwep_05",
+    "product rtwep 05",
+    "product rtwl 04",
+    "texture rtwl 04"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering apricot_edition",
+    "element photo_dried_apricots",
+    "element shade_label_rtwep_05",
+    "product rtwep 05",
+    "product rtwl 04",
+    "texture rtwl 04"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "No layered file for the edition: wordmark and label fonts identified by eye — confirm?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Wordmark exists only ~350 px wide at 1000: need hi-res/vector 'Apricot Edition' for large formats",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "No Apricot-specific design for the Water Lipstick 04 (only the 2025 line page) — OK to reuse the line labels?",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Scrunchie GWP from the 2023 press has no file in GWP/; nail and cheek items of the edition are not on the SSD",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "RTWEP 05 smudge / broken-pan texture files in Nukki look mismatched (tan pans, not 05 colours) — not used; need correct ones?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Apricot Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Chữ 'Apricot Edition' serif tương phản cao, chữ thường có nét nghiêng xen kẽ, màu cam mơ #EA6E29, đặt giữa dướ.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #EA6E29 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Apricot Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Apricot Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Apricot Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

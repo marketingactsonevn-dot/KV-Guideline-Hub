@@ -1,0 +1,47 @@
+---
+import HubLanding from '../components/HubLanding.svelte';
+import HubLayout from '../layouts/HubLayout.astro';
+import { withBase } from '../lib/brands';
+import { loadBrandIndex, loadUIDict } from '../lib/brands.server';
+import type { BrandIndex, BrandSlug } from '../lib/types';
+
+const allIndexes: Record<BrandSlug, BrandIndex> = {
+  hince: loadBrandIndex('hince'),
+  bbia: loadBrandIndex('bbia'),
+};
+const uiDict = loadUIDict('hince');
+
+const pickThumbs = (slug: BrandSlug) =>
+  allIndexes[slug].units
+    .map(u => u.preview || u.board || '')
+    .filter(Boolean)
+    .slice(0, 4);
+
+const brandSamples: Record<BrandSlug, string[]> = {
+  hince: pickThumbs('hince'),
+  bbia: pickThumbs('bbia'),
+};
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'KV.ARCHIVE — Multi-Brand KV & Design Guideline Hub',
+  description: 'Unified multi-brand design system & AI-agent-first KV guideline console for hince and BBIA.',
+  inLanguage: ['vi', 'en', 'ko'],
+  url: withBase(''),
+};
+---
+<HubLayout
+  title="KV.ARCHIVE · Multi-Brand KV & Design Guideline Console"
+  description="Unified Multi-Brand KV & Design Guideline Console (hince & BBIA) for human designers and AI Agents."
+  brandSlug="hub"
+  {jsonLd}
+>
+  <HubLanding
+    client:load
+    basePath={withBase('')}
+    {uiDict}
+    {allIndexes}
+    {brandSamples}
+  />
+</HubLayout>

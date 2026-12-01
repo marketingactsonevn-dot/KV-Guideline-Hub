@@ -1,0 +1,1334 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "aeg",
+ "name": "BBIA Aegyosal Pencil",
+ "product_type": "eye pencil (aegyosal / under-eye)",
+ "catalog": "BBIA/bbia_aegyosal_pencil",
+ "use_when": "Thiết kế ảnh/video cho BBIA Aegyosal Pencil (chì tạo bọng mắt, BBIA × MYU) màu 01–07; không có edition riêng.",
+ "aliases": [
+  "BBIA Aegyosal Pencil",
+  "Aegyosal Pencil",
+  "aegyosal",
+  "aegyo sal",
+  "aegyosal stick",
+  "chì tạo bọng mắt",
+  "chì bọng mắt BBIA",
+  "bút kẻ bọng mắt",
+  "bút kẻ bọng",
+  "chì aegyosal",
+  "BBIA x MYU",
+  "BBIA × MYU",
+  "MYU",
+  "seomyumyu",
+  "삐아 애교살 펜슬",
+  "애교살 펜슬",
+  "AEG",
+  "aeg",
+  "Aegyosal Pencel",
+  "Aegyosal Pensil",
+  "01",
+  "Volume White",
+  "01 Volume White",
+  "02",
+  "Volume Beige",
+  "02 Volume Beige",
+  "03",
+  "Volume Peach",
+  "03 Volume Peach",
+  "04",
+  "Blush Pink",
+  "04 Blush Pink",
+  "05",
+  "Blush Salmon",
+  "05 Blush Salmon",
+  "06",
+  "Shadow Ginger",
+  "06 Shadow Ginger",
+  "07",
+  "Shadow Rose",
+  "07 Shadow Rose",
+  "Trắng nhũ bắt sáng",
+  "Be tiệp da",
+  "Đào dịu nhẹ",
+  "Hồng phớt tươi tắn",
+  "San hô cá hồi",
+  "Nâu trung tính",
+  "Hồng rose trầm trong"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Volume White",
+   "hex": "#F2F4F5",
+   "hex_from": "research/BBIA/bbia_aegyosal_pencil/facts.json shades[01] (catalog)",
+   "vn_label": "Trắng nhũ bắt sáng",
+   "card_band": "#F7F5F3",
+   "mood": "Volume"
+  },
+  {
+   "code": "02",
+   "name": "Volume Beige",
+   "hex": "#FEC595",
+   "hex_from": "research/BBIA/bbia_aegyosal_pencil/facts.json shades[02] (catalog)",
+   "vn_label": "Be tiệp da",
+   "card_band": "#EEBCAE",
+   "mood": "Volume"
+  },
+  {
+   "code": "03",
+   "name": "Volume Peach",
+   "hex": "#F7B3A8",
+   "hex_from": "research/BBIA/bbia_aegyosal_pencil/facts.json shades[03] (catalog)",
+   "vn_label": "Đào dịu nhẹ",
+   "card_band": "#E3A19D",
+   "mood": "Volume"
+  },
+  {
+   "code": "04",
+   "name": "Blush Pink",
+   "hex": "#F4B7BA",
+   "hex_from": "research/BBIA/bbia_aegyosal_pencil/facts.json shades[04] (catalog)",
+   "vn_label": "Hồng phớt tươi tắn",
+   "card_band": "#DDA5A4",
+   "mood": "Blush"
+  },
+  {
+   "code": "05",
+   "name": "Blush Salmon",
+   "hex": "#F9AD8B",
+   "hex_from": "research/BBIA/bbia_aegyosal_pencil/facts.json shades[05] (catalog)",
+   "vn_label": "San hô cá hồi",
+   "card_band": "#DAA69E",
+   "mood": "Blush"
+  },
+  {
+   "code": "06",
+   "name": "Shadow Ginger",
+   "hex": "#D09981",
+   "hex_from": "research/BBIA/bbia_aegyosal_pencil/facts.json shades[06] (catalog)",
+   "vn_label": "Nâu trung tính",
+   "card_band": "#C99E93",
+   "mood": "Shadow"
+  },
+  {
+   "code": "07",
+   "name": "Shadow Rose",
+   "hex": "#D69380",
+   "hex_from": "research/BBIA/bbia_aegyosal_pencil/facts.json shades[07] (catalog)",
+   "vn_label": "Hồng rose trầm trong",
+   "card_band": "#B47E7B",
+   "mood": "Shadow"
+  }
+ ],
+ "story": "Chì tạo bọng mắt BBIA phát triển cùng chuyên gia trang điểm MYU (@seomyumyu): 'Chưa có cây chì nào thật sự ưng ý? Vậy thì tự tạo nên cây chì của mình!'. 7 màu chia 3 mood — Volume (01–03) làm bọng mắt đầy đặn, Blush (04–05) thêm sắc tươi tắn, Shadow (06–07) tạo chiều sâu. Trang VN dựng như sổ tay scrapbook của người trang điểm: giấy hồng, ảnh polaroid, băng dính giấy, nét chì nguệch ngoạc.",
+ "mood_keywords": [
+  "phong cách sổ dán scrapbook",
+  "Hợp tác cùng nghệ sĩ",
+  "nền giấy hồng",
+  "Chữ viết tay",
+  "Vệt quẹt sáp màu",
+  "chữ nâu ca cao ấm",
+  "Hồng phấn nhẹ"
+ ],
+ "signature": [
+  "Phong cách scrapbook nghệ sĩ BBIA × MYU: nền giấy hồng (giấy kẻ ô / màu nước hồng tông #FDE5E2) phối đạo cụ giấy thật — ảnh polaroid + băng dính washi, khung kem + kẹp giấy, thẻ ghi chú xếp chồng có nét nguệch ngoạc bút sáp, dải phim, băng dính giấy màu mauve dán nghiêng.",
+  "Lettering dòng 'Aegyosal Pencil': chữ 'Aegyosal' grotesk gọn nét màu mauve #B38276 + chữ 'Pencil' cọ tay hiệu ứng phấn sáp — chỉ dùng PNG.",
+  "Chữ viết tay nét cọ mảnh tự nhiên (NanumBrush) cho toàn bộ điểm nhấn tiếng Anh: số mục 01/02/03, 'MYU's TIP!', chữ dọc 'Blush Mood', tên màu tiếng Anh và 'MYU PICK' màu trắng trên băng dính màu mauve",
+  "Chữ màu ca cao ấm, tuyệt đối không dùng đen thuần: tiêu đề #352B29 (Helvetica Neue Medium/Bold), nội dung #544441, đường nhấn và tiêu đề mood IN HOA #A66D64.",
+  "Thẻ màu: thẻ trắng bo góc, nửa trái là ảnh macro mắt, bên phải là vệt phấn sáp + đầu chì, dải chú thích theo màu shade (01 #F7F5F3 … 07 #B47E7B) chứa tên màu tiếng Việt + tên tiếng Anh kiểu nét cọ.",
+  "Tiêu đề nhóm nằm giữa hai đường kẻ bút sáp màu hồng rose: vế câu nhấn 2 dòng bên trái, hashtag bên phải (#BọngMắtNổiKhối / #TăngSắcTươiTắn / #TăngChiềuSâu).",
+  "Ba nhóm mood dẫn dắt bố cục và nội dung: Volume 01–03, Blush 04–05, Shadow 06–07"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Aegyosal_Pencil_Description_VIE_V4_Ch_Duy_t_Editable_530a7d",
+   "what": "VN Description PSB (1000×22355, 127 texts): hero, with MYU scrapbook, lookbook Blush/Shadow mood, shade cards 01–07, points 02/03, MYU's TIP how-to, liner comparison table, notice, outro; all type roles, colours and paper elements"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Aegyosal Pencil/Nukki",
+   "what": "Per-shade pencil cut-outs, cap open (Mở Nắp) and closed (Đậy Nắp), 3840×5760"
+  },
+  {
+   "file": "research/BBIA/bbia_aegyosal_pencil/facts.json",
+   "what": "Codes, names, catalog hex (all core)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FDE5E2",
+   "from": "530a7d preview.jpg (30,9000) / 01 / Rectangle 11 (grid paper)",
+   "use": "nền giấy hồng chính"
+  },
+  {
+   "role": "nền",
+   "hex": "#FEE5E4",
+   "from": "530a7d preview.jpg (30,4000) / with myu / Rectangle 11",
+   "use": "Section sổ dán ảnh (scrapbook)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FADCD8",
+   "from": "530a7d preview.jpg (30,6000) / 룩북 / Rectangle 11 (watercolour paper)",
+   "use": "phần lookbook"
+  },
+  {
+   "role": "nền",
+   "hex": "#FDDDDC",
+   "from": "530a7d preview.jpg (30,17500) / HOW TO USE / Rectangle 11",
+   "use": "Mục MYU's TIP"
+  },
+  {
+   "role": "nền",
+   "hex": "#FEEFEC",
+   "from": "530a7d preview.jpg (30,18400) / 비교표 / Rectangle 11 (top)",
+   "use": "Bảng so sánh, đầu sáng của dải hồng"
+  },
+  {
+   "role": "nền",
+   "hex": "#EBB7B2",
+   "from": "530a7d preview.jpg (500,60) / 인트로 / 상단박스",
+   "use": "Dải header trên cùng phía sau 'BBIA × MYU'"
+  },
+  {
+   "role": "chữ",
+   "hex": "#352B29",
+   "from": "530a7d / 인트로 / main_txt / Chì tạo bọng mắt thế hệ mới",
+   "use": "headlines"
+  },
+  {
+   "role": "chữ",
+   "hex": "#544441",
+   "from": "530a7d / 인트로 / main_txt (sub)",
+   "use": "body"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A66D64",
+   "from": "530a7d / 룩북 / Blush Mood / 생기_txt / BLUSH MOOD",
+   "use": "Câu nhấn, tiêu đề mood in hoa, nhãn bước thực hiện và hashtag"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B38276",
+   "from": "530a7d / HOW TO USE / MYU's TIP (NanumBrush)",
+   "use": "Chữ viết tay nét cọ, số mục, lettering"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D39A91",
+   "from": "530a7d / 룩북 / Blush Mood / 생기_txt / Blush Mood (vertical brush)",
+   "use": "Từ khóa mood đặt dọc"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#B88A7F",
+   "from": "530a7d / 인트로 / 상단박스 / 로고 (Arial Bold)",
+   "use": "Tiêu đề 'BBIA × MYU' (in hoa)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#242424",
+   "from": "530a7d / 룩북 / txt / 7colors / 0.4g",
+   "use": "Dòng thông số, chú thích cọ cỡ nhỏ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#3C3C3C",
+   "from": "530a7d / V2 | Designed shade captions (01)",
+   "use": "Chú thích trên dải 01 nhạt"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F7F5F3",
+   "from": "530a7d preview.jpg (880,9915) shade card 01 band",
+   "use": "Dải chú thích 01"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#B47E7B",
+   "from": "530a7d preview.jpg (880,12276) shade card 07 band",
+   "use": "Dải chú thích 07 (tối nhất)"
+  },
+  {
+   "role": "nền",
+   "hex": "#111111",
+   "from": "530a7d preview.jpg (30,22300) licence footer",
+   "use": "Dải footer, chữ #D4D0CD"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nền giấy hero chuyển mờ",
+   "stops": [
+    [
+     "#EBB7B2",
+     0
+    ],
+    [
+     "#F0E1DE",
+     75
+    ],
+    [
+     "#FEF0ED",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "530a7d preview.jpg (500,60) / (30,1700) / (30,1900) — 인트로 / Rectangle 11"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề đầu trang (collab)",
+   "font_original": "Arial-BoldMT",
+   "font_kit": "Arial Bold",
+   "font_kit_file": "fonts/arialbd.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.2,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#B88A7F",
+   "effects": "'×' 32.4 px; renders white-ish on the #EBB7B2 band in the preview",
+   "sample": "BBIA × MYU",
+   "from": "530a7d / 인트로 / 상단박스 / 로고 (32.6 px @1000)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (hero)",
+   "font_original": "HelveticaNeue-Bold",
+   "font_kit": "SF Pro Display Bold",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 52.9,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#352B29",
+   "effects": "none",
+   "sample": "Chì tạo bọng mắt thế hệ mới",
+   "from": "530a7d / 인트로 / main_txt (49 px @1000)"
+  },
+  {
+   "role": "tiêu đề phụ",
+   "font_original": "HelveticaNeue",
+   "font_kit": "SF Pro Display Regular",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.6,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#544441",
+   "effects": "none",
+   "sample": "chẳng cần tô nhiều lớp, chẳng lo khô căng.",
+   "from": "530a7d / 인트로 / main_txt (33 px @1000)"
+  },
+  {
+   "role": "tên sản phẩm",
+   "font_original": "HelveticaNeue-Medium",
+   "font_kit": "SF Pro Display Medium",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "title",
+   "color": "#352B29",
+   "effects": "followed by 'Chì tạo bọng mắt' SF Pro Regular 46 px",
+   "sample": "BBIA Aegyosal Pencil",
+   "from": "530a7d / 제품소개 (60 px @1000)"
+  },
+  {
+   "role": "Tiêu đề chính phân mục",
+   "font_original": "HelveticaNeue-Medium",
+   "font_kit": "SF Pro Display Medium",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 62.6,
+   "tracking": 0,
+   "leading": 1.22,
+   "case": "sentence",
+   "color": "#352B29",
+   "effects": "centred, ends with a full stop",
+   "sample": "Bọng mắt xinh\ntheo mood hôm nay.",
+   "from": "530a7d / 01 / main_txt (58 px @1000, leading 71)"
+  },
+  {
+   "role": "body",
+   "font_original": "HelveticaNeue",
+   "font_kit": "SF Pro Display Regular",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.7,
+   "tracking": 0,
+   "leading": 1.32,
+   "case": "sentence",
+   "color": "#544441",
+   "effects": "centred",
+   "sample": "Lên màu mềm tự nhiên,\ntựa một lớp phấn mắt.",
+   "from": "530a7d / 01 / main_txt (34 px @1000)"
+  },
+  {
+   "role": "Câu nhấn",
+   "font_original": "HelveticaNeue-Medium / -Bold",
+   "font_kit": "SF Pro Display Medium",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": 0,
+   "leading": 1.28,
+   "case": "sentence",
+   "color": "#A66D64",
+   "effects": "quotes use curly “ ”",
+   "sample": "“Chưa có cây chì nào thật sự ưng ý?\nVậy thì tự tạo nên cây chì của mình!”",
+   "from": "530a7d / with myu (36 px @1000)"
+  },
+  {
+   "role": "Tiêu đề mood",
+   "font_original": "HelveticaNeue-Bold",
+   "font_kit": "SF Pro Display Bold",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 52.9,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#A66D64",
+   "effects": "under a 2-line caption + hashtag",
+   "sample": "BLUSH MOOD",
+   "from": "530a7d / 룩북 / Blush Mood / 생기_txt (49 px @1000)"
+  },
+  {
+   "role": "Chữ nhấn nét cọ (viết tay tiếng Anh)",
+   "font_original": "NanumBrush",
+   "font_kit": "Pecita Book (DFVN)",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 75.6,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#B38276",
+   "effects": "none; source NanumBrush has no Vietnamese — EN words only; Pecita is the closest thin upright hand",
+   "sample": "MYU’s TIP",
+   "from": "530a7d / HOW TO USE / 하우투 (70 px @1000)"
+  },
+  {
+   "role": "Số thứ tự (phân mục)",
+   "font_original": "NanumBrush",
+   "font_kit": "Pecita Book (DFVN)",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#B38276",
+   "effects": "centred above the section headline",
+   "sample": "03",
+   "from": "530a7d / 03 / main_txt (50.1 px @1000)"
+  },
+  {
+   "role": "Từ khóa mood đặt dọc",
+   "font_original": "NanumBrush",
+   "font_kit": "Pecita Book (DFVN)",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -30,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#D39A91",
+   "effects": "rotated 90° on the photo frame edge",
+   "sample": "Blush Mood",
+   "from": "530a7d / 룩북 / Blush Mood / 생기_txt (50 px @1000)"
+  },
+  {
+   "role": "Tiêu đề nhóm",
+   "font_original": "HelveticaNeue-Medium",
+   "font_kit": "SF Pro Display Medium",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.2,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#A66D64",
+   "effects": "between two rose crayon rules; hashtag 22.7 px right-aligned",
+   "sample": "Bọng mắt thêm đầy đặn,\nánh nhìn thêm nổi bật.",
+   "from": "530a7d / 01 / #입체볼륨_all / #힙체볼륨_txt (28 px @1000)"
+  },
+  {
+   "role": "Tên màu tiếng Việt (thẻ màu)",
+   "font_original": "HelveticaNeue-Medium",
+   "font_kit": "SF Pro Display Medium",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "#3C3C3C on the pale 01 band; desc SF Pro Regular 20.5 px under it",
+   "sample": "02 Be tiệp da",
+   "from": "530a7d / V2 | Designed shade captions (20 px @1000)"
+  },
+  {
+   "role": "Tên màu tiếng Anh (thẻ màu)",
+   "font_original": "NanumBrush",
+   "font_kit": "Pecita Book (DFVN)",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 24.8,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "right of the VN name, same baseline",
+   "sample": "Volume Beige",
+   "from": "530a7d / V2 | Designed shade captions (23 px @1000)"
+  },
+  {
+   "role": "Nhãn băng dính",
+   "font_original": "NanumBrush",
+   "font_kit": "Pecita Book (DFVN)",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on element tape_mauve_paper, rotated with the tape",
+   "sample": "MYU PICK",
+   "from": "530a7d / 01 / #입체볼륨_a (30 px @1000)"
+  },
+  {
+   "role": "Nhãn bước (step)",
+   "font_original": "HelveticaNeue-Medium",
+   "font_kit": "SF Pro Display Medium",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#A66D64",
+   "effects": "left column; step text SF Pro Regular 28 px #544441",
+   "sample": "BƯỚC 1",
+   "from": "530a7d / HOW TO USE / 하우투 / all_txt / 1_txt (25 px @1000)"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "ArialMT",
+   "font_kit": "SF Pro Display Regular",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -25,
+   "leading": 2.4,
+   "case": "lower",
+   "color": "#242424",
+   "effects": "under the lettering",
+   "sample": "7colors / 0.4g",
+   "from": "530a7d / 룩북 / txt (25 px @1000)"
+  },
+  {
+   "role": "Chú thích (nét cọ nhỏ)",
+   "font_original": "NanumBrush",
+   "font_kit": "Pecita Book (DFVN)",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -10,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#242424",
+   "effects": "white on photos",
+   "sample": "For Dimensional Eyes\nVolume, Blush, Shadow",
+   "from": "530a7d / 인트로 (20 px @1000)"
+  },
+  {
+   "role": "Chú thích (chân trang)",
+   "font_original": "HelveticaNeue",
+   "font_kit": "SF Pro Display Regular",
+   "font_kit_file": "fonts/DFVN SFProDisplay-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 17.3,
+   "tracking": 0,
+   "leading": 1.44,
+   "case": "sentence",
+   "color": "#D4D0CD",
+   "effects": "on #111111 band",
+   "sample": "Toàn bộ hình ảnh và nội dung thuộc sở hữu BBIA Co., Ltd.",
+   "from": "530a7d / Aegyosal_Pencil (16 px @1000)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "aegyosal_pencil_mauve",
+   "text": "Aegyosal Pencil",
+   "desc": "Cụm lockup màu mauve (#B38276): 'Aegyosal' dùng sans-serif grotesk nét vừa gọn gàng (kiểu Helvetica) kết hợp 'Pencil' nét cọ tay crayon/pastel khô có mép hạt sần, hơi lớn hơn và nghiêng, dùng chung đường chân chữ.",
+   "asset": "assets/aeg__lettering__aegyosal_pencil_mauve.webp",
+   "variants": [],
+   "font_original": "Vector Smart Object (thiết kế riêng)",
+   "recipe": "Dùng file PNG (656×104 @1000 → 708 px @1080). Chỉ dùng phương án dự phòng khi cần đổi màu: 'Aegyosal' SF Pro Display Medium + 'Pencil' Pecita cỡ 1.25×, đều màu #B38276 — đánh dấu là bản dự phòng vì hiệu ứng hạt sáp màu không thể dựng lại bằng CSS.",
+   "ai_prompt": "Wordmark 'Aegyosal Pencil' in dusty mauve (#B38276): 'Aegyosal' in a clean neo-grotesk sans, 'Pencil' hand-written with a dry pastel crayon stroke with grainy broken edges, flat on transparent background",
+   "when": "Tiêu đề dòng trên mọi thiết kế; phần outro dùng bản trắng trên ảnh model (không xuất riêng, xem ref outro_model).",
+   "dont": [
+    "Tuyệt đối không gõ lại chữ.",
+    "Không đặt chữ 'Pencil' bằng cùng một font sans-serif.",
+    "Không đổ bóng hay thêm viền."
+   ],
+   "svg": "assets/aeg__lettering__aegyosal_pencil_mauve.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#B38276), 24 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "myus_tip_brush",
+   "text": "MYU's TIP!",
+   "desc": "Chữ viết tay bút lông nét mảnh đứng màu mauve #B38276, kèm nét vẽ ngôi sao nhỏ bên cạnh trong file gốc.",
+   "asset": "assets/aeg__lettering__myus_tip_brush.webp",
+   "variants": [],
+   "font_original": "NanumBrush 70 px @1000 (lớp chữ chỉnh sửa được, xuất ra PNG)",
+   "recipe": "Pecita 76 px, #B38276, tracking -25.",
+   "ai_prompt": "Handwritten phrase 'MYU's TIP!' in thin casual brush pen, dusty mauve, transparent background",
+   "when": "Khối hướng dẫn / mẹo sử dụng.",
+   "dont": [
+    "Không gõ tiếng Việt bằng font NanumBrush (thiếu bộ dấu tiếng Việt) — dùng Pecita khi cần hiển thị tiếng Việt."
+   ],
+   "svg": "assets/aeg__lettering__myus_tip_brush.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#B38276), 6 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "tape_mauve",
+   "name": "Băng dính giấy màu tím mauve",
+   "type": "paper-label",
+   "asset": "assets/aeg__element__tape_mauve_paper.webp",
+   "desc": "Hình chữ nhật đặt nghiêng chất liệu giấy tím khói loang (hiệu ứng giấy washi/kraft).",
+   "spec": "202×122 @1000 gồm cả độ xoay (~-20°); bản nhỏ 158×82; chữ Pecita 32 px trắng IN HOA xoay cùng góc.",
+   "when": "Tag 'MYU PICK' trên thẻ màu, sticker tên sản phẩm ('Aegyosal Pencil / 0.4g / 7Colors')",
+   "placement": "chồng lên góc thẻ hoặc góc ảnh 30–40 %",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "polaroid_washi",
+   "name": "Ảnh Polaroid dán băng keo washi",
+   "type": "frame",
+   "asset": "assets/aeg__element__frame_polaroid_washi.webp",
+   "desc": "Khung ảnh polaroid màu kem (ô ảnh trong suốt) kèm dải băng dính giấy bán trong suốt dán chéo góc trên trái.",
+   "spec": "391×411 px @1000; vùng khung ảnh khoảng x 55–335, y 75–340; đặt ảnh bên dưới khung.",
+   "when": "Ảnh cận mắt, ảnh chip màu",
+   "placement": "Góc của ảnh lớn, xoay ±4°",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "paper_clip_frame",
+   "name": "Khung giấy màu kem kèm kẹp",
+   "type": "frame",
+   "asset": "assets/aeg__element__frame_paper_clip.webp",
+   "desc": "Khung giấy kem dày có kẹp giấy và băng keo dán ở góc trên-trái; ô cửa bên trong trong suốt.",
+   "spec": "904×1261 @1000; window ≈ x 40–855, y 25–1215",
+   "when": "Ảnh người mẫu lookbook (mood Blush/Shadow)",
+   "placement": "Căn giữa phía trên ảnh; từ gợi mood đặt dọc theo mép trái",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "note_cards",
+   "name": "Thẻ ghi chú xếp chồng + nét sáp màu uốn lượn",
+   "type": "card",
+   "asset": "assets/aeg__element__paper_notes_clip_squiggle.webp",
+   "desc": "Ba thẻ ghi chú trắng ngà xếp chồng kèm kẹp giấy bạc và vệt swatch sáp màu tím khói vẽ zíc-zắc.",
+   "spec": "1244×829 ở khổ 1000 (tràn ra ngoài trang); chữ trích dẫn đặt trên thẻ dùng font SF Pro 27–30 px",
+   "when": "Trích dẫn từ MYU, trang trí Story",
+   "placement": "Tràn một bên mép",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pink_folder",
+   "name": "Thư mục giấy màu hồng",
+   "type": "card",
+   "asset": "assets/aeg__element__card_pink_folder.webp",
+   "desc": "Tờ bìa hồ sơ phẳng màu hồng cỡ #FFD7D2 có tab chỉ mục ở góc phải trên.",
+   "spec": "852×1256 @1000",
+   "when": "Thẻ nền của khối 'with MYU'",
+   "placement": "Căn giữa phía sau ảnh polaroid + ghi chú",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "film_strip",
+   "name": "Dải phim",
+   "type": "frame",
+   "asset": "assets/aeg__element__frame_film_strip.webp",
+   "desc": "Dải phim giấy màu xám có lỗ đục răng cưa, đặt nghiêng.",
+   "spec": "848×735 @1000",
+   "when": "Chi tiết trang trí phía sau ảnh sản phẩm",
+   "placement": "Tràn mép phải",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "crayon_divider",
+   "name": "Đường phân cách nét sáp",
+   "type": "divider",
+   "asset": "assets/aeg__element__divider_crayon.webp",
+   "desc": "Nét bút chì sáp nâu ánh tím (mauve) có hạt sần.",
+   "spec": "594×15 px @1000; tiêu đề nhóm dùng 2 đường kẻ (trên + dưới) rộng 835 px màu hồng đất #D4A49C (xem ref shade_cards).",
+   "when": "Bên dưới tiêu đề phụ ảnh hero, quanh các tiêu đề nhóm",
+   "placement": "Căn giữa, phía dưới phần chữ 20 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_card",
+   "name": "Thẻ màu",
+   "type": "card",
+   "asset": "assets/aeg__element__card_shade_swipe_white.webp",
+   "desc": "Thẻ bo góc trắng: nửa trái là ảnh cận mắt, nửa phải là vệt sáp đúng màu shade kèm đầu chì; dải màu theo shade ở góc dưới bên phải chứa chú thích.",
+   "spec": "@1080: 880×327 (815×303 @1000), bo góc 16; dải 437×128 ở góc dưới nửa phải, màu = shades[].card_band; chú thích SF Pro Medium 21.6 + Pecita 24.8 trắng (01: #3C3C3C)",
+   "when": "Bảng line-up màu 01–07, phân nhóm theo mood",
+   "placement": "xếp chồng cách nhau 27 px; dán băng keo MYU PICK ở góc trên phải của 02 và 06",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "lineup_photo",
+   "name": "Ảnh xếp hàng 7 cây chì",
+   "type": "photo",
+   "asset": "assets/aeg__element__photo_lineup_7_pencils.webp",
+   "desc": "Bảy cây chì kẻ dựng đứng mở nắp, một cây hơi nghiêng, trên nền trong suốt (giữ nguyên bóng đổ).",
+   "spec": "771×994 @1000",
+   "when": "Giới thiệu sản phẩm, nhóm sản phẩm chủ lực",
+   "placement": "Căn giữa dưới tên sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photos",
+   "name": "Bộ ảnh mood",
+   "type": "photo",
+   "asset": "assets/aeg__element__photo_model_blush_mood.webp",
+   "desc": "Ảnh mẫu Blush Mood (775×1174), ảnh mẫu chính trên nền giấy hồng (photo_hero_paper 1000×2300 gồm cả giấy và hiệu ứng mờ dần), ảnh tĩnh sản phẩm cùng ngọc trai (photo_mood_pearls).",
+   "spec": "Dùng toàn bộ ảnh; ảnh hero là file RGB giữ nguyên nền giấy",
+   "when": "Nền / ảnh đóng khung",
+   "placement": "Bên trong paper_clip_frame hoặc tràn viền",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "paper_textures",
+   "name": "Chất liệu giấy màu hồng",
+   "type": "texture",
+   "asset": "assets/aeg__texture__pink_grid_paper.webp",
+   "desc": "Tile giấy kẻ ô hồng và giấy màu nước hồng (1000×1000).",
+   "spec": "CSS background repeat, background-size 1080px.",
+   "when": "Mọi nền",
+   "placement": "Tràn viền toàn khung",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tape_mauve_paper_small_hq",
+   "name": "Băng dính giấy màu mauve nhỏ (HQ)",
+   "type": "sticker",
+   "asset": "assets/aeg__element__tape_mauve_paper_small.webp",
+   "desc": "Miếng băng dính giấy tông mauve hồng cắt từ PSD Aegyosal Pencil.",
+   "spec": "Dán chéo 10–15° ở góc ảnh polaroid/thẻ ghi chú.",
+   "when": "Dán góc ảnh swatch hoặc polaroid Aegyosal",
+   "placement": "Góc trên trái/phải của ảnh polaroid",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu Việt hóa sẵn dùng (AEGYOSAL PENCIL)",
+   "type": "bar",
+   "asset": "assets/aeg__element__kit_shade_index_bar.webp",
+   "svg": "assets/aeg__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh mã màu Swiss 1.2 px kèm viên swatch 45° (SVG sẵn dùng) bổ trợ kho element HQ khi cần xuất nhanh bài swatch tiếng Việt.",
+   "spec": "Góc vuông 0 px, đọc rõ trên màn hình di động.",
+   "when": "Gắn mã màu trên Feed swatch hoặc ảnh SKU mà không cần sửa chữ Hàn",
+   "placement": "Chân khung ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Trang Description VN (1000×22355)",
+   "format": "detail_1000w",
+   "ref": "refs/aeg__ref__hero.webp",
+   "zones": [
+    {
+     "name": "vùng mở đầu chủ đạo (intro hero)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.0996,
+     "px": [
+      0,
+      0,
+      1000,
+      224
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dải 'BBIA × MYU', tiêu đề chính + phụ, đường phân cách nét sáp, ảnh model, dòng MYU, tên sản phẩm"
+    },
+    {
+     "name": "dàn sản phẩm (line-up)",
+     "x": 0.0,
+     "y": 0.0996,
+     "w": 1.0,
+     "h": 0.0534,
+     "px": [
+      0,
+      224,
+      1000,
+      120
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Ảnh 7 cây chì + câu trích dẫn"
+    },
+    {
+     "name": "Sổ cắt dán with MYU",
+     "x": 0.0,
+     "y": 0.153,
+     "w": 1.0,
+     "h": 0.0854,
+     "px": [
+      0,
+      344,
+      1000,
+      192
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Bìa hồ sơ hồng, ảnh Polaroid của MYU, sticker băng dính và thẻ ghi chú có câu trích dẫn"
+    },
+    {
+     "name": "lookbook",
+     "x": 0.0,
+     "y": 0.2384,
+     "w": 1.0,
+     "h": 0.1601,
+     "px": [
+      0,
+      536,
+      1000,
+      360
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering và spec; ảnh đóng khung Blush Mood / Shadow Mood kèm ảnh phụ mắt kiểu Polaroid và ô màu"
+    },
+    {
+     "name": "Thẻ màu Điểm nhấn 01",
+     "x": 0.0,
+     "y": 0.3986,
+     "w": 1.0,
+     "h": 0.1601,
+     "px": [
+      0,
+      896,
+      1000,
+      360
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Chữ cọ '01' + tiêu đề, 3 tiêu đề nhóm + 7 thẻ màu"
+    },
+    {
+     "name": "Điểm nhấn 02–03",
+     "x": 0.0,
+     "y": 0.5587,
+     "w": 1.0,
+     "h": 0.1886,
+     "px": [
+      0,
+      1256,
+      1000,
+      424
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Ảnh sản phẩm tĩnh, ảnh swatch màu và hộp mẹo (tip)"
+    },
+    {
+     "name": "MYU's TIP",
+     "x": 0.0,
+     "y": 0.7473,
+     "w": 1.0,
+     "h": 0.0712,
+     "px": [
+      0,
+      1680,
+      1000,
+      160
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề nét cọ, ảnh cận mắt kèm đường nét đứt hướng dẫn, 3 bước"
+    },
+    {
+     "name": "So sánh + Lưu ý + Kết thúc",
+     "x": 0.0,
+     "y": 0.8185,
+     "w": 1.0,
+     "h": 0.1815,
+     "px": [
+      0,
+      1840,
+      1000,
+      408
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Bảng so sánh kẻ mắt BBIA, lưu ý, outro người mẫu kèm chữ trắng, footer đen"
+    }
+   ],
+   "rules": [
+    "Mỗi khối phải có ít nhất một đạo cụ giấy (băng dính, ảnh polaroid, kẹp giấy, phim)",
+    "Chữ căn giữa, ngoại trừ chú thích thẻ, các bước và bảng",
+    "Chữ viết tay nét cọ chỉ dùng cho từ tiếng Anh và chữ số"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2248
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2208
+    ]
+   },
+   "ref_size": [
+    711,
+    1600
+   ]
+  },
+  {
+   "id": "feed_lineup",
+   "name": "Feed: line-up trên nền giấy hồng",
+   "format": "4x5",
+   "ref": "refs/aeg__ref__lineup.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền giấy hồng xếp nếp tối giản"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.1,
+     "y": 0.0711,
+     "w": 0.8,
+     "h": 0.8119,
+     "px": [
+      108,
+      96,
+      864,
+      1096
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "7 cây bút kẻ bọng mắt + 1 nắp xếp hàng ngang",
+     "layer_note": "L2 đặt trên: background (L0)"
+    }
+   ],
+   "rules": [
+    "Nền vân giấy tràn viền (full-bleed)",
+    "Tối đa một nhãn băng dính trên mỗi khung hình"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1220
+   ]
+  },
+  {
+   "id": "story_shades",
+   "name": "Story: 7 sắc màu",
+   "format": "9x16",
+   "ref": "refs/aeg__ref__shade_cards.webp",
+   "zones": [
+    {
+     "name": "tiêu đề chính",
+     "x": 0.18,
+     "y": 0.0701,
+     "w": 0.64,
+     "h": 0.1697,
+     "px": [
+      180,
+      152,
+      640,
+      368
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "01 / Bọng mắt xinh theo mood hôm nay + subhead"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.118,
+     "y": 0.2694,
+     "w": 0.764,
+     "h": 0.0517,
+     "px": [
+      118,
+      584,
+      764,
+      112
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề nhóm 1 + #BọngMắtNổiKhối"
+    },
+    {
+     "name": "các ảnh mắt",
+     "x": 0.118,
+     "y": 0.3284,
+     "w": 0.374,
+     "h": 0.4428,
+     "px": [
+      118,
+      712,
+      374,
+      960
+     ],
+     "grid_cols": "col 2–6",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "3 ảnh cận mắt màu 01–03"
+    },
+    {
+     "name": "các cây chì",
+     "x": 0.492,
+     "y": 0.3284,
+     "w": 0.39,
+     "h": 0.4428,
+     "px": [
+      492,
+      712,
+      390,
+      960
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3 thẻ vệt vẽ + đầu bút + nhãn màu 01–03"
+    },
+    {
+     "name": "chi tiết trang trí",
+     "x": 0.726,
+     "y": 0.4797,
+     "w": 0.172,
+     "h": 0.0295,
+     "px": [
+      726,
+      1040,
+      172,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn dán MYU PICK",
+     "layer_note": "L4 đặt trên: pencils (L2)"
+    },
+    {
+     "name": "Tiêu đề 2",
+     "x": 0.118,
+     "y": 0.7786,
+     "w": 0.764,
+     "h": 0.0517,
+     "px": [
+      118,
+      1688,
+      764,
+      112
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề nhóm 2 + #TăngSắcTươiTắn"
+    },
+    {
+     "name": "Ảnh mắt 2",
+     "x": 0.118,
+     "y": 0.8487,
+     "w": 0.374,
+     "h": 0.1513,
+     "px": [
+      118,
+      1840,
+      374,
+      328
+     ],
+     "grid_cols": "col 2–6",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh cận mắt màu 04"
+    },
+    {
+     "name": "Bút chì 2",
+     "x": 0.492,
+     "y": 0.8487,
+     "w": 0.39,
+     "h": 0.1513,
+     "px": [
+      492,
+      1840,
+      390,
+      328
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thẻ vệt vẽ + đầu bút + nhãn màu 04"
+    }
+   ],
+   "rules": [
+    "Chữ + bút chì đặt trong vùng x 120–888, y 288–1248",
+    "Dưới mốc 1248 chỉ đặt chi tiết trang trí"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2168
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2128
+    ]
+   },
+   "ref_size": [
+    737,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki bút chì dựng đứng mở nắp lộ đầu chì tròn mềm; thân trắng phần đuôi trùng màu chì; dùng ảnh line-up cho nhóm sản phẩm",
+  "model": "Mẫu Hàn mái bằng, làn da cực kỳ tự nhiên, đặt chì dưới mắt; ảnh macro mắt nhấn bọng mắt aegyo-sal sáng nhẹ.",
+  "background": "Giấy hồng (kẻ ô / màu nước), sắc độ ấm và sáng nhẹ",
+  "light": "Ánh sáng ban ngày dịu, độ tương phản thấp",
+  "props": "Chỉ dùng đạo cụ giấy (polaroid, băng keo giấy washi/masking, kẹp giấy, thẻ ghi chú, dải phim); ngọc trai/lụa satin chỉ xuất hiện ở một ảnh tĩnh sản phẩm duy nhất"
+ },
+ "copy_voice": "VN thân mật, câu ngắn có dấu chấm cuối ('Bọng mắt xinh theo mood hôm nay.'); trích lời MYU trong ngoặc kép cong; hashtag VN viết liền có dấu (#BọngMắtNổiKhối). EN chỉ cho tên dòng, tên màu, 'MYU PICK', 'MYU's TIP', 'Blush Mood'.",
+ "do": [
+  "Luôn đặt thiết kế trên nền chất liệu giấy hồng kèm ít nhất một đạo cụ giấy.",
+  "Dùng bảng màu chữ nâu cacao ấm (#352B29/#544441/#A66D64), tuyệt đối không dùng #000",
+  "Nhóm các shade theo mood (Volume/Blush/Shadow) kèm nhãn tên shade tiếng Việt từ nguồn",
+  "Dùng PNG lettering cho tên 'Aegyosal Pencil'",
+  "Ghi tên hợp tác chuẩn là 'BBIA × MYU' (dùng dấu ×, viết hoa toàn bộ)"
+ ],
+ "dont": [
+  "Không gõ tiếng Việt bằng font NanumBrush (thiếu dấu); không để chữ tiếng Hàn",
+  "Không dùng lại nhãn 'BEST' hoặc đánh giá sao trong bảng so sánh (thuộc nhóm claim)",
+  "Không dùng hiệu ứng bóng hay 3D — mọi chi tiết giữ phẳng kiểu giấy",
+  "Không dùng nền trắng tinh",
+  "[Q09] KHÔNG nhắc hoặc hiển thị tên/tài khoản KOL hợp tác Hàn Quốc cũ (먼지나방 / Munjinabang; MYU / @seomyumyu) trên ấn phẩm Việt Nam trừ khi có xác nhận gia hạn hợp đồng."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/aeg__ref__hero.webp",
+   "shows": "Hero: dải băng BBIA × MYU, tiêu đề chính, người mẫu trên nền giấy hồng và tên sản phẩm"
+  },
+  {
+   "file": "refs/aeg__ref__lineup.webp",
+   "shows": "Ảnh dàn 7 cây chì kẻ và câu trích dẫn"
+  },
+  {
+   "file": "refs/aeg__ref__with_myu_scrapbook.webp",
+   "shows": "Khối scrapbook: bìa hồ sơ, ảnh polaroid, băng keo, thẻ ghi chú"
+  },
+  {
+   "file": "refs/aeg__ref__lettering_blush_mood.webp",
+   "shows": "Lettering + thông số và ảnh đóng khung Blush Mood kèm chữ cọ dọc"
+  },
+  {
+   "file": "refs/aeg__ref__shadow_mood.webp",
+   "shows": "Khối Shadow Mood"
+  },
+  {
+   "file": "refs/aeg__ref__shade_cards.webp",
+   "shows": "Point 01 và thẻ màu 01–05 kèm tiêu đề nhóm và nhãn băng dính MYU PICK"
+  },
+  {
+   "file": "refs/aeg__ref__point2_point3.webp",
+   "shows": "Ảnh tĩnh sản phẩm, ảnh swatch và khung mẹo dùng"
+  },
+  {
+   "file": "refs/aeg__ref__myus_tip.webp",
+   "shows": "Hướng dẫn MYU's TIP theo từng bước"
+  },
+  {
+   "file": "refs/aeg__ref__outro_model.webp",
+   "shows": "Phần kết: ảnh người mẫu kèm chữ trắng và chân trang"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "texture pink_watercolor_paper",
+    "element lineup_photo",
+    "element tape_mauve",
+    "lettering aegyosal_pencil_mauve",
+    "element crayon_divider",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "texture pink_grid_paper",
+    "products 01–07",
+    "lettering aegyosal_pencil_mauve",
+    "element note_cards",
+    "element film_strip"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Helvetica Neue (all VN copy) has no VN kit file: mapped to SF Pro Display (DFVN) — owner to confirm",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "NanumBrush mapped to DFVN Pecita for EN/VN handwriting; confirm or provide another hand",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "White outro lettering 'AEGYOSAL Pencil' on the model photo was not exported (layer limit) — only visible in ref outro_model",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "BLOCKER_Q09",
+   "question": "Is the MYU collab still allowed on new designs (contract/time limit) and may @seomyumyu be shown?",
+   "decision": "Gom vào câu chặn việc [Q09] trình chủ duyệt (mặc định: không đưa tên/handle KOL collab Hàn trừ khi xác nhận gia hạn hợp đồng).",
+   "source": "BLOCKER Q09"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "'MYU PICK' sits on 02 and 06 in the PSB; are these the official picks to repeat?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Aegyosal Pencil): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: BBIA × MYU artist scrapbook: pink paper grounds (grid paper / watercolour pink, #FDE5E2 family) with real pape.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #A66D64 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Aegyosal Pencil): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Aegyosal Pencil): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Aegyosal Pencil): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

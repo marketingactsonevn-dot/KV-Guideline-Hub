@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 104" width="560" height="104"><defs><radialGradient id="sb" cx="35%" cy="32%" r="68%"><stop offset="0%" stop-color="#E8BBB5"/><stop offset="68%" stop-color="#D78A80"/><stop offset="100%" stop-color="#B1726A"/></radialGradient></defs>
+    <rect x="18" y="18" width="524" height="68" fill="#FFFFFF" stroke="#231815" stroke-opacity="0.82" stroke-width="1.2"/>
+    <rect x="18" y="18" width="90" height="68" fill="#231815"/>
+    <text x="63" y="60" text-anchor="middle" font-family="'SVN-Univers Extended', 'Be Vietnam Pro', sans-serif" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="1.5">01</text>
+    <text x="130" y="58" font-family="'Be Vietnam Pro', 'Noto Sans', sans-serif" font-size="18" font-weight="600" fill="#231815" letter-spacing="1.2">LUCKY NUDE</text>
+    <circle cx="504" cy="52" r="18" fill="url(#sb)"/>
+    <path d="M495 44 L512 60" stroke="#FFFFFF" stroke-opacity="0.68" stroke-width="3.4" stroke-linecap="round"/>
+    </svg>

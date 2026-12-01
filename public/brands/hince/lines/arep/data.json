@@ -1,0 +1,1241 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "arep",
+ "name": "hince All-Round Eye Palette",
+ "catalog": "hince/hince_all_round_eye_palette",
+ "product_type": "eye palette",
+ "use_when": "Thiết kế ảnh/video chung cho cả dòng bảng phấn mắt 5 ô hince All-Round Eye Palette (giới thiệu dòng, bảng 5 màu, kết cấu, tiện dụng); bài của một màu cụ thể đi theo collection: 01/02/03 → c_24fw (24' F/W Collection), 04/05 → rgt_blue_dive (Blue Dive Collection).",
+ "aliases": [
+  "hince All-Round Eye Palette",
+  "All-Round Eye Palette",
+  "All Round Eye Palette",
+  "ALL-ROUND PALETTE",
+  "All-Round Palette",
+  "all round palette",
+  "arep",
+  "bảng phấn mắt 5 ô hince",
+  "bảng mắt 5 màu hince",
+  "phấn mắt All-Round",
+  "Tone on Tone Color",
+  "Makeup mắt hằng ngày",
+  "Every Second 00:00",
+  "01",
+  "01 September",
+  "September",
+  "02",
+  "02 Late Autumn",
+  "Late Autumn",
+  "03",
+  "03 Fall In Rose",
+  "Fall In Rose",
+  "Fall in Rose",
+  "04",
+  "04 Heather Blue",
+  "Heather Blue",
+  "05",
+  "05 Rose Fuzz",
+  "Rose Fuzz",
+  "Nhũ thạch ánh bạc",
+  "Màu nhũ mới"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "September",
+   "hex": "#926A54",
+   "hex_from": "facts.json",
+   "collection": "24' F/W Collection",
+   "unit": "c_24fw"
+  },
+  {
+   "code": "02",
+   "name": "Late Autumn",
+   "hex": "#A67E69",
+   "hex_from": "facts.json",
+   "collection": "24' F/W Collection",
+   "unit": "c_24fw"
+  },
+  {
+   "code": "03",
+   "name": "Fall In Rose",
+   "hex": "#AD7C75",
+   "hex_from": "facts.json",
+   "collection": "24' F/W Collection",
+   "unit": "c_24fw"
+  },
+  {
+   "code": "04",
+   "name": "Heather Blue",
+   "hex": "#E4A6C0",
+   "hex_from": "facts.json",
+   "collection": "Blue Dive Collection",
+   "unit": "rgt_blue_dive"
+  },
+  {
+   "code": "05",
+   "name": "Rose Fuzz",
+   "hex": "#CF958B",
+   "hex_from": "facts.json",
+   "collection": "Blue Dive Collection",
+   "unit": "rgt_blue_dive"
+  }
+ ],
+ "story": "All-Round Eye Palette là bảng phấn mắt 5 ô nhỏ gọn cho trang điểm hằng ngày: 'Tone on Tone Color', gam trung tính cùng tông dễ tán và phối, kết hợp màu lì, nhũ và nhũ thạch ánh bạc. Bản mô tả cập nhật 03/2025 gom đủ 5 màu (3 màu 24' F/W + 2 màu Blue Dive).",
+ "mood_keywords": [
+  "phối sắc tone-on-tone",
+  "Thường ngày",
+  "Trung tính ấm",
+  "Giấy màu be",
+  "tím mauve dịu",
+  "gọn gàng",
+  "Cổ điển"
+ ],
+ "signature": [
+  "Hero 'ALL-ROUND PALETTE' grotesk hẹp HOA trắng + 'Every Second 00:00' serif nhỏ trên ảnh nâu khói, các bảng trong suốt nắp acrylic xếp chồng nghiêng.",
+  "'Tone on Tone Color / Makeup mắt hằng ngày' serif Merriweather màu nâu mauve #71575A trên nền trắng, body Kinto xám #4C4C4C, câu kết đậm.",
+  "Trang màu: '01' nhỏ + tên màu serif lớn đúng màu của bảng (01 #AA7D5D … 05 #6E9EA6) + phụ đề Kinto xám ('Gam nâu be'), bảng mở nắp trên nền giấy be (01–03) hoặc trắng-xanh lavender (04–05).",
+  "Danh sách 4 ý trong thẻ trắng #FCFCFA đánh số trên nền be ảnh; pill 'POINT 03' chữ trắng nền mauve #8D797A trên tiêu đề serif.",
+  "Thẻ kết cấu: tên Constantia Bold nâu #4B362A ('Ánh nhũ tỏa sáng', 'Chất lì êm dịu') + 2 dòng mô tả Kinto."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince All-Round Eye Palette/Description/hince_All_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314__YAGI_DELETED_VN__01.jpg … _15.jpg",
+   "what": "Trang mô tả VN cập nhật 03/2025 cho cả 5 màu (1000 px): hero, Tone on Tone, trang màu 01–05, 4 ý chính, POINT, kết cấu, kết. Refs + lấy mẫu màu."
+  },
+  {
+   "file": "research/_psd/hince/_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_01_506f9c (+ _04_31d003, _09_2c3f47, _10_1ab72a, _11_b5e4b1, _12_ee6c80, _15_a9fb3a)",
+   "what": "text runs của PSD 01/04/09–12/15 (Merriweather, KintoSans, Constantia-Bold); phần lớn trang đã gộp pixel."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince All-Round Eye Palette/Nukki/ (…01-september…61d1e4, …02-late-autumn…ba075f, …03-fall-in-rose…ee1892, …04-heather-blue…a044b1, …05-rose-fuzz…5673d6)",
+   "what": "cut-out bảng mở nắp 01–05 + texture 01 (3f4015), 02 (e9038d), 03 (653b17)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "YAGI VN 02 / 09 / 10 (nền trang chữ)",
+   "use": "nền trang giới thiệu, POINT"
+  },
+  {
+   "role": "nền",
+   "hex": "#E0D5C1",
+   "from": "YAGI VN 04 (trang 01, đỉnh)",
+   "use": "nền giấy be trang 01"
+  },
+  {
+   "role": "nền",
+   "hex": "#E4D9C5",
+   "from": "YAGI VN 05 (trang 02)",
+   "use": "nền trang 02"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCCFBF",
+   "from": "YAGI VN 06 (trang 03)",
+   "use": "nền trang 03"
+  },
+  {
+   "role": "nền",
+   "hex": "#F3F2F8",
+   "from": "YAGI VN 07 (trang 04, đỉnh)",
+   "use": "đầu gradient 04 → #90BCE8"
+  },
+  {
+   "role": "nền",
+   "hex": "#ECE8F6",
+   "from": "YAGI VN 07_2 (trang 05, đỉnh)",
+   "use": "đầu gradient 05 → #8FB0D4"
+  },
+  {
+   "role": "nền",
+   "hex": "#4C3830",
+   "from": "YAGI VN 01 hero (góc trên phải, lấy mẫu ảnh)",
+   "use": "nâu khói đậm"
+  },
+  {
+   "role": "nền",
+   "hex": "#604C43",
+   "from": "YAGI VN 01 hero (góc trên trái)",
+   "use": "nâu khói"
+  },
+  {
+   "role": "nền",
+   "hex": "#7A675B",
+   "from": "YAGI VN 01 hero (trên giữa)",
+   "use": "nâu xám"
+  },
+  {
+   "role": "nền",
+   "hex": "#A28C7F",
+   "from": "YAGI VN 01 hero (giữa trái)",
+   "use": "mauve ấm"
+  },
+  {
+   "role": "nền",
+   "hex": "#D6C7B2",
+   "from": "YAGI VN 08 (nền danh sách 4 ý)",
+   "use": "nền be sau thẻ ý chính"
+  },
+  {
+   "role": "nền",
+   "hex": "#F0E3E0",
+   "from": "YAGI VN 10 (mảng bo góc dưới)",
+   "use": "panel hồng 'Màu nhũ mới'"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#8D797A",
+   "from": "YAGI VN 10 (pill POINT 03, lấy mẫu)",
+   "use": "nền pill POINT"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#FCFCFA",
+   "from": "YAGI VN 08 (thẻ ý chính)",
+   "use": "thẻ trắng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#71575A",
+   "from": "2c3f47 / 1ab72a / a9fb3a (Merriweather 58)",
+   "use": "tiêu đề serif"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4C4C4C",
+   "from": "2c3f47 / 1ab72a (Kinto 28)",
+   "use": "body"
+  },
+  {
+   "role": "chữ",
+   "hex": "#59585C",
+   "from": "31d003 / Gam nâu be",
+   "use": "phụ đề màu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4B362A",
+   "from": "ee6c80 / Ánh nhũ tỏa sáng",
+   "use": "thẻ kết cấu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#937368",
+   "from": "1ab72a / Nhũ thạch ánh bạc",
+   "use": "phụ đề serif hồng nâu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#68524E",
+   "from": "a9fb3a / Bảng mắt có thể dùng mỗi ngày…",
+   "use": "body trang kết"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#AA7D5D",
+   "from": "YAGI VN 04 / September (lấy mẫu chữ)",
+   "use": "tên màu 01"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#AC705C",
+   "from": "YAGI VN 05 / Late Autumn",
+   "use": "tên màu 02"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#955450",
+   "from": "YAGI VN 06 / Fall in Rose",
+   "use": "tên màu 03"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#587FA9",
+   "from": "YAGI VN 07 / Heather Blue",
+   "use": "tên màu 04"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#6E9EA6",
+   "from": "YAGI VN 07_2 / Rose Fuzz",
+   "use": "tên màu 05"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "smoky_hero",
+   "stops": [
+    [
+     "#4C3830",
+     0
+    ],
+    [
+     "#604C43",
+     50
+    ],
+    [
+     "#7A675B",
+     80
+    ],
+    [
+     "#A28C7F",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "YAGI VN 01 hero (lấy mẫu ảnh; dùng thay nền ảnh khi không có ảnh sạch)"
+  },
+  {
+   "name": "heather_blue_04",
+   "stops": [
+    [
+     "#F3F2F8",
+     0
+    ],
+    [
+     "#ECECFA",
+     30
+    ],
+    [
+     "#9FBEE7",
+     85
+    ],
+    [
+     "#90BCE8",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "YAGI VN 07 (lấy mẫu)"
+  },
+  {
+   "name": "rose_fuzz_05",
+   "stops": [
+    [
+     "#ECE8F6",
+     0
+    ],
+    [
+     "#CEDEF8",
+     30
+    ],
+    [
+     "#ABCEF3",
+     70
+    ],
+    [
+     "#8FB0D4",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "YAGI VN 07_2 (lấy mẫu)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề hero",
+   "font_original": "grotesk hẹp HOA (trang đã gộp, đo bằng mắt)",
+   "font_kit": "Noto Sans variable (wdth 70, wght 600)",
+   "font_kit_file": "fonts/NotoSans.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 92.0,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "font-stretch 70%",
+   "sample": "ALL-ROUND PALETTE",
+   "from": "YAGI VN 01 hero"
+  },
+  {
+   "role": "Dòng phụ hero",
+   "font_original": "serif (đo bằng mắt)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.0,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Every Second 00:00",
+   "from": "YAGI VN 01 hero"
+  },
+  {
+   "role": "Copy khối hero",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48.6,
+   "tracking": 0,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Màu sắc cổ điển dễ dùng hàng ngày",
+   "from": "506f9c / Màu sắc cổ điển dễ dùng hàng ngày…"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 62.6,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#71575A",
+   "effects": "Merriweather không có trong kit → Constantia; leading gốc 1.87 cho 1 dòng",
+   "sample": "Makeup mắt hằng ngày",
+   "from": "2c3f47 / Dễ dàng tán các lớp màu; 1ab72a / Sự đa dạng trong kết cấu"
+  },
+  {
+   "role": "Tên màu (shade)",
+   "font_original": "Merriweather (trang đã gộp)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.0,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#AA7D5D",
+   "effects": "màu theo từng bảng (01 #AA7D5D, 02 #AC705C, 03 #955450, 04 #587FA9, 05 #6E9EA6); mã '01' sans nhỏ cùng màu bên trái",
+   "sample": "September",
+   "from": "YAGI VN 04–07_2 (lấy mẫu)"
+  },
+  {
+   "role": "Phụ đề màu",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#59585C",
+   "effects": "none",
+   "sample": "Gam nâu be",
+   "from": "31d003 / Gam nâu be"
+  },
+  {
+   "role": "body",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.2,
+   "tracking": 0,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#4C4C4C",
+   "effects": "leading gốc 1.12 quá chặt cho 2 dòng VN → 1.5",
+   "sample": "Các gam màu trung tính cùng tone với dễ tán và phối hợp.",
+   "from": "2c3f47 / 1ab72a body; YAGI VN 02"
+  },
+  {
+   "role": "Phụ đề màu hồng",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 51.8,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#937368",
+   "effects": "none",
+   "sample": "Nhũ thạch ánh bạc",
+   "from": "1ab72a / Nhũ thạch ánh bạc"
+  },
+  {
+   "role": "Tiêu đề chất sản phẩm (texture)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.5,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#4B362A",
+   "effects": "none",
+   "sample": "Ánh nhũ tỏa sáng",
+   "from": "ee6c80 / Ánh nhũ tỏa sáng"
+  },
+  {
+   "role": "Mô tả kết cấu (texture)",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24.8,
+   "tracking": 0,
+   "leading": 1.7,
+   "case": "sentence",
+   "color": "#4B362A",
+   "effects": "none",
+   "sample": "Trong trẻo như ánh sương mai",
+   "from": "ee6c80 / Trong trẻo như ánh sương mai…"
+  },
+  {
+   "role": "Chữ nội dung phần kết",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.6,
+   "tracking": 0,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#68524E",
+   "effects": "none",
+   "sample": "Kích thước nhỏ gọn",
+   "from": "a9fb3a / Bảng mắt có thể dùng mỗi ngày…"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "all_round_palette_title",
+   "text": "ALL-ROUND PALETTE / Every Second 00:00",
+   "desc": "Tiêu đề hero grotesk hẹp HOA trắng, gạch nối giữa ALL-ROUND, dòng phụ serif nhỏ căn giữa bên dưới; đã gộp vào ảnh hero (không có lớp riêng).",
+   "asset": null,
+   "variants": [],
+   "font_original": "không xác định (pixel đã gộp trong YAGI VN 01)",
+   "recipe": "Noto Sans variable font-stretch 70% wght 600, HOA, tracking -10, cao chữ ≈ 0.06 khung; dòng phụ Constantia ≈ 0.37 cỡ chữ chính, cách 0.25 cỡ chữ; trắng trên nền nâu khói.",
+   "ai_prompt": "Condensed bold grotesk capitals 'ALL-ROUND PALETTE' in white with a small serif line 'Every Second 00:00' centered below, over a moody smoky-brown photo of translucent acrylic eyeshadow palettes stacked at angles.",
+   "when": "Ảnh bìa / mở đầu bài giới thiệu dòng.",
+   "dont": [
+    "không đặt trên nền sáng",
+    "không dùng cho bài riêng một collection (dùng lettering của collection)"
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "texture_smear_01",
+   "name": "Vệt phấn bảng 01 September (nhũ champagne)",
+   "type": "texture",
+   "asset": "assets/arep__element__texture_smear_01_september.webp",
+   "desc": "Phấn ép vỡ + vệt quẹt nhũ của bảng 01 (Nukki texture).",
+   "spec": "900×747 px; rộng 400–700 @1080; xoay ±25°.",
+   "when": "Trang trí tràn mép trong bài dòng hoặc bài 01.",
+   "placement": "đáy / góc khung",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_smear_02",
+   "name": "Vệt phấn bảng 02 Late Autumn (nâu lì)",
+   "type": "texture",
+   "asset": "assets/arep__element__texture_smear_02_late_autumn.webp",
+   "desc": "Vệt lì nâu trầm của bảng 02.",
+   "spec": "648×900 px; rộng 300–480.",
+   "when": "Trang trí bài dòng / bài 02.",
+   "placement": "đáy khung",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_smear_03",
+   "name": "Vệt phấn bảng 03 Fall In Rose (hồng đất)",
+   "type": "texture",
+   "asset": "assets/arep__element__texture_smear_03_fall_in_rose.webp",
+   "desc": "Vệt quẹt hồng đất rộng của bảng 03.",
+   "spec": "900×577 px; rộng 400–700.",
+   "when": "Trang trí bài dòng / bài 03.",
+   "placement": "đáy / góc khung",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_title_block",
+   "name": "Khối tên màu",
+   "type": "badge",
+   "asset": "assets/arep__element__spec_shade_title_block.webp",
+   "desc": "Mã sans nhỏ + tên màu serif lớn cùng màu bảng + phụ đề xám.",
+   "spec": "Mã Noto Sans 24 cùng màu tên, căn đáy dòng; tên Constantia 64 màu theo bảng; phụ đề Noto Sans 25.9 #59585C cách 14 px; căn trái lề 140 @1080.",
+   "when": "Trang màu / nhãn dưới sản phẩm.",
+   "placement": "góc trên trái hoặc dưới sản phẩm",
+   "svg": "assets/arep__element__spec_shade_title_block.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "point_pill",
+   "name": "Nhãn pill POINT",
+   "type": "badge",
+   "asset": "assets/arep__element__spec_point_pill.webp",
+   "desc": "Pill bo tròn chữ trắng.",
+   "spec": "Cao 46 @1080, padding ngang 22, nền #8D797A, Noto Sans SemiBold 26 trắng.",
+   "when": "Đầu trang lợi ích / kết cấu.",
+   "placement": "giữa, trên tiêu đề serif",
+   "svg": "assets/arep__element__spec_point_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "key_point_card",
+   "name": "Thẻ ý chính đánh số",
+   "type": "card",
+   "asset": "assets/arep__element__spec_key_point_card.webp",
+   "desc": "Thẻ trắng ngang, số bên trái tách bằng vạch mảnh.",
+   "spec": "Rộng 0.8 khung, cao 98 @1080, nền #FCFCFA, số Noto Sans 26 #4C4C4C ở cột 64 px, vạch 1 px #D6C7B2, chữ Noto Sans 24.8 #4C4C4C; khe 16 px; trên nền #D6C7B2.",
+   "when": "Tóm tắt 4 lợi ích.",
+   "placement": "xếp dọc dưới ảnh sản phẩm",
+   "svg": "assets/arep__element__spec_key_point_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pink_panel",
+   "name": "Panel hồng bo góc",
+   "type": "frame",
+   "asset": "assets/arep__element__spec_pink_panel.webp",
+   "desc": "Mảng hồng nhạt bo góc trên trái lớn.",
+   "spec": "Nền #F6EEEC → #F0E3E0, bo góc trên trái 0.15 rộng khung, tràn mép phải/dưới.",
+   "when": "Khối 'Màu nhũ mới' / kết cấu.",
+   "placement": "nửa dưới trang",
+   "svg": "assets/arep__element__spec_pink_panel.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "texture_card",
+   "name": "Thẻ kết cấu",
+   "type": "card",
+   "asset": "assets/arep__element__spec_texture_card.webp",
+   "desc": "Tên kết cấu Constantia Bold + 2 dòng mô tả.",
+   "spec": "Tiêu đề 34.5 #4B362A, mô tả 24.8 #4B362A ld 1.7, 2 cột trên nền trắng, lề 60.",
+   "when": "Trang kết cấu.",
+   "placement": "lưới 2 cột",
+   "svg": "assets/arep__element__spec_texture_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ ô phấn mắt tối giản (ALL-ROUND EYE PA)",
+   "type": "frame",
+   "asset": "assets/arep__element__kit_pan_grid.webp",
+   "svg": "assets/arep__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ ô phấn đánh số mảnh 01–08 giúp trình bày công thức tán màu mắt sạch đẹp chuẩn Hàn.",
+   "spec": "Viền mảnh 0.8 px, ô màu pha nhẹ theo bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) trên Feed 4:5",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (ALL-ROUND EYE PA)",
+   "type": "label",
+   "asset": "assets/arep__element__kit_callout_pointer.webp",
+   "svg": "assets/arep__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng chia tiêu đề và mô tả ngắn.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng.",
+   "when": "Chú thích từng ô phấn hoặc chất phấn trên ảnh macro",
+   "placement": "Trỏ trực tiếp từ ô phấn sang mô tả ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero",
+   "name": "Hero ALL-ROUND PALETTE",
+   "format": "4x5",
+   "ref": "refs/arep__ref__hero_all_round_palette.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.1,
+     "y": 0.0415,
+     "w": 0.8,
+     "h": 0.0711,
+     "px": [
+      108,
+      56,
+      864,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ALL-ROUND PALETTE"
+    },
+    {
+     "name": "dòng phụ",
+     "x": 0.2963,
+     "y": 0.1185,
+     "w": 0.4,
+     "h": 0.0296,
+     "px": [
+      320,
+      160,
+      432,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ 'Every Second 00:00'"
+    },
+    {
+     "name": "các bảng màu (palette)",
+     "x": 0.0444,
+     "y": 0.3022,
+     "w": 0.9111,
+     "h": 0.5985,
+     "px": [
+      48,
+      408,
+      984,
+      808
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "bảng xếp chồng nghiêng"
+    }
+   ],
+   "rules": [
+    "chữ trắng trên nền nâu khói",
+    "logo trắng"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1400
+   ]
+  },
+  {
+   "id": "intro",
+   "name": "Tone on Tone Color",
+   "format": "4x5",
+   "ref": "refs/arep__ref__intro_tone_on_tone.webp",
+   "zones": [
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.2675,
+     "y": 0.3185,
+     "w": 0.465,
+     "h": 0.0741,
+     "px": [
+      428,
+      344,
+      744,
+      80
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tone on Tone Color"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.0925,
+     "y": 0.4222,
+     "w": 0.8,
+     "h": 0.1407,
+     "px": [
+      148,
+      456,
+      1280,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Makeup mắt hằng ngày"
+    },
+    {
+     "name": "body",
+     "x": 0.07,
+     "y": 0.6667,
+     "w": 0.86,
+     "h": 0.1407,
+     "px": [
+      112,
+      720,
+      1376,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả 2 dòng về phấn mắt tông trung tính"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "chữ căn giữa"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail_wide",
+    "canvas": [
+     1600,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 104,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 44,
+     "bottom": 48,
+     "left": 44
+    },
+    "baseline": 8,
+    "safe_zone": [
+     44,
+     48,
+     1556,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    675
+   ]
+  },
+  {
+   "id": "shade_page",
+   "name": "Trang màu",
+   "format": "4x5",
+   "ref": "refs/arep__ref__shade_page_01_september.webp",
+   "zones": [
+    {
+     "name": "khối tiêu đề",
+     "x": 0.118,
+     "y": 0.04,
+     "w": 0.608,
+     "h": 0.08,
+     "px": [
+      118,
+      64,
+      608,
+      128
+     ],
+     "grid_cols": "col 2–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "01 September + Gam nâu be"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.04,
+     "y": 0.12,
+     "w": 0.92,
+     "h": 0.6,
+     "px": [
+      40,
+      192,
+      920,
+      960
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "bảng mở nắp nghiêng"
+    },
+    {
+     "name": "Các hàng ô màu",
+     "x": 0.0,
+     "y": 0.75,
+     "w": 1.0,
+     "h": 0.25,
+     "px": [
+      0,
+      1200,
+      1000,
+      400
+     ],
+     "grid_cols": "full bleed",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "ảnh mắt | tên ô + nhãn kết cấu"
+    }
+   ],
+   "rules": [
+    "nền theo màu (be / lavender-xanh)",
+    "tên màu đúng màu bảng"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1600
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1560
+    ]
+   },
+   "ref_size": [
+    1000,
+    1600
+   ]
+  },
+  {
+   "id": "key_points",
+   "name": "4 ý chính",
+   "format": "4x5",
+   "ref": "refs/arep__ref__key_points_list.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.102,
+     "y": 0.0387,
+     "w": 0.796,
+     "h": 0.4225,
+     "px": [
+      102,
+      88,
+      796,
+      960
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh bảng trên nền đá"
+    },
+    {
+     "name": "các thẻ (card)",
+     "x": 0.102,
+     "y": 0.5,
+     "w": 0.796,
+     "h": 0.4507,
+     "px": [
+      102,
+      1136,
+      796,
+      1024
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "4 thẻ đánh số"
+    }
+   ],
+   "rules": [
+    "thẻ #FCFCFA trên nền #D6C7B2"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2272
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2232
+    ]
+   },
+   "ref_size": [
+    705,
+    1600
+   ]
+  },
+  {
+   "id": "texture_point",
+   "name": "POINT kết cấu",
+   "format": "1x1",
+   "ref": "refs/arep__ref__texture_point_pill.webp",
+   "zones": [
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.4111,
+     "y": 0.0815,
+     "w": 0.1778,
+     "h": 0.037,
+     "px": [
+      444,
+      88,
+      192,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "POINT 03"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1481,
+     "y": 0.1333,
+     "w": 0.7037,
+     "h": 0.0667,
+     "px": [
+      160,
+      144,
+      760,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Sự đa dạng trong kết cấu"
+    },
+    {
+     "name": "body",
+     "x": 0.1,
+     "y": 0.2222,
+     "w": 0.8,
+     "h": 0.037,
+     "px": [
+      108,
+      240,
+      864,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "1 dòng"
+    },
+    {
+     "name": "khung bảng (panel)",
+     "x": 0.0,
+     "y": 0.3185,
+     "w": 1.0,
+     "h": 0.6815,
+     "px": [
+      0,
+      344,
+      1080,
+      736
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "panel hồng: Màu nhũ mới + mô tả + Nhũ thạch ánh bạc"
+    }
+   ],
+   "rules": [
+    "pill #8D797A",
+    "tiêu đề #71575A"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1070
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Bảng 5 ô nắp acrylic trong suốt màu khói/hồng/xanh, mở nắp nghiêng 3/4; nhiều bảng xếp chồng ở hero.",
+  "model": "Không dùng trong bản mô tả dòng (bản 'YAGI_DELETED' đã bỏ ảnh model); ảnh mắt cận ở trang màu.",
+  "background": "Giấy be ấm (01–03), trắng-lavender-xanh (04–05), nâu khói (hero), trắng (trang chữ).",
+  "light": "Ánh sáng mềm, bóng đổ dài nhẹ, tông ấm.",
+  "props": "Nền đá xám, túi trang điểm hồng (trang kết)."
+ },
+ "copy_voice": "Gần gũi, hằng ngày ('Makeup mắt hằng ngày', '\"Simple is the best\" và đồ makeup cũng thế', 'Hàng ngày & Thoải mái'); tên màu và tên ô giữ tiếng Anh.",
+ "do": [
+  "Tên màu Constantia đúng màu của bảng; mã nhỏ bên trái.",
+  "Nền be cho 01–03, lavender-xanh cho 04–05.",
+  "Bài một màu → mở unit collection (c_24fw / rgt_blue_dive)."
+ ],
+ "dont": [
+  "Không dùng ảnh model của bản cũ (đã bị xóa khỏi mô tả 03/2025).",
+  "Chỉ dùng claim có trong thiết kế HQ gốc / APPROVED CLAIMS catalog TSV (dịch sang tiếng Việt); không tự thêm claim ngoài nguồn HQ.",
+  "Không trộn lettering Blue Dive vào bài dòng."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/arep__ref__hero_all_round_palette.webp",
+   "shows": "Hero ALL-ROUND PALETTE"
+  },
+  {
+   "file": "refs/arep__ref__intro_tone_on_tone.webp",
+   "shows": "Tone on Tone Color / Makeup mắt hằng ngày"
+  },
+  {
+   "file": "refs/arep__ref__shade_page_01_september.webp",
+   "shows": "Trang màu 01 (nền be)"
+  },
+  {
+   "file": "refs/arep__ref__shade_page_04_heather_blue.webp",
+   "shows": "Trang màu 04 (nền lavender-xanh)"
+  },
+  {
+   "file": "refs/arep__ref__key_points_list.webp",
+   "shows": "4 ý chính trong thẻ trắng"
+  },
+  {
+   "file": "refs/arep__ref__texture_point_pill.webp",
+   "shows": "POINT 03 + panel hồng"
+  },
+  {
+   "file": "refs/arep__ref__texture_cards.webp",
+   "shows": "Thẻ kết cấu"
+  },
+  {
+   "file": "refs/arep__ref__closing_everyday_pouch.webp",
+   "shows": "Trang kết Hàng ngày & Thoải mái"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout intro",
+    "products 01–05",
+    "shade_title_block (rút gọn)",
+    "logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout hero (9:16)",
+    "lettering all_round_palette_title (recipe)",
+    "gradient smoky_hero",
+    "products 01–05",
+    "logo white",
+    "texture_smear 01–03"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B4_VECTOR",
+   "question": "Trang mô tả dòng phần lớn đã gộp pixel: tiêu đề hero, tên màu, pill POINT chỉ đo bằng mắt; xin PSD 02–08 (chưa có trên SSD: chỉ có 01, 04, 09–12, 15).",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font hero 'ALL-ROUND PALETTE' chưa xác định (grotesk hẹp) → tạm Noto Sans wdth 70.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Không có ảnh hero/ảnh mắt sạch → template dựng nền gradient lấy mẫu ảnh hero và cut-out Nukki.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Thư mục Nukki của dòng có 1 file của New Depth Dual Color Stick (…shade-unconfirmed…88eda7) — để nhầm chỗ.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Merriweather (tiêu đề) và Kinto (body) không có trong kit → Constantia / Noto Sans; xác nhận.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince All-Round Eye Palette): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Hero 'ALL-ROUND PALETTE' grotesk hẹp HOA trắng + 'Every Second 00:00' serif nhỏ trên ảnh nâu khói, các bảng tr.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #587FA9 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince All-Round Eye Palette): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince All-Round Eye Palette): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince All-Round Eye Palette): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

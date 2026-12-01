@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Chill Voyage feed 4x5</title>
+<style>
+/* `font:` shorthand resets font-variant-numeric, so force Constantia lining figures everywhere */
+*{font-variant-numeric:lining-nums!important}
+@font-face{font-family:"Constantia";src:url("../../../fonts/constan.ttf");font-weight:400;font-style:normal}
+@font-face{font-family:"Constantia";src:url("../../../fonts/constani.ttf");font-weight:400;font-style:italic}
+@font-face{font-family:"Constantia";src:url("../../../fonts/constanb.ttf");font-weight:700;font-style:normal}
+@font-face{font-family:"BVP";src:url("../../../fonts/BeVietnamPro-SemiBold.ttf");font-weight:600}
+:root{--blue:#679ABD}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{position:relative;
+  /* Constantia defaults to old-style figures (0 looks like o): brand rule = lining */
+  font-variant-numeric:lining-nums;
+  /* sky - sea line - sand, sampled from BN_CHILL_VOYAGE_LAUNCHING0409.png */
+  background:linear-gradient(180deg,#E5F3FA 0%,#E5F3FA 45%,#BCDAEA 46.7%,#C1DCEA 48%,#D9E4EB 50.7%,#E7EDF0 60%,#E7EBEA 100%)}
+.abs{position:absolute;display:block}
+.sand{left:0;top:684px;width:1080px;height:666px;background:url("../assets/rgt_26ss_chill_voyage__texture__white_sand.webp") center/cover;
+  mix-blend-mode:multiply;opacity:.85;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%);mask-image:linear-gradient(180deg,transparent 0,#000 22%)}
+.ripple{mix-blend-mode:darken;opacity:.5}
+.logo{left:480px;top:45px;width:121px}/* brand logo_placement 4x5: top centre, w 121, top 45 */
+.ribbon{left:221px;top:101px;width:638px;height:59px}
+.tab{left:221px;top:101px;width:638px;height:59px;display:flex;align-items:center;justify-content:center;
+  font:600 32px/1 "BVP";color:#fff;text-transform:uppercase;letter-spacing:0;text-shadow:0 0 7px rgba(102,102,102,.3)}
+.flare{left:162px;top:132px;width:207px;mix-blend-mode:screen}
+.script{left:233px;top:201px;width:623px}
+.sub{left:228px;top:392px;font:italic 400 18px/1.1 "Constantia";color:var(--blue)}
+/* product drop shadow: SKU_1409 nukki linear burn #A0A0A0 70% dist 40 blur 10, halved for standing packs */
+.prod{filter:drop-shadow(0 20px 10px rgba(160,160,160,.55))}
+.cap{font:400 24px/1.25 "Constantia";color:var(--blue);text-align:center;width:300px}
+.cap b{display:block;font-weight:700;font-size:26px}
+.stamp{left:70px;top:950px;width:240px;transform:rotate(-7deg);filter:drop-shadow(0 4px 10px rgba(0,0,0,.12))}
+.postmark{left:205px;top:918px;width:360px;opacity:.9}
+.note{left:575px;top:1095px;width:430px;transform:rotate(2deg)}
+.shell{left:900px;top:930px;width:115px;transform:rotate(14deg)}
+
+html{overflow:hidden;background:#FFFFFF;}
+</style>
+</head>
+<body>
+<div class="abs sand"></div>
+<img class="abs ripple" src="../assets/rgt_26ss_chill_voyage__texture__water_ripple_rings.webp" style="left:150px;top:640px;width:480px" alt="">
+<img class="abs ripple" src="../assets/rgt_26ss_chill_voyage__texture__water_ripple_rings.webp" style="left:560px;top:700px;width:420px" alt="">
+
+<!-- brand master logo (Color on light ground); source banners tint it #679ABD, no such master file -> open -->
+<img class="abs logo" src="../../../brand/assets/brand__logo__logotype_color.webp" alt="hince">
+<img class="abs ribbon" src="../assets/rgt_26ss_chill_voyage__element__tab_ribbon_gradient_blue.webp" alt="">
+<div class="abs tab">Bộ sưu tập hè 2026 · 2 màu mới</div>
+<img class="abs script" src="../assets/rgt_26ss_chill_voyage__lettering__chill_voyage_script_launch_679abd.webp" alt="Chill Voyage">
+<img class="abs flare" src="../assets/rgt_26ss_chill_voyage__element__light_starburst_flare.webp" alt="">
+<p class="abs sub">Làn gió hè mát lành,<br>ánh bạc lấp lánh trên từng con sóng biếc</p>
+
+<img class="abs prod" src="../assets/rgt_26ss_chill_voyage__product__R037_chilling_rose.webp" style="left:228px;top:432px;width:300px" alt="R037 Chilling Rose">
+<img class="abs prod" src="../assets/rgt_26ss_chill_voyage__product__R038_chilling_mauve.webp" style="left:552px;top:432px;width:300px" alt="R038 Chilling Mauve">
+<p class="abs cap" style="left:228px;top:800px">R037<b>Chilling Rose</b></p>
+<p class="abs cap" style="left:552px;top:800px">R038<b>Chilling Mauve</b></p>
+
+<img class="abs stamp" src="../assets/rgt_26ss_chill_voyage__element__stamp_postage_summer_memory_50.webp" alt="">
+<img class="abs postmark" src="../assets/rgt_26ss_chill_voyage__element__stamp_postmark_chill_voyage_june_2026.webp" alt="">
+<img class="abs note" src="../assets/rgt_26ss_chill_voyage__element__paper-label_torn_moment_of_summer.webp" alt="">
+<img class="abs shell" src="../assets/rgt_26ss_chill_voyage__element__sticker_shell_scallop.webp" alt="">
+</body>
+</html>

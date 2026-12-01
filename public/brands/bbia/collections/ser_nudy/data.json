@@ -1,0 +1,929 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "ser_nudy",
+ "name": "Nudy Series",
+ "product_type": "lip pencil + gel eyeliner (series)",
+ "catalog": "BBIA/bbia_nudy_lip_pencil + BBIA/bbia_nudy_slim_eyeliner",
+ "use_when": "Thiết kế chung cho cả series Nudy (chì kẻ viền môi Nudy Lip Pencil + kẻ mắt Nudy Slim Eyeliner) hoặc bài ghép hai dòng; thiết kế riêng một dòng thì đọc LINE.md của nlp / nse.",
+ "aliases": [
+  "Nudy Series",
+  "BBIA Nudy Series",
+  "nudy series",
+  "series Nudy",
+  "bộ Nudy",
+  "Nudy",
+  "nudy collection",
+  "Nudy Lip Pencil",
+  "Nudy Slim Eyeliner",
+  "chì kẻ môi + kẻ mắt nude",
+  "누디 시리즈",
+  "01 Nudy Beige",
+  "02 Nudy Salmon",
+  "03 Nudy Peach",
+  "04 Nudy Pink",
+  "05 Nudy Fig",
+  "06 Nudy Rosy",
+  "07 Nudy Toffee",
+  "01 Nu Charcoal",
+  "02 Nu Mocha",
+  "03 Nu Nutty",
+  "04 Nu Oat",
+  "05 Nu Rose",
+  "06 Nu Mauve",
+  "08 Nu Peach",
+  "09 Nu Vanilla",
+  "Nu Charcoal",
+  "Nu Mocha",
+  "Nu Nutty",
+  "Nu Oat",
+  "Nu Rose",
+  "Nu Mauve",
+  "Nu Peach",
+  "Nu Vanilla",
+  "Nudy Charcoal",
+  "Nudy Vanilla"
+ ],
+ "applies_to_lines": [
+  "nlp",
+  "nse"
+ ],
+ "shades": [
+  {
+   "line": "nlp",
+   "code": "01",
+   "name": "Nudy Beige",
+   "hex": "#D49E84",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[01] (catalog)"
+  },
+  {
+   "line": "nlp",
+   "code": "02",
+   "name": "Nudy Salmon",
+   "hex": "#C78171",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[02] (catalog)"
+  },
+  {
+   "line": "nlp",
+   "code": "03",
+   "name": "Nudy Peach",
+   "hex": "#DB908C",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[03] (catalog)"
+  },
+  {
+   "line": "nlp",
+   "code": "04",
+   "name": "Nudy Pink",
+   "hex": "#DC9A9E",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[04] (catalog)"
+  },
+  {
+   "line": "nlp",
+   "code": "05",
+   "name": "Nudy Fig",
+   "hex": "#C87C73",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[05] (catalog)"
+  },
+  {
+   "line": "nlp",
+   "code": "06",
+   "name": "Nudy Rosy",
+   "hex": "#C87877",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[06] (catalog)"
+  },
+  {
+   "line": "nlp",
+   "code": "07",
+   "name": "Nudy Toffee",
+   "hex": "#B89378",
+   "hex_from": "research/BBIA/bbia_nudy_lip_pencil/facts.json shades[07] (catalog)"
+  },
+  {
+   "line": "nse",
+   "code": "01",
+   "name": "Nu Charcoal",
+   "hex": "#847C79",
+   "hex_from": "research/BBIA/bbia_nudy_slim_eyeliner/facts.json shades[01] (catalog)"
+  },
+  {
+   "line": "nse",
+   "code": "02",
+   "name": "Nu Mocha",
+   "hex": "#84736F",
+   "hex_from": "research/BBIA/bbia_nudy_slim_eyeliner/facts.json shades[02] (catalog)"
+  },
+  {
+   "line": "nse",
+   "code": "03",
+   "name": "Nu Nutty",
+   "hex": "#A58A81",
+   "hex_from": "research/BBIA/bbia_nudy_slim_eyeliner/facts.json shades[03] (catalog)"
+  },
+  {
+   "line": "nse",
+   "code": "04",
+   "name": "Nu Oat",
+   "hex": "#B39787",
+   "hex_from": "research/BBIA/bbia_nudy_slim_eyeliner/facts.json shades[04] (catalog)"
+  },
+  {
+   "line": "nse",
+   "code": "05",
+   "name": "Nu Rose",
+   "hex": "#C0928F",
+   "hex_from": "research/BBIA/bbia_nudy_slim_eyeliner/facts.json shades[05] (catalog)"
+  },
+  {
+   "line": "nse",
+   "code": "06",
+   "name": "Nu Mauve",
+   "hex": "#B28D95",
+   "hex_from": "research/BBIA/bbia_nudy_slim_eyeliner/facts.json shades[06] (catalog)"
+  },
+  {
+   "line": "nse",
+   "code": "08",
+   "name": "Nu Peach",
+   "hex": "#D7A79E",
+   "hex_from": "research/BBIA/bbia_nudy_slim_eyeliner/facts.json shades[08] (catalog)"
+  },
+  {
+   "line": "nse",
+   "code": "09",
+   "name": "Nu Vanilla",
+   "hex": "#ECE2D9",
+   "hex_from": "research/BBIA/bbia_nudy_slim_eyeliner/facts.json shades[09] (catalog)"
+  }
+ ],
+ "story": "Nudy Series là bộ sản phẩm tông nude của BBIA cho môi và mắt: chì kẻ viền môi Nudy Lip Pencil (7 màu) và kẻ mắt gel Nudy Slim Eyeliner (8 màu thuộc series; 07 Nu Fig thuộc Apple Edition). Hai dòng dùng chung một hệ nhìn: nền be hồng nude, logotype 'NUDY' + chữ viết tay ở giữa + tên dòng, thẻ shade có dải màu và nhãn viết tay. Series không có logotype hay KV riêng — tên 'Nudy Series' chỉ xuất hiện trong tên file và catalog.",
+ "mood_keywords": [
+  "tông nude",
+  "Môi & mắt",
+  "hồng be dịu nhẹ",
+  "Nhãn viết tay",
+  "Thân chì phủ mờ",
+  "thẻ màu có dải màu nhận diện",
+  "K-beauty tinh giản"
+ ],
+ "signature": [
+  "Không có KV riêng: series = điểm chung của hai line. Logotype cùng công thức 'NUDY' (Univers Extended đen) + một chữ viết tay ở giữa + tên dòng: 'NUDY LIP PENCIL' (LIP crayon salmon) và 'NUDY Slim EYELINER' (Slim script nét mảnh)",
+  "Nền be hồng nude sáng (#F1E6E0 → #F1DED0), ánh sáng mềm, không bao giờ nền tối",
+  "Thân sản phẩm frosted cùng tông với màu ruột, chữ BBIA trắng dọc thân; chì môi đầu tròn to, kẻ mắt đầu kim siêu mảnh — xếp cạnh nhau theo thứ tự mã",
+  "Thẻ shade: ảnh môi/mắt + dải màu theo shade, tên shade viết tay (font crayon SDBaikzongyulPil) trắng hoặc cùng tông; tag 'BEST' (nlp 02, 05; nse 03, 05)",
+  "Nhãn viết tay salmon/nâu hồng ('POINT 1' / 'Point 1'), headline Univers Extended Bold, ghi chú Chalkduster"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b",
+   "what": "Description Nudy Lip Pencil: hệ type, palette, thẻ shade (xem line nlp)"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de",
+   "what": "Description Nudy Slim Eyeliner (6 artboard, extract của BL2a, chỉ đọc): cùng font crayon cho tên shade, Chalkduster cho dòng dùng, Univers Extended Bold headline màu #A37262"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Lip Pencil/Description/BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_Short_Ver_01.png",
+   "what": "bản vuông 01–04 của chì môi"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Description/BBIA_Nudy_Slim_Eyeliner_Description_Short_Ver_01.png",
+   "what": "bản vuông 01–07 của kẻ mắt: logotype NUDY Slim EYELINER, lưới thẻ mắt 9 màu, Point 3 eye looks"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Lip Pencil/Nukki",
+   "what": "Nukki chì môi mở nắp 01–07"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Nukki",
+   "what": "Nukki kẻ mắt mở nắp 01–06, 08, 09 (07 Nu Fig = Apple Edition, không thuộc series)"
+  },
+  {
+   "file": "research/BBIA/bbia_nudy_lip_pencil/facts.json",
+   "what": "shade nlp + collection Nudy Series"
+  },
+  {
+   "file": "research/BBIA/bbia_nudy_slim_eyeliner/facts.json",
+   "what": "shade nse + collection Nudy Series / Apple Edition"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F1E6E0",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (950,150)",
+   "use": "nền chung series (trên)"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1DED0",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (950,1800)",
+   "use": "nền chung series (dưới)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D48379",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / My First Lip Pencil",
+   "use": "accent phía chì môi (LIP, nhãn viết tay)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#A37262",
+   "from": "BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de / Artboard 2 / Nudy Slim Eyeliner (SVN-UniversExtended-Bold 60)",
+   "use": "accent phía kẻ mắt (headline, chữ nhấn)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#1B1B1B",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / POINT 01 / main_txt",
+   "use": "logotype NUDY, tiêu đề chính, nội dung"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#6C635C",
+   "from": "BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de / Artboard 3 / '01 NUDY CHARCOAL'",
+   "use": "chữ tên shade nse 01"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#8F6E65",
+   "from": "BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de / Artboard 3 / '03 NUDY NUTTY'",
+   "use": "chữ tên shade nse 03"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#B77E85",
+   "from": "BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de / Artboard 5 / GROUP 2 / '06 Nudy Mauve'",
+   "use": "chữ tên shade nse 06"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E6D1C0",
+   "from": "BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de / Artboard 5 / GROUP 2 / '09 Nudy Vanilla'",
+   "use": "chữ tên shade nse 09 (chỉ trên nền tối/ảnh)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#AF8273",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Description/BBIA_Nudy_Slim_Eyeliner_Description_Short_Ver_01.png (280–398, 75–175) median nét chữ 'Slim'",
+   "use": "chữ ký 'Slim' trong logotype kẻ mắt"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nền giấy dòng sản phẩm",
+   "stops": [
+    [
+     "#F1E6E0",
+     0
+    ],
+    [
+     "#F5EBE2",
+     50
+    ],
+    [
+     "#F1DED0",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / preview.jpg (950,150) (950,1000) (950,1800)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Từ khóa dòng sản phẩm (NUDY …)",
+   "font_original": "UniversLTStd-Ex / SVN-UniversExtended",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 103,
+   "tracking": -25,
+   "leading": 1.16,
+   "case": "upper",
+   "color": "#1B1B1B",
+   "effects": "logotype line ưu tiên dùng PNG; chữ 'Nudy Series' (tên catalog) gõ bằng font này khi cần tiêu đề chung",
+   "sample": "NUDY LIP PENCIL",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 제품소개 / main_txt"
+  },
+  {
+   "role": "Tên màu (chữ viết tay)",
+   "font_original": "SDBaikzongyulPil-cBd",
+   "font_kit": "FC DK Cool Crayon Regular",
+   "font_kit_file": "fonts/FC-DK-Cool-Crayon.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "nlp: trắng trên dải màu; nse: màu theo shade trên nền sáng",
+   "sample": "01 NUDY BEIGE",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / POINT 02 / 01 / txt; BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de / Artboard 3 / 01 NUDY CHARCOAL"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 0.9,
+   "case": "sentence",
+   "color": "#1B1B1B",
+   "effects": "nse dùng tracking -50 và màu #A37262 cho tên dòng",
+   "sample": "Đa dạng sắc độ nude\rtiệp màu da",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / POINT 02 / main_txt"
+  },
+  {
+   "role": "body",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -30,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "nse: chữ nhấn trong câu đổi #A37262",
+   "sample": "Tôn vinh đường nét sẵn có, định hình dáng",
+   "from": "BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de / Artboard 1 (30 px @1000)"
+  },
+  {
+   "role": "Ghi chú viết tay / hướng dẫn sử dụng",
+   "font_original": "MJChalkduster-Regular",
+   "font_kit": "Pecita Book",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#A37262",
+   "effects": "ghi chú nhỏ, dòng chấm '…… Kẻ mắt' ở nse",
+   "sample": "7 màu / 0.5g",
+   "from": "BBIA_Nudy_Lip_Pencil_Nudy_Series_Description_VIE_92fa3b / 인트로 / 상단박스; BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de / Artboard 2 (MJChalkduster 12)"
+  },
+  {
+   "role": "Tên dòng sản phẩm (tên danh mục)",
+   "font_original": "none in sources (no series logotype)",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 72,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#1B1B1B",
+   "effects": "chỉ dùng khi bài cần tên chung; dựng theo font của chữ NUDY (không có mẫu HQ)",
+   "sample": "Nudy Series",
+   "from": "research/BBIA/bbia_nudy_lip_pencil/facts.json collections (tên); kiểu chữ theo 92fa3b / 제품소개 / main_txt"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "nudy_lip_pencil",
+   "text": "NUDY LIP PENCIL",
+   "desc": "Logotype chì môi: NUDY / PENCIL sans extended đen, LIP viết tay bút sáp salmon #D48379 cao hơn.",
+   "asset": "assets/ser_nudy__lettering__nudy_lip_pencil.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (UniversLTStd-Ex + nét sáp)",
+   "recipe": "Xem lettering nudy_lip_pencil của dòng nlp.",
+   "ai_prompt": "Wordmark 'NUDY LIP PENCIL', black wide extended caps with a hand-drawn salmon crayon 'LIP' in the middle, transparent background",
+   "when": "bài series: đặt cặp với logotype kẻ mắt, cùng chiều rộng",
+   "dont": [
+    "không gõ lại bằng font"
+   ],
+   "svg": "assets/ser_nudy__lettering__nudy_lip_pencil.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 10 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  },
+  {
+   "id": "nudy_slim_eyeliner",
+   "text": "NUDY Slim EYELINER",
+   "desc": "Logotype kẻ mắt: NUDY / EYELINER sans extended đen, 'Slim' là chữ ký viết tay nét mảnh màu nâu hồng #AF8273 đặt giữa, cao gần gấp đôi caps, nét đuôi tràn xuống dưới baseline (xem ref heroes).",
+   "asset": null,
+   "variants": [],
+   "font_original": "custom lettering (Univers Extended + thin monoline script), Artboard 1 của 9300de đã gộp thành pixel",
+   "recipe": "NUDY / EYELINER: SVN-Univers Extended Regular caps #1B1B1B tracking -25; 'Slim': chữ viết tay nét mảnh (gần nhất trong kit: DFVN Pecita) màu #AF8273, cao ~1.8× caps, baseline hạ 10%, đè nhẹ lên khoảng giữa NUDY và EYELINER. Ưu tiên PNG từ line nse khi có",
+   "ai_prompt": "Wordmark 'NUDY Slim EYELINER': black wide extended caps 'NUDY' and 'EYELINER' with a thin elegant handwritten 'Slim' in pale rosy-beige between them, transparent background",
+   "when": "bài series",
+   "dont": [
+    "không dùng crayon cho 'Slim' (đó là kiểu của LIP)"
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "tag_best",
+   "name": "Thẻ BEST",
+   "type": "sticker",
+   "asset": "assets/ser_nudy__element__tag_best.webp",
+   "desc": "Mẩu giấy kem nghiêng chữ BEST salmon (từ nlp); nse dùng tag BEST dọc cạnh thẻ mắt.",
+   "spec": "118×73 @1000; chỉ cho nlp 02, 05 và nse 03, 05 theo Description",
+   "when": "đánh dấu shade bán chạy",
+   "placement": "góc thẻ shade",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "torn_paper_edge",
+   "name": "Mép giấy xé",
+   "type": "divider",
+   "asset": "assets/ser_nudy__element__torn_paper_edge.webp",
+   "desc": "Dải giấy xé ngang (từ nlp).",
+   "spec": "1190×82 @1000, tràn hai mép",
+   "when": "chia vùng",
+   "placement": "ngang",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "grid_paper",
+   "name": "Giấy kẻ ô",
+   "type": "texture",
+   "asset": "assets/ser_nudy__texture__grid_paper_tile.webp",
+   "desc": "Giấy kẻ ô mờ (từ nlp).",
+   "spec": "Ô lặp 996 px, opacity 0.45–0.56, chế độ hòa trộn Darken",
+   "when": "nền",
+   "placement": "Tràn viền toàn khung",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_pair_row",
+   "name": "Hàng sản phẩm hai dòng",
+   "type": "shape",
+   "asset": "assets/ser_nudy__element__spec_product_pair_row.webp",
+   "desc": "Chì môi (thân to, đầu tròn) và kẻ mắt (thân mảnh, đầu kim) đứng thành hàng theo mã, mỗi dòng một nhóm.",
+   "spec": "@1080: chì môi rộng 44–52 px, kẻ mắt rộng 35–42 px (tỉ lệ 152:121 theo Nukki cùng chiều cao); khoảng cách 92–104 px; nghiêng xen kẽ ±3°",
+   "when": "bài giới thiệu series",
+   "placement": "nhóm môi trái/trên, mắt phải/dưới",
+   "svg": "assets/ser_nudy__element__spec_product_pair_row.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_liner_taper",
+   "name": "Thước mô phỏng độ mảnh nét (NUDY SERIES)",
+   "type": "shape",
+   "asset": "assets/ser_nudy__element__kit_liner_taper.webp",
+   "svg": "assets/ser_nudy__element__kit_liner_taper.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đồ họa 2 đường vuốt nhọn sạch gọn minh hoạ độ mảnh đầu bút/chì.",
+   "spec": "Nền trắng 1 px, tương phản cao.",
+   "when": "Giải thích kích cỡ đầu nét trên ảnh thông số kỹ thuật",
+   "placement": "Vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (NUDY SERIES)",
+   "type": "bar",
+   "asset": "assets/ser_nudy__element__kit_shade_index_bar.webp",
+   "svg": "assets/ser_nudy__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu chuẩn BBIA kèm viên swatch giúp phân biệt rõ từng sắc độ.",
+   "spec": "Khung mảnh 1.2 px góc vuông 0 px.",
+   "when": "Chú thích mã màu trên ảnh swatch tay / mắt",
+   "placement": "Chân ảnh swatch ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "feed_series_pair",
+   "name": "Feed 4:5 — hai dòng cạnh nhau",
+   "format": "4x5",
+   "ref": "refs/ser_nudy__ref__heroes_lip_pencil_vs_slim_eyeliner.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.0275,
+     "y": 0.04,
+     "w": 0.0425,
+     "h": 0.04,
+     "px": [
+      44,
+      32,
+      68,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA góc trên trái"
+    },
+    {
+     "name": "Logo 2",
+     "x": 0.5075,
+     "y": 0.04,
+     "w": 0.065,
+     "h": 0.03,
+     "px": [
+      812,
+      32,
+      104,
+      24
+     ],
+     "grid_cols": "col 7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA bên phải"
+    },
+    {
+     "name": "Tên series sản phẩm",
+     "x": 0.07,
+     "y": 0.03,
+     "w": 0.3575,
+     "h": 0.18,
+     "px": [
+      112,
+      24,
+      572,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "My First Lip Pencil / NUDY LIP PENCIL"
+    },
+    {
+     "name": "Tiêu đề dòng sản phẩm 2",
+     "x": 0.5075,
+     "y": 0.08,
+     "w": 0.385,
+     "h": 0.09,
+     "px": [
+      812,
+      64,
+      616,
+      72
+     ],
+     "grid_cols": "col 7–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "NUDY Slim EYELINER"
+    },
+    {
+     "name": "câu tuyên ngôn (statement)",
+     "x": 0.5075,
+     "y": 0.18,
+     "w": 0.305,
+     "h": 0.03,
+     "px": [
+      812,
+      144,
+      488,
+      24
+     ],
+     "grid_cols": "col 7–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Kẻ mắt siêu mảnh tone Nude tự nhiên",
+     "layer_note": "L3 đặt trên: eye group (L2)"
+    },
+    {
+     "name": "huy hiệu (badge)",
+     "x": 0.5075,
+     "y": 0.23,
+     "w": 0.08,
+     "h": 0.06,
+     "px": [
+      812,
+      184,
+      128,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Tem chứng nhận EVE VEGAN",
+     "layer_note": "L4 đặt trên: eye group (L2)"
+    },
+    {
+     "name": "Nhóm ảnh môi",
+     "x": 0.05,
+     "y": 0.28,
+     "w": 0.41,
+     "h": 0.64,
+     "px": [
+      80,
+      224,
+      656,
+      512
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "7 cây chì môi Nudy Lip Pencil bên trái"
+    },
+    {
+     "name": "Nhóm ảnh mắt",
+     "x": 0.55,
+     "y": 0.2,
+     "w": 0.45,
+     "h": 0.71,
+     "px": [
+      880,
+      160,
+      720,
+      568
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "8 cây kẻ mắt Nudy Slim Eyeliner xếp quạt bên phải"
+    }
+   ],
+   "rules": [
+    "Hai nhóm cùng chiều cao",
+    "Thứ tự mã trái sang phải",
+    "Không trộn shade hai dòng trong một hàng"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail_wide",
+    "canvas": [
+     1600,
+     800
+    ],
+    "columns": 12,
+    "col_width": 104,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 44,
+     "bottom": 48,
+     "left": 44
+    },
+    "baseline": 8,
+    "safe_zone": [
+     44,
+     48,
+     1556,
+     752
+    ]
+   },
+   "ref_size": [
+    1600,
+    796
+   ]
+  },
+  {
+   "id": "story_series_stack",
+   "name": "Story 9:16 — hai hàng",
+   "format": "9x16",
+   "ref": "refs/ser_nudy__ref__shade_cards_lip_vs_eye.webp",
+   "zones": [
+    {
+     "name": "Hàng ảnh môi",
+     "x": 0.0275,
+     "y": 0.0,
+     "w": 0.145,
+     "h": 0.96,
+     "px": [
+      44,
+      0,
+      232,
+      768
+     ],
+     "grid_cols": "col 1–2",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cột 7 swatch môi + nét vẽ + đầu chì bên trái"
+    },
+    {
+     "name": "Người mẫu 1",
+     "x": 0.1725,
+     "y": 0.0,
+     "w": 0.32,
+     "h": 0.82,
+     "px": [
+      276,
+      0,
+      512,
+      656
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh mẫu cầm chì môi bên trái"
+    },
+    {
+     "name": "Logo + Tiêu đề",
+     "x": 0.23,
+     "y": 0.84,
+     "w": 0.24,
+     "h": 0.11,
+     "px": [
+      368,
+      672,
+      384,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "NUDY LIP PENCIL / 7 màu / 0.5g"
+    },
+    {
+     "name": "Hàng ảnh mắt",
+     "x": 0.5075,
+     "y": 0.05,
+     "w": 0.2025,
+     "h": 0.91,
+     "px": [
+      812,
+      40,
+      324,
+      728
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Lưới 2 cột 9 ảnh swatch mắt 01–09"
+    },
+    {
+     "name": "Người mẫu 2",
+     "x": 0.71,
+     "y": 0.0,
+     "w": 0.29,
+     "h": 0.68,
+     "px": [
+      1136,
+      0,
+      464,
+      544
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh mẫu cầm kẻ mắt bên phải"
+    },
+    {
+     "name": "mặt nền (floor)",
+     "x": 0.7325,
+     "y": 0.73,
+     "w": 0.2675,
+     "h": 0.19,
+     "px": [
+      1172,
+      584,
+      428,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Point 1 / 9 sắc độ của dải màu nude + mô tả"
+    }
+   ],
+   "rules": [
+    "Chữ và sản phẩm chính trong x 120–888, y 288–1248"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail_wide",
+    "canvas": [
+     1600,
+     800
+    ],
+    "columns": 12,
+    "col_width": 104,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 44,
+     "bottom": 48,
+     "left": 44
+    },
+    "baseline": 8,
+    "safe_zone": [
+     44,
+     48,
+     1556,
+     752
+    ]
+   },
+   "ref_size": [
+    1600,
+    796
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki mở nắp của cả hai dòng, đứng thẳng, cùng chiều cao; không đổi màu thân",
+  "model": "cùng một model makeup nude (môi viền + mắt kẻ nude)",
+  "background": "be hồng nude sáng, giấy kẻ ô",
+  "light": "mềm, ấm",
+  "props": "giấy note, polaroid, kẹp (bên chì môi)"
+ },
+ "copy_voice": "VN ngắn, nhẹ nhàng, nhấn 'nude', 'tự nhiên', 'tiệp màu da'; giữ EN cho tên dòng và shade.",
+ "do": [
+  "Giữ hai logotype cùng chiều rộng khi đặt cạnh nhau",
+  "Tên shade đúng facts: chì môi 'Nudy …', kẻ mắt 'Nu …'",
+  "Bỏ 07 Nu Fig khỏi bài series (Apple Edition)"
+ ],
+ "dont": [
+  "Không tạo logotype 'Nudy Series' giả dạng vẽ tay — HQ chưa có",
+  "Không dùng nền tối",
+  "Không ghép shade chì môi và kẻ mắt cùng mã như một cặp khi HQ chưa ghép"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ser_nudy__ref__heroes_lip_pencil_vs_slim_eyeliner.webp",
+   "shows": "hero 1:1 hai dòng: cùng công thức logotype NUDY + chữ viết tay + tên dòng"
+  },
+  {
+   "file": "refs/ser_nudy__ref__shade_cards_lip_vs_eye.webp",
+   "shows": "thẻ shade hai dòng: dải màu, tag BEST, model"
+  },
+  {
+   "file": "refs/ser_nudy__ref__point_pages_lip_vs_eye.webp",
+   "shows": "trang Point: nhãn viết tay + headline Univers Bold"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering nudy_lip_pencil",
+    "element product_pair_row",
+    "element grid_paper",
+    "element torn_paper_edge",
+    "products nlp 01–07 + nse 01–06, 08, 09",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering nudy_lip_pencil",
+    "element product_pair_row",
+    "element grid_paper",
+    "element torn_paper_edge",
+    "products nlp + nse",
+    "brand logo black"
+   ]
+  }
+ ],
+ "campaign_lettering_rule": "Tên dòng, tên series và tên màu luôn viết đúng theo catalog TSV (BBIA_PRODUCT_INFO.tsv); lettering chiến dịch chỉ dùng cho bài thuộc chiến dịch đó (quyết định B8).",
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "HQ không có KV/logotype riêng cho 'Nudy Series'; tiêu đề chung đang dựng bằng SVN-Univers Extended — xác nhận có dùng tên series trên ấn phẩm không.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Description kẻ mắt ghi tên shade là 'NUDY CHARCOAL', '06 Nudy Mauve', '09 Nudy Vanilla', còn catalog là 'Nu Charcoal'… — dùng tên nào trên thiết kế mới? (đang theo catalog)",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Logotype 'NUDY Slim EYELINER' trong 9300de là pixel đã gộp; chưa có PNG sạch (line nse của BL2a có thể cắt).",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font 'Slim' gốc chưa xác định; SDBaikzongyulPil/MJChalkduster thay bằng FC DK Cool Crayon/DFVN Pecita.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Nudy Series): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Không có KV riêng: series = điểm chung của hai line. Logotype cùng công thức 'NUDY' (Univers Extended đen) + m.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #D48379 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Nudy Series): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Nudy Series): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Nudy Series): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

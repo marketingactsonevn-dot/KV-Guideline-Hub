@@ -1,0 +1,921 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "mewl_pink_reason",
+ "name": "Pink Reason",
+ "product_type": "lip tint (son tint bóng Water Liquid Glow, vỏ hồng, 4ml)",
+ "catalog": "hince/hince_mood_enhancer_water_liquid_glow",
+ "use_when": "Thiết kế ảnh/video cho hince Water Liquid Glow bản Pink Reason (vỏ hồng be, 3 màu W0011 Blushed, W0012 Cherished, W0013 Addicted, lettering PINK REASONS, #Dayglow · Fresh · Fit · Free); màu vỏ trắng W001–W009 dùng mewl / mewl_the_beginning.",
+ "aliases": [
+  "Pink Reason",
+  "Pink Reasons",
+  "PINK REASONS",
+  "hince Pink Reason",
+  "Pink Reason Collection",
+  "Water Liquid Glow Pink Reason",
+  "Water Glow Pink Reason",
+  "Mood Enhancer Water Liquid Glow Pink Reason",
+  "son tint vỏ hồng hince",
+  "son hince vỏ hồng",
+  "New Pink Package",
+  "pink reson",
+  "pinkreason",
+  "#Dayglow",
+  "Dayglow",
+  "Fresh",
+  "Fit",
+  "Free",
+  "Fresh Fit Free",
+  "W0011",
+  "Blushed",
+  "W0011 Blushed",
+  "W0012",
+  "Cherished",
+  "W0012 Cherished",
+  "W0013",
+  "Addicted",
+  "W0013 Addicted",
+  "W0013 addicted",
+  "W011",
+  "W012",
+  "W013",
+  "Be hồng trung tính",
+  "Hồng tự nhiên",
+  "Hồng đỏ san hô"
+ ],
+ "applies_to_lines": [
+  "mewl"
+ ],
+ "shades": [
+  {
+   "line": "mewl",
+   "code": "W0011",
+   "name": "Blushed",
+   "hex": "#D96B64",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "label_color": "#CE6561",
+   "vn": "Be hồng trung tính"
+  },
+  {
+   "line": "mewl",
+   "code": "W0012",
+   "name": "Cherished",
+   "hex": "#C5495A",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "label_color": "#C94654",
+   "vn": "Hồng tự nhiên"
+  },
+  {
+   "line": "mewl",
+   "code": "W0013",
+   "name": "Addicted",
+   "hex": "#E2635F",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "label_color": "#D75A58",
+   "vn": "Hồng đỏ san hô"
+  }
+ ],
+ "shades_note": "label_color = màu chữ tên màu trên trang bảng màu (iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_07_b4fb57, layers 'W0011 Blushed' …). vn = mô tả màu trong PSD 05/07 và TSV. Trang gốc viết 'W0013 addicted' chữ thường — dùng 'Addicted' như facts.json.",
+ "story": "Pink Reason là 3 màu hồng mới của Water Liquid Glow trong vỏ hồng be ('New Pink Package'): sắc hồng tươi cho làn môi bóng nước hằng ngày, kể qua 3 lý do Fresh · Fit · Free và hashtag #Dayglow. Trang dựng trên ảnh macro môi bóng, nền hồng phấn, chữ serif nghiêng hồng.",
+ "mood_keywords": [
+  "hồng tươi",
+  "bóng nước",
+  "ban ngày",
+  "nữ tính",
+  "serif nghiêng",
+  "hồng phấn",
+  "macro môi",
+  "Fresh Fit Free"
+ ],
+ "signature": [
+  "Lettering 'PINK REASONS' chữ HOA hẹp cao màu hồng #C67987 với dòng nhỏ 'WATER LIQUID GLOW', đặt dưới trái trên ảnh macro môi.",
+  "Chữ serif nghiêng hồng (#Dayglow, Fresh, Fit, Free) làm nhãn cho từng lý do — mỗi chữ là một PNG lettering.",
+  "Vỏ hồng be #E8C4B6 với viền vàng hồng, luôn có thể đặt cạnh vỏ trắng #EDECE8 của bản thường để kể 'gói mới'.",
+  "Trang BẢNG MÀU nền hồng #F1C8D0: tiêu đề serif xám 'BẢNG MÀU', lưới ô môi có dải tên, 3 màu mới gắn huy hiệu tròn đỏ 'New'.",
+  "Nhãn màu dạng 'W0011 Blushed' Constantia màu son + mô tả Kinto nhỏ cùng màu."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/",
+   "what": "trang Pink Reasons VN 01–09 (JPG): cover PINK REASONS, #Dayglow/Fresh/Fit/Free, New Pink Package, bảng màu"
+  },
+  {
+   "file": "research/_psd/hince/iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_03_8294f0",
+   "what": "'Điểm khác biệt?' Merriweather + thân chữ Kinto (1000×2710)"
+  },
+  {
+   "file": "research/_psd/hince/iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_05_3009bc",
+   "what": "'Thiết kế vỏ son ấn tượng' Merriweather-Italic, mô tả 3 màu (1000×3290)"
+  },
+  {
+   "file": "research/_psd/hince/iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_07_b4fb57",
+   "what": "bảng màu: tiêu đề, nhãn màu, màu chữ (800×854)"
+  },
+  {
+   "file": "research/_psd/hince/iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_08_820311",
+   "what": "'Cải thiện tâm trạng của bạn qua từng sắc' + 4 dòng mô tả"
+  },
+  {
+   "file": "research/_psd/hince/iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_09_4af988",
+   "what": "colour map: trục Sáng/Tối/Lạnh/Ấm"
+  },
+  {
+   "file": "research/_psd/hince/iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_02_3b2f5b",
+   "what": "lineup vỏ trắng + vỏ hồng, thân chữ"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Nukki/",
+   "what": "cut-out W0011–W0013 + texture"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F1C8D0",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_07_b4fb57 / preview.jpg ground",
+   "use": "nền trang bảng màu"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFEFF2",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_09_4af988 / preview.jpg grid paper ground",
+   "use": "nền hồng rất nhạt (colour map)"
+  },
+  {
+   "role": "nền",
+   "hex": "#EBD5D8",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_05_3009bc / preview.jpg swatch ground",
+   "use": "nền ô swatch hồng xám"
+  },
+  {
+   "role": "nền",
+   "hex": "#F9F9FB",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_05_3009bc / preview.jpg package ground",
+   "use": "nền ảnh vỏ son"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#C67987",
+   "from": "Description/…Pink_Reasons_VN_01.jpg keyed 'PINK REASONS' (box 110,612–690,775)",
+   "use": "lettering PINK REASONS"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#C76F7F",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_03_8294f0 / Điểm khác biệt?",
+   "use": "tiêu đề serif hồng"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#C67180",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_05_3009bc / Thiết kế vỏ son ấn tượng",
+   "use": "tiêu đề serif nghiêng"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#878686",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_07_b4fb57 / bảng màu",
+   "use": "tiêu đề BẢNG MÀU xám"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5C5C5C",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_03_8294f0 / Kết cấu son Water Glow Liquid Lip với kh…",
+   "use": "thân chữ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#393939",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_03_8294f0 / Kết cấu son cấp ẩm, tạo cảm giác thoải m…",
+   "use": "câu nhấn đậm"
+  },
+  {
+   "role": "chữ",
+   "hex": "#83797A",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_08_820311 / Cải thiện tâm trạng của bạn qua từng sắc",
+   "use": "tiêu đề + chữ trang mood"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C92C3C",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_07_b4fb57 / 3 màu mới thuần chay",
+   "use": "dòng nhấn đỏ nhỏ (không kèm chữ 'thuần chay' trong template)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E17F87",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_09_4af988 / Sáng",
+   "use": "nhãn trục colour map"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#CA5866",
+   "from": "Description/…Pink_Reasons_VN_07.jpg New badge median",
+   "use": "huy hiệu tròn 'New'"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CE6561",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_07_b4fb57 / W0011 Blushed",
+   "use": "nhãn W0011"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C94654",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_07_b4fb57 / W0012 Cherished",
+   "use": "nhãn W0012"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D75A58",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_07_b4fb57 / W0013 addicted",
+   "use": "nhãn W0013"
+  },
+  {
+   "role": "bao bì sản phẩm",
+   "hex": "#E8C4B6",
+   "from": "assets/mewl_pink_reason__product__W0012_cherished.png tube body median",
+   "use": "vỏ hồng be (tham chiếu)"
+  },
+  {
+   "role": "bao bì sản phẩm",
+   "hex": "#EDECE8",
+   "from": "lines/mewl assets/mewl__product__W001_new_allure.png tube body median",
+   "use": "vỏ trắng bản thường (so sánh)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "pink_paper",
+   "stops": [
+    [
+     "#FFEFF2",
+     0
+    ],
+    [
+     "#F1C8D0",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "09_4af988 ground #FFEFF2 + 07_b4fb57 ground #F1C8D0",
+   "use": "nền full frame: nhạt trên (chữ tối), hồng dưới (sản phẩm)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54.8,
+   "tracking": -50,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#C76F7F",
+   "effects": "căn giữa",
+   "sample": "Điểm khác biệt?",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_03_8294f0 / Điểm khác biệt? (50.7 px @1000)"
+  },
+  {
+   "role": "Tiêu đề mục (in nghiêng)",
+   "font_original": "Merriweather-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 73.5,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#C67180",
+   "effects": "căn giữa",
+   "sample": "Thiết kế vỏ son ấn tượng",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_05_3009bc / Thiết kế vỏ son ấn tượng (68.1 px @1000)"
+  },
+  {
+   "role": "Tiêu đề bảng màu / biểu đồ",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#878686",
+   "effects": "căn giữa",
+   "sample": "BẢNG MÀU",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_07_b4fb57 / bảng màu (48 px @800, caps)"
+  },
+  {
+   "role": "body",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular (latin-vi)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": -50,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#5C5C5C",
+   "effects": "câu nhấn dùng KintoSans-Bold #393939 (kit NotoSansCJKkr-Bold.otf)",
+   "sample": "Kết cấu son cấp ẩm, tạo cảm giác thoải mái",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_03_8294f0 / Kết cấu son Water Glow Liquid Lip với kh… (24 px @1000)"
+  },
+  {
+   "role": "tiêu đề phụ (sub-headline)",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular (latin-vi)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -25,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#7B605C",
+   "effects": "dòng phụ dưới tiêu đề nghiêng",
+   "sample": "Màu hồng tươi mới",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_05_3009bc / Màu hồng tươi mới (30 px @1000)"
+  },
+  {
+   "role": "nhãn màu (shade)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20.7,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#CE6561",
+   "effects": "màu = label_color của màu; dưới là mô tả Kinto 18.4 px cùng màu; trên feed có thể phóng ×1.6",
+   "sample": "W0011 Blushed",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_07_b4fb57 / W0011 Blushed (15.3 px @800)"
+  },
+  {
+   "role": "Mô tả nhãn màu",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular (latin-vi)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 18.4,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#CE6561",
+   "effects": "cùng màu nhãn",
+   "sample": "Be hồng trung tính",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_07_b4fb57 / Be hồng trung tính (13.6 px @800)"
+  },
+  {
+   "role": "Tiêu đề mood (in hoa)",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.6,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#83797A",
+   "effects": "căn giữa",
+   "sample": "CẢI THIỆN TÂM TRẠNG CỦA BẠN QUA TỪNG SẮC MÀU",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_08_820311 / Cải thiện tâm trạng của bạn qua từng sắc (27.1 px @800)"
+  },
+  {
+   "role": "Trục bản đồ màu",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24.3,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#E17F87",
+   "effects": "ở 4 đầu trục",
+   "sample": "Sáng",
+   "from": "iquid_Glow_Pink_Reason_Description_VIE_Pink_Reasons_VN_Pink_Reasons_09_4af988 / Sáng (18 px @800)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "pink_reasons",
+   "text": "PINK REASONS / WATER LIQUID GLOW",
+   "desc": "Chữ HOA sans condensed cao hẹp màu hồng #C67987, dòng phụ 'WATER LIQUID GLOW' nhỏ căn phải bên dưới.",
+   "asset": "assets/mewl_pink_reason__lettering__pink_reasons.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (ảnh bìa JPG)",
+   "recipe": "Condensed sans HOA (độ rộng chữ ≈ 0.45 chiều cao), tracking 0, #C67987; dòng phụ cùng màu 0.17× cỡ, căn phải.",
+   "ai_prompt": "Tall condensed uppercase sans lettering 'PINK REASONS' in soft dusty pink, with a small 'WATER LIQUID GLOW' caption below right, minimal beauty campaign type, transparent background",
+   "when": "cover, hero; rộng 0.45–0.6 W",
+   "dont": [
+    "không đặt trên nền hồng đậm (chìm)",
+    "không đổi màu"
+   ],
+   "from": "Description/…Pink_Reasons_VN_01.jpg box (110,612)-(690,775) keyed (#C67987)",
+   "svg": "assets/mewl_pink_reason__lettering__pink_reasons.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#C67987), 15 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "hashtag_dayglow",
+   "text": "#Dayglow",
+   "desc": "Serif nghiêng hồng #C26A7A.",
+   "asset": "assets/mewl_pink_reason__lettering__hashtag_dayglow.webp",
+   "variants": [],
+   "font_original": "Merriweather-Italic (ảnh)",
+   "recipe": "Constantia Italic, #C26A7A, cỡ ≈ 1.3× tiêu đề section.",
+   "ai_prompt": "The hashtag '#Dayglow' in elegant pink italic serif, transparent background",
+   "when": "trên khối 3 lý do",
+   "dont": [
+    "không gõ thêm hashtag khác bằng PNG này"
+   ],
+   "from": "Description/…Pink_Reasons_VN_02.jpg (crop from y 318)",
+   "svg": "assets/mewl_pink_reason__lettering__hashtag_dayglow.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#C26A7A), 9 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "fresh",
+   "text": "Fresh",
+   "desc": "Serif nghiêng hồng #C46C7C.",
+   "asset": "assets/mewl_pink_reason__lettering__fresh.webp",
+   "variants": [
+    "assets/mewl_pink_reason__lettering__fit.webp",
+    "assets/mewl_pink_reason__lettering__free.webp"
+   ],
+   "font_original": "Merriweather-Italic (ảnh)",
+   "recipe": "Constantia Italic #C46C7C (Fit #C66E7F, Free #C56D7D).",
+   "ai_prompt": "The word 'Fresh' in pink italic serif, transparent background",
+   "when": "nhãn lý do Fresh / Fit / Free",
+   "dont": [
+    "không dùng riêng lẻ ngoài bộ 3"
+   ],
+   "from": "Description/…Pink_Reasons_VN_02.jpg (Fresh/Fit) + _05.jpg (Free) keyed",
+   "svg": "assets/mewl_pink_reason__lettering__fresh.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#C46C7C), 5 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/mewl_pink_reason__lettering__fit.svg",
+    "assets/mewl_pink_reason__lettering__free.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "badge_new",
+   "name": "Huy hiệu New (+Vegan)",
+   "type": "badge",
+   "asset": "assets/mewl_pink_reason__element__badge_new_vegan.webp",
+   "desc": "Hình tròn đỏ hồng #CA5866 chữ 'New' serif nghiêng trắng, cạnh hình tròn trắng logo Vegan.",
+   "spec": "PNG 200×106 (2 hình tròn, mỗi cái ≈ 96 px); chỉ dùng nửa trái 'New' (crop CSS 100 px) trừ khi chủ duyệt chứng nhận Vegan",
+   "when": "đánh dấu 3 màu mới W0011–W0013",
+   "placement": "góc trên ô màu / trên tên màu",
+   "from": "Description/…Pink_Reasons_VN_07.jpg circles (231,607) r23.6 + (277.6,607) r24 @800, ×2",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_pink_pair",
+   "name": "Vỏ hồng + cọ",
+   "type": "card",
+   "asset": "assets/mewl_pink_reason__product__W0012_cherished.webp",
+   "desc": "Cut-out vỏ hồng be + cọ (W0011/W0012/W0013).",
+   "spec": "PNG 944×1800",
+   "when": "mọi bài",
+   "placement": "giữa",
+   "from": "Nukki/…w0012-cherished…product…png",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_smear",
+   "name": "Vệt son hồng",
+   "type": "texture",
+   "asset": "assets/mewl_pink_reason__texture__smear_W0012_cherished.webp",
+   "desc": "Vệt son bóng của từng màu (W0011 940×1200, W0012 1200×1025, W0013 1200×937).",
+   "spec": "PNG trong suốt; mép phải W0012 có vệt mờ gốc — đặt mép đó ra ngoài khung hoặc dưới sản phẩm",
+   "when": "trang trí",
+   "placement": "sau/dưới sản phẩm",
+   "from": "Nukki/…texture…png",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_tile_band",
+   "name": "Ô môi + dải tên",
+   "type": "card",
+   "asset": "assets/mewl_pink_reason__element__spec_shade_tile_band.webp",
+   "desc": "Ô lip macro với dải màu đáy, tên màu Constantia trắng.",
+   "spec": "dải tên New Allure #C06066, Classical #9C081E (bản thường); 3 màu mới gắn badge_new",
+   "when": "trang BẢNG MÀU",
+   "placement": "lưới 4 cột",
+   "from": "Description/…Pink_Reasons_VN_07.jpg",
+   "svg": "assets/mewl_pink_reason__element__spec_shade_tile_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_jelly_pill",
+   "name": "Pill bóng 3D chuẩn dòng (PINK REASON)",
+   "type": "pill",
+   "asset": "assets/mewl_pink_reason__element__kit_jelly_pill.webp",
+   "svg": "assets/mewl_pink_reason__element__kit_jelly_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Pill bóng 3D thanh lịch chuẩn dòng Raw Glow / Water Liquid Glow HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (PINK REASON)",
+   "type": "pill",
+   "asset": "assets/mewl_pink_reason__element__kit_shade_pill.webp",
+   "svg": "assets/mewl_pink_reason__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "cover_lip_macro",
+   "name": "Cover: macro môi + PINK REASONS",
+   "format": "9x16",
+   "ref": "refs/mewl_pink_reason__ref__cover_pink_reasons.webp",
+   "zones": [
+    {
+     "name": "ảnh cận môi (macro)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh macro môi đánh màu Pink Reason"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.1222,
+     "y": 0.7704,
+     "w": 0.7556,
+     "h": 0.2,
+     "px": [
+      132,
+      832,
+      816,
+      216
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering pink_reasons",
+     "layer_note": "L3 đặt trên: lip macro (L0)"
+    }
+   ],
+   "rules": [
+    "lettering trên vùng da sáng, không đè môi"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "three_reasons",
+   "name": "#Dayglow + Fresh / Fit / Free",
+   "format": "4x5",
+   "ref": "refs/mewl_pink_reason__ref__dayglow_fresh_fit.webp",
+   "zones": [
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.304,
+     "y": 0.0295,
+     "w": 0.4,
+     "h": 0.0295,
+     "px": [
+      304,
+      80,
+      400,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "section title 'Điểm khác biệt?'"
+    },
+    {
+     "name": "Hashtag",
+     "x": 0.304,
+     "y": 0.0708,
+     "w": 0.4,
+     "h": 0.0501,
+     "px": [
+      304,
+      192,
+      400,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "lettering hashtag_dayglow"
+    },
+    {
+     "name": "các ảnh",
+     "x": 0.0,
+     "y": 0.2006,
+     "w": 1.0,
+     "h": 0.2507,
+     "px": [
+      0,
+      544,
+      1000,
+      680
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "3 ảnh mẫu với nhãn Fresh / Fit / Free"
+    }
+   ],
+   "rules": [
+    "nền trắng/hồng nhạt",
+    "nhãn serif nghiêng hồng"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2712
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2672
+    ]
+   },
+   "ref_size": [
+    590,
+    1600
+   ]
+  },
+  {
+   "id": "bang_mau",
+   "name": "BẢNG MÀU lưới 12 màu",
+   "format": "4x5",
+   "ref": "refs/mewl_pink_reason__ref__bang_mau_grid.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2963,
+     "y": 0.0296,
+     "w": 0.4,
+     "h": 0.0593,
+     "px": [
+      320,
+      40,
+      432,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề bảng màu / biểu đồ"
+    },
+    {
+     "name": "lưới (grid)",
+     "x": 0.0444,
+     "y": 0.1185,
+     "w": 0.9111,
+     "h": 0.8,
+     "px": [
+      48,
+      160,
+      984,
+      1080
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "shade_tile_band × 12, 3 màu mới cuối có badge_new + shade label"
+    }
+   ],
+   "rules": [
+    "nền #F1C8D0"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    800,
+    854
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "vỏ hồng be viền vàng hồng + cọ; có thể đặt cạnh vỏ trắng bản thường",
+  "model": "mẫu châu Á, ánh sáng ban ngày, môi hồng bóng; macro môi cận cảnh",
+  "background": "hồng phấn / trắng hồng / giấy kẻ ô hồng",
+  "light": "sáng, mềm, trong",
+  "props": "vệt son"
+ },
+ "copy_voice": "Tiếng Việt nhẹ, tươi ('Màu hồng tươi mới', 'Điểm khác biệt?'); 3 từ khóa tiếng Anh Fresh · Fit · Free và #Dayglow giữ nguyên; tên màu tiếng Anh.",
+ "do": [
+  "Dùng vỏ hồng cho W0011–W0013",
+  "Nhãn serif nghiêng hồng cho Fresh / Fit / Free",
+  "Tên màu kèm mã W00xx"
+ ],
+ "dont": [
+  "Không dùng logo Vegan / chữ 'thuần chay' khi chưa có xác nhận chứng nhận",
+  "Không ghép vỏ hồng với màu W001–W009",
+  "Chỉ dùng claim có trong thiết kế HQ gốc / APPROVED CLAIMS catalog TSV (dịch sang tiếng Việt); không tự thêm claim ngoài nguồn HQ."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/mewl_pink_reason__ref__cover_pink_reasons.webp",
+   "shows": "cover macro môi + PINK REASONS"
+  },
+  {
+   "file": "refs/mewl_pink_reason__ref__dayglow_fresh_fit.webp",
+   "shows": "#Dayglow + Fresh / Fit"
+  },
+  {
+   "file": "refs/mewl_pink_reason__ref__free_new_pink_package.webp",
+   "shows": "Free + Thiết kế vỏ son ấn tượng (New Pink Package)"
+  },
+  {
+   "file": "refs/mewl_pink_reason__ref__bang_mau_grid.webp",
+   "shows": "BẢNG MÀU 12 màu + New/Vegan"
+  },
+  {
+   "file": "refs/mewl_pink_reason__ref__color_map.webp",
+   "shows": "colour map trục Sáng/Tối/Lạnh/Ấm"
+  },
+  {
+   "file": "refs/mewl_pink_reason__ref__lineup_white_pink.webp",
+   "shows": "lineup vỏ trắng + vỏ hồng"
+  },
+  {
+   "file": "refs/mewl_pink_reason__ref__sku_W0011.webp",
+   "shows": "SKU W0011"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gradient pink_paper",
+    "lettering pink_reasons",
+    "type section title italic / sub-headline / shade label",
+    "product W0011–W0013",
+    "element badge_new (chỉ New)",
+    "logo color"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient pink_paper full frame",
+    "lettering hashtag_dayglow / fresh / fit / free / pink_reasons",
+    "product W0011–W0013 (nhóm rộng 737 px)",
+    "texture smear W0012 / W0011 / W0013 (tràn mép dưới)",
+    "logo color"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B3_CLAIM",
+   "question": "Logo Vegan + câu 'Sản phẩm thuần chay an toàn được Viện th…' trên trang gốc là claim chứng nhận — có được dùng trong bài VN không?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Pink Reason chỉ có trang mô tả + Nukki: không có Extra/banner riêng — có KV chiến dịch không?",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Ảnh macro môi cover chưa có file riêng (chỉ trong trang JPG).",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font Merriweather/KintoSans thay Constantia/Noto Sans CJK KR — chủ duyệt?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Pink Reason có phải là collection chính thức trong TSV (facts.json ghi tên 'Pink Reason') hay chỉ là tên chiến dịch?",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (Pink Reason): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lettering 'PINK REASONS' chữ HOA hẹp cao màu hồng #C67987 với dòng nhỏ 'WATER LIQUID GLOW', đặt dưới trái trên.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #C92C3C hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (Pink Reason): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (Pink Reason): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (Pink Reason): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

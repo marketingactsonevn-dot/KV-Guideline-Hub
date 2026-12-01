@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 128" width="520" height="128">
+    <circle cx="34" cy="64" r="4.5" fill="#52C300"/>
+    <circle cx="34" cy="64" r="10.5" fill="none" stroke="#52C300" stroke-opacity="0.38" stroke-width="1"/>
+    <line x1="48" y1="64" x2="238" y2="64" stroke="#2D2D2D" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="2.5 5"/>
+    <line x1="258" y1="32" x2="258" y2="96" stroke="#2D2D2D" stroke-opacity="0.65" stroke-width="1.1"/>
+    <text x="278" y="56" font-family="'Constantia', Georgia, serif" font-size="22" fill="#2D2D2D" letter-spacing="0.4">Ingredient</text>
+    <text x="278" y="82" font-family="'Noto Sans', 'Be Vietnam Pro', sans-serif" font-size="13.5" fill="#2D2D2D" fill-opacity="0.62">Ghi chú chi tiết sản phẩm</text>
+    </svg>

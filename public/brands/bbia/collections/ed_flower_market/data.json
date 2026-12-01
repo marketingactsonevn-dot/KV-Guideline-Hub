@@ -1,0 +1,1163 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "ed_flower_market",
+ "name": "Flower Market Edition",
+ "catalog": "BBIA/bbia_ready_to_wear_eye_palette",
+ "catalogs": [
+  "BBIA/bbia_ready_to_wear_water_lipstick",
+  "BBIA/bbia_ready_to_wear_eye_palette"
+ ],
+ "product_type": "eye palette + lipstick (edition shades of two lines)",
+ "use_when": "Thiết kế ảnh/video cho BBIA Flower Market Edition: bảng mắt Ready To Wear Eye Palette 03 Dry Flower, 04 Vintage Flower và son Ready To Wear Water Lipstick 01 Wet Mandarine, 02 Wet Rose, 03 Wet Camellia.",
+ "aliases": [
+  "Flower Market Edition",
+  "Flower Market",
+  "BBIA Flower Market",
+  "BBIA Flower Market Edition",
+  "Flower Market Collection",
+  "Flowermarket",
+  "Flower Maket",
+  "Flower Markets",
+  "Flower Market Edtion",
+  "FM edition",
+  "플라워 마켓",
+  "플라워 마켓 에디션",
+  "삐아 플라워 마켓",
+  "꽃 시장 에디션",
+  "phiên bản Flower Market",
+  "bộ sưu tập Flower Market",
+  "chợ hoa",
+  "BST chợ hoa",
+  "phiên bản chợ hoa",
+  "BBIA Ready To Wear Eye Palette",
+  "Ready To Wear Eye Palette",
+  "RTW Eye Palette",
+  "bảng mắt BBIA Ready To Wear",
+  "bảng phấn mắt BBIA",
+  "BBIA Ready To Wear Water Lipstick",
+  "Ready To Wear Water Lipstick",
+  "RTW Water Lipstick",
+  "son thỏi BBIA Ready To Wear",
+  "son BBIA Water Lipstick",
+  "03 Dry Flower",
+  "Dry Flower",
+  "드라이 플라워",
+  "03 드라이 플라워",
+  "hoa khô",
+  "04 Vintage Flower",
+  "Vintage Flower",
+  "빈티지 플라워",
+  "04 빈티지 플라워",
+  "01 Wet Mandarine",
+  "Wet Mandarine",
+  "Wet Mandarin",
+  "웻 만다린",
+  "02 Wet Rose",
+  "Wet Rose",
+  "웻 로즈",
+  "03 Wet Camellia",
+  "Wet Camellia",
+  "Wet Camelia",
+  "웻 카멜리아",
+  "rtwep 03",
+  "rtwep 04",
+  "rtwl 01",
+  "rtwl 02",
+  "rtwl 03",
+  "Veil",
+  "Crush",
+  "Muhly",
+  "Brick",
+  "Blossom",
+  "Woody",
+  "Petal",
+  "Bouquet",
+  "Posy",
+  "Maroon",
+  "Antique",
+  "Rick"
+ ],
+ "applies_to_lines": [
+  "rtwl",
+  "rtwep"
+ ],
+ "shades": [
+  {
+   "line": "rtwep",
+   "code": "03",
+   "name": "Dry Flower",
+   "hex": "#E0A897",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[03]",
+   "accent": "#9C605C",
+   "desc_vi": "Tông nâu hồng trầm",
+   "pans": [
+    "Veil",
+    "Crush",
+    "Muhly",
+    "Brick",
+    "Blossom",
+    "Woody"
+   ]
+  },
+  {
+   "line": "rtwep",
+   "code": "04",
+   "name": "Vintage Flower",
+   "hex": "#EFB9B2",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[04]",
+   "accent": "#DC8C8B",
+   "desc_vi": "Tông hồng tro",
+   "pans": [
+    "Petal",
+    "Bouquet",
+    "Posy",
+    "Maroon",
+    "Antique",
+    "Rick"
+   ]
+  },
+  {
+   "line": "rtwl",
+   "code": "01",
+   "name": "Wet Mandarine",
+   "hex": "#A5625D",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[01]",
+   "desc_vi": "Hồng cam san hô"
+  },
+  {
+   "line": "rtwl",
+   "code": "02",
+   "name": "Wet Rose",
+   "hex": "#A5565E",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[02]",
+   "desc_vi": "Cánh hồng khô"
+  },
+  {
+   "line": "rtwl",
+   "code": "03",
+   "name": "Wet Camellia",
+   "hex": "#A14947",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[03]",
+   "desc_vi": "Hồng đỏ"
+  }
+ ],
+ "story": "Flower Market (F/W 2022, ra mắt 28/09/2022) lấy cảm hứng từ chợ hoa — nơi những bông hoa không bao giờ héo. Hoa hồng tươi cho các tông sáng, hoa hồng sấy khô cho các tông trầm. Edition gồm Smudge Tint ×6, Ready To Wear Eye Palette 03 Dry Flower / 04 Vintage Flower, Ready To Wear Water Lipstick 01–03 và sơn móng ×4; trong kho SSD chỉ có bảng mắt và son. Bảng mắt mỗi màu một cảnh hoa thật: cẩm tú cầu sấy khô cho Dry Flower, hoa lay ơn hồng cho Vintage Flower, trên nền tường kem ấm.",
+ "mood_keywords": [
+  "chợ hoa",
+  "hoa sấy khô",
+  "cổ điển",
+  "hồng tro",
+  "nâu hồng trầm",
+  "ánh sáng ấm",
+  "tường kem",
+  "thu đông"
+ ],
+ "signature": [
+  "Chữ FLOWER MARKET serif cao tương phản, IN HOA, đen #000000, đặt giữa dưới logo BBIA trên nền trắng/kem — chỉ có trong SKU bảng mắt (không có file lớp)",
+  "Mỗi màu bảng mắt có một cảnh hoa thật làm nền ảnh: cẩm tú cầu sấy khô tím-nâu (#AB7966) cho 03 Dry Flower, hoa lay ơn hồng san hô (#E68A7E) cho 04 Vintage Flower, tường kem #E3D7D0 / #EADFD6",
+  "Nhãn màu SKU: hình tròn Ø100 px (ở khổ 1000) tô màu nhấn của shade với số trắng, tên shade chữ Univers Extended Bold cùng màu nhấn (#9C605C / #DC8C8B), dòng phụ READY TO WEAR EYE PALETTE #2B2B2B",
+  "Mục màu trong Description: số serif + tên IN HOA màu nhấn, 2 dòng mô tả #101010, rồi lưới 2×3 ô màu phẳng 500×250 có tên pan serif trắng + mô tả tiếng Việt trắng",
+  "Son Water Lipstick 01–03 đi kèm vệt son bóng (smear) thật; nhãn '0X / Wet …' Univers Extended Bold #323232"
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_03_Dry_Flower_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
+   "what": "SKU 1000×1000 with FLOWER MARKET lettering (y130–163) and the shade label lockup (y774–874). File name says 'Apple_Edition' but it is the Flower Market SKU (whole SKU folder is misnamed)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_04_Vintage_Flower_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
+   "what": "SKU 04 Vintage Flower, same lettering and label system, accent #DC8C8B"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Description/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_No_model_RTW_Eye_Palette_ColorChart__VN_02.jpg",
+   "what": "Description page 1000×7134: Dry Flower hero 149–1558, header 1733–2045, chips 2154–2904, swatch strip 2954–3354; Vintage Flower hero 3741–5138, header 5262–5592 (BEST pill), chips 5697–6447, swatch 6496–6896. Flat JPG: fonts identified by eye, sizes measured in pixels."
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_b176e7",
+   "what": "PDF of the same pages; image only, no text spans (no font names)"
+  },
+  {
+   "file": "research/_psd/BBIA/eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2",
+   "what": "RTWL 2025 Description PSD (1000×17239): colour line-up 3737–5196, model 5193–6568 (02 Wet Rose), colour chart 6709–9048; font names/sizes for the lipstick labels; shade smears exported as smart objects. Line-level design (all 5 shades), not Flower-Market specific."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Nukki/",
+   "what": "cut-outs 01/02/03 (…__bbia-flower-market-edition__no-pack__product__74798b2b…, d5622aaf…, 73cbbf8d….png, 741×3035)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/",
+   "what": "palette cut-outs 03/04 (…__product__1804c7eb…, c9367cd9….png, 4917×3748) and 6-pan crush textures BBIA_Ready_To_Wear_Eye_Palette_03_Dry_Flower_Texture.png / 04_Vintage_Flower_Texture.png (8192×5464 on white)"
+  },
+  {
+   "file": "research/_web/bbia_official.md",
+   "what": "press release 2022-09-28 (concept, product list, KR names)"
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "what": "VN shade descriptors; collection spelled 'Flower Market' (RTWL) and 'Flower Market Edition' (RTWEP)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn 03",
+   "hex": "#9C605C",
+   "from": "SKU 03_Dry_Flower PNG, median of the label circle x251–351 y774–874",
+   "use": "Hình tròn Dry Flower, tên màu, tiêu đề mục"
+  },
+  {
+   "role": "màu nhấn 04",
+   "hex": "#DC8C8B",
+   "from": "SKU 04_Vintage_Flower PNG, median of the label circle x216–316 y774–874",
+   "use": "Hình tròn, tên màu, tiêu đề và nhãn viên thuốc BEST của Vintage Flower"
+  },
+  {
+   "role": "chữ đồ họa (lettering)",
+   "hex": "#000000",
+   "from": "assets/ed_flower_market__lettering__flower_market.png ink (keyed from SKU 03 y130–163)",
+   "use": "Wordmark FLOWER MARKET"
+  },
+  {
+   "role": "nền",
+   "hex": "#E3D7D0",
+   "from": "Description _02 Dry Flower hero, wall pixels right of the hydrangea",
+   "use": "nền kem ấm (Dry Flower)"
+  },
+  {
+   "role": "nền",
+   "hex": "#EADFD6",
+   "from": "assets/ed_flower_market__element__photo_gladiolus.jpg sample x0.8–0.95 y0–0.08 (wall)",
+   "use": "Nền template mặc định (tường Vintage Flower)"
+  },
+  {
+   "role": "họa tiết hoa",
+   "hex": "#AB7966",
+   "from": "assets/ed_flower_market__element__photo_dried_hydrangea.jpg sample x0.1–0.22 y0.06–0.16",
+   "use": "Nâu tím cẩm tú cầu khô; chỉ dùng để trang trí"
+  },
+  {
+   "role": "họa tiết hoa",
+   "hex": "#87633C",
+   "from": "photo_dried_hydrangea.jpg sample x0.9–0.98 y0.6–0.7 (dried leaf)",
+   "use": "lá nâu ô liu; chỉ dùng làm điểm nhấn nhỏ"
+  },
+  {
+   "role": "họa tiết hoa",
+   "hex": "#E68A7E",
+   "from": "assets/ed_flower_market__element__photo_gladiolus.jpg sample x0.04–0.16 y0.08–0.18",
+   "use": "Hồng san hô Gladiolus"
+  },
+  {
+   "role": "chữ",
+   "hex": "#101010",
+   "from": "Description _02 header body copy pixels (x≈77, y1900–2000)",
+   "use": "Chữ nội dung chính"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2B2B2B",
+   "from": "SKU sub line READY TO WEAR EYE PALETTE y844–858",
+   "use": "Dòng phụ, chữ small caps"
+  },
+  {
+   "role": "chữ",
+   "hex": "#323232",
+   "from": "research/_psd/…9bedb2 meta.json: 02 컬러라인 shade labels colour",
+   "use": "nhãn thỏi son '0X / Wet …'"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#F1CABA",
+   "from": "Description _02 Dry Flower chip Veil (median)",
+   "use": "Lưới chip màu, tông nhạt nhất Dry Flower"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#C28070",
+   "from": "Description _02 Dry Flower chip Brick",
+   "use": "lưới ô màu (chip)"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#86574A",
+   "from": "Description _02 Dry Flower chip Woody",
+   "use": "Lưới chip màu, tông đậm nhất Dry Flower"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#F5C7C3",
+   "from": "Description _02 Vintage Flower chip Petal",
+   "use": "Lưới chip màu, tông nhạt nhất Vintage Flower"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#AB7169",
+   "from": "Description _02 Vintage Flower chip Maroon",
+   "use": "lưới ô màu (chip)"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#55362D",
+   "from": "Description _02 Vintage Flower chip Rick",
+   "use": "Lưới chip màu, tông đậm nhất Vintage Flower"
+  }
+ ],
+ "chip_grid": {
+  "03 Dry Flower": [
+   [
+    "Veil",
+    "#F1CABA",
+    "Hồng ngà nhạt"
+   ],
+   [
+    "Crush",
+    "#C8978F",
+    "Hồng opal lấp lánh"
+   ],
+   [
+    "Muhly",
+    "#E0A795",
+    "Be hồng nhạt"
+   ],
+   [
+    "Brick",
+    "#C28070",
+    "Màu gạch trung tính nhạt"
+   ],
+   [
+    "Blossom",
+    "#DFA698",
+    "Hồng vàng san hô lấp lánh"
+   ],
+   [
+    "Woody",
+    "#86574A",
+    "Nâu đỏ đậm"
+   ]
+  ],
+  "04 Vintage Flower": [
+   [
+    "Petal",
+    "#F5C7C3",
+    "Hồng trắng ngọc trai lấp lánh"
+   ],
+   [
+    "Bouquet",
+    "#D99795",
+    "Hồng nhạt lấp lánh"
+   ],
+   [
+    "Posy",
+    "#EEB4AE",
+    "Hồng tro sữa"
+   ],
+   [
+    "Maroon",
+    "#AB7169",
+    "Nâu mận trung tính"
+   ],
+   [
+    "Antique",
+    "#D69A93",
+    "Hồng đất nhạt"
+   ],
+   [
+    "Rick",
+    "#55362D",
+    "Nâu than đậm"
+   ]
+  ],
+  "from": "Description _02 chips (500×250 each); names/descriptors as printed; glitter chips (Crush, Blossom, Petal, Bouquet) give noisy medians"
+ },
+ "gradients": [
+  {
+   "name": "cream_wall (template)",
+   "stops": [
+    [
+     "#EADFD6",
+     0
+    ],
+    [
+     "#E3D7D0",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "two flat wall samples (gladiolus / hydrangea heroes); the source has no gradient"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Wordmark phiên bản (chữ nghệ thuật)",
+   "font_original": "high-contrast didone-like serif caps (SKU art only, no layered file)",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 51,
+   "tracking": 0,
+   "leading": 1,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none; cap height 33 px at 1000 (size estimated); nearest kit serif SFU Baskerville Book for any Vietnamese line under it",
+   "sample": "FLOWER MARKET",
+   "from": "SKU 03_Dry_Flower PNG bbox [300,130,701,163]"
+  },
+  {
+   "role": "Tên màu SKU",
+   "font_original": "Univers Extended Bold look-alike (flat PNG, identified by eye)",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1,
+   "case": "title",
+   "color": "#9C605C",
+   "effects": "colour = shade accent (#9C605C Dry Flower, #DC8C8B Vintage Flower); cap height 36 px at 1000",
+   "sample": "Dry Flower",
+   "from": "SKU 03 PNG y789–825 (caps), x383–710"
+  },
+  {
+   "role": "Dòng phụ SKU",
+   "font_original": "plain sans caps (flat PNG)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23,
+   "tracking": 20,
+   "leading": 1,
+   "case": "upper",
+   "color": "#2B2B2B",
+   "effects": "cap height 15 px at 1000; tracking estimated",
+   "sample": "READY TO WEAR EYE PALETTE",
+   "from": "SKU 03 PNG y844–858"
+  },
+  {
+   "role": "Nhãn số đóng vòng tròn",
+   "font_original": "light sans numerals (flat PNG)",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44,
+   "tracking": 0,
+   "leading": 1,
+   "case": "numeric",
+   "color": "#FFFFFF",
+   "effects": "white on a 108 px circle (at 1080) filled with the shade accent",
+   "sample": "03",
+   "from": "SKU 03 PNG circle x251–351 y774–874"
+  },
+  {
+   "role": "Tiêu đề phân mục (số + tên)",
+   "font_original": "Baskerville-like serif numerals + sans caps name (flat JPG)",
+   "font_kit": "SFU Baskerville Book Medium + Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookMedium.TTF; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40.5,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#9B5F5B",
+   "effects": "number serif, name sans caps, both in the shade accent; cap height 27 px at 1000",
+   "sample": "03 DRY FLOWER",
+   "from": "Description _02 header y1733–2045, name x77–349"
+  },
+  {
+   "role": "body",
+   "font_original": "sans regular (flat JPG)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.37,
+   "case": "sentence",
+   "color": "#101010",
+   "effects": "line pitch 41 px at 1000; flush left x≈77",
+   "sample": "Bảng màu nâu hồng trầm / Như cánh hoa khô",
+   "from": "Description _02 header body copy"
+  },
+  {
+   "role": "Chú thích ảnh hero",
+   "font_original": "serif italic number + serif name, white (flat JPG)",
+   "font_kit": "SFU Baskerville Book Italic + Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF; fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "centred near the bottom of the flower photo; white only on the photo",
+   "sample": "03 Dry Flower",
+   "from": "Description _02 hero caption ending y≈1507"
+  },
+  {
+   "role": "Tên ô phấn trên chip",
+   "font_original": "Baskerville-like serif, white (flat JPG)",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 0,
+   "leading": 1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "x 36 px from the chip edge, upper half of a 500×250 chip",
+   "sample": "Veil",
+   "from": "Description _02 chips y2154–2904"
+  },
+  {
+   "role": "Mô tả trên thẻ chip",
+   "font_original": "sans regular, white (flat JPG)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "under the pan name; on light chips (Veil, Petal) white is low-contrast in the source too",
+   "sample": "Hồng ngà nhạt",
+   "from": "Description _02 chips"
+  },
+  {
+   "role": "Nhãn line-up son thỏi",
+   "font_original": "UniversLTStd-BoldEx 20 (number) / 30 (name) at 1000, tracking -10",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#323232",
+   "effects": "two lines: number 21.6 px over name 32.4 px, centred under each lipstick",
+   "sample": "01 / Wet Mandarine",
+   "from": "research/_psd/BBIA/eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 02 컬러라인 / 이미지 / 그룹 26"
+  },
+  {
+   "role": "Nhãn bảng màu son thỏi + mô tả",
+   "font_original": "UniversLTStd-Ex 35 tracking -25 + Pretendard-Light 28",
+   "font_kit": "SVN-Univers Extended Regular + Be Vietnam Pro Light",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#111111",
+   "effects": "descriptor 30.2 px after a '|' on the same baseline",
+   "sample": "01 Wet Mandarine | Màu cam coral dịu dàng",
+   "from": "research/_psd/BBIA/eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 04_컬러차트 / 01 / txt"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "flower_market",
+   "text": "FLOWER MARKET",
+   "desc": "Một dòng chữ hoa serif tương phản cao, giãn chữ rộng, màu đen đặc, căn giữa dưới logo BBIA. Không viền, không bóng, không texture. Chỉ tồn tại ở dạng ảnh raster trong PNG SKU (rộng ≈400 px trên khổ 1000), tách từ nền trắng và upscale 3×.",
+   "asset": "assets/ed_flower_market__lettering__flower_market.webp",
+   "font_original": "Font serif kiểu Didone chưa xác định (chỉ có bản raster)",
+   "recipe": "Khi cần kích thước mới: SFU Baskerville Book Regular viết hoa, tracking +40, #000000 — bản xấp xỉ, không phải font gốc.",
+   "ai_prompt": "the words FLOWER MARKET in one line of elegant high-contrast serif capitals, black on cream, centred, generous letter spacing, no decoration",
+   "when": "Tiêu đề edition trên mọi layout Flower Market.",
+   "dont": [
+    "Không đổi sang màu nhấn của shade",
+    "Không kéo giãn hoặc đặt chữ nghiêng (italic)",
+    "Không phóng to vượt quá chiều rộng ~700 px (kích thước gốc là 400 px)"
+   ],
+   "svg": "assets/ed_flower_market__lettering__flower_market.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#000000), 25 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "shade_label_rtwep_03",
+   "name": "Nhãn màu SKU 03 Dry Flower",
+   "type": "label",
+   "asset": "assets/ed_flower_market__element__shade_label_rtwep_03_dry_flower.webp",
+   "desc": "Hình tròn màu nhấn chứa số '03' trắng, tên 'Dry Flower' theo màu nhấn, dòng 'READY TO WEAR EYE PALETTE' bên dưới.",
+   "spec": "Hình tròn Ø100 px ở khung 1000 (#9C605C) + khoảng cách 20 px + tên 54 px (khung 1080) + phụ đề 23 px; cả cụm căn giữa.",
+   "when": "Dưới bảng màu trên thẻ kiểu SKU",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_label_rtwep_04",
+   "name": "Nhãn màu SKU 04 Vintage Flower",
+   "type": "label",
+   "asset": "assets/ed_flower_market__element__shade_label_rtwep_04_vintage_flower.webp",
+   "desc": "Cùng cụm chữ, nhấn màu #DC8C8B.",
+   "spec": "as 03",
+   "when": "Dưới bảng màu trên thẻ kiểu SKU",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "best_pill",
+   "name": "Nhãn pill BEST",
+   "type": "badge",
+   "asset": "assets/ed_flower_market__element__best_pill.webp",
+   "desc": "Hình chữ nhật nhỏ màu nhấn #DC8C8B với chữ in hoa trắng 'BEST', đặt cạnh tiêu đề Vintage Flower.",
+   "spec": "93×34 @1000 → 100×37 @1080; màu nền = màu nhấn của tông sản phẩm; chữ sans-serif đậm viết hoa màu trắng",
+   "when": "Chỉ gắn trên màu Best do brand đánh dấu (trong file gốc là Vintage Flower)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_dried_hydrangea",
+   "name": "Ảnh KV — Dry Flower cùng hoa cẩm tú cầu khô",
+   "type": "photo",
+   "asset": "assets/ed_flower_market__element__photo_dried_hydrangea.webp",
+   "desc": "Bảng màu 03 mở nắp đặt giữa hoa cẩm tú cầu khô màu mauve, nền tường kem, ánh sáng ấm (đã cắt bỏ phần chú thích)",
+   "spec": "1000×1261, dùng làm khung toàn chiều ngang hoặc khung có viền, object-fit cover",
+   "when": "Ảnh hero / khung Dry Flower",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_gladiolus",
+   "name": "Ảnh KV — Vintage Flower cùng hoa lay ơn hồng",
+   "type": "photo",
+   "asset": "assets/ed_flower_market__element__photo_gladiolus.webp",
+   "desc": "Bảng màu 04 mở nắp đặt giữa hoa lay ơn hồng san hô cành xanh, nền tường kem",
+   "spec": "1000×1259, object-fit cover",
+   "when": "Khung / ảnh hero Vintage Flower",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "chip_grid",
+   "name": "Lưới chip ô phấn 2×3",
+   "type": "swatch",
+   "spec": "6 ô màu phẳng 500×250 px @1000 (2 cột, không khoảng cách), tô màu từ chip_grid; tên ô màu SFU Baskerville 41 px trắng tại x36, mô tả Be Vietnam Pro 26 px trắng bên dưới.",
+   "desc": "Ô màu mô tả; dựng lại bằng CSS theo giá trị chip_grid.",
+   "when": "Các phần chi tiết màu",
+   "asset": "assets/ed_flower_market__element__spec_chip_grid.webp",
+   "svg": "assets/ed_flower_market__element__spec_chip_grid.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "label_circle",
+   "name": "Hình tròn số màu",
+   "type": "badge",
+   "spec": "Hình tròn 108 px ở khung 1080, nền dùng màu nhấn của shade, số màu trắng font Be Vietnam Pro Light 44 px căn giữa.",
+   "desc": "Phần hình tròn của nhãn SKU dùng cho layout chữ live.",
+   "when": "Đặt cạnh tên màu",
+   "asset": "assets/ed_flower_market__element__spec_label_circle.webp",
+   "svg": "assets/ed_flower_market__element__spec_label_circle.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ 8 ô phấn mắt tối giản (FLOWER MARKET ED)",
+   "type": "frame",
+   "asset": "assets/ed_flower_market__element__kit_pan_grid.webp",
+   "svg": "assets/ed_flower_market__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ 8 ô màu đánh số mảnh 0.8 px trình bày công thức phối màu mắt gọn sạch.",
+   "spec": "Nền trắng thoáng, màu ô lấy từ bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) hoặc ảnh phụ sàn",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã bảng màu (FLOWER MARKET ED)",
+   "type": "bar",
+   "asset": "assets/ed_flower_market__element__kit_shade_index_bar.webp",
+   "svg": "assets/ed_flower_market__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn Swiss 1.2 px kèm viên swatch 45° đọc nhanh trên di động.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chân ảnh bảng phấn mắt trên sàn và social",
+   "placement": "Phần dưới bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "sku_edition_card",
+   "name": "Thẻ SKU: logo, wordmark phiên bản, bảng màu, nhãn màu",
+   "format": "1x1",
+   "ref": "refs/ed_flower_market__ref__sku_rtwep_03_dry_flower.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4333,
+     "y": 0.0519,
+     "w": 0.1333,
+     "h": 0.037,
+     "px": [
+      468,
+      56,
+      144,
+      40
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA đen"
+    },
+    {
+     "name": "biểu trưng chữ (wordmark)",
+     "x": 0.2963,
+     "y": 0.1333,
+     "w": 0.4074,
+     "h": 0.0296,
+     "px": [
+      320,
+      144,
+      440,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering flower_market"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.2,
+     "y": 0.2741,
+     "w": 0.6,
+     "h": 0.4519,
+     "px": [
+      216,
+      296,
+      648,
+      488
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Mặt trước bảng phấn trên nền trắng"
+    },
+    {
+     "name": "nhãn",
+     "x": 0.2556,
+     "y": 0.7704,
+     "w": 0.4889,
+     "h": 0.1037,
+     "px": [
+      276,
+      832,
+      528,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element shade_label_rtwep_03"
+    }
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "rtwep_shade_section",
+   "name": "Khối màu chi tiết: hero ảnh hoa, header, lưới chip, dải swatch",
+   "format": "1000 wide, 3205 tall",
+   "ref": "refs/ed_flower_market__ref__rtwep_03_section.webp",
+   "zones": [
+    {
+     "name": "phần đầu (header)",
+     "x": 0.0667,
+     "y": 0.0708,
+     "w": 0.363,
+     "h": 0.1208,
+     "px": [
+      72,
+      136,
+      392,
+      232
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "03 DRY FLOWER + mô tả bảng màu nâu hồng trầm"
+    },
+    {
+     "name": "ảnh chủ đạo (hero)",
+     "x": 0.5111,
+     "y": 0.0083,
+     "w": 0.3556,
+     "h": 0.2208,
+     "px": [
+      552,
+      16,
+      384,
+      424
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng phấn mắt 03 Dry Flower + bột phấn"
+    },
+    {
+     "name": "huy hiệu (badge)",
+     "x": 0.7704,
+     "y": 0.0208,
+     "w": 0.0889,
+     "h": 0.0875,
+     "px": [
+      832,
+      40,
+      96,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Tem chứng nhận V-Label VEGAN",
+     "layer_note": "L4 đặt trên: hero photo (L2)"
+    },
+    {
+     "name": "các ô màu (chip)",
+     "x": 0.0,
+     "y": 0.2708,
+     "w": 1.0,
+     "h": 0.4375,
+     "px": [
+      0,
+      520,
+      1080,
+      840
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Grid 2x3 kết cấu và tên 6 ô màu mắt"
+    },
+    {
+     "name": "dải swatch màu",
+     "x": 0.0,
+     "y": 0.7417,
+     "w": 1.0,
+     "h": 0.2375,
+     "px": [
+      0,
+      1424,
+      1080,
+      456
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Dải 6 vệt swatch trên da"
+    }
+   ],
+   "target_format": "1000 wide, 3205 tall",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    952,
+    1600
+   ]
+  },
+  {
+   "id": "rtwl_lineup",
+   "name": "Hàng line-up son thỏi (01–03)",
+   "format": "1000×430 crop",
+   "ref": "refs/ed_flower_market__ref__rtwl_lineup_01_03.webp",
+   "zones": [
+    {
+     "name": "01",
+     "x": 0.05,
+     "y": 0.0,
+     "w": 0.2975,
+     "h": 0.8023,
+     "px": [
+      80,
+      0,
+      476,
+      552
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Thỏi son kèm vệt son phía sau"
+    },
+    {
+     "name": "02",
+     "x": 0.38,
+     "y": 0.0,
+     "w": 0.2725,
+     "h": 0.8023,
+     "px": [
+      608,
+      0,
+      436,
+      552
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "son thỏi + vệt chất (smear)"
+    },
+    {
+     "name": "03",
+     "x": 0.6675,
+     "y": 0.0,
+     "w": 0.2825,
+     "h": 0.8023,
+     "px": [
+      1068,
+      0,
+      452,
+      552
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "son thỏi + vệt chất (smear)"
+    },
+    {
+     "name": "các nhãn",
+     "x": 0.05,
+     "y": 0.8023,
+     "w": 0.9,
+     "h": 0.1977,
+     "px": [
+      80,
+      552,
+      1440,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Số / tên màu (#323232)"
+    }
+   ],
+   "target_format": "1000×430 crop",
+   "grid": {
+    "id": "detail_wide",
+    "canvas": [
+     1600,
+     688
+    ],
+    "columns": 12,
+    "col_width": 104,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 44,
+     "bottom": 48,
+     "left": 44
+    },
+    "baseline": 8,
+    "safe_zone": [
+     44,
+     48,
+     1556,
+     640
+    ]
+   },
+   "ref_size": [
+    1000,
+    430
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "RTW Eye Palette (vỏ acrylic trong suốt, 6 ô phấn, in chữ BBIA trắng) dạng mở hoặc đóng; thỏi RTW Water Lipstick vỏ kim loại thanh mảnh kèm vệt son bóng",
+  "background": "tường kem ấm #E3D7D0 / #EADFD6; SKU trên nền trắng",
+  "props": "Hoa thật theo từng màu: cẩm tú cầu khô màu mauve (Dry Flower), hoa lay ơn hồng san hô cuống xanh (Vintage Flower)",
+  "light": "Ánh sáng ban ngày ấm dịu, bóng đổ nhẹ, độ tương phản thấp",
+  "model": "Không có trong các file phiên bản (trang mẫu RTWL 2025 hiển thị màu 02 Wet Rose, cấp độ cả dòng)"
+ },
+ "copy_voice": "Mềm và hoài niệm như một bó hoa khô: câu ngắn 1–2 dòng, ẩn dụ hoa (cánh hoa khô, bó hoa cổ điển). Giữ tiếng Anh cho tên màu và tên pan (Veil, Petal…). Được dùng claim có trong thiết kế HQ gốc (dịch sang tiếng Việt theo catalog TSV); không tự thêm claim ngoài nguồn HQ.",
+ "do": [
+  "Ghép mỗi bảng mắt với loài hoa đặc trưng riêng: cẩm tú cầu = 03 Dry Flower, lay ơn = 04 Vintage Flower.",
+  "Giữ chữ FLOWER MARKET màu đen trên nền sáng, căn giữa ngay dưới logo.",
+  "Tô màu tên shade và hình tròn theo màu nhấn của từng shade (#9C605C / #DC8C8B)",
+  "Dùng nền kem #EADFD6 / #E3D7D0; đặt ảnh dạng khung gọn gàng hoặc tràn viền (full-bleed)"
+ ],
+ "dont": [
+  "Không dùng concept đỏ/xanh lá của Apple Edition — các file SKU chỉ bị đặt nhầm tên",
+  "Không tự vẽ đồ họa hoặc clip-art hoa; chỉ dùng ảnh chụp hoa thật có sẵn",
+  "Không trộn màu hồng tiêu đề của dòng 2025 RTWL (#A84F5B) vào wordmark phiên bản — màu này chỉ thuộc về dòng sản phẩm chính",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3)."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ed_flower_market__ref__sku_rtwep_03_dry_flower.webp",
+   "shows": "SKU 03: logo, dòng chữ FLOWER MARKET, bảng phấn và nhãn tên"
+  },
+  {
+   "file": "refs/ed_flower_market__ref__sku_rtwep_04_vintage_flower.webp",
+   "shows": "SKU 04 với màu nhấn #DC8C8B"
+  },
+  {
+   "file": "refs/ed_flower_market__ref__rtwep_03_hero.webp",
+   "shows": "Ảnh hero hoa cẩm tú cầu Dry Flower kèm chú thích trắng"
+  },
+  {
+   "file": "refs/ed_flower_market__ref__rtwep_03_section.webp",
+   "shows": "Header Dry Flower, lưới ô màu và dải swatch"
+  },
+  {
+   "file": "refs/ed_flower_market__ref__rtwep_04_hero.webp",
+   "shows": "Ảnh hero hoa lay ơn Vintage Flower"
+  },
+  {
+   "file": "refs/ed_flower_market__ref__rtwep_04_section.webp",
+   "shows": "Phần đầu Vintage Flower kèm nhãn pill BEST, các chip và ô màu swatch"
+  },
+  {
+   "file": "refs/ed_flower_market__ref__rtwl_lineup_01_03.webp",
+   "shows": "Hàng sản phẩm RTWL 2025 từ 01–03 kèm vệt chất kem và nhãn tên"
+  },
+  {
+   "file": "refs/ed_flower_market__ref__rtwl_chart_01_03.webp",
+   "shows": "Bảng màu RTWL hàng 01–03 (ảnh môi + vệt chất son + nhãn | mô tả)"
+  },
+  {
+   "file": "refs/ed_flower_market__ref__rtwl_model_02_wet_rose.webp",
+   "shows": "Trang người mẫu RTWL dùng màu 02 Wet Rose kèm ô màu nhỏ"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering flower_market",
+    "element photo_dried_hydrangea",
+    "element photo_gladiolus",
+    "element shade_label_rtwep_03",
+    "element shade_label_rtwep_04",
+    "product rtwl 01/02/03",
+    "texture rtwl 01, 02_03"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering flower_market",
+    "element photo_dried_hydrangea",
+    "element photo_gladiolus",
+    "product rtwep 03/04",
+    "product rtwl 01/02/03",
+    "texture rtwl 01, 02_03"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "No layered file (PSD/AI) for the edition: wordmark, label and section fonts are identified by eye from flat SKU/JPG pages — confirm the real faces?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Lettering exists only ~400 px wide at 1000 (upscaled 3×): need a vector/hi-res FLOWER MARKET from HQ for big formats",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "No Flower-Market-specific design for the Water Lipstick (01–03): only the 2025 line description (all 5 shades) and cut-outs — OK to use the line look for the lipsticks?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "02 Wet Rose and 03 Wet Camellia smears are the same raster in the PSD (recoloured by adjustment layers); only one smear shipped (texture__rtwl_02_03_rose_camellia)",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Smudge Tint ×6 and nail colours of the edition (press 2022) have no files on the SSD; no GWP for this edition in GWP/",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Both spellings in the catalog ('Flower Market' RTWL / 'Flower Market Edition' RTWEP) — which one for VN posts?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Flower Market Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Chữ FLOWER MARKET serif cao tương phản, IN HOA, đen #000000, đặt giữa dưới logo BBIA trên nền trắng/kem — chỉ .",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #87633C với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Flower Market Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Flower Market Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Flower Market Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

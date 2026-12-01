@@ -1,0 +1,1223 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "sscc",
+ "name": "hince Second Skin Cover Concealer",
+ "product_type": "liquid concealer",
+ "catalog": "hince/hince_second_skin_cover_concealer",
+ "use_when": "Thiết kế ảnh/video cho kem che khuyết điểm hince Second Skin Cover Concealer (tuýp đầu cọ, 6.5g), các màu 17 Fair, 21 Light, 22 Medium, 23 Natural; muốn chữ OWN YOUR MOMENT, ảnh ngoài trời hoặc bảng ghép với kem nền thì mở thêm collection c_the_moment.",
+ "aliases": [
+  "hince Second Skin Cover Concealer",
+  "Second Skin Cover Concealer",
+  "second skin concealer",
+  "secondskin cover concealer",
+  "Kem che khuyết điểm hince Second Skin",
+  "Kem che khuyết điểm Second Skin",
+  "KEM CHE KHUYẾT ĐIỂM SECOND SKIN",
+  "kem che khuyết điểm hince",
+  "che khuyết điểm hince",
+  "kem che khuyet diem hince",
+  "hince concealer",
+  "hince cover concealer",
+  "SSCC",
+  "sscc",
+  "HC-SSCC",
+  "17",
+  "17 Fair",
+  "Fair",
+  "페어",
+  "Trắng sứ",
+  "21",
+  "21 Light",
+  "Light",
+  "라이트",
+  "Sáng",
+  "22",
+  "22 Medium",
+  "Medium",
+  "미디엄",
+  "Trung bình",
+  "23",
+  "23 Natural",
+  "Natural",
+  "내추럴",
+  "Tự nhiên",
+  "HC-SSCC-17-R",
+  "HC-SSCC-21-R",
+  "HC-SSCC-22-R",
+  "HC-SSCC-23-R",
+  "The Moment Collection",
+  "Second Skin Base Line"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "17",
+   "name": "Fair",
+   "hex": "#EFD3BA",
+   "hex_from": "research/hince/hince_second_skin_cover_concealer/facts.json (= trung vị mảng màu SKU Website 17 Fair #EFD4B9)",
+   "hex_design": "#F7D7BF",
+   "hex_design_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 막대형식 / 사각형 28",
+   "undertone": "Cool",
+   "tone_vn": "Trắng sứ"
+  },
+  {
+   "code": "21",
+   "name": "Light",
+   "hex": "#EFD2B3",
+   "hex_from": "research/hince/hince_second_skin_cover_concealer/facts.json",
+   "hex_design": "#F5D4B5",
+   "hex_design_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 막대형식 / 사각형 28 복사",
+   "undertone": "Neutral",
+   "tone_vn": "Sáng"
+  },
+  {
+   "code": "22",
+   "name": "Medium",
+   "hex": "#EFCEAE",
+   "hex_from": "research/hince/hince_second_skin_cover_concealer/facts.json",
+   "hex_design": "#F3CFAC",
+   "hex_design_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 막대형식 / 사각형 28 복사 2 (ô 3)",
+   "undertone": "Neutral",
+   "tone_vn": "Trung bình"
+  },
+  {
+   "code": "23",
+   "name": "Natural",
+   "hex": "#ECCAA6",
+   "hex_from": "research/hince/hince_second_skin_cover_concealer/facts.json",
+   "hex_design": "#F2CAA1",
+   "hex_design_from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 막대형식 / 사각형 28 복사 2 (ô 4)",
+   "undertone": "Warm",
+   "tone_vn": "Tự nhiên"
+  }
+ ],
+ "shades_note": "Tên/mã/hex theo facts.json (hex catalog ≈ mảng màu ảnh SKU Website). hex_design = ô màu trong dải ô của Description (sáng và hồng hơn). Undertone theo HINCE_PRODUCT_INFO.tsv; tone_vn = chữ dưới tên trong khối ghép (파데+컨실). Description và SKU còn 24 Deep (Trầm) — không có trong catalog, không dùng.",
+ "story": "Kem che khuyết điểm của hệ nền Second Skin, ra mắt cùng kem nền trong The Moment Collection: 'Hoàn hảo như mong muốn, tự nhiên như làn da thật'. Line dùng chung ngôn ngữ thiết kế với Second Skin Foundation — thẻ tab bo một góc, chữ xám ấm, hình thoi hồng đất, hệ bảng màu da — nhưng ảnh nghiêng về biển/trời xanh, tuýp đầu cọ màu taupe và nhấn vào độ che phủ, khả năng chồng lớp.",
+ "mood_keywords": [
+  "che phủ tự nhiên",
+  "chồng lớp mỏng",
+  "da thật",
+  "sáng, dịu",
+  "biển và trời xanh",
+  "nhiều khoảng trắng",
+  "xám ấm"
+ ],
+ "signature": [
+  "Thẻ tab bo MỘT góc lớn trên-phải (270 px @1080): thẻ kem #F8F3E7 phía sau mang nhãn 'Che phủ / Cover / Fitting' #DCC2B1, thẻ trước là ảnh người mẫu trời biển (tab Che phủ, nền #E1EFF5) hoặc #CDD8DF (Fitting).",
+  "Tiêu đề VN KintoSans-Bold 59.5 px #61605F căn giữa trên phần trời sáng của ảnh, thân Akkurat 38.8 px #61605F.",
+  "Bảng màu dọc: thanh chuyển #F8E8D3→#EBC79D sát mép trái, kẻ 1 px #866F66 chia dải, vệt kem từng màu với tên Constantia 44 px IN HOA + mã Akkurat 27.7 px, nhãn dải 'Light / Medium / Calm' Akkurat-Bold 30.5 px, hàng chấm undertone COOL / NEUTRAL / WARM.",
+  "Dải ô 5 màu 156 px @780 (216 @1080) sáng→tối, mã Akkurat trong ô, tên Constantia 27.7 px IN HOA dưới ô.",
+  "Hình thoi #AD7475 trên mọi tiêu đề mục (CÔNG NGHỆ, HOW-TO, bảng màu, SỬ DỤNG CÙNG KEM NỀN).",
+  "Tuýp mờ ruột màu kem, nắp dài taupe hồng với chữ hince dọc; đầu cọ trắng tách riêng bên cạnh; nhãn nhỏ 'KEM CHE KHUYẾT ĐIỂM SECOND SKIN' #DDB387.",
+  "Ảnh SKU: mảng màu shade + vệt kem tràn, '17 / Fair' Constantia trắng trên cùng, tuýp + cọ đứng giữa; bản Website ghép nửa phải ảnh người mẫu."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f",
+   "what": "Description VN (3 artboard 780 px, x 0 / 1836 / 3672): thẻ tab (2 / 01, 2 / 피팅, 2 / 커버력), bảng màu (3 / 컬러 / 막대형식, 컬러표, 팔목컷), mục công nghệ (3 / 시험), HOW-TO (3 / 빌드업), khối ghép kem nền (3 / 파데+컨실 — thuộc collection), mọi vai chữ"
+  },
+  {
+   "file": "research/_psd/hince/ince_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_1db710",
+   "what": "PDF Description VIE (trang ảnh) để xem nhịp trang"
+  },
+  {
+   "file": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_SKU_Island_800x800_251ad1",
+   "what": "SKU Island 800: tuýp + cọ trên nền shade, chữ hince OFFICIAL"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Cover Concealer/Nukki",
+   "what": "ảnh cắt tuýp + cọ (17 Fair, bản không màu) và vệt kem 17/21/22/23"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Cover Concealer/SKU",
+   "what": "ảnh SKU từng màu + SKU Website (mảng màu + người mẫu), có cả 24 Deep"
+  },
+  {
+   "file": "research/hince/hince_second_skin_cover_concealer/facts.json",
+   "what": "tên line, 4 shade + hex, collection The Moment Collection"
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/HINCE_PRODUCT_INFO.tsv",
+   "what": "Kem che khuyết điểm 6.5g, SKU HC-SSCC-xx-R, undertone"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 컬러표 / 사각형 2 복사 14",
+   "use": "nền trang, thẻ hàng trong bảng màu"
+  },
+  {
+   "role": "thẻ tab (lớp sau)",
+   "hex": "#F8F3E7",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 01 / 사각형 2 복사 12",
+   "use": "thẻ kem phía sau, mang nhãn tab"
+  },
+  {
+   "role": "tab card (front) Che phủ",
+   "hex": "#E1EFF5",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 01 / 사각형 2 복사 5",
+   "use": "thẻ trước tab Che phủ (sau ảnh)"
+  },
+  {
+   "role": "thẻ tab (lớp trước) Fitting",
+   "hex": "#CDD8DF",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 피팅 / 사각형 2 복사 9",
+   "use": "thẻ trước tab Fitting"
+  },
+  {
+   "role": "nhãn tab",
+   "hex": "#DCC2B1",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 01 / Che phủ",
+   "use": "chữ nhãn tab"
+  },
+  {
+   "role": "chữ",
+   "hex": "#61605F",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 01 / Hoàn hảo như mong muốn…",
+   "use": "tiêu đề tab, thân, chú thích"
+  },
+  {
+   "role": "chữ màu tối",
+   "hex": "#594D4D",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 빌드업 / For areas that need more coverage…",
+   "use": "thân HOW-TO"
+  },
+  {
+   "role": "tiêu đề phụ / tiêu đề bảng màu",
+   "hex": "#8E7C6D",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 타이틀 / Segmentalized shades for…",
+   "use": "tiêu đề bảng màu, HOW-TO, kicker CÔNG NGHỆ"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "hex": "#7B6B62",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 시험 / 듀얼커버 / Che phủ kép",
+   "use": "tiêu đề + thân mục công nghệ"
+  },
+  {
+   "role": "Nhãn sơ đồ",
+   "hex": "#B8896A",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 시험 / 듀얼커버 / Hạt pigment nhuyễn mịn",
+   "use": "nhãn trong sơ đồ hạt"
+  },
+  {
+   "role": "nhãn màu (shade)",
+   "hex": "#64585A",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 컬러표 / FAIR",
+   "use": "tên/mã shade, nhãn dải, undertone"
+  },
+  {
+   "role": "màu nhấn (đường phân cách)",
+   "hex": "#AD7475",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 타이틀 / 벡터 고급 개체 복사 5 (smart object; màu đo trên PNG đã cắt, trung bình #AE7576, cùng hình thoi của ssf)",
+   "use": "hình thoi trên tiêu đề mục"
+  },
+  {
+   "role": "đường kẻ phân tách",
+   "hex": "#866F66",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 컬러표 / 선 2",
+   "use": "kẻ 1 px chia dải tông da"
+  },
+  {
+   "role": "nhãn bao bì",
+   "hex": "#DDB387",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 1 / 비주얼3 / KEM CHE KHUYẾT ĐIỂM SECOND SKIN",
+   "use": "nhãn nhỏ cạnh ảnh sản phẩm"
+  },
+  {
+   "role": "khối ảnh",
+   "hex": "#DFCABD",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 01 / 사각형 13 복사",
+   "use": "khối be sau ảnh nhỏ"
+  },
+  {
+   "role": "Khối ảnh xanh dương",
+   "hex": "#5594BF",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 01 / 사각형 4 복사",
+   "use": "khối xanh biển sau ảnh (bị ảnh che)"
+  },
+  {
+   "role": "sắc độ nền lạnh (cool undertone)",
+   "hex": "#EFD2C4",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 컬러표 / 타원 6",
+   "use": "chấm Luminous Rose COOL"
+  },
+  {
+   "role": "sắc độ nền trung tính (neutral undertone)",
+   "hex": "#F4E0D3",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 컬러표 / 타원 6 복사",
+   "use": "chấm Natural Neutral NEUTRAL"
+  },
+  {
+   "role": "sắc độ nền ấm (warm undertone)",
+   "hex": "#F4DFC6",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 컬러표 / 타원 6 복사 2",
+   "use": "chấm Warm Ivory WARM"
+  },
+  {
+   "role": "ô màu 17",
+   "hex": "#F7D7BF",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 막대형식 / 사각형 28",
+   "use": "ô 17 Fair"
+  },
+  {
+   "role": "ô màu 21",
+   "hex": "#F5D4B5",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 막대형식 / 사각형 28 복사",
+   "use": "ô 21 Light"
+  },
+  {
+   "role": "ô màu 22",
+   "hex": "#F3CFAC",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 막대형식 / 사각형 28 복사 2",
+   "use": "ô 22 Medium"
+  },
+  {
+   "role": "ô màu 23",
+   "hex": "#F2CAA1",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 막대형식 / 사각형 28 복사 2 (ô 4)",
+   "use": "ô 23 Natural"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "thanh sáng→tối của bảng màu",
+   "stops": [
+    [
+     "#F8E8D3",
+     0
+    ],
+    [
+     "#EBC79D",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 컬러표 / 사각형 41 복사 (gradient '모래_01', Angl -90 = trên→dưới, 44×1240 @780)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên sản phẩm",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49.8,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#61605F",
+   "effects": "none; single line, centred",
+   "sample": "KEM CHE KHUYẾT ĐIỂM SECOND SKIN",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 1 / 비주얼2 / KEM CHE KHUYẾT ĐIỂM SECOND SKIN"
+  },
+  {
+   "role": "Nội dung (giới thiệu sản phẩm)",
+   "font_original": "Akkurat (VN glyphs MyriadPro-Regular)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.2,
+   "tracking": -20,
+   "leading": 1.58,
+   "case": "sentence",
+   "color": "#61605F",
+   "effects": "none; centred",
+   "sample": "Các sắc tố che phủ đậm đặc mang lại độ che phủ hoàn hảo, tạo nên làn da mịn màng không tì vết",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 1 / 비주얼2 / Các sắc tố che phủ…"
+  },
+  {
+   "role": "nhãn tab",
+   "font_original": "KintoSans-Bold (VN 'Che phủ'); Akkurat-Bold (EN 'Cover', 'Fitting')",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.1,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#DCC2B1",
+   "effects": "none; centred on the cream back card",
+   "sample": "Che phủ",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 01 / Che phủ"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (dạng tab)",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 59.5,
+   "tracking": -20,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#61605F",
+   "effects": "none; centred, 2 lines (source sets leading 0.7 with an empty line between = 1.4 per visible line); other tabs use 49.8–55.4 px",
+   "sample": "Hoàn hảo như mong muốn\nTự nhiên như làn da thật",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 01 / Hoàn hảo như mong muốn  Tự nhiên…"
+  },
+  {
+   "role": "Nội dung tiếng Việt (dạng tab)",
+   "font_original": "Akkurat (VN glyphs MyriadPro-Regular)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.8,
+   "tracking": -20,
+   "leading": 1.43,
+   "case": "sentence",
+   "color": "#61605F",
+   "effects": "none; centred (Cover/Fitting tabs: 36.1 px, leading 1.53)",
+   "sample": "Công thức che phủ hoàn hảo, giúp che khuyết điểm\nmà trông vẫn đẹp tự nhiên",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 01 / Công thức che phủ hoàn hảo…"
+  },
+  {
+   "role": "Chú thích (trên ảnh, in đậm căn trái)",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.2,
+   "tracking": -20,
+   "leading": 1.58,
+   "case": "sentence",
+   "color": "#61605F",
+   "effects": "none; left-aligned under the photo, ≤ 2 lines, ~610 px wide; some captions use NotoSansCJKkr-Bold 36 px tr -15",
+   "sample": "Che phủ hoàn hảo các khuyết điểm của làn da chỉ với một lượng nhỏ",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 01 / Che phủ hoàn hảo các khuyết điểm…"
+  },
+  {
+   "role": "Nhãn chú thích (chữ in hoa, căn phải)",
+   "font_original": "Akkurat (VN glyphs MyriadPro-Regular)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.7,
+   "tracking": 0,
+   "leading": 1.8,
+   "case": "upper",
+   "color": "#61605F",
+   "effects": "none; right-aligned, 1–2 lines, top aligned with the bold caption; Fitting tab uses NotoSansCJKkr-Regular 27.7 px",
+   "sample": "TEXTURE CÓ THỂ\nCHỒNG NHIỀU LỚP",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 01 / TEXTURE CÓ THỂ CHỒNG NHIỀU LỚP"
+  },
+  {
+   "role": "Nhãn Trước / Sau (Before/After)",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.7,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "white on the photo, top-left of each half",
+   "sample": "Trước",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 2 / 비포에프터 / Trước"
+  },
+  {
+   "role": "Dòng dẫn phân mục",
+   "font_original": "Akkurat (VN glyphs MyriadPro-Regular)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.2,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#8E7C6D",
+   "effects": "none; centred under the diamond",
+   "sample": "CÔNG NGHỆ",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 시험 / 롱웨어필름시스템 / CÔNG NGHỆ"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 58.2,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#7B6B62",
+   "effects": "none; single line, centred",
+   "sample": "Che phủ kép",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 시험 / 듀얼커버 / Che phủ kép"
+  },
+  {
+   "role": "Nội dung phân mục",
+   "font_original": "Akkurat (VN glyphs MyriadPro-Regular)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.2,
+   "tracking": -20,
+   "leading": 1.54,
+   "case": "sentence",
+   "color": "#7B6B62",
+   "effects": "none; centred",
+   "sample": "Hạt pigment che phủ kép tạo nên lớp nền mỏng và đậm chuẩn\nmà không gây vón cục.",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 시험 / 듀얼커버 / Hạt pigment che phủ kép…"
+  },
+  {
+   "role": "Tiêu đề bảng màu (bản gốc tiếng Anh)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49.8,
+   "tracking": 0,
+   "leading": 1.36,
+   "case": "sentence",
+   "color": "#8E7C6D",
+   "effects": "none; centred under the diamond (VN Description of the foundation sets the same slot in KintoSans-Bold)",
+   "sample": "Segmentalized shades for\na natural base makeup",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 타이틀 / Segmentalized shades for  a natural base makeup"
+  },
+  {
+   "role": "Nội dung biểu đồ (bản gốc tiếng Anh)",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.2,
+   "tracking": -20,
+   "leading": 1.58,
+   "case": "sentence",
+   "color": "#61605F",
+   "effects": "none; centred",
+   "sample": "Create a natural base makeup like my skin\nwith segmentalized shades according to brightness",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 타이틀 / Create a natural base makeup…"
+  },
+  {
+   "role": "Mã màu (ô tile)",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.2,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#64585A",
+   "effects": "none; centred inside the tile",
+   "sample": "17",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 막대형식 / 17"
+  },
+  {
+   "role": "Tên màu (ô tile)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.7,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#64585A",
+   "effects": "none; centred ≈ 36 px under the tile",
+   "sample": "FAIR",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 막대형식 / FAIR"
+  },
+  {
+   "role": "Tên màu (bảng quệt chất màu)",
+   "font_original": "Constantia (name) + Akkurat 27.7 (code)",
+   "font_kit": "Constantia Regular (code: Be Vietnam Pro Regular)",
+   "font_kit_file": "fonts/constan.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44.3,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#64585A",
+   "effects": "code right of the name, 27.7 px, same baseline; sits under its smear",
+   "sample": "FAIR 17",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 컬러표 / FAIR + 17"
+  },
+  {
+   "role": "Nhãn dải tông màu",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.5,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#64585A",
+   "effects": "none; bottom-left of each band, right of the gradient bar, just above the next rule",
+   "sample": "Medium",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 컬러표 / Medium"
+  },
+  {
+   "role": "Nhãn sắc độ nền (undertone)",
+   "font_original": "Akkurat (name) + Akkurat-Bold (caps word)",
+   "font_kit": "Be Vietnam Pro Regular + Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.7,
+   "tracking": -20,
+   "leading": 1.45,
+   "case": "title",
+   "color": "#64585A",
+   "effects": "2 lines centred under a 48 px dot",
+   "sample": "Luminous Rose\nCOOL",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 컬러표 / Luminous Rose COOL"
+  },
+  {
+   "role": "Nhãn swatch màu (trên ảnh tay)",
+   "font_original": "Constantia (name) + Akkurat 18.6 (code)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31.8,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "white on skin photo; small code left of the name; labels stepped diagonally along the swatch lines",
+   "sample": "FAIR",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 컬러 / 팔목컷 / FAIR + 17"
+  },
+  {
+   "role": "Nhãn bao bì (đặt cạnh sản phẩm)",
+   "font_original": "Akkurat 23.5 + NotoSansCJKkr-Regular 15.2",
+   "font_kit": "Be Vietnam Pro Regular; Noto Sans CJK KR Regular (latin-vi)",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 23.5,
+   "tracking": -20,
+   "leading": 1.47,
+   "case": "upper",
+   "color": "#DDB387",
+   "effects": "line 2 'CÔNG THỨC CHE PHỦ CAO TỰ NHIÊN' at 15.2 px",
+   "sample": "KEM CHE KHUYẾT ĐIỂM SECOND SKIN",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 1 / 비주얼3 / KEM CHE KHUYẾT ĐIỂM SECOND SKIN"
+  },
+  {
+   "role": "Tiêu đề hướng dẫn sử dụng",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49.8,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#8E7C6D",
+   "effects": "2 sizes in one block: line 1 'HOW-TO' is 31.8 px, line 2 49.8 px; centred under the diamond",
+   "sample": "HOW-TO\nBuild Up Second Skin Layer",
+   "from": "research/_psd/hince/e_Second_Skin_Cover_Concealer_The_Moment_Collection_Description_VIE_VN_eaeb4f / 3 / 빌드업 / HOW-TO Build Up Second Skin Layer"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "none_line_logotype",
+   "text": "(không có)",
+   "desc": "Line Second Skin Cover Concealer không có chữ vẽ riêng: tiêu đề trong Description/SKU đều là chữ gõ; trên tuýp chỉ có logo hince dọc. Chữ vẽ duy nhất là OWN YOUR MOMENT — thuộc collection c_the_moment.",
+   "asset": null,
+   "variants": [],
+   "font_original": "Chỉ dùng chữ gõ (text layer)",
+   "recipe": "Tiêu đề line = chữ gõ 'KEM CHE KHUYẾT ĐIỂM SECOND SKIN' Be Vietnam Pro Bold 49.8 px, letter-spacing -0.02em, #61605F, căn giữa. Cần OWN YOUR MOMENT thì lấy từ collections/c_the_moment.",
+   "ai_prompt": "",
+   "when": "Không áp dụng — dùng type role 'product title'.",
+   "dont": [
+    "không tự vẽ logotype cho line",
+    "không dùng OWN YOUR MOMENT ngoài thiết kế The Moment Collection"
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "tab_arch_card",
+   "name": "Thẻ tab bo một góc (2 lớp)",
+   "type": "tab",
+   "asset": "assets/sscc__element__tab_arch_blue.webp",
+   "desc": "Như Second Skin Foundation: thẻ kem phía sau ló 94 px ở trên mang nhãn tab; thẻ trước bo cùng góc. Asset tab_arch_blue = lớp trước của tab 'Che phủ': ảnh người mẫu nghiêng mặt trước biển, đã cắt theo dáng thẻ (export nguồn 785×1308 @780); 24% trên cùng là trời sáng đều (luminance 235) để đặt chữ. assets/sscc__element__tab_arch_cream.png = lớp sau.",
+   "spec": "Lớp sau: x 0 → 1080, bo góc trên-phải 270 px, nền #F8F3E7. Lớp trước: x 0 → W−42, top = top lớp sau + 94 px, cùng bán kính; dùng ảnh hoặc nền #E1EFF5 (Che phủ) / #CDD8DF (Fitting). Nhãn tab Be Vietnam Pro Bold 36 px #DCC2B1 căn giữa dải kem. Tiêu đề 59.5 px + nội dung 38.8 px #61605F đặt trên vùng nền sáng phía trên.",
+   "when": "Mở đầu mỗi nhóm lợi ích (Che phủ / Fitting / Cover).",
+   "placement": "Tràn mép trái/phải; tiêu đề cách mép trên lớp trước ≈ 60 px.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "divider_diamond",
+   "name": "Hình thoi chia mục",
+   "type": "divider",
+   "asset": "assets/sscc__element__divider_diamond.webp",
+   "desc": "Hình thoi dẹt hồng đất, đặc (smart object 42×16 @780).",
+   "spec": "58×22 px @1080, nền #AD7475; CSS clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%).",
+   "when": "Trên mọi tiêu đề mục.",
+   "placement": "Căn giữa, cách tiêu đề 30–40 px.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "caption_pair",
+   "name": "Cặp chú thích ảnh",
+   "type": "card",
+   "asset": "assets/sscc__element__spec_caption_pair.webp",
+   "desc": "Câu đậm bên trái + nhãn IN HOA bên phải dưới ảnh, nền trắng.",
+   "spec": "Lề 85 px @1080; trái Be Vietnam Pro Bold 33.2 px leading 1.58 #61605F rộng ≤ 610 px; phải Be Vietnam Pro Regular 27.7 px IN HOA leading 1.8 căn phải; cùng đường trên; cách ảnh 30–40 px.",
+   "when": "Dưới ảnh lợi ích.",
+   "placement": "Ngay dưới ảnh.",
+   "svg": "assets/sscc__element__spec_caption_pair.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_tile_strip",
+   "name": "Dải ô màu sáng→tối",
+   "type": "shape",
+   "asset": "assets/sscc__element__spec_shade_tile_strip.webp",
+   "desc": "Hàng ô vuông sát nhau, mã trong ô, tên Constantia dưới ô.",
+   "spec": "Ô 216×216 px @1080 không khe, không bo; fill theo shades[].hex_design; mã Be Vietnam Pro 33.2 px #64585A giữa ô; tên Constantia 27.7 px IN HOA #64585A dưới ô 36 px. 4 shade: 4 ô 192 px trong content box.",
+   "when": "Đầu mục bảng màu.",
+   "placement": "Dưới tiêu đề bảng màu.",
+   "svg": "assets/sscc__element__spec_shade_tile_strip.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tone_gradient_bar",
+   "name": "Thanh chuyển sáng→tối + dải tông da",
+   "type": "shape",
+   "asset": "assets/sscc__element__gradient_bar_light_to_deep.webp",
+   "desc": "Thanh dọc mép trái chuyển kem→be cát; 3 dải ngang ngăn bằng kẻ mảnh; mỗi dải có vệt kem các shade + tên, nhãn dải ở góc dưới-trái.",
+   "spec": "Thanh 55×1717 px @1080 (41×1236 asset, nguồn 44×1240 @780), gradient #F8E8D3→#EBC79D trên→dưới. Kẻ 1 px #866F66 từ thanh tới mép phải. Nhãn dải Be Vietnam Pro Bold 30.5 px #64585A ('Light / Medium / Calm' trong nguồn; bản VN của kem nền: 'Da sáng / Da trung bình / Da tối màu'). Mỗi dải 2 vệt kem so le trái/phải, tên Constantia 44.3 px + mã 27.7 px dưới vệt.",
+   "when": "Bảng màu chi tiết.",
+   "placement": "Toàn chiều rộng.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "undertone_dots",
+   "name": "Chấm undertone",
+   "type": "icon",
+   "asset": "assets/sscc__element__spec_undertone_dots.webp",
+   "desc": "3 chấm tròn cùng hàng + chữ 2 dòng.",
+   "spec": "Ø 48 px @1080; #EFD2C4 (Luminous Rose / COOL), #F4E0D3 (Natural Neutral / NEUTRAL), #F4DFC6 (Warm Ivory / WARM); tâm tại x 0.22 / 0.53 / 0.84 W (artboard 3); chữ 27.7 px #64585A.",
+   "when": "Cuối bảng màu.",
+   "placement": "Dưới kẻ cuối cùng.",
+   "svg": "assets/sscc__element__spec_undertone_dots.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "smear_texture",
+   "name": "Vệt kem từng màu",
+   "type": "texture",
+   "asset": "assets/sscc__texture__17_fair_smear.webp",
+   "desc": "Vệt kem quệt bằng cọ, nền trong suốt; có 17/21/22/23 (assets/sscc__texture__<code>_<name>_smear.png).",
+   "spec": "Giữ màu gốc; rộng 190–520 px @1080; xoay ±15°.",
+   "when": "Bảng màu, ảnh SKU, nền sau tuýp.",
+   "placement": "Sau/cạnh tuýp hoặc trên tên shade.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_tube",
+   "name": "Tuýp + đầu cọ",
+   "type": "sticker",
+   "asset": "assets/sscc__product__17_fair.webp",
+   "desc": "Ảnh cắt tuýp 17 Fair và đầu cọ đứng cạnh (Nukki); assets/sscc__product__00_tube_and_applicator.png = bản Nukki chưa xác nhận màu. Cut-out 21/22/23: collections/c_the_moment/assets.",
+   "spec": "Giữ tỉ lệ; drop-shadow(0 18px 30px rgba(97,96,95,.22)).",
+   "when": "Mọi thiết kế sản phẩm.",
+   "placement": "Trục giữa; nắp lên trên.",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tab_arch_cream_hq",
+   "name": "Tab vòm kem (HQ)",
+   "type": "tab",
+   "asset": "assets/sscc__element__tab_arch_cream.webp",
+   "desc": "Tab vòm tông kem ấm cắt từ PSD Second Skin Cover Concealer.",
+   "spec": "Đặt trên đỉnh khung thông số, căn giữa trục dọc.",
+   "when": "Tiêu đề khối ưu điểm / bước che khuyết điểm",
+   "placement": "Đỉnh thẻ thông tin, canh giữa",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_skin_ruler",
+   "name": "Thước 4 tông da tối giản (SECOND SKIN COVE)",
+   "type": "chart",
+   "asset": "assets/sscc__element__kit_skin_ruler.webp",
+   "svg": "assets/sscc__element__kit_skin_ruler.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thước đối chiếu 4 sắc độ da gọn sạch chuẩn Constantia lining-nums giúp khách chọn tông nền nhanh.",
+   "spec": "Nền trắng 96%, viền mảnh 1 px, không thừa đường kẻ.",
+   "when": "Hướng dẫn chọn tông da trên Feed, Story hoặc ảnh phụ sàn TMĐT",
+   "placement": "Nửa dưới bố cục ở lớp L3"
+  },
+  {
+   "id": "kit_frosted_3point",
+   "name": "Thẻ 3 chỉ số kính mờ (SECOND SKIN COVE)",
+   "type": "card",
+   "asset": "assets/sscc__element__kit_frosted_3point.webp",
+   "svg": "assets/sscc__element__kit_frosted_3point.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thẻ nền trắng kính mờ 01 · 02 · 03 học theo chuẩn detail page hince Hàn — trình bày độ che phủ, độ ẩm, độ bám.",
+   "spec": "Bo 18 px, số Constantia mảnh, vạch ngăn 0.9 px.",
+   "when": "Chân ảnh người mẫu hoặc ảnh cận lớp nền trên da",
+   "placement": "Chân bố cục 4:5 hoặc 1:1 ở lớp L2/L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "tab_benefit",
+   "name": "Thẻ tab lợi ích (Che phủ)",
+   "format": "4x5",
+   "ref": "refs/sscc__ref__tab_card_cover.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4556,
+     "y": 0.0333,
+     "w": 0.1,
+     "h": 0.025,
+     "px": [
+      492,
+      64,
+      108,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo thương hiệu bản màu"
+    },
+    {
+     "name": "thẻ nền kem phía sau + nhãn tab",
+     "x": 0.0,
+     "y": 0.0792,
+     "w": 1.0,
+     "h": 0.9208,
+     "px": [
+      0,
+      152,
+      1080,
+      1768
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "tab_arch_card back + 'Che phủ'"
+    },
+    {
+     "name": "thẻ phía trước (ảnh)",
+     "x": 0.0,
+     "y": 0.15,
+     "w": 0.963,
+     "h": 0.85,
+     "px": [
+      0,
+      288,
+      1040,
+      1632
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "assets/sscc__element__tab_arch_blue.png",
+     "layer_note": "Đặt lớp L1 chồng có chủ đích trên 'cream back card + tab label' (L0)"
+    },
+    {
+     "name": "tiêu đề chính + nội dung",
+     "x": 0.037,
+     "y": 0.1958,
+     "w": 0.8815,
+     "h": 0.2,
+     "px": [
+      40,
+      376,
+      952,
+      384
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tiêu đề chính tiếng Việt (tab) + nội dung tiếng Việt (tab)",
+     "layer_note": "L3 đặt trên: cream back card + tab label (L0), front card (photo) (L1)"
+    }
+   ],
+   "rules": [
+    "Bo đúng một góc trên-phải",
+    "Chữ đặt trên phần trời sáng, không đè lên mặt",
+    "Ảnh chạm mép dưới"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    780,
+    1450
+   ]
+  },
+  {
+   "id": "smear_chart",
+   "name": "Tuýp lớn + bảng màu dọc (vệt kem + dải tông)",
+   "format": "9x16",
+   "ref": "refs/sscc__ref__shade_chart_undertone.webp",
+   "zones": [
+    {
+     "name": "Thanh gradient",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.0444,
+     "h": 0.9222,
+     "px": [
+      0,
+      0,
+      48,
+      1328
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Thanh chuyển sắc tông be dọc theo mép trái"
+    },
+    {
+     "name": "Các hàng bảng biểu",
+     "x": 0.0,
+     "y": 0.0222,
+     "w": 0.9,
+     "h": 0.9,
+     "px": [
+      0,
+      32,
+      972,
+      1296
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "5 vệt kem (FAIR 17, LIGHT 21, MEDIUM 22, NATURAL 23, DEEP 24) và các hàng thang độ sáng",
+     "layer_note": "L1 đặt trên: gradient bar (L0)"
+    },
+    {
+     "name": "dải dưới (trang trí)",
+     "x": 0.1,
+     "y": 0.9222,
+     "w": 0.7222,
+     "h": 0.0778,
+     "px": [
+      108,
+      1328,
+      780,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Hàng chú giải undertone (COOL, NEUTRAL, WARM) kèm chấm tròn"
+    }
+   ],
+   "rules": [
+    "Thứ tự sáng→tối từ trên xuống",
+    "Tên shade đúng facts.json, Constantia IN HOA; mã nhỏ đi kèm",
+    "Sản phẩm ≥ 320 px rộng; chữ + sản phẩm phủ ≥ 70% chiều cao content box",
+    "Cỡ chữ tối thiểu story: tiêu đề ≥ 56 px, thân ≥ 28 px, chữ nhỏ (mã, chú thích) ≥ 20 px",
+    "Trang dài (Description) xếp vệt kem so le trái/phải trong 3 dải có nhãn Light/Medium/Calm; story rút gọn thành cột 4 hàng cạnh tuýp"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    918,
+    1349
+   ]
+  },
+  {
+   "id": "sku_shade_square",
+   "name": "Ảnh SKU shade",
+   "format": "1x1",
+   "ref": "refs/sscc__ref__sku_shade_square.webp",
+   "zones": [
+    {
+     "name": "bảng màu (shade panel)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.4889,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      528,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "màu shade + vệt kem lớn"
+    },
+    {
+     "name": "mã màu + tên",
+     "x": 0.1481,
+     "y": 0.037,
+     "w": 0.2074,
+     "h": 0.1259,
+     "px": [
+      160,
+      40,
+      224,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'17' + 'Fair' Constantia trắng",
+     "layer_note": "L3 đặt trên: shade panel (L0)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.1,
+     "y": 0.2519,
+     "w": 0.3111,
+     "h": 0.6963,
+     "px": [
+      108,
+      272,
+      336,
+      752
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "tuýp + cọ",
+     "layer_note": "L2 đặt trên: shade panel (L0)"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.4889,
+     "y": 0.0,
+     "w": 0.5111,
+     "h": 1.0,
+     "px": [
+      528,
+      0,
+      552,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh người mẫu"
+    }
+   ],
+   "rules": [
+    "Không thêm chữ quảng cáo"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Tuýp nhựa mờ ruột màu kem, nắp dài taupe hồng, chữ hince dọc; đầu cọ trắng đứng cạnh; bóng mềm",
+  "model": "Người mẫu Hàn tóc nâu búi thấp, da thật, nghiêng mặt đón gió biển hoặc cận mặt với vệt che khuyết điểm dưới mắt",
+  "background": "Trời và biển xanh nhạt, nền trắng, khối be #DFCABD",
+  "light": "Nắng tự nhiên, mềm",
+  "props": "Cọ tán nền, vệt kem trên tay/mu bàn tay"
+ },
+ "copy_voice": "Tiếng Việt ngắn, câu đối xứng (Hoàn hảo như mong muốn / Tự nhiên như làn da thật); từ khóa: che phủ, chồng lớp, tự nhiên, như làn da thật; giữ EN Cover/Fitting, HOW-TO, tên shade Fair/Light/Medium/Natural. Không giờ bền màu (36 giờ, suốt cả ngày), không %, không kết quả kiểm nghiệm.",
+ "do": [
+  "Giữ khoảng trắng và chữ xám ấm",
+  "Đặt hình thoi #AD7475 trên tiêu đề mục",
+  "Mã + tên shade đúng facts.json, sáng→tối",
+  "Dùng ảnh trời/biển sáng cho thẻ tab",
+  "Logo màu trên nền sáng"
+ ],
+ "dont": [
+  "Không dùng 24 Deep",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không chữ đen thuần",
+  "Không bo 4 góc thẻ",
+  "Không dùng OWN YOUR MOMENT ngoài The Moment Collection"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/sscc__ref__tab_card_cover.webp",
+   "shows": "thẻ tab Che phủ: nhãn, tiêu đề 2 dòng, thân, ảnh người mẫu trước biển"
+  },
+  {
+   "file": "refs/sscc__ref__photo_caption_pair.webp",
+   "shows": "ảnh cận mặt + cặp chú thích đậm trái / IN HOA phải"
+  },
+  {
+   "file": "refs/sscc__ref__product_intro.webp",
+   "shows": "tiêu đề KEM CHE KHUYẾT ĐIỂM SECOND SKIN + thân + ảnh tay cầm tuýp trên cỏ"
+  },
+  {
+   "file": "refs/sscc__ref__shade_chart_undertone.webp",
+   "shows": "bảng màu dọc: vệt kem + tên Constantia, nhãn Light/Medium/Calm, thanh chuyển, chấm undertone"
+  },
+  {
+   "file": "refs/sscc__ref__howto_section.webp",
+   "shows": "hình thoi + HOW-TO + ảnh trước/sau dùng cọ"
+  },
+  {
+   "file": "refs/sscc__ref__sku_shade_square.webp",
+   "shows": "SKU 17 Fair: mảng màu + vệt kem + 17 Fair trắng + tuýp"
+  },
+  {
+   "file": "refs/sscc__ref__sku_island_800.webp",
+   "shows": "SKU Island 800: tuýp + vệt kem + hince OFFICIAL"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout tab_benefit",
+    "element tab_arch_card",
+    "type tab label / headline VN (tab) / body VN (tab)"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout smear_chart",
+    "element product_tube",
+    "element tone_gradient_bar",
+    "element smear_texture",
+    "element undertone_dots",
+    "element divider_diamond",
+    "type chart title / shade name (smear chart) / undertone label"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "24 Deep có trong Description/SKU nhưng không có trong catalog — đã ngừng hay chưa về VN?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "BLOCKER_Q12",
+   "question": "Nhãn dải tông trong bản VN là tiếng Anh 'Light / Medium / Calm' ('Calm' có lẽ là lỗi của 'Deep') — dùng bản VN 'Da sáng / Da trung bình / Da tối màu' như kem nền?",
+   "decision": "Gom vào câu chặn việc [Q12] trình chủ duyệt (mặc định: sửa lỗi chính tả rõ ràng từ bản gốc; thống nhất nhãn mô tả tiếng Việt, giữ tên dòng/shade/POINT theo catalog).",
+   "source": "BLOCKER Q12"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font gốc KintoSans/Akkurat thay bằng Be Vietnam Pro — chấp nhận?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Ảnh Nukki 'shade-unconfirmed' (sscc__product__00_tube_and_applicator.png) là màu nào?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Màu hình thoi lấy từ pixel (smart object không có fill) — cần mã gốc.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Second Skin Cover Concealer): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Thẻ tab bo MỘT góc lớn trên-phải (270 px @1080): thẻ kem #F8F3E7 phía sau mang nhãn 'Che phủ / Cover / Fitting.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #5594BF hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Second Skin Cover Concealer): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Second Skin Cover Concealer): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Second Skin Cover Concealer): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

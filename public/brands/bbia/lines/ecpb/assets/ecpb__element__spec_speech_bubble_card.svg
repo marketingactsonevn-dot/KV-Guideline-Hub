@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 118" width="480" height="118"><defs><filter id="fspsh" x="-8%" y="-18%" width="116%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#2A1F1D" flood-opacity="0.10"/></filter></defs>
+    <g filter="url(#fspsh)">
+      <path d="M52 20 L428 20 C446 20 460 34 460 52 C460 70 446 84 428 84 L418 84 L428 96 L402 84 L52 84 C34 84 20 70 20 52 C20 34 34 20 52 20 Z" fill="#FFFFFF"/>
+      <text x="240" y="59" text-anchor="middle" font-family="'Be Vietnam Pro', 'Noto Sans', sans-serif" font-size="17" font-weight="600" fill="#111111" letter-spacing="1.4">XEM ĐÁNH GIÁ THỰC TẾ</text>
+    </g>
+    </svg>

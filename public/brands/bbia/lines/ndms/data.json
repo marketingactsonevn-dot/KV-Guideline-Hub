@@ -1,0 +1,917 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "ndms",
+ "name": "BBIA Never Die Mascara Slim",
+ "product_type": "mascara (slim brush)",
+ "catalog": "BBIA/bbia_never_die_mascara_slim",
+ "extends": "ndm",
+ "use_when": "Thiết kế ảnh/video cho BBIA Never Die Mascara Slim (thân xanh nhạt, đầu cọ mảnh; 01 Black Fit, 02 Brown Fit, 03 Rose Fit) — phiên bản 'Light Blue' tông sáng, tách biệt với hệ navy của Never Die Mascara.",
+ "aliases": [
+  "BBIA Never Die Mascara Slim",
+  "Never Die Mascara Slim",
+  "Never Die Slim",
+  "mascara slim BBIA",
+  "NDMS",
+  "never die slim mascara",
+  "mascara cọ mảnh BBIA",
+  "chuốt mi cọ mảnh BBIA",
+  "mascara xanh BBIA",
+  "Light Blue",
+  "Never Die Series",
+  "#NeverDieCurling",
+  "#ĐầuChảiSiêuMảnh",
+  "#DelicateFixing",
+  "CHOOSE MY EYELASHES",
+  "네버다이 마스카라 슬림",
+  "삐아 네버다이 마스카라 슬림",
+  "01",
+  "Black Fit",
+  "01 Black Fit",
+  "02",
+  "Brown Fit",
+  "02 Brown Fit",
+  "03",
+  "Rose Fit",
+  "03 Rose Fit",
+  "black fit",
+  "brown fit",
+  "rose fit",
+  "Màu đen ánh xám",
+  "Màu nâu tự nhiên",
+  "Màu hồng đỏ",
+  "never die mascara slim light blue"
+ ],
+ "applies_to_lines": [],
+ "inherits": "ndm",
+ "inherits_note": "Only what differs from lines/ndm is written here. Kept from ndm: 'Never Die' naming, diagonal product placement, hard-light concept shadow, RULE OF NEVER DIE logic, e-com SKU template (lockup + label bar + eye photo). Replaced: navy → pale blue/white, type → SVN-Univers Extended + Pretendard (Be Vietnam Pro).",
+ "shades": [
+  {
+   "code": "01",
+   "name": "Black Fit",
+   "hex": "#474747",
+   "hex_from": "research/BBIA/bbia_never_die_mascara_slim/facts.json shades[01] (catalog)",
+   "bar_hex": "#201D24",
+   "bar_from": "SKU Shopee_2_Single 01 label bar; Bảng màu bar #201C24 (VN_06 exports/002)",
+   "vn_name": "Màu đen ánh xám"
+  },
+  {
+   "code": "02",
+   "name": "Brown Fit",
+   "hex": "#9B7E6F",
+   "hex_from": "research/BBIA/bbia_never_die_mascara_slim/facts.json shades[02] (catalog)",
+   "bar_hex": "#5D3D2E",
+   "bar_from": "SKU Lazada_Tiktok_Web_2_Single 02 label bar (Bảng màu bar is #3A281E, VN_06 exports/003)",
+   "vn_name": "Màu nâu tự nhiên"
+  },
+  {
+   "code": "03",
+   "name": "Rose Fit",
+   "hex": "#944D4E",
+   "hex_from": "sampled: Nukki texture 84b77eaf411d8e2ce6f8 swatch median (catalog has no hex)",
+   "bar_hex": "#73383E",
+   "bar_from": "SKU Shopee_2_Single 03 label bar; Bảng màu bar #72383E (VN_06 exports/004)",
+   "vn_name": "Màu hồng đỏ"
+  }
+ ],
+ "story": "Never Die Mascara Slim là phiên bản đầu cọ mảnh 5 mm của Never Die Series, làm mới năm 2025 với thân ống xanh nhạt: chuốt rõ từng sợi mi, gọn và tự nhiên. Trang VN mang sắc thái sáng nhẹ — nền trắng/xanh rất nhạt, thẻ hashtag xanh baby, bong bóng đánh giá và dải màu riêng cho từng tông.",
+ "mood_keywords": [
+  "Xanh dương nhạt",
+  "sạch sẽ, tinh gọn",
+  "thoáng nhẹ",
+  "Tinh tế",
+  "tươi mới",
+  "Thường ngày",
+  "lấy review thực tế làm trọng tâm"
+ ],
+ "signature": [
+  "Thân ống xanh xám nhạt #8FA8BE thay cho navy; nền trắng hoặc xanh rất nhạt #F5F9FA / #E2ECF4",
+  "Pill hashtag chữ nhật xanh baby #9CC0DE chữ trắng ('#Chuốt rõ từng sợi mi', '#Sợi mi tinh tế', '#Cọ siêu mảnh')",
+  "Tiêu đề in hoa SVN-Univers Extended Black #1A1A1A ('BẢNG MÀU', 'LƯU Ý', 'CHOOSE MY EYELASHES'), headline VN Pretendard Medium #252525 + hashtag CamelCase",
+  "Dải màu full-width dưới ảnh mắt: 01 #201D24, 02 #5D3D2E, 03 #73383E, chữ trắng '01 Black Fit' Univers Extended",
+  "Bong bóng review trắng có sao, chữ highlight nền #D8DEF0; tag 'Trước/Sau' xám #C0C0C0"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/e_Mascara_Slim_Never_Die_Series_Description_VIE_Short_Light_Blue_VN_04_cc33e9 … _12_7ec389",
+   "what": "9 short VN PSD pages (1000 w): text runs (fonts, sizes, colours) and shape colours"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Never_Die_Mascara_Slim_Never_Die_Series_Description_VIE_6c838f",
+   "what": "PDF 12 pages (no text spans)"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Never_Die_Mascara_Slim_Never_Die_Series_SKU_FILE_02_03_5aad14",
+   "what": "SKU PSD 800: lockup RobotoCondensed-Bold 30 + Regular 17 t20"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Never Die Mascara Slim/SKU",
+   "what": "single SKUs per shade (Shopee/Lazada), group light blue, Korea swatch, Korea model, real product"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Never Die Mascara Slim/Nukki",
+   "what": "wand 01, wand 02, capped tube (shade-unconfirmed), swatch textures 01/02/03"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Never Die Mascara Slim/Concept Shot",
+   "what": "3 shots: light-blue tubes on white/pale blue with hard light"
+  },
+  {
+   "file": "research/BBIA/bbia_never_die_mascara_slim/facts.json",
+   "what": "01 Black Fit, 02 Brown Fit, 03 Rose Fit, 3ml"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F5F9FA",
+   "from": "…VN_04_cc33e9 / preview.jpg (5,5) review page ground",
+   "use": "nền trang xanh nhạt"
+  },
+  {
+   "role": "nền",
+   "hex": "#E2ECF4",
+   "from": "…VN_10_3b5f11 / exports/003 (Slim compare column), VN_11 exports/001",
+   "use": "Cột hẹp / khung mảng sáng"
+  },
+  {
+   "role": "nền",
+   "hex": "#EEEEEE",
+   "from": "…VN_10_3b5f11 / exports/002 (Never Die Mascara column)",
+   "use": "Mascara đối chiếu trong phần so sánh"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#9CC0DE",
+   "from": "…VN_05_034f69 / exports/003 'Rectangle 2' (hashtag pills 187×49 @1000)",
+   "use": "Pill hashtag, màu nhấn"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#9CBDDB",
+   "from": "…VN_07_149297 / text 'Đầu cọ mảnh 5mm'",
+   "use": "Chữ nhấn trên nhãn viên thuốc #F2F2F4"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#8FA8BE",
+   "from": "Nukki d002a6a5ae67e0e6b980 tube body median",
+   "use": "Màu sản phẩm; sắc độ đạo cụ và nền lân cận"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D8DEF0",
+   "from": "…VN_04_cc33e9 / exports/003 (highlight behind review text)",
+   "use": "Tô sáng chữ trong bong bóng đánh giá"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#1A1A1A",
+   "from": "…VN_06_89253f / text 'BẢNG MÀU'; VN_12 'LƯU Ý'",
+   "use": "Tiêu đề section"
+  },
+  {
+   "role": "chữ",
+   "hex": "#252525",
+   "from": "…VN_07/08 headline texts",
+   "use": "headlines"
+  },
+  {
+   "role": "chữ",
+   "hex": "#6A6A6A",
+   "from": "…VN_05 shade VN names",
+   "use": "Mô tả màu cỡ nhỏ"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#C0C0C0",
+   "from": "…VN_07_149297 / exports/003, 004 ('Trước/Sau' tags)",
+   "use": "Thẻ trước/sau"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#201D24",
+   "from": "SKU 01 label bar",
+   "use": "01 bar"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#5D3D2E",
+   "from": "SKU 02 label bar",
+   "use": "02 bar"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#73383E",
+   "from": "SKU 03 label bar",
+   "use": "03 bar"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Trang xanh nhạt (pale blue)",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#F5F9FA",
+     50
+    ],
+    [
+     "#E2ECF4",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "…VN_04 ground #F5F9FA; VN_10 bottom #A7BBD6 fades from white (compare page)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "SVN-UniversExtended-Black",
+   "font_kit": "SVN-Univers Extended Black",
+   "font_kit_file": "fonts/SVN-Univers Extended Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 76,
+   "tracking": -25,
+   "leading": 1.05,
+   "case": "upper",
+   "color": "#1A1A1A",
+   "effects": "none",
+   "sample": "BẢNG MÀU",
+   "from": "…VN_06_89253f / 'BẢNG MÀU' 70 px @1000; 'LƯU Ý' 72 px (VN_12)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 52,
+   "tracking": -25,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#252525",
+   "effects": "2nd line = CamelCase hashtag",
+   "sample": "Tạo hàng mi sắc nét và tỉ mỉ đến từng sợi / #ĐầuChảiSiêuMảnh",
+   "from": "…VN_07_149297 / headline 48 px @1000"
+  },
+  {
+   "role": "Dòng nhấn",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 39,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#9CBDDB",
+   "effects": "on #F2F2F4 pill 278×100 @1080",
+   "sample": "Đầu cọ mảnh 5mm",
+   "from": "…VN_07_149297 / text 36 px @1000 + exports/001"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35,
+   "tracking": -25,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#232323",
+   "effects": "26 px @1080 inside shade bars and usage steps",
+   "sample": "Giúp chuốt từng sợi mi gọn gàng, đều và tơi",
+   "from": "…VN_07/08 body 32.4 px; VN_06/12 24 px @1000"
+  },
+  {
+   "role": "thẻ hashtag bo tròn",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "on #9CC0DE rectangle, no radius",
+   "sample": "#Cọ siêu mảnh",
+   "from": "…VN_05_034f69 / hashtag texts 26 px @1000"
+  },
+  {
+   "role": "đánh giá (review)",
+   "font_original": "Pretendard-Medium (+ Light footnote)",
+   "font_kit": "Be Vietnam Pro Medium + Light",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28,
+   "tracking": -25,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#242425",
+   "effects": "header 34 px; footnote 19 px #B2B2B5",
+   "sample": "Từng sợi mi tơi đẹp, chuốt rất gọn gàng.",
+   "from": "…VN_04_cc33e9 / review texts 26 px, header 31.6 px, footnote 18 px @1000"
+  },
+  {
+   "role": "Tên màu (shade)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "white on the shade bar; 27 px #070707 caps under products in the line-up",
+   "sample": "01 Black Fit",
+   "from": "…VN_06_89253f / '01 Black Fit' 37 px on bar; VN_05 25 px caps @1000"
+  },
+  {
+   "role": "Tên màu tiếng Việt",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 19,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#6A6A6A",
+   "effects": "under the shade name",
+   "sample": "Màu đen ánh xám",
+   "from": "…VN_05_034f69 / 18 px @1000"
+  },
+  {
+   "role": "Thẻ Trước/Sau (Before/After)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "on #C0C0C0 tag 92×30, top-right of the photo",
+   "sample": "Trước / Sau",
+   "from": "…VN_07_149297 / 'Trước' 'Sau' 22 px @1000"
+  },
+  {
+   "role": "Nội dung so sánh",
+   "font_original": "Pretendard-Regular / SemiBold",
+   "font_kit": "Be Vietnam Pro Regular + SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 52,
+   "tracking": -25,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#1A1A1A",
+   "effects": "criteria list 32 px SemiBold caps with ★ ratings",
+   "sample": "So sánh giữa 2 loại Never Die Mascara",
+   "from": "…VN_10_3b5f11 / 48 px + criteria 30 px @1000"
+  },
+  {
+   "role": "Lockup TMĐT",
+   "font_original": "RobotoCondensed-Bold / Regular",
+   "font_kit": "PNG brand lockup bbia__logo__lockup_official_store_black",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf; fonts/Roboto-Condensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "'chính hãng từ Hàn Quốc' 23 px t20",
+   "sample": "OFFICIAL STORE",
+   "from": "…SKU_FILE_02_03_5aad14 / lockup texts 30 / 17 px @800"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "title_never_die_mascara_slim",
+   "text": "NEVER DIE / MASCARA SLIM",
+   "desc": "Tiêu đề chữ hoa 2 dòng căn giữa dùng font grotesque bản rộng nét black, màu #1A1A1A trên nền trắng.",
+   "asset": null,
+   "variants": [],
+   "font_original": "SVN-UniversExtended-Black (cùng bộ font với 'BẢNG MÀU'; phần tiêu đề trên trang đã rasterize thành ảnh)",
+   "recipe": "SVN-Univers Extended Black 64 px @1080, tracking -25, leading 1.05, #1A1A1A, căn giữa; hàng pill hashtag cách bên dưới 40 px.",
+   "ai_prompt": "Centred two-line title 'NEVER DIE / MASCARA SLIM' in a wide extended black sans, near-black, on white.",
+   "when": "Line-up / ảnh hero trên nền trắng",
+   "dont": [
+    "Không dùng màu xanh navy cho chữ tiêu đề (đó là màu của dòng ndm)."
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "hashtag_pill",
+   "name": "Pill hashtag",
+   "type": "pill",
+   "asset": "assets/ndms__element__spec_hashtag_pill.webp",
+   "desc": "Hình chữ nhật phẳng xanh baby với hashtag trắng.",
+   "spec": "@1080: cao 53, padding 0 24, nền #9CC0DE, không bo góc (radius 0), chữ Be Vietnam Pro Medium 28 px trắng; khoảng cách 12 px; căn giữa theo hàng",
+   "when": "Dưới tiêu đề",
+   "placement": "1 hàng 3 phần tử",
+   "from": "…VN_05_034f69 / exports/003–005 [161–826, 323–372]",
+   "svg": "assets/ndms__element__spec_hashtag_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_bar",
+   "name": "Thanh mã màu",
+   "type": "card",
+   "asset": "assets/ndms__element__spec_shade_bar.webp",
+   "desc": "Thanh ngang toàn chiều rộng màu tối theo sắc shade đặt dưới hoặc cạnh ảnh macro mắt.",
+   "spec": "@1080: 935×65, nền = bar_hex của mã màu, '01 Black Fit' SVN-Univers Extended Regular 40 px trắng tại x+20; mô tả Be Vietnam Pro 26 px trắng",
+   "when": "colour chart (BẢNG MÀU)",
+   "placement": "Mép dưới mỗi ảnh cận cảnh mắt",
+   "from": "…VN_06_89253f / exports/002–004",
+   "svg": "assets/ndms__element__spec_shade_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "review_bubble",
+   "name": "Bong bóng đánh giá",
+   "type": "card",
+   "asset": "assets/ndms__element__spec_review_bubble.webp",
+   "desc": "Khung chữ nhật trắng trên trang xanh dương nhạt, 5 ngôi sao nhỏ phía trên, cụm từ chính được highlight.",
+   "spec": "@1080: ≈431×90 px mỗi khung thoại, nền #FEFEFE, không bo góc, đổ bóng nhẹ 0 2 8 rgba(0,0,0,.05); tô nhấn #D8DEF0 phía sau 1–2 từ; ngôi sao #9CC0DE",
+   "when": "Trang đánh giá thực tế",
+   "placement": "Xếp zíc-zắc trái/phải dọc xuống trang",
+   "from": "…VN_04_cc33e9 / exports/002–013",
+   "svg": "assets/ndms__element__spec_review_bubble.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "compare_columns",
+   "name": "Các cột so sánh",
+   "type": "card",
+   "asset": "assets/ndms__element__spec_compare_columns.webp",
+   "desc": "Hai cột: Never Die Mascara trên nền #EEEEEE, Mascara Slim trên nền #E2ECF4 (cột được chọn có viền xanh dương).",
+   "spec": "@1080: mỗi ô 219×319, khoảng cách 295; cột Slim viền 2 px #9CC0DE",
+   "when": "CHOOSE MY EYELASHES / so sánh đầu cọ",
+   "placement": "xếp cạnh nhau",
+   "from": "…VN_10_3b5f11 / exports/002, 003; VN_11 exports/000, 001",
+   "svg": "assets/ndms__element__spec_compare_columns.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "swatch_textures",
+   "name": "Kết cấu swatch mascara",
+   "type": "texture",
+   "asset": "assets/ndms__texture__01_black_fit_swatch.webp",
+   "desc": "Các vệt swatch tách nền trong suốt (Nukki) cho từng shade.",
+   "spec": "@1080: cạnh dài 600–1000 px; mỗi shade một ảnh",
+   "when": "Bảng màu, điểm nhấn swatch",
+   "placement": "Cạnh tuýp hoặc phía dưới thanh màu shade",
+   "from": "Nukki textures 0682e4 / 26997e / 84b77e",
+   "variants": [
+    "assets/ndms__texture__02_brown_fit_swatch.webp",
+    "assets/ndms__texture__03_rose_fit_swatch.webp"
+   ],
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_navy_shard_panel",
+   "name": "Khung nền Navy cắt vệt sáng chéo (Never Die HQ)",
+   "type": "frame",
+   "asset": "assets/ndms__element__kit_navy_shard_panel.webp",
+   "svg": "assets/ndms__element__kit_navy_shard_panel.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Khung chữ nhật góc 0 px nền xanh đặc trưng bị cắt bởi vệt sáng trắng chéo mảnh — bám sát KV gốc Never Die Series HQ.",
+   "spec": "Không bo góc, độ tương phản cực cao, sẵn khoảng trống đặt packshot hoặc tiêu đề.",
+   "when": "Banner mở đầu, Story hoặc khối tiêu đề tính năng dòng Never Die",
+   "placement": "Lớp L1/L2 theo lưới cột chuẩn"
+  },
+  {
+   "id": "kit_rule_bar",
+   "name": "Thanh tiêu đề sắc cạnh 0 px (Rule Strip HQ)",
+   "type": "bar",
+   "asset": "assets/ndms__element__kit_rule_bar.webp",
+   "svg": "assets/ndms__element__kit_rule_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh ngang góc vuông 0 px chữ trắng sắc gọn — bám đúng thanh phụ đề trang RULE OF NEVER DIE HQ.",
+   "spec": "Góc vuông tuyệt đối 0 px, đặt ngay dưới tiêu đề extended đen đậm trên nền trắng.",
+   "when": "Nhấn dòng phụ đề công dụng trên trang trắng tối giản của Never Die",
+   "placement": "Ngay dưới headline chính, căn giữa ở lớp L3"
+  },
+  {
+   "id": "kit_waterproof_seal",
+   "name": "Con dấu kỹ thuật WATERPROOF nét mảnh",
+   "type": "badge",
+   "asset": "assets/ndms__element__kit_waterproof_seal.webp",
+   "svg": "assets/ndms__element__kit_waterproof_seal.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Vòng tròn nét mảnh 1.2 px hiện đại kèm biểu tượng giọt nước gạch chéo sắc sảo.",
+   "spec": "Đường kính 116–136 px @1080, màu xanh navy tương phản cao.",
+   "when": "Gắn khi nhấn công dụng chống nước / chống lem trôi",
+   "placement": "Góc trên phải khung thông số ở lớp L4"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "lineup_light",
+   "name": "Line-up trên nền trắng",
+   "format": "detail_1000w",
+   "ref": "refs/ndms__ref__title_lineup.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2,
+     "y": 0.0474,
+     "w": 0.6,
+     "h": 0.1541,
+     "px": [
+      216,
+      64,
+      648,
+      208
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering title_never_die_mascara_slim"
+    },
+    {
+     "name": "các nhãn pill",
+     "x": 0.1481,
+     "y": 0.2489,
+     "w": 0.7037,
+     "h": 0.0415,
+     "px": [
+      160,
+      336,
+      760,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "3 pill hashtag"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.1481,
+     "y": 0.4385,
+     "w": 0.7037,
+     "h": 0.3615,
+     "px": [
+      160,
+      592,
+      760,
+      488
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3 thỏi dựng đứng, gắn tag NEW trên màu 02/03"
+    },
+    {
+     "name": "các nhãn",
+     "x": 0.1481,
+     "y": 0.8119,
+     "w": 0.7037,
+     "h": 0.1185,
+     "px": [
+      160,
+      1096,
+      760,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên màu IN HOA + tên tiếng Việt + hình tròn swatch"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "Thứ tự màu 01→03"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1266
+   ]
+  },
+  {
+   "id": "bang_mau",
+   "name": "Bảng màu",
+   "format": "detail_1000w",
+   "ref": "refs/ndms__ref__bang_mau.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.072,
+     "y": 0.02,
+     "w": 0.856,
+     "h": 0.108,
+     "px": [
+      72,
+      40,
+      856,
+      216
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "BẢNG MÀU + sub line"
+    },
+    {
+     "name": "hàng 01",
+     "x": 0.072,
+     "y": 0.168,
+     "w": 0.888,
+     "h": 0.252,
+     "px": [
+      72,
+      336,
+      888,
+      504
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ảnh cận mắt macro + swatch, shade_bar 01"
+    },
+    {
+     "name": "hàng 02",
+     "x": 0.072,
+     "y": 0.432,
+     "w": 0.888,
+     "h": 0.248,
+     "px": [
+      72,
+      864,
+      888,
+      496
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tương tự, thanh màu 02"
+    },
+    {
+     "name": "hàng 03",
+     "x": 0.072,
+     "y": 0.7,
+     "w": 0.888,
+     "h": 0.268,
+     "px": [
+      72,
+      1400,
+      888,
+      536
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tương tự, thanh màu 03"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "Các thanh căn lề trái/phải xen kẽ"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2000
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1960
+    ]
+   },
+   "ref_size": [
+    800,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki tuýp xanh dương nhạt #8FA8BE in chữ BBIA trắng, đầu cọ mảnh 5 mm; đặt chéo hoặc dựng thẳng",
+  "model": "SKU mẫu Hàn Quốc: cận mặt soft-glam trên nền tối; ảnh macro mắt cho từng shade.",
+  "background": "trắng, xanh dương nhạt #F5F9FA–#E2ECF4",
+  "light": "Ánh sáng gắt tạo bóng đổ chéo sắc nét trên ảnh concept",
+  "props": "none"
+ },
+ "copy_voice": "VN nhẹ, rõ ích lợi, kèm hashtag CamelCase tiếng Việt (#ĐầuChảiSiêuMảnh, #NeverDieCurling); review khách hàng ở ngôi thứ nhất.",
+ "do": [
+  "Dùng màu dải đúng từng shade",
+  "Giữ nền sáng xanh nhạt/trắng",
+  "Tên shade đúng catalog: Black Fit, Brown Fit, Rose Fit"
+ ],
+ "dont": [
+  "Không dùng navy của Never Die Mascara làm nền chính",
+  "Không dùng huy hiệu weVegan / trang kiểm nghiệm nếu chưa duyệt",
+  "Không trích review như số liệu",
+  "Không dùng chữ tiếng Hàn"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ndms__ref__review_bubbles.webp",
+   "shows": "Trang đánh giá thực tế: các khung thoại trắng trên nền xanh nhạt"
+  },
+  {
+   "file": "refs/ndms__ref__title_lineup.webp",
+   "shows": "tiêu đề, các pill hashtag, 3 tuýp kèm nhãn màu và tag NEW"
+  },
+  {
+   "file": "refs/ndms__ref__bang_mau.webp",
+   "shows": "BẢNG MÀU colour chart with shade bars"
+  },
+  {
+   "file": "refs/ndms__ref__point_01_brush.webp",
+   "shows": "POINT 01 brush 5mm, Trước/Sau tags"
+  },
+  {
+   "file": "refs/ndms__ref__point_02.webp",
+   "shows": "Tiêu đề chính POINT 02 kèm ảnh cận macro"
+  },
+  {
+   "file": "refs/ndms__ref__point_03_swatch.webp",
+   "shows": "POINT 03 ảnh swatch lên tay các màu 01/02/03"
+  },
+  {
+   "file": "refs/ndms__ref__choose_my_eyelashes.webp",
+   "shows": "Các cột so sánh CHOOSE MY EYELASHES"
+  },
+  {
+   "file": "refs/ndms__ref__brush_compare.webp",
+   "shows": "So sánh đầu cọ kèm tag #VolumeFixing / #DelicateFixing"
+  },
+  {
+   "file": "refs/ndms__ref__luu_y.webp",
+   "shows": "LƯU Ý usage page"
+  },
+  {
+   "file": "refs/ndms__ref__sku_single_01.webp",
+   "shows": "SKU đơn thương mại điện tử 01 (thanh màu #201D24)"
+  },
+  {
+   "file": "refs/ndms__ref__sku_single_03.webp",
+   "shows": "SKU đơn thương mại điện tử 03 Rose Fit (thanh màu #73383E)"
+  },
+  {
+   "file": "refs/ndms__ref__sku_group_light_blue.webp",
+   "shows": "Ảnh nhóm SKU nền xanh dương nhạt"
+  },
+  {
+   "file": "refs/ndms__ref__korea_model_01.webp",
+   "shows": "SKU có ảnh mẫu bản Hàn"
+  },
+  {
+   "file": "refs/ndms__ref__concept_01.webp",
+   "shows": "Ảnh concept 1"
+  },
+  {
+   "file": "refs/ndms__ref__concept_02.webp",
+   "shows": "Ảnh concept 2"
+  },
+  {
+   "file": "refs/ndms__ref__concept_03.webp",
+   "shows": "Ảnh concept 3"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout lineup_light",
+    "lettering title_never_die_mascara_slim",
+    "element hashtag_pill",
+    "product wands 01/02 + capped tube",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout bang_mau",
+    "element shade_bar",
+    "element swatch_textures",
+    "gradient pale blue page",
+    "brand logo black"
+   ],
+   "note": "Story riêng: câu chuyện màu navy của ndm không phù hợp với phiên bản Slim xanh nhạt."
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B6_HEX",
+   "question": "03 Rose Fit chưa có hex trong catalog — em lấy #944D4E từ Nukki texture; xác nhận?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "03 Rose Fit không có Nukki thân bút (chỉ có texture); tube capped tên 'shade-unconfirmed'",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Màu dải 02: trang Bảng màu #3A281E, SKU #5D3D2E — dùng màu nào?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Title 'NEVER DIE MASCARA SLIM' là raster trong trang; em ghi công thức theo SVN-Univers Extended Black",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Review thật từ người dùng: có được dùng lại nguyên văn trong quảng cáo không?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Never Die Mascara Slim): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Thân ống xanh xám nhạt #8FA8BE thay cho navy; nền trắng hoặc xanh rất nhạt #F5F9FA / #E2ECF4.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #8FA8BE với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Never Die Mascara Slim): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Never Die Mascara Slim): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Never Die Mascara Slim): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

@@ -1,0 +1,452 @@
+{
+  "note": "Canvas, standard 8px-baseline design grids, safe zones and crops for the formats used across hince & BBIA (TikTok, Instagram + Facebook, YouTube, Shopee / Lazada / TikTok Shop, Detail Pages). Px at the canvas size given. Sources: research/_web/platform_safe_zones.md + v4 grid standardization (26/11/2026).",
+  "formats": {
+    "1x1": {
+      "canvas": [
+        1080,
+        1080
+      ],
+      "use": "IG/FB feed square, e-commerce main image, YouTube community"
+    },
+    "4x5": {
+      "canvas": [
+        1080,
+        1350
+      ],
+      "use": "IG/FB feed portrait (ads 1440x1800)"
+    },
+    "3x4": {
+      "canvas": [
+        1080,
+        1440
+      ],
+      "use": "IG organic post that must look whole on the profile grid; Shopee secondary images"
+    },
+    "9x16": {
+      "canvas": [
+        1080,
+        1920
+      ],
+      "use": "TikTok, IG/FB Reels + Stories, YouTube Shorts, video covers"
+    },
+    "16x9": {
+      "canvas": [
+        1920,
+        1080
+      ],
+      "use": "YouTube thumbnail (upload 1280x720 or 3840x2160), web banner"
+    }
+  },
+  "design_grids": {
+    "1x1": {
+      "canvas": [
+        1080,
+        1080
+      ],
+      "baseline": 8,
+      "columns": 12,
+      "col_width": 60,
+      "gutter": 24,
+      "margin": {
+        "top": 48,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "safe_zone": [
+        136,
+        48,
+        944,
+        1032
+      ],
+      "ecom_safe_zone": [
+        48,
+        48,
+        1032,
+        1032
+      ],
+      "formula": "48 + 12×60 + 11×24 + 48 = 1080 px",
+      "note": "Cột 2–11 (x 132–948) khớp vùng an toàn lưới profile IG 3:4 (135–945). Ảnh chính TMĐT dùng toàn vùng 12 cột (margin 48 px)."
+    },
+    "4x5": {
+      "canvas": [
+        1080,
+        1350
+      ],
+      "baseline": 8,
+      "columns": 12,
+      "col_width": 60,
+      "gutter": 24,
+      "margin": {
+        "top": 48,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "safe_zone": [
+        48,
+        48,
+        1032,
+        1302
+      ],
+      "formula": "48 + 12×60 + 11×24 + 48 = 1080 px",
+      "note": "Margin trái/phải 48 px nằm trọn trong vùng hiển thị lưới IG 3:4 (cắt 34 px mỗi bên). Baseline 8 px (1350 ≈ 168×8 + 6)."
+    },
+    "3x4": {
+      "canvas": [
+        1080,
+        1440
+      ],
+      "baseline": 8,
+      "columns": 12,
+      "col_width": 60,
+      "gutter": 24,
+      "margin": {
+        "top": 48,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "safe_zone": [
+        48,
+        48,
+        1032,
+        1392
+      ],
+      "formula": "48 + 12×60 + 11×24 + 48 = 1080 px",
+      "note": "Hiển thị nguyên vẹn trên lưới profile IG 3:4 và ảnh phụ Shopee 3:4. Chiều cao 1440 = 180×8 px."
+    },
+    "9x16": {
+      "canvas": [
+        1080,
+        1920
+      ],
+      "baseline": 8,
+      "columns": 6,
+      "col_width": 108,
+      "gutter": 24,
+      "margin": {
+        "top": 288,
+        "right": 192,
+        "bottom": 672,
+        "left": 120
+      },
+      "outer_margin": 48,
+      "safe_zone": [
+        120,
+        288,
+        888,
+        1248
+      ],
+      "tiktok_long_caption_y": 1104,
+      "profile_grid_3x4": [
+        0,
+        240,
+        1080,
+        1680
+      ],
+      "formula": "120 + 6×108 + 5×24 + 192 = 1080 px (content box 768×960 = 96×8 × 120×8)",
+      "note": "6 cột bám trọn content box an toàn liên nền tảng (TikTok + Reels + Shorts). Trang trí được tràn tới lề ngoài 48 px; chữ chính caption dài TikTok giữ trên y=1104."
+    },
+    "16x9": {
+      "canvas": [
+        1920,
+        1080
+      ],
+      "baseline": 8,
+      "columns": 12,
+      "col_width": 112,
+      "gutter": 32,
+      "margin": {
+        "top": 64,
+        "right": 112,
+        "bottom": 64,
+        "left": 112
+      },
+      "safe_zone": [
+        112,
+        64,
+        1808,
+        1016
+      ],
+      "keep_clear": [
+        1552,
+        896,
+        1920,
+        1080
+      ],
+      "formula": "112 + 12×112 + 11×32 + 112 = 1920 px",
+      "note": "Mọi thông số đều là bội số chính xác của 8 px. Lề an toàn ~6%; góc dưới phải [1552,896,1920,1080] chừa trống cho nhãn thời lượng YouTube."
+    },
+    "detail": {
+      "canvas": [
+        1000,
+        1600
+      ],
+      "adaptive_height": true,
+      "baseline": 8,
+      "columns": 12,
+      "col_width": 62,
+      "gutter": 16,
+      "margin": {
+        "top": 48,
+        "right": 40,
+        "bottom": 48,
+        "left": 40
+      },
+      "safe_zone": [
+        40,
+        48,
+        960,
+        1552
+      ],
+      "formula": "40 + 12×62 + 11×16 + 40 = 1000 px",
+      "note": "Lưới trang chi tiết sản phẩm (PDP/Description dọc hoặc spread ngang): giữ đúng tỉ lệ ảnh tham chiếu gốc, chia 12 cột 62 px, gutter 16 px, baseline 8 px."
+    }
+  },
+  "safe_zones_9x16": {
+    "tiktok_infeed": {
+      "top": 240,
+      "bottom": 660,
+      "left": 120,
+      "right": 120,
+      "right_button_column": {
+        "w": 180,
+        "h_from_bottom": 1080
+      },
+      "bottom_with_long_caption": 812,
+      "confidence": "third party, measured from TikTok's official template zip"
+    },
+    "meta_reels_stories": {
+      "top": 269,
+      "bottom": 672,
+      "left": 65,
+      "right": 65,
+      "ads_with_disclaimer_bottom": 768,
+      "confidence": "official (Meta ads guide, 14% / 35% / 6%)"
+    },
+    "youtube_shorts": {
+      "top": 288,
+      "bottom": 672,
+      "left": 48,
+      "right": 192,
+      "confidence": "official (Google Ads help, Shorts ads)"
+    },
+    "all_platforms": {
+      "top": 288,
+      "bottom": 672,
+      "left": 120,
+      "right": 192,
+      "content_box": [
+        120,
+        288,
+        888,
+        1248
+      ],
+      "rule": "Title, product, key copy and logo sit inside content_box. Long TikTok captions: keep key copy above y=1108 (grid y=1104)."
+    }
+  },
+  "grid_crops": {
+    "instagram_profile_grid_3x4": {
+      "from_9x16": [
+        0,
+        240,
+        1080,
+        1680
+      ],
+      "from_4x5": [
+        34,
+        0,
+        1046,
+        1350
+      ],
+      "from_1x1": [
+        135,
+        0,
+        945,
+        1080
+      ],
+      "confidence": "geometry from the 3:4 grid (01/2025)"
+    },
+    "tiktok_profile_grid_3x4": {
+      "from_9x16": [
+        0,
+        240,
+        1080,
+        1680
+      ],
+      "confidence": "third party"
+    },
+    "rule": "A 9:16 cover keeps title + product inside y 288–1248, so it reads both full screen and on the grid."
+  },
+  "youtube_thumbnail_16x9": {
+    "canvas": [
+      1920,
+      1080
+    ],
+    "keep_clear": {
+      "bottom_right": [
+        1552,
+        896,
+        1920,
+        1080
+      ]
+    },
+    "margin": 0.06,
+    "rule": "Duration badge covers the bottom-right corner [1552,896,1920,1080] (8px grid); keep 6% margin; title readable at 320 px wide.",
+    "confidence": "official size; badge area third party"
+  },
+  "ecommerce_main_1x1": {
+    "shopee": {
+      "min": [
+        500,
+        500
+      ],
+      "product_share": 0.7,
+      "background": "white or plain",
+      "text": "avoid; notes/logo only top, sides or bottom-right",
+      "mall_logo": "top-left or top-right, ≤10% of area",
+      "confidence": "official"
+    },
+    "tiktok_shop": {
+      "min": [
+        600,
+        600
+      ],
+      "product_share": 0.6,
+      "background": "single colour, white preferred",
+      "text": "no sticker/watermark over the product",
+      "confidence": "official (23/04/2026)"
+    },
+    "lazada": {
+      "rule": "Áp dụng chung luật ảnh chính 1:1 của Shopee (cả hince và BBIA) theo quyết định chủ [Q03] (26/11/2026).",
+      "confidence": "owner-approved 26/11/2026 (Q03)"
+    }
+  },
+  "universal_short_cover": {
+    "canvas": [
+      1080,
+      1920
+    ],
+    "ratio": "9:16",
+    "baseline": 8,
+    "profile_grid_3x4": [
+      0,
+      240,
+      1080,
+      1680
+    ],
+    "square_core_1x1": [
+      0,
+      424,
+      1080,
+      1496
+    ],
+    "universal_title_box": [
+      120,
+      424,
+      888,
+      1248
+    ],
+    "top_bleed_no_text": [
+      0,
+      0,
+      1080,
+      240
+    ],
+    "bottom_bleed_no_text": [
+      0,
+      1680,
+      1080,
+      1920
+    ],
+    "rule": "Xuất duy nhất 1 ảnh 1080×1920 (9:16) dùng chung TikTok và Instagram Reels. Mặt mẫu và sản phẩm nằm trọn trong khung lưới 3:4 (y 240–1680); chữ và logo nằm gọn trong hộp lõi x 120–888, y 424–1248 (bội số 8 px) để không bị cắt trên lưới 3:4/1:1 lẫn không bị UI TikTok/Reels che.",
+    "brand_rules": {
+      "hince": "Tham chiếu trực tiếp @hince_official & @hince_official_vn: ảnh dẫn dắt 90–100%, chữ cực tối giản bằng Constantia serif/italic hoặc nhãn micro tracked tinh tế — không dùng khung hộp cứng hay nhãn sale thô. Chọn đúng 1 trong 4 dạng bìa bên dưới theo mục đích bài.",
+      "BBIA": "Tham chiếu trực tiếp @bbia.official & @bbia.vietnam.official: kết hợp ảnh beauty/swatch sắc nét với bố cục nhận diện rõ ngay trên lưới 3 cột (hook 2 chữ căn giữa, tách ô cận môi + KOL, dải swatch nhiều màu, hoặc thẻ UI card đặc trưng BBIA)."
+    },
+    "archetypes": {
+      "hince": [
+        {
+          "id": "short_cover_editorial_mood_9x16",
+          "name": "Editorial Whisper Title",
+          "ratio": "92% ảnh · 8% chữ",
+          "when": "Reels mood, chân dung mẫu, launch BST (chuẩn @hince_official). 1 tiêu đề Constantia nghiêng mảnh nổi trong khoảng trống ảnh."
+        },
+        {
+          "id": "short_cover_micro_event_9x16",
+          "name": "Micro-Label Studio Teaser",
+          "ratio": "96% ảnh · 4% chữ",
+          "when": "Teaser sản phẩm mới, ảnh still-life đơn sắc, thông báo EVENT tối giản — chỉ 1 nhãn micro tracked tinh tế."
+        },
+        {
+          "id": "short_cover_polaroid_collage_9x16",
+          "name": "Tactile Polaroid / Pop-Up Recap",
+          "ratio": "75% ảnh · 25% khung giấy",
+          "when": "Recap sự kiện, pop-up store, chuỗi video chiến dịch VN (chuẩn @hince_official_vn) với khung Polaroid nghiêng trên nền lụa hồng phấn."
+        },
+        {
+          "id": "short_cover_swatch_hook_9x16",
+          "name": "Portrait + Shade Hook",
+          "ratio": "85% ảnh · 15% chữ",
+          "when": "Video swatch/review màu trên TikTok & IG VN cần nêu tên sắc độ rõ nhưng vẫn giữ khí chất editorial mượt mà."
+        }
+      ],
+      "BBIA": [
+        {
+          "id": "short_cover_minimal_hook_9x16",
+          "name": "Center-Axis Minimal Hook",
+          "ratio": "95% ảnh · 5% chữ",
+          "when": "Video beauty/lifestyle hằng ngày (chuẩn @bbia.official): cận mặt mẫu hoặc sản phẩm đời thực + 1 cụm hook 2–3 chữ trắng gọn giữa trục."
+        },
+        {
+          "id": "short_cover_split_swatch_9x16",
+          "name": "KOL + Macro Lip Swatch Inset",
+          "ratio": "90% ảnh · 10% đồ họa",
+          "when": "Review màu son nổi bật (chuẩn @bbia.vietnam.official): ảnh KOL cầm thỏi + ô cận chất môi + 1 pill mã màu Brave Red #E44B55."
+        },
+        {
+          "id": "short_cover_arm_ladder_9x16",
+          "name": "Multi-Shade Swatch Stack",
+          "ratio": "88% ảnh · 12% nhãn mã",
+          "when": "Video so sánh 4–8 màu trên tay hoặc chồng sản phẩm: gắn nhãn mã màu gọn gàng dọc theo từng sắc độ."
+        },
+        {
+          "id": "short_cover_edition_frame_9x16",
+          "name": "Playful Edition / UI Card",
+          "ratio": "80% ảnh · 20% thẻ UI",
+          "when": "Launch edition đặc biệt hoặc chuỗi Beauty Tester (chuẩn @bbia.official): thẻ UI trắng bo góc + 1 nhãn pill tên BST phía trên ảnh sản phẩm tràn khung."
+        }
+      ]
+    }
+  },
+  "giveaway_formats": {
+    "sns_principle": "Giveaway là bài đăng SNS (Instagram / Facebook / TikTok), KHÔNG phải trang web hay detail page: hình ảnh sản phẩm/mood chiếm 75–90% diện tích, chữ trên ảnh chỉ giữ 2–3 điểm neo cực gọn (nhãn GIVEAWAY, tên quà, thời gian). Toàn bộ thể lệ 3 bước và điều kiện đặt trong caption bài đăng.",
+    "feed_3x4": {
+      "canvas": [
+        1080,
+        1440
+      ],
+      "grid": "3x4",
+      "rule": "Khổ Feed 3:4 chuẩn lưới profile Instagram & Facebook: visual tràn khung hoặc khung thẻ SNS tinh gọn, tối đa 3 cụm chữ ngắn trên ảnh."
+    },
+    "story_9x16": {
+      "canvas": [
+        1080,
+        1920
+      ],
+      "grid": "9x16",
+      "rule": "Khổ Story / Reels / TikTok 9:16: đặt toàn bộ cụm tiêu đề và ảnh chủ chốt trong vùng an toàn x 120–888, y 288–1248 (khung lưới 3:4 y 240–1680)."
+    },
+    "announcement_blocks": [
+      "Visual chủ đạo chiếm 75–90% (ảnh studio sản phẩm hoặc ảnh swatch thật, KHÔNG đóng khung chữ rườm rà)",
+      "Tối đa 3 điểm neo chữ: Logo + nhãn GIVEAWAY + tên bộ quà / thời gian (DD.MM — DD.MM)",
+      "Không nhồi thể lệ 3 bước hay đoạn văn dài lên ảnh — đưa toàn bộ luật chơi vào caption"
+    ],
+    "winner_blocks": [
+      "Giữ đồng bộ visual & bảng màu với bài phát động (1 dải ảnh sản phẩm nhỏ phía trên làm neo nhận diện)",
+      "Tiêu đề CONGRATULATIONS / WINNERS rộng thoáng + danh sách @username thưa, dễ đọc (KHÔNG bảng biểu dày đặc)",
+      "1 dòng chân trang cực gọn hướng dẫn nhắn tin DM trong 48 giờ"
+    ]
+  }
+}

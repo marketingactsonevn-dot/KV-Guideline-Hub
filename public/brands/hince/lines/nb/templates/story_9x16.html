@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>hince Nu Blur Tint story 9x16</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* hince Nu Blur Tint - story 1080x1920. Ground + haze fill every edge; logo, tagline, NU BLUR, name, the 03 pair
+     (309 wide) and the 10 swatch chips (two columns of 5, catalog order) all sit in the content box x 120-888,
+     y 288-1248, centred on x 504 (_shared/FORMATS.json). Gradient stops moved up so the white lettering and name
+     sit on the rose half (white only on the dark half). Spec line left out: no room in the box; the chips carry the 10 colours. */
+  @font-face { font-family: "Gilroy"; src: url("../../../fonts/DFVN SVN-Gilroy SemiBold.otf"); font-weight: 600; font-style: normal; }
+  @font-face { font-family: "Gilroy"; src: url("../../../fonts/DFVN SVN-Gilroy SemiBold Italic.otf"); font-weight: 600; font-style: italic; }
+  @font-face { font-family: "Gilroy"; src: url("../../../fonts/DFVN SVN-Gilroy Medium.otf"); font-weight: 500; font-style: normal; }
+  @font-face { font-family: "Noto KR"; src: url("../../../fonts/NotoSansCJKkr-Bold.otf"); font-weight: 700; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1920px; overflow: hidden;
+       background: linear-gradient(180deg, #F8E8EA 0%, #F8E8EA 20%, #EEC2B6 25.5%, #DA8E87 30%, #BD5455 40%, #AB6067 62%, #AB6067 100%); }
+  .abs { position: absolute; }
+  .center { left: 120px; width: 768px; text-align: center; }
+  .logo { left: 480px; top: 324px; width: 121px; }
+  .tag1 { top: 378px; color: #433C3C; font: 600 44px/1.1 "Gilroy"; letter-spacing: -0.01em; }
+  .tag2 { top: 426px; color: #D33F5E; font: italic 600 52px/1.1 "Gilroy"; letter-spacing: -0.015em; }
+  .haze { left: -50px; top: -74px; width: 1180px; mix-blend-mode: multiply; opacity: .85; }
+  .nublur { left: 144px; top: 470px; width: 720px; }
+  .pname { top: 628px; color: #FFFFFF; font: 700 52px/1 "Noto KR"; letter-spacing: -0.035em;
+           text-shadow: 0 0 16px rgba(255,255,255,.45); }
+  .prod { left: 350px; top: 690px; height: 556px; }  /* 309 wide, centred on x 504 */
+  .col { top: 690px; width: 112px; display: flex; flex-direction: column; gap: 14px; }
+  .left { left: 208px; }
+  .right { left: 689px; }
+  .chip { position: relative; width: 112px; height: 100px; }
+  .chip img { width: 112px; height: 100px; display: block; }
+  .chip span { position: absolute; left: 0; right: 0; bottom: 8px; text-align: center; color: #FFFFFF;
+               font: 500 16px/1 "Gilroy"; text-transform: lowercase; text-shadow: 0 0 6px rgba(80,30,30,.35); }
+
+html{overflow:hidden;background:#FFFFFF;}
+</style>
+</head>
+<body>
+<div class="c">
+  <img class="abs haze" src="../assets/nb__element__light_haze_band.webp" alt="">
+  <img class="abs logo" src="../../../brand/assets/brand__logo__logotype_color.webp" alt="hince">
+  <div class="abs center tag1">Um-Pah! Not the Velvet.</div>
+  <div class="abs center tag2">It’s NU BLUR</div>
+  <img class="abs nublur" src="../assets/nb__lettering__nu_blur_glow_white.webp" alt="NU BLUR">
+  <div class="abs center pname">NU BLUR TINT</div>
+  <img class="abs prod" src="../assets/nb__product__03_nu_allure.webp" alt="03 Nu Allure">
+  <div class="abs col left">
+    <div class="chip"><img src="../assets/nb__texture__01_near.webp" alt=""><span>01 Near</span></div>
+    <div class="chip"><img src="../assets/nb__texture__02_dear.webp" alt=""><span>02 Dear</span></div>
+    <div class="chip"><img src="../assets/nb__texture__03_nu_allure.webp" alt=""><span>03 Nu Allure</span></div>
+    <div class="chip"><img src="../assets/nb__texture__04_figray.webp" alt=""><span>04 Figray</span></div>
+    <div class="chip"><img src="../assets/nb__texture__05_hug.webp" alt=""><span>05 Hug</span></div>
+  </div>
+  <div class="abs col right">
+    <div class="chip"><img src="../assets/nb__texture__06_nu_rose.webp" alt=""><span>06 Nu Rose</span></div>
+    <div class="chip"><img src="../assets/nb__texture__07_heart.webp" alt=""><span>07 Heart</span></div>
+    <div class="chip"><img src="../assets/nb__texture__08_wild.webp" alt=""><span>08 Wild</span></div>
+    <div class="chip"><img src="../assets/nb__texture__09_cold.webp" alt=""><span>09 Cold</span></div>
+    <div class="chip"><img src="../assets/nb__texture__10_leather.webp" alt=""><span>10 Leather</span></div>
+  </div>
+</div>
+</body>
+</html>

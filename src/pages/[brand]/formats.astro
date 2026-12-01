@@ -1,0 +1,44 @@
+---
+import BrandShell from '../../components/BrandShell.svelte';
+import HubLayout from '../../layouts/HubLayout.astro';
+import { BRANDS, BRAND_LIST, withBase } from '../../lib/brands';
+import { buildFlatOrder, loadBrandFormats, loadBrandIndex, loadUIDict, loadUnitDossier } from '../../lib/brands.server';
+import type { BrandIndex, BrandSlug } from '../../lib/types';
+
+export function getStaticPaths() {
+  return BRAND_LIST.map(b => ({ params: { brand: b.slug } }));
+}
+
+const brandSlug = Astro.params.brand as BrandSlug;
+const brand = BRANDS[brandSlug];
+const idx = loadBrandIndex(brandSlug);
+const allIndexes: Record<BrandSlug, BrandIndex> = {
+  hince: loadBrandIndex('hince'),
+  bbia: loadBrandIndex('bbia'),
+};
+const fmt = loadBrandFormats(brandSlug);
+const uiDict = loadUIDict(brandSlug);
+const brandRec = loadUnitDossier(brandSlug, 'brand');
+const brandTemplates = brandRec?.data.templates || [];
+const flatOrder = buildFlatOrder(brandSlug, idx);
+---
+<HubLayout
+  title={`${brand.name} · Design Grid 8px, 4 Cover Types & SNS Giveaway | KV.ARCHIVE`}
+  description={`${brand.name} 8 px design grids, 1-size universal TikTok/Instagram cover thumbnail (1080×1920), and Giveaway templates.`}
+  {brandSlug}
+  unitJson={fmt}
+>
+  <BrandShell
+    client:load
+    {brandSlug}
+    pageKind="formats"
+    activeId="formats"
+    basePath={withBase('')}
+    {uiDict}
+    {idx}
+    {allIndexes}
+    {fmt}
+    {flatOrder}
+    {brandTemplates}
+  />
+</HubLayout>

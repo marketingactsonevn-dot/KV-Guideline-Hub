@@ -1,0 +1,2569 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "brand",
+ "id": "brand",
+ "name": "hince",
+ "aliases": [
+  "hince",
+  "힌스",
+  "HINCE",
+  "hince official",
+  "hince Việt Nam"
+ ],
+ "applies_to_lines": [],
+ "story": "hince = enhance + convince: khuếch đại khí chất riêng để mỗi người tin vào chính mình. hince là thương hiệu trang điểm Mood-Narrative, từ 2026 gọi gọn là 'Narrative Beauty' với ba trụ Mood / Tone / Attitude. Màu đậm đặc, giàu sắc độ, xếp lớp để lộ vẻ đẹp vốn có. Câu kết: 'Build Your Own Narrative. hince'.",
+ "story_from": "HQ guidebook; deck tr.5–6; web official (v1 brand_master §1)",
+ "mood_keywords": [
+  "Tinh tế",
+  "Tông trầm dịu",
+  "Tán đều hòa quyện",
+  "Conscious (thuần khiết có ý thức)",
+  "Chồng lớp linh hoạt",
+  "Vẻ đẹp giàu tính tự sự",
+  "Mood",
+  "Tông màu",
+  "Khí chất (Attitude)"
+ ],
+ "signature": [
+  "Logotype 'hince' chữ thường là Constantia Bold vẽ lại (không chân serif, chấm i tròn): luôn dùng file PNG, nhỏ (~11% chiều rộng canvas), giữa trên, đứng tự do; không bao giờ gõ lại",
+  "Constantia là chữ hiển thị duy nhất: Regular HOA cho tiêu đề mục, Italic cho tên màu / collection / subtitle, Bold cho headline Việt và POINT; luôn số lining",
+  "Body là sans nhân văn nhỏ, tracking âm (Noto Sans 34 px, -10, mực ấm #2D211F); Constantia không bao giờ làm đoạn văn",
+  "Nền trung tính ấm là chính (trắng, hince gray, gradient #FDF7F7 → #FCE7E6); hồng bụi (#A36D6A, deck #B36D75 / #B36F75) chỉ là điểm nhấn < 3% diện tích",
+  "Ảnh dẫn: tràn hoặc ghép sát không gutter, tông hồng-be ấm, da căng bóng; chữ rất ít, không sticker",
+  "Tiêu đề trang 2 tông 'BRAND : Philosophy' (#535353 + #A9A9A9) trong tài liệu brand",
+  "Motif hình thoi xếp tầng (buildable, layer) chỉ dùng nhỏ, một màu"
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince - Brand Identity Guidebook.pdf",
+   "what": "logotype + clearspace (tr.6), symbol + element (tr.7), font roles (tr.9–11), màu brand (tr.13), VMD (tr.14)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/Document/hince Brand Deck_2025_Final.pdf",
+   "what": "29 trang 16:9: font, cỡ, màu chữ (PDF spans), màu nền + vị trí logo (đo JPG), pattern trang cho book_theme"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/",
+   "what": "13 PNG logo / symbol / element (copy byte), font Constantia HQ v1.0x (thiếu dấu Việt), Noto Sans Việt hoá"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/AI,PSD File/Hince Logo - Color Guide.ai",
+   "what": "ghi Pantone 7524U / #A56C69 (khác guidebook)"
+  },
+  {
+   "file": "research/_psd/hince/nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561",
+   "what": "logo 4:5 bbox 533,50–667,90 @1200, Color Overlay #C54862; Constantia Italic 28 + Bold Italic"
+  },
+  {
+   "file": "research/_psd/hince/hince_Half_Moon_Cheek_Chill_Voyage_SKU_BN_CHILL_VOYAGE_LAUNCHING1409_ffde0b",
+   "what": "logo 4:5 cùng bbox, Color Overlay #679ABD"
+  },
+  {
+   "file": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_01_Full_5a416d",
+   "what": "logo shape #001111 trên trang 1000 rộng, bbox 417,140–583,192"
+  },
+  {
+   "file": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_02_Full_1c46cd",
+   "what": "Constantia Regular HOA 119, Bold HOA 145 +25, sub-head 65"
+  },
+  {
+   "file": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_03_Full_b2fc21",
+   "what": "Constantia Bold 151, NHÓM MÀU, POINT 32, caption Trước/Sau"
+  },
+  {
+   "file": "research/_psd/hince/Milky_Soap_Collection_Description_VIE_16_17_Milky_Soap_VN_Milky_Soap_6_6103f2",
+   "what": "Constantia Bold 'Chăm sóc môi' 124 -25"
+  },
+  {
+   "file": "research/_psd/hince/y_Soap_Collection_Description_VIE_16_17_Milky_Soap_VN_Milky_Soap_1_2_3_71a62f",
+   "what": "Constantia Italic tên màu 'Raw Berry' 173"
+  },
+  {
+   "file": "research/_psd/hince/_Gel_Tint_Description_VIE_26_27_RosePresso_Long_ver_VN_Rose_Espresso_3_647603",
+   "what": "Constantia Regular '2 màu MỚI' 108, số lining"
+  },
+  {
+   "file": "research/_psd/hince/ow_Gel_Tint_Description_VIE_26_27_RosePresso_VN_01_A_nh_Chi_nh_800x800_edb7ad",
+   "what": "Constantia Italic 'Rose Presso' 108 trắng"
+  },
+  {
+   "file": "research/_psd/hince/Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_2_Ma_u_Sunghoon_645e06",
+   "what": "Italic subtitle 46 -20, hashtag 36 -25"
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_3_9295c3",
+   "what": "Italic label 'Bảng màu' 74"
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_4_8ccd38",
+   "what": "Italic subtitle 54 -20 leading 1.07; caption Regular 30"
+  },
+  {
+   "file": "research/_psd/hince/llection_Description_VIE_Long_ver_Trang_Chi_Tie_t_Web_Tie_ng_Anh_p2_VN_40889e",
+   "what": "bằng chứng file Constantia HQ v1.0x mất dấu Việt (vá bằng Merriweather)"
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_SKU_02_800x800_ee8b3d",
+   "what": "ảnh SKU 800×800 không chèn logo"
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_SKU_A_nh_Chi_nh_800x800_868cd0",
+   "what": "dải ảnh chính 800×800 không chèn logo"
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220",
+   "what": "Bold HOA 'HIỆU ỨNG RAW-GLOW' tracking -50 (biên dưới tracking)"
+  },
+  {
+   "file": "research/_ig/instagram_notes.md",
+   "what": "đa số bài không chèn chữ / logo; logo như vật thể"
+  },
+  {
+   "file": "src2/_shared/FORMATS.json",
+   "what": "canvas, safe zone, grid crop, quy tắc TMĐT"
+  },
+  {
+   "file": "src/hince/brand.json + brand_master.src.md (v1)",
+   "what": "DNA, 5 từ khóa HQ, mực #2D211F, quy tắc màu"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FDF7F7",
+   "from": "deck tr.4–7 nền trái",
+   "use": "nền trang, gradient → #FCE7E6"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCE7E6",
+   "from": "deck tr.4–7 nền phải",
+   "use": "đích gradient"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_SKU_02_800x800_ee8b3d",
+   "use": "ảnh chính TMĐT, trang chi tiết"
+  },
+  {
+   "role": "nền",
+   "hex": "#CFC7C0",
+   "from": "HQ guidebook tr.13",
+   "use": "nền trung tính brand"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A36D6A",
+   "from": "HQ guidebook tr.13",
+   "use": "nhấn brand"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B36F75",
+   "from": "deck tr.3, tr.8, tr.26 chữ",
+   "use": "chữ nhấn deck"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#BD7A85",
+   "from": "deck tr.3 số trang, tr.6 'Narrative Beauty' italic, tr.7 'Design'",
+   "use": "chữ nhấn phụ deck"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#B36D75",
+   "from": "deck tr.1 panel bìa",
+   "use": "panel đậm"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#DEBFC4",
+   "from": "deck tr.3 panel",
+   "use": "panel nhạt"
+  },
+  {
+   "role": "chữ",
+   "hex": "#535353",
+   "from": "deck tr.4–6 tiêu đề",
+   "use": "tiêu đề deck (6.49:1 trên #FCE7E6)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#A9A9A9",
+   "from": "deck tr.5–6 phần 2 tiêu đề",
+   "use": "tông 2 của tiêu đề, chỉ trang trí (1.98:1)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2F2F30",
+   "from": "deck tr.6–7 Calibri body",
+   "use": "Chữ nội dung deck"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2D211F",
+   "from": "v1 brand.json colors.ink",
+   "use": "body social / trang chi tiết"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Trang deck",
+   "stops": [
+    [
+     "#FDF7F7",
+     0
+    ],
+    [
+     "#FCE7E6",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "deck tr.4–7 (đo JPG mép trái / phải)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề mục (in hoa)",
+   "font_original": "Constantia (Windows build v5.9x)",
+   "font_kit": "Constantia Regular v5.93",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 119,
+   "tracking": -10,
+   "leading": 1.18,
+   "case": "upper",
+   "color": "#313131",
+   "effects": "none",
+   "sample": "BẢNG MÀU",
+   "from": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_02_Full_1c46cd / (VN) Raw Glow Gel Tint_ON MUTE_02_Full / 07_Colorchart / title (110 px @1000)",
+   "also": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_03_Full_b2fc21 / 08_COLOR GROUP / Title 'NHÓM MÀU' cùng spec"
+  },
+  {
+   "role": "Chữ display + số",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular v5.93",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 108,
+   "tracking": 0,
+   "leading": 1.21,
+   "case": "sentence",
+   "color": "#D26465",
+   "effects": "none",
+   "sample": "2 màu MỚI",
+   "from": "research/_psd/hince/_Gel_Tint_Description_VIE_26_27_RosePresso_Long_ver_VN_Rose_Espresso_3_647603 / (VN) Raw Glow Gel Tint_Rose Espresso_3 / 01 new look / Title (200 px @2000)",
+   "numerals": "lining (bật lnum)"
+  },
+  {
+   "role": "sub-head (2 dòng HOA nhỏ)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular v5.93",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#DD7C8B",
+   "effects": "none",
+   "sample": "HIỆU ỨNG / BÓNG ẨM NHƯ GƯƠNG",
+   "from": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_02_Full_1c46cd / 06_Point_GIF / point_01*GIF / txt1 / 그룹 99 (60 px @1000)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt in hoa",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold v5.93",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 151,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#ED6A83",
+   "effects": "none",
+   "sample": "CHĂM SÓC / MÔI",
+   "from": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_03_Full_b2fc21 / (VN) Raw Glow Gel Tint_ON MUTE_03_Full / 10_립컨디셔닝 (140 px @1000)",
+   "note": "màu #ED6A83 là màu nhấn của dòng RGT, không phải màu brand; dòng khác lấy màu nhấn của dòng đó"
+  },
+  {
+   "role": "headline VN HOA giãn",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold v5.93",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 145,
+   "tracking": 25,
+   "leading": 1.04,
+   "case": "upper",
+   "color": "#ED6A83",
+   "effects": "hiệu ứng jelly của dòng RGT áp ở cấp dòng, xem lines/rgt; cấp brand = phẳng",
+   "sample": "HIỆU ỨNG / RAW-GLOW",
+   "from": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_02_Full_1c46cd / 06_Point_GIF / point_01*GIF / title (134.7 px @1000)"
+  },
+  {
+   "role": "headline VN thường",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold v5.93",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 124,
+   "tracking": -25,
+   "leading": 1.09,
+   "case": "sentence",
+   "color": "#ED6A83",
+   "effects": "none",
+   "sample": "Chăm sóc / môi",
+   "from": "research/_psd/hince/Milky_Soap_Collection_Description_VIE_16_17_Milky_Soap_VN_Milky_Soap_6_6103f2 / 06 / 립컨디셔닝 / 그룹 83 / 그룹 75 (230 px @2000)"
+  },
+  {
+   "role": "shade name lớn",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic v5.93",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 173,
+   "tracking": -5,
+   "leading": 0.8,
+   "case": "title",
+   "color": "#ED6A83",
+   "effects": "none",
+   "sample": "Raw Berry",
+   "from": "research/_psd/hince/y_Soap_Collection_Description_VIE_16_17_Milky_Soap_VN_Milky_Soap_1_2_3_71a62f / (VN) Raw Glow Gel Tint_ Milky Soap_2 / 겟더룩 / 그룹 1 / 로베리 (320 px trên panel rộng 2000)"
+  },
+  {
+   "role": "Tên bộ sưu tập",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic v5.93",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 108,
+   "tracking": -15,
+   "leading": null,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Rose Presso",
+   "from": "research/_psd/hince/ow_Gel_Tint_Description_VIE_26_27_RosePresso_VN_01_A_nh_Chi_nh_800x800_edb7ad / (VN)Rose Espresso_1 (80 px trên panel 800)"
+  },
+  {
+   "role": "Nhãn chữ nghiêng",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic v5.93",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 74,
+   "tracking": -10,
+   "leading": null,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Bảng màu",
+   "from": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_3_9295c3 (54.5 px @800)"
+  },
+  {
+   "role": "subtitle một câu",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic v5.93",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 1.07,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Chất son Raw Glow / Môi căng mọng tự nhiên",
+   "from": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_4_8ccd38 / layer '2' (40 px @800)",
+   "also": "research/_psd/hince/Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_2_Ma_u_Sunghoon_645e06 'Tại sao lại khác biệt ?' 46 px @1080, -20, #FFFFFD"
+  },
+  {
+   "role": "banner subtitle nhỏ",
+   "font_original": "Constantia-Italic + Constantia-BoldItalic",
+   "font_kit": "Constantia Italic / Bold Italic v5.93",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25,
+   "tracking": 0,
+   "leading": null,
+   "case": "sentence",
+   "color": "#333333",
+   "effects": "none",
+   "sample": "… “Um-pah” …",
+   "from": "research/_psd/hince/nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / BN_NU BLUR MINI_LAUNCHING / text (28 px @1200); BoldItalic chỉ ở từ “Um-pah”",
+   "font_kit_file_emphasis": "fonts/constanz.ttf"
+  },
+  {
+   "role": "Hashtag",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic v5.93",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": -25,
+   "leading": null,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "#…",
+   "from": "research/_psd/hince/Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_2_Ma_u_Sunghoon_645e06 (26.8 px @800)"
+  },
+  {
+   "role": "Nhãn viên thuốc / POINT",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold v5.93",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "POINT 1",
+   "from": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_03_Full_b2fc21 / 10_립컨디셔닝 / 그룹 105 / 그룹 130 (30 px @1000); chữ số tracking -25",
+   "numerals": "lining"
+  },
+  {
+   "role": "caption ảnh",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular v5.93",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -5,
+   "leading": null,
+   "case": "title",
+   "color": "#484848",
+   "effects": "none",
+   "sample": "Trước / Sau",
+   "from": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_03_Full_b2fc21 / 10_립컨디셔닝 / 그룹 29 / 그룹 27 (30 px @1000)",
+   "also": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_4_8ccd38 / layer '1' 'Dày và Dính' 30 px, 0, #484848 (Constantia-Regular)"
+  },
+  {
+   "role": "Nội dung tiếng Việt",
+   "font_original": "NotoSansCJKkr-Regular (detail page VN) / Akkurat-Regular (HQ EN)",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34,
+   "tracking": -10,
+   "leading": 1.49,
+   "case": "sentence",
+   "color": "#2D211F",
+   "effects": "none",
+   "sample": "Chất son mỏng nhẹ, lên màu ngay lớp đầu.",
+   "from": "đo 67 run NotoSansCJKkr-Regular có chữ Việt trong PSD hince: cỡ trung vị 29 px @1080 (trang chi tiết web), leading 1.49, tracking -10/-20; cỡ 34 = tối thiểu body 9:16 chủ duyệt (KV tháng 12); HQ guidebook tr.9 (KR Noto Sans KR, tracking -20)",
+   "color_from": "v1 src/hince/brand.json colors.ink (cụm tối nhất trang chi tiết: Airy Powder #2D211F); PSD body dùng #2A2A2A / #484848",
+   "vn_note": "Akkurat (font EN của HQ) không có dấu Việt: không dùng cho VN"
+  },
+  {
+   "role": "body nhấn VN",
+   "font_original": "NotoSansCJKkr-Bold / Akkurat-Bold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34,
+   "tracking": -15,
+   "leading": 1.46,
+   "case": "sentence",
+   "color": "#2D211F",
+   "effects": "none",
+   "sample": "Lên màu ngay lớp đầu.",
+   "from": "đo 62 run NotoSansCJKkr-Bold có chữ Việt: trung vị 34 px, leading 1.46, tracking -20/-15; SemiBold thay Bold vì độ dày nét 0.175 cap-height ≈ Akkurat Bold 0.177"
+  },
+  {
+   "role": "Nhãn in hoa (eyebrow)",
+   "font_original": "Pretendard SemiBold (tab banner)",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29,
+   "tracking": 200,
+   "leading": null,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "NEW",
+   "from": "research/_psd/hince/nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / tab: Pretendard SemiBold 32 px @1200 HOA trắng; tracking 160–260 chủ duyệt (KV tháng 12, v1 type_roles label-caps)"
+  },
+  {
+   "role": "deck: section title 2 tông",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular v5.93",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 0,
+   "leading": null,
+   "case": "title",
+   "color": "#535353",
+   "effects": "none",
+   "sample": "BRAND : Philosophy",
+   "from": "hince Brand Deck 2025 tr.5–6 (PDF span Constantia 46 px @1920; phần 2 #A9A9A9, trên ảnh = trắng)",
+   "size_px_at_1920": 46
+  },
+  {
+   "role": "Deck: mục lục",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold v5.93",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#B36F75",
+   "effects": "none",
+   "sample": "BRAND",
+   "from": "hince Brand Deck 2025 tr.3 (Constantia Bold 36 @1920 HOA #B36F75; sub Calibri 22 HOA; số trang Calibri 24 #BD7A85)",
+   "size_px_at_1920": 36
+  },
+  {
+   "role": "Deck: trang ngăn mục",
+   "font_original": "Constantia-Bold + Constantia",
+   "font_kit": "Constantia Bold / Regular v5.93",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 52,
+   "tracking": 0,
+   "leading": null,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Products / Core items",
+   "from": "hince Brand Deck 2025 tr.10 (Bold 92 + Regular 32 @1920, trắng trên ảnh)",
+   "size_px_at_1920": 92
+  },
+  {
+   "role": "deck: câu italic",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic v5.93",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": 0,
+   "leading": null,
+   "case": "sentence",
+   "color": "#535353",
+   "effects": "none",
+   "sample": "Narrative beauty,",
+   "from": "hince Brand Deck 2025 tr.6 (Italic 48 @1920 + logo đen #45413F đặt liền dòng); caption ảnh Italic 32 #535353 (tr.4)",
+   "size_px_at_1920": 48
+  },
+  {
+   "role": "Deck: chữ nội dung",
+   "font_original": "Calibri / Constantia",
+   "font_kit": "Noto Sans Regular (thay Calibri)",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 12,
+   "tracking": 0,
+   "leading": null,
+   "case": "sentence",
+   "color": "#2F2F30",
+   "effects": "none",
+   "sample": "hince = enhance + convince",
+   "from": "hince Brand Deck 2025 tr.6–7 (Calibri 20–22 @1920 #2F2F30; tr.6 body Constantia 24 #535353)",
+   "size_px_at_1920": 22,
+   "note": "Calibri có dấu Việt nhưng không có trong kit; xem open"
+  }
+ ],
+ "type_system": {
+  "summary": "Constantia là chữ duy nhất cho tiêu đề, tên và số. Body luôn là sans. Logo là Constantia đã vẽ lại, không phải font.",
+  "constantia": {
+   "why": "HQ chọn Constantia làm 'font điểm nhấn' (Constantia Regular = 포인트, Bold = 포인트 강조) và vẽ logotype từ Constantia (HQ guidebook tr.6, tr.9). Constantia là serif chuyển tiếp có đầu nét vát nêm, tương phản vừa, chữ nghiêng mềm: đọc ra cổ điển, ấm, không thời trang gắt — đúng 'Refined / Muted' (HQ 5 từ khóa).",
+   "weights": [
+    {
+     "style": "Regular",
+     "file": "fonts/constan.ttf",
+     "roles": [
+      "section title HOA",
+      "display chữ + số",
+      "sub-head HOA nhỏ",
+      "caption ảnh"
+     ],
+     "share": "370 run / 26 file PSD (nhiều nhất)"
+    },
+    {
+     "style": "Italic",
+     "file": "fonts/constani.ttf",
+     "roles": [
+      "tên màu / tên collection",
+      "subtitle một câu",
+      "italic label",
+      "hashtag",
+      "câu dẫn deck"
+     ],
+     "share": "75 run / 18 file"
+    },
+    {
+     "style": "Bold",
+     "file": "fonts/constanb.ttf",
+     "roles": [
+      "headline VN (HOA hoặc thường)",
+      "POINT / pill",
+      "số liệu nhấn"
+     ],
+     "share": "161 run / 23 file, 50 run có chữ Việt"
+    },
+    {
+     "style": "Bold Italic",
+     "file": "fonts/constanz.ttf",
+     "roles": [
+      "một từ nhấn bên trong câu Italic"
+     ],
+     "share": "1 run (Nu Blur Mini banner)"
+    }
+   ],
+   "size_ratios": {
+    "title_to_body": 3.0,
+    "headline_to_lead_body": 2.6,
+    "title_to_italic_subtitle": "2.0–2.4",
+    "from": "ON MUTE 02: title 119 / body Noto 39–40; Milky Soap 6: headline 124 / body 46; Raw Crush 4: title vs subtitle 54; đo từ PSD (cỡ @1080)"
+   },
+   "tracking": {
+    "range": [
+     -50,
+     25
+    ],
+    "default": {
+     "Regular HOA": -10,
+     "Regular thường": 0,
+     "Italic": -15,
+     "Bold HOA": "0 hoặc +25",
+     "Bold thường": -25,
+     "số": -25
+    },
+    "css": "letter-spacing = tracking / 1000 em (vd -10 → -0.01em)",
+    "from": "phân bố tracking các run Constantia trong PSD hince (-25: 62 run, 0: 53, -10, -5, +25; Mini -50)"
+   },
+   "leading": {
+    "title_1_line": "1.0–1.2",
+    "stack_HOA_VN": "≥ 1.15 khi dòng 2 có dấu trên (Ố, Ẩ…); PSD dùng 1.0–1.04 với dòng 2 không dấu",
+    "italic_subtitle": "1.07–1.4",
+    "from": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_03_Full_b2fc21 (1.0), research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_02_Full_1c46cd (1.04, 1.18), research/_psd/hince/hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_4_8ccd38 (1.07), research/_psd/hince/Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_2_Ma_u_Sunghoon_645e06 (1.40)"
+   },
+   "case": "Regular: HOA cho tiêu đề mục (BẢNG MÀU, NHÓM MÀU); Italic: chữ thường/Title (Raw Berry, Bảng màu); Bold: HOA hoặc câu thường cho headline VN. Không HOA cho Italic.",
+   "numerals": "Mặc định font là số old-style (R001 đọc 'Roo1'). Luôn bật lining: CSS font-variant-numeric: lining-nums; Photoshop OpenType → Proportional Lining. HQ: 'constantia는 linear 숫자를 기본으로 사용한다' (guidebook tr.9). Font có lnum, onum, pnum, tnum, smcp, case.",
+   "languages": {
+    "EN": "Constantia nguyên bản; tracking 0 (HQ tr.9 '영문 자간 0').",
+    "VN": "Chỉ dùng file kit v5.93 (constan/constanb/constani/constanz.ttf, thiếu 0 ký tự Việt). File HQ 'CONSTAN.TTF', 'constantia regular.ttf', 'hince constantia regular.ttf' là v1.00/1.01 thiếu 92 ký tự Việt nhưng trùng tên PostScript → Photoshop lặng lẽ thay font (bằng chứng: research/_psd/hince/llection_Description_VIE_Long_ver_Trang_Chi_Tie_t_Web_Tie_ng_Anh_p2_VN_40889e 'Kết cấu son Raw-Glow' bị vá bằng Merriweather-Regular).",
+    "KR": "Chữ Hàn dùng Noto Sans CJK KR (HQ tr.9, tracking -20); Constantia chỉ cho chữ Latin trong câu Hàn."
+   },
+   "fallback_chain": [
+    "Constantia v5.93 (kit)",
+    "Cambria Bold / Italic / Bold Italic (có dấu Việt, có trong Font Collection; Cambria Regular không có trong catalog)",
+    "xuất PNG từ máy có Constantia v5.93"
+   ],
+   "never": [
+    "Không dùng Constantia cho đoạn văn > 2 dòng hoặc body dưới 30 px",
+    "Không faux bold / faux italic (dùng đúng file Bold/Italic)",
+    "Không stroke, bóng đổ, bevel, gradient ở cấp brand (hiệu ứng jelly chỉ thuộc dòng RGT)",
+    "Không gõ 'hince' bằng Constantia thay logo",
+    "Không dùng file Constantia HQ v1.0x cho tiếng Việt",
+    "Không để số old-style",
+    "Không HOA toàn bộ cho Italic; không giãn chữ Italic dương"
+   ],
+   "templates": [
+    "templates/constantia_specimen.html",
+    "templates/type_scale_4x5.html"
+   ]
+  },
+  "body": {
+   "font": "Noto Sans Regular / SemiBold (kit)",
+   "why": "HQ body EN là Akkurat (không có dấu Việt), KR là Noto Sans KR; thư mục font HQ có 'Noto Sans (Việt Hoá)'. Đo cùng cap-height: nét Akkurat Regular 0.120 vs Noto Sans Regular 0.123; Akkurat Bold 0.177 vs Noto SemiBold 0.175; rộng hơn 2% / 6.5%.",
+   "rejected": [
+    "SVN-Gilroy: số đo gần nhưng bụng chữ tròn hình học, đọc ra BBIA/thương mại"
+   ],
+   "alternate": "Noto Sans CJK KR latin-vi (fonts/NotoSansCJKkr-Regular.latin-vi.otf, Medium) = đúng font trang chi tiết VN (14.533 ký tự Việt trong PSD); không có bản Bold latin-vi",
+   "min_px": {
+    "body_9x16": 34,
+    "label": 30,
+    "from": "chủ duyệt KV tháng 12 (v1 brand_master)"
+   },
+   "tracking": "-10 (detail page VN), HQ KR -20",
+   "note_vn_override": "Brand Master ưu tiên Noto Sans / Roboto; một số dòng cụ thể (vd rgt, rgt_24ss_raw_glow) dùng Be Vietnam Pro theo bản Việt hoá PSD HQ đã duyệt ở quyết định B1."
+  },
+  "composite": "HQ tr.10: chữ Hàn + Akkurat 107% cho dấu câu, ký hiệu, Latin, số; tracking 0. Áp dụng VN: không cần, Noto Sans đủ dấu.",
+  "roles_ref": "xem typography[] (mỗi vai trò có font, cỡ @1080, tracking, leading, màu, from)",
+  "owner_approved_vn_fonts": "Đã duyệt bộ font thay thế tiếng Việt trong kit (Constantia v5.93, Noto Sans, Noto Sans CJK KR, Be Vietnam Pro, SVN-Gilroy…) cho mọi dòng (quyết định B1, 26/11/2026)."
+ },
+ "lettering": [
+  {
+   "id": "logotype",
+   "text": "hince",
+   "desc": "Logotype chữ thường 'hince', vẽ lại từ Constantia Bold (theo tài liệu HQ tr.6: biến thể chữ Constantia với nét serif có lực). So với Constantia Bold gõ cùng chiều cao: giữ nguyên độ dày thân nét (135 px trên chiều cao 729), thân h, i, n cắt phẳng ở baseline (bỏ chân serif dưới), giữ serif đầu vát nêm, khớp vòm h/n mảnh và sắc hơn, chấm chữ i tròn lớn hơn, tổng chiều ngang hẹp hơn ~5% (3.342 so với 3.506). Vì vậy không thể gõ trực tiếp bằng font.",
+   "asset": "assets/brand__logo__logotype_color.webp",
+   "variants": [
+    "assets/brand__logo__logotype_white.webp",
+    "assets/brand__logo__logotype_black.webp",
+    "assets/brand__logo__logotype_blue.webp",
+    "assets/brand__logo__logotype_redlight.webp"
+   ],
+   "font_original": "custom lettering (Constantia Bold vẽ lại)",
+   "recipe": "Không dựng lại. Bắt buộc dùng PNG. Nếu thiếu file: dừng và hỏi.",
+   "ai_prompt": "Do not redraw. Place the supplied hince logotype PNG unchanged.",
+   "when": "mọi nơi cần dấu brand",
+   "dont": [
+    "Không bao giờ gõ lại bằng font chữ.",
+    "Không kéo giãn, thêm viền hay đổ bóng."
+   ],
+   "svg": "assets/brand__logo__logotype_color.svg",
+   "svg_source": "original_vector",
+   "svg_note": "Trích trực tiếp từ vector gốc hince Logo - Color Guide.ai (màu chuẩn guidebook #A36D6A)",
+   "svg_variants": [
+    "assets/brand__logo__logotype_white.svg",
+    "assets/brand__logo__logotype_black.svg",
+    "assets/brand__logo__logotype_blue.svg",
+    "assets/brand__logo__logotype_redlight.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "diamond3",
+   "name": "Ba hình thoi xếp tầng",
+   "type": "shape",
+   "asset": "assets/brand__element__diamond3_color.webp",
+   "desc": "graphic element HQ, ý buildable / layer",
+   "spec": "PNG 1309×1979, đơn sắc (Color / Black / White); chiều cao sử dụng ≤ 0.06 H canvas [CD].",
+   "when": "điểm nhấn nhỏ, chấm kết",
+   "placement": "cạnh tiêu đề hoặc cuối khối chữ, không chồng lên sản phẩm",
+   "svg": "assets/brand__element__diamond3_color.svg",
+   "svg_source": "original_vector",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "diamond1",
+   "name": "Một hình thoi",
+   "type": "shape",
+   "asset": "assets/brand__element__diamond1_wine.webp",
+   "desc": "hình thoi đơn (file HQ đặt tên sai)",
+   "spec": "PNG 1309×529; dùng như bullet, cao ≈ cap-height chữ đi kèm [CD]",
+   "when": "bullet, chấm ngăn",
+   "placement": "trước mục danh sách",
+   "svg": "assets/brand__element__diamond1_wine.svg",
+   "svg_source": "original_vector",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "symbol_h",
+   "name": "Biểu tượng H",
+   "type": "icon",
+   "asset": "assets/brand__logo__symbol_h_color.webp",
+   "desc": "H symbol HQ",
+   "spec": "PNG 2349×2291; rộng 1.1a; nhỏ nhất 60 px số / 5 mm in",
+   "when": "avatar, dấu kết",
+   "placement": "góc dưới trái / phải, cách mép ≥ a",
+   "svg": "assets/brand__logo__symbol_h_color.svg",
+   "svg_source": "original_vector",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "diamond1_white",
+   "name": "Một hình thoi (bản Trắng)",
+   "type": "shape",
+   "asset": "assets/brand__element__diamond1_white.webp",
+   "desc": "Biến thể trắng của hình thoi đơn HQ — dùng làm bullet hoặc chấm ngăn trên nền ảnh/nền tối.",
+   "spec": "Cao ≈ cap-height chữ đi kèm; đặt trên nền tối hoặc ảnh có độ tương phản ≥ 4.5:1.",
+   "when": "Bullet / chấm ngăn trên nền tối",
+   "placement": "Trước mục danh sách hoặc giữa 2 cụm từ trên nền tối",
+   "origin": "hq_psd",
+   "svg": "assets/brand__element__diamond1_white.svg",
+   "svg_source": "original_vector"
+  },
+  {
+   "id": "diamond3_black",
+   "name": "Ba hình thoi xếp tầng (bản Đen)",
+   "type": "shape",
+   "asset": "assets/brand__element__diamond3_black.webp",
+   "desc": "Biến thể đen mực của motif 3 hình thoi xếp tầng (buildable / layer) từ HQ guidebook.",
+   "spec": "Cao ≤ 0.06 H canvas; giữ nguyên góc nghiêng chuẩn HQ.",
+   "when": "Điểm nhấn tối giản trên nền sáng/giấy in đơn sắc",
+   "placement": "Cạnh tiêu đề hoặc góc cuối khối chữ",
+   "origin": "hq_psd",
+   "svg": "assets/brand__element__diamond3_black.svg",
+   "svg_source": "original_vector"
+  },
+  {
+   "id": "diamond3_white",
+   "name": "Ba hình thoi xếp tầng (bản Trắng)",
+   "type": "shape",
+   "asset": "assets/brand__element__diamond3_white.webp",
+   "desc": "Biến thể trắng của motif 3 hình thoi xếp tầng HQ — đặt trên ảnh nền tối hoặc nền rượu vang.",
+   "spec": "Cao ≤ 0.06 H canvas; giữ khoảng trống xung quanh ≥ 1 chiều cao hình thoi đơn.",
+   "when": "Điểm nhấn cuối khối chữ trên ảnh nền tối",
+   "placement": "Cạnh tiêu đề / góc cuối khối chữ trên nền tối",
+   "origin": "hq_psd",
+   "svg": "assets/brand__element__diamond3_white.svg",
+   "svg_source": "original_vector"
+  },
+  {
+   "id": "kit_buildable_frame",
+   "name": "Khung xếp lớp kiến trúc (Buildable Frame)",
+   "type": "frame",
+   "asset": "assets/brand__element__kit_buildable_frame.webp",
+   "svg": "assets/brand__element__kit_buildable_frame.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Khung nét mảnh 1 px hai lớp lệch lấy cảm hứng từ biểu tượng H buildable của hince.",
+   "spec": "Nét 1.1 px #A36D6A + khung lót #D5CCC7, gắn đúng vector hình thoi nghiêng HQ.",
+   "when": "Đóng khung ảnh chân dung editorial hoặc ảnh sản phẩm trên nền sáng",
+   "placement": "Lớp L1/L2 bám lưới cột 8 px"
+  },
+  {
+   "id": "kit_editorial_divider",
+   "name": "Thanh chia mục gắn hình thoi hince",
+   "type": "divider",
+   "asset": "assets/brand__element__kit_editorial_divider.webp",
+   "svg": "assets/brand__element__kit_editorial_divider.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường kẻ siêu mảnh 1 px đặt hình thoi nghiêng chuẩn HQ chính giữa — điểm ngắt nhịp sạch chuẩn Hàn.",
+   "spec": "Rộng 55–70% khối chữ, nét 1 px, hình thoi trung tâm đúng vector HQ.",
+   "when": "Ngăn cách tiêu đề và thân bài hoặc các cụm thông số",
+   "placement": "Giữa 2 khối chữ, cách trên/dưới ≥ 16 px"
+  },
+  {
+   "id": "kit_corner_brackets",
+   "name": "Khung góc ngắm biên tập (Gallery Brackets)",
+   "type": "frame",
+   "asset": "assets/brand__element__kit_corner_brackets.webp",
+   "svg": "assets/brand__element__kit_corner_brackets.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "4 góc chữ L siêu mảnh 1.3 px thay khung kín, giữ độ thoáng rộng đặc trưng tạp chí Hàn.",
+   "spec": "Nét 1.3 px #A36D6A kèm dấu tâm mảnh ở cạnh trên.",
+   "when": "Định vị ảnh người mẫu / macro chất son theo phong cách gallery tối giản",
+   "placement": "Lớp L2/L4 ở 4 góc ảnh"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn chọn màu chuẩn hince (Shade Pill)",
+   "type": "pill",
+   "asset": "assets/brand__element__kit_shade_pill.webp",
+   "svg": "assets/brand__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn nền trắng kính mảnh kèm viên swatch bóng nhẹ 45° và số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền 1.1 px mềm, bóng đổ cực nhẹ 6%.",
+   "when": "Ghi mã màu & tên màu trên Story, Feed swatch hoặc ảnh sản phẩm",
+   "placement": "Góc dưới ảnh sản phẩm ở lớp L3"
+  },
+  {
+   "id": "kit_frosted_3point",
+   "name": "Thẻ 3 chỉ số kính mờ (01 · 02 · 03)",
+   "type": "card",
+   "asset": "assets/brand__element__kit_frosted_3point.webp",
+   "svg": "assets/brand__element__kit_frosted_3point.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thẻ nền trắng kính mờ bo mềm lấy cảm hứng trực tiếp từ bố cục 01–02–03 của hince Half-Moon Cheek HQ.",
+   "spec": "Nền trắng 94% bo 18 px, số Constantia cỡ lớn mảnh + vạch ngăn dọc 0.9 px.",
+   "when": "Trình bày 3 ưu điểm nổi bật hoặc 3 bước dùng sản phẩm ở chân bố cục",
+   "placement": "Dưới chân ảnh 4:5 hoặc 1:1 ở lớp L2/L3"
+  },
+  {
+   "id": "kit_gradient_transition",
+   "name": "Dải chuyển sắc hiệu ứng (Texture Bar)",
+   "type": "bar",
+   "asset": "assets/brand__element__kit_gradient_transition.webp",
+   "svg": "assets/brand__element__kit_gradient_transition.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh chuyển sắc hồng phấn mềm kèm mũi tên trắng tinh tế chuẩn detail page hince HQ.",
+   "spec": "Gradient ngang mượt, chữ serif trắng thoáng khí.",
+   "when": "So sánh chất liệu (Cream → Powder, Sheer → Dewy, Matte → Blur)",
+   "placement": "Ngang chân ảnh cận chất sản phẩm ở lớp L3"
+  },
+  {
+   "id": "kit_minimal_seal",
+   "name": "Con dấu tối giản NEW (Seoul Atelier)",
+   "type": "badge",
+   "asset": "assets/brand__element__kit_minimal_seal.webp",
+   "svg": "assets/brand__element__kit_minimal_seal.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Huy hiệu tròn nét 1.1 px gắn hình thoi HQ + chữ Constantia giãn rộng tinh tế.",
+   "spec": "Đường kính 112–136 px @1080, nền trắng 92%, viền kép mảnh.",
+   "when": "Đánh dấu SKU mới (NEW) đúng gu tĩnh lặng của hince",
+   "placement": "Góc trên phải khung trong safe zone ở lớp L4"
+  },
+  {
+   "id": "kit_buildable_meter",
+   "name": "Thang đo 5 hình thoi xếp lớp (Buildable)",
+   "type": "shape",
+   "asset": "assets/brand__element__kit_buildable_meter.webp",
+   "svg": "assets/brand__element__kit_buildable_meter.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thang 5 hình thoi HQ tăng dần độ đậm 18%→100% mô tả hiệu ứng buildable.",
+   "spec": "Khung viên thuốc 1 px, 5 hình thoi đúng vector HQ.",
+   "when": "Infographic mô tả độ che phủ, độ lên màu hoặc độ bóng",
+   "placement": "Dưới cụm mô tả ngắn ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "banner_4x5_launch",
+   "name": "Banner 4:5 ra mắt (VN)",
+   "format": "4x5",
+   "ref": "refs/brand__ref__psd_banner4x5_nublur_logo_top.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4333,
+     "y": 0.0356,
+     "w": 0.1333,
+     "h": 0.0237,
+     "px": [
+      468,
+      48,
+      144,
+      32
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "logotype, phủ màu tiêu đề collection hoặc Color/White"
+    },
+    {
+     "name": "Tiêu đề + tiêu đề phụ",
+     "x": 0.1222,
+     "y": 0.0593,
+     "w": 0.7556,
+     "h": 0.2489,
+     "px": [
+      132,
+      80,
+      816,
+      336
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tiêu đề dòng/collection + Constantia Italic 25 @1080 (vùng ước lượng theo mắt)"
+    }
+   ],
+   "rules": [
+    "logo luôn trên cùng, giữa",
+    "tiêu đề + subtitle cùng màu với logo",
+    "sản phẩm/model chiếm phần dưới"
+   ],
+   "from": "research/_psd/hince/nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561, research/_psd/hince/hince_Half_Moon_Cheek_Chill_Voyage_SKU_BN_CHILL_VOYAGE_LAUNCHING1409_ffde0b",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1250
+   ]
+  },
+  {
+   "id": "deck_cover",
+   "name": "Bìa brand book 16:9",
+   "format": "16x9",
+   "ref": "refs/brand__ref__deck_p01_cover.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.3583,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      688,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh"
+    },
+    {
+     "name": "khung bảng (panel)",
+     "x": 0.3583,
+     "y": 0.0,
+     "w": 0.6417,
+     "h": 1.0,
+     "px": [
+      688,
+      0,
+      1232,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "#B36D75"
+    },
+    {
+     "name": "logo",
+     "x": 0.4167,
+     "y": 0.2963,
+     "w": 0.1292,
+     "h": 0.0741,
+     "px": [
+      800,
+      320,
+      248,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logotype màu trắng",
+     "layer_note": "L4 đặt trên: panel (L0)"
+    }
+   ],
+   "rules": [
+    "Xem mục book_theme.cover"
+   ],
+   "from": "deck tr.1",
+   "grid": {
+    "id": "16x9",
+    "canvas": [
+     1920,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 112,
+    "gutter": 32,
+    "margin": {
+     "top": 64,
+     "right": 112,
+     "bottom": 64,
+     "left": 112
+    },
+    "baseline": 8,
+    "safe_zone": [
+     112,
+     64,
+     1808,
+     1016
+    ]
+   },
+   "ref_size": [
+    1348,
+    758
+   ]
+  },
+  {
+   "id": "deck_title_page",
+   "name": "Trang nội dung 16:9",
+   "format": "16x9",
+   "ref": "refs/brand__ref__deck_p04_four_tiles_captions.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1920,
+      1080
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền slide hồng phấn nhạt"
+    },
+    {
+     "name": "logo",
+     "x": 0.1167,
+     "y": 0.1704,
+     "w": 0.1833,
+     "h": 0.1111,
+     "px": [
+      224,
+      184,
+      352,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Wordmark hince trắng bên trái",
+     "layer_note": "L4 đặt trên: background (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.4333,
+     "y": 0.2222,
+     "w": 0.1333,
+     "h": 0.0593,
+     "px": [
+      832,
+      240,
+      256,
+      64
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề BRAND căn giữa",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "Nội dung",
+     "x": 0.1167,
+     "y": 0.3333,
+     "w": 0.7667,
+     "h": 0.4593,
+     "px": [
+      224,
+      360,
+      1472,
+      496
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Dải 4 ảnh vuông ngang minh họa brand",
+     "layer_note": "L1 đặt trên: background (L0)"
+    },
+    {
+     "name": "Các chú thích",
+     "x": 0.15,
+     "y": 0.8074,
+     "w": 0.7,
+     "h": 0.0519,
+     "px": [
+      288,
+      872,
+      1344,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "4 nhãn nghiêng Philosophy, BI Design, Identity, Mood board",
+     "layer_note": "L3 đặt trên: background (L0)"
+    }
+   ],
+   "rules": [
+    "nền gradient #FDF7F7 → #FCE7E6",
+    "tiêu đề luôn trên trái, cùng cỡ mọi trang"
+   ],
+   "from": "deck tr.4–7 (vùng ước lượng từ JPG)",
+   "grid": {
+    "id": "16x9",
+    "canvas": [
+     1920,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 112,
+    "gutter": 32,
+    "margin": {
+     "top": 64,
+     "right": 112,
+     "bottom": 64,
+     "left": 112
+    },
+    "baseline": 8,
+    "safe_zone": [
+     112,
+     64,
+     1808,
+     1016
+    ]
+   },
+   "ref_size": [
+    1348,
+    758
+   ]
+  },
+  {
+   "id": "short_cover_tiktok_ig_9x16",
+   "name": "Universal 1-Size Cover TikTok & IG (4 dạng bìa · hince)",
+   "format": "9:16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "rules": [
+    "Xuất duy nhất 1 ảnh 1080×1920 dùng chung TikTok & Instagram Reels.",
+    "Chọn 1 trong 4 dạng bìa chính thức của hãng tùy mục đích video (không ép 1 kiểu cho mọi video)."
+   ],
+   "zones": [
+    {
+     "name": "hero_photo_bleed",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full bleed",
+     "content": "Ảnh mẫu/sản phẩm tràn viền 1080×1920; dải trên & dưới 240 px không đặt chữ"
+    },
+    {
+     "name": "profile_grid_3x4",
+     "layer": 1,
+     "x": 0.0,
+     "y": 0.125,
+     "w": 1.0,
+     "h": 0.75,
+     "px": [
+      0,
+      240,
+      1080,
+      1440
+     ],
+     "grid_cols": "3:4 crop",
+     "content": "Khung lưới profile 3:4 chung giữa TikTok & Instagram (y 240–1680): đặt trọn mặt mẫu & sản phẩm"
+    },
+    {
+     "name": "universal_title_box",
+     "layer": 3,
+     "x": 0.1111,
+     "y": 0.2208,
+     "w": 0.7111,
+     "h": 0.4292,
+     "px": [
+      120,
+      424,
+      768,
+      824
+     ],
+     "grid_cols": "cols 1–6",
+     "content": "Vùng lõi chữ & logo an toàn mọi nền tảng (x 120–888, y 424–1248): tránh UI TikTok/Reels & khớp cắt 1:1"
+    }
+   ]
+  },
+  {
+   "id": "giveaway_announce_3x4",
+   "name": "SNS Giveaway Phát động 3:4 (Visual-First · hince)",
+   "format": "3:4",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "rules": [
+    "Giveaway là bài SNS ưu tiên hình ảnh, tuyệt đối không dàn chữ dài như detail page hay website.",
+    "Toàn bộ thể lệ 3 bước, điều kiện và ngày kết thúc đặt trong caption Instagram/Facebook."
+   ],
+   "zones": [
+    {
+     "name": "visual_hero",
+     "layer": 0,
+     "x": 0.0444,
+     "y": 0.0333,
+     "w": 0.9111,
+     "h": 0.9333,
+     "px": [
+      48,
+      48,
+      984,
+      1344
+     ],
+     "grid_cols": "cols 1–12",
+     "content": "Ảnh studio sản phẩm / swatch chiếm 75–90% diện tích bài đăng SNS"
+    },
+    {
+     "name": "title_anchor",
+     "layer": 3,
+     "x": 0.0889,
+     "y": 0.0556,
+     "w": 0.8222,
+     "h": 0.1944,
+     "px": [
+      96,
+      80,
+      888,
+      280
+     ],
+     "grid_cols": "cols 2–11",
+     "content": "Tối đa 3 điểm neo chữ gọn: Logo + GIVEAWAY + tên quà/thời gian (thể lệ 3 bước ghi trong caption)"
+    }
+   ]
+  },
+  {
+   "id": "giveaway_winner_3x4",
+   "name": "SNS Giveaway Công bố kết quả 3:4 (hince)",
+   "format": "3:4",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "rules": [
+    "Giữ không gian thở tối thiểu 40%, không vẽ bảng kẻ dày hay đóng nhiều lớp hộp quanh tên người trúng giải."
+   ],
+   "zones": [
+    {
+     "name": "product_visual_strip",
+     "layer": 2,
+     "x": 0.0444,
+     "y": 0.0333,
+     "w": 0.9111,
+     "h": 0.2917,
+     "px": [
+      48,
+      48,
+      984,
+      420
+     ],
+     "grid_cols": "cols 1–12",
+     "content": "Dải ảnh sản phẩm đồng bộ bài phát động để giữ nhận diện chiến dịch"
+    },
+    {
+     "name": "winner_typo_list",
+     "layer": 3,
+     "x": 0.0889,
+     "y": 0.3556,
+     "w": 0.8222,
+     "h": 0.5278,
+     "px": [
+      96,
+      512,
+      888,
+      760
+     ],
+     "grid_cols": "cols 2–11",
+     "content": "Tiêu đề Congratulations + danh sách @username thưa thoáng, 1 dòng DM nhận giải"
+    }
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Sản phẩm thật, sạch, ánh sáng mềm; bao bì đã mang logo nên không chèn thêm. Ảnh chính TMĐT nền trắng, sản phẩm ≥ 60–70% khung (SKU official).",
+  "model": "Da căng bóng tự nhiên, trang điểm theo tông dòng, biểu cảm điềm tĩnh (deck tr.4–6, tr.8).",
+  "background": "Trung tính ấm (trắng, be, hồng rất nhạt) hoặc một họ màu theo collection; bokeh hồng mờ (deck tr.3–5).",
+  "light": "Mềm, ấm, không gắt; ảnh không gian tối chỉ ở trang mở/kết (deck tr.2).",
+  "props": "Vật liệu thật (vải, nước, đá, kim loại); logo như vật thể dập/khắc (IG). Không sticker, không clip-art.",
+  "allowed_sources": "Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp; giữ đúng ánh sáng mềm ấm, da căng bóng và bảng màu của brand/unit (quyết định B5)."
+ },
+ "copy_voice": "Ngắn, điềm tĩnh, gợi cảm giác thay vì cam kết. Tiêu đề 1–3 chữ (BẢNG MÀU, Chăm sóc môi); subtitle một câu Italic. Giữ nguyên chữ EN của brand: tên dòng, tên màu, Narrative beauty, POINT. Được dùng claim có trong thiết kế HQ gốc (dịch sang tiếng Việt, đối chiếu APPROVED CLAIMS trong catalog TSV); không tự thêm claim ngoài nguồn HQ (claim có trong thiết kế HQ gốc được dùng sau khi đối chiếu catalog TSV).",
+ "voice": {
+  "tone": "tinh tế, kể chuyện, tự tin nhẹ nhàng (Narrative beauty)",
+  "en_kept": [
+   "Narrative beauty",
+   "Mood / Tone / Attitude",
+   "Build Your Own Narrative.",
+   "POINT",
+   "tên dòng / tên màu"
+  ],
+  "length": {
+   "title": "1–3 chữ",
+   "subtitle": "≤ 1 câu",
+   "body": "≤ 2 câu mỗi khối"
+  },
+  "from": "deck tr.5–6; PSD VN detail page; v1 brand_master",
+  "claims": "Được dùng các claim có trong thiết kế HQ gốc (dịch sang tiếng Việt, đối chiếu APPROVED CLAIMS catalog TSV); không tự thêm claim ngoài nguồn HQ (quyết định B3)."
+ },
+ "colors": [
+  {
+   "name": "hince pink",
+   "pantone": "2341U (in mặc định); 2447C chỉ khi không in được uncoated",
+   "rgb": [
+    163,
+    109,
+    106
+   ],
+   "cmyk": [
+    40,
+    62,
+    47,
+    0
+   ],
+   "hex": "#A36D6A",
+   "swatch_vector": {
+    "2341U": "#A47378",
+    "2447C": "#A86F79",
+    "RGB": "#A36D6A"
+   },
+   "tint": {
+    "30%": "#E3D3D2"
+   },
+   "use": "Màu nhấn thương hiệu: logo, chữ nhấn ngắn, chi tiết phụ. Không dùng cho nội dung chính (chỉ dùng để nhấn mạnh trong đoạn văn).",
+   "share": "điểm nhấn",
+   "from": "HQ guidebook tr.13"
+  },
+  {
+   "name": "hince gray",
+   "pantone": "Warm Gray 2U",
+   "rgb": [
+    216,
+    208,
+    198
+   ],
+   "hex": "#CFC7C0",
+   "swatch_vector": "#D0C7C0",
+   "tint": {
+    "70%": "#DDD8D3"
+   },
+   "use": "Nền trung tính chính (lấy tông màu trung tính làm nền tiêu chuẩn chủ đạo).",
+   "share": "nền chính",
+   "from": "HQ guidebook tr.13 (RGB ghi 216/208/198, WEB #CFC7C0 → open)"
+  },
+  {
+   "name": "logo file colour",
+   "hex": "#A46C68",
+   "use": "Màu pixel của 'hince logo - Color.png'",
+   "from": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - Color.png"
+  },
+  {
+   "name": "Color Guide.ai",
+   "pantone": "7524U",
+   "cmyk": [
+    44,
+    65,
+    54,
+    1
+   ],
+   "hex": "#A56C69",
+   "use": "File AI ghi khác guidebook → open",
+   "from": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/AI,PSD File/Hince Logo - Color Guide.ai"
+  },
+  {
+   "name": "VMD main fixture",
+   "pantone": "2440C",
+   "hex": "#AB8B88",
+   "use": "Kệ chính Atelier / pop-up",
+   "from": "HQ guidebook tr.14"
+  },
+  {
+   "name": "VMD sub fixture pink",
+   "pantone": "4099C",
+   "hex": "#AC8584",
+   "use": "Kệ phụ hồng",
+   "from": "HQ guidebook tr.14"
+  },
+  {
+   "name": "VMD sub fixture gray",
+   "pantone": "Warm Gray 2C",
+   "hex": "#C0BBB7",
+   "use": "Kệ phụ xám",
+   "from": "HQ guidebook tr.14"
+  },
+  {
+   "name": "Pink-type container",
+   "pantone": "2475C",
+   "hex": "#A08D8F",
+   "use": "Màu nhựa ép vỏ hồng",
+   "from": "HQ guidebook tr.14"
+  },
+  {
+   "name": "Rose Gold",
+   "hex": "#DDB17D",
+   "use": "Tuýp nhôm",
+   "from": "HQ guidebook tr.14"
+  },
+  {
+   "name": "OY/Chicor module",
+   "pantone": "7632C",
+   "hex": "#CBBEC3",
+   "use": "Module sản phẩm",
+   "from": "HQ guidebook tr.14"
+  },
+  {
+   "name": "Logo bar",
+   "pantone": "7524C",
+   "hex": "#9C5550",
+   "use": "Thanh logo kệ Olive Young / Chicor",
+   "from": "HQ guidebook tr.14"
+  },
+  {
+   "name": "Gold hairline",
+   "hex": "#A57D3A",
+   "use": "Viền kim loại thanh logo",
+   "from": "HQ guidebook tr.14"
+  },
+  {
+   "name": "White Beige",
+   "hex": "#FCF6EF",
+   "use": "Vỏ white-type",
+   "from": "HQ guidebook tr.14"
+  },
+  {
+   "name": "Deck rose panel",
+   "hex": "#B36D75",
+   "use": "Panel bìa deck",
+   "share": "2.7% diện tích 29 trang deck",
+   "from": "hince Brand Deck 2025 tr.1 (đo JPG)"
+  },
+  {
+   "name": "Deck light rose panel",
+   "hex": "#DEBFC4",
+   "use": "Panel trang mục lục",
+   "share": "10.9% (nhóm panel hồng nhạt)",
+   "from": "deck tr.3"
+  },
+  {
+   "name": "Deck page gradient",
+   "hex": "#FDF7F7",
+   "hex_end": "#FCE7E6",
+   "use": "Nền trang trái → phải",
+   "share": "36.3% (nhóm nền sáng)",
+   "from": "deck tr.4–7"
+  },
+  {
+   "name": "Deck band off-white",
+   "hex": "#FAF6F5",
+   "use": "Dải nền trang cửa hàng",
+   "from": "deck tr.18, tr.21 (#F9F6F5)"
+  },
+  {
+   "name": "Deck back cover",
+   "hex": "#F6E2E3",
+   "use": "Bìa sau",
+   "from": "deck tr.29"
+  },
+  {
+   "name": "Ink",
+   "hex": "#2D211F",
+   "use": "Chữ tối trên nền sáng thay #000",
+   "from": "v1 src/hince/brand.json colors.ink (đo trang chi tiết)"
+  }
+ ],
+ "color_usage": {
+  "deck_29_pages": {
+   "light_bg": 0.363,
+   "light_rose_panel": 0.109,
+   "deep_rose": 0.027,
+   "grey_text": 0.009,
+   "photo_other": 0.492
+  },
+  "rule": "HQ: nền trung tính là chính, pink là điểm nhấn. Deck: ~1/2 là ảnh, ~1/3 nền sáng trung tính/hồng rất nhạt, ~1/10 panel hồng nhạt, hồng đậm < 3%.",
+  "from": "đo pixel 29 trang JPG deck (research/_brand_deck/hince_pNN.jpg)"
+ },
+ "formats": {
+  "ref": "src2/_shared/FORMATS.json",
+  "brand_rules": "Logo theo logo_placement; 9:16 mọi chữ + logo trong content box [120,288,888,1248]; TMĐT không chèn logo mặc định."
+ },
+ "logo": {
+  "desc": "Logotype chữ thường 'hince', vẽ lại từ Constantia Bold (theo tài liệu HQ tr.6: biến thể chữ Constantia với nét serif có lực). So với Constantia Bold gõ cùng chiều cao: giữ nguyên độ dày thân nét (135 px trên chiều cao 729), thân h, i, n cắt phẳng ở baseline (bỏ chân serif dưới), giữ serif đầu vát nêm, khớp vòm h/n mảnh và sắc hơn, chấm chữ i tròn lớn hơn, tổng chiều ngang hẹp hơn ~5% (3.342 so với 3.506). Vì vậy không thể gõ trực tiếp bằng font.",
+  "desc_ref": "refs/brand__ref__logo_vs_constantia_bold.jpg",
+  "versions": [
+   {
+    "file": "assets/brand__logo__logotype_color.webp",
+    "colour": "#A46C68",
+    "use": "Nền trắng / sáng trung tính: #FFFFFF (4.27), #FAF6F5 (3.97), #FCE7E6 (3.60), gray 70% #DDD8D3 (3.01). Tone-on-tone cỡ lớn trên hồng 30% #E3D3D2 (2.95).",
+    "source": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - Color.png",
+    "px": [
+     2436,
+     729
+    ],
+    "svg": "assets/brand__logo__logotype_color.svg"
+   },
+   {
+    "file": "assets/brand__logo__logotype_white.webp",
+    "colour": "#FFFFFF",
+    "use": "Ảnh, footage, hince pink (4.24), rose deck #B36D75 (3.92), 7524C #9C5550 (5.48), wine #874044 (7.38), mực #2D211F, màu collection đậm (Nu Blur #C54862 4.69, Chill Voyage #679ABD 3.03).",
+    "source": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - White.png",
+    "px": [
+     2436,
+     729
+    ],
+    "svg": "assets/brand__logo__logotype_white.svg"
+   },
+   {
+    "file": "assets/brand__logo__logotype_black.webp",
+    "colour": "#000000",
+    "use": "Bản in một màu, tài liệu đen trắng (HQ). Không dùng làm mặc định trên nền màu.",
+    "source": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - Black.png",
+    "px": [
+     2436,
+     729
+    ],
+    "svg": "assets/brand__logo__logotype_black.svg"
+   },
+   {
+    "file": "assets/brand__logo__logotype_blue.webp",
+    "colour": "#D2E4EC",
+    "use": "Chỉ trên nền đậm (mực 11.9, wine 5.64, 7524C 4.19). Nền gốc HQ chưa rõ (file 03/2024) → open.",
+    "source": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - Blue.png",
+    "px": [
+     2436,
+     729
+    ],
+    "svg": "assets/brand__logo__logotype_blue.svg"
+   },
+   {
+    "file": "assets/brand__logo__logotype_redlight.webp",
+    "colour": "#EBD6D9",
+    "use": "Chỉ trên nền đậm (mực 11.2, wine 5.32, 7524C 3.96). Nền gốc HQ chưa rõ (file 09/2024) → open.",
+    "source": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - Redlight.png",
+    "px": [
+     2436,
+     729
+    ],
+    "svg": "assets/brand__logo__logotype_redlight.svg"
+   }
+  ],
+  "matrix": {
+   "metric": "tỉ lệ tương phản WCAG giữa màu logo (hex file PNG) và nền; logo là graphic → ngưỡng 3:1",
+   "verdict": "≥ 3.0 dùng · 2.0–3.0 chỉ tone-on-tone khi logo ≥ 2× cỡ nhỏ nhất · < 2.0 không dùng",
+   "columns": [
+    "Color #A46C68",
+    "White",
+    "Black",
+    "Blue #D2E4EC",
+    "Redlight #EBD6D9"
+   ],
+   "rows": [
+    [
+     "#FFFFFF",
+     4.27,
+     1.0,
+     21.0,
+     1.31,
+     1.39
+    ],
+    [
+     "#FAF6F5 nền deck",
+     3.97,
+     1.07,
+     19.6,
+     1.22,
+     1.29
+    ],
+    [
+     "#FCE7E6 gradient deck",
+     3.6,
+     1.19,
+     17.7,
+     1.1,
+     1.17
+    ],
+    [
+     "#E3D3D2 hince pink 30%",
+     2.95,
+     1.45,
+     14.5,
+     1.11,
+     1.04
+    ],
+    [
+     "#DDD8D3 hince gray 70%",
+     3.01,
+     1.42,
+     14.8,
+     1.08,
+     1.02
+    ],
+    [
+     "#CFC7C0 hince gray",
+     2.56,
+     1.67,
+     12.6,
+     1.28,
+     1.2
+    ],
+    [
+     "#DEBFC4 panel deck",
+     2.51,
+     1.7,
+     12.4,
+     1.3,
+     1.23
+    ],
+    [
+     "#AB8B88 VMD 2440C",
+     1.38,
+     3.1,
+     6.78,
+     2.37,
+     2.23
+    ],
+    [
+     "#A36D6A hince pink",
+     1.01,
+     4.24,
+     4.95,
+     3.24,
+     3.06
+    ],
+    [
+     "#B36D75 rose deck",
+     1.09,
+     3.92,
+     5.36,
+     2.99,
+     2.83
+    ],
+    [
+     "#9C5550 VMD 7524C",
+     1.29,
+     5.48,
+     3.83,
+     4.19,
+     3.96
+    ],
+    [
+     "#874044 wine",
+     1.73,
+     7.38,
+     2.85,
+     5.64,
+     5.32
+    ],
+    [
+     "#2D211F mực",
+     3.65,
+     15.57,
+     1.35,
+     11.9,
+     11.23
+    ],
+    [
+     "#679ABD Chill Voyage",
+     1.41,
+     3.03,
+     6.93,
+     2.31,
+     2.19
+    ],
+    [
+     "#C54862 Nu Blur",
+     1.1,
+     4.69,
+     4.48,
+     3.58,
+     3.38
+    ]
+   ],
+   "template": "templates/logo_versions.html"
+  },
+  "ratio": 3.342,
+  "ratio_from": "file PNG 2436×729 (HQ tr.6 ghi rộng 3.3a)",
+  "clearspace": {
+   "rule": "a = chiều cao logo (đỉnh h → baseline) = W / 3.342; chừa a ở cả bốn phía",
+   "from": "HQ guidebook tr.6 (lưới clearspace)",
+   "observed": "banner 4:5 VN: lề trên 50 px = 1.25a; khoảng logo → nội dung dưới ~0.6a (research/_psd/hince/nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561) → open"
+  },
+  "min_size": {
+   "print_logotype_mm": 10,
+   "print_symbol_mm": 5,
+   "from_print": "HQ guidebook tr.6–7",
+   "digital_logotype_px": 120,
+   "digital_logotype_frac": 0.11,
+   "from_digital": "nhỏ nhất official 121 px @1080 (banner 4:5 VN, 134 px @1200)",
+   "digital_symbol_px": 60,
+   "from_symbol": "[CD] suy ra theo tỉ lệ in 5/10 mm"
+  },
+  "symbol": {
+   "h": {
+    "files": [
+     "assets/brand__logo__symbol_h_color.png",
+     "assets/brand__logo__symbol_h_black.png",
+     "assets/brand__logo__symbol_h_white.png"
+    ],
+    "desc": "Chữ H: hai thân đứng nối bằng hình thoi; file HQ tên 'hince icon - *.png' (2349×2291, tỉ lệ 1.025). Rộng 1.1a, cùng lưới clearspace, in nhỏ nhất 5 mm.",
+    "use": "Avatar, favicon, dấu kết trang (deck tr.29 H trắng rộng 0.036 W ở góc), chi tiết nhỏ. Không thay logotype ở vị trí brand chính.",
+    "from": "HQ guidebook tr.7; deck tr.29"
+   },
+   "diamonds": {
+    "files": [
+     "assets/brand__element__diamond3_color.png",
+     "assets/brand__element__diamond3_black.png",
+     "assets/brand__element__diamond3_white.png"
+    ],
+    "desc": "Graphic element ba hình thoi xếp dọc (file HQ 'hince symbol - *.png', 1309×1979). Ý: '쌓아 올려 완성시키는, 궁극적인 아름다움을 위한 과정 (Motif: buildable, layer)'.",
+    "use": "Element trang trí nhỏ, một màu; chấm ngăn, dấu bullet, nhấn ý 'xếp lớp'. Không dùng làm logo.",
+    "from": "HQ guidebook tr.7"
+   },
+   "single_diamond": {
+    "files": [
+     "assets/brand__element__diamond1_wine.png",
+     "assets/brand__element__diamond1_white.png"
+    ],
+    "desc": "Một hình thoi (file HQ đặt tên sai: 'hince logo - Wine.png' #874044 và 'hince symbol - White.png', 1309×529).",
+    "use": "Bullet / chấm ngăn nhỏ."
+   }
+  },
+  "dont": [
+   {
+    "rule": "Không gõ lại logo bằng Constantia",
+    "why": "logo bỏ chân serif và hẹp hơn 5%; chữ gõ nhìn khác (refs/brand__ref__logo_vs_constantia_bold.jpg). Không PSD official nào có layer chữ 'hince'."
+   },
+   {
+    "rule": "Không kéo méo, xoay nghiêng",
+    "why": "tỉ lệ 3.342 cố định (HQ tr.6)"
+   },
+   {
+    "rule": "Không bóng đổ, viền, glow, gradient ở dùng thường",
+    "why": "HQ chỉ có bản phẳng; glow chỉ xuất hiện trên ảnh không gian tối ở deck tr.2/tr.4 (open)"
+   },
+   {
+    "rule": "Không đặt Color trên hince pink / rose / hince gray",
+    "why": "tương phản 1.01 / 1.09 / 2.56"
+   },
+   {
+    "rule": "Không đóng khung, pill, sticker sau logo",
+    "why": "mọi nguồn official đặt logo tự do trên nền"
+   },
+   {
+    "rule": "Không đặt logo lên sản phẩm trong ảnh chính TMĐT",
+    "why": "ảnh SKU official không có logo chèn; FORMATS ecommerce_main_1x1"
+   },
+   {
+    "rule": "Không nhỏ hơn 120 px rộng trên canvas 1080",
+    "why": "nhỏ nhất official 121 px"
+   },
+   {
+    "rule": "Không đổi màu ngoài các bản file, trừ quy tắc màu collection (open)",
+    "why": "banner VN phủ Color Overlay màu tiêu đề collection — chưa có xác nhận HQ"
+   }
+  ],
+  "recolour_observed": [
+   {
+    "colour": "#C54862",
+    "from": "research/_psd/hince/nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / BN_NU BLUR MINI_LAUNCHING / hince (Color Overlay = màu tiêu đề ProximaNovaHangeul-Bold)"
+   },
+   {
+    "colour": "#679ABD",
+    "from": "research/_psd/hince/hince_Half_Moon_Cheek_Chill_Voyage_SKU_BN_CHILL_VOYAGE_LAUNCHING1409_ffde0b / BN_CHILL VOYAGE_LAUNCHING / Title / hince (Color Overlay = màu script title)"
+   },
+   {
+    "colour": "#001111",
+    "from": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_01_Full_5a416d / 01_도비라 / Title / logo (shape layer, Color Overlay)"
+   }
+  ],
+  "as_object": "IG hince_official: logo hay xuất hiện như vật thể (dập nổi trên bề mặt sản phẩm, khắc), không như chữ chèn; dùng khi dựng bằng ảnh/3D thật (research/_ig/instagram_notes.md).",
+  "templates": [
+   "templates/logo_versions.html",
+   "templates/logo_rules.html"
+  ]
+ },
+ "logo_placement": [
+  {
+   "format": "1x1",
+   "canvas": [
+    1080,
+    1080
+   ],
+   "position": "giữa trên (cx 0.5)",
+   "width_frac": 0.112,
+   "width_px": 121,
+   "top_px": 45,
+   "margin_frac": 0.042,
+   "platform_note": "Lưới IG hiện x 135–945 → logo giữa không bị cắt. Bài sản phẩm organic mặc định không chèn logo.",
+   "from": "suy từ banner 4:5 (research/_psd/hince/nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561, research/_psd/hince/hince_Half_Moon_Cheek_Chill_Voyage_SKU_BN_CHILL_VOYAGE_LAUNCHING1409_ffde0b): cùng chiều rộng 0.112 W, lề trên 45 px @1080",
+   "confidence": "suy ra cùng hệ"
+  },
+  {
+   "format": "4x5",
+   "canvas": [
+    1080,
+    1350
+   ],
+   "position": "giữa trên (cx 0.5)",
+   "width_frac": 0.112,
+   "width_px": 121,
+   "top_px": 45,
+   "margin_frac": 0.042,
+   "platform_note": "Lưới IG cắt 34 px mỗi bên, không ảnh hưởng. Màu: Color trên nền sáng, White trên ảnh, hoặc phủ màu tiêu đề collection (open).",
+   "from": "research/_psd/hince/nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 + research/_psd/hince/hince_Half_Moon_Cheek_Chill_Voyage_SKU_BN_CHILL_VOYAGE_LAUNCHING1409_ffde0b: layer 'hince' bbox 533,50–667,90 trên 1200×1500",
+   "confidence": "official (2 banner VN)"
+  },
+  {
+   "format": "3x4",
+   "canvas": [
+    1080,
+    1440
+   ],
+   "position": "giữa trên (cx 0.5)",
+   "width_frac": 0.112,
+   "width_px": 121,
+   "top_px": 45,
+   "margin_frac": 0.042,
+   "platform_note": "Hiện trọn trên lưới IG 3:4; cũng là ảnh phụ Shopee.",
+   "from": "như 4x5",
+   "confidence": "suy ra cùng hệ"
+  },
+  {
+   "format": "9x16",
+   "canvas": [
+    1080,
+    1920
+   ],
+   "position": "giữa trên, mép trên logo y = 324 (288 + a)",
+   "width_frac": 0.112,
+   "width_px": 121,
+   "top_px": 324,
+   "margin_frac": 0.169,
+   "platform_note": "Cả logo + clearspace nằm trong content box mọi nền tảng [120,288,888,1248] và trong lưới profile 3:4 (y 240–1680). Không đặt trong 288 px trên, 672 px dưới, cột nút phải TikTok 180×1080. Caption dài TikTok: chữ chính trên y 1108. (Đã duyệt chuẩn chính thức [Q02], 26/11/2026)",
+   "from": "chiều rộng theo banner 4:5; vùng an toàn src2/_shared/FORMATS.json",
+   "confidence": "[CD] suy ra — chưa có PSD 9:16 có logo"
+  },
+  {
+   "format": "16x9",
+   "canvas": [
+    1920,
+    1080
+   ],
+   "position": "trên trái x 115, y 115 (phụ: trên phải)",
+   "width_frac": 0.14,
+   "width_px": 269,
+   "top_px": 115,
+   "margin_frac": 0.06,
+   "platform_note": "YouTube: góc dưới phải 370×180 bị nhãn thời lượng che; tiêu đề đọc được khi thumbnail rộng 320 px (logo còn ~45 px). (Đã duyệt chuẩn chính thức [Q02], 26/11/2026)",
+   "from": "hince Brand Deck 2025: tr.4 logo trên trái rộng ~0.174 W, tr.2 trên phải ~0.168 W, tr.8 giữa ~0.095 W; FORMATS youtube_thumbnail_16x9",
+   "confidence": "[CD] suy ra từ deck"
+  },
+  {
+   "format": "ecom_1x1",
+   "canvas": [
+    1080,
+    1080
+   ],
+   "position": "mặc định KHÔNG chèn; nếu sàn/Mall cần: trên trái (hoặc trên phải)",
+   "width_frac": 0.15,
+   "width_px": 162,
+   "top_px": 48,
+   "margin_frac": 0.044,
+   "platform_note": "Sản phẩm ≥ 70% (Shopee) / ≥ 60% (TikTok Shop) căn giữa; nền trắng / một màu; không chữ, logo, sticker trên sản phẩm; logo Mall ≤ 10% diện tích (logo 162×48 = 0.67%). Lazada: theo Shopee.",
+   "from": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_SKU_02_800x800_ee8b3d, research/_psd/hince/hince_Raw_Glow_Gel_Tint_SKU_A_nh_Chi_nh_800x800_868cd0 (không layer logo chèn); FORMATS ecommerce_main_1x1",
+   "confidence": "mặc định = official; vị trí khi cần = [CD]"
+  }
+ ],
+ "book_theme": {
+  "fonts": {
+   "display": "../fonts/constan.ttf",
+   "display_italic": "../fonts/constani.ttf",
+   "display_bold": "../fonts/constanb.ttf",
+   "body": "../fonts/NotoSans-Regular.ttf",
+   "body_bold": "../fonts/NotoSans-SemiBold.ttf"
+  },
+  "colors": {
+   "bg": "#FDF7F7",
+   "ink": "#535353",
+   "muted": "#A9A9A9",
+   "accent": "#B36F75",
+   "panel": "#B36D75",
+   "panel_ink": "#FFFFFF",
+   "rule": "#DEBFC4"
+  },
+  "title_style": "Tiêu đề trang 2 tông kiểu deck: phần 1 HOA + ' :' Constantia Regular 46 px @1920 màu ink #535353, phần 2 chữ thường cùng cỡ màu muted #A9A9A9 (trên ảnh: cả hai trắng); đặt x 43, đỉnh chữ y ≈ 55 px, tracking 0, không gạch chân. Ví dụ: 'BRAND : Philosophy', 'LOGO : Phiên bản', 'TYPOGRAPHY : Constantia'. Tiêu đề phụ bên phải (khi trang có 2 cột): Constantia 56 #A9A9A9 + '( ghi chú )' 56 #3D3D3D, ví dụ 'Offline ( Domestic )'. Nền trang = gradient ngang bg #FDF7F7 → #FCE7E6. Body Noto Sans 22 px #2F2F30 (deck dùng Calibri 20–22). Nguồn: deck tr.5–6, tr.16, tr.18.",
+  "cover": {
+   "image": "refs/brand__ref__deck_p01_cover_photo.webp",
+   "logo": "assets/brand__logo__logotype_white.webp",
+   "layout": "16:9. Ảnh tràn chiều cao ở cột trái x 0–0.369 W. Panel phẳng #B36D75 (panel) từ 0.369 W tới mép phải. Logo trắng x 0.41 W, đỉnh y 0.30 H, rộng 0.137 W. Dưới logo: dòng Italic Constantia 48 px @1920 trắng (vd 'Brand Guideline 2026'). Góc dưới phải: 'confidential' Calibri Bold 28 trắng gạch chân → dùng Noto Sans SemiBold 28. Không thêm element khác. Nguồn: deck tr.1 (refs/brand__ref__deck_p01_cover.jpg)."
+  },
+  "section_divider": {
+   "image": "refs/brand__ref__deck_p10_section_divider.webp",
+   "recipe": "Ảnh tràn trang (ảnh sản phẩm / mood ấm), không lớp phủ màu. Tên chương Constantia Bold 92 px @1920 trắng, dòng phụ Constantia Regular 32 trắng ngay dưới; khối chữ đặt theo vùng trống của ảnh (deck tr.10). Không logo, không số trang lớn."
+  },
+  "patterns": [
+   {
+    "name": "contents_rose_panel",
+    "ref": "refs/brand__ref__deck_p03_contents_rose_panel.webp",
+    "recipe": "Trái: ảnh hồng giảm bão hòa. Phải: panel #DEBFC4. 'CONTENTS' Constantia 56 #535353; mục Constantia Bold 36 HOA #B36F75; mục con Calibri 22 HOA #B36F75 (→ Noto Sans 22); số trang Calibri 24 #BD7A85."
+   },
+   {
+    "name": "four_tiles_captions",
+    "ref": "refs/brand__ref__deck_p04_four_tiles_captions.webp",
+    "recipe": "Tiêu đề 2 tông trên trái; 4 ô ảnh cùng cao ghép sát không gutter; caption Constantia Italic 32 #535353 dưới mỗi ô."
+   },
+   {
+    "name": "photo_fullbleed_title",
+    "ref": "refs/brand__ref__deck_p05_photo_fullbleed_title.webp",
+    "recipe": "Ảnh tràn trang; tiêu đề 2 tông màu trắng góc trên trái; không panel."
+   },
+   {
+    "name": "three_pillars",
+    "ref": "refs/brand__ref__deck_p06_mood_tone_attitude.webp",
+    "recipe": "3 ảnh dọc ghép sát; trên mỗi ảnh một từ Constantia 48 HOA trắng + 1–2 dòng Constantia 24 trắng."
+   },
+   {
+    "name": "bi_design",
+    "ref": "refs/brand__ref__deck_p07_bi_design.webp",
+    "recipe": "Nền gradient sáng; 'Design' Constantia 48 #BD7A85; nhãn LOGOTYPE / SYMBOL Calibri 28 #535353; logo rose #B5727A rộng ~0.156 W; body Calibri 22 #2F2F30 (đậm 22 cho dòng đầu)."
+   },
+   {
+    "name": "moodboard_collage",
+    "ref": "refs/brand__ref__deck_p08_moodboard_collage.webp",
+    "recipe": "Collage ảnh ghép sát nhiều cỡ; dòng Constantia Italic 40 #B36F75 'Narrative beauty'; logo rose giữa rộng ~0.095 W."
+   },
+   {
+    "name": "product_shade_strip",
+    "ref": "refs/brand__ref__deck_p14_product_shade_strip.webp",
+    "recipe": "Ảnh sản phẩm + dải swatch các màu theo hàng; tên màu chữ nhỏ dưới mỗi swatch."
+   },
+   {
+    "name": "store_feature_band",
+    "ref": "refs/brand__ref__deck_p18_store_feature.webp",
+    "recipe": "Ảnh lớn + dải nền #FAF6F5; tên cửa hàng Constantia 52 trắng trên ảnh + Constantia Bold 30 HOA #F8E0E1; ngày Calibri Bold 28; body Calibri 22."
+   },
+   {
+    "name": "photo_row_band",
+    "ref": "refs/brand__ref__deck_p21_photo_row_band.webp",
+    "recipe": "Một hàng 3–4 ảnh cùng cao ghép sát trên dải nền sáng; tiêu đề 2 tông phía trên."
+   },
+   {
+    "name": "collage_marketing",
+    "ref": "refs/brand__ref__deck_p26_collage_marketing.webp",
+    "recipe": "'GLOBAL MARKETING' Constantia 52 #B36F75; nhãn Constantia Bold 28/24 HOA #B36F75; ảnh/screenshot xếp lưới sát."
+   },
+   {
+    "name": "glow_logo_space",
+    "ref": "refs/brand__ref__deck_p02_glow_logo_space.webp",
+    "recipe": "Chỉ cho trang mở / kết: ảnh không gian tối, logo trắng có glow mềm, trên phải x 0.75 W, đỉnh 0.235 H, rộng ~0.168 W."
+   },
+   {
+    "name": "back_cover",
+    "ref": "refs/brand__ref__deck_p29_back_cover.webp",
+    "recipe": "Nền phẳng #F6E2E3; H symbol trắng rộng 0.036 W tại x 0.057 W; dòng liên hệ Calibri 20 #BA7083 (→ Noto Sans 20)."
+   }
+  ],
+  "photo_treatment": "Ảnh dẫn trang, chữ ít. Tông ấm hồng-be, da căng bóng tự nhiên, ánh sáng mềm; ảnh tràn hoặc ghép sát không gutter, không viền, không bo góc, không bóng đổ; nền ảnh hay là bokeh hồng mờ. Ảnh trên trang mục lục giảm bão hòa ngả hồng. Không filter màu lạnh, không sticker. Glow logo chỉ trên ảnh không gian tối (deck tr.2, tr.4). Nguồn: deck tr.1–29; IG hince_official."
+ },
+ "do": [
+  "Dùng đúng file PNG logo, đúng bản màu theo nền (logo.matrix)",
+  "Constantia v5.93 kit cho mọi tiêu đề Việt; bật số lining",
+  "Nền trung tính, pink chỉ nhấn",
+  "Để ảnh dẫn, chữ ít, khoảng trống có chủ đích",
+  "9:16: giữ logo + chữ chính trong content box",
+  "[Q01] Logo hince mặc định dùng 3 bản chuẩn Color / White / Black; được phép phủ màu tiêu đề collection trên banner chiến dịch khi độ tương phản ≥ 3:1.",
+  "[Q02] Áp dụng chính thức vị trí logo 9:16 (giữa trên y=324), 16:9 (trên trái 0.14W), symbol H min 60 px và khoảng cách logo→nội dung ~0.6a trên banner VN.",
+  "[Q03] Ảnh chính Lazada 1:1 áp dụng chung luật ảnh chính 1:1 của Shopee.",
+  "[Q11] Bài evergreen bỏ tag 'MỚI'/mùa cũ/số màu cũ; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại; giữ badge BEST nếu có trong nguồn HQ gốc.",
+  "[Q12] Sửa toàn bộ lỗi chính tả rõ ràng từ file gốc và thống nhất nhãn mô tả tiếng Việt (TRƯỚC/SAU, Da sáng/Trung bình/Tối màu), giữ tiếng Anh tên dòng/shade/POINT theo catalog."
+ ],
+ "dont": [
+  "Gõ lại logo; kéo méo; thêm bóng / viền / pill",
+  "Dùng file Constantia HQ v1.0x cho tiếng Việt",
+  "Constantia cho đoạn văn; Akkurat cho tiếng Việt",
+  "Neon, cầu vồng, quá hai họ màu một khung, hồng ngọt kiểu BBIA",
+  "Chèn logo / chữ lên sản phẩm ở ảnh chính TMĐT",
+  "Claim, %, 'No.1' tự thêm ngoài thiết kế HQ gốc (chỉ dùng claim có trong thiết kế HQ gốc và đối chiếu catalog TSV — quyết định B3)"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/brand__ref__deck_p01_cover.webp",
+   "shows": "Bìa deck: ảnh trái 36.9%, panel rose #B36D75, logo trắng, Italic 48 'Brand Presentation 2025'"
+  },
+  {
+   "file": "refs/brand__ref__deck_p01_cover_photo.webp",
+   "shows": "Ảnh bìa đã cắt (dùng cho cover brand book)"
+  },
+  {
+   "file": "refs/brand__ref__deck_p02_glow_logo_space.webp",
+   "shows": "Logo trắng phát sáng trên ảnh không gian tối, trên phải"
+  },
+  {
+   "file": "refs/brand__ref__deck_p03_contents_rose_panel.webp",
+   "shows": "Mục lục: panel hồng nhạt #DEBFC4 + ảnh hồng giảm bão hòa, mục Constantia Bold HOA #B36F75"
+  },
+  {
+   "file": "refs/brand__ref__deck_p04_four_tiles_captions.webp",
+   "shows": "4 ô ảnh ghép sát, caption Italic, logo phát sáng trên trái"
+  },
+  {
+   "file": "refs/brand__ref__deck_p05_photo_fullbleed_title.webp",
+   "shows": "Ảnh tràn trang + tiêu đề 2 tông trắng"
+  },
+  {
+   "file": "refs/brand__ref__deck_p06_mood_tone_attitude.webp",
+   "shows": "MOOD / TONE / ATTITUDE: Constantia HOA trắng trên 3 ảnh"
+  },
+  {
+   "file": "refs/brand__ref__deck_p07_bi_design.webp",
+   "shows": "Trang BI: chữ 'Design' dùng Constantia màu #BD7A85, LOGOTYPE / SYMBOL dùng Calibri"
+  },
+  {
+   "file": "refs/brand__ref__deck_p08_moodboard_collage.webp",
+   "shows": "Mood board ghép ảnh sát nhau, logo rose giữa"
+  },
+  {
+   "file": "refs/brand__ref__deck_p10_section_divider.webp",
+   "shows": "Divider: ảnh tràn, 'Products' Bold 92 trắng + 'Core items'"
+  },
+  {
+   "file": "refs/brand__ref__deck_p14_product_shade_strip.webp",
+   "shows": "Trang sản phẩm: dải swatch / shade"
+  },
+  {
+   "file": "refs/brand__ref__deck_p18_store_feature.webp",
+   "shows": "Trang cửa hàng: dải nền #FAF6F5, Constantia 52 trắng + Bold HOA #F8E0E1"
+  },
+  {
+   "file": "refs/brand__ref__deck_p21_photo_row_band.webp",
+   "shows": "Hàng ảnh trên dải nền"
+  },
+  {
+   "file": "refs/brand__ref__deck_p26_collage_marketing.webp",
+   "shows": "Collage marketing: tiêu đề GLOBAL MARKETING dùng font Constantia màu #B36F75"
+  },
+  {
+   "file": "refs/brand__ref__deck_p29_back_cover.webp",
+   "shows": "Bìa sau #F6E2E3, H symbol trắng nhỏ"
+  },
+  {
+   "file": "refs/brand__ref__deck_title_two_tone.webp",
+   "shows": "Tiêu đề 2 tông 'BRAND : Philosophy' (#535353 + #A9A9A9) và dải tiêu đề tr.18"
+  },
+  {
+   "file": "refs/brand__ref__hq_p06_logotype_clearspace.webp",
+   "shows": "HQ: logotype, lưới clearspace, 10 mm, 3.3a"
+  },
+  {
+   "file": "refs/brand__ref__hq_p07_symbol_element.webp",
+   "shows": "HQ: symbol H 1.1a / 5 mm, graphic element 3 hình thoi"
+  },
+  {
+   "file": "refs/brand__ref__hq_p09_typeface_roles.webp",
+   "shows": "HQ: vai trò font KR / EN / Constantia, tracking, số linear"
+  },
+  {
+   "file": "refs/brand__ref__hq_p10_composite_font.webp",
+   "shows": "HQ: font ghép Hàn + Akkurat 107%"
+  },
+  {
+   "file": "refs/brand__ref__hq_p11_packaging_type.webp",
+   "shows": "HQ: chữ bao bì (Noto Sans KR Medium, Akkurat, Walkway Expand Black)"
+  },
+  {
+   "file": "refs/brand__ref__hq_p13_main_sub_color.webp",
+   "shows": "Hướng dẫn HQ: màu hince pink / hince gray, mã Pantone và sắc độ tint"
+  },
+  {
+   "file": "refs/brand__ref__hq_p14_vmd_color.webp",
+   "shows": "HQ: màu VMD"
+  },
+  {
+   "file": "refs/brand__ref__psd_banner4x5_nublur_logo_top.webp",
+   "shows": "Banner 4:5 VN Nu Blur Mini: logo giữa trên, phủ #C54862"
+  },
+  {
+   "file": "refs/brand__ref__psd_banner4x5_chillvoyage_logo_top.webp",
+   "shows": "Banner 4:5 VN Chill Voyage: logo giữa trên, phủ #679ABD"
+  },
+  {
+   "file": "refs/brand__ref__psd_onmute_cover_logo_top.webp",
+   "shows": "ON MUTE trang 1: logo shape #001111 giữa trên"
+  },
+  {
+   "file": "refs/brand__ref__psd_sku800_no_overlay_logo.webp",
+   "shows": "Ảnh SKU 800×800 official: không chèn logo"
+  },
+  {
+   "file": "refs/brand__ref__constantia_regular_caps_title_bang_mau.webp",
+   "shows": "Constantia Regular HOA 'BẢNG MÀU' 119 / -10"
+  },
+  {
+   "file": "refs/brand__ref__constantia_regular_title_2_mau_moi.webp",
+   "shows": "Constantia Regular '2 màu MỚI' 108 / 0, số lining"
+  },
+  {
+   "file": "refs/brand__ref__constantia_bold_headline_cham_soc_moi.webp",
+   "shows": "Constantia Bold 'Chăm sóc môi' 124 / -25"
+  },
+  {
+   "file": "refs/brand__ref__constantia_italic_bang_mau_mau_moi.webp",
+   "shows": "Constantia Italic 'Bảng màu' 74 trắng"
+  },
+  {
+   "file": "refs/brand__ref__constantia_italic_bolditalic_subtitle.webp",
+   "shows": "Italic 25 + Bold Italic 'Um-pah', logo giữa trên"
+  },
+  {
+   "file": "refs/brand__ref__constantia_regular_caps_vs_noto_body.webp",
+   "shows": "Constantia HOA headline với body sans bên dưới"
+  },
+  {
+   "file": "refs/brand__ref__logo_vs_constantia_bold.webp",
+   "shows": "So sánh file logo với Constantia Bold gõ cùng cao (dựng từ file logo HQ + font kit)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "logo_1x1",
+   "format": "1x1",
+   "html": "templates/logo_1x1.html",
+   "uses": [
+    "logo logotype_color",
+    "logo_placement 1x1",
+    "grid_crops instagram 1x1"
+   ]
+  },
+  {
+   "id": "logo_4x5",
+   "format": "4x5",
+   "html": "templates/logo_4x5.html",
+   "uses": [
+    "logo logotype_color",
+    "logo_placement 4x5",
+    "grid_crops instagram 4x5"
+   ]
+  },
+  {
+   "id": "logo_3x4",
+   "format": "3x4",
+   "html": "templates/logo_3x4.html",
+   "uses": [
+    "logo logotype_color",
+    "logo_placement 3x4"
+   ]
+  },
+  {
+   "id": "logo_9x16",
+   "format": "9x16",
+   "html": "templates/logo_9x16.html",
+   "uses": [
+    "logo logotype_color",
+    "safe_zones_9x16 tiktok/meta/youtube/all",
+    "grid_crops 9x16"
+   ]
+  },
+  {
+   "id": "logo_16x9",
+   "format": "16x9",
+   "html": "templates/logo_16x9.html",
+   "uses": [
+    "logo logotype_color",
+    "youtube_thumbnail_16x9 keep_clear"
+   ]
+  },
+  {
+   "id": "logo_ecom_1x1",
+   "format": "ecom_1x1",
+   "html": "templates/logo_ecom_1x1.html",
+   "uses": [
+    "logo logotype_color",
+    "ecommerce_main_1x1 shopee/tiktok_shop"
+   ]
+  },
+  {
+   "id": "logo_versions",
+   "format": "16x9",
+   "html": "templates/logo_versions.html",
+   "uses": [
+    "logo versions",
+    "symbol",
+    "diamonds",
+    "logo matrix"
+   ]
+  },
+  {
+   "id": "logo_rules",
+   "format": "16x9",
+   "html": "templates/logo_rules.html",
+   "uses": [
+    "logo clearspace",
+    "min_size",
+    "symbol",
+    "logo dont"
+   ]
+  },
+  {
+   "id": "constantia_specimen",
+   "format": "16x9",
+   "html": "templates/constantia_specimen.html",
+   "uses": [
+    "type_system constantia",
+    "numerals",
+    "VN glyph test"
+   ]
+  },
+  {
+   "id": "type_scale_4x5",
+   "format": "4x5",
+   "html": "templates/type_scale_4x5.html",
+   "uses": [
+    "typography section title / subtitle / body / shade code / shade name / label",
+    "logo 4x5 placement"
+   ]
+  },
+  {
+   "id": "short_cover_editorial_mood_9x16",
+   "format": "9:16",
+   "html": "templates/short_cover_editorial_mood_9x16.html",
+   "uses": [
+    "Editorial Whisper Title",
+    "1-Size TikTok & IG Cover"
+   ],
+   "note": "Bìa 9:16 dạng Editorial Whisper (chuẩn @hince_official): 92% ảnh chân dung/mood + 1 tiêu đề Constantia nghiêng mảnh trong hộp an toàn."
+  },
+  {
+   "id": "short_cover_micro_event_9x16",
+   "format": "9:16",
+   "html": "templates/short_cover_micro_event_9x16.html",
+   "uses": [
+    "Micro-Label Studio Teaser",
+    "1-Size TikTok & IG Cover"
+   ],
+   "note": "Bìa 9:16 dạng Micro-Label (chuẩn @hince_official EVENT): ảnh sản phẩm đơn sắc tràn khung + 1 nhãn chữ micro tracked."
+  },
+  {
+   "id": "short_cover_polaroid_collage_9x16",
+   "format": "9:16",
+   "html": "templates/short_cover_polaroid_collage_9x16.html",
+   "uses": [
+    "Tactile Polaroid Recap",
+    "1-Size TikTok & IG Cover"
+   ],
+   "note": "Bìa 9:16 dạng Polaroid Recap (chuẩn @hince_official_vn): khung Polaroid nghiêng trên lụa hồng phấn cho recap pop-up & campaign."
+  },
+  {
+   "id": "short_cover_swatch_hook_9x16",
+   "format": "9:16",
+   "html": "templates/short_cover_swatch_hook_9x16.html",
+   "uses": [
+    "Portrait + Shade Hook",
+    "1-Size TikTok & IG Cover"
+   ],
+   "note": "Bìa 9:16 dạng Swatch Hook: mẫu cận + tiêu đề ngắn tiếng Việt & tên màu trong vùng an toàn x 120–888, y 424–1248."
+  },
+  {
+   "id": "giveaway_announce_3x4",
+   "format": "3:4",
+   "html": "templates/giveaway_announce_3x4.html",
+   "uses": [
+    "SNS Giveaway Feed 3:4",
+    "Visual-First"
+   ],
+   "note": "Bài phát động Giveaway SNS 3:4: ảnh sản phẩm chiếm 90% khung, chỉ giữ 3 điểm neo chữ (logo, GIVEAWAY, thời gian); luật chơi ghi ở caption."
+  },
+  {
+   "id": "giveaway_announce_9x16",
+   "format": "9:16",
+   "html": "templates/giveaway_announce_9x16.html",
+   "uses": [
+    "SNS Giveaway Story 9:16",
+    "Visual-First"
+   ],
+   "note": "Story/Reels phát động Giveaway 9:16: ảnh studio tràn khung + cụm tiêu đề editorial mảnh gọn trong safe zone."
+  },
+  {
+   "id": "giveaway_winner_3x4",
+   "format": "3:4",
+   "html": "templates/giveaway_winner_3x4.html",
+   "uses": [
+    "SNS Winner Feed 3:4",
+    "Editorial Minimal"
+   ],
+   "note": "Công bố kết quả Giveaway SNS 3:4: dải ảnh sản phẩm neo nhận diện + Congratulations thoáng rộng + @username không đóng khung rối."
+  },
+  {
+   "id": "giveaway_winner_9x16",
+   "format": "9:16",
+   "html": "templates/giveaway_winner_9x16.html",
+   "uses": [
+    "SNS Winner Story 9:16",
+    "Editorial Minimal"
+   ],
+   "note": "Story/Reels công bố trúng giải 9:16: căn giữa vùng an toàn y 288–1248, giữ tối đa độ thoáng chuẩn hince."
+  }
+ ],
+ "hex_priority_rule": "Ưu tiên mã màu theo thứ tự: (1) HQ Brand Identity Guidebook / Brand Deck (hince pink #A36D6A, hince gray #CFC7C0) → (2) file thiết kế HQ mới nhất → (3) bảng màu LINE.md (quyết định B6).",
+ "resolved_decisions": [
+  {
+   "topic": "BLOCKER_Q01",
+   "question": "Logo phủ màu tiêu đề collection (Nu Blur #C54862, Chill Voyage #679ABD, ON MUTE #001111) trên banner VN: HQ có cho phép chính thức không, hay chỉ Color / White / Black?",
+   "decision": "Đã chốt (26/11/2026): Cho phép phủ màu collection lên logo hince (Nu Blur #C54862, Chill Voyage #679ABD, ON MUTE #001111) trên banner chiến dịch khi độ tương phản ≥ 3:1; mặc định dùng 3 phiên bản chuẩn Color / White / Black.",
+   "source": "Chủ duyệt 26/11/2026 (Q01)"
+  },
+  {
+   "topic": "BLOCKER_Q01",
+   "question": "Logo Blue #D2E4EC (03/2024) và Redlight #EBD6D9 (09/2024): dùng cho collection / nền nào?",
+   "decision": "Đã chốt (26/11/2026): Cho phép phủ màu collection lên logo hince (Nu Blur #C54862, Chill Voyage #679ABD, ON MUTE #001111) trên banner chiến dịch khi độ tương phản ≥ 3:1; mặc định dùng 3 phiên bản chuẩn Color / White / Black.",
+   "source": "Chủ duyệt 26/11/2026 (Q01)"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Mã màu logo: guidebook 2341U / #A36D6A, file AI Color Guide 7524U / #A56C69, file PNG #A46C68 — mã nào là chuẩn?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "hince gray: guidebook ghi RGB 216/208/198 nhưng WEB #CFC7C0 (kit dùng #CFC7C0)",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "BLOCKER_Q02",
+   "question": "Banner VN để khoảng logo → nội dung dưới ~0.6a (nhỏ hơn clearspace a của HQ): chấp nhận cho banner không?",
+   "decision": "Đã chốt (26/11/2026): Duyệt chính thức vị trí logo hince suy ra cho 9:16 (giữa trên y=324), 16:9 (trên trái 0.14W), symbol H min 60 px và khoảng cách logo→nội dung ~0.6a trên banner VN.",
+   "source": "Chủ duyệt 26/11/2026 (Q02)"
+  },
+  {
+   "topic": "BLOCKER_Q02",
+   "question": "Vị trí logo 9:16 (giữa trên, y 324) và 16:9 (trên trái 0.14 W) là suy ra, chưa có file official: xác nhận",
+   "decision": "Đã chốt (26/11/2026): Duyệt chính thức vị trí logo hince suy ra cho 9:16 (giữa trên y=324), 16:9 (trên trái 0.14W), symbol H min 60 px và khoảng cách logo→nội dung ~0.6a trên banner VN.",
+   "source": "Chủ duyệt 26/11/2026 (Q02)"
+  },
+  {
+   "topic": "BLOCKER_Q03",
+   "question": "TMĐT: mặc định không chèn logo; Lazada chưa có quy tắc chính thức",
+   "decision": "Đã chốt (26/11/2026): Áp dụng chung luật ảnh chính 1:1 của Shopee cho sàn Lazada (cả hince và BBIA) cho tới khi có quy chuẩn riêng từ Lazada.",
+   "source": "Chủ duyệt 26/11/2026 (Q03)"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Body brand book: Noto Sans (thay Calibri của deck, Calibri có dấu Việt nhưng không có trong kit) — đồng ý không, hay copy Calibri vào kit?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Body social: Noto Sans hay Noto Sans CJK KR latin-vi (đúng font trang chi tiết VN, không có Bold latin-vi)?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Fallback Cambria thiếu file Regular trong catalog",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "BLOCKER_Q01",
+   "question": "Glow logo (deck tr.2, tr.4) có được dùng ngoài tài liệu brand (video intro…) không?",
+   "decision": "Đã chốt (26/11/2026): Cho phép phủ màu collection lên logo hince (Nu Blur #C54862, Chill Voyage #679ABD, ON MUTE #001111) trên banner chiến dịch khi độ tương phản ≥ 3:1; mặc định dùng 3 phiên bản chuẩn Color / White / Black.",
+   "source": "Chủ duyệt 26/11/2026 (Q01)"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "book_theme.colors.rule = #DEBFC4 lấy từ panel deck; deck không có đường kẻ để đo",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "BLOCKER_Q02",
+   "question": "Cỡ nhỏ nhất symbol H số 60 px là suy ra theo tỉ lệ in",
+   "decision": "Đã chốt (26/11/2026): Duyệt chính thức vị trí logo hince suy ra cho 9:16 (giữa trên y=324), 16:9 (trên trái 0.14W), symbol H min 60 px và khoảng cách logo→nội dung ~0.6a trên banner VN.",
+   "source": "Chủ duyệt 26/11/2026 (Q02)"
+  },
+  {
+   "topic": "APPROVED_Q01",
+   "question": "[Q01] Logo hince phủ màu tiêu đề collection (Nu Blur #C54862, Chill Voyage #679ABD, ON MUTE #001111) và 2 bản logo phụ Blue (#D2E4EC) / Redlight (#EBD6D9): được phép dùng cho banner chiến dịch hay chỉ giữ 3 bản chuẩn Color/White/Black? (Đề xuất mặc định: Cho phép phủ màu collection trên banner chiến dịch khi tương phản ≥ 3:1; mặc định dùng Color/White/Black.)",
+   "decision": "Đã chốt (26/11/2026): Cho phép phủ màu collection lên logo hince (Nu Blur #C54862, Chill Voyage #679ABD, ON MUTE #001111) trên banner chiến dịch khi độ tương phản ≥ 3:1; mặc định dùng 3 phiên bản chuẩn Color / White / Black.",
+   "source": "Chủ duyệt 26/11/2026 (Q01)"
+  },
+  {
+   "topic": "APPROVED_Q02",
+   "question": "[Q02] Vị trí logo hince suy ra cho 9:16 (giữa trên y=324), 16:9 (trên trái 0.14W), symbol H min 60 px và khoảng cách logo→nội dung ~0.6a trên banner VN (nhỏ hơn clearspace 1a của HQ): duyệt làm chuẩn chính thức? (Đề xuất mặc định: Duyệt — nằm trọn content box mọi nền tảng.)",
+   "decision": "Đã chốt (26/11/2026): Duyệt chính thức vị trí logo hince suy ra cho 9:16 (giữa trên y=324), 16:9 (trên trái 0.14W), symbol H min 60 px và khoảng cách logo→nội dung ~0.6a trên banner VN.",
+   "source": "Chủ duyệt 26/11/2026 (Q02)"
+  },
+  {
+   "topic": "APPROVED_Q03",
+   "question": "[Q03] Ảnh chính TMĐT Lazada (cả hince và BBIA — chưa có quy định chính thức riêng trong nguồn): áp dụng chung luật ảnh chính 1:1 của Shopee được không? (Đề xuất mặc định: Áp dụng theo luật Shopee 1:1.)",
+   "decision": "Đã chốt (26/11/2026): Áp dụng chung luật ảnh chính 1:1 của Shopee cho sàn Lazada (cả hince và BBIA) cho tới khi có quy chuẩn riêng từ Lazada.",
+   "source": "Chủ duyệt 26/11/2026 (Q03)"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Logotype 'hince' chữ thường là Constantia Bold vẽ lại (không chân serif, chấm i tròn): luôn dùng file PNG, nhỏ.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #B36D75 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

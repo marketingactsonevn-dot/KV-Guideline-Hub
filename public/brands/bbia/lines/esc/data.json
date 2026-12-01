@@ -1,0 +1,793 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "esc",
+ "name": "BBIA Eau Stay Concealer",
+ "catalog": "BBIA/bbia_eau_stay_concealer",
+ "product_type": "concealer (2-in-1, tube with spatula applicator)",
+ "use_when": "Thiết kế ảnh/video cho BBIA Eau Stay Concealer 8.5g (kem che khuyết điểm 2 trong 1, thân trắng đầu spatula), màu 00 Milk / 17 Fair / 19 Porcelain / 21 Light / 22 Beige / 23 Natural; bộ Eau Edition nhiều dòng dùng ed_eau.",
+ "aliases": [
+  "BBIA Eau Stay Concealer",
+  "Eau Stay Concealer",
+  "Eau Stay",
+  "eau stay concealer",
+  "eaustay",
+  "eau-stay",
+  "o stay concealer",
+  "kem che khuyết điểm BBIA",
+  "che khuyết điểm BBIA",
+  "concealer BBIA",
+  "kem che khuyết điểm 2 trong 1",
+  "spatula concealer",
+  "Conceal-foundation",
+  "Foundation substitute",
+  "BBIA Eau Edition concealer",
+  "Eau Edition",
+  "00",
+  "00 Milk",
+  "Milk",
+  "#00 Milk",
+  "No. 00",
+  "17",
+  "17 Fair",
+  "Fair",
+  "19",
+  "19 Porcelain",
+  "Porcelain",
+  "#19 Porcelain",
+  "21",
+  "21 Light",
+  "Light",
+  "22",
+  "22 Beige",
+  "Beige",
+  "#22 Beige",
+  "23",
+  "23 Natural",
+  "Natural",
+  "No. 23",
+  "esc"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "00",
+   "name": "Milk",
+   "hex": "#F3EFEE",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_stay_concealer/facts.json"
+  },
+  {
+   "code": "17",
+   "name": "Fair",
+   "hex": "#F6DED2",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_stay_concealer/facts.json"
+  },
+  {
+   "code": "19",
+   "name": "Porcelain",
+   "hex": "#F3D5CA",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_stay_concealer/facts.json"
+  },
+  {
+   "code": "21",
+   "name": "Light",
+   "hex": "#F1D7CA",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_stay_concealer/facts.json"
+  },
+  {
+   "code": "22",
+   "name": "Beige",
+   "hex": "#EDD3C2",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_stay_concealer/facts.json"
+  },
+  {
+   "code": "23",
+   "name": "Natural",
+   "hex": "#E9CEBE",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_stay_concealer/facts.json"
+  }
+ ],
+ "story": "Eau Stay Concealer mang câu 'Pureness found in the water, All day fitting concealer' của họ Eau vào một thân tuýp trắng có dải chéo, đầu spatula trong. Trang mở bằng chữ 'Eau / Stay' serif than xếp chéo hai bên thân tuýp, rồi 'Lớp nền hoàn hảo thu gọn trong tầm tay'. Sáu tông từ 00 Milk tới 23 Natural được kể như một thang trượt No. 00 → No. 23.",
+ "mood_keywords": [
+  "trắng tinh",
+  "xám nhạt studio",
+  "serif mảnh",
+  "tuýp trắng dải chéo",
+  "thìa lấy sản phẩm trong suốt",
+  "xanh lavender dịu",
+  "gọn trong tầm tay"
+ ],
+ "signature": [
+  "Chữ vẽ 'Eau' (trên trái) và 'Stay' (dưới phải) serif mảnh than #313234, thân tuýp trắng đặt chéo ~35° chen giữa hai chữ, nền trắng.",
+  "Tên 'EAU STAY CONCEALER' in hoa Pretendard SemiBold than #282828 trên nền xám #DADADA, phía trên là câu ExtraLight mảnh.",
+  "Pill hashtag EN xám nhạt (#Conceal-foundation, #Spatula concealer, #Foundation substitute) trên ảnh model.",
+  "Thanh trượt màu 'No. 00 — No. 23' chữ extended trắng trên dải màu kem, kèm tên dòng in hoa trắng.",
+  "Nhãn màu '#00 Milk' nhỏ trên vệt kem dọc + chip NEW xanh lavender (#B3BEE6); pill hướng dẫn nền lavender #C7CCEB chữ trắng.",
+  "Ảnh tuýp trắng xếp đứng trên nền xám gradient #F5F5F5 → #DADADA."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8",
+   "what": "Description phần 01 (1000×5828): hero Eau/Stay, tên dòng, pill hashtag, slider No.00–No.23, vệt màu có nhãn; 6 chữ sống."
+  },
+  {
+   "file": "research/_psd/BBIA/Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_04_9a92ee",
+   "what": "Description phần 04 (1000×5172, đã phẳng): Point 04, Hướng dẫn sử dụng serif + pill lavender, before/after, outro."
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Eau_Stay_Concealer_Eau_Edition_SKU_00_19_22_ba0824",
+   "what": "SKU 800²: lockup official store (Roboto Condensed), tuýp theo màu."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Eau Stay Concealer/Nukki/",
+   "what": "16 cut-out: tuýp + đầu spatula cho 6 màu, texture 17/21/23, 1 spatula chưa ghi màu."
+  },
+  {
+   "file": "research/BBIA/bbia_eau_stay_concealer/facts.json",
+   "what": "Tên dòng, 6 màu, hex, 8.5g, 'Kem che khuyết điểm 2 trong 1'."
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / preview y0–1400",
+   "use": "nền hero Eau/Stay"
+  },
+  {
+   "role": "nền",
+   "hex": "#DADADA",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / preview y1500–3000",
+   "use": "nền khối tên dòng / model"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5F5F5",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / preview y4200",
+   "use": "đỉnh gradient xám của khối màu"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#313234",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / preview hero (mực chữ Eau/Stay sau key)",
+   "use": "lettering Eau/Stay"
+  },
+  {
+   "role": "chữ",
+   "hex": "#282828",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / text 'EAU STAY CONCEALER'",
+   "use": "tên dòng, body, pill"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F7F2EE",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / 태그 / 694 (export 005, alpha 80%)",
+   "use": "Nhãn pill hashtag"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B3BEE6",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / preview y3888–5828 (pixel xanh bão hoà nhất: chip NEW)",
+   "use": "chip NEW, điểm nhấn"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#C7CCEB",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_04_9a92ee / preview (250–300, 2495–2505) pill hướng dẫn",
+   "use": "pill hướng dẫn sử dụng, dải tiêu đề before/after"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "xám studio khối màu",
+   "stops": [
+    [
+     "#F5F5F5",
+     0
+    ],
+    [
+     "#E8E8E8",
+     40
+    ],
+    [
+     "#D9D9D9",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / preview y4200–5828"
+  }
+ ],
+ "typography": [
+  {
+   "role": "dòng mở đầu",
+   "font_original": "Pretendard-ExtraLight",
+   "font_kit": "Be Vietnam Pro ExtraLight",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraLight.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -25,
+   "leading": 1.38,
+   "case": "sentence",
+   "color": "#282828",
+   "effects": "căn giữa trên #DADADA",
+   "sample": "Lớp nền hoàn hảo thu gọn trong tầm tay",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / (root) text y1684 — bản gốc lặp chữ 'trong trong', đã sửa trong sample"
+  },
+  {
+   "role": "Tên dòng (chữ in hoa)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 86.4,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#282828",
+   "effects": "căn giữa",
+   "sample": "EAU STAY CONCEALER",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / (root) text y1767"
+  },
+  {
+   "role": "thẻ hashtag bo tròn",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -25,
+   "leading": 1.59,
+   "case": "sentence",
+   "color": "#282828",
+   "effects": "trong pill #F7F2EE 80%, 3 pill một hàng",
+   "sample": "#Conceal-foundation  #Spatula concealer  #Foundation substitute",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / 태그"
+  },
+  {
+   "role": "Nhãn thanh trượt",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.6,
+   "tracking": -75,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "No. 00 trái, No. 23 phải; tên dòng in hoa cùng font phía trên",
+   "sample": "No. 00",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / txt / UP~DOWN"
+  },
+  {
+   "role": "Tên dòng sản phẩm trên ảnh",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.6,
+   "tracking": -75,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "căn giữa trên ảnh tay cầm tuýp",
+   "sample": "EAU STAY CONCEALER",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / txt"
+  },
+  {
+   "role": "Tiêu đề phân mục (font serif)",
+   "font_original": "Analogist-Regular (đo bằng mắt; đã phẳng)",
+   "font_kit": "DFVN Berfilem",
+   "font_kit_file": "fonts/DFVN Berfilem.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "sentence",
+   "color": "#313234",
+   "effects": "cỡ đo từ preview ±10%",
+   "sample": "Hướng dẫn sử dụng",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_04_9a92ee / preview y2300 (ref usage_guide_lavender)"
+  },
+  {
+   "role": "Tiêu đề chính in hoa (nét mảnh + đậm)",
+   "font_original": "Pretendard Light / SemiBold (đã phẳng)",
+   "font_kit": "Be Vietnam Pro Light; Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -25,
+   "leading": 1.35,
+   "case": "upper",
+   "color": "#282828",
+   "effects": "dòng 1 Light, dòng 2 SemiBold to hơn ~1.15×; cỡ đo bằng mắt",
+   "sample": "SỰ CÂN BẰNG TINH TẾ, PHÙ HỢP VỚI MỌI TÔNG DA / CÔNG THỨC CẢI TIẾN GIÚP PHÙ HỢP VỚI TỪNG MÀU DA KHÁC NHAU",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / preview y4420–4520 (ref shade_slider)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "eau_stay_serif",
+   "text": "Eau / Stay",
+   "desc": "Hai chữ serif display tương phản cao, nét mảnh, than #313234 phẳng (cùng họ glyph Eau của egc). 'Eau' x0–470 y190–450; 'Stay' x410–990 y860–1160 trên canvas 1000; tuýp trắng chéo từ phải-trên xuống trái-dưới chen giữa.",
+   "asset": "assets/esc__lettering__eau_charcoal.webp",
+   "variants": [
+    "assets/esc__lettering__stay_charcoal.webp"
+   ],
+   "font_original": "custom lettering (glyph kiểu Analogist)",
+   "recipe": "DFVN Berfilem #313234; 'Eau' cao ≈ 0.26 chiều rộng khung sát mép trái trên, 'Stay' ≈ 0.30 sát mép phải dưới; sản phẩm chéo 35° giữa hai chữ.",
+   "ai_prompt": "Ultra-thin high-contrast didone serif words 'Eau' top-left and 'Stay' bottom-right in charcoal #313234 on white, a white concealer tube placed diagonally between them, minimal luxury cosmetics layout",
+   "when": "Hero, cover, story mở đầu.",
+   "dont": [
+    "không gõ lại bằng font khác khi PNG dùng được",
+    "không đặt chữ lên nền tối (chữ than)"
+   ],
+   "svg": "assets/esc__lettering__eau_charcoal.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#313234), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/esc__lettering__stay_charcoal.svg"
+   ],
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "pill_hashtag_grey",
+   "name": "Pill hashtag xám",
+   "type": "pill",
+   "asset": "assets/esc__element__pill_tag_grey.webp",
+   "desc": "Pill xám ấm rất nhạt 80% bo tròn hết cỡ, chữ hashtag EN Light than.",
+   "spec": "Cao 59px @1080 (55 @1000), radius 30px, fill #F7F2EE opacity 80%; rộng theo chữ + 28px mỗi bên; 3 pill một hàng cách 18px; chữ 27px.",
+   "when": "Hashtag tính năng trên ảnh model hoặc dưới tên dòng.",
+   "placement": "Mép trên ảnh model, căn giữa.",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / 태그 / 694 (export 004–007)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_slider",
+   "name": "Thanh No. 00 — No. 23",
+   "type": "shape",
+   "asset": "assets/esc__element__spec_shade_slider.webp",
+   "desc": "Dải gradient kem từ màu 00 tới 23 trên ảnh, nhãn 'No. 00' trái / 'No. 23' phải trắng extended, tên dòng in hoa trắng phía trên.",
+   "spec": "Dải rộng 0.84 khung, cao 42px, bo 21px, gradient #F3EFEE → #F6DED2 → #F3D5CA → #F1D7CA → #EDD3C2 → #E9CEBE (hex catalog 00→23); nhãn 35.6px #FFFFFF cách dải 22px.",
+   "when": "Nói về dải 6 tông / chọn màu.",
+   "placement": "Nửa trên ảnh, căn giữa.",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / txt / UP~DOWN (ref shade_slider)",
+   "svg": "assets/esc__element__spec_shade_slider.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_label_new",
+   "name": "Nhãn màu + chip NEW",
+   "type": "badge",
+   "asset": "assets/esc__element__spec_shade_label_new.webp",
+   "desc": "Nhãn '#00 Milk' nhỏ trên vệt kem dọc; chip 'NEW' nền lavender cạnh màu mới.",
+   "spec": "Nhãn Be Vietnam Pro Regular 19px #555555 ở mép trên vệt; chip 54×26px radius 13px fill #B3BEE6, chữ 'NEW' SVN-Univers Extended Bold 13px #FFFFFF.",
+   "when": "Bảng màu dạng vệt.",
+   "placement": "Góc trái trên mỗi vệt.",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_01_a1ecc8 / preview y4860–5828 (ref shade_swatches)",
+   "svg": "assets/esc__element__spec_shade_label_new.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pill_guide_lavender",
+   "name": "Pill hướng dẫn lavender",
+   "type": "pill",
+   "asset": "assets/esc__element__spec_pill_guide_lavender.webp",
+   "desc": "Pill lavender nhạt chữ trắng, xếp 2 hàng dưới tiêu đề serif 'Hướng dẫn sử dụng'.",
+   "spec": "Cao 40px @1080, radius 20px, fill #C7CCEB, chữ Be Vietnam Pro Regular 20px #FFFFFF; dải tiêu đề before/after cùng màu, cao 44px, chữ caps 22px #282828.",
+   "when": "Hướng dẫn dùng, so sánh trước/sau.",
+   "placement": "Dưới tiêu đề serif, căn giữa.",
+   "from": "Concealer_Eau_Edition_Description_VIE_Model_Update_05_2026_00_23_VN_04_9a92ee / preview y2480–2800 (ref usage_guide_lavender)",
+   "svg": "assets/esc__element__spec_pill_guide_lavender.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_glass_slider",
+   "name": "Thanh trượt kính mờ Dark → Bright (Chuẩn Eau HQ)",
+   "type": "shape",
+   "asset": "assets/esc__element__kit_glass_slider.webp",
+   "svg": "assets/esc__element__kit_glass_slider.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Tái dựng trực tiếp thanh trượt kính mờ biểu tượng từ detail page BBIA Eau Glow Cushion HQ: viền 1 px, vạch tâm mảnh và chấm trắng.",
+   "spec": "Nền bán trong suốt đặt sạch đẹp trực tiếp lên ảnh da hoặc nền sáng/xám bạc.",
+   "when": "Minh hoạ độ sáng da, độ ẩm hoặc độ mỏng nhẹ của dòng Eau",
+   "placement": "Ngang chân ảnh người mẫu hoặc vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (Design Point HQ)",
+   "type": "label",
+   "asset": "assets/esc__element__kit_callout_pointer.webp",
+   "svg": "assets/esc__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng phân cách đúng trang Design Point của Eau Glow Cushion HQ.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng nề.",
+   "when": "Trỏ vào chi tiết vỏ hộp, gương bạc hoặc đầu tán spatula",
+   "placement": "Trỏ trực tiếp từ chi tiết sản phẩm sang chú thích ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_eau_stay",
+   "name": "Hero Eau / tuýp chéo / Stay",
+   "format": "4x5",
+   "ref": "refs/esc__ref__hero_eau_stay.webp",
+   "zones": [
+    {
+     "name": "Eau",
+     "x": 0.037,
+     "y": 0.1042,
+     "w": 0.4407,
+     "h": 0.125,
+     "px": [
+      40,
+      200,
+      476,
+      240
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ serif cỡ lớn màu tối 'Eau'",
+     "layer_note": "L3 đặt trên: product (L2)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.2333,
+     "y": 0.1,
+     "w": 0.4889,
+     "h": 0.4833,
+     "px": [
+      252,
+      192,
+      528,
+      928
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thỏi che khuyết điểm đặt chéo và đầu cọ mở"
+    },
+    {
+     "name": "Stay",
+     "x": 0.4222,
+     "y": 0.4458,
+     "w": 0.5259,
+     "h": 0.1875,
+     "px": [
+      456,
+      856,
+      568,
+      360
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ serif cỡ lớn màu tối 'Stay'",
+     "layer_note": "L3 đặt trên: product (L2)"
+    },
+    {
+     "name": "tagline",
+     "x": 0.2815,
+     "y": 0.6792,
+     "w": 0.4407,
+     "h": 0.05,
+     "px": [
+      304,
+      1304,
+      476,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tagline tiếng Anh 2 dòng cho kem che khuyết điểm"
+    },
+    {
+     "name": "dải màu (band)",
+     "x": 0.0,
+     "y": 0.7667,
+     "w": 1.0,
+     "h": 0.2333,
+     "px": [
+      0,
+      1472,
+      1080,
+      448
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải chân trang màu xám nhạt"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.1111,
+     "y": 0.8417,
+     "w": 0.7556,
+     "h": 0.0875,
+     "px": [
+      120,
+      1616,
+      816,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng phụ tiếng Việt + 'EAU STAY CONCEALER'",
+     "layer_note": "L3 đặt trên: band (L0)"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "tuýp chồng lên khoảng giữa hai chữ, không che chữ quá 15%"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    823,
+    1600
+   ]
+  },
+  {
+   "id": "shade_lineup",
+   "name": "Sáu tuýp + thang No.00–No.23",
+   "format": "9x16",
+   "ref": "refs/esc__ref__shade_swatches.webp",
+   "zones": [
+    {
+     "name": "thanh trượt (slider)",
+     "x": 0.1,
+     "y": 0.0,
+     "w": 0.2556,
+     "h": 0.6963,
+     "px": [
+      108,
+      0,
+      276,
+      752
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Swatch màu dọc (#00 Milk, #19 Porcelain, #22 Beige) kèm nhãn NEW"
+    },
+    {
+     "name": "Tuýp sản phẩm",
+     "x": 0.3926,
+     "y": 0.0,
+     "w": 0.5074,
+     "h": 0.763,
+     "px": [
+      424,
+      0,
+      548,
+      824
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3 tuýp che khuyết điểm và đầu cọ mở nắp"
+    },
+    {
+     "name": "tagline",
+     "x": 0.1,
+     "y": 0.7852,
+     "w": 0.3593,
+     "h": 0.0519,
+     "px": [
+      108,
+      848,
+      388,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tagline tiếng Anh 2 dòng ở góc dưới-trái"
+    }
+   ],
+   "rules": [
+    "thứ tự 00, 17, 19, 21, 22, 23 từ trái sang phải",
+    "nền gradient xám studio tràn khung"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    968
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Tuýp trắng mờ có dải chéo xám, nắp trắng, cửa sổ thấy màu kem ở đáy; đầu spatula trong gắn que; vệt kem dọc.",
+  "model": "Model nữ châu Á tóc mái, da sáng mịn, nền xám; cận tay cầm tuýp.",
+  "background": "Trắng, xám #DADADA, gradient xám nhạt.",
+  "light": "Studio mềm, bóng nhẹ.",
+  "props": "Không."
+ },
+ "copy_voice": "VN ngắn, nhẹ; giữ hashtag EN (#Spatula concealer), 'Eau Stay Concealer', 'No. 00'. Câu ExtraLight mảnh cho cảm xúc, SemiBold in hoa cho tên dòng.",
+ "do": [
+  "dùng đúng 6 tên màu: 00 Milk, 17 Fair, 19 Porcelain, 21 Light, 22 Beige, 23 Natural",
+  "giữ tuýp trắng trên nền trắng/xám",
+  "dùng lavender chỉ cho pill hướng dẫn / chip NEW"
+ ],
+ "dont": [
+  "không đưa logo/chứng nhận VEGAN, kết quả kiểm nghiệm kích ứng vào template",
+  "không dùng lavender làm nền lớn",
+  "không đặt chữ trắng trên nền trắng"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/esc__ref__hero_eau_stay.webp",
+   "shows": "Hero Eau/Stay + tuýp chéo + tagline + tên dòng"
+  },
+  {
+   "file": "refs/esc__ref__model_tag_pills.webp",
+   "shows": "Ảnh model + 3 pill hashtag"
+  },
+  {
+   "file": "refs/esc__ref__shade_slider.webp",
+   "shows": "Thanh trượt No. 00 — No. 23 + tiêu đề chữ in hoa"
+  },
+  {
+   "file": "refs/esc__ref__shade_swatches.webp",
+   "shows": "Vệt màu có nhãn #00 Milk, chip NEW, tuýp đứng"
+  },
+  {
+   "file": "refs/esc__ref__point_headline.webp",
+   "shows": "Tiêu đề chữ in hoa Point 04 phối nét Light + Bold"
+  },
+  {
+   "file": "refs/esc__ref__usage_guide_lavender.webp",
+   "shows": "Hướng dẫn sử dụng serif + pill lavender + before/after"
+  },
+  {
+   "file": "refs/esc__ref__outro_model.webp",
+   "shows": "Outro model + tagline trắng"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering eau_stay_serif",
+    "product 21_light_tube",
+    "type intro line"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "type line name caps",
+    "element shade_slider",
+    "element pill_hashtag_grey",
+    "product 6 tubes",
+    "product applicator",
+    "gradient xám studio"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "BLOCKER_Q12",
+   "question": "Bản gốc ghi 'thu gọn trong trong tầm tay' (lặp 'trong') — đã sửa trong sample, xác nhận câu đúng?",
+   "decision": "Gom vào câu chặn việc [Q12] trình chủ duyệt (mặc định: sửa lỗi chính tả rõ ràng từ bản gốc; thống nhất nhãn mô tả tiếng Việt, giữ tên dòng/shade/POINT theo catalog).",
+   "source": "BLOCKER Q12"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Facts ghi cả 6 màu Neutral; trang chi tiết (bản cũ) có biểu đồ Cool/Neutral/Warm — có phân tông riêng cho từng màu không?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Chip NEW đang gắn màu nào là màu mới (00 Milk / 19 Porcelain / 22 Beige?) — SKU file tên '00_19_22'.",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Analogist ('Hướng dẫn sử dụng') không có trong kit — duyệt DFVN Berfilem?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Cut-out spatula 'shade-unconfirmed' (fe2a1c) dùng chung được không?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Eau Stay Concealer): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Chữ vẽ 'Eau' (trên trái) và 'Stay' (dưới phải) serif mảnh than #313234, thân tuýp trắng đặt chéo ~35° chen giữ.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #B3BEE6 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Eau Stay Concealer): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Eau Stay Concealer): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Eau Stay Concealer): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

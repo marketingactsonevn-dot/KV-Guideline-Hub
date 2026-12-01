@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Light Up Collection feed 4x5</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* hince Light Up Collection - launch card 1080x1350 (data.json: sky_panel + lettering + shade_trio).
+     Flat #2A5E99 sky with the huge bottom-right corner stands in for the sky photo (white text needs the darker blue).
+     Lettering kept at its native 473 px. Bottles straddle the sky/coral edge. */
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Bold.ttf"); font-weight: 700; }
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constan.ttf"); font-weight: 400; }
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constani.ttf"); font-weight: 400; font-style: italic; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #F8D5CB; }
+  .abs { position: absolute; }
+  .sky { left: 0; top: 0; width: 1080px; height: 800px; background: #2A5E99; border-bottom-right-radius: 345px; }
+  .logo { left: 480px; top: 45px; width: 121px; }
+  .kicker { left: 0; width: 1080px; top: 150px; text-align: center; color: #FFFFFF;
+            font: 400 38.8px/1 "Constantia"; letter-spacing: -0.06em; }
+  .lettering { left: 304px; top: 212px; width: 473px; }
+  .sub { left: 0; width: 1080px; top: 470px; text-align: center; color: #FFFFFF;
+         font: 400 49.7px/1.3 "Noto Sans"; letter-spacing: -0.02em; }
+  .sw1 { left: 40px; top: 900px; width: 300px; }
+  .sw2 { left: 380px; top: 960px; width: 340px; }
+  .sw3 { left: 720px; top: 1000px; width: 360px; }
+  .b { top: 640px; height: 480px; }
+  .b1 { left: 157px; } .b2 { left: 427px; } .b3 { left: 697px; }
+  .lab { top: 1146px; width: 300px; text-align: center; }
+  .l1 { left: 120px; } .l2 { left: 390px; } .l3 { left: 660px; }
+  .name { font: italic 400 41.7px/1.15 "Constantia"; letter-spacing: -0.02em; white-space: nowrap; }
+  .for { color: #45363E; font: 700 33px/1.3 "Noto Sans"; letter-spacing: -0.02em; white-space: nowrap; }
+
+html{overflow:hidden;background:#F8D5CB;}
+</style>
+</head>
+<body>
+<div class="c">
+  <div class="abs sky"></div>
+  <img class="abs logo" src="../../../brand/assets/brand__logo__logotype_white.webp" alt="hince">
+  <div class="abs kicker">Light Up Collection</div>
+  <img class="abs lettering" src="../assets/sstb_light_up__lettering__light_up_your_day_white.webp" alt="Light Up your day">
+  <div class="abs sub">Làm cho ngày mới của bạn<br>trở nên tươi sáng hơn</div>
+  <img class="abs sw1" src="../assets/sstb_light_up__texture__light_peach_swatch.webp" alt="">
+  <img class="abs sw2" src="../assets/sstb_light_up__texture__muted_green_swatch.webp" alt="">
+  <img class="abs sw3" src="../assets/sstb_light_up__texture__pale_lavender_swatch.webp" alt="">
+  <img class="abs b b1" src="../assets/sstb_light_up__product__light_peach_bottle.webp" alt="Light Peach">
+  <img class="abs b b2" src="../assets/sstb_light_up__product__muted_green_bottle.webp" alt="Muted Green">
+  <img class="abs b b3" src="../assets/sstb_light_up__product__pale_lavender_bottle.webp" alt="Pale Lavender">
+  <div class="abs lab l1"><div class="name" style="color:#CC726B">Light Peach</div><div class="for">Cho da xỉn màu</div></div>
+  <div class="abs lab l2"><div class="name" style="color:#4C5750">Muted Green</div><div class="for">Cho da mẩn đỏ</div></div>
+  <div class="abs lab l3"><div class="name" style="color:#5A5886">Pale Lavender</div><div class="for">Cho da tái nhạt</div></div>
+</div>
+</body>
+</html>

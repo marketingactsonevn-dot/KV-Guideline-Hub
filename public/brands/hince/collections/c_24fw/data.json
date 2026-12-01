@@ -1,0 +1,834 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "c_24fw",
+ "name": "24' F/W Collection",
+ "product_type": "lipstick + eye palette (son thỏi Slim Stick Melting Matte + bảng phấn mắt All-Round Eye Palette)",
+ "catalog": [
+  "hince/hince_slim_stick_melting_matte",
+  "hince/hince_all_round_eye_palette"
+ ],
+ "use_when": "Thiết kế bài chiến dịch thu đông hince 24' F/W Collection ('Every Second 00:00'): son Slim Stick Melting Matte 01–05 và bảng mắt All-Round Eye Palette 01 September, 02 Late Autumn, 03 Fall In Rose, nhất là bài ghép son + phấn mắt; hệ chữ/khung riêng từng line đọc ssmm và arep.",
+ "aliases": [
+  "24' F/W Collection",
+  "24 F/W Collection",
+  "24FW",
+  "24 FW",
+  "F/W 2024",
+  "FW24",
+  "Fall Winter 2024",
+  "thu đông 2024",
+  "BST thu đông hince",
+  "24' F/W",
+  "Every Second 00:00",
+  "Every Second",
+  "EVERY SECOND",
+  "MELTING MATTE",
+  "Slim Stick Melting Matte",
+  "ALL-ROUND PALETTE",
+  "All-Round Eye Palette",
+  "All Round Eye Palette",
+  "All-Round Palette",
+  "bảng mắt All-Round",
+  "bảng phấn mắt 5 màu hince",
+  "01 Deja Vu",
+  "02 New Silhouette",
+  "03 Fade Out",
+  "04 Momentary",
+  "05 Unrefined",
+  "Deja Vu",
+  "New Silhouette",
+  "Fade Out",
+  "Momentary",
+  "Unrefined",
+  "SM001",
+  "SM002",
+  "SM003",
+  "SM004",
+  "SM005",
+  "01 September",
+  "02 Late Autumn",
+  "03 Fall In Rose",
+  "September",
+  "Late Autumn",
+  "Fall In Rose",
+  "Fall in Rose"
+ ],
+ "applies_to_lines": [
+  "ssmm",
+  "arep"
+ ],
+ "shades": [
+  {
+   "line": "ssmm",
+   "code": "01",
+   "name": "Deja Vu",
+   "hex": "#8C3338",
+   "hex_from": "research/hince/hince_slim_stick_melting_matte/facts.json"
+  },
+  {
+   "line": "ssmm",
+   "code": "02",
+   "name": "New Silhouette",
+   "hex": "#BE6B59",
+   "hex_from": "ssmm Description 06__VN.png swatch dot (656,1142) — facts.json không có hex"
+  },
+  {
+   "line": "ssmm",
+   "code": "03",
+   "name": "Fade Out",
+   "hex": "#A95D62",
+   "hex_from": "ssmm Description 06__VN.png swatch dot (1002,1142)"
+  },
+  {
+   "line": "ssmm",
+   "code": "04",
+   "name": "Momentary",
+   "hex": "#C77265",
+   "hex_from": "ssmm Description 06__VN.png swatch dot (1344,1142)",
+   "tag": "BEST"
+  },
+  {
+   "line": "ssmm",
+   "code": "05",
+   "name": "Unrefined",
+   "hex": "#782A37",
+   "hex_from": "ssmm Description 06__VN.png swatch dot (1692,1142)"
+  },
+  {
+   "line": "arep",
+   "code": "01",
+   "name": "September",
+   "hex": "#926A54",
+   "hex_from": "research/hince/hince_all_round_eye_palette/facts.json"
+  },
+  {
+   "line": "arep",
+   "code": "02",
+   "name": "Late Autumn",
+   "hex": "#A67E69",
+   "hex_from": "research/hince/hince_all_round_eye_palette/facts.json"
+  },
+  {
+   "line": "arep",
+   "code": "03",
+   "name": "Fall In Rose",
+   "hex": "#AD7C75",
+   "hex_from": "research/hince/hince_all_round_eye_palette/facts.json"
+  }
+ ],
+ "shades_note": "Theo facts.json/TSV: ssmm 01–05 (cả line) và arep 01–03 thuộc 24' F/W Collection; arep 04 Heather Blue / 05 Rose Fuzz thuộc Blue Dive (không dùng ở đây). Mã trùng giữa 2 line (01–03) → luôn ghi kèm tên line.",
+ "story": "Chiến dịch thu đông 24' F/W 'Every Second 00:00': sắc thu cổ điển dùng được mọi khoảnh khắc trong ngày — son lì slim tông đỏ nâu và bảng mắt 5 ô tông nâu be. Ảnh studio tông nâu taupe tối viền, mẫu châu Á áo len tối, lettering serif hẹp HOA trắng.",
+ "mood_keywords": [
+  "thu đông",
+  "cổ điển",
+  "nâu taupe",
+  "ấm trầm",
+  "Every Second",
+  "serif hẹp",
+  "áo len",
+  "hằng ngày"
+ ],
+ "signature": [
+  "Lettering chiến dịch serif hẹp HOA trắng (MELTING MATTE / ALL-ROUND PALETTE) + dòng 'Every Second 00:00' slab serif nhỏ bên dưới.",
+  "Nền ảnh studio nâu taupe có vignette: tối ở viền/trên (#4B372F–#634C44), sáng dần về giữa (#B5A399).",
+  "Headline VN trắng Kinto 48.6 px trên ảnh ('Màu sắc cổ điển dễ dùng hàng ngày'); trang thông tin nền trắng với tiêu đề serif nâu hồng #71575A.",
+  "Ghép son thỏi slim vỏ hồng be với bảng phấn hộp trong nắp nhựa, cùng tông nâu đỏ.",
+  "Mẫu châu Á trang điểm môi đỏ nâu, áo len tối, ánh sáng studio mềm."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince All-Round Eye Palette/Description/hince_All_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314__YAGI_DELETED_VN__01.jpg",
+   "what": "hero ALL-ROUND PALETTE / Every Second 00:00 trên nền taupe (1000×4570)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Slim Stick Melting Matte/Description/hince_Slim_Stick_Melting_Matte_24_F_W_Collection_Description_VIE_5_colors_01__VN.png",
+   "what": "hero MELTING MATTE / Every Second 00:00 (2000 px)"
+  },
+  {
+   "file": "research/_psd/hince/_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_01_506f9c",
+   "what": "headline trắng Kinto 45 px trên ảnh"
+  },
+  {
+   "file": "research/_psd/hince/_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_09_2c3f47",
+   "what": "tiêu đề Merriweather 58 #71575A, thân Kinto 28"
+  },
+  {
+   "file": "research/_psd/hince/_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_10_1ab72a",
+   "what": "'Sự đa dạng trong kết cấu', 'Nhũ thạch ánh bạc' #937368"
+  },
+  {
+   "file": "research/_psd/hince/_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_12_ee6c80",
+   "what": "nhãn kết cấu Constantia-Bold #4B362A"
+  },
+  {
+   "file": "research/_psd/hince/_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_15_a9fb3a",
+   "what": "'Hàng ngày & Thoải mái', 'Thật tiện dụng!', Kinto-Medium #68524E"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince All-Round Eye Palette/Description/hince_All_Round_Eye_Palette_Description_VIE_3_colors_VN_Short___01.png",
+   "what": "trang ngắn 3 màu (01–03)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince All-Round Eye Palette/Nukki/",
+   "what": "cut-out arep 01–03 (chỉ đọc; line arep của H3a)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Slim Stick Melting Matte/Nukki/",
+   "what": "cut-out ssmm 01–05"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#634C44",
+   "from": "arep Description …YAGI_DELETED_VN__01.jpg pixel (20,40)",
+   "use": "nền taupe tối góc trên"
+  },
+  {
+   "role": "nền",
+   "hex": "#7C6A5E",
+   "from": "arep Description …YAGI_DELETED_VN__01.jpg pixel (500,40)",
+   "use": "nền taupe giữa trên"
+  },
+  {
+   "role": "nền",
+   "hex": "#B5A399",
+   "from": "arep Description …YAGI_DELETED_VN__01.jpg pixel (500,600)",
+   "use": "vùng sáng giữa ảnh"
+  },
+  {
+   "role": "nền",
+   "hex": "#4B372F",
+   "from": "arep Description …YAGI_DELETED_VN__01.jpg pixel (980,40)",
+   "use": "viền tối (vignette)"
+  },
+  {
+   "role": "nền",
+   "hex": "#CBBAB0",
+   "from": "arep Description …YAGI_DELETED_VN__01.jpg pixel (500,1200)",
+   "use": "đáy sáng gần sàn"
+  },
+  {
+   "role": "chữ",
+   "hex": "#FFFFFF",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_01_506f9c / Màu sắc cổ điển dễ dùng hàng ngày",
+   "use": "lettering + headline trên ảnh"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#71575A",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_15_a9fb3a / Hàng ngày & Thoải mái",
+   "use": "tiêu đề serif trên nền trắng"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#996764",
+   "from": "_F_W_Collection_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_VN_06_f939a4 / Trang điểm môi hàng ngày",
+   "use": "tiêu đề serif của trang son"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#937368",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_10_1ab72a / Nhũ thạch ánh bạc",
+   "use": "tiêu đề phụ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4C4C4C",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_09_2c3f47 / Kết cấu liền mạch mềm mịn không bị vón cục",
+   "use": "thân chữ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#68524E",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_15_a9fb3a / Bảng mắt có thể dùng mỗi ngày không có “nhưn…",
+   "use": "câu dẫn nâu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4B362A",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_12_ee6c80 / Ánh nhũ tỏa sáng",
+   "use": "nhãn kết cấu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C56A5C",
+   "from": "ssmm Description 06__VN.png ink 'Momentary' + BEST pill",
+   "use": "pill BEST (chỉ ssmm 04)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "taupe_vignette",
+   "stops": [
+    [
+     "#B5A399",
+     0
+    ],
+    [
+     "#8C7266",
+     45
+    ],
+    [
+     "#634C44",
+     80
+    ],
+    [
+     "#4B372F",
+     100
+    ]
+   ],
+   "angle": 0,
+   "type": "radial ellipse at 50% 55%",
+   "from": "arep Description …YAGI_DELETED_VN__01.jpg grid samples (500,600) / (20,350) / (20,40) / (980,40)",
+   "use": "nền full frame thay ảnh studio; chữ trắng ở vùng tối phía trên"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề chính trên ảnh",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular (latin-vi)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 48.6,
+   "tracking": 0,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "căn giữa, chỉ trên vùng ảnh tối",
+   "sample": "Màu sắc cổ điển dễ dùng hàng ngày",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_01_506f9c / Màu sắc cổ điển dễ dùng hàng ngày (45 px, leading 60 @1000)"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 62.6,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#71575A",
+   "effects": "trên nền trắng/sáng; trên nền tối dùng #FFFBFA",
+   "sample": "Hàng ngày & Thoải mái",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_15_a9fb3a / Hàng ngày & Thoải mái (58 px @1000)"
+  },
+  {
+   "role": "Tiêu đề phụ",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#71575A",
+   "effects": "dòng nhỏ dưới section title",
+   "sample": "Thật tiện dụng!",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_15_a9fb3a / Thật tiện dụng! (40 px @1000)"
+  },
+  {
+   "role": "Câu dẫn nhập",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Noto Sans CJK KR Medium (latin-vi)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.6,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#68524E",
+   "effects": "căn giữa",
+   "sample": "Bảng mắt có thể dùng mỗi ngày",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_15_a9fb3a / Bảng mắt có thể dùng mỗi ngày không có “nhưn… (32 px @1000)"
+  },
+  {
+   "role": "body",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular (latin-vi)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.2,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#4C4C4C",
+   "effects": "căn giữa",
+   "sample": "Kết cấu liền mạch, mềm mịn",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_09_2c3f47 / Kết cấu liền mạch mềm mịn không bị vón cục (28 px, leading 31.5 @1000)"
+  },
+  {
+   "role": "Nhãn chất sản phẩm (texture)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.5,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#4B362A",
+   "effects": "thân Kinto 24.8 px cùng màu bên dưới",
+   "sample": "Ánh nhũ tỏa sáng",
+   "from": "_Round_Eye_Palette_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_12_ee6c80 / Ánh nhũ tỏa sáng (31.9 px @1000)"
+  },
+  {
+   "role": "Nhãn tên màu",
+   "font_original": "Constantia (theo SKU line)",
+   "font_kit": "Constantia Regular / Bold",
+   "font_kit_file": "fonts/constan.ttf; fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.06,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "mã Regular + tên Bold, trắng trên nền tối",
+   "sample": "02\nLate Autumn",
+   "from": "ion_SKU_5_colors_UPDATE_032025_2503_Shopee_ver_YAGI_DELETED_02_800x800_a81ea8 / SM001 Deja Vu (32 px @800)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "melting_matte_every_second",
+   "text": "MELTING MATTE / Every Second 00:00",
+   "desc": "Serif hẹp HOA trắng 2 dòng + 'Every Second 00:00' slab nhỏ; bản son.",
+   "asset": "assets/c_24fw__lettering__melting_matte_every_second_white.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (PNG)",
+   "recipe": "Serif condensed HOA trắng, 2 dòng leading 0.9; dòng phụ slab serif 0.2× cỡ.",
+   "ai_prompt": "Condensed serif uppercase 'MELTING MATTE' in white on two lines with small slab-serif 'Every Second 00:00' below, autumn campaign typography, transparent background",
+   "when": "bài son ssmm của chiến dịch, góc dưới trái ảnh hoặc giữa trên nền tối",
+   "dont": [
+    "không đặt trên nền sáng",
+    "không dùng cho bảng mắt"
+   ],
+   "from": "ssmm Description 01__VN.png box (130,2130)-(730,2590) keyed white",
+   "svg": "assets/c_24fw__lettering__melting_matte_every_second_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 21 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "all_round_palette_every_second",
+   "text": "ALL-ROUND PALETTE / Every Second 00:00",
+   "desc": "Serif hẹp HOA trắng 1 dòng 'ALL-ROUND PALETTE' + 'Every Second 00:00' slab nhỏ căn giữa; bản bảng mắt. Tỉ lệ 5.1:1.",
+   "asset": "assets/c_24fw__lettering__all_round_palette_every_second_white.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (JPG)",
+   "recipe": "Serif condensed HOA trắng, gạch nối dài; dòng phụ slab serif 0.35× cỡ, căn giữa.",
+   "ai_prompt": "Condensed serif uppercase 'ALL-ROUND PALETTE' in white with a small centred slab-serif 'Every Second 00:00' below, autumn campaign typography, transparent background",
+   "when": "đầu ảnh hero, căn giữa trên nền taupe tối; rộng 0.7–0.8 W",
+   "dont": [
+    "không đặt trên nền sáng",
+    "không dùng cho son"
+   ],
+   "from": "arep Description …YAGI_DELETED_VN__01.jpg box (40,80)-(960,300) keyed white",
+   "svg": "assets/c_24fw__lettering__all_round_palette_every_second_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 18 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "taupe_vignette_ground",
+   "name": "Nền taupe vignette",
+   "type": "background",
+   "asset": "assets/c_24fw__element__spec_taupe_vignette_ground.webp",
+   "desc": "Nền nâu taupe tối viền sáng giữa như phông studio.",
+   "spec": "CSS radial-gradient(ellipse at 50% 55%, #B5A399 0%, #8C7266 45%, #634C44 80%, #4B372F 100%).",
+   "when": "mọi bài collection khi không có ảnh studio",
+   "placement": "Toàn khung hình",
+   "from": "arep …YAGI_DELETED_VN__01.jpg samples",
+   "svg": "assets/c_24fw__element__spec_taupe_vignette_ground.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "palette_closed",
+   "name": "Bảng mắt hộp trong",
+   "type": "card",
+   "asset": "assets/c_24fw__product__arep_02_late_autumn.webp",
+   "desc": "Cut-out bảng 5 ô trong hộp nắp nhựa trong (01 September, 02 Late Autumn, 03 Fall In Rose: assets/c_24fw__product__arep_0X_<slug>.png).",
+   "spec": "PNG 1500×~1140",
+   "when": "bài bảng mắt hoặc ghép son",
+   "placement": "nằm ngang, có thể xếp chồng lệch",
+   "from": "All-Round Eye Palette/Nukki",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "stick",
+   "name": "Son thỏi slim",
+   "type": "card",
+   "asset": "assets/c_24fw__product__ssmm_01_deja_vu.webp",
+   "desc": "Cut-out thỏi son mở nắp 01–05 (assets/c_24fw__product__ssmm_0X_<slug>.png).",
+   "spec": "PNG 498×1500",
+   "when": "bài son hoặc ghép bảng mắt",
+   "placement": "đứng cạnh / chéo trên bảng mắt",
+   "from": "Slim Stick Melting Matte/Nukki",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "best_pill",
+   "name": "Nhãn pill BEST",
+   "type": "pill",
+   "asset": "assets/c_24fw__element__spec_best_pill.webp",
+   "desc": "Pill #C56A5C chữ trắng đậm (chỉ ssmm 04 Momentary).",
+   "spec": "122×45 px, bo góc 999px, chữ Noto Sans Bold 30 px",
+   "when": "chỉ 04 Momentary",
+   "placement": "trên tên màu",
+   "from": "ssmm 06__VN.png",
+   "svg": "assets/c_24fw__element__spec_best_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ ô phấn mắt tối giản (24' F/W COLLECTI)",
+   "type": "frame",
+   "asset": "assets/c_24fw__element__kit_pan_grid.webp",
+   "svg": "assets/c_24fw__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ ô phấn đánh số mảnh 01–08 giúp trình bày công thức tán màu mắt sạch đẹp chuẩn Hàn.",
+   "spec": "Viền mảnh 0.8 px, ô màu pha nhẹ theo bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) trên Feed 4:5",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (24' F/W COLLECTI)",
+   "type": "label",
+   "asset": "assets/c_24fw__element__kit_callout_pointer.webp",
+   "svg": "assets/c_24fw__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng chia tiêu đề và mô tả ngắn.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng.",
+   "when": "Chú thích từng ô phấn hoặc chất phấn trên ảnh macro",
+   "placement": "Trỏ trực tiếp từ ô phấn sang mô tả ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_every_second",
+   "name": "Hero: lettering + headline trên ảnh taupe + sản phẩm",
+   "format": "4x5",
+   "ref": "refs/c_24fw__ref__arep_hero_all_round_palette.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.9422,
+     "px": [
+      0,
+      0,
+      1080,
+      1272
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền ảnh studio tông nâu taupe"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.0667,
+     "y": 0.0711,
+     "w": 0.8667,
+     "h": 0.077,
+     "px": [
+      72,
+      96,
+      936,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ALL-ROUND PALETTE serif trắng lớn",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.3333,
+     "y": 0.16,
+     "w": 0.3333,
+     "h": 0.0415,
+     "px": [
+      360,
+      216,
+      360,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ 'Every Second 00:00'",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.0444,
+     "y": 0.3022,
+     "w": 0.9111,
+     "h": 0.5393,
+     "px": [
+      48,
+      408,
+      984,
+      728
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3 bảng mắt xếp lớp mở nắp",
+     "layer_note": "L2 đặt trên: background (L0)"
+    }
+   ],
+   "rules": [
+    "nền tối viền, chữ trắng",
+    "trang gốc 1000×1400: lettering y 80–300"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1400
+   ]
+  },
+  {
+   "id": "model_corner_lettering",
+   "name": "Ảnh mẫu + MELTING MATTE góc dưới trái",
+   "format": "3x4",
+   "ref": "refs/c_24fw__ref__ssmm_hero_melting_matte.webp",
+   "zones": [
+    {
+     "name": "người mẫu",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1440
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh mẫu cận mặt, son đỏ nâu"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.0667,
+     "y": 0.7889,
+     "w": 0.2889,
+     "h": 0.1722,
+     "px": [
+      72,
+      1136,
+      312,
+      248
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering melting_matte_every_second",
+     "layer_note": "L3 đặt trên: model (L0)"
+    }
+   ],
+   "rules": [
+    "lettering trên áo/nền tối, không đè mặt"
+   ],
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1185,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "son thỏi slim vỏ hồng be + bảng mắt hộp trong; xếp chéo trên nền taupe",
+  "model": "mẫu châu Á, môi đỏ nâu, áo len tối, studio mềm",
+  "background": "nâu taupe vignette; trắng cho trang thông tin",
+  "light": "mềm, ấm, viền tối",
+  "props": "không prop"
+ },
+ "copy_voice": "Tiếng Việt cổ điển, nhẹ ('Màu sắc cổ điển dễ dùng hàng ngày', 'Hàng ngày & Thoải mái'); câu khẩu hiệu 'Every Second 00:00' giữ tiếng Anh; tên màu tiếng Anh kèm tên line.",
+ "do": [
+  "Ghi tên line + mã khi ghép 2 line (01 trùng mã)",
+  "Chữ trắng chỉ trên vùng taupe tối",
+  "Dùng đúng bản lettering cho đúng line"
+ ],
+ "dont": [
+  "Không dùng arep 04/05 (Blue Dive)",
+  "Không đặt lettering trắng trên nền sáng",
+  "Không in giá ($19 trên trang son)",
+  "Chỉ dùng claim có trong thiết kế HQ gốc / APPROVED CLAIMS catalog TSV (dịch sang tiếng Việt); không tự thêm claim ngoài nguồn HQ."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/c_24fw__ref__ssmm_hero_melting_matte.webp",
+   "shows": "hero son MELTING MATTE + ảnh mẫu"
+  },
+  {
+   "file": "refs/c_24fw__ref__arep_hero_all_round_palette.webp",
+   "shows": "hero bảng mắt ALL-ROUND PALETTE trên nền taupe"
+  },
+  {
+   "file": "refs/c_24fw__ref__arep_page_01_full.webp",
+   "shows": "trang mô tả bảng mắt đầy đủ"
+  },
+  {
+   "file": "refs/c_24fw__ref__arep_short_01.webp",
+   "shows": "trang ngắn arep 01"
+  },
+  {
+   "file": "refs/c_24fw__ref__arep_short_02.webp",
+   "shows": "trang ngắn arep 02"
+  },
+  {
+   "file": "refs/c_24fw__ref__arep_short_03.webp",
+   "shows": "trang ngắn arep 03"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "element taupe_vignette_ground",
+    "lettering all_round_palette_every_second",
+    "product arep 01–03 + ssmm 01 / 04 / 05",
+    "type photo headline",
+    "logo white"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "element taupe_vignette_ground full frame",
+    "lettering melting_matte_every_second",
+    "product ssmm 01–05 (nhóm 764 px) + arep 02",
+    "arep 01 / 03 + smear ssmm 01 làm trang trí dưới khung",
+    "type photo headline",
+    "logo white"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B8_NAMING",
+   "question": "Có KV/banner gộp chiến dịch 24' F/W (son + bảng mắt cùng khung) không? Nguồn hiện chỉ là trang mô tả từng line.",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "PSB ssmm 3.2 GB chưa trích — font gốc của lettering 'Every Second 00:00' chưa xác định.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Hex arep lấy từ facts.json; hex ssmm 02–05 từ chấm màu trang — cần hex chính thức.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Màu chữ trên nền tối #FFFBFA ('Màu nhũ mới') dùng cho collection hay chỉ arep?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Tên VN chính thức của chiến dịch ('BST Thu Đông 24'?).",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (24' F/W Collection): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lettering chiến dịch serif hẹp HOA trắng (MELTING MATTE / ALL-ROUND PALETTE) + dòng 'Every Second 00:00' slab .",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #C56A5C hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (24' F/W Collection): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (24' F/W Collection): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (24' F/W Collection): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

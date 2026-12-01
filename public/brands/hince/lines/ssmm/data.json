@@ -1,0 +1,1036 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "ssmm",
+ "name": "hince Slim Stick Melting Matte",
+ "product_type": "lipstick (son thỏi lì dạng slim, 1.6g)",
+ "catalog": "hince/hince_slim_stick_melting_matte",
+ "use_when": "Thiết kế ảnh/video cho son thỏi hince Slim Stick Melting Matte (vỏ hồng be mờ, logo hince vàng dọc thân) màu 01–05; cả 5 màu ra mắt trong 24' F/W Collection, nên bài chiến dịch thu đông 24' F/W hoặc ghép với All-Round Eye Palette thì đọc thêm c_24fw.",
+ "aliases": [
+  "hince Slim Stick Melting Matte",
+  "Slim Stick Melting Matte",
+  "Melting Matte",
+  "Slim Stick",
+  "Melting Matte Slim Stick",
+  "son thỏi hince",
+  "son thỏi lì hince",
+  "son kem lì tiện dụng",
+  "son lì slim hince",
+  "son slim stick",
+  "hince slim stick",
+  "hince melting matte",
+  "SSMM",
+  "ssmm",
+  "slim stick matte",
+  "melting mat",
+  "슬림 스틱 멜팅 매트",
+  "멜팅 매트",
+  "01",
+  "Deja Vu",
+  "Déjà Vu",
+  "Dejavu",
+  "02",
+  "New Silhouette",
+  "03",
+  "Fade Out",
+  "Fadeout",
+  "04",
+  "Momentary",
+  "05",
+  "Unrefined",
+  "01 Deja Vu",
+  "02 New Silhouette",
+  "03 Fade Out",
+  "04 Momentary",
+  "05 Unrefined",
+  "SM001",
+  "SM002",
+  "SM003",
+  "SM004",
+  "SM005",
+  "SM001 Deja Vu",
+  "SM002 New Silhouette",
+  "SM003 Fade Out",
+  "SM004 Momentary",
+  "SM005 Unrefined",
+  "24' F/W Collection",
+  "24 FW",
+  "Every Second 00:00"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Deja Vu",
+   "sku": "SM001",
+   "hex": "#8C3338",
+   "hex_from": "research/hince/hince_slim_stick_melting_matte/facts.json",
+   "dot_hex": "#893036",
+   "vn": "Đỏ cổ điển pha nâu"
+  },
+  {
+   "code": "02",
+   "name": "New Silhouette",
+   "sku": "SM002",
+   "hex": "#BE6B59",
+   "hex_from": "Description/…_5_colors_06__VN.png swatch dot pixel (656,1142)",
+   "dot_hex": "#BE6B59",
+   "vn": "Nâu be sáng"
+  },
+  {
+   "code": "03",
+   "name": "Fade Out",
+   "sku": "SM003",
+   "hex": "#A95D62",
+   "hex_from": "Description/…_5_colors_06__VN.png swatch dot pixel (1002,1142)",
+   "dot_hex": "#A95D62",
+   "vn": "Hồng đất nhạt"
+  },
+  {
+   "code": "04",
+   "name": "Momentary",
+   "sku": "SM004",
+   "hex": "#C77265",
+   "hex_from": "Description/…_5_colors_06__VN.png swatch dot pixel (1344,1142)",
+   "dot_hex": "#C77265",
+   "vn": "Hồng san hô pha be",
+   "badge": "BEST"
+  },
+  {
+   "code": "05",
+   "name": "Unrefined",
+   "sku": "SM005",
+   "hex": "#782A37",
+   "hex_from": "Description/…_5_colors_06__VN.png swatch dot pixel (1692,1142)",
+   "dot_hex": "#782A37",
+   "vn": "Đỏ lạnh trầm"
+  }
+ ],
+ "shades_note": "Facts.json chỉ có hex cho 01 (#8C3338); 02–05 lấy median 7×7 tại tâm chấm màu trang 'Sắc màu' (06__VN.png, 2000 px). sku = mã SKU trên ảnh SKU/HINCE_PRODUCT_INFO.tsv. vn = mô tả màu trong TSV. 04 Momentary mang nhãn BEST trên trang gốc.",
+ "story": "Son thỏi slim lì mỏng 'tan chảy' trên môi: chất son mịn, nhẹ, finish mềm, sắc thu cổ điển cho mọi khoảnh khắc trong ngày (khẩu hiệu 'Every Second 00:00'). Trang dựng trên nền hồng be ấm như da, chữ serif nâu hồng, ảnh mẫu châu Á tông thu, thỏi son vỏ hồng be mờ với logo hince vàng dọc thân.",
+ "mood_keywords": [
+  "thu đông",
+  "cổ điển",
+  "hồng be ấm",
+  "lì mịn",
+  "thanh mảnh",
+  "serif nâu hồng",
+  "tối giản",
+  "Every Second"
+ ],
+ "signature": [
+  "Nền gradient hồng be như màu da (#F5EBE9 → #EFDAD6 → #DFACA6) phủ cả trang; khối trắng chỉ dùng cho đoạn chữ dài.",
+  "Tiêu đề serif (Merriweather → kit Constantia) màu nâu hồng #996764, 2 tầng: dòng nhỏ 'Tông màu tự nhiên' trên dòng lớn 'Trang điểm môi hằng ngày'.",
+  "Tên màu trong trang shade là serif lớn màu son san hô #C56A5C (77 px @1080), phía trên là pill BEST cùng màu chữ trắng đậm.",
+  "Hàng 5 chấm màu tròn (≈140 px @1080) cách đều, dưới mỗi chấm số 2 chữ số + tên viết HOA đậm xám #484848.",
+  "Thỏi son vỏ hồng be mờ, đầu son cắt vát, logo 'hince' vàng xếp dọc thân; chụp đứng thẳng hoặc nằm chéo trên nền hồng be.",
+  "Lettering 'MELTING MATTE / Every Second 00:00' chữ HOA hẹp trắng đặt góc dưới trái ảnh mẫu hero."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Slim Stick Melting Matte/Description/hince_Slim_Stick_Melting_Matte_24_F_W_Collection_Description_VIE_5_colors_01__VN.png",
+   "what": "hero MELTING MATTE + headline VN, packshot panel gradient (2000 px)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Slim Stick Melting Matte/Description/hince_Slim_Stick_Melting_Matte_24_F_W_Collection_Description_VIE_5_colors_02__VN.png",
+   "what": "panel 'Điểm độc đáo' nền mocha + thẻ trắng"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Slim Stick Melting Matte/Description/hince_Slim_Stick_Melting_Matte_24_F_W_Collection_Description_VIE_5_colors_06__VN.png",
+   "what": "Sắc màu: 5 chấm màu + nhãn + BEST; trang shade Momentary (đo cỡ chữ, màu)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Slim Stick Melting Matte/Description/hince_Slim_Stick_Melting_Matte_24_F_W_Collection_Description_VIE_5_colors_08__VN.png",
+   "what": "bảng màu dạng ô + colour map"
+  },
+  {
+   "file": "research/_psd/hince/_F_W_Collection_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_VN_06_f939a4",
+   "what": "PSD 1000×2572: font/size/màu 'Trang điểm môi hàng ngày', 'Tông màu tự nhiên', thân chữ"
+  },
+  {
+   "file": "research/_psd/hince/ion_SKU_5_colors_UPDATE_032025_2503_Shopee_ver_YAGI_DELETED_02_800x800_a81ea8",
+   "what": "SKU Shopee 800×800: 'SM001 / Deja Vu' Constantia + Constantia-Bold trắng"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Slim Stick Melting Matte/Nukki/",
+   "what": "cut-out 5 thỏi + texture từng màu"
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/HINCE_PRODUCT_INFO.tsv",
+   "what": "SKU SM001–SM005, mô tả màu VN, 1.6g"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F5EBE9",
+   "from": "Description/…_5_colors_06__VN.png pixel (40,3650) (shade story ground top)",
+   "use": "nền trang shade, đỉnh gradient"
+  },
+  {
+   "role": "nền",
+   "hex": "#EFDAD6",
+   "from": "Description/…_5_colors_06__VN.png pixel (40,4500)",
+   "use": "giữa gradient nền"
+  },
+  {
+   "role": "nền",
+   "hex": "#DFACA6",
+   "from": "Description/…_5_colors_06__VN.png pixel (40,6000)",
+   "use": "đáy gradient nền (hồng đất)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "Description/…_5_colors_01__VN.png pixel (1000,3420)",
+   "use": "khối chữ headline, trang Sắc màu"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#996764",
+   "from": "_F_W_Collection_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_VN_06_f939a4 / Trang điểm môi hàng ngày",
+   "use": "tiêu đề serif section, 'Sắc màu'"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C56A5C",
+   "from": "Description/…_5_colors_06__VN.png ink median of 'Momentary' (205–941, 3644–3782) + BEST pill (180–406, 3500–3582)",
+   "use": "tên màu trang shade, pill BEST"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5B5B5B",
+   "from": "_F_W_Collection_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_VN_06_f939a4 / Sắc son phù hợp với mọi tông da với chất son mịn lì, nhẹ và lớp",
+   "use": "thân chữ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#484848",
+   "from": "Description/…_5_colors_06__VN.png ink median of dot labels (y 1326–1439)",
+   "use": "số + tên dưới chấm màu, dòng phụ hero"
+  },
+  {
+   "role": "chữ",
+   "hex": "#555555",
+   "from": "Description/…_5_colors_01__VN.png ink median lines y 3089–3368",
+   "use": "Tiêu đề hero tiếng Việt"
+  },
+  {
+   "role": "khung bảng (panel)",
+   "hex": "#B78971",
+   "from": "Description/…_5_colors_02__VN.png panel 'Điểm độc đáo' top",
+   "use": "panel mocha (đầu gradient)"
+  },
+  {
+   "role": "khung bảng (panel)",
+   "hex": "#CCA691",
+   "from": "Description/…_5_colors_02__VN.png panel 'Điểm độc đáo' bottom",
+   "use": "panel mocha (cuối gradient)"
+  },
+  {
+   "role": "khung bảng (panel)",
+   "hex": "#FCFAF9",
+   "from": "Description/…_5_colors_02__VN.png white cards on the mocha panel",
+   "use": "thẻ trắng trên panel mocha"
+  },
+  {
+   "role": "bao bì sản phẩm",
+   "hex": "#C89A92",
+   "from": "assets/ssmm__product__04_momentary.png tube body median (rows 0.6–0.9 H)",
+   "use": "vỏ hồng be mờ (chỉ tham chiếu, không tô lại)"
+  },
+  {
+   "role": "Nền SKU",
+   "hex": "#862C32",
+   "from": "ion_SKU_5_colors_UPDATE_032025_2503_Shopee_ver_YAGI_DELETED_02_800x800_a81ea8 / preview.jpg pixel (200,400)",
+   "use": "nửa trái SKU 01 Deja Vu (texture son đỏ)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "skin_ground",
+   "stops": [
+    [
+     "#F5EBE9",
+     0
+    ],
+    [
+     "#EFDAD6",
+     25
+    ],
+    [
+     "#DFACA6",
+     60
+    ],
+    [
+     "#E3BCB4",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Description/…_5_colors_06__VN.png column x 40, y 3650 / 4500 / 6000 / 7500",
+   "use": "nền trang shade story; full frame 9:16"
+  },
+  {
+   "name": "packshot_panel",
+   "stops": [
+    [
+     "#F5E4DD",
+     0
+    ],
+    [
+     "#F2DED7",
+     50
+    ],
+    [
+     "#ECD2CA",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Description/…_5_colors_01__VN.png packshot panel y 4600–7926 sampled top / middle / bottom",
+   "use": "nền ảnh thỏi son đứng"
+  },
+  {
+   "name": "mocha_panel",
+   "stops": [
+    [
+     "#B78971",
+     0
+    ],
+    [
+     "#CCA691",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Description/…_5_colors_02__VN.png panel 'Điểm độc đáo'",
+   "use": "khối điểm nổi bật, chữ trắng"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#996764",
+   "effects": "căn giữa",
+   "sample": "Trang điểm môi hằng ngày",
+   "from": "_F_W_Collection_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_VN_06_f939a4 / Trang điểm môi hàng ngày (65 px @1000)"
+  },
+  {
+   "role": "Dòng dẫn phân mục",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 46.5,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#996764",
+   "effects": "dòng nhỏ ngay trên section title",
+   "sample": "Tông màu tự nhiên",
+   "from": "_F_W_Collection_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_VN_06_f939a4 / Tông màu tự nhiên (43.1 px @1000)"
+  },
+  {
+   "role": "body",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular (latin-vi)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#5B5B5B",
+   "effects": "căn giữa, 2–3 dòng",
+   "sample": "Sắc son phù hợp với mọi tông da với chất son mịn lì, nhẹ và lớp finish mềm mịn",
+   "from": "_F_W_Collection_Description_VIE_YAGI_deleted_250314_YAGI_DELETED_VN_06_f939a4 / Sắc son phù hợp với mọi tông da với chất son mịn lì, nhẹ và lớp (30 px @1000)"
+  },
+  {
+   "role": "Tên màu (trang chi tiết màu)",
+   "font_original": "Merriweather-Regular (đo ảnh)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 77,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#C56A5C",
+   "effects": "căn trái theo lề ảnh; ngay dưới pill BEST (nếu có)",
+   "sample": "Momentary",
+   "from": "Description/…_5_colors_06__VN.png 'Momentary' bbox 205–941 × 3644–3782 @2000 (×0.54)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (hero)",
+   "font_original": "KintoSans-Regular + KintoSans-Bold (đo ảnh)",
+   "font_kit": "Noto Sans CJK KR Regular / Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf; fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 49,
+   "tracking": 0,
+   "leading": 1.35,
+   "case": "sentence",
+   "color": "#555555",
+   "effects": "dòng 1 Regular, dòng 2 Bold, căn giữa",
+   "sample": "Cảm giác thoải mái lướt nhẹ trên môi\nMelting Matte - Son kem lì tiện dụng",
+   "from": "Description/…_5_colors_01__VN.png lines y 3089–3209 / 3244–3368 @2000 (×0.54)"
+  },
+  {
+   "role": "Nhãn chấm tròn (số + tên màu)",
+   "font_original": "KintoSans-Bold (đo ảnh)",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 21,
+   "tracking": 0,
+   "leading": 1.6,
+   "case": "upper",
+   "color": "#484848",
+   "effects": "số 2 chữ số dòng trên, tên viết HOA dòng dưới, căn giữa chấm",
+   "sample": "04\nMOMENTARY",
+   "from": "Description/…_5_colors_06__VN.png labels y 1326–1363 / 1401–1439 @2000 (cap height 38 → 21 px @1080)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "font_original": "sans Bold (đo ảnh)",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trong pill #C56A5C bo tròn hết, 122×45 px @1080",
+   "sample": "BEST",
+   "from": "Description/…_5_colors_06__VN.png pill bbox 180–406 × 3500–3582 @2000"
+  },
+  {
+   "role": "Mã SKU + tên",
+   "font_original": "Constantia + Constantia-Bold",
+   "font_kit": "Constantia Regular / Bold",
+   "font_kit_file": "fonts/constan.ttf; fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.06,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "2 dòng căn giữa: mã Regular, tên Bold, trên nền texture son",
+   "sample": "SM001\nDeja Vu",
+   "from": "ion_SKU_5_colors_UPDATE_032025_2503_Shopee_ver_YAGI_DELETED_02_800x800_a81ea8 / SM001 Deja Vu (32 px @800)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "melting_matte_every_second",
+   "text": "MELTING MATTE / Every Second 00:00",
+   "desc": "2 dòng chữ HOA serif hẹp cao 'MELTING' / 'MATTE' trắng, dòng nhỏ 'Every Second 00:00' bên dưới; đặt góc dưới trái ảnh mẫu hero.",
+   "asset": "assets/ssmm__lettering__melting_matte_every_second_white.webp",
+   "variants": [],
+   "font_original": "custom lettering (ảnh PNG)",
+   "recipe": "Nếu cần dựng lại: serif condensed HOA (chiều cao chữ ≈ 0.9 chiều rộng chữ M), 2 dòng leading 0.9, trắng phẳng; dòng 'Every Second 00:00' sans nhỏ 0.18× cỡ chữ lớn, căn trái.",
+   "ai_prompt": "Two-line condensed serif uppercase lettering 'MELTING MATTE' in flat white with a tiny 'Every Second 00:00' caption below, minimal autumn fashion campaign typography, transparent background",
+   "when": "CHỈ dùng cho bài chiến dịch 24' F/W khi ở ngữ cảnh chiến dịch; tên dòng trên ấn phẩm thường viết theo catalog TSV (quyết định B8).",
+   "dont": [
+    "không đặt trên nền sáng",
+    "không gõ lại bằng Constantia"
+   ],
+   "from": "Description/…_5_colors_01__VN.png box (130,2130)-(730,2590) keyed white",
+   "svg": "assets/ssmm__lettering__melting_matte_every_second_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 21 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "swatch_dot",
+   "name": "Chấm màu tròn",
+   "type": "swatch",
+   "asset": "assets/ssmm__element__swatch_dot_04_momentary.webp",
+   "desc": "Hình tròn crop từ texture son lì thật (có vân mịn), không viền.",
+   "spec": "đường kính 140 px @1080 (264 @2000); 5 chấm cách tâm 187 px @1080; các màu khác: assets/ssmm__element__swatch_dot_0X_<slug>.png",
+   "when": "hàng 'Sắc màu', chọn màu",
+   "placement": "hàng ngang căn giữa, nhãn dưới",
+   "from": "06__VN.png circles centre x 310/656/1002/1344/1692, y 1142, r 132",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_best",
+   "name": "Nhãn pill BEST",
+   "type": "pill",
+   "asset": "assets/ssmm__element__pill_best.webp",
+   "desc": "Pill bo tròn #C56A5C, chữ 'BEST' trắng đậm.",
+   "spec": "83×41 px @1080 dưới nhãn chấm; 122×45 trên trang shade; CSS: background #C56A5C; border-radius 999px",
+   "when": "chỉ cho 04 Momentary (nhãn trên trang gốc)",
+   "placement": "dưới tên màu ở hàng chấm, hoặc trên tên màu trang shade",
+   "from": "06__VN.png (1250,1460)-(1440,1560)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_stick",
+   "name": "Thỏi son slim",
+   "type": "card",
+   "asset": "assets/ssmm__product__04_momentary.webp",
+   "desc": "Cut-out thỏi son đứng mở nắp: thân hồng be mờ, logo hince vàng dọc, đầu son cắt vát.",
+   "spec": "PNG 598×1800 mỗi màu (assets/ssmm__product__0X_<slug>.png); cao 0.38–0.5 H canvas",
+   "when": "mọi bố cục sản phẩm",
+   "placement": "đứng thẳng hoặc nghiêng ≤ 20°",
+   "from": "Nukki/…__0X-<slug>__…__product__*.png",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_smear",
+   "name": "Vệt son lì",
+   "type": "texture",
+   "asset": "assets/ssmm__texture__smear_04_momentary.webp",
+   "desc": "Vệt son lì có vân mịn, nền trong suốt.",
+   "spec": "PNG 1400×1080 (04), 1086×1400 (01), 1289×1400 (05)",
+   "when": "trang trí sau/dưới sản phẩm",
+   "placement": "chéo dưới sản phẩm, có thể tràn mép",
+   "from": "Nukki/…__texture__*.png",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "mocha_card_panel",
+   "name": "Panel mocha + thẻ trắng",
+   "type": "card",
+   "asset": "assets/ssmm__element__spec_mocha_card_panel.webp",
+   "desc": "Khối gradient mocha với các thẻ trắng xếp dọc, tiêu đề trắng 'Điểm độc đáo'.",
+   "spec": "gradient mocha_panel; thẻ #FCFAF9 bo 0, lề 0.06 W; tiêu đề Constantia trắng 70 px",
+   "when": "liệt kê điểm nổi bật (không có claim)",
+   "placement": "Toàn chiều rộng",
+   "from": "02__VN.png y 3300–9752",
+   "svg": "assets/ssmm__element__spec_mocha_card_panel.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_bm_note_bar",
+   "name": "Dải tiêu đề chuyển sắc (SLIM STICK MELTI)",
+   "type": "header",
+   "asset": "assets/ssmm__element__kit_bm_note_bar.webp",
+   "svg": "assets/ssmm__element__kit_bm_note_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Dải tiêu đề chuyển sắc mảnh theo phong cách BM NOTE hince HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (SLIM STICK MELTI)",
+   "type": "pill",
+   "asset": "assets/ssmm__element__kit_shade_pill.webp",
+   "svg": "assets/ssmm__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "colour_dots",
+   "name": "Sắc màu: tiêu đề + 5 chấm + nhãn",
+   "format": "4x5",
+   "ref": "refs/ssmm__ref__sac_mau_dots_best.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2963,
+     "y": 0.1083,
+     "w": 0.4037,
+     "h": 0.0625,
+     "px": [
+      320,
+      208,
+      436,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "section title 'Sắc màu'"
+    },
+    {
+     "name": "phụ (sub)",
+     "x": 0.2111,
+     "y": 0.1917,
+     "w": 0.5889,
+     "h": 0.0667,
+     "px": [
+      228,
+      368,
+      636,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "body 2 dòng"
+    },
+    {
+     "name": "các chấm tròn",
+     "x": 0.0889,
+     "y": 0.2917,
+     "w": 0.8222,
+     "h": 0.1,
+     "px": [
+      96,
+      560,
+      888,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element swatch_dot × 5"
+    },
+    {
+     "name": "các nhãn",
+     "x": 0.0889,
+     "y": 0.4,
+     "w": 0.8222,
+     "h": 0.0708,
+     "px": [
+      96,
+      768,
+      888,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "dot label + pill_best dưới 04"
+    }
+   ],
+   "rules": [
+    "nền trắng; chấm cách đều",
+    "trang gốc 2000×3600: tiêu đề y 412–570, sub 719–887, chấm tâm 1142, nhãn 1326–1439, BEST 1464–1560"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    889,
+    1600
+   ]
+  },
+  {
+   "id": "shade_story",
+   "name": "Trang shade: BEST + tên màu + mô tả + 2 ảnh mẫu",
+   "format": "4x5",
+   "ref": "refs/ssmm__ref__shade_story_momentary.webp",
+   "zones": [
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.102,
+     "y": 0.0,
+     "w": 0.094,
+     "h": 0.0218,
+     "px": [
+      102,
+      0,
+      94,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "pill BEST (chỉ 04)"
+    },
+    {
+     "name": "Tên màu (shade)",
+     "x": 0.102,
+     "y": 0.0291,
+     "w": 0.39,
+     "h": 0.04,
+     "px": [
+      102,
+      64,
+      390,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên màu font serif màu #C56A5C"
+    },
+    {
+     "name": "mô tả",
+     "x": 0.102,
+     "y": 0.0691,
+     "w": 0.484,
+     "h": 0.04,
+     "px": [
+      102,
+      152,
+      484,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "body: mô tả màu (dòng 2 đậm = mô tả TSV)"
+    },
+    {
+     "name": "Ảnh 1",
+     "x": 0.102,
+     "y": 0.1309,
+     "w": 0.39,
+     "h": 0.3273,
+     "px": [
+      102,
+      288,
+      390,
+      720
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ảnh mẫu chân dung"
+    },
+    {
+     "name": "Ảnh 2",
+     "x": 0.0,
+     "y": 0.5018,
+     "w": 0.704,
+     "h": 0.3273,
+     "px": [
+      0,
+      1104,
+      704,
+      720
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh mẫu thứ 2, lệch trái"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.586,
+     "y": 0.2982,
+     "w": 0.414,
+     "h": 0.2509,
+     "px": [
+      586,
+      656,
+      414,
+      552
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "thỏi son nằm chéo tràn mép phải",
+     "layer_note": "L2 đặt trên: photo 2 (L0)"
+    }
+   ],
+   "rules": [
+    "nền gradient skin_ground",
+    "chữ căn trái, lề 0.1 W"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2200
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2160
+    ]
+   },
+   "ref_size": [
+    727,
+    1600
+   ]
+  },
+  {
+   "id": "sku_square",
+   "name": "SKU: texture son + 2 thỏi + mã/tên",
+   "format": "1x1",
+   "ref": "refs/ssmm__ref__sku_SM001.webp",
+   "zones": [
+    {
+     "name": "mã màu + tên",
+     "x": 0.1481,
+     "y": 0.0593,
+     "w": 0.2852,
+     "h": 0.1185,
+     "px": [
+      160,
+      64,
+      308,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "SKU code + name trắng"
+    },
+    {
+     "name": "các thỏi (stick)",
+     "x": 0.1481,
+     "y": 0.2519,
+     "w": 0.2852,
+     "h": 0.6519,
+     "px": [
+      160,
+      272,
+      308,
+      704
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "2 thỏi (đóng + mở nắp)"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.4889,
+     "y": 0.0,
+     "w": 0.5111,
+     "h": 1.0,
+     "px": [
+      528,
+      0,
+      552,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh mẫu đánh màu đó"
+    }
+   ],
+   "rules": [
+    "nửa trái = texture son của chính màu",
+    "không logo ngoài logo trên thân son"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "thỏi slim vỏ hồng be mờ, logo hince vàng dọc, đầu son cắt vát; chụp đứng trên nền hồng be hoặc nằm chéo",
+  "model": "mẫu châu Á, trang điểm tông thu (nâu, đỏ gạch), áo len tối, ánh sáng studio mềm",
+  "background": "gradient hồng be như da; khối trắng cho chữ; texture son cho SKU",
+  "light": "mềm, ấm, không bóng gắt; độ lì mịn",
+  "props": "không prop; chỉ thỏi son và vệt son"
+ },
+ "copy_voice": "Tiếng Việt ngắn, nhẹ nhàng ('Tông màu tự nhiên', 'Trang điểm môi hằng ngày', 'tan chảy trên môi'); tên màu giữ tiếng Anh; mô tả màu = cụm TSV ('Hồng san hô pha be').",
+ "do": [
+  "Nền hồng be ấm, chữ serif nâu hồng #996764",
+  "Tên màu đúng chính tả facts.json",
+  "Dùng chấm màu thật từ texture",
+  "BEST chỉ đi với 04 Momentary"
+ ],
+ "dont": [
+  "Không in giá ($19 trên trang gốc) vào template",
+  "Không dùng nền xám lạnh hay đen tuyền",
+  "Không gắn BEST cho màu khác",
+  "Không thêm claim (độ bền, %, test)"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ssmm__ref__hero_and_intro.webp",
+   "shows": "Hero 'MELTING MATTE' kèm headline tiếng Việt"
+  },
+  {
+   "file": "refs/ssmm__ref__packshot_panel.webp",
+   "shows": "ảnh thỏi son đứng trên gradient hồng be + tên line serif"
+  },
+  {
+   "file": "refs/ssmm__ref__diem_doc_dao_panel.webp",
+   "shows": "panel mocha + thẻ trắng"
+  },
+  {
+   "file": "refs/ssmm__ref__sac_mau_dots_best.webp",
+   "shows": "Sắc màu: 5 chấm + nhãn + BEST, Tông màu tự nhiên"
+  },
+  {
+   "file": "refs/ssmm__ref__shade_story_momentary.webp",
+   "shows": "trang shade Momentary: tên coral + 2 ảnh mẫu + thỏi chéo"
+  },
+  {
+   "file": "refs/ssmm__ref__bang_mau_tiles.webp",
+   "shows": "bảng màu dạng ô"
+  },
+  {
+   "file": "refs/ssmm__ref__color_map.webp",
+   "shows": "bản đồ màu"
+  },
+  {
+   "file": "refs/ssmm__ref__sku_SM001.webp",
+   "shows": "SKU SM001 Deja Vu"
+  },
+  {
+   "file": "refs/ssmm__ref__sku_shopee_01.webp",
+   "shows": "SKU Shopee"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout colour_dots",
+    "element swatch_dot ×5",
+    "element pill_best",
+    "product ×5 trên gradient packshot_panel",
+    "type section kicker / section title / body / dot label",
+    "logo color"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient skin_ground full frame",
+    "layout shade_story (không ảnh mẫu)",
+    "element pill_best",
+    "type shade name / body",
+    "product 01–05 (04 Momentary cao hơn, nhóm rộng 752 px)",
+    "texture smear 04",
+    "logo color"
+   ]
+  }
+ ],
+ "campaign_lettering_rule": "Lettering 'MELTING MATTE' dạng chiến dịch chỉ dùng cho bài chiến dịch 24' F/W; tên dòng chuẩn viết theo catalog TSV: hince Slim Stick Melting Matte (quyết định B8).",
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "PSB gốc 'hince_Slim_Stick_Melting_Matte_24_F_W_Collection_Description_VIE_5_colors_VN.psb' 3.2 GB chưa trích (vượt giới hạn 2500 MB): cỡ chữ tên màu/nhãn/headline đang đo trên PNG — cần trích để có font thật.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font gốc Merriweather/KintoSans không có trong kit: thay Constantia / Noto Sans CJK KR — chủ duyệt?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Hex 02–05 lấy từ chấm màu trên trang, không có trong facts.json — cần hex chính thức.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Lettering MELTING MATTE là của line hay riêng chiến dịch 24' F/W? (đang có ở cả ssmm và c_24fw).",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Tên VN trên Shopee/TikTok: 'Son kem lì tiện dụng' hay 'Son thỏi lì'? (trang gọi 'Son kem lì tiện dụng', TSV ghi 'Son thỏi').",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Slim Stick Melting Matte): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Nền gradient hồng be như màu da (#F5EBE9 → #EFDAD6 → #DFACA6) phủ cả trang; khối trắng chỉ dùng cho đoạn chữ d.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #862C32 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Slim Stick Melting Matte): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Slim Stick Melting Matte): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Slim Stick Melting Matte): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

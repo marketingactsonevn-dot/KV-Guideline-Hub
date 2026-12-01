@@ -1,0 +1,7188 @@
+{
+ "brand": "BBIA",
+ "version": "v4",
+ "how_to": "python3 find.py \"<yêu cầu>\" → đọc đúng các file trong 'read', theo thứ tự",
+ "units": [
+  {
+   "kind": "collection",
+   "id": "cb_chaltteok",
+   "name": "Chaltteok Blush",
+   "product_type": "jelly-powder blush (compact + silicone puff)",
+   "use_when": "Thiết kế banner/ảnh ra mắt, coming soon, mở bán, quà tặng kèm cho BBIA Chaltteok Blush; hệ thống chữ, lettering, bảng màu và motif giao diện dùng theo line cb.",
+   "extends": null,
+   "lines": [
+    "cb"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Milk Chaltteok",
+     "cb"
+    ],
+    [
+     "02",
+     "Tangerine Chaltteok",
+     "cb"
+    ],
+    [
+     "03",
+     "Strawberry Chaltteok",
+     "cb"
+    ],
+    [
+     "04",
+     "Peach Chaltteok",
+     "cb"
+    ],
+    [
+     "05",
+     "Chestnut Chaltteok",
+     "cb"
+    ],
+    [
+     "06",
+     "Fig Chaltteok",
+     "cb"
+    ],
+    [
+     "07",
+     "Meoru Chaltteok",
+     "cb"
+    ],
+    [
+     "08",
+     "Red Bean Chaltteok",
+     "cb"
+    ]
+   ],
+   "keys": [
+    "Chaltteok Blush",
+    "cb_chaltteok",
+    "Chaltteok Blush",
+    "Chaltteok Blush launching",
+    "Chaltteok Blush coming soon",
+    "Coming soon Chaltteok",
+    "MỞ BÁN CHÍNH THỨC",
+    "mở bán Chaltteok Blush",
+    "ra mắt Chaltteok Blush",
+    "Chaltteok launch",
+    "BN LAUNCHING",
+    "SKU LAUNCHING",
+    "Pink Pouch",
+    "mua 1 tặng 1 Chaltteok",
+    "B1G1 Pouch",
+    "Má Hồng Bánh Nếp mới",
+    "01",
+    "Milk Chaltteok",
+    "02",
+    "Tangerine Chaltteok",
+    "03",
+    "Strawberry Chaltteok",
+    "04",
+    "Peach Chaltteok",
+    "05",
+    "Chestnut Chaltteok",
+    "06",
+    "Fig Chaltteok",
+    "07",
+    "Meoru Chaltteok",
+    "08",
+    "Red Bean Chaltteok"
+   ],
+   "md": "collections/cb_chaltteok/COLLECTION.md",
+   "data": "collections/cb_chaltteok/data.json",
+   "board": "collections/cb_chaltteok/BOARD.webp",
+   "preview": "collections/cb_chaltteok/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFF6F9",
+    "#FFE9EC",
+    "#FFFFFF",
+    "#EE979B",
+    "#C8868F"
+   ],
+   "counts": {
+    "shades": 8,
+    "layouts": 3,
+    "elements": 7,
+    "svg": 3,
+    "templates": 2
+   },
+   "templates": [
+    "collections/cb_chaltteok/templates/feed_4x5.html",
+    "collections/cb_chaltteok/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "dc_classy",
+   "name": "Classy Edition",
+   "product_type": "cream blush (compact)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Ready To Wear Downy Cheek 06 Downy Fig (Classy Edition); hệ thống chữ, nhãn và bố cục dùng theo line dc.",
+   "extends": null,
+   "lines": [
+    "dc"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "06",
+     "Downy Fig",
+     "dc"
+    ]
+   ],
+   "keys": [
+    "Classy Edition",
+    "dc_classy",
+    "Classy Edition",
+    "classy edition",
+    "Classy",
+    "Downy Cheek Classy",
+    "Downy Cheek Classy Edition",
+    "06 Downy Fig",
+    "Downy Fig",
+    "#06 DOWNY FIG",
+    "Downy fig",
+    "Fig",
+    "má kem sung",
+    "Hồng beige đất",
+    "Sung tím",
+    "다우니피그",
+    "RTW Downy Cheek 06",
+    "06",
+    "Downy Fig"
+   ],
+   "md": "collections/dc_classy/COLLECTION.md",
+   "data": "collections/dc_classy/data.json",
+   "board": "collections/dc_classy/BOARD.webp",
+   "preview": "collections/dc_classy/templates/feed_4x5.webp",
+   "palette_top": [
+    "#C6C3BE",
+    "#D8D5D0",
+    "#CDCDC5",
+    "#D58E86",
+    "#D7948B"
+   ],
+   "counts": {
+    "shades": 1,
+    "layouts": 1,
+    "elements": 4,
+    "svg": 3,
+    "templates": 2
+   },
+   "templates": [
+    "collections/dc_classy/templates/feed_4x5.html",
+    "collections/dc_classy/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ed_ai",
+   "name": "AI Edition",
+   "product_type": "contour & highlight dual stick (Last Contour Stick 01–02) + gel eyeliner (Last Auto Gel Eyeliner 18–20)",
+   "use_when": "Thiết kế cho BBIA AI Edition: Last Contour Stick 01 Warm Detail / 02 Cool Detail và Last Auto Gel Eyeliner 18 Moon Shower / 19 Ginger Burn / 20 Mauve Burn, hoặc nội dung chung của edition (câu 'AI filter', 'AI Dual Stick'); thiết kế chỉ về Last Contour Stick mà không nói tới AI thì đọc unit dòng lcs.",
+   "extends": null,
+   "lines": [
+    "lage",
+    "lcs"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "18",
+     "Moon Shower",
+     "lage"
+    ],
+    [
+     "19",
+     "Ginger Burn",
+     "lage"
+    ],
+    [
+     "20",
+     "Mauve Burn",
+     "lage"
+    ],
+    [
+     "01",
+     "Warm Detail",
+     "lcs"
+    ],
+    [
+     "02",
+     "Cool Detail",
+     "lcs"
+    ]
+   ],
+   "keys": [
+    "AI Edition",
+    "ed_ai",
+    "AI Edition",
+    "ai edition",
+    "BBIA AI Edition",
+    "A.I Edition",
+    "AI Ed",
+    "AI_Edition",
+    "phiên bản AI",
+    "BST AI",
+    "삐아 ai에디션",
+    "삐아_ai에디션",
+    "ai에디션",
+    "AI filter",
+    "AI Dual Stick",
+    "It feels like it's originally mine",
+    "as if it's corrected with an AI filter",
+    "Last Contour Stick",
+    "Last Contour Stick AI Edition",
+    "Bút tạo khối và bắt sáng",
+    "bút tạo khối 2 đầu",
+    "01 Warm Detail",
+    "Warm Detail",
+    "02 Cool Detail",
+    "Cool Detail",
+    "Last Auto Gel Eyeliner 18",
+    "18 Moon Shower",
+    "Moon Shower",
+    "Last Auto Gel Eyeliner 19",
+    "19 Ginger Burn",
+    "Ginger Burn",
+    "Last Auto Gel Eyeliner 20",
+    "20 Mauve Burn",
+    "Mauve Burn",
+    "Kẻ mắt dạng gel AI Edition",
+    "lcs 01",
+    "lcs 02",
+    "lage 18",
+    "lage 19",
+    "lage 20",
+    "Contour Stick AI",
+    "Countour Stick",
+    "18",
+    "Moon Shower",
+    "19",
+    "Ginger Burn",
+    "20",
+    "Mauve Burn",
+    "01",
+    "Warm Detail",
+    "02",
+    "Cool Detail"
+   ],
+   "md": "collections/ed_ai/COLLECTION.md",
+   "data": "collections/ed_ai/data.json",
+   "board": "collections/ed_ai/BOARD.webp",
+   "preview": "collections/ed_ai/templates/feed_4x5.webp",
+   "palette_top": [
+    "#C8C6C7",
+    "#E2E3E5",
+    "#DCDCDE",
+    "#F2F2F0",
+    "#B5B9C4"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 5,
+    "elements": 13,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ed_ai/templates/feed_4x5.html",
+    "collections/ed_ai/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ed_apricot",
+   "name": "Apricot Edition",
+   "product_type": "eye palette + lipstick (edition shades of two lines)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Apricot Edition: bảng mắt Ready To Wear Eye Palette 05 Apricot Blush và son Ready To Wear Water Lipstick 04 Wet Apricot.",
+   "extends": null,
+   "lines": [
+    "rtwl",
+    "rtwep"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "05",
+     "Apricot Blush",
+     "rtwep"
+    ],
+    [
+     "04",
+     "Wet Apricot",
+     "rtwl"
+    ]
+   ],
+   "keys": [
+    "Apricot Edition",
+    "ed_apricot",
+    "Apricot Edition",
+    "BBIA Apricot Edition",
+    "BBIA Apricot",
+    "Apricot Collection",
+    "Apricot Editon",
+    "Aprincot Edition",
+    "Apricot Ed",
+    "살구 에디션",
+    "삐아 살구 에디션",
+    "살구",
+    "phiên bản quả mơ",
+    "phiên bản Apricot",
+    "BST quả mơ",
+    "quả mơ",
+    "màu mơ",
+    "BBIA Ready To Wear Eye Palette",
+    "Ready To Wear Eye Palette",
+    "RTW Eye Palette",
+    "bảng mắt BBIA Ready To Wear",
+    "bảng phấn mắt BBIA",
+    "BBIA Ready To Wear Water Lipstick",
+    "Ready To Wear Water Lipstick",
+    "RTW Water Lipstick",
+    "son thỏi BBIA Ready To Wear",
+    "05 Apricot Blush",
+    "Apricot Blush",
+    "살구 블러쉬",
+    "05 살구 블러쉬",
+    "04 Wet Apricot",
+    "Wet Apricot",
+    "Wet Aprikot",
+    "웻 애프리콧",
+    "rtwep 05",
+    "rtwl 04",
+    "Fresh Apricot",
+    "Apricot Tea",
+    "Apricot Color",
+    "Dried Apricot",
+    "Apricot Flower",
+    "Apricot Seeds",
+    "05",
+    "Apricot Blush",
+    "04",
+    "Wet Apricot"
+   ],
+   "md": "collections/ed_apricot/COLLECTION.md",
+   "data": "collections/ed_apricot/data.json",
+   "board": "collections/ed_apricot/BOARD.webp",
+   "preview": "collections/ed_apricot/templates/feed_4x5.webp",
+   "palette_top": [
+    "#DB8162",
+    "#EA6E29",
+    "#F2CCAE",
+    "#EEC7A8",
+    "#D27B3C"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 2,
+    "elements": 6,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ed_apricot/templates/feed_4x5.html",
+    "collections/ed_apricot/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ed_choco",
+   "name": "Choco Edition",
+   "product_type": "multi-line edition: eye palette, lip tint, cream blush",
+   "use_when": "Thiết kế ảnh/video cho BBIA Choco Edition (Last Eye Palette 01 Choco Village, Glow Tint 19 Choco, Ready To Wear Downy Cheek 10 Downy Choco) hoặc bộ mắt – môi – má tông nâu hồng choco.",
+   "extends": null,
+   "lines": [
+    "gt",
+    "lep",
+    "dc"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "19",
+     "Choco",
+     "gt"
+    ],
+    [
+     "01",
+     "Choco Village",
+     "lep"
+    ],
+    [
+     "10",
+     "Downy Choco",
+     "dc"
+    ]
+   ],
+   "keys": [
+    "Choco Edition",
+    "ed_choco",
+    "Choco Edition",
+    "Choco",
+    "Chocolate Edition",
+    "Choco Edtion",
+    "BBIA Choco",
+    "BBIA Choco Edition",
+    "Phiên bản Choco",
+    "phiên bản socola",
+    "bộ sưu tập choco",
+    "tông choco",
+    "nâu choco",
+    "socola",
+    "chocolate",
+    "Last Eye Palette 01 Choco Village",
+    "01 Choco Village",
+    "Choco Village",
+    "01 / Choco village",
+    "CHOCO VILLAGE",
+    "Glow Tint 19 Choco",
+    "19 Choco",
+    "#19 Choco",
+    "19 CHOCO",
+    "Choco Bottle",
+    "#19 Choco Bottle",
+    "Ready To Wear Downy Cheek 10 Downy Choco",
+    "10 Downy Choco",
+    "Downy Choco",
+    "#10 Downy Choco",
+    "10 CHOCO",
+    "#10 Choco",
+    "bảng màu mắt",
+    "son tint bóng",
+    "má hồng kem",
+    "Sắc nâu hồng socola ngọt ngào",
+    "Nâu sữa dịu dàng",
+    "Hồng be trầm",
+    "Mute rose beige",
+    "19",
+    "Choco",
+    "01",
+    "Choco Village",
+    "10",
+    "Downy Choco"
+   ],
+   "md": "collections/ed_choco/COLLECTION.md",
+   "data": "collections/ed_choco/data.json",
+   "board": "collections/ed_choco/BOARD.webp",
+   "preview": "collections/ed_choco/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FBEEEF",
+    "#F0E0E3",
+    "#D8BCBC",
+    "#C9A2A2",
+    "#996C6F"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 2,
+    "elements": 8,
+    "svg": 3,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ed_choco/templates/feed_4x5.html",
+    "collections/ed_choco/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ed_cool_nude",
+   "name": "Cool Nude Edition",
+   "product_type": "eye palette + lipstick + gel eyeliner (edition shades of three lines)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Cool Nude Edition (bản hợp tác cùng Dustmoth): bảng mắt Ready To Wear Eye Palette 06 Cool Standard, son Ready To Wear Water Lipstick 05 Wet Plum, bút kẻ mắt Last Auto Gel Eyeliner 16 Cool Beige / 17 Pink Quartz.",
+   "extends": null,
+   "lines": [
+    "rtwl",
+    "rtwep",
+    "lage"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "06",
+     "Cool Standard",
+     "rtwep"
+    ],
+    [
+     "05",
+     "Wet Plum",
+     "rtwl"
+    ],
+    [
+     "16",
+     "Cool Beige",
+     "lage"
+    ],
+    [
+     "17",
+     "Pink Quartz",
+     "lage"
+    ]
+   ],
+   "keys": [
+    "Cool Nude Edition",
+    "ed_cool_nude",
+    "Cool Nude Edition",
+    "Coolnude Edition",
+    "Cool Nude",
+    "Coolnude",
+    "Cool-Nude",
+    "BBIA Cool Nude",
+    "BBIA Cool Nude Edition",
+    "Cool Nude Collection",
+    "Cool Nued",
+    "Cool Nude Edtion",
+    "Coolnude Editon",
+    "Kool Nude",
+    "쿨 누드 에디션",
+    "쿨누드 에디션",
+    "쿨 누드",
+    "쿨누드",
+    "먼지나방 에디션",
+    "삐아 먼지나방",
+    "삐아 x 먼지나방",
+    "먼지나방",
+    "Munjinabang",
+    "Munji Nabang",
+    "Munjinabang Edition",
+    "BBIA x Munjinabang",
+    "phiên bản Cool Nude",
+    "BST Cool Nude",
+    "nude lạnh",
+    "hồng nude lạnh",
+    "tông lạnh",
+    "BBIA Ready To Wear Eye Palette",
+    "Ready To Wear Eye Palette",
+    "RTW Eye Palette",
+    "bảng mắt BBIA Ready To Wear",
+    "bảng phấn mắt BBIA",
+    "BBIA Ready To Wear Water Lipstick",
+    "Ready To Wear Water Lipstick",
+    "RTW Water Lipstick",
+    "son thỏi BBIA Ready To Wear",
+    "BBIA Last Auto Gel Eyeliner",
+    "Last Auto Gel Eyeliner",
+    "LAGE",
+    "bút kẻ mắt gel BBIA",
+    "chì kẻ mắt BBIA",
+    "Auto Gel Eyeliner",
+    "06 Cool Standard",
+    "Cool Standard",
+    "쿨 스탠다드",
+    "06 쿨 스탠다드",
+    "05 Wet Plum",
+    "Wet Plum",
+    "웻 플럼",
+    "16 Cool Beige",
+    "Cool Beige",
+    "쿨 베이지",
+    "17 Pink Quartz",
+    "Pink Quartz",
+    "핑크 쿼츠",
+    "Pink Quarts",
+    "rtwep 06",
+    "rtwl 05",
+    "lage 16",
+    "lage 17",
+    "Vanilla",
+    "Lilac",
+    "Rose Hip",
+    "Mauvish",
+    "Shell Peach",
+    "Hazel",
+    "06",
+    "Cool Standard",
+    "05",
+    "Wet Plum",
+    "16",
+    "Cool Beige",
+    "17",
+    "Pink Quartz"
+   ],
+   "md": "collections/ed_cool_nude/COLLECTION.md",
+   "data": "collections/ed_cool_nude/data.json",
+   "board": "collections/ed_cool_nude/BOARD.webp",
+   "preview": "collections/ed_cool_nude/templates/feed_4x5.webp",
+   "palette_top": [
+    "#B888A3",
+    "#D6B9CA",
+    "#AD859C",
+    "#E8D0DE",
+    "#DDC1D0"
+   ],
+   "counts": {
+    "shades": 4,
+    "layouts": 3,
+    "elements": 12,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ed_cool_nude/templates/feed_4x5.html",
+    "collections/ed_cool_nude/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ed_eau",
+   "name": "Eau Edition",
+   "product_type": "base makeup collection (cushion + concealer)",
+   "use_when": "Thiết kế ảnh/video gom nhiều sản phẩm nền Eau Edition (Eau Glow Cushion, bản Mini, Eau Matte Cushion, Eau Stay Concealer) trong cùng một khung; thiết kế cho một dòng riêng thì dùng data của dòng đó.",
+   "extends": null,
+   "lines": [
+    "egc",
+    "egcm",
+    "emc",
+    "esc"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "17",
+     "Fair",
+     "egc"
+    ],
+    [
+     "21",
+     "Light",
+     "egc"
+    ],
+    [
+     "23",
+     "Natural",
+     "egc"
+    ],
+    [
+     "17",
+     "Fair",
+     "egcm"
+    ],
+    [
+     "21",
+     "Light",
+     "egcm"
+    ],
+    [
+     "23",
+     "Natural",
+     "egcm"
+    ],
+    [
+     "17",
+     "Fair",
+     "emc"
+    ],
+    [
+     "21",
+     "Light",
+     "emc"
+    ],
+    [
+     "23",
+     "Natural",
+     "emc"
+    ],
+    [
+     "00",
+     "Milk",
+     "esc"
+    ],
+    [
+     "17",
+     "Fair",
+     "esc"
+    ],
+    [
+     "19",
+     "Porcelain",
+     "esc"
+    ],
+    [
+     "21",
+     "Light",
+     "esc"
+    ],
+    [
+     "22",
+     "Beige",
+     "esc"
+    ],
+    [
+     "23",
+     "Natural",
+     "esc"
+    ]
+   ],
+   "keys": [
+    "Eau Edition",
+    "ed_eau",
+    "Eau Edition",
+    "BBIA Eau Edition",
+    "eau edition",
+    "EAU EDITION",
+    "bộ sưu tập Eau",
+    "BST Eau",
+    "dòng Eau",
+    "Eau line",
+    "Eau family",
+    "BBIA Eau",
+    "Eau cushion",
+    "Eau Glow Cushion",
+    "Eau Glow Cushion Mini",
+    "Eau Matte Cushion",
+    "Eau Stay Concealer",
+    "오 에디션",
+    "Pureness found in the water",
+    "ed_eau",
+    "17",
+    "Fair",
+    "21",
+    "Light",
+    "23",
+    "Natural",
+    "17",
+    "Fair",
+    "21",
+    "Light",
+    "23",
+    "Natural",
+    "17",
+    "Fair",
+    "21",
+    "Light",
+    "23",
+    "Natural",
+    "00",
+    "Milk",
+    "17",
+    "Fair",
+    "19",
+    "Porcelain",
+    "21",
+    "Light",
+    "22",
+    "Beige",
+    "23",
+    "Natural"
+   ],
+   "md": "collections/ed_eau/COLLECTION.md",
+   "data": "collections/ed_eau/data.json",
+   "board": "collections/ed_eau/BOARD.webp",
+   "preview": "collections/ed_eau/templates/feed_4x5.webp",
+   "palette_top": [
+    "#E7E7E9",
+    "#DDDDDF",
+    "#D1D1D3",
+    "#C1C1C1",
+    "#313234"
+   ],
+   "counts": {
+    "shades": 15,
+    "layouts": 1,
+    "elements": 5,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ed_eau/templates/feed_4x5.html",
+    "collections/ed_eau/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ed_flower_market",
+   "name": "Flower Market Edition",
+   "product_type": "eye palette + lipstick (edition shades of two lines)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Flower Market Edition: bảng mắt Ready To Wear Eye Palette 03 Dry Flower, 04 Vintage Flower và son Ready To Wear Water Lipstick 01 Wet Mandarine, 02 Wet Rose, 03 Wet Camellia.",
+   "extends": null,
+   "lines": [
+    "rtwl",
+    "rtwep"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "03",
+     "Dry Flower",
+     "rtwep"
+    ],
+    [
+     "04",
+     "Vintage Flower",
+     "rtwep"
+    ],
+    [
+     "01",
+     "Wet Mandarine",
+     "rtwl"
+    ],
+    [
+     "02",
+     "Wet Rose",
+     "rtwl"
+    ],
+    [
+     "03",
+     "Wet Camellia",
+     "rtwl"
+    ]
+   ],
+   "keys": [
+    "Flower Market Edition",
+    "ed_flower_market",
+    "Flower Market Edition",
+    "Flower Market",
+    "BBIA Flower Market",
+    "BBIA Flower Market Edition",
+    "Flower Market Collection",
+    "Flowermarket",
+    "Flower Maket",
+    "Flower Markets",
+    "Flower Market Edtion",
+    "FM edition",
+    "플라워 마켓",
+    "플라워 마켓 에디션",
+    "삐아 플라워 마켓",
+    "꽃 시장 에디션",
+    "phiên bản Flower Market",
+    "bộ sưu tập Flower Market",
+    "chợ hoa",
+    "BST chợ hoa",
+    "phiên bản chợ hoa",
+    "BBIA Ready To Wear Eye Palette",
+    "Ready To Wear Eye Palette",
+    "RTW Eye Palette",
+    "bảng mắt BBIA Ready To Wear",
+    "bảng phấn mắt BBIA",
+    "BBIA Ready To Wear Water Lipstick",
+    "Ready To Wear Water Lipstick",
+    "RTW Water Lipstick",
+    "son thỏi BBIA Ready To Wear",
+    "son BBIA Water Lipstick",
+    "03 Dry Flower",
+    "Dry Flower",
+    "드라이 플라워",
+    "03 드라이 플라워",
+    "hoa khô",
+    "04 Vintage Flower",
+    "Vintage Flower",
+    "빈티지 플라워",
+    "04 빈티지 플라워",
+    "01 Wet Mandarine",
+    "Wet Mandarine",
+    "Wet Mandarin",
+    "웻 만다린",
+    "02 Wet Rose",
+    "Wet Rose",
+    "웻 로즈",
+    "03 Wet Camellia",
+    "Wet Camellia",
+    "Wet Camelia",
+    "웻 카멜리아",
+    "rtwep 03",
+    "rtwep 04",
+    "rtwl 01",
+    "rtwl 02",
+    "rtwl 03",
+    "Veil",
+    "Crush",
+    "Muhly",
+    "Brick",
+    "Blossom",
+    "Woody",
+    "Petal",
+    "Bouquet",
+    "Posy",
+    "Maroon",
+    "Antique",
+    "Rick",
+    "03",
+    "Dry Flower",
+    "04",
+    "Vintage Flower",
+    "01",
+    "Wet Mandarine",
+    "02",
+    "Wet Rose",
+    "03",
+    "Wet Camellia"
+   ],
+   "md": "collections/ed_flower_market/COLLECTION.md",
+   "data": "collections/ed_flower_market/data.json",
+   "board": "collections/ed_flower_market/BOARD.webp",
+   "preview": "collections/ed_flower_market/templates/feed_4x5.webp",
+   "palette_top": [
+    "#9C605C",
+    "#DC8C8B",
+    "#000000",
+    "#E3D7D0",
+    "#EADFD6"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 3,
+    "elements": 9,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ed_flower_market/templates/feed_4x5.html",
+    "collections/ed_flower_market/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ed_hearting",
+   "name": "Hearting Edition",
+   "product_type": "eye palette (Essential Eye Palette 03) + lip gloss stick (Over Glaze Stick 08–09) + cream blush (Ready To Wear Downy Cheek 07–08)",
+   "use_when": "Thiết kế cho BBIA Hearting Edition (24 S/S, phiên bản giới hạn 2024): Essential Eye Palette 03 Your Hearting, Over Glaze Stick 08 Berry Glaze / 09 Lychee Glaze, Ready To Wear Downy Cheek 07 Downy Angel / 08 Downy Rosy, quà GWP gương/sticker Hearting, hoặc ảnh/video chung của edition; đọc unit của dòng (eep, ogs, dc) khi chỉ cần thông tin sản phẩm.",
+   "extends": null,
+   "lines": [
+    "ogs",
+    "eep",
+    "dc"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "08",
+     "Berry Glaze",
+     "ogs"
+    ],
+    [
+     "09",
+     "Lychee Glaze",
+     "ogs"
+    ],
+    [
+     "03",
+     "Your Hearting",
+     "eep"
+    ],
+    [
+     "07",
+     "Downy Angel",
+     "dc"
+    ],
+    [
+     "08",
+     "Downy Rosy",
+     "dc"
+    ]
+   ],
+   "keys": [
+    "Hearting Edition",
+    "ed_hearting",
+    "Hearting Edition",
+    "hearting edition",
+    "BBIA Hearting Edition",
+    "Hearting",
+    "hearting",
+    "heart ing",
+    "heart-ing",
+    "heartING",
+    "Heart ing Edition",
+    "Hearting Ediiton",
+    "Hearting Ediitonn",
+    "Heartting Edition",
+    "Hearing Edition",
+    "핫팅",
+    "핫팅 에디션",
+    "핫팅에디션",
+    "BST Hearting",
+    "phiên bản Hearting",
+    "phiên bản giới hạn 2024",
+    "24 s/s",
+    "24SS",
+    "24 S/S",
+    "Rosy Hearting",
+    "Rosy",
+    "Heart Catcher",
+    "Flutter Catcher",
+    "Love comes like magic",
+    "Full of heart throbbing",
+    "heart tin&ting",
+    "Hearting Mirror",
+    "gương Hearting",
+    "Hearting Sticker",
+    "sticker Hearting",
+    "BBIA Heart Mirror",
+    "#Heartcheek",
+    "#Heartblusher",
+    "Essential Eye Palette 03",
+    "03 Your Hearting",
+    "Your Hearting",
+    "Bảng phấn mắt 10 ô Hearting",
+    "Over Glaze Stick 08",
+    "08 Berry Glaze",
+    "Berry Glaze",
+    "Over Glaze Stick 09",
+    "09 Lychee Glaze",
+    "Lychee Glaze",
+    "Son bút dưỡng bóng Hearting",
+    "Ready To Wear Downy Cheek 07",
+    "07 Downy Angel",
+    "Downy Angel",
+    "Ready To Wear Downy Cheek 08",
+    "08 Downy Rosy",
+    "Downy Rosy",
+    "Má hồng kem Hearting",
+    "Downy Cheek Hearting",
+    "RTW Downy Cheek Hearting",
+    "eep 03",
+    "ogs 08",
+    "ogs 09",
+    "dc 07",
+    "dc 08",
+    "08",
+    "Berry Glaze",
+    "09",
+    "Lychee Glaze",
+    "03",
+    "Your Hearting",
+    "07",
+    "Downy Angel",
+    "08",
+    "Downy Rosy"
+   ],
+   "md": "collections/ed_hearting/COLLECTION.md",
+   "data": "collections/ed_hearting/data.json",
+   "board": "collections/ed_hearting/BOARD.webp",
+   "preview": "collections/ed_hearting/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FAD6E2",
+    "#FED8EA",
+    "#F8B9CE",
+    "#F9E4ED",
+    "#FED5E1"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 6,
+    "elements": 22,
+    "svg": 9,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ed_hearting/templates/feed_4x5.html",
+    "collections/ed_hearting/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ed_mlbb",
+   "name": "MLBB Edition",
+   "product_type": "multi-line edition: lip tint (Glow Tint glossy + Last Velvet Tint matte velvet)",
+   "use_when": "Thiết kế ảnh/video cho BBIA MLBB Edition: Glow Tint 14 Daily – 18 Winter và Last Velvet Tint V47 Sweet Life – V51 Purple Life, hoặc nội dung son MLBB theo tông da/4 mùa.",
+   "extends": null,
+   "lines": [
+    "gt",
+    "lvt"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "14",
+     "Daily",
+     "gt"
+    ],
+    [
+     "15",
+     "Spring",
+     "gt"
+    ],
+    [
+     "16",
+     "Summer",
+     "gt"
+    ],
+    [
+     "17",
+     "Autumn",
+     "gt"
+    ],
+    [
+     "18",
+     "Winter",
+     "gt"
+    ],
+    [
+     "V47",
+     "Sweet Life",
+     "lvt"
+    ],
+    [
+     "V48",
+     "Joyful Life",
+     "lvt"
+    ],
+    [
+     "V49",
+     "Rosy Life",
+     "lvt"
+    ],
+    [
+     "V50",
+     "Lonely Life",
+     "lvt"
+    ],
+    [
+     "V51",
+     "Purple Life",
+     "lvt"
+    ]
+   ],
+   "keys": [
+    "MLBB Edition",
+    "ed_mlbb",
+    "MLBB Edition",
+    "MLBB",
+    "MLBB'",
+    "My Lips But Better",
+    "MLBB Edtion",
+    "MLBB edition",
+    "BBIA MLBB",
+    "BBIA MLBB Edition",
+    "Phiên bản MLBB",
+    "son MLBB",
+    "màu son MLBB",
+    "MLBB của tôi",
+    "MLBB hoàn hảo",
+    "tông da cá nhân",
+    "son theo mùa",
+    "4 mùa",
+    "Spring Summer Autumn Winter",
+    "MLBB 벨벳",
+    "MLBB벨벳",
+    "Glow Tint MLBB",
+    "Glow Tint MLBB Edition",
+    "Last Velvet Tint MLBB",
+    "Last Velvet Tint MLBB EDITION",
+    "Glow&Velvet",
+    "Color Chart",
+    "Color Match",
+    "TÔNG ẤM",
+    "TÔNG LẠNH",
+    "Glow Tint 14 Daily",
+    "14 Daily",
+    "#14 Daily",
+    "Daily",
+    "Daily Bottle",
+    "Glow Tint 15 Spring",
+    "15 Spring",
+    "Spring",
+    "Spring Bottle",
+    "Glow Tint 16 Summer",
+    "16 Summer",
+    "Summer",
+    "Summer Bottle",
+    "Glow Tint 17 Autumn",
+    "17 Autumn",
+    "Autumn",
+    "Autumn Bottle",
+    "Glow Tint 18 Winter",
+    "18 Winter",
+    "Winter",
+    "Winter Bottle",
+    "Last Velvet Tint V47 Sweet Life",
+    "V47",
+    "V47 Sweet Life",
+    "Sweet Life",
+    "Last Velvet Tint V48 Joyful Life",
+    "V48",
+    "V48 Joyful Life",
+    "Joyful Life",
+    "Last Velvet Tint V49 Rosy Life",
+    "V49",
+    "V49 Rosy Life",
+    "Rosy Life",
+    "Last Velvet Tint V50 Lonely Life",
+    "V50",
+    "V50 Lonely Life",
+    "Lonely Life",
+    "Last Velvet Tint V51 Purple Life",
+    "V51",
+    "V51 Purple Life",
+    "Purple Life",
+    "v47",
+    "v48",
+    "v49",
+    "v50",
+    "v51",
+    "son tint bóng",
+    "son kem nhung",
+    "son tint nhung",
+    "Hồng lạnh baby",
+    "Be đào",
+    "Hồng",
+    "Nâu cam",
+    "Mận",
+    "Hồng trung tính",
+    "Nâu san hô",
+    "Hoa mận",
+    "14",
+    "Daily",
+    "15",
+    "Spring",
+    "16",
+    "Summer",
+    "17",
+    "Autumn",
+    "18",
+    "Winter",
+    "V47",
+    "Sweet Life",
+    "V48",
+    "Joyful Life",
+    "V49",
+    "Rosy Life",
+    "V50",
+    "Lonely Life",
+    "V51",
+    "Purple Life"
+   ],
+   "md": "collections/ed_mlbb/COLLECTION.md",
+   "data": "collections/ed_mlbb/data.json",
+   "board": "collections/ed_mlbb/BOARD.webp",
+   "preview": "collections/ed_mlbb/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F7EEEF",
+    "#F3DFE0",
+    "#EDCBCC",
+    "#E2C9C7",
+    "#D68589"
+   ],
+   "counts": {
+    "shades": 10,
+    "layouts": 4,
+    "elements": 13,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ed_mlbb/templates/feed_4x5.html",
+    "collections/ed_mlbb/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ed_taro",
+   "name": "BBIA Taro Edition",
+   "product_type": "lip gloss stick (Over Glaze Stick 10) + cream blush (Ready To Wear Downy Cheek 09)",
+   "use_when": "Thiết kế cho BBIA Taro Edition (sắc khoai môn mauve, xu hướng metallic): Over Glaze Stick 10 Taro Glaze và Ready To Wear Downy Cheek 09 Downy Taro, hoặc ảnh/video chung của edition; đọc unit của dòng (ogs, dc) khi chỉ cần thông tin sản phẩm.",
+   "extends": null,
+   "lines": [
+    "ogs",
+    "dc"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "10",
+     "Taro Glaze",
+     "ogs"
+    ],
+    [
+     "09",
+     "Downy Taro",
+     "dc"
+    ]
+   ],
+   "keys": [
+    "BBIA Taro Edition",
+    "ed_taro",
+    "BBIA Taro Edition",
+    "Taro Edition",
+    "taro edition",
+    "TAROEDITION",
+    "TARO EDITION",
+    "Taro",
+    "taro",
+    "khoai môn",
+    "phiên bản khoai môn",
+    "BST Taro",
+    "phiên bản Taro",
+    "Mute Taro",
+    "MUTE TARO",
+    "#MuteTaro",
+    "#GlazeShine",
+    "#CreamCheek",
+    "#ToneChanger",
+    "Metallic Trend Syndrome",
+    "타로에디션",
+    "타로 에디션",
+    "Over Glaze Stick 10",
+    "10 Taro Glaze",
+    "Taro Glaze",
+    "#10 Taro Glaze",
+    "Son bút dưỡng bóng Taro",
+    "Ready To Wear Downy Cheek 09",
+    "RTW Downy Cheek 09",
+    "09 Downy Taro",
+    "Downy Taro",
+    "#09 Downy Taro",
+    "Má hồng kem Taro",
+    "Downy Cheek Taro",
+    "ogs 10",
+    "dc 09",
+    "Tarro Edition",
+    "Taro Ediiton",
+    "10",
+    "Taro Glaze",
+    "09",
+    "Downy Taro"
+   ],
+   "md": "collections/ed_taro/COLLECTION.md",
+   "data": "collections/ed_taro/data.json",
+   "board": "collections/ed_taro/BOARD.webp",
+   "preview": "collections/ed_taro/templates/feed_4x5.webp",
+   "palette_top": [
+    "#C2A7B6",
+    "#E7B4BF",
+    "#9E768E",
+    "#BAA4B1",
+    "#CABBC2"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 5,
+    "elements": 16,
+    "svg": 4,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ed_taro/templates/feed_4x5.html",
+    "collections/ed_taro/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ed_watercolor",
+   "name": "Watercolor Edition",
+   "product_type": "multi-line edition: lip tint, eye palette, gel eyeliner, cream blush",
+   "use_when": "Thiết kế ảnh/video cho BBIA Watercolor Edition (Glow Tint 20–21, Last Eye Palette 04–05, Last Auto Gel Eyeliner 21–24, Ready To Wear Downy Cheek 11–12) hoặc bộ trang điểm màu nước mắt – má – môi mùa xuân.",
+   "extends": null,
+   "lines": [
+    "gt",
+    "lep",
+    "lage",
+    "dc"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "20",
+     "Petal",
+     "gt"
+    ],
+    [
+     "21",
+     "Bloom",
+     "gt"
+    ],
+    [
+     "04",
+     "Glowing Drawing",
+     "lep"
+    ],
+    [
+     "05",
+     "Blooming Drawing",
+     "lep"
+    ],
+    [
+     "21",
+     "Mute Brown",
+     "lage"
+    ],
+    [
+     "22",
+     "Peach Pastel",
+     "lage"
+    ],
+    [
+     "23",
+     "Pink Pastel",
+     "lage"
+    ],
+    [
+     "24",
+     "Rosy Pastel",
+     "lage"
+    ],
+    [
+     "11",
+     "Downy Petal",
+     "dc"
+    ],
+    [
+     "12",
+     "Downy Bloom",
+     "dc"
+    ]
+   ],
+   "keys": [
+    "Watercolor Edition",
+    "ed_watercolor",
+    "Watercolor Edition",
+    "Watercolor",
+    "watercolour edition",
+    "water color",
+    "Watercolor Edtion",
+    "BBIA Watercolor",
+    "BBIA Watercolor Edition",
+    "Phiên bản Watercolor",
+    "phiên bản màu nước",
+    "bộ sưu tập màu nước",
+    "trang điểm màu nước",
+    "màu nước",
+    "sắc nước",
+    "수채화 Edition",
+    "수채화 에디션",
+    "워터컬러 에디션",
+    "Tô sắc xuân",
+    "THE COLOR of BLOOM",
+    "Blooming Mood",
+    "Glowing Mood",
+    "Look Item",
+    "NEW Color",
+    "mắt – má – môi",
+    "Glow Tint 20 Petal",
+    "20 Petal",
+    "#20 Petal",
+    "Petal",
+    "Petal Bottle",
+    "페탈 보틀",
+    "Glow Tint 21 Bloom",
+    "21 Bloom",
+    "#21 Bloom",
+    "Bloom",
+    "Bloom Bottle",
+    "블룸 보틀",
+    "Last Eye Palette 04 Glowing Drawing",
+    "04 Glowing Drawing",
+    "Glowing Drawing",
+    "Glow Drawing",
+    "Last Eye Palette 05 Blooming Drawing",
+    "05 Blooming Drawing",
+    "Blooming Drawing",
+    "Last Auto Gel Eyeliner 21 Mute Brown",
+    "21 Mute Brown",
+    "Mute Brown",
+    "22 Peach Pastel",
+    "Peach Pastel",
+    "23 Pink Pastel",
+    "Pink Pastel",
+    "24 Rosy Pastel",
+    "Rosy Pastel",
+    "Last Auto Gel Eyeliner Mini",
+    "M11",
+    "M13",
+    "M22",
+    "M23",
+    "M24",
+    "Ready To Wear Downy Cheek 11 Downy Petal",
+    "11 Downy Petal",
+    "Downy Petal",
+    "12 Downy Bloom",
+    "Downy Bloom",
+    "RTW Downy Cheek",
+    "Downy Cheek",
+    "Downey Cheek",
+    "son tint bóng",
+    "bảng màu mắt",
+    "bảng phấn mắt",
+    "kẻ mắt gel",
+    "chì kẻ mắt",
+    "má hồng kem",
+    "Hồng đào",
+    "Hồng lạnh",
+    "Cam san hô đào nhẹ",
+    "Hồng nhạt lạnh",
+    "Nâu tro",
+    "Cam đào pastel",
+    "Hồng pastel",
+    "Hồng phớt",
+    "20",
+    "Petal",
+    "21",
+    "Bloom",
+    "04",
+    "Glowing Drawing",
+    "05",
+    "Blooming Drawing",
+    "21",
+    "Mute Brown",
+    "22",
+    "Peach Pastel",
+    "23",
+    "Pink Pastel",
+    "24",
+    "Rosy Pastel",
+    "11",
+    "Downy Petal",
+    "12",
+    "Downy Bloom"
+   ],
+   "md": "collections/ed_watercolor/COLLECTION.md",
+   "data": "collections/ed_watercolor/data.json",
+   "board": "collections/ed_watercolor/BOARD.webp",
+   "preview": "collections/ed_watercolor/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F9F7F8",
+    "#F7D7E3",
+    "#FCD8D3",
+    "#F2CCD6",
+    "#F4CDCD"
+   ],
+   "counts": {
+    "shades": 10,
+    "layouts": 4,
+    "elements": 18,
+    "svg": 8,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ed_watercolor/templates/feed_4x5.html",
+    "collections/ed_watercolor/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "eep_ribbon",
+   "name": "Ribbon Edition",
+   "product_type": "eye palette",
+   "use_when": "Thiết kế cho BBIA Essential Eye Palette màu 01 Your Mauve hoặc 02 Your Peach (Ribbon Edition); dùng hệ thống của line eep, unit này chỉ thêm dấu hiệu nơ/ruy băng.",
+   "extends": null,
+   "lines": [
+    "eep"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Your Mauve",
+     "eep"
+    ],
+    [
+     "02",
+     "Your Peach",
+     "eep"
+    ]
+   ],
+   "keys": [
+    "Ribbon Edition",
+    "eep_ribbon",
+    "Ribbon Edition",
+    "ribbon",
+    "BBIA Ribbon Edition",
+    "Essential Eye Palette Ribbon Edition",
+    "bảng mắt nơ BBIA",
+    "phấn mắt nơ",
+    "ribbon palette",
+    "리본 에디션",
+    "01",
+    "Your Mauve",
+    "01 Your Mauve",
+    "02",
+    "Your Peach",
+    "02 Your Peach",
+    "Blanc",
+    "Blush",
+    "Ruffle",
+    "Suede",
+    "Sha",
+    "Tulle",
+    "Toe Shoes",
+    "Velvet",
+    "Pleats",
+    "Warmer",
+    "Chiffon",
+    "Rose",
+    "Frill",
+    "Leotard",
+    "Tutu",
+    "Shirring",
+    "Flat",
+    "Warm up",
+    "Jubiler",
+    "French",
+    "01",
+    "Your Mauve",
+    "02",
+    "Your Peach"
+   ],
+   "md": "collections/eep_ribbon/COLLECTION.md",
+   "data": "collections/eep_ribbon/data.json",
+   "board": "collections/eep_ribbon/BOARD.webp",
+   "preview": "collections/eep_ribbon/templates/feed_4x5.webp",
+   "palette_top": [
+    "#E69DB0",
+    "#F0D7D6",
+    "#E8B7AE",
+    "#111111",
+    "#F5DCE2"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 1,
+    "elements": 5,
+    "svg": 2,
+    "templates": 2
+   },
+   "templates": [
+    "collections/eep_ribbon/templates/feed_4x5.html",
+    "collections/eep_ribbon/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "gt_global",
+   "name": "Global Version",
+   "product_type": "gloss lip tint (square glass bottle, cap in shade colour, 4g)",
+   "use_when": "Thiết kế KV cho 5 màu BBIA Glow Tint Global Version (23 Sweet Pomelo – 27 Dry Fig, chủ đề 'Nature GLOW' sắc màu thiên nhiên); lọ, hệ chữ Pretendard + serif Times và bảng màu chung lấy từ line gt — đọc lines/gt trước.",
+   "extends": null,
+   "lines": [
+    "gt"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "23",
+     "Sweet Pomelo",
+     "gt"
+    ],
+    [
+     "24",
+     "Mellow Lychee",
+     "gt"
+    ],
+    [
+     "25",
+     "Mystic Plum",
+     "gt"
+    ],
+    [
+     "26",
+     "Hazel Coconut",
+     "gt"
+    ],
+    [
+     "27",
+     "Dry Fig",
+     "gt"
+    ]
+   ],
+   "keys": [
+    "Global Version",
+    "gt_global",
+    "Global Version",
+    "GLOBAL VERSION",
+    "Glow Tint Global Version",
+    "BBIA Glow Tint Global",
+    "Glow Tint Global",
+    "global ver",
+    "bản global",
+    "Nature GLOW",
+    "Nature Glow",
+    "#NatureGlow",
+    "#NewGlowTint",
+    "Glow Tint 5 màu mới",
+    "GLOW TINT 5 MÀU MỚI",
+    "5 màu mới Glow Tint",
+    "Glow Tint trái cây",
+    "23 Sweet Pomelo",
+    "24 Mellow Lychee",
+    "25 Mystic Plum",
+    "26 Hazel Coconut",
+    "27 Dry Fig",
+    "Sweet Pomelo",
+    "Mellow Lychee",
+    "Mystic Plum",
+    "Hazel Coconut",
+    "Dry Fig",
+    "Pomelo",
+    "Lychee",
+    "Plum",
+    "Coconut",
+    "Fig",
+    "23–27",
+    "23_27",
+    "23",
+    "Sweet Pomelo",
+    "24",
+    "Mellow Lychee",
+    "25",
+    "Mystic Plum",
+    "26",
+    "Hazel Coconut",
+    "27",
+    "Dry Fig"
+   ],
+   "md": "collections/gt_global/COLLECTION.md",
+   "data": "collections/gt_global/data.json",
+   "board": "collections/gt_global/BOARD.webp",
+   "preview": "collections/gt_global/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#F3EDF1",
+    "#F9EFF0",
+    "#FDF1F3",
+    "#EADBE0"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 4,
+    "elements": 6,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "collections/gt_global/templates/feed_4x5.html",
+    "collections/gt_global/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "lb_renew",
+   "name": "Re-new Version",
+   "product_type": "powder blush / highlighter / contour (compact)",
+   "use_when": "Thiết kế ảnh/video nói về việc BBIA Last Blush đổi mới (RENEWAL: bao bì compact tròn trắng thay compact vuông đen, 15 màu mới, kết cấu mới); hệ thống chữ, thẻ màu và bố cục còn lại dùng theo line lb.",
+   "extends": null,
+   "lines": [
+    "lb"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Forget Me Not",
+     "lb"
+    ],
+    [
+     "02",
+     "Camellia",
+     "lb"
+    ],
+    [
+     "03",
+     "Pink Mully",
+     "lb"
+    ],
+    [
+     "04",
+     "Mute Dahlia",
+     "lb"
+    ],
+    [
+     "05",
+     "Lavender",
+     "lb"
+    ],
+    [
+     "06",
+     "Sweet Pea",
+     "lb"
+    ],
+    [
+     "07",
+     "Lisianthus",
+     "lb"
+    ],
+    [
+     "08",
+     "Fionia",
+     "lb"
+    ],
+    [
+     "09",
+     "Cherish",
+     "lb"
+    ],
+    [
+     "10",
+     "Juliet Rose",
+     "lb"
+    ],
+    [
+     "11",
+     "Lily Coral",
+     "lb"
+    ],
+    [
+     "12",
+     "Grayish",
+     "lb"
+    ],
+    [
+     "13",
+     "Toffee",
+     "lb"
+    ],
+    [
+     "14",
+     "Cappuccino",
+     "lb"
+    ],
+    [
+     "15",
+     "Cinnamon Rose",
+     "lb"
+    ]
+   ],
+   "keys": [
+    "Re-new Version",
+    "lb_renew",
+    "Re-new Version",
+    "Re new Version",
+    "Renew Version",
+    "Renewal",
+    "RENEWAL",
+    "Last Blush Renewal",
+    "Last Blush Re-new",
+    "Last Blush mới",
+    "Last Blush bản mới",
+    "phấn má Last Blush mới",
+    "bao bì mới Last Blush",
+    "RENEWAL POINT",
+    "NEW!",
+    "Love in Bloom",
+    "01",
+    "Forget Me Not",
+    "02",
+    "Camellia",
+    "03",
+    "Pink Mully",
+    "04",
+    "Mute Dahlia",
+    "05",
+    "Lavender",
+    "06",
+    "Sweet Pea",
+    "07",
+    "Lisianthus",
+    "08",
+    "Fionia",
+    "09",
+    "Cherish",
+    "10",
+    "Juliet Rose",
+    "11",
+    "Lily Coral",
+    "12",
+    "Grayish",
+    "13",
+    "Toffee",
+    "14",
+    "Cappuccino",
+    "15",
+    "Cinnamon Rose"
+   ],
+   "md": "collections/lb_renew/COLLECTION.md",
+   "data": "collections/lb_renew/data.json",
+   "board": "collections/lb_renew/BOARD.webp",
+   "preview": "collections/lb_renew/templates/feed_4x5.webp",
+   "palette_top": [
+    "#DF7699",
+    "#D77696",
+    "#D47697",
+    "#F6B4CC",
+    "#F8FCFD"
+   ],
+   "counts": {
+    "shades": 15,
+    "layouts": 3,
+    "elements": 5,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "collections/lb_renew/templates/feed_4x5.html",
+    "collections/lb_renew/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "lep_ornament",
+   "name": "Ornament Edition",
+   "product_type": "eye palette (eye–cheek–lip, 6 pans)",
+   "use_when": "Thiết kế cho BBIA Last Eye Palette 02 Wish List hoặc 03 Bucket List (Ornament Edition): chữ chrome 'ORNAMENT', nền bạc/hồng mauve, đá quý, thẻ treo — đọc lines/lep cho phần chung của dòng.",
+   "extends": null,
+   "lines": [
+    "lep"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "02",
+     "Wish List",
+     "lep"
+    ],
+    [
+     "03",
+     "Bucket List",
+     "lep"
+    ]
+   ],
+   "keys": [
+    "Ornament Edition",
+    "lep_ornament",
+    "Ornament Edition",
+    "Ornament",
+    "ORNAMENT EDITION",
+    "Color Ornament",
+    "bộ sưu tập Color Ornament",
+    "BBIA Ornament",
+    "Last Eye Palette Ornament",
+    "Ornament Palette",
+    "bảng mắt trang sức BBIA",
+    "bảng màu đá quý BBIA",
+    "#Ornament Palette",
+    "#One-take Palette",
+    "오너먼트 에디션",
+    "02",
+    "Wish List",
+    "02 Wish List",
+    "03",
+    "Bucket List",
+    "03 Bucket List",
+    "Delight",
+    "Need",
+    "Gift",
+    "Love",
+    "Happiness",
+    "Glory",
+    "Challenge",
+    "Adventure",
+    "Memory",
+    "Dream",
+    "Support",
+    "Passion",
+    "Daily Moment",
+    "Special Moment",
+    "02",
+    "Wish List",
+    "03",
+    "Bucket List"
+   ],
+   "md": "collections/lep_ornament/COLLECTION.md",
+   "data": "collections/lep_ornament/data.json",
+   "board": "collections/lep_ornament/BOARD.webp",
+   "preview": "collections/lep_ornament/templates/feed_4x5.webp",
+   "palette_top": [
+    "#D4D3D8",
+    "#D3D2D8",
+    "#C8C6CB",
+    "#C3C8CC",
+    "#F5E0DD"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 3,
+    "elements": 15,
+    "svg": 4,
+    "templates": 2
+   },
+   "templates": [
+    "collections/lep_ornament/templates/feed_4x5.html",
+    "collections/lep_ornament/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "lvlt_black",
+   "name": "Black Edition",
+   "product_type": "lip tint (velvet matte, black tube)",
+   "use_when": "Thiết kế KV ra mắt / pre-order / teaser / khuyến mãi sàn cho BBIA Last Velvet Lip Tint Black Edition (tuýp đen, 10 màu 01–39); hệ chữ, nền bạc, tuýp và COLOR CHART lấy từ line lvlt — đọc lines/lvlt trước.",
+   "extends": null,
+   "lines": [
+    "lvlt"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Extra Pure",
+     "lvlt"
+    ],
+    [
+     "02",
+     "Extra Bounce",
+     "lvlt"
+    ],
+    [
+     "04",
+     "Extra Mood",
+     "lvlt"
+    ],
+    [
+     "12",
+     "Sweet Boss",
+     "lvlt"
+    ],
+    [
+     "14",
+     "Chill Boss",
+     "lvlt"
+    ],
+    [
+     "15",
+     "Edge Boss",
+     "lvlt"
+    ],
+    [
+     "23",
+     "Romantic Note",
+     "lvlt"
+    ],
+    [
+     "24",
+     "Trendy Note",
+     "lvlt"
+    ],
+    [
+     "25",
+     "Final Note",
+     "lvlt"
+    ],
+    [
+     "39",
+     "Feign Longing",
+     "lvlt"
+    ]
+   ],
+   "keys": [
+    "Black Edition",
+    "lvlt_black",
+    "Black Edition",
+    "BBIA Black Edition",
+    "black edition",
+    "blackedition",
+    "BBIA Last Velvet Lip Tint Black Edition",
+    "Last Velvet Lip Tint Black Edition",
+    "Last Velvet Black Edition",
+    "Last Velvet Tint Black Edition",
+    "LVLT Black",
+    "LVLT BLACK",
+    "LVLT BLACK LAUNCHING",
+    "lvlt black edition",
+    "son BBIA vỏ đen",
+    "son BBIA tuýp đen",
+    "son kem lì BBIA Black Edition",
+    "BBIA bản đen",
+    "phiên bản đen",
+    "Sự trở lại của huyền thoại",
+    "huyền thoại trở lại",
+    "Last Velvet Lip Tint Reborn",
+    "RENEWAL",
+    "Coming Soon July 2026",
+    "LVLT pre-order",
+    "BBIA pre-order 03.07",
+    "mở bán 06-31.07",
+    "Pink Pouch",
+    "quà Pink Pouch",
+    "블랙 에디션",
+    "라스트 벨벳 립 틴트 블랙",
+    "01 Extra Pure",
+    "02 Extra Bounce",
+    "04 Extra Mood",
+    "12 Sweet Boss",
+    "14 Chill Boss",
+    "15 Edge Boss",
+    "23 Romantic Note",
+    "24 Trendy Note",
+    "25 Final Note",
+    "39 Feign Longing",
+    "Extra Pure",
+    "Extra Bounce",
+    "Extra Mood",
+    "Sweet Boss",
+    "Chill Boss",
+    "Edge Boss",
+    "Romantic Note",
+    "Trendy Note",
+    "Final Note",
+    "Feign Longing",
+    "BA-LVTR",
+    "01",
+    "Extra Pure",
+    "02",
+    "Extra Bounce",
+    "04",
+    "Extra Mood",
+    "12",
+    "Sweet Boss",
+    "14",
+    "Chill Boss",
+    "15",
+    "Edge Boss",
+    "23",
+    "Romantic Note",
+    "24",
+    "Trendy Note",
+    "25",
+    "Final Note",
+    "39",
+    "Feign Longing"
+   ],
+   "md": "collections/lvlt_black/COLLECTION.md",
+   "data": "collections/lvlt_black/data.json",
+   "board": "collections/lvlt_black/BOARD.webp",
+   "preview": "collections/lvlt_black/templates/feed_4x5.webp",
+   "palette_top": [
+    "#DEDFE1",
+    "#E9E9EB",
+    "#0A0605",
+    "#110B0B",
+    "#B73734"
+   ],
+   "counts": {
+    "shades": 10,
+    "layouts": 4,
+    "elements": 12,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "collections/lvlt_black/templates/feed_4x5.html",
+    "collections/lvlt_black/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "og_apple",
+   "name": "Apple Edition",
+   "product_type": "lip gloss / eye palette / slim gel eyeliner / cream blush",
+   "use_when": "Thiết kế cho Apple Edition (S/S, Green Apple × Red Apple) của BBIA: Over Glaze 16–17, Ready To Wear Eye Palette 11 Apple Blush, Nudy Slim Eyeliner 07 Nu Fig, Ready To Wear Downy Cheek 13–14, hoặc chiến dịch chung của edition; Lucky Shine Tint không thuộc unit này; đọc LINE.md của dòng sản phẩm trước.",
+   "extends": null,
+   "lines": [
+    "og",
+    "rtwep",
+    "nse",
+    "dc"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "16",
+     "Pink Apple Syrup",
+     "og"
+    ],
+    [
+     "17",
+     "Red Apple Syrup",
+     "og"
+    ],
+    [
+     "11",
+     "Apple Blush",
+     "rtwep"
+    ],
+    [
+     "07",
+     "Nu Fig",
+     "nse"
+    ],
+    [
+     "13",
+     "Downy Pink Apple",
+     "dc"
+    ],
+    [
+     "14",
+     "Downy Red Apple",
+     "dc"
+    ]
+   ],
+   "keys": [
+    "Apple Edition",
+    "og_apple",
+    "Apple Edition",
+    "APPLE EDITIÓN",
+    "Apple EDITION",
+    "2026 S/S Apple Edition",
+    "OG Apple",
+    "Over Glaze Apple",
+    "애플 에디션",
+    "16 Pink Apple Syrup",
+    "17 Red Apple Syrup",
+    "Pink Apple Syrup",
+    "Red Apple Syrup",
+    "#16",
+    "#17",
+    "Apple Pink Look",
+    "Apple Red Look",
+    "Táo hồng",
+    "Táo đỏ",
+    "BBIA Ready To Wear Eye Palette Apple",
+    "RTW Eye Palette 11",
+    "Ready To Wear Eye Palette 11 Apple Blush",
+    "11 Apple Blush",
+    "Apple Blush",
+    "bảng phấn mắt 6 ô BBIA Apple",
+    "Bảng Phấn Mắt 6 ô Apple Blush",
+    "bảng màu quả táo",
+    "Bảng màu \"Quả táo\"",
+    "Apple Flesh",
+    "Pink Apple",
+    "Red Apple",
+    "Apple Tree",
+    "Apple Flower",
+    "Apple Seeds",
+    "Apple Make-up Look",
+    "Apple Pink Look",
+    "Apple Red Look",
+    "BBIA Nudy Slim Eyeliner Apple",
+    "Nudy Slim Eyeliner 07",
+    "07 Nu Fig",
+    "Nu Fig",
+    "Nudy Slim",
+    "kẻ mắt Nudy Slim",
+    "Kẻ mắt gel nude shading",
+    "Hồng trung tính mềm",
+    "BBIA Ready To Wear Downy Cheek Apple",
+    "RTW Downy Cheek",
+    "Downy Cheek Apple",
+    "má hồng kem BBIA Apple",
+    "Má hồng kem Downy Cheek",
+    "13 Downy Pink Apple",
+    "14 Downy Red Apple",
+    "Downy Pink Apple",
+    "Downy Red Apple",
+    "#13",
+    "#14",
+    "#11",
+    "#07",
+    "Màu hồng quả vả mềm mại",
+    "Màu đỏ táo rực rỡ",
+    "Hồng fig mềm",
+    "Đỏ táo tươi",
+    "apple palette",
+    "apple cheek",
+    "downy cheek apple edition",
+    "16",
+    "Pink Apple Syrup",
+    "17",
+    "Red Apple Syrup",
+    "11",
+    "Apple Blush",
+    "07",
+    "Nu Fig",
+    "13",
+    "Downy Pink Apple",
+    "14",
+    "Downy Red Apple"
+   ],
+   "md": "collections/og_apple/COLLECTION.md",
+   "data": "collections/og_apple/data.json",
+   "board": "collections/og_apple/BOARD.webp",
+   "preview": "collections/og_apple/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F9F6ED",
+    "#FFE6E9",
+    "#FFE2E7",
+    "#FCF8F7",
+    "#F5F5F5"
+   ],
+   "counts": {
+    "shades": 6,
+    "layouts": 11,
+    "elements": 45,
+    "svg": 6,
+    "templates": 5
+   },
+   "templates": [
+    "collections/og_apple/templates/feed_4x5.html",
+    "collections/og_apple/templates/story_9x16.html",
+    "collections/og_apple/templates/feed_4x5_palette.html",
+    "collections/og_apple/templates/feed_4x5_eyeliner.html",
+    "collections/og_apple/templates/feed_4x5_cheek.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "og_cafe_in",
+   "name": "Cafe;in Edition",
+   "product_type": "lip gloss / lip tint / eye palette / gel eyeliner",
+   "use_when": "Thiết kế cho Café;in Edition (Thu–Đông 2025) của BBIA: Over Glaze 13–15, Last Velvet Tint V55–V56, Ready To Wear Eye Palette 10 Custom Coffee, Last Auto Gel Eyeliner 25–27, hoặc chiến dịch chung của edition; đọc LINE.md của dòng sản phẩm trước.",
+   "extends": null,
+   "lines": [
+    "og",
+    "lvt",
+    "rtwep",
+    "lage"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "13",
+     "Latte Syrup",
+     "og"
+    ],
+    [
+     "14",
+     "Maple Syrup",
+     "og"
+    ],
+    [
+     "15",
+     "Espresso Syrup",
+     "og"
+    ],
+    [
+     "V55",
+     "Cream Shot",
+     "lvt"
+    ],
+    [
+     "V56",
+     "Double Shot",
+     "lvt"
+    ],
+    [
+     "10",
+     "Custom Coffee",
+     "rtwep"
+    ],
+    [
+     "25",
+     "Milk Beige",
+     "lage"
+    ],
+    [
+     "26",
+     "Maple Beige",
+     "lage"
+    ],
+    [
+     "27",
+     "Mocha Burn",
+     "lage"
+    ]
+   ],
+   "keys": [
+    "Cafe;in Edition",
+    "og_cafe_in",
+    "Cafe;in Edition",
+    "Café;in Edition",
+    "CAFÉ;IN EDITION",
+    "cafein",
+    "cafe in",
+    "cafe;in",
+    "BBIA Cafe;in",
+    "13 Latte Syrup",
+    "14 Maple Syrup",
+    "15 Espresso Syrup",
+    "Latte Syrup",
+    "Maple Syrup",
+    "Espresso Syrup",
+    "#13",
+    "#14",
+    "#15",
+    "카페인 에디션",
+    "BBIA Last Velvet Tint Cafe;in",
+    "Last Velvet Tint Café;in",
+    "LVT Cafe;in",
+    "son kem nhung BBIA Café;in",
+    "Son kem nhung lì Last Velvet Tint",
+    "V55 Cream Shot",
+    "V56 Double Shot",
+    "Cream Shot",
+    "Double Shot",
+    "V55",
+    "V56",
+    "Nâu cam sữa",
+    "Nâu cà phê đậm đà",
+    "BBIA Ready To Wear Eye Palette Cafe;in",
+    "RTW Eye Palette 10",
+    "Ready To Wear Eye Palette 10 Custom Coffee",
+    "10 Custom Coffee",
+    "Custom Coffee",
+    "Coffee Brown Palette",
+    "bảng phấn mắt 6 ô BBIA Café;in",
+    "Bảng Phấn Mắt 6 ô Custom Coffee",
+    "Latte",
+    "Vanilla",
+    "Cinnamon",
+    "Mocha",
+    "Caramel",
+    "Espresso",
+    "BBIA Last Auto Gel Eyeliner Cafe;in",
+    "Last Auto Gel Eyeliner Café;in",
+    "kẻ mắt gel BBIA Café;in",
+    "Kẻ mắt dạng gel Last Auto",
+    "25 Milk Beige",
+    "26 Maple Beige",
+    "27 Mocha Burn",
+    "Milk Beige",
+    "Maple Beige",
+    "Mocha Burn",
+    "Be Sữa Tươi",
+    "Be Maple Ấm",
+    "Nâu Mocha Trầm",
+    "#25",
+    "#26",
+    "#27",
+    "#10",
+    "Decaffeine Look",
+    "Signature Latte Look",
+    "Double Shot Look",
+    "Daily Latte Mood",
+    "cafe in eyeliner",
+    "cafein palette",
+    "13",
+    "Latte Syrup",
+    "14",
+    "Maple Syrup",
+    "15",
+    "Espresso Syrup",
+    "V55",
+    "Cream Shot",
+    "V56",
+    "Double Shot",
+    "10",
+    "Custom Coffee",
+    "25",
+    "Milk Beige",
+    "26",
+    "Maple Beige",
+    "27",
+    "Mocha Burn"
+   ],
+   "md": "collections/og_cafe_in/COLLECTION.md",
+   "data": "collections/og_cafe_in/data.json",
+   "board": "collections/og_cafe_in/BOARD.webp",
+   "preview": "collections/og_cafe_in/templates/feed_4x5.webp",
+   "palette_top": [
+    "#E6E2D9",
+    "#DED5CC",
+    "#DDDDDB",
+    "#DCD5CD",
+    "#F4EFEA"
+   ],
+   "counts": {
+    "shades": 9,
+    "layouts": 10,
+    "elements": 49,
+    "svg": 10,
+    "templates": 4
+   },
+   "templates": [
+    "collections/og_cafe_in/templates/feed_4x5.html",
+    "collections/og_cafe_in/templates/story_9x16.html",
+    "collections/og_cafe_in/templates/feed_4x5_palette.html",
+    "collections/og_cafe_in/templates/feed_4x5_eyeliner.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "og_caramel_glaze",
+   "name": "Caramel Glaze Series",
+   "product_type": "lip gloss",
+   "use_when": "Thiết kế cho Caramel Glaze Series của BBIA Over Glaze (màu 19–23) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+   "extends": null,
+   "lines": [
+    "og"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "19",
+     "Vanilla Caramel",
+     ""
+    ],
+    [
+     "20",
+     "Cream Caramel",
+     ""
+    ],
+    [
+     "21",
+     "Plum Caramel",
+     ""
+    ],
+    [
+     "22",
+     "Berry Caramel",
+     ""
+    ],
+    [
+     "23",
+     "Toffee Caramel",
+     ""
+    ]
+   ],
+   "keys": [
+    "Caramel Glaze Series",
+    "og_caramel_glaze",
+    "Caramel Glaze Series",
+    "Caramel Series",
+    "Caramel Edition",
+    "OG Caramel",
+    "caramel glaze",
+    "카라멜 시리즈",
+    "19 Vanilla Caramel",
+    "20 Cream Caramel",
+    "21 Plum Caramel",
+    "22 Berry Caramel",
+    "23 Toffee Caramel",
+    "Vanilla Caramel",
+    "Cream Caramel",
+    "Plum Caramel",
+    "Berry Caramel",
+    "Toffee Caramel",
+    "#19",
+    "#20",
+    "#21",
+    "#22",
+    "#23",
+    "Neutral BEST",
+    "Cool BEST",
+    "19",
+    "Vanilla Caramel",
+    "20",
+    "Cream Caramel",
+    "21",
+    "Plum Caramel",
+    "22",
+    "Berry Caramel",
+    "23",
+    "Toffee Caramel"
+   ],
+   "md": "collections/og_caramel_glaze/COLLECTION.md",
+   "data": "collections/og_caramel_glaze/data.json",
+   "board": "collections/og_caramel_glaze/BOARD.webp",
+   "preview": "collections/og_caramel_glaze/templates/feed_4x5.webp",
+   "palette_top": [
+    "#D4A7A1",
+    "#A47269",
+    "#E9DBD0",
+    "#EBDAD0",
+    "#F0DED4"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 5,
+    "elements": 30,
+    "svg": 3,
+    "templates": 2
+   },
+   "templates": [
+    "collections/og_caramel_glaze/templates/feed_4x5.html",
+    "collections/og_caramel_glaze/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "og_milky_juicy",
+   "name": "Milky Juicy",
+   "product_type": "lip gloss",
+   "use_when": "Thiết kế cho BBIA Over Glaze Milky Juicy (Plop) (09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop). Unit rút gọn được dựng từ 3 ảnh SKU_ECOM và hệ nền tảng Over Glaze theo quyết định [Q07] (26/11/2026); đọc LINE.md của dòng og trước trong lúc chờ bổ sung bộ KV và trang mô tả từ HQ.",
+   "extends": null,
+   "lines": [
+    "og"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "09",
+     "Apricot Plop",
+     ""
+    ],
+    [
+     "10",
+     "Strawberry Plop",
+     ""
+    ],
+    [
+     "11",
+     "Cherry Plop",
+     ""
+    ]
+   ],
+   "keys": [
+    "Milky Juicy",
+    "og_milky_juicy",
+    "milky juicy",
+    "Over Glaze Plop",
+    "Plop",
+    "퐁당",
+    "2025 S/S Over Glaze",
+    "09 Apricot Plop",
+    "10 Strawberry Plop",
+    "11 Cherry Plop",
+    "살구 퐁당",
+    "딸기 퐁당",
+    "앵두 퐁당",
+    "09",
+    "Apricot Plop",
+    "10",
+    "Strawberry Plop",
+    "11",
+    "Cherry Plop"
+   ],
+   "md": "collections/og_milky_juicy/COLLECTION.md",
+   "data": "collections/og_milky_juicy/data.json",
+   "board": "collections/og_milky_juicy/BOARD.webp",
+   "preview": "collections/og_milky_juicy/refs/og_milky_juicy__ref__sku_09_apricot_plop.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#231815",
+    "#F07C7B",
+    "#EA819F",
+    "#F26F7F"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 1,
+    "elements": 5,
+    "svg": 5,
+    "templates": 0
+   },
+   "templates": []
+  },
+  {
+   "kind": "collection",
+   "id": "og_nuts_syrup",
+   "name": "Nuts Syrup Edition",
+   "product_type": "lip gloss",
+   "use_when": "Thiết kế cho Nuts Syrup Edition của BBIA Over Glaze (màu 06–08) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+   "extends": null,
+   "lines": [
+    "og"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "06",
+     "Peanut Syrup",
+     ""
+    ],
+    [
+     "07",
+     "Walnut Syrup",
+     ""
+    ],
+    [
+     "08",
+     "Jujube Syrup",
+     ""
+    ]
+   ],
+   "keys": [
+    "Nuts Syrup Edition",
+    "og_nuts_syrup",
+    "Nuts Syrup",
+    "nuts syrup edition",
+    "NutsSyrup",
+    "#NutsGlaze",
+    "Over Glaze FW",
+    "FW Colors",
+    "Over Glaze FW Nuts Syrup Edition",
+    "넛츠 시럽 에디션",
+    "06 Peanut Syrup",
+    "07 Walnut Syrup",
+    "08 Jujube Syrup",
+    "땅콩당",
+    "호두당",
+    "대추당",
+    "06",
+    "Peanut Syrup",
+    "07",
+    "Walnut Syrup",
+    "08",
+    "Jujube Syrup"
+   ],
+   "md": "collections/og_nuts_syrup/COLLECTION.md",
+   "data": "collections/og_nuts_syrup/data.json",
+   "board": "collections/og_nuts_syrup/BOARD.webp",
+   "preview": "collections/og_nuts_syrup/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F5D1CD",
+    "#D7B8B3",
+    "#BD877B",
+    "#FFFCFE",
+    "#EAC6C4"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 3,
+    "elements": 11,
+    "svg": 8,
+    "templates": 2
+   },
+   "templates": [
+    "collections/og_nuts_syrup/templates/feed_4x5.html",
+    "collections/og_nuts_syrup/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "rtwep_nude",
+   "name": "Nude Edition",
+   "product_type": "eye palette (6 pans, 5g)",
+   "use_when": "Thiết kế cho BBIA Ready To Wear Eye Palette 01 Nude Blush hoặc 02 Mood Blush (Nude Edition); dùng nguyên hệ của line rtwep, unit này chỉ chốt màu nhấn, ảnh và tên ô của 2 bảng.",
+   "extends": null,
+   "lines": [
+    "rtwep"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Nude Blush",
+     "rtwep"
+    ],
+    [
+     "02",
+     "Mood Blush",
+     "rtwep"
+    ]
+   ],
+   "keys": [
+    "Nude Edition",
+    "rtwep_nude",
+    "Nude Edition",
+    "BBIA Nude Edition",
+    "Ready To Wear Nude Edition",
+    "RTW Nude",
+    "bảng mắt nude BBIA",
+    "bảng mắt hồng nude",
+    "01",
+    "Nude Blush",
+    "01 Nude Blush",
+    "02",
+    "Mood Blush",
+    "02 Mood Blush",
+    "Smoother",
+    "Sheer",
+    "Fleur",
+    "Allure",
+    "Bare",
+    "Deeper",
+    "Soft",
+    "Dazzling",
+    "Cozy",
+    "Toffee",
+    "Mellow",
+    "Hush",
+    "01",
+    "Nude Blush",
+    "02",
+    "Mood Blush"
+   ],
+   "md": "collections/rtwep_nude/COLLECTION.md",
+   "data": "collections/rtwep_nude/data.json",
+   "board": "collections/rtwep_nude/BOARD.webp",
+   "preview": "collections/rtwep_nude/templates/feed_4x5.webp",
+   "palette_top": [
+    "#C67760",
+    "#935F45",
+    "#E7CDBE",
+    "#FFFFFF",
+    "#202020"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 1,
+    "elements": 5,
+    "svg": 3,
+    "templates": 2
+   },
+   "templates": [
+    "collections/rtwep_nude/templates/feed_4x5.html",
+    "collections/rtwep_nude/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "rtwep_respect",
+   "name": "Respect Edition",
+   "product_type": "eye palette (6 pans, 5g)",
+   "use_when": "Thiết kế cho BBIA Ready To Wear Eye Palette 07 Warm Beige hoặc 08 Cool Gray (Respect Edition): chữ RESPECT sans đậm (bản đen có dòng soi gương, bản đỏ), tag NEW, tông taupe/xám lạnh — phần còn lại theo lines/rtwep.",
+   "extends": null,
+   "lines": [
+    "rtwep"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "07",
+     "Warm Beige",
+     "rtwep"
+    ],
+    [
+     "08",
+     "Cool Gray",
+     "rtwep"
+    ]
+   ],
+   "keys": [
+    "Respect Edition",
+    "rtwep_respect",
+    "Respect Edition",
+    "RESPECT",
+    "BBIA Respect",
+    "Ready To Wear Respect Edition",
+    "RTW Respect",
+    "bảng mắt Respect BBIA",
+    "bảng mắt taupe BBIA",
+    "bảng mắt xám lạnh BBIA",
+    "07",
+    "Warm Beige",
+    "07 Warm Beige",
+    "Warm Beige",
+    "08",
+    "Cool Gray",
+    "08 Cool Gray",
+    "Cool Grey",
+    "Porcelain",
+    "Lux",
+    "Desert",
+    "Etoffe",
+    "Dusky",
+    "Sepia",
+    "Paly",
+    "Carbon",
+    "Cement",
+    "Clay",
+    "Fog",
+    "Stone",
+    "07",
+    "Warm Beige",
+    "08",
+    "Cool Gray"
+   ],
+   "md": "collections/rtwep_respect/COLLECTION.md",
+   "data": "collections/rtwep_respect/data.json",
+   "board": "collections/rtwep_respect/BOARD.webp",
+   "preview": "collections/rtwep_respect/templates/feed_4x5.webp",
+   "palette_top": [
+    "#A91E22",
+    "#010203",
+    "#736560",
+    "#72696C",
+    "#756661"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 2,
+    "elements": 9,
+    "svg": 4,
+    "templates": 2
+   },
+   "templates": [
+    "collections/rtwep_respect/templates/feed_4x5.html",
+    "collections/rtwep_respect/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ser_never_die",
+   "name": "Never Die Series",
+   "product_type": "eye makeup series (brush eyeliner, mascara, mascara slim)",
+   "use_when": "Thiết kế đồng thời cho cả dòng BBIA Never Die (Brush Eyeliner + Mascara + Mascara Slim): trang giới thiệu đội hình sản phẩm, combo và so sánh 'Pick your Never Die'. Với từng sản phẩm riêng lẻ → dùng hệ dòng ndbe / ndm / ndms.",
+   "extends": null,
+   "lines": [
+    "ndbe",
+    "ndm",
+    "ndms"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Matte Black",
+     "ndbe"
+    ],
+    [
+     "02",
+     "Matte Brown",
+     "ndbe"
+    ],
+    [
+     "01",
+     "Power Black",
+     "ndm"
+    ],
+    [
+     "02",
+     "Power Brown",
+     "ndm"
+    ],
+    [
+     "01",
+     "Black Fit",
+     "ndms"
+    ],
+    [
+     "02",
+     "Brown Fit",
+     "ndms"
+    ],
+    [
+     "03",
+     "Rose Fit",
+     "ndms"
+    ]
+   ],
+   "keys": [
+    "Never Die Series",
+    "ser_never_die",
+    "Never Die Series",
+    "BBIA Never Die",
+    "Never Die",
+    "dòng Never Die",
+    "bộ Never Die",
+    "Never Die line-up",
+    "I WILL NEVER DIE",
+    "Pick your Never Die",
+    "combo Never Die",
+    "never die mascara + eyeliner",
+    "Never Die Brush Eyeliner",
+    "Never Die Mascara",
+    "Never Die Mascara Slim",
+    "series Never Die",
+    "ser_never_die",
+    "01",
+    "Matte Black",
+    "02",
+    "Matte Brown",
+    "01",
+    "Power Black",
+    "02",
+    "Power Brown",
+    "01",
+    "Black Fit",
+    "02",
+    "Brown Fit",
+    "03",
+    "Rose Fit"
+   ],
+   "md": "collections/ser_never_die/COLLECTION.md",
+   "data": "collections/ser_never_die/data.json",
+   "board": "collections/ser_never_die/BOARD.webp",
+   "preview": "collections/ser_never_die/templates/feed_4x5.webp",
+   "palette_top": [
+    "#222E76",
+    "#142269",
+    "#5A64AB",
+    "#8C98D2",
+    "#FFFFFF"
+   ],
+   "counts": {
+    "shades": 7,
+    "layouts": 2,
+    "elements": 7,
+    "svg": 8,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ser_never_die/templates/feed_4x5.html",
+    "collections/ser_never_die/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "ser_nudy",
+   "name": "Nudy Series",
+   "product_type": "lip pencil + gel eyeliner (series)",
+   "use_when": "Thiết kế chung cho cả series Nudy (chì kẻ viền môi Nudy Lip Pencil + kẻ mắt Nudy Slim Eyeliner) hoặc bài ghép hai dòng; thiết kế riêng một dòng thì đọc LINE.md của nlp / nse.",
+   "extends": null,
+   "lines": [
+    "nlp",
+    "nse"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Nudy Beige",
+     "nlp"
+    ],
+    [
+     "02",
+     "Nudy Salmon",
+     "nlp"
+    ],
+    [
+     "03",
+     "Nudy Peach",
+     "nlp"
+    ],
+    [
+     "04",
+     "Nudy Pink",
+     "nlp"
+    ],
+    [
+     "05",
+     "Nudy Fig",
+     "nlp"
+    ],
+    [
+     "06",
+     "Nudy Rosy",
+     "nlp"
+    ],
+    [
+     "07",
+     "Nudy Toffee",
+     "nlp"
+    ],
+    [
+     "01",
+     "Nu Charcoal",
+     "nse"
+    ],
+    [
+     "02",
+     "Nu Mocha",
+     "nse"
+    ],
+    [
+     "03",
+     "Nu Nutty",
+     "nse"
+    ],
+    [
+     "04",
+     "Nu Oat",
+     "nse"
+    ],
+    [
+     "05",
+     "Nu Rose",
+     "nse"
+    ],
+    [
+     "06",
+     "Nu Mauve",
+     "nse"
+    ],
+    [
+     "08",
+     "Nu Peach",
+     "nse"
+    ],
+    [
+     "09",
+     "Nu Vanilla",
+     "nse"
+    ]
+   ],
+   "keys": [
+    "Nudy Series",
+    "ser_nudy",
+    "Nudy Series",
+    "BBIA Nudy Series",
+    "nudy series",
+    "series Nudy",
+    "bộ Nudy",
+    "Nudy",
+    "nudy collection",
+    "Nudy Lip Pencil",
+    "Nudy Slim Eyeliner",
+    "chì kẻ môi + kẻ mắt nude",
+    "누디 시리즈",
+    "01 Nudy Beige",
+    "02 Nudy Salmon",
+    "03 Nudy Peach",
+    "04 Nudy Pink",
+    "05 Nudy Fig",
+    "06 Nudy Rosy",
+    "07 Nudy Toffee",
+    "01 Nu Charcoal",
+    "02 Nu Mocha",
+    "03 Nu Nutty",
+    "04 Nu Oat",
+    "05 Nu Rose",
+    "06 Nu Mauve",
+    "08 Nu Peach",
+    "09 Nu Vanilla",
+    "Nu Charcoal",
+    "Nu Mocha",
+    "Nu Nutty",
+    "Nu Oat",
+    "Nu Rose",
+    "Nu Mauve",
+    "Nu Peach",
+    "Nu Vanilla",
+    "Nudy Charcoal",
+    "Nudy Vanilla",
+    "01",
+    "Nudy Beige",
+    "02",
+    "Nudy Salmon",
+    "03",
+    "Nudy Peach",
+    "04",
+    "Nudy Pink",
+    "05",
+    "Nudy Fig",
+    "06",
+    "Nudy Rosy",
+    "07",
+    "Nudy Toffee",
+    "01",
+    "Nu Charcoal",
+    "02",
+    "Nu Mocha",
+    "03",
+    "Nu Nutty",
+    "04",
+    "Nu Oat",
+    "05",
+    "Nu Rose",
+    "06",
+    "Nu Mauve",
+    "08",
+    "Nu Peach",
+    "09",
+    "Nu Vanilla"
+   ],
+   "md": "collections/ser_nudy/COLLECTION.md",
+   "data": "collections/ser_nudy/data.json",
+   "board": "collections/ser_nudy/BOARD.webp",
+   "preview": "collections/ser_nudy/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F1E6E0",
+    "#F1DED0",
+    "#D48379",
+    "#A37262",
+    "#1B1B1B"
+   ],
+   "counts": {
+    "shades": 15,
+    "layouts": 2,
+    "elements": 6,
+    "svg": 4,
+    "templates": 2
+   },
+   "templates": [
+    "collections/ser_nudy/templates/feed_4x5.html",
+    "collections/ser_nudy/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "aeg",
+   "name": "BBIA Aegyosal Pencil",
+   "product_type": "eye pencil (aegyosal / under-eye)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Aegyosal Pencil (chì tạo bọng mắt, BBIA × MYU) màu 01–07; không có edition riêng.",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Volume White",
+     ""
+    ],
+    [
+     "02",
+     "Volume Beige",
+     ""
+    ],
+    [
+     "03",
+     "Volume Peach",
+     ""
+    ],
+    [
+     "04",
+     "Blush Pink",
+     ""
+    ],
+    [
+     "05",
+     "Blush Salmon",
+     ""
+    ],
+    [
+     "06",
+     "Shadow Ginger",
+     ""
+    ],
+    [
+     "07",
+     "Shadow Rose",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Aegyosal Pencil",
+    "aeg",
+    "BBIA Aegyosal Pencil",
+    "Aegyosal Pencil",
+    "aegyosal",
+    "aegyo sal",
+    "aegyosal stick",
+    "chì tạo bọng mắt",
+    "chì bọng mắt BBIA",
+    "bút kẻ bọng mắt",
+    "bút kẻ bọng",
+    "chì aegyosal",
+    "BBIA x MYU",
+    "BBIA × MYU",
+    "MYU",
+    "seomyumyu",
+    "삐아 애교살 펜슬",
+    "애교살 펜슬",
+    "AEG",
+    "aeg",
+    "Aegyosal Pencel",
+    "Aegyosal Pensil",
+    "01",
+    "Volume White",
+    "01 Volume White",
+    "02",
+    "Volume Beige",
+    "02 Volume Beige",
+    "03",
+    "Volume Peach",
+    "03 Volume Peach",
+    "04",
+    "Blush Pink",
+    "04 Blush Pink",
+    "05",
+    "Blush Salmon",
+    "05 Blush Salmon",
+    "06",
+    "Shadow Ginger",
+    "06 Shadow Ginger",
+    "07",
+    "Shadow Rose",
+    "07 Shadow Rose",
+    "Trắng nhũ bắt sáng",
+    "Be tiệp da",
+    "Đào dịu nhẹ",
+    "Hồng phớt tươi tắn",
+    "San hô cá hồi",
+    "Nâu trung tính",
+    "Hồng rose trầm trong",
+    "01",
+    "Volume White",
+    "02",
+    "Volume Beige",
+    "03",
+    "Volume Peach",
+    "04",
+    "Blush Pink",
+    "05",
+    "Blush Salmon",
+    "06",
+    "Shadow Ginger",
+    "07",
+    "Shadow Rose"
+   ],
+   "md": "lines/aeg/LINE.md",
+   "data": "lines/aeg/data.json",
+   "board": "lines/aeg/BOARD.webp",
+   "preview": "lines/aeg/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FDE5E2",
+    "#FEE5E4",
+    "#FADCD8",
+    "#FDDDDC",
+    "#FEEFEC"
+   ],
+   "counts": {
+    "shades": 7,
+    "layouts": 3,
+    "elements": 13,
+    "svg": 3,
+    "templates": 2
+   },
+   "templates": [
+    "lines/aeg/templates/feed_4x5.html",
+    "lines/aeg/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "cb",
+   "name": "BBIA Chaltteok Blush",
+   "product_type": "jelly-powder blush (compact + silicone puff)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Chaltteok Blush (má hồng phấn dẻo kiểu bánh nếp mochi, compact tròn trong có bông mút silicone, 8 màu 01 Milk → 08 Red Bean Chaltteok); nội dung ra mắt/coming soon đọc thêm collection cb_chaltteok.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "cb_chaltteok"
+   ],
+   "shades": [
+    [
+     "01",
+     "Milk Chaltteok",
+     ""
+    ],
+    [
+     "02",
+     "Tangerine Chaltteok",
+     ""
+    ],
+    [
+     "03",
+     "Strawberry Chaltteok",
+     ""
+    ],
+    [
+     "04",
+     "Peach Chaltteok",
+     ""
+    ],
+    [
+     "05",
+     "Chestnut Chaltteok",
+     ""
+    ],
+    [
+     "06",
+     "Fig Chaltteok",
+     ""
+    ],
+    [
+     "07",
+     "Meoru Chaltteok",
+     ""
+    ],
+    [
+     "08",
+     "Red Bean Chaltteok",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Chaltteok Blush",
+    "cb",
+    "BBIA Chaltteok Blush",
+    "Chaltteok Blush",
+    "chaltteok blush",
+    "ChaltteokBlush",
+    "Chalttoek Blush",
+    "Chaltteok",
+    "chaltteok",
+    "Mochi Cheek",
+    "má Mochi",
+    "Má Mochi Rạng Rỡ",
+    "Má Hồng Bánh Nếp",
+    "má hồng bánh nếp",
+    "phấn má Chaltteok",
+    "Phấn má Chaltteok MỚI",
+    "má hồng phấn dẻo",
+    "phấn má dẻo BBIA",
+    "Mochi Makeup LOOK",
+    "CB",
+    "찰떡블러쉬",
+    "찰떡",
+    "01 Milk Chaltteok",
+    "02 Tangerine Chaltteok",
+    "03 Strawberry Chaltteok",
+    "04 Peach Chaltteok",
+    "05 Chestnut Chaltteok",
+    "06 Fig Chaltteok",
+    "07 Meoru Chaltteok",
+    "08 Red Bean Chaltteok",
+    "Milk Chaltteok",
+    "Tangerine Chaltteok",
+    "Strawberry Chaltteok",
+    "Peach Chaltteok",
+    "Chestnut Chaltteok",
+    "Fig Chaltteok",
+    "Meoru Chaltteok",
+    "Red Bean Chaltteok",
+    "Soft Chaltteok",
+    "Baked Chaltteok",
+    "01",
+    "Milk Chaltteok",
+    "02",
+    "Tangerine Chaltteok",
+    "03",
+    "Strawberry Chaltteok",
+    "04",
+    "Peach Chaltteok",
+    "05",
+    "Chestnut Chaltteok",
+    "06",
+    "Fig Chaltteok",
+    "07",
+    "Meoru Chaltteok",
+    "08",
+    "Red Bean Chaltteok"
+   ],
+   "md": "lines/cb/LINE.md",
+   "data": "lines/cb/data.json",
+   "board": "lines/cb/BOARD.webp",
+   "preview": "lines/cb/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#FFF1F1",
+    "#FBE6ED",
+    "#E0E1E6",
+    "#161616"
+   ],
+   "counts": {
+    "shades": 8,
+    "layouts": 3,
+    "elements": 14,
+    "svg": 8,
+    "templates": 2
+   },
+   "templates": [
+    "lines/cb/templates/feed_4x5.html",
+    "lines/cb/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "dc",
+   "name": "BBIA Ready To Wear Downy Cheek",
+   "product_type": "cream blush (compact)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Ready To Wear Downy Cheek (phấn má kem compact trong) màu core 01–05 hoặc hệ thống chung của dòng; màu 06–14 thuộc edition thì đọc thêm collection tương ứng (Classy, Hearting, Taro, Choco, Watercolor, Apple).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "dc_classy",
+    "ed_choco",
+    "ed_hearting",
+    "ed_taro",
+    "ed_watercolor",
+    "og_apple"
+   ],
+   "shades": [
+    [
+     "01",
+     "Downy Pink",
+     ""
+    ],
+    [
+     "02",
+     "Downy Peach",
+     ""
+    ],
+    [
+     "03",
+     "Downy Apricot",
+     ""
+    ],
+    [
+     "04",
+     "Downy Lavender",
+     ""
+    ],
+    [
+     "05",
+     "Downy Coral",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Ready To Wear Downy Cheek",
+    "dc",
+    "BBIA Ready To Wear Downy Cheek",
+    "Ready To Wear Downy Cheek",
+    "Ready to Wear Downy Cheek",
+    "RTW Downy Cheek",
+    "rtw downy cheek",
+    "Downy Cheek",
+    "downy cheek",
+    "DownyCheek",
+    "Downey Cheek",
+    "má kem BBIA",
+    "phấn má kem BBIA",
+    "phấn má kem Downy Cheek",
+    "má hồng kem Ready To Wear",
+    "RTW다우니치크",
+    "다우니 치크",
+    "다우니치크",
+    "DC",
+    "01 Downy Pink",
+    "02 Downy Peach",
+    "03 Downy Apricot",
+    "04 Downy Lavender",
+    "05 Downy Coral",
+    "Downy Pink",
+    "Downy Peach",
+    "Downy Apricot",
+    "Downy Lavender",
+    "Downy Coral",
+    "#01 DOWNY PINK",
+    "#05 DOWNY CORAL",
+    "Hồng phấn",
+    "Đào tươi",
+    "Mơ chín",
+    "Oải hương",
+    "San hô",
+    "Hồng sữa",
+    "Hồng đào",
+    "Cam sữa",
+    "Tím lavender",
+    "Cam san hô sữa",
+    "다우니핑크",
+    "다우니피치",
+    "다우니애프리콧",
+    "다우니라벤더",
+    "다우니코랄",
+    "01",
+    "Downy Pink",
+    "02",
+    "Downy Peach",
+    "03",
+    "Downy Apricot",
+    "04",
+    "Downy Lavender",
+    "05",
+    "Downy Coral"
+   ],
+   "md": "lines/dc/LINE.md",
+   "data": "lines/dc/data.json",
+   "board": "lines/dc/BOARD.webp",
+   "preview": "lines/dc/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#F6F6F6",
+    "#303030",
+    "#000000",
+    "#838383"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 2,
+    "elements": 9,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "lines/dc/templates/feed_4x5.html",
+    "lines/dc/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ecpb",
+   "name": "BBIA Eye & Cheek Primer Balm",
+   "product_type": "eye & cheek primer balm (cream balm in jar)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Eye & Cheek Primer Balm (balm lót màu mắt và má, hũ tròn nắp nhung) màu 01–07; dòng chưa có edition nào.",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Pure Balm",
+     ""
+    ],
+    [
+     "02",
+     "Grace Balm",
+     ""
+    ],
+    [
+     "03",
+     "Moody Balm",
+     ""
+    ],
+    [
+     "04",
+     "Innocent Balm",
+     ""
+    ],
+    [
+     "05",
+     "Mystic Balm",
+     ""
+    ],
+    [
+     "06",
+     "Fresh Balm",
+     ""
+    ],
+    [
+     "07",
+     "Soft Balm",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Eye & Cheek Primer Balm",
+    "ecpb",
+    "BBIA Eye & Cheek Primer Balm",
+    "Eye & Cheek Primer Balm",
+    "Eye and Cheek Primer Balm",
+    "Eye Cheek Primer Balm",
+    "Primer Balm",
+    "primer balm",
+    "balm mắt má",
+    "balm lót mắt má",
+    "sáp lót mắt má BBIA",
+    "kem mắt má BBIA",
+    "hũ balm mắt má",
+    "삐아 프라이머 밤",
+    "프라이머 밤",
+    "ECPB",
+    "ecpb",
+    "eye cheek balm",
+    "eye & cheek balm",
+    "01 Pure Balm",
+    "02 Grace Balm",
+    "03 Moody Balm",
+    "04 Innocent Balm",
+    "05 Mystic Balm",
+    "06 Fresh Balm",
+    "07 Soft Balm",
+    "Pure Balm",
+    "Grace Balm",
+    "Moody Balm",
+    "Innocent Balm",
+    "Mystic Balm",
+    "Fresh Balm",
+    "Soft Balm",
+    "Be trong trẻo",
+    "Be latte dịu nhẹ",
+    "Nâu be trầm",
+    "Be hồng rose",
+    "Hồng dusty",
+    "Đỏ san hô",
+    "Be đào",
+    "PRIMER FIT",
+    "ONE-COLOR MOOD",
+    "SOFT BLENDING",
+    "01",
+    "Pure Balm",
+    "02",
+    "Grace Balm",
+    "03",
+    "Moody Balm",
+    "04",
+    "Innocent Balm",
+    "05",
+    "Mystic Balm",
+    "06",
+    "Fresh Balm",
+    "07",
+    "Soft Balm"
+   ],
+   "md": "lines/ecpb/LINE.md",
+   "data": "lines/ecpb/data.json",
+   "board": "lines/ecpb/BOARD.webp",
+   "preview": "lines/ecpb/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F2FAFD",
+    "#FFFFFF",
+    "#FDE1DD",
+    "#FFF5F3",
+    "#FAFFFF"
+   ],
+   "counts": {
+    "shades": 7,
+    "layouts": 3,
+    "elements": 13,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/ecpb/templates/feed_4x5.html",
+    "lines/ecpb/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "eep",
+   "name": "BBIA Essential Eye Palette",
+   "product_type": "eye palette",
+   "use_when": "Thiết kế ảnh/video cho BBIA Essential Eye Palette (bảng mắt 10 ô): hệ thống chung của dòng cho cả 3 màu; màu 01/02 đọc thêm collection eep_ribbon, màu 03 Your Hearting đọc thêm collection Hearting Edition.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_hearting",
+    "eep_ribbon"
+   ],
+   "shades": [
+    [
+     "01",
+     "Your Mauve",
+     ""
+    ],
+    [
+     "02",
+     "Your Peach",
+     ""
+    ],
+    [
+     "03",
+     "Your Hearting",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Essential Eye Palette",
+    "eep",
+    "BBIA Essential Eye Palette",
+    "Essential Eye Palette",
+    "essential palette",
+    "essential eye",
+    "EEP",
+    "eep",
+    "bảng mắt BBIA Essential",
+    "bảng phấn mắt BBIA Essential",
+    "phấn mắt BBIA 10 ô",
+    "bảng mắt 10 ô BBIA",
+    "BBIA essential eyepalette",
+    "BBIA Esential Eye Palette",
+    "에센셜 아이팔레트",
+    "삐아 에센셜 아이 팔레트",
+    "01",
+    "Your Mauve",
+    "01 Your Mauve",
+    "your mauve",
+    "02",
+    "Your Peach",
+    "02 Your Peach",
+    "your peach",
+    "03",
+    "Blanc",
+    "Tulle",
+    "Toe Shoes",
+    "Chiffon",
+    "Tutu",
+    "Leotard",
+    "01",
+    "Your Mauve",
+    "02",
+    "Your Peach",
+    "03",
+    "Your Hearting"
+   ],
+   "md": "lines/eep/LINE.md",
+   "data": "lines/eep/data.json",
+   "board": "lines/eep/BOARD.webp",
+   "preview": "lines/eep/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FEFEFE",
+    "#F7E7EA",
+    "#F5DCE2",
+    "#F4DBE1",
+    "#F3F3F3"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 3,
+    "elements": 11,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/eep/templates/feed_4x5.html",
+    "lines/eep/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "egc",
+   "name": "BBIA Eau Glow Cushion",
+   "product_type": "cushion foundation (semi-glow)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Eau Glow Cushion 15g (cushion căng bóng, vỏ bạc), màu 17 Fair / 21 Light / 23 Natural; bản Mini 4g dùng unit egcm, bộ Eau Edition nhiều dòng dùng ed_eau.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_eau"
+   ],
+   "shades": [
+    [
+     "17",
+     "Fair",
+     ""
+    ],
+    [
+     "21",
+     "Light",
+     ""
+    ],
+    [
+     "23",
+     "Natural",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Eau Glow Cushion",
+    "egc",
+    "BBIA Eau Glow Cushion",
+    "Eau Glow Cushion",
+    "Eau Glow",
+    "eau glow cushion",
+    "eauglow",
+    "eau-glow",
+    "o glow cushion",
+    "ô glow",
+    "Cushion Eau Glow",
+    "BBIA cushion bóng",
+    "phấn nước BBIA",
+    "phấn nước căng bóng BBIA",
+    "cushion căng bóng BBIA",
+    "cushion BBIA vỏ bạc",
+    "BBIA Eau Edition cushion",
+    "Eau Edition",
+    "17",
+    "17 Fair",
+    "Fair",
+    "No.17 Pink Beige",
+    "21",
+    "21 Light",
+    "Light",
+    "No. 21 Beige",
+    "23",
+    "23 Natural",
+    "Natural",
+    "No. 23 Medium Beige",
+    "egc",
+    "17",
+    "Fair",
+    "21",
+    "Light",
+    "23",
+    "Natural"
+   ],
+   "md": "lines/egc/LINE.md",
+   "data": "lines/egc/data.json",
+   "board": "lines/egc/BOARD.webp",
+   "preview": "lines/egc/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#F0F0F0",
+    "#313234",
+    "#000000",
+    "#404040"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 3,
+    "elements": 7,
+    "svg": 8,
+    "templates": 2
+   },
+   "templates": [
+    "lines/egc/templates/feed_4x5.html",
+    "lines/egc/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "egcm",
+   "name": "BBIA Eau Glow Cushion Mini",
+   "product_type": "cushion foundation mini (4g)",
+   "use_when": "Thiết kế cho BBIA Eau Glow Cushion Mini 4g (cushion mini bỏ túi, dùng thử/du lịch): đọc unit egc trước, unit này chỉ thêm nhãn MINI, MINI SIZE và so sánh 15g / 4g.",
+   "extends": "egc",
+   "lines": [],
+   "collections": [
+    "ed_eau"
+   ],
+   "shades": [
+    [
+     "17",
+     "Fair",
+     ""
+    ],
+    [
+     "21",
+     "Light",
+     ""
+    ],
+    [
+     "23",
+     "Natural",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Eau Glow Cushion Mini",
+    "egcm",
+    "BBIA Eau Glow Cushion Mini",
+    "Eau Glow Cushion Mini",
+    "Eau Glow Mini",
+    "eau glow mini",
+    "cushion mini BBIA",
+    "phấn nước mini BBIA",
+    "cushion mini",
+    "mini cushion 4g",
+    "Mini cushion 4g",
+    "4g",
+    "egc mini",
+    "egcm",
+    "MINI",
+    "MINI SIZE",
+    "17",
+    "17 Fair",
+    "Fair",
+    "21",
+    "21 Light",
+    "Light",
+    "23",
+    "23 Natural",
+    "Natural",
+    "17",
+    "Fair",
+    "21",
+    "Light",
+    "23",
+    "Natural"
+   ],
+   "md": "lines/egcm/LINE.md",
+   "data": "lines/egcm/data.json",
+   "board": "lines/egcm/BOARD.webp",
+   "preview": "lines/egcm/templates/feed_4x5.webp",
+   "palette_top": [
+    "#B5C5D5",
+    "#F5F8FD",
+    "#ECE8E5",
+    "#F8F8F8",
+    "#313131"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 2,
+    "elements": 4,
+    "svg": 3,
+    "templates": 1
+   },
+   "templates": [
+    "lines/egcm/templates/feed_4x5.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "emc",
+   "name": "BBIA Eau Matte Cushion",
+   "product_type": "cushion foundation (matte)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Eau Matte Cushion 15g (cushion lì, vỏ đen gương), màu 17 Fair / 21 Light / 23 Natural; bộ Eau Edition nhiều dòng dùng ed_eau.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_eau"
+   ],
+   "shades": [
+    [
+     "17",
+     "Fair",
+     ""
+    ],
+    [
+     "21",
+     "Light",
+     ""
+    ],
+    [
+     "23",
+     "Natural",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Eau Matte Cushion",
+    "emc",
+    "BBIA Eau Matte Cushion",
+    "Eau Matte Cushion",
+    "Eau Matte",
+    "eau matte cushion",
+    "eaumatte",
+    "eau-matte",
+    "o matte cushion",
+    "ô matte",
+    "오 매트 쿠션",
+    "Cushion Eau Matte",
+    "phấn nước lì BBIA",
+    "cushion lì BBIA",
+    "cushion matte BBIA",
+    "cushion vỏ đen BBIA",
+    "BBIA Eau Edition cushion matte",
+    "Eau Edition",
+    "17",
+    "17 Fair",
+    "Fair",
+    "21",
+    "21 Light",
+    "Light",
+    "23",
+    "23 Natural",
+    "Natural",
+    "emc",
+    "17",
+    "Fair",
+    "21",
+    "Light",
+    "23",
+    "Natural"
+   ],
+   "md": "lines/emc/LINE.md",
+   "data": "lines/emc/data.json",
+   "board": "lines/emc/BOARD.webp",
+   "preview": "lines/emc/templates/feed_4x5.webp",
+   "palette_top": [
+    "#303030",
+    "#A9B6C1",
+    "#BCC5CE",
+    "#FFFFFF",
+    "#FAFAFA"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 3,
+    "elements": 8,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/emc/templates/feed_4x5.html",
+    "lines/emc/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "epp",
+   "name": "BBIA Eau Powder Pact",
+   "product_type": "pressed setting / tone-correcting powder",
+   "use_when": "Thiết kế ảnh/video cho BBIA Eau Powder Pact 9g (phấn phủ hiệu chỉnh tông, compact viền đen), màu 01 Pure White / 02 Cool Blue / 03 Blossom Pink / 04 Lavender Purple; catalog xếp vào core, không thuộc Eau Edition dù dùng chung look họ Eau.",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Pure White",
+     ""
+    ],
+    [
+     "02",
+     "Cool Blue",
+     ""
+    ],
+    [
+     "03",
+     "Blossom Pink",
+     ""
+    ],
+    [
+     "04",
+     "Lavender Purple",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Eau Powder Pact",
+    "epp",
+    "BBIA Eau Powder Pact",
+    "Eau Powder Pact",
+    "Eau Powder",
+    "eau powder pact",
+    "eaupowder",
+    "eau-powder",
+    "o powder pact",
+    "phấn phủ BBIA",
+    "phấn phủ nén BBIA",
+    "phấn phủ hiệu chỉnh tông da",
+    "phấn phủ màu BBIA",
+    "powder pact BBIA",
+    "Color filter",
+    "Eau Base line",
+    "01",
+    "01 Pure White",
+    "Pure White",
+    "02",
+    "02 Cool Blue",
+    "Cool Blue",
+    "03",
+    "03 Blossom Pink",
+    "Blossom Pink",
+    "04",
+    "04 Lavender Purple",
+    "Lavender Purple",
+    "epp",
+    "01",
+    "Pure White",
+    "02",
+    "Cool Blue",
+    "03",
+    "Blossom Pink",
+    "04",
+    "Lavender Purple"
+   ],
+   "md": "lines/epp/LINE.md",
+   "data": "lines/epp/data.json",
+   "board": "lines/epp/BOARD.webp",
+   "preview": "lines/epp/templates/feed_4x5.webp",
+   "palette_top": [
+    "#C5D1DC",
+    "#DCE3EB",
+    "#D0DAE4",
+    "#A3AAB0",
+    "#FFFFFF"
+   ],
+   "counts": {
+    "shades": 4,
+    "layouts": 2,
+    "elements": 8,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/epp/templates/feed_4x5.html",
+    "lines/epp/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "esc",
+   "name": "BBIA Eau Stay Concealer",
+   "product_type": "concealer (2-in-1, tube with spatula applicator)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Eau Stay Concealer 8.5g (kem che khuyết điểm 2 trong 1, thân trắng đầu spatula), màu 00 Milk / 17 Fair / 19 Porcelain / 21 Light / 22 Beige / 23 Natural; bộ Eau Edition nhiều dòng dùng ed_eau.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_eau"
+   ],
+   "shades": [
+    [
+     "00",
+     "Milk",
+     ""
+    ],
+    [
+     "17",
+     "Fair",
+     ""
+    ],
+    [
+     "19",
+     "Porcelain",
+     ""
+    ],
+    [
+     "21",
+     "Light",
+     ""
+    ],
+    [
+     "22",
+     "Beige",
+     ""
+    ],
+    [
+     "23",
+     "Natural",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Eau Stay Concealer",
+    "esc",
+    "BBIA Eau Stay Concealer",
+    "Eau Stay Concealer",
+    "Eau Stay",
+    "eau stay concealer",
+    "eaustay",
+    "eau-stay",
+    "o stay concealer",
+    "kem che khuyết điểm BBIA",
+    "che khuyết điểm BBIA",
+    "concealer BBIA",
+    "kem che khuyết điểm 2 trong 1",
+    "spatula concealer",
+    "Conceal-foundation",
+    "Foundation substitute",
+    "BBIA Eau Edition concealer",
+    "Eau Edition",
+    "00",
+    "00 Milk",
+    "Milk",
+    "#00 Milk",
+    "No. 00",
+    "17",
+    "17 Fair",
+    "Fair",
+    "19",
+    "19 Porcelain",
+    "Porcelain",
+    "#19 Porcelain",
+    "21",
+    "21 Light",
+    "Light",
+    "22",
+    "22 Beige",
+    "Beige",
+    "#22 Beige",
+    "23",
+    "23 Natural",
+    "Natural",
+    "No. 23",
+    "esc",
+    "00",
+    "Milk",
+    "17",
+    "Fair",
+    "19",
+    "Porcelain",
+    "21",
+    "Light",
+    "22",
+    "Beige",
+    "23",
+    "Natural"
+   ],
+   "md": "lines/esc/LINE.md",
+   "data": "lines/esc/data.json",
+   "board": "lines/esc/BOARD.webp",
+   "preview": "lines/esc/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#DADADA",
+    "#F5F5F5",
+    "#313234",
+    "#282828"
+   ],
+   "counts": {
+    "shades": 6,
+    "layouts": 2,
+    "elements": 6,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/esc/templates/feed_4x5.html",
+    "lines/esc/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "gt",
+   "name": "BBIA Glow Tint",
+   "product_type": "gloss lip tint (square glass bottle, rose cylindrical cap, 4g)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Glow Tint bản core (00–05, 11–13, 22, 28–30); MLBB/Choco/Watercolor Edition và Global Version dùng unit edition riêng.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_choco",
+    "ed_mlbb",
+    "ed_watercolor",
+    "gt_global"
+   ],
+   "shades": [
+    [
+     "00",
+     "Rosy",
+     ""
+    ],
+    [
+     "01",
+     "Chai",
+     ""
+    ],
+    [
+     "02",
+     "Vintage",
+     ""
+    ],
+    [
+     "03",
+     "Mauve",
+     ""
+    ],
+    [
+     "04",
+     "Cinnamon",
+     ""
+    ],
+    [
+     "05",
+     "Vin Chaud",
+     ""
+    ],
+    [
+     "11",
+     "Nudy",
+     ""
+    ],
+    [
+     "12",
+     "Coco",
+     ""
+    ],
+    [
+     "13",
+     "Maroon",
+     ""
+    ],
+    [
+     "22",
+     "Blush",
+     ""
+    ],
+    [
+     "28",
+     "Chilling",
+     ""
+    ],
+    [
+     "29",
+     "Dreamy",
+     ""
+    ],
+    [
+     "30",
+     "Cozy",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Glow Tint",
+    "gt",
+    "BBIA Glow Tint",
+    "Glow Tint",
+    "GLOW TINT",
+    "GlOW Tint",
+    "glowtint",
+    "glow tint BBIA",
+    "son tint bóng BBIA",
+    "son bóng BBIA Glow",
+    "BBIA Glow",
+    "New Glow",
+    "NEW GLOW",
+    "The New Glow",
+    "New Glow Tint",
+    "2025 New Glow Tint",
+    "Water Gloss",
+    "Water Ink Tint",
+    "Daily Glow",
+    "#DAILY GLOW",
+    "Glow Tint NEW 3 Colors",
+    "Glow Tint 3 màu mới",
+    "BBIA Glow Series",
+    "Glo Tint",
+    "Glow Tin",
+    "Glowtint BBIA",
+    "BBIA GT",
+    "GT",
+    "00 Rosy",
+    "01 Chai",
+    "02 Vintage",
+    "03 Mauve",
+    "04 Cinnamon",
+    "05 Vin Chaud",
+    "11 Nudy",
+    "12 Coco",
+    "13 Maroon",
+    "22 Blush",
+    "28 Chilling",
+    "29 Dreamy",
+    "30 Cozy",
+    "Rosy",
+    "Chai",
+    "Vintage",
+    "Mauve",
+    "Cinnamon",
+    "Vin Chaud",
+    "Nudy",
+    "Coco",
+    "Maroon",
+    "Blush",
+    "Chilling",
+    "Dreamy",
+    "Cozy",
+    "28 Chilling Bottle",
+    "29 Dreamy Bottle",
+    "30 Cozy Bottle",
+    "#11 Nudy Bottles",
+    "#00 Rosy Bottle",
+    "00",
+    "Rosy",
+    "01",
+    "Chai",
+    "02",
+    "Vintage",
+    "03",
+    "Mauve",
+    "04",
+    "Cinnamon",
+    "05",
+    "Vin Chaud",
+    "11",
+    "Nudy",
+    "12",
+    "Coco",
+    "13",
+    "Maroon",
+    "22",
+    "Blush",
+    "28",
+    "Chilling",
+    "29",
+    "Dreamy",
+    "30",
+    "Cozy"
+   ],
+   "md": "lines/gt/LINE.md",
+   "data": "lines/gt/data.json",
+   "board": "lines/gt/BOARD.webp",
+   "preview": "lines/gt/templates/feed_4x5.webp",
+   "palette_top": [
+    "#C1848A",
+    "#DBA5A6",
+    "#F4CCCB",
+    "#FDF1F0",
+    "#FCDFDF"
+   ],
+   "counts": {
+    "shades": 13,
+    "layouts": 5,
+    "elements": 12,
+    "svg": 9,
+    "templates": 2
+   },
+   "templates": [
+    "lines/gt/templates/feed_4x5.html",
+    "lines/gt/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lage",
+   "name": "BBIA Last Auto Gel Eyeliner",
+   "product_type": "gel eyeliner pencil",
+   "use_when": "Thiết kế ảnh/video cho BBIA Last Auto Gel Eyeliner bản core (01 Noir … 15 Salmon Beige, gồm 10 Wedding Peach) — hệ studio sáng + chiến dịch 'Cat or Rabbit? CABBIT?'. Edition riêng: Cool Nude → ed_cool_nude, AI → ed_ai, Watercolor → ed_watercolor, Cafe;in → og_cafe_in; bản Slim → lages.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_ai",
+    "ed_cool_nude",
+    "ed_watercolor",
+    "og_cafe_in"
+   ],
+   "shades": [
+    [
+     "01",
+     "Noir",
+     ""
+    ],
+    [
+     "02",
+     "Jazz",
+     ""
+    ],
+    [
+     "03",
+     "Rose Brown",
+     ""
+    ],
+    [
+     "04",
+     "Mellow Brown",
+     ""
+    ],
+    [
+     "05",
+     "Soul Brown",
+     ""
+    ],
+    [
+     "06",
+     "Choco Mousse",
+     ""
+    ],
+    [
+     "07",
+     "Rose Burn",
+     ""
+    ],
+    [
+     "08",
+     "Angel",
+     ""
+    ],
+    [
+     "09",
+     "Rose Gold",
+     ""
+    ],
+    [
+     "10",
+     "Wedding Peach",
+     ""
+    ],
+    [
+     "11",
+     "Linen Beige",
+     ""
+    ],
+    [
+     "12",
+     "Cream Beige",
+     ""
+    ],
+    [
+     "13",
+     "Peanut Beige",
+     ""
+    ],
+    [
+     "14",
+     "Almond Beige",
+     ""
+    ],
+    [
+     "15",
+     "Salmon Beige",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Last Auto Gel Eyeliner",
+    "lage",
+    "BBIA Last Auto Gel Eyeliner",
+    "Last Auto Gel Eyeliner",
+    "Auto Gel Eyeliner",
+    "gel eyeliner BBIA",
+    "kẻ mắt gel BBIA",
+    "chì kẻ mắt gel BBIA",
+    "kẻ mắt dạng gel",
+    "LAGE",
+    "last gel eyeliner",
+    "auto gel liner",
+    "BBIA eyeliner",
+    "Cat or Rabbit",
+    "CABBIT",
+    "CABBIT?",
+    "mắt mèo hay mắt thỏ",
+    "라스트 오토 젤 아이라이너",
+    "삐아 젤 아이라이너",
+    "01 Noir",
+    "02 Jazz",
+    "03 Rose Brown",
+    "04 Mellow Brown",
+    "05 Soul Brown",
+    "06 Choco Mousse",
+    "07 Rose Burn",
+    "08 Angel",
+    "09 Rose Gold",
+    "10 Wedding Peach",
+    "11 Linen Beige",
+    "12 Cream Beige",
+    "13 Peanut Beige",
+    "14 Almond Beige",
+    "15 Salmon Beige",
+    "noir",
+    "jazz",
+    "wedding peach",
+    "linen beige",
+    "salmon beige",
+    "01",
+    "Noir",
+    "02",
+    "Jazz",
+    "03",
+    "Rose Brown",
+    "04",
+    "Mellow Brown",
+    "05",
+    "Soul Brown",
+    "06",
+    "Choco Mousse",
+    "07",
+    "Rose Burn",
+    "08",
+    "Angel",
+    "09",
+    "Rose Gold",
+    "10",
+    "Wedding Peach",
+    "11",
+    "Linen Beige",
+    "12",
+    "Cream Beige",
+    "13",
+    "Peanut Beige",
+    "14",
+    "Almond Beige",
+    "15",
+    "Salmon Beige"
+   ],
+   "md": "lines/lage/LINE.md",
+   "data": "lines/lage/data.json",
+   "board": "lines/lage/BOARD.webp",
+   "preview": "lines/lage/templates/feed_4x5.webp",
+   "palette_top": [
+    "#AC8482",
+    "#F9F9F9",
+    "#F6F6F6",
+    "#AFB2C3",
+    "#F3F3F5"
+   ],
+   "counts": {
+    "shades": 15,
+    "layouts": 3,
+    "elements": 14,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lage/templates/feed_4x5.html",
+    "lines/lage/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lages",
+   "name": "BBIA Last Auto Gel Eyeliner Slim",
+   "product_type": "slim gel eyeliner pencil",
+   "use_when": "Thiết kế ảnh/video cho BBIA Last Auto Gel Eyeliner Slim (đầu 2 mm, 0.1g; S1 Noir S … S5 Soul Brown S) — hệ 2025 đen/trắng có vệt sáng, điểm nhấn đỏ #AB2D30, trang COLOR LINE UP. Bản thường xem lage.",
+   "extends": "lage",
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "S1",
+     "Noir S",
+     ""
+    ],
+    [
+     "S2",
+     "Jazz S",
+     ""
+    ],
+    [
+     "S3",
+     "Mute Brown S",
+     ""
+    ],
+    [
+     "S4",
+     "Chocolat Bonbon S",
+     ""
+    ],
+    [
+     "S5",
+     "Soul Brown S",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Last Auto Gel Eyeliner Slim",
+    "lages",
+    "BBIA Last Auto Gel Eyeliner Slim",
+    "Last Auto Gel Eyeliner Slim",
+    "Gel Eyeliner Slim",
+    "NEW Gel Eyeliner Slim",
+    "Auto Gel Eyeliner Slim",
+    "gel eyeliner slim BBIA",
+    "kẻ mắt gel slim",
+    "chì kẻ mắt slim BBIA",
+    "kẻ mắt siêu mảnh BBIA",
+    "LAGES",
+    "slim liner BBIA",
+    "S1 Noir S",
+    "S2 Jazz S",
+    "S3 Mute Brown S",
+    "S4 Chocolat Bonbon S",
+    "S5 Soul Brown S",
+    "S1 Deep Black",
+    "S2 Deep Brown",
+    "S3 Soft Ash Brown",
+    "S4 Chocolate Brown",
+    "S5 Soft Shade Brown",
+    "noir s",
+    "jazz s",
+    "chocolat bonbon",
+    "S1",
+    "Noir S",
+    "S2",
+    "Jazz S",
+    "S3",
+    "Mute Brown S",
+    "S4",
+    "Chocolat Bonbon S",
+    "S5",
+    "Soul Brown S"
+   ],
+   "md": "lines/lages/LINE.md",
+   "data": "lines/lages/data.json",
+   "board": "lines/lages/BOARD.webp",
+   "preview": "lines/lages/templates/feed_4x5.webp",
+   "palette_top": [
+    "#1F1F1F",
+    "#E2E2E2",
+    "#F7F7F7",
+    "#AB2D30",
+    "#303030"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 3,
+    "elements": 8,
+    "svg": 9,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lages/templates/feed_4x5.html",
+    "lines/lages/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lb",
+   "name": "BBIA Last Blush",
+   "product_type": "powder blush / highlighter / contour (compact)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Last Blush (phấn má nén trong compact tròn trắng, 15 màu gồm phấn bắt sáng 01, má hồng 02–11 và tạo khối 12–15); nếu nội dung nói về việc đổi mới bao bì/bảng màu (RENEWAL) thì đọc thêm collection Re-new Version.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "lb_renew"
+   ],
+   "shades": [
+    [
+     "01",
+     "Forget Me Not",
+     ""
+    ],
+    [
+     "02",
+     "Camellia",
+     ""
+    ],
+    [
+     "03",
+     "Pink Mully",
+     ""
+    ],
+    [
+     "04",
+     "Mute Dahlia",
+     ""
+    ],
+    [
+     "05",
+     "Lavender",
+     ""
+    ],
+    [
+     "06",
+     "Sweet Pea",
+     ""
+    ],
+    [
+     "07",
+     "Lisianthus",
+     ""
+    ],
+    [
+     "08",
+     "Fionia",
+     ""
+    ],
+    [
+     "09",
+     "Cherish",
+     ""
+    ],
+    [
+     "10",
+     "Juliet Rose",
+     ""
+    ],
+    [
+     "11",
+     "Lily Coral",
+     ""
+    ],
+    [
+     "12",
+     "Grayish",
+     ""
+    ],
+    [
+     "13",
+     "Toffee",
+     ""
+    ],
+    [
+     "14",
+     "Cappuccino",
+     ""
+    ],
+    [
+     "15",
+     "Cinnamon Rose",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Last Blush",
+    "lb",
+    "BBIA Last Blush",
+    "Last Blush",
+    "last blush",
+    "LastBlush",
+    "LAST BLUSH",
+    "Last Blusher",
+    "BBIA Last Blusher",
+    "phấn má Last Blush",
+    "phấn má BBIA",
+    "phấn má hồng BBIA",
+    "má hồng Last Blush",
+    "má phấn BBIA",
+    "phấn tạo khối BBIA",
+    "phấn bắt sáng BBIA",
+    "highlight Last Blush",
+    "contour Last Blush",
+    "Love in Bloom",
+    "LB",
+    "01 Forget Me Not",
+    "02 Camellia",
+    "03 Pink Mully",
+    "04 Mute Dahlia",
+    "05 Lavender",
+    "06 Sweet Pea",
+    "07 Lisianthus",
+    "08 Fionia",
+    "09 Cherish",
+    "10 Juliet Rose",
+    "11 Lily Coral",
+    "12 Grayish",
+    "13 Toffee",
+    "14 Cappuccino",
+    "15 Cinnamon Rose",
+    "Forget Me Not",
+    "Camellia",
+    "Pink Mully",
+    "Mute Dahlia",
+    "Lavender",
+    "Sweet Pea",
+    "Lisianthus",
+    "Fionia",
+    "Cherish",
+    "Juliet Rose",
+    "Lily Coral",
+    "Grayish",
+    "Toffee",
+    "Cappuccino",
+    "Cinnamon Rose",
+    "01 FORGET ME NOT",
+    "02 CAMELLIA",
+    "01",
+    "Forget Me Not",
+    "02",
+    "Camellia",
+    "03",
+    "Pink Mully",
+    "04",
+    "Mute Dahlia",
+    "05",
+    "Lavender",
+    "06",
+    "Sweet Pea",
+    "07",
+    "Lisianthus",
+    "08",
+    "Fionia",
+    "09",
+    "Cherish",
+    "10",
+    "Juliet Rose",
+    "11",
+    "Lily Coral",
+    "12",
+    "Grayish",
+    "13",
+    "Toffee",
+    "14",
+    "Cappuccino",
+    "15",
+    "Cinnamon Rose"
+   ],
+   "md": "lines/lb/LINE.md",
+   "data": "lines/lb/data.json",
+   "board": "lines/lb/BOARD.webp",
+   "preview": "lines/lb/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#EBEBE9",
+    "#E7ECF6",
+    "#C9E5F4",
+    "#F77BA3"
+   ],
+   "counts": {
+    "shades": 15,
+    "layouts": 4,
+    "elements": 10,
+    "svg": 8,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lb/templates/feed_4x5.html",
+    "lines/lb/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lcpe",
+   "name": "BBIA Last Contour Pen Eyeliner",
+   "product_type": "aegyo-sal contour pen (bút kẻ bọng mắt)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Last Contour Pen Eyeliner (bút kẻ bóng bọng mắt màu 01 Cafe Au Lait) theo hệ 'Aegyo Series 2 / Milk Aegyo' 2022, cùng hệ với Last Powder Pencil nhưng icon cà phê và chữ 'transparent color'.",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Cafe Au Lait",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Last Contour Pen Eyeliner",
+    "lcpe",
+    "BBIA Last Contour Pen Eyeliner",
+    "Last Contour Pen Eyeliner",
+    "Last Contour Pen",
+    "Contour Pen Eyeliner",
+    "contour pen BBIA",
+    "LCPE",
+    "bút kẻ bọng mắt BBIA",
+    "bút tạo khối bọng mắt BBIA",
+    "bút đổ bóng bọng mắt BBIA",
+    "kẻ bóng aegyo-sal BBIA",
+    "Milk Aegyo",
+    "Milk Aekyo",
+    "Aegyo Series 2",
+    "AEKYO-SAL SHADOW",
+    "MELLOW EYELINE",
+    "라스트 컨투어 펜 아이라이너",
+    "삐아 라스트 컨투어 펜 아이라이너",
+    "01",
+    "Cafe Au Lait",
+    "01 Cafe Au Lait",
+    "Café au lait",
+    "cafe au lait",
+    "Màu nâu sữa nhạt",
+    "last contour pen eye liner",
+    "contour pen eyeliner bbia",
+    "01",
+    "Cafe Au Lait"
+   ],
+   "md": "lines/lcpe/LINE.md",
+   "data": "lines/lcpe/data.json",
+   "board": "lines/lcpe/BOARD.webp",
+   "preview": "lines/lcpe/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FF77B8",
+    "#8EC5E4",
+    "#F9D375",
+    "#22DD7A",
+    "#B08460"
+   ],
+   "counts": {
+    "shades": 1,
+    "layouts": 3,
+    "elements": 15,
+    "svg": 4,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lcpe/templates/feed_4x5.html",
+    "lines/lcpe/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lcs",
+   "name": "BBIA Last Contour Stick",
+   "product_type": "contour & highlight dual stick",
+   "use_when": "Thiết kế ảnh/video cho BBIA Last Contour Stick 1.2g (bút tạo khối và bắt sáng 2 đầu), màu 01 Warm Detail / 02 Cool Detail. Cả 2 màu trong catalog thuộc AI Edition: phần riêng của edition (copy 'AI filter', huy hiệu) xem collection AI Edition của nhóm BC2.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_ai"
+   ],
+   "shades": [
+    [
+     "01",
+     "Warm Detail",
+     ""
+    ],
+    [
+     "02",
+     "Cool Detail",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Last Contour Stick",
+    "lcs",
+    "BBIA Last Contour Stick",
+    "Last Contour Stick",
+    "last contour stick",
+    "lastcontour",
+    "contour stick BBIA",
+    "bút tạo khối BBIA",
+    "bút tạo khối và bắt sáng",
+    "bút tạo khối 2 đầu",
+    "tạo khối bắt sáng BBIA",
+    "shading highlighter stick",
+    "AI Dual Stick",
+    "dual stick",
+    "Last Contour",
+    "BBIA AI Edition contour",
+    "AI Edition",
+    "01",
+    "01 Warm Detail",
+    "Warm Detail",
+    "#01 Warm Detail",
+    "02",
+    "02 Cool Detail",
+    "Cool Detail",
+    "#02 Cool Detail",
+    "lcs",
+    "01",
+    "Warm Detail",
+    "02",
+    "Cool Detail"
+   ],
+   "md": "lines/lcs/LINE.md",
+   "data": "lines/lcs/data.json",
+   "board": "lines/lcs/BOARD.webp",
+   "preview": "lines/lcs/templates/feed_4x5.webp",
+   "palette_top": [
+    "#42426E",
+    "#303030",
+    "#444444",
+    "#E3E4E8",
+    "#F1F1EF"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 2,
+    "elements": 7,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lcs/templates/feed_4x5.html",
+    "lines/lcs/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lep",
+   "name": "BBIA Last Eye Palette",
+   "product_type": "eye palette (eye–cheek–lip, 6 pans)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Last Eye Palette (bảng màu hình bảng vẽ, 6 ô mắt–má–môi) — hệ thống chung của dòng; 02/03 đọc thêm lep_ornament, 01 Choco Village và 04/05 Watercolor đọc thêm collection của chúng.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_choco",
+    "ed_watercolor",
+    "lep_ornament"
+   ],
+   "shades": [
+    [
+     "01",
+     "Choco Village",
+     ""
+    ],
+    [
+     "02",
+     "Wish List",
+     ""
+    ],
+    [
+     "03",
+     "Bucket List",
+     ""
+    ],
+    [
+     "04",
+     "Glowing Drawing",
+     ""
+    ],
+    [
+     "05",
+     "Blooming Drawing",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Last Eye Palette",
+    "lep",
+    "BBIA Last Eye Palette",
+    "Last Eye Palette",
+    "last palette",
+    "last eye",
+    "LEP",
+    "lep",
+    "bảng màu BBIA Last",
+    "bảng mắt Last BBIA",
+    "bảng phấn mắt hình bảng vẽ",
+    "bảng màu mắt má môi BBIA",
+    "BBIA Last Eye Pallete",
+    "BBIA Last Eyepalette",
+    "삐아 라스트 아이 팔레트",
+    "라스트 아이팔레트",
+    "01",
+    "02",
+    "Wish List",
+    "02 Wish List",
+    "03",
+    "Bucket List",
+    "03 Bucket List",
+    "04",
+    "Glowing Drawing",
+    "04 Glowing Drawing",
+    "Glow Drawing",
+    "05",
+    "Blooming Drawing",
+    "05 Blooming Drawing",
+    "Vanilla",
+    "Cotton Candy",
+    "Caramel",
+    "Almond",
+    "Star Candy",
+    "Cocoa",
+    "Delight",
+    "Need",
+    "Gift",
+    "Love",
+    "Happiness",
+    "Glory",
+    "01",
+    "Choco Village",
+    "02",
+    "Wish List",
+    "03",
+    "Bucket List",
+    "04",
+    "Glowing Drawing",
+    "05",
+    "Blooming Drawing"
+   ],
+   "md": "lines/lep/LINE.md",
+   "data": "lines/lep/data.json",
+   "board": "lines/lep/BOARD.webp",
+   "preview": "lines/lep/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F8D4D4",
+    "#F6E2E3",
+    "#F1E7E8",
+    "#FFFFFF",
+    "#F4EFEC"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 3,
+    "elements": 8,
+    "svg": 8,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lep/templates/feed_4x5.html",
+    "lines/lep/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lob",
+   "name": "BBIA Lip Oil Balm",
+   "product_type": "son dưỡng dạng sáp (hũ 10g)",
+   "use_when": "Thiết kế ảnh/video cho sáp dưỡng môi BBIA Lip Oil Balm (hũ nâu mocha, 1 màu 01 Shea Butter): bài dưỡng môi, bước chuẩn bị trước son, mặt nạ môi ban đêm.",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Shea Butter",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Lip Oil Balm",
+    "lob",
+    "BBIA Lip Oil Balm",
+    "Lip Oil Balm",
+    "lip oil balm",
+    "LipOil Balm",
+    "Lip Oil Bam",
+    "sáp dưỡng môi BBIA",
+    "son dưỡng dạng sáp BBIA",
+    "hũ dưỡng môi BBIA",
+    "mặt nạ môi BBIA",
+    "립 오일 밤",
+    "삐아 립 오일 밤",
+    "lob",
+    "Bước đầu tiên cho đôi môi khỏe mạnh",
+    "01",
+    "Shea Butter",
+    "01 Shea Butter",
+    "01",
+    "Shea Butter"
+   ],
+   "md": "lines/lob/LINE.md",
+   "data": "lines/lob/data.json",
+   "board": "lines/lob/BOARD.webp",
+   "preview": "lines/lob/templates/feed_4x5.webp",
+   "palette_top": [
+    "#C0A695",
+    "#A88C7E",
+    "#846256",
+    "#F5E8E0",
+    "#E4C7B9"
+   ],
+   "counts": {
+    "shades": 1,
+    "layouts": 3,
+    "elements": 7,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lob/templates/feed_4x5.html",
+    "lines/lob/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "loe",
+   "name": "BBIA Lip Oil Essense",
+   "product_type": "tinh chất dưỡng môi (tuýp 8g)",
+   "use_when": "Thiết kế ảnh/video cho tinh chất dưỡng môi dạng tuýp BBIA Lip Oil Essense (bao bì ghi 'Lip Oil Essence'): 01 Butter Essence (không màu) và 02 Rose Essence (hồng nhẹ). Bản Apple Edition trong thư mục Extra không thuộc unit này.",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Butter Essence",
+     ""
+    ],
+    [
+     "02",
+     "Rose Essence",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Lip Oil Essense",
+    "loe",
+    "BBIA Lip Oil Essense",
+    "BBIA Lip Oil Essence",
+    "Lip Oil Essense",
+    "Lip Oil Essence",
+    "lip oil essence",
+    "LIP OIL ESSENCE",
+    "Lip Oil Esence",
+    "tinh chất dưỡng môi BBIA",
+    "tuýp dưỡng môi BBIA",
+    "dầu dưỡng môi BBIA",
+    "립 오일 에센스",
+    "삐아 립 오일 에센스",
+    "loe",
+    "Giàu dưỡng, nhẹ vương",
+    "01",
+    "Butter Essence",
+    "01 Butter Essence",
+    "Butter Escence",
+    "02",
+    "Rose Essence",
+    "02 Rose Essence",
+    "01",
+    "Butter Essence",
+    "02",
+    "Rose Essence"
+   ],
+   "md": "lines/loe/LINE.md",
+   "data": "lines/loe/data.json",
+   "board": "lines/loe/BOARD.webp",
+   "preview": "lines/loe/templates/feed_4x5.webp",
+   "palette_top": [
+    "#485A6C",
+    "#939DB4",
+    "#787E8B",
+    "#323E49",
+    "#070709"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 3,
+    "elements": 7,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/loe/templates/feed_4x5.html",
+    "lines/loe/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lpe",
+   "name": "BBIA Last Pen Eyeliner",
+   "product_type": "liquid pen eyeliner",
+   "use_when": "Thiết kế ảnh/video cho BBIA Last Pen Eyeliner (kẻ mắt nước dạng bút, 0.6g; 01 Sharpen Black, 02 Sharpen Brown, 03 Choco Brown) — hệ trắng/đen tối giản: thanh đen chữ trắng, số mảnh to, nét kẻ swoosh.",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Sharpen Black",
+     ""
+    ],
+    [
+     "02",
+     "Sharpen Brown",
+     ""
+    ],
+    [
+     "03",
+     "Choco Brown",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Last Pen Eyeliner",
+    "lpe",
+    "BBIA Last Pen Eyeliner",
+    "Last Pen Eyeliner",
+    "Pen Eyeliner BBIA",
+    "kẻ mắt nước BBIA",
+    "bút kẻ mắt BBIA",
+    "kẻ mắt dạng bút BBIA",
+    "LPE",
+    "last pen liner",
+    "BBIA pen liner",
+    "라스트 펜 아이라이너",
+    "01 Sharpen Black",
+    "02 Sharpen Brown",
+    "03 Choco Brown",
+    "sharpen black",
+    "sharpen brown",
+    "choco brown",
+    "Sharpen",
+    "COLOR CHART",
+    "BBIA EYELINER LINE",
+    "01",
+    "Sharpen Black",
+    "02",
+    "Sharpen Brown",
+    "03",
+    "Choco Brown"
+   ],
+   "md": "lines/lpe/LINE.md",
+   "data": "lines/lpe/data.json",
+   "board": "lines/lpe/BOARD.webp",
+   "preview": "lines/lpe/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#F2F2F2",
+    "#000000",
+    "#606060",
+    "#5E2B02"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 2,
+    "elements": 6,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lpe/templates/feed_4x5.html",
+    "lines/lpe/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lpp",
+   "name": "BBIA Last Powder Pencil",
+   "product_type": "aegyo-sal pencil (chì kẻ bọng mắt)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Last Powder Pencil (chì kẻ bọng mắt 01 Cherry Milk, 02 Banana Milk, 03 Peach Milk) theo hệ 'Aegyo Series 2 / Milk Aegyo' 2022 hồng–xanh trời–vàng bơ.",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Cherry Milk",
+     ""
+    ],
+    [
+     "02",
+     "Banana Milk",
+     ""
+    ],
+    [
+     "03",
+     "Peach Milk",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Last Powder Pencil",
+    "lpp",
+    "BBIA Last Powder Pencil",
+    "Last Powder Pencil",
+    "Powder Pencil",
+    "LPP",
+    "last powder",
+    "powder pencil bbia",
+    "chì kẻ bọng mắt BBIA",
+    "chì bọng mắt BBIA",
+    "chì kẻ bọng mắt Last Powder Pencil",
+    "chì aegyo-sal BBIA",
+    "bút kẻ bọng mắt BBIA",
+    "Milk Aegyo",
+    "Milk Aekyo",
+    "Aegyo Series 2",
+    "Aegyo Series",
+    "Aekyo liner series",
+    "BBIA MILK EDITION",
+    "milk edition",
+    "라스트 파우더 펜슬",
+    "삐아 라스트 파우더 펜슬",
+    "01",
+    "Cherry Milk",
+    "01 Cherry Milk",
+    "cherry milk",
+    "02",
+    "Banana Milk",
+    "02 Banana Milk",
+    "banana milk",
+    "03",
+    "Peach Milk",
+    "03 Peach Milk",
+    "peach milk",
+    "Be hồng sáng",
+    "Be vàng nhạt",
+    "Be cam đào",
+    "last power pencil",
+    "last powder pensil",
+    "01",
+    "Cherry Milk",
+    "02",
+    "Banana Milk",
+    "03",
+    "Peach Milk"
+   ],
+   "md": "lines/lpp/LINE.md",
+   "data": "lines/lpp/data.json",
+   "board": "lines/lpp/BOARD.webp",
+   "preview": "lines/lpp/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FF77B8",
+    "#8EC5E4",
+    "#F9D375",
+    "#F7CF4D",
+    "#22DD7A"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 3,
+    "elements": 16,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lpp/templates/feed_4x5.html",
+    "lines/lpp/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lst",
+   "name": "BBIA Lucky Shine Tint",
+   "product_type": "gloss lip tint (square glass bottle, rose-gold cap)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Lucky Shine Tint (son tint bóng, 8 màu 01 Lucky Nude – 08 Lucky Fig), kể cả KV mở bán màu mới 06–08.",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "01",
+     "Lucky Nude",
+     ""
+    ],
+    [
+     "02",
+     "Lucky Pink",
+     ""
+    ],
+    [
+     "03",
+     "Lucky Peach",
+     ""
+    ],
+    [
+     "04",
+     "Lucky Mauve",
+     ""
+    ],
+    [
+     "05",
+     "Lucky Plum",
+     ""
+    ],
+    [
+     "06",
+     "Lucky Rosy",
+     ""
+    ],
+    [
+     "07",
+     "Lucky Nuts",
+     ""
+    ],
+    [
+     "08",
+     "Lucky Fig",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Lucky Shine Tint",
+    "lst",
+    "BBIA Lucky Shine Tint",
+    "Lucky Shine Tint",
+    "LUCKY SHINE TINT",
+    "lucky shine",
+    "luckyshine",
+    "LST",
+    "Lucky Glow",
+    "son tint bóng BBIA",
+    "son bóng tint BBIA",
+    "son BBIA Lucky Shine",
+    "BBIA Lucky Shine",
+    "BBIA lucky tint",
+    "Lucky Shine Tin",
+    "Lucky Shiny Tint",
+    "Luckey Shine Tint",
+    "BBIA Glow Series",
+    "Đây là son gì vậy nhỉ",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "01 Lucky Nude",
+    "02 Lucky Pink",
+    "03 Lucky Peach",
+    "04 Lucky Mauve",
+    "05 Lucky Plum",
+    "06 Lucky Rosy",
+    "07 Lucky Nuts",
+    "08 Lucky Fig",
+    "Lucky Nude",
+    "Lucky Pink",
+    "Lucky Peach",
+    "Lucky Mauve",
+    "Lucky Plum",
+    "Lucky Rosy",
+    "Lucky Nuts",
+    "Lucky Fig",
+    "01",
+    "Lucky Nude",
+    "02",
+    "Lucky Pink",
+    "03",
+    "Lucky Peach",
+    "04",
+    "Lucky Mauve",
+    "05",
+    "Lucky Plum",
+    "06",
+    "Lucky Rosy",
+    "07",
+    "Lucky Nuts",
+    "08",
+    "Lucky Fig"
+   ],
+   "md": "lines/lst/LINE.md",
+   "data": "lines/lst/data.json",
+   "board": "lines/lst/BOARD.webp",
+   "preview": "lines/lst/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F4E5DE",
+    "#F8EBE3",
+    "#F2E1D9",
+    "#FAF5F4",
+    "#FFFFFF"
+   ],
+   "counts": {
+    "shades": 8,
+    "layouts": 3,
+    "elements": 13,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lst/templates/feed_4x5.html",
+    "lines/lst/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lvlt",
+   "name": "BBIA Last Velvet Lip Tint",
+   "product_type": "lip tint (velvet matte, tube with doe-foot wand)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Last Velvet Lip Tint (son kem lì dạng tuýp đen, 10 màu 01–39, mã BA-LVTR-xx-R); toàn bộ màu trong catalog đều thuộc Black Edition nên dùng unit này làm hệ thiết kế chuẩn, kết hợp thêm collection lvlt_black khi thực hiện KV ra mắt hoặc khuyến mãi Black Edition.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "lvlt_black"
+   ],
+   "shades": [
+    [
+     "01",
+     "Extra Pure",
+     ""
+    ],
+    [
+     "02",
+     "Extra Bounce",
+     ""
+    ],
+    [
+     "04",
+     "Extra Mood",
+     ""
+    ],
+    [
+     "12",
+     "Sweet Boss",
+     ""
+    ],
+    [
+     "14",
+     "Chill Boss",
+     ""
+    ],
+    [
+     "15",
+     "Edge Boss",
+     ""
+    ],
+    [
+     "23",
+     "Romantic Note",
+     ""
+    ],
+    [
+     "24",
+     "Trendy Note",
+     ""
+    ],
+    [
+     "25",
+     "Final Note",
+     ""
+    ],
+    [
+     "39",
+     "Feign Longing",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Last Velvet Lip Tint",
+    "lvlt",
+    "BBIA Last Velvet Lip Tint",
+    "Last Velvet Lip Tint",
+    "last velvet lip tint",
+    "LastVelvetLipTint",
+    "LVLT",
+    "lvlt",
+    "BBIA LVLT",
+    "son kem lì BBIA",
+    "son kem lì BBIA Last Velvet Lip Tint",
+    "son BBIA Last Velvet Lip Tint",
+    "son tint lì BBIA vỏ đen",
+    "son BBIA tuýp đen",
+    "son BBIA vỏ đen",
+    "Last Velvet Lip Tint Reborn",
+    "Last Velvet Lip Tint bao bì mới",
+    "Last Velvet Lip Tint renewal",
+    "2026 NEW Velvet Tint",
+    "삐아 라스트 벨벳 립 틴트",
+    "라스트 벨벳 립 틴트",
+    "last velvet lip",
+    "las velvet lip tint",
+    "last vevlet lip tint",
+    "lastvelvet lip tint",
+    "velvet lip tint",
+    "BA-LVTR",
+    "BA-LVTR-01-R",
+    "BA-LVTR-02-R",
+    "BA-LVTR-04-R",
+    "BA-LVTR-12-R",
+    "BA-LVTR-14-R",
+    "BA-LVTR-15-R",
+    "BA-LVTR-23-R",
+    "BA-LVTR-24-R",
+    "BA-LVTR-25-R",
+    "BA-LVTR-39-R",
+    "01",
+    "02",
+    "04",
+    "12",
+    "14",
+    "15",
+    "23",
+    "24",
+    "25",
+    "39",
+    "01 Extra Pure",
+    "Extra Pure",
+    "02 Extra Bounce",
+    "Extra Bounce",
+    "04 Extra Mood",
+    "Extra Mood",
+    "12 Sweet Boss",
+    "Sweet Boss",
+    "14 Chill Boss",
+    "Chill Boss",
+    "15 Edge Boss",
+    "Edge Boss",
+    "23 Romantic Note",
+    "Romantic Note",
+    "24 Trendy Note",
+    "Trendy Note",
+    "25 Final Note",
+    "Final Note",
+    "39 Feign Longing",
+    "Feign Longing",
+    "여리갑",
+    "생기갑",
+    "무드갑",
+    "다정보스",
+    "매정보스",
+    "예민보스",
+    "로코의정석",
+    "흥행의정석",
+    "막장의정석",
+    "그리운척",
+    "hồng san hô",
+    "đỏ cam",
+    "cam hồng",
+    "cam cháy",
+    "đỏ hồng",
+    "đỏ mận",
+    "san hô ánh nâu",
+    "đỏ hồng đất",
+    "đỏ nâu đất",
+    "đỏ ớt",
+    "01",
+    "Extra Pure",
+    "02",
+    "Extra Bounce",
+    "04",
+    "Extra Mood",
+    "12",
+    "Sweet Boss",
+    "14",
+    "Chill Boss",
+    "15",
+    "Edge Boss",
+    "23",
+    "Romantic Note",
+    "24",
+    "Trendy Note",
+    "25",
+    "Final Note",
+    "39",
+    "Feign Longing"
+   ],
+   "md": "lines/lvlt/LINE.md",
+   "data": "lines/lvlt/data.json",
+   "board": "lines/lvlt/BOARD.webp",
+   "preview": "lines/lvlt/templates/feed_4x5.webp",
+   "palette_top": [
+    "#E8E8EA",
+    "#BFC0C4",
+    "#A8A9AD",
+    "#DCDBD9",
+    "#F5F5F5"
+   ],
+   "counts": {
+    "shades": 10,
+    "layouts": 4,
+    "elements": 11,
+    "svg": 10,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lvlt/templates/feed_4x5.html",
+    "lines/lvlt/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lvt",
+   "name": "BBIA Last Velvet Tint",
+   "product_type": "lip tint (velvet, square glass bottle with silver cap)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Last Velvet Tint (lọ vuông nắp bạc, bản 2025) màu core V01–V54 không thuộc edition; MLBB Edition (V47–V51) sang ed_mlbb, Cafe;in (V55–V56) sang og_cafe_in, tuýp đen Last Velvet Lip Tint sang lvlt.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_mlbb",
+    "og_cafe_in"
+   ],
+   "shades": [
+    [
+     "V01",
+     "Extra Pure",
+     ""
+    ],
+    [
+     "V02",
+     "Extra Bounce",
+     ""
+    ],
+    [
+     "V03",
+     "Extra Red",
+     ""
+    ],
+    [
+     "V04",
+     "Extra Mood",
+     ""
+    ],
+    [
+     "V05",
+     "Extra Force",
+     ""
+    ],
+    [
+     "V11",
+     "Calm Boss",
+     ""
+    ],
+    [
+     "V12",
+     "Sweet Boss",
+     ""
+    ],
+    [
+     "V13",
+     "Serious Boss",
+     ""
+    ],
+    [
+     "V14",
+     "Chill Boss",
+     ""
+    ],
+    [
+     "V16",
+     "More Graceful",
+     ""
+    ],
+    [
+     "V17",
+     "More Pleasant",
+     ""
+    ],
+    [
+     "V18",
+     "More Cheerful",
+     ""
+    ],
+    [
+     "V21",
+     "Real Note",
+     ""
+    ],
+    [
+     "V23",
+     "Romantic Note",
+     ""
+    ],
+    [
+     "V24",
+     "Trendy Note",
+     ""
+    ],
+    [
+     "V25",
+     "Final Note",
+     ""
+    ],
+    [
+     "V36",
+     "Feign Cool",
+     ""
+    ],
+    [
+     "V39",
+     "Feign Longing",
+     ""
+    ],
+    [
+     "V40",
+     "Summer Rose",
+     ""
+    ],
+    [
+     "V41",
+     "Summer Berry",
+     ""
+    ],
+    [
+     "V42",
+     "So Good Fig",
+     ""
+    ],
+    [
+     "V43",
+     "So Good Plum",
+     ""
+    ],
+    [
+     "V52",
+     "Choco Life",
+     ""
+    ],
+    [
+     "V53",
+     "Summer Mellow",
+     ""
+    ],
+    [
+     "V54",
+     "Summer Blush",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Last Velvet Tint",
+    "lvt",
+    "BBIA Last Velvet Tint",
+    "Last Velvet Tint",
+    "LAST VELVET TINT",
+    "last velvet",
+    "lastvelvet",
+    "LVT",
+    "Velvet Tint",
+    "The New Velvet",
+    "The Most Iconic Velvet Tint",
+    "son BBIA Last Velvet Tint",
+    "son kem BBIA Last Velvet",
+    "son tint nhung BBIA",
+    "son kem nhung BBIA",
+    "son kem lì BBIA",
+    "son BBIA lọ vuông",
+    "BBIA velvet tint 2025",
+    "Last Velvet Tint 2025",
+    "Moist Velvet",
+    "Soft Velvet",
+    "son nhung dưỡng ẩm",
+    "son nhung lì nhẹ",
+    "Hoàn thiện - Làm mới",
+    "BBIA Last Velvet",
+    "BBIA Last Velet Tint",
+    "BBIA Lastvelvet Tint",
+    "Last Velvet Tin",
+    "V01",
+    "V02",
+    "V03",
+    "V04",
+    "V05",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V16",
+    "V17",
+    "V18",
+    "V21",
+    "V23",
+    "V24",
+    "V25",
+    "V36",
+    "V39",
+    "V40",
+    "V41",
+    "V42",
+    "V43",
+    "V52",
+    "V53",
+    "V54",
+    "V01 Extra Pure",
+    "V02 Extra Bounce",
+    "V03 Extra Red",
+    "V04 Extra Mood",
+    "V05 Extra Force",
+    "V11 Calm Boss",
+    "V12 Sweet Boss",
+    "V13 Serious Boss",
+    "V14 Chill Boss",
+    "V16 More Graceful",
+    "V17 More Pleasant",
+    "V18 More Cheerful",
+    "V21 Real Note",
+    "V23 Romantic Note",
+    "V24 Trendy Note",
+    "V25 Final Note",
+    "V36 Feign Cool",
+    "V39 Feign Longing",
+    "V40 Summer Rose",
+    "V41 Summer Berry",
+    "V42 So Good Fig",
+    "V43 So Good Plum",
+    "V52 Choco Life",
+    "V53 Summer Mellow",
+    "V54 Summer Blush",
+    "Extra Pure",
+    "Extra Bounce",
+    "Extra Red",
+    "Extra Mood",
+    "Extra Force",
+    "Extra Cute",
+    "Calm Boss",
+    "Sweet Boss",
+    "Serious Boss",
+    "Chill Boss",
+    "More Graceful",
+    "More Pleasant",
+    "More Cheerful",
+    "Real Note",
+    "Romantic Note",
+    "Trendy Note",
+    "Final Note",
+    "Feign Cool",
+    "Feign Longing",
+    "Summer Rose",
+    "Summer Berry",
+    "So Good Fig",
+    "So Good Plum",
+    "Choco Life",
+    "Summer Mellow",
+    "Summer Blush",
+    "V01",
+    "Extra Pure",
+    "V02",
+    "Extra Bounce",
+    "V03",
+    "Extra Red",
+    "V04",
+    "Extra Mood",
+    "V05",
+    "Extra Force",
+    "V11",
+    "Calm Boss",
+    "V12",
+    "Sweet Boss",
+    "V13",
+    "Serious Boss",
+    "V14",
+    "Chill Boss",
+    "V16",
+    "More Graceful",
+    "V17",
+    "More Pleasant",
+    "V18",
+    "More Cheerful",
+    "V21",
+    "Real Note",
+    "V23",
+    "Romantic Note",
+    "V24",
+    "Trendy Note",
+    "V25",
+    "Final Note",
+    "V36",
+    "Feign Cool",
+    "V39",
+    "Feign Longing",
+    "V40",
+    "Summer Rose",
+    "V41",
+    "Summer Berry",
+    "V42",
+    "So Good Fig",
+    "V43",
+    "So Good Plum",
+    "V52",
+    "Choco Life",
+    "V53",
+    "Summer Mellow",
+    "V54",
+    "Summer Blush"
+   ],
+   "md": "lines/lvt/LINE.md",
+   "data": "lines/lvt/data.json",
+   "board": "lines/lvt/BOARD.webp",
+   "preview": "lines/lvt/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#F5F5F5",
+    "#F7F7F7",
+    "#111111",
+    "#000000"
+   ],
+   "counts": {
+    "shades": 25,
+    "layouts": 4,
+    "elements": 12,
+    "svg": 11,
+    "templates": 2
+   },
+   "templates": [
+    "lines/lvt/templates/feed_4x5.html",
+    "lines/lvt/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ndbe",
+   "name": "BBIA Never Die Brush Eyeliner",
+   "product_type": "brush pen eyeliner (kẻ mắt nước đầu cọ)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Never Die Brush Eyeliner (kẻ mắt nước đầu cọ 01 Matte Black, 02 Matte Brown) — sử dụng hệ thống navy/xanh cobalt 'I WILL NEVER DIE' của Never Die Series 2023.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ser_never_die"
+   ],
+   "shades": [
+    [
+     "01",
+     "Matte Black",
+     ""
+    ],
+    [
+     "02",
+     "Matte Brown",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Never Die Brush Eyeliner",
+    "ndbe",
+    "BBIA Never Die Brush Eyeliner",
+    "Never Die Brush Eyeliner",
+    "Never Die Brush Liner",
+    "Never Die eyeliner",
+    "NDBE",
+    "never die bbia",
+    "neverdie brush eyeliner",
+    "kẻ mắt nước BBIA",
+    "kẻ mắt nước Never Die",
+    "bút kẻ mắt nước BBIA đầu cọ",
+    "bút kẻ mắt Never Die",
+    "Never Die Series",
+    "I WILL NEVER DIE",
+    "#Perfect Eye",
+    "네버다이 브러쉬 아이라이너",
+    "삐아 네버다이 브러쉬 아이라이너",
+    "01",
+    "Matte Black",
+    "01 Matte Black",
+    "02",
+    "Matte Brown",
+    "02 Matte Brown",
+    "đen",
+    "nâu đen",
+    "never die brush eye liner",
+    "nerver die",
+    "01",
+    "Matte Black",
+    "02",
+    "Matte Brown"
+   ],
+   "md": "lines/ndbe/LINE.md",
+   "data": "lines/ndbe/data.json",
+   "board": "lines/ndbe/BOARD.webp",
+   "preview": "lines/ndbe/templates/feed_4x5.webp",
+   "palette_top": [
+    "#1C2C78",
+    "#1C2A6E",
+    "#232F79",
+    "#DFE2EA",
+    "#FFFFFF"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 3,
+    "elements": 10,
+    "svg": 12,
+    "templates": 2
+   },
+   "templates": [
+    "lines/ndbe/templates/feed_4x5.html",
+    "lines/ndbe/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ndm",
+   "name": "BBIA Never Die Mascara",
+   "product_type": "mascara",
+   "use_when": "Thiết kế ảnh/video cho BBIA Never Die Mascara (mascara thân navy, 01 Power Black, 02 Power Brown) — hệ navy 'I WILL NEVER DIE' của Never Die Series; phiên bản Slim xanh nhạt xem tại ndms.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ser_never_die"
+   ],
+   "shades": [
+    [
+     "01",
+     "Power Black",
+     ""
+    ],
+    [
+     "02",
+     "Power Brown",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Never Die Mascara",
+    "ndm",
+    "BBIA Never Die Mascara",
+    "Never Die Mascara",
+    "Never Die",
+    "NDM",
+    "never die bbia",
+    "neverdie mascara",
+    "mascara BBIA",
+    "mascara Never Die",
+    "chuốt mi BBIA",
+    "mascara chống trôi BBIA",
+    "Never Die Series",
+    "I WILL NEVER DIE",
+    "# Uốn cong hoàn hảo",
+    "#Power curling",
+    "#Powerlash",
+    "#Power Volume",
+    "Black or Brown",
+    "PICK YOUR NEVER DIE",
+    "네버다이 마스카라",
+    "삐아 네버다이 마스카라",
+    "01",
+    "Power Black",
+    "01 Power Black",
+    "02",
+    "Power Brown",
+    "02 Power Brown",
+    "power black",
+    "power brown",
+    "never die mascarra",
+    "nerver die mascara",
+    "01",
+    "Power Black",
+    "02",
+    "Power Brown"
+   ],
+   "md": "lines/ndm/LINE.md",
+   "data": "lines/ndm/data.json",
+   "board": "lines/ndm/BOARD.webp",
+   "preview": "lines/ndm/templates/feed_4x5.webp",
+   "palette_top": [
+    "#1E2E7B",
+    "#242F79",
+    "#303030",
+    "#5B5B5B",
+    "#DDDFE7"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 3,
+    "elements": 8,
+    "svg": 10,
+    "templates": 2
+   },
+   "templates": [
+    "lines/ndm/templates/feed_4x5.html",
+    "lines/ndm/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ndms",
+   "name": "BBIA Never Die Mascara Slim",
+   "product_type": "mascara (slim brush)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Never Die Mascara Slim (thân xanh nhạt, đầu cọ mảnh; 01 Black Fit, 02 Brown Fit, 03 Rose Fit) — phiên bản 'Light Blue' tông sáng, tách biệt với hệ navy của Never Die Mascara.",
+   "extends": "ndm",
+   "lines": [],
+   "collections": [
+    "ser_never_die"
+   ],
+   "shades": [
+    [
+     "01",
+     "Black Fit",
+     ""
+    ],
+    [
+     "02",
+     "Brown Fit",
+     ""
+    ],
+    [
+     "03",
+     "Rose Fit",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Never Die Mascara Slim",
+    "ndms",
+    "BBIA Never Die Mascara Slim",
+    "Never Die Mascara Slim",
+    "Never Die Slim",
+    "mascara slim BBIA",
+    "NDMS",
+    "never die slim mascara",
+    "mascara cọ mảnh BBIA",
+    "chuốt mi cọ mảnh BBIA",
+    "mascara xanh BBIA",
+    "Light Blue",
+    "Never Die Series",
+    "#NeverDieCurling",
+    "#ĐầuChảiSiêuMảnh",
+    "#DelicateFixing",
+    "CHOOSE MY EYELASHES",
+    "네버다이 마스카라 슬림",
+    "삐아 네버다이 마스카라 슬림",
+    "01",
+    "Black Fit",
+    "01 Black Fit",
+    "02",
+    "Brown Fit",
+    "02 Brown Fit",
+    "03",
+    "Rose Fit",
+    "03 Rose Fit",
+    "black fit",
+    "brown fit",
+    "rose fit",
+    "Màu đen ánh xám",
+    "Màu nâu tự nhiên",
+    "Màu hồng đỏ",
+    "never die mascara slim light blue",
+    "01",
+    "Black Fit",
+    "02",
+    "Brown Fit",
+    "03",
+    "Rose Fit"
+   ],
+   "md": "lines/ndms/LINE.md",
+   "data": "lines/ndms/data.json",
+   "board": "lines/ndms/BOARD.webp",
+   "preview": "lines/ndms/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F5F9FA",
+    "#E2ECF4",
+    "#EEEEEE",
+    "#9CC0DE",
+    "#9CBDDB"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 2,
+    "elements": 8,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/ndms/templates/feed_4x5.html",
+    "lines/ndms/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "nlp",
+   "name": "BBIA Nudy Lip Pencil",
+   "product_type": "lip pencil",
+   "use_when": "Thiết kế ảnh/video cho chì kẻ viền môi BBIA Nudy Lip Pencil (7 màu 01–07 Nudy Series); thiết kế chung cả series Nudy (chì môi + kẻ mắt Nudy Slim Eyeliner) thì đọc thêm collection ser_nudy.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ser_nudy"
+   ],
+   "shades": [
+    [
+     "01",
+     "Nudy Beige",
+     ""
+    ],
+    [
+     "02",
+     "Nudy Salmon",
+     ""
+    ],
+    [
+     "03",
+     "Nudy Peach",
+     ""
+    ],
+    [
+     "04",
+     "Nudy Pink",
+     ""
+    ],
+    [
+     "05",
+     "Nudy Fig",
+     ""
+    ],
+    [
+     "06",
+     "Nudy Rosy",
+     ""
+    ],
+    [
+     "07",
+     "Nudy Toffee",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Nudy Lip Pencil",
+    "nlp",
+    "BBIA Nudy Lip Pencil",
+    "Nudy Lip Pencil",
+    "nudy lip pencil",
+    "Nudy Pencil",
+    "nudy lippencil",
+    "Nudi Lip Pencil",
+    "Chì kẻ viền môi BBIA Nudy Lip Pencil",
+    "chì kẻ viền môi BBIA",
+    "chì kẻ môi BBIA",
+    "chì kẻ môi nude",
+    "chì môi nudy",
+    "My First Lip Pencil",
+    "누디 립 펜슬",
+    "삐아 누디 립 펜슬",
+    "Nudy Series",
+    "nlp",
+    "01",
+    "Nudy Beige",
+    "01 Nudy Beige",
+    "02",
+    "Nudy Salmon",
+    "02 Nudy Salmon",
+    "03",
+    "Nudy Peach",
+    "03 Nudy Peach",
+    "04",
+    "Nudy Pink",
+    "04 Nudy Pink",
+    "05",
+    "Nudy Fig",
+    "05 Nudy Fig",
+    "06",
+    "Nudy Rosy",
+    "06 Nudy Rosy",
+    "07",
+    "Nudy Toffee",
+    "07 Nudy Toffee",
+    "01",
+    "Nudy Beige",
+    "02",
+    "Nudy Salmon",
+    "03",
+    "Nudy Peach",
+    "04",
+    "Nudy Pink",
+    "05",
+    "Nudy Fig",
+    "06",
+    "Nudy Rosy",
+    "07",
+    "Nudy Toffee"
+   ],
+   "md": "lines/nlp/LINE.md",
+   "data": "lines/nlp/data.json",
+   "board": "lines/nlp/BOARD.webp",
+   "preview": "lines/nlp/templates/feed_4x5.webp",
+   "palette_top": [
+    "#D48379",
+    "#D38378",
+    "#D5857B",
+    "#BE6866",
+    "#DC9182"
+   ],
+   "counts": {
+    "shades": 7,
+    "layouts": 4,
+    "elements": 17,
+    "svg": 5,
+    "templates": 2
+   },
+   "templates": [
+    "lines/nlp/templates/feed_4x5.html",
+    "lines/nlp/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "nse",
+   "name": "BBIA Nudy Slim Eyeliner",
+   "product_type": "gel eyeliner (slim, nude shading)",
+   "use_when": "Thiết kế ảnh/video cho BBIA Nudy Slim Eyeliner (kẻ mắt gel nude siêu mảnh 1.5mm) — hệ thống chung của dòng; 8 màu Nudy Series đọc thêm collection Nudy Series, 07 Nu Fig đọc thêm og_apple (Apple Edition).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "og_apple",
+    "ser_nudy"
+   ],
+   "shades": [
+    [
+     "01",
+     "Nu Charcoal",
+     ""
+    ],
+    [
+     "02",
+     "Nu Mocha",
+     ""
+    ],
+    [
+     "03",
+     "Nu Nutty",
+     ""
+    ],
+    [
+     "04",
+     "Nu Oat",
+     ""
+    ],
+    [
+     "05",
+     "Nu Rose",
+     ""
+    ],
+    [
+     "06",
+     "Nu Mauve",
+     ""
+    ],
+    [
+     "07",
+     "Nu Fig",
+     ""
+    ],
+    [
+     "08",
+     "Nu Peach",
+     ""
+    ],
+    [
+     "09",
+     "Nu Vanilla",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Nudy Slim Eyeliner",
+    "nse",
+    "BBIA Nudy Slim Eyeliner",
+    "Nudy Slim Eyeliner",
+    "nudy slim",
+    "nudy liner",
+    "NudyLiner",
+    "#NudyLiner",
+    "nudy eyeliner",
+    "kẻ mắt nude BBIA",
+    "kẻ mắt gel nude",
+    "kẻ mắt gel nude shading",
+    "chì kẻ mắt màu nude",
+    "bút kẻ mắt Nudy",
+    "kẻ mắt siêu mảnh BBIA",
+    "삐아 누디 슬림 아이라이너",
+    "누디 슬림 아이라이너",
+    "NSE",
+    "nse",
+    "Nudy Slim Eye liner",
+    "Nude Slim Eyeliner",
+    "Nudy Series",
+    "01",
+    "Nu Charcoal",
+    "01 Nu Charcoal",
+    "Nudy Charcoal",
+    "02",
+    "Nu Mocha",
+    "02 Nu Mocha",
+    "Mocha",
+    "03",
+    "Nu Nutty",
+    "03 Nu Nutty",
+    "Nudy Nutty",
+    "04",
+    "Nu Oat",
+    "04 Nu Oat",
+    "05",
+    "Nu Rose",
+    "05 Nu Rose",
+    "06",
+    "Nu Mauve",
+    "06 Nu Mauve",
+    "Nudy Mauve",
+    "07",
+    "Nu Fig",
+    "07 Nu Fig",
+    "08",
+    "Nu Peach",
+    "08 Nu Peach",
+    "Nude Peach",
+    "09",
+    "Nu Vanilla",
+    "09 Nu Vanilla",
+    "Nudy Vanilla",
+    "Rosy Nude Eyes",
+    "Chic Nude Eyes",
+    "Soft Nude Eyes",
+    "01",
+    "Nu Charcoal",
+    "02",
+    "Nu Mocha",
+    "03",
+    "Nu Nutty",
+    "04",
+    "Nu Oat",
+    "05",
+    "Nu Rose",
+    "06",
+    "Nu Mauve",
+    "07",
+    "Nu Fig",
+    "08",
+    "Nu Peach",
+    "09",
+    "Nu Vanilla"
+   ],
+   "md": "lines/nse/LINE.md",
+   "data": "lines/nse/data.json",
+   "board": "lines/nse/BOARD.webp",
+   "preview": "lines/nse/templates/feed_4x5.webp",
+   "palette_top": [
+    "#E6E3DE",
+    "#E1D8CC",
+    "#E8D2C4",
+    "#FFF5EB",
+    "#E9D5CD"
+   ],
+   "counts": {
+    "shades": 9,
+    "layouts": 3,
+    "elements": 7,
+    "svg": 6,
+    "templates": 2
+   },
+   "templates": [
+    "lines/nse/templates/feed_4x5.html",
+    "lines/nse/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "og",
+   "name": "BBIA Over Glaze",
+   "product_type": "lip gloss",
+   "use_when": "Thiết kế ảnh/video cho BBIA Over Glaze (son bóng): hệ thống chung của dòng và màu core 01–05, 12; màu thuộc edition thì đọc thêm COLLECTION.md mà find.py chỉ.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "og_apple",
+    "og_cafe_in",
+    "og_caramel_glaze",
+    "og_milky_juicy",
+    "og_nuts_syrup"
+   ],
+   "shades": [
+    [
+     "01",
+     "Peach Syrup",
+     ""
+    ],
+    [
+     "02",
+     "Fig Syrup",
+     ""
+    ],
+    [
+     "03",
+     "Grape Syrup",
+     ""
+    ],
+    [
+     "04",
+     "Cherry Syrup",
+     ""
+    ],
+    [
+     "05",
+     "Grapefruit Syrup",
+     ""
+    ],
+    [
+     "12",
+     "Apple Syrup",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Over Glaze",
+    "og",
+    "Over Glaze",
+    "over glaze",
+    "OverGlaze",
+    "Over Glaze Lip Gloss",
+    "son bóng Over Glaze",
+    "오버 글레이즈",
+    "OG",
+    "01 Peach Syrup",
+    "02 Fig Syrup",
+    "03 Grape Syrup",
+    "04 Cherry Syrup",
+    "05 Grapefruit Syrup",
+    "피치당",
+    "피그당",
+    "포도당",
+    "체리당",
+    "자몽당",
+    "사과당",
+    "Syrup series",
+    "01",
+    "Peach Syrup",
+    "02",
+    "Fig Syrup",
+    "03",
+    "Grape Syrup",
+    "04",
+    "Cherry Syrup",
+    "05",
+    "Grapefruit Syrup",
+    "12",
+    "Apple Syrup"
+   ],
+   "md": "lines/og/LINE.md",
+   "data": "lines/og/data.json",
+   "board": "lines/og/BOARD.webp",
+   "preview": "lines/og/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFCFDD",
+    "#F4DDE7",
+    "#F29EB5",
+    "#FEE3EA",
+    "#FBDDE5"
+   ],
+   "counts": {
+    "shades": 6,
+    "layouts": 4,
+    "elements": 11,
+    "svg": 12,
+    "templates": 2
+   },
+   "templates": [
+    "lines/og/templates/feed_4x5.html",
+    "lines/og/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ogs",
+   "name": "BBIA Over Glaze Stick",
+   "product_type": "lip balm stick (glossy tinted)",
+   "use_when": "Thiết kế ảnh/video cho son bút dưỡng bóng BBIA Over Glaze Stick màu core 01–07; màu 08–09 (Hearting Edition) và 10 (BBIA Taro Edition) đọc thêm collection ed_hearting / ed_taro.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_hearting",
+    "ed_taro"
+   ],
+   "shades": [
+    [
+     "01",
+     "Original Glaze",
+     ""
+    ],
+    [
+     "02",
+     "Candy Glaze",
+     ""
+    ],
+    [
+     "03",
+     "Grape Glaze",
+     ""
+    ],
+    [
+     "04",
+     "Fig Glaze",
+     ""
+    ],
+    [
+     "05",
+     "Caramel Glaze",
+     ""
+    ],
+    [
+     "06",
+     "Choco Glaze",
+     ""
+    ],
+    [
+     "07",
+     "Honey Glaze",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Over Glaze Stick",
+    "ogs",
+    "BBIA Over Glaze Stick",
+    "Over Glaze Stick",
+    "over glaze stick",
+    "OverGlaze Stick",
+    "Over Glaze Stik",
+    "Overglaze stick",
+    "Glaze Stick",
+    "son bút dưỡng bóng BBIA",
+    "son dưỡng bóng Over Glaze Stick",
+    "son thỏi bóng BBIA",
+    "오버 글레이즈 스틱",
+    "삐아 오버 글레이즈 스틱",
+    "ogs",
+    "Tasty Glaze Radiance",
+    "Delicious Color, Easy Glaze",
+    "glaze menu",
+    "bánh tráng gương",
+    "01",
+    "Original Glaze",
+    "01 Original Glaze",
+    "02",
+    "Candy Glaze",
+    "02 Candy Glaze",
+    "03",
+    "Grape Glaze",
+    "03 Grape Glaze",
+    "04",
+    "Fig Glaze",
+    "04 Fig Glaze",
+    "05",
+    "Caramel Glaze",
+    "05 Caramel Glaze",
+    "06",
+    "Choco Glaze",
+    "06 Choco Glaze",
+    "07",
+    "Honey Glaze",
+    "07 Honey Glaze",
+    "01",
+    "Original Glaze",
+    "02",
+    "Candy Glaze",
+    "03",
+    "Grape Glaze",
+    "04",
+    "Fig Glaze",
+    "05",
+    "Caramel Glaze",
+    "06",
+    "Choco Glaze",
+    "07",
+    "Honey Glaze"
+   ],
+   "md": "lines/ogs/LINE.md",
+   "data": "lines/ogs/data.json",
+   "board": "lines/ogs/BOARD.webp",
+   "preview": "lines/ogs/templates/feed_4x5.webp",
+   "palette_top": [
+    "#141414",
+    "#252525",
+    "#FFFFFF",
+    "#8E486C",
+    "#D0B8C3"
+   ],
+   "counts": {
+    "shades": 7,
+    "layouts": 3,
+    "elements": 8,
+    "svg": 10,
+    "templates": 2
+   },
+   "templates": [
+    "lines/ogs/templates/feed_4x5.html",
+    "lines/ogs/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "rtwep",
+   "name": "BBIA Ready To Wear Eye Palette",
+   "product_type": "eye palette (6 pans, 5g)",
+   "use_when": "Thiết kế cho BBIA Ready To Wear Eye Palette (bảng phấn mắt 6 ô hộp trong) theo hệ chung của dòng: tiêu đề serif đỏ 'Color Chart', CAPS rộng, khối thông tin từng màu, lưới 6 ô có tên serif, bản đồ 4 mùa — edition nào thì đọc thêm collection của edition đó.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_apricot",
+    "ed_cool_nude",
+    "ed_flower_market",
+    "og_apple",
+    "og_cafe_in",
+    "rtwep_nude",
+    "rtwep_respect"
+   ],
+   "shades": [
+    [
+     "01",
+     "Nude Blush",
+     ""
+    ],
+    [
+     "02",
+     "Mood Blush",
+     ""
+    ],
+    [
+     "03",
+     "Dry Flower",
+     ""
+    ],
+    [
+     "04",
+     "Vintage Flower",
+     ""
+    ],
+    [
+     "05",
+     "Apricot Blush",
+     ""
+    ],
+    [
+     "06",
+     "Cool Standard",
+     ""
+    ],
+    [
+     "07",
+     "Warm Beige",
+     ""
+    ],
+    [
+     "08",
+     "Cool Gray",
+     ""
+    ],
+    [
+     "10",
+     "Custom Coffee",
+     ""
+    ],
+    [
+     "11",
+     "Apple Blush",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Ready To Wear Eye Palette",
+    "rtwep",
+    "BBIA Ready To Wear Eye Palette",
+    "Ready To Wear Eye Palette",
+    "Ready to wear Eye palette",
+    "RTW Eye Palette",
+    "RTW eye",
+    "RTWEP",
+    "rtwep",
+    "bảng phấn mắt 6 ô BBIA",
+    "bảng mắt Ready To Wear",
+    "bảng mắt RTW",
+    "BBIA RTW palette",
+    "Ready To Wear Eye Pallete",
+    "레디 투 웨어 아이팔레트",
+    "Color Chart",
+    "01",
+    "Nude Blush",
+    "01 Nude Blush",
+    "02",
+    "Mood Blush",
+    "02 Mood Blush",
+    "03",
+    "Dry Flower",
+    "03 Dry Flower",
+    "04",
+    "Vintage Flower",
+    "04 Vintage Flower",
+    "05",
+    "06",
+    "Cool Standard",
+    "06 Cool Standard",
+    "07",
+    "Warm Beige",
+    "07 Warm Beige",
+    "Warm Beige",
+    "08",
+    "Cool Gray",
+    "08 Cool Gray",
+    "Cool Grey",
+    "10",
+    "Custom Coffee",
+    "10 Custom Coffee",
+    "11",
+    "Spring Summer Autumn Winter",
+    "bảng màu tổng quan",
+    "01",
+    "Nude Blush",
+    "02",
+    "Mood Blush",
+    "03",
+    "Dry Flower",
+    "04",
+    "Vintage Flower",
+    "05",
+    "Apricot Blush",
+    "06",
+    "Cool Standard",
+    "07",
+    "Warm Beige",
+    "08",
+    "Cool Gray",
+    "10",
+    "Custom Coffee",
+    "11",
+    "Apple Blush"
+   ],
+   "md": "lines/rtwep/LINE.md",
+   "data": "lines/rtwep/data.json",
+   "board": "lines/rtwep/BOARD.webp",
+   "preview": "lines/rtwep/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#F2E7EB",
+    "#FEFEFE",
+    "#E0DFDD",
+    "#F4F4F4"
+   ],
+   "counts": {
+    "shades": 10,
+    "layouts": 3,
+    "elements": 10,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/rtwep/templates/feed_4x5.html",
+    "lines/rtwep/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "rtwl",
+   "name": "BBIA Ready To Wear Water Lipstick",
+   "product_type": "son thỏi tint bóng (water tint lipstick)",
+   "use_when": "Thiết kế ảnh/video cho son thỏi tint bóng BBIA Ready To Wear Water Lipstick, cả dòng 5 màu hoặc một màu. Dòng này không có màu core: 01–03 thuộc Flower Market (ed_flower_market), 04 thuộc Apricot Edition (ed_apricot), 05 thuộc Cool Nude Edition (ed_cool_nude) — bài theo chủ đề edition thì đọc thêm collection đó; bài dòng/sản phẩm dùng hệ chung ở đây.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "ed_apricot",
+    "ed_cool_nude",
+    "ed_flower_market"
+   ],
+   "shades": [
+    [
+     "01",
+     "Wet Mandarine",
+     ""
+    ],
+    [
+     "02",
+     "Wet Rose",
+     ""
+    ],
+    [
+     "03",
+     "Wet Camellia",
+     ""
+    ],
+    [
+     "04",
+     "Wet Apricot",
+     ""
+    ],
+    [
+     "05",
+     "Wet Plum",
+     ""
+    ]
+   ],
+   "keys": [
+    "BBIA Ready To Wear Water Lipstick",
+    "rtwl",
+    "BBIA Ready To Wear Water Lipstick",
+    "Ready To Wear Water Lipstick",
+    "Ready to Wear Water Lipstick",
+    "RTW Water Lipstick",
+    "Water Lipstick",
+    "water lipstick BBIA",
+    "son thỏi tint bóng BBIA",
+    "son thỏi BBIA Ready To Wear",
+    "son nước BBIA",
+    "레디 투 웨어 워터 립스틱",
+    "삐아 레디 투 웨어 워터 립스틱",
+    "rtwl",
+    "Tone nude dịu dàng",
+    "Sắc nude nhẹ nhàng",
+    "01",
+    "Wet Mandarine",
+    "01 Wet Mandarine",
+    "Wet Mandarin",
+    "02",
+    "Wet Rose",
+    "02 Wet Rose",
+    "03",
+    "Wet Camellia",
+    "03 Wet Camellia",
+    "04",
+    "05",
+    "Wet Plum",
+    "05 Wet Plum",
+    "01",
+    "Wet Mandarine",
+    "02",
+    "Wet Rose",
+    "03",
+    "Wet Camellia",
+    "04",
+    "Wet Apricot",
+    "05",
+    "Wet Plum"
+   ],
+   "md": "lines/rtwl/LINE.md",
+   "data": "lines/rtwl/data.json",
+   "board": "lines/rtwl/BOARD.webp",
+   "preview": "lines/rtwl/templates/feed_4x5.webp",
+   "palette_top": [
+    "#A84F5B",
+    "#323232",
+    "#111111",
+    "#939393",
+    "#A7A7A7"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 3,
+    "elements": 7,
+    "svg": 7,
+    "templates": 2
+   },
+   "templates": [
+    "lines/rtwl/templates/feed_4x5.html",
+    "lines/rtwl/templates/story_9x16.html"
+   ]
+  }
+ ]
+}

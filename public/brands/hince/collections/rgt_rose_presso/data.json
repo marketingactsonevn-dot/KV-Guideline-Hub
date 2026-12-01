@@ -1,0 +1,1569 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "rgt_rose_presso",
+ "name": "Rose Presso Collection",
+ "product_type": "lip tint",
+ "use_when": "Thiết kế cho Rose Presso Collection của hince Raw Glow Gel Tint (màu R026, R027) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+ "aliases": [
+  "Rose Presso",
+  "ROSE PRESSO",
+  "Rosepresso",
+  "Rose Espresso",
+  "로즈프레소",
+  "hince Rose Presso Collection",
+  "25 F/W",
+  "FW",
+  "#DewyGlowTint",
+  "R026",
+  "Rose Presso",
+  "26 ROSE PRESSO",
+  "R027",
+  "Allure Rose",
+  "27 ALLURE ROSE",
+  "얼루어 로즈",
+  "hồng quế"
+ ],
+ "applies_to_lines": [
+  "rgt"
+ ],
+ "shades": [
+  {
+   "code": "R026",
+   "name": "Rose Presso",
+   "hex": "#9C4A4D",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R026]"
+  },
+  {
+   "code": "R027",
+   "name": "Allure Rose",
+   "hex": "#963D50",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R027]"
+  }
+ ],
+ "story": "Rose Presso là 'rose × espresso': sắc rose trầm dịu hoà quyện cùng sắc espresso mềm mượt, tạo nên lớp màu tinh tế — tiếp nối Raw Rose. Hai màu rose mới: Rose Presso (hồng quế pha espresso) và Allure Rose (hồng ánh tím nhạt). Không khí quán cà phê: tách sứ hồng xếp chồng, kem sữa, hạt cà phê, tông mocha.",
+ "mood_keywords": [
+  "hoa hồng",
+  "Nâu espresso",
+  "Nâu mocha",
+  "cà phê",
+  "hồng quế",
+  "trầm dịu",
+  "Cổ điển & hiện đại",
+  "Căng bóng ẩm mượt",
+  "tinh tế"
+ ],
+ "signature": [
+  "Lettering 'ROSE PRESSO' serif trang trí kiểu chữ nổi viền (emboss outline) hồng nhạt, xếp 2 tầng so le ROSE / PRESSO, chân chữ có móc xoắn; bản trắng 1 dòng ngang dùng trên nền mocha — dùng PNG thật.",
+  "Bảng màu mocha-rose: chữ rose #D26465 / #D16262, nền hồng phấn #FCE8E7 → #F4DCDC → mocha xám #D9C4BF, texture cọ khô ombre #EDCECB → #E2B1AC → #BB6A72.",
+  "Đạo cụ cà phê: tách + đĩa sứ hồng xếp chồng, kem sữa, hạt cà phê; số thứ tự '01' nghiêng đặt trên vết tách cà phê hồng mờ giữa hai đường kẻ mảnh.",
+  "Sticker oval nghiêng gradient hồng nâu (#B0524E → #C98B88 / #B04E5E) có vòng viền trắng 1 px lùi vào, tên shade đậm trắng + mô tả + emoji ☕ / 🌹, bóng xanh nhạt #86A5D4.",
+  "Jelly pill '#DewyGlowTint' (hồng san hô #EE9295 → #F07575) chữ trắng đậm.",
+  "Look card: ảnh model trong khung trắng nghiêng có bóng #9F7671, oval 'LOOK 1/2' gradient #EC8F8F → #F1BFC7 + tên shade đậm #D26465, thẻ trắng nghiêng ghi credit MẮT/MÁ/MÔI.",
+  "Model nữ mặc sơ mi mocha / váy satin hồng; ảnh chính có dải mauve dưới với 'Rose Presso Collection' serif nghiêng trắng."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/el_Tint_Description_VIE_26_27_RosePresso_Long_ver_VN_Rose_Espresso_1_2_88a211",
+   "what": "PSB 4100×14650 (2 artboard 2000 px): #DewyGlowTint pill + model, lockup ROSE PRESSO + 'hince Rose Presso Collection' + tách xếp chồng, '2 màu Rose mới' + sticker + review bubble; artboard 2: số 01/02 trên vết tách cà phê (phần còn lại cấp line)."
+  },
+  {
+   "file": "research/_psd/hince/_Gel_Tint_Description_VIE_26_27_RosePresso_Long_ver_VN_Rose_Espresso_3_647603",
+   "what": "'2 màu MỚI', look card LOOK 1 Rose Presso / LOOK 2 Allure Rose, khung ảnh nghiêng, thẻ credit nghiêng; nhóm layer 'FW' (26 ROSE PRESSO) tách khỏi nhóm '밀키솝'."
+  },
+  {
+   "file": "research/_psd/hince/_Gel_Tint_Description_VIE_26_27_RosePresso_Long_ver_VN_Rose_Espresso_6_3b0736",
+   "what": "Trang ombre: texture cọ khô (smart object 3. 하단, 90%), lettering trắng ngang (object, 80%), model váy satin, ảnh tách + hạt cà phê."
+  },
+  {
+   "file": "research/_psd/hince/ow_Gel_Tint_Description_VIE_26_27_RosePresso_VN_01_A_nh_Chi_nh_800x800_edb7ad",
+   "what": "8 ảnh chính 800×800 (text raster, không có text layer)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_Description_VIE_26_27_RosePresso_VN_Rose_Espresso_1..8.png",
+   "what": "Bản xuất 800×800 của ảnh chính."
+  },
+  {
+   "file": "research/_psd/hince/*Rose_Espresso_4_93e129, *Rose_Espresso_5_5b83ca",
+   "what": "Nội dung cấp line (Raw Rose bán chạy, chăm sóc môi, clinical) — không lặp lại."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki/",
+   "what": "Sản phẩm R026, R027 (1532×1527)."
+  },
+  {
+   "file": "research/_web/hince_official.md (line 507)",
+   "what": "Rosepresso (2025 F/W) 'rose × espresso', Mocha Mousse meets Allure Rose, classic & modern; R026 cinnamon rose, R027 mauve rose."
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#D26465",
+   "from": "_Gel_Tint_..._Rose_Espresso_3_647603 / (VN) Raw Glow Gel Tint_Rose Espresso_3 / 01 new look / Title / 2 màu MỚI",
+   "use": "tiêu đề serif, tên shade, hộp '2 màu Rose mới'"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#D16262",
+   "from": "el_Tint_..._Rose_Espresso_1_2_88a211 / (VN) Raw Glow Gel Tint_Rose Espresso_1 / 02 청량광 틴트 / Rose presso / hince Rose Presso Collection",
+   "use": "dòng tên bộ sưu tập"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2A2A2A",
+   "from": "88a211 / 02 청량광 틴트 / Rose presso / Sắc rose trầm dịu…",
+   "use": "body"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCE8E7",
+   "from": "88a211 artboard Rose Espresso_1 y7400 (sampled)",
+   "use": "nền lockup — trên"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4DCDC",
+   "from": "88a211 artboard Rose Espresso_1 y9000 (sampled)",
+   "use": "nền lockup — giữa"
+  },
+  {
+   "role": "nền",
+   "hex": "#D9C4BF",
+   "from": "88a211 artboard Rose Espresso_1 y9800 (sampled)",
+   "use": "nền mocha xám dưới tách xếp chồng"
+  },
+  {
+   "role": "nền",
+   "hex": "#B38E83",
+   "from": "88a211 artboard Rose Espresso_1 y3350 (sampled)",
+   "use": "nền mocha đỉnh khối #DewyGlowTint"
+  },
+  {
+   "role": "nền",
+   "hex": "#FAECEB",
+   "from": "88a211 artboard Rose Espresso_1 y5500 (sampled)",
+   "use": "nền hồng sáng phía dưới khối model"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EDCECB",
+   "from": "smart object 로즈프레소_background_RGB (3b0736 / 3. 하단) sampled 5%",
+   "use": "texture ombre — đỉnh"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E2B1AC",
+   "from": "로즈프레소_background_RGB sampled 50%",
+   "use": "texture ombre — giữa"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#BB6A72",
+   "from": "로즈프레소_background_RGB sampled 70–95%",
+   "use": "texture ombre — đáy mauve"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B0524E",
+   "from": "88a211 / 03 리뷰 / 그룹 93 / 시나몬 로즈☕ ROSE PRESSO / 타원 1015 (sampled composite, trái)",
+   "use": "sticker Rose Presso — đầu đậm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C98B88",
+   "from": "88a211 / 03 리뷰 / 그룹 93 / 시나몬 로즈☕ ROSE PRESSO / 타원 1015 (sampled composite, phải)",
+   "use": "sticker Rose Presso — đầu nhạt"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B04E5E",
+   "from": "88a211 / 03 리뷰 / 그룹 93 / 로즈프레소 / 타원 1015 복사 3 (sampled composite)",
+   "use": "Sticker Allure Rose"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#86A5D4",
+   "from": "88a211 / 03 리뷰 / 그룹 93 / … / 타원 1015 DropShadow",
+   "use": "bóng sticker (xanh nhạt 43%)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F39797",
+   "from": "88a211 / 02 청량광 틴트 / title / 사각형 1080 GradientOverlay stop 0",
+   "use": "jelly pill — stop 0 (bên phải)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F1BFC7",
+   "from": "88a211 / 02 청량광 틴트 / title / 사각형 1080 GradientOverlay stop 100",
+   "use": "Jelly pill — điểm dừng 100"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#EE9295",
+   "from": "88a211 composite pill trái (sampled)",
+   "use": "màu nhìn thấy của pill — trái"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F07575",
+   "from": "88a211 composite pill phải (sampled)",
+   "use": "màu nhìn thấy của pill — phải"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#EC8F8F",
+   "from": "647603 / 01 new look / 01 로즈 프레소 / 타원 1058 GradientOverlay stop 0",
+   "use": "oval LOOK"
+  },
+  {
+   "role": "chữ",
+   "hex": "#A65648",
+   "from": "647603 / (VN) Raw Glow Gel Tint_Rose Espresso_3 / 01 new look / MẮT | Single eye shadow…",
+   "use": "Credit look Rose Presso"
+  },
+  {
+   "role": "chữ",
+   "hex": "#9D4051",
+   "from": "647603 / 01 new look / EYE | Single eye shadow…",
+   "use": "Credit look Allure Rose"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#9F7671",
+   "from": "647603 / 01 new look / 01 / 사각형 870 복사 DropShadow 42% b10",
+   "use": "bóng khung ảnh look"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DB6165",
+   "from": "smart object 모양 707 (88a211 / Rose Espresso_2 / 01 / title / 01 / 모양 707, opacity 80%) sampled",
+   "use": "vết tách cà phê dưới số"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EE8AA6",
+   "from": "88a211 / Rose Espresso_2 / 01 / title / 01 (glow)",
+   "use": "quầng sáng số 01"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "lockup_bg",
+   "stops": [
+    [
+     "#FCE8E7",
+     0
+    ],
+    [
+     "#F4DCDC",
+     55
+    ],
+    [
+     "#D9C4BF",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "88a211 artboard 1 y7400 / 9000 / 9800 (sampled)"
+  },
+  {
+   "name": "dewy_bg",
+   "stops": [
+    [
+     "#B38E83",
+     0
+    ],
+    [
+     "#DAC3BD",
+     20
+    ],
+    [
+     "#FAECEB",
+     60
+    ]
+   ],
+   "angle": 180,
+   "from": "88a211 artboard 1 y3350 / 4000 / 5500 (sampled)"
+  },
+  {
+   "name": "ombre_drybrush",
+   "stops": [
+    [
+     "#EDCECB",
+     0
+    ],
+    [
+     "#E2B1AC",
+     50
+    ],
+    [
+     "#BB6A72",
+     70
+    ],
+    [
+     "#BB6A72",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "로즈프레소_background_RGB (sampled) — dùng PNG texture, không thay bằng CSS"
+  },
+  {
+   "name": "jelly_dewy",
+   "stops": [
+    [
+     "#F39797",
+     0
+    ],
+    [
+     "#F1BFC7",
+     100
+    ]
+   ],
+   "angle": -180,
+   "from": "88a211 / 02 청량광 틴트 / title / 사각형 1080 (CSS 270deg); composite nhìn #EE9295 trái → #F07575 phải do Satin #FDB3B3 82% + Bevel"
+  },
+  {
+   "name": "look_oval",
+   "stops": [
+    [
+     "#EC8F8F",
+     0
+    ],
+    [
+     "#F1BFC7",
+     100
+    ]
+   ],
+   "angle": -180,
+   "from": "647603 / 01 new look / 01 로즈 프레소 / 타원 1058"
+  },
+  {
+   "name": "sticker_rose_presso",
+   "stops": [
+    [
+     "#B0524E",
+     0
+    ],
+    [
+     "#C98B88",
+     100
+    ]
+   ],
+   "angle": 0,
+   "from": "88a211 / 03 리뷰 / 그룹 93 (sampled composite)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập (lockup)",
+   "font_original": "Akkurat-Bold (thiếu 102 glyph VN)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "title (chữ hince luôn viết thường)",
+   "color": "#D16262",
+   "effects": "none",
+   "sample": "hince Rose Presso Collection",
+   "from": "el_Tint_..._Rose_Espresso_1_2_88a211 / (VN) Raw Glow Gel Tint_Rose Espresso_1 / 02 청량광 틴트 / Rose presso (80 px @2000)"
+  },
+  {
+   "role": "body",
+   "font_original": "NotoSansCJKkr-Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 34,
+   "tracking": -10,
+   "leading": 1.43,
+   "case": "sentence",
+   "color": "#2A2A2A",
+   "effects": "none",
+   "sample": "Sắc rose trầm dịu được hòa quyện cùng / sắc espresso mềm mượt, tạo nên lớp màu tinh tế",
+   "from": "88a211 / 02 청량광 틴트 / Rose presso (63 px, ld 90)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 97,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "trên jelly pill 812×149",
+   "sample": "#DewyGlowTint",
+   "from": "88a211 / (VN) Raw Glow Gel Tint_Rose Espresso_1 / 02 청량광 틴트 / title / #DewyGlowTint (180 px)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 49,
+   "tracking": -15,
+   "leading": 1.35,
+   "case": "sentence",
+   "color": "#2A2A2A",
+   "effects": "none",
+   "sample": "Màu sắc tươi tắn hơn sau mỗi lớp son / Độ bóng mềm mượt, càng layer càng nổi bật",
+   "from": "88a211 / 02 청량광 틴트 / title (90 px)"
+  },
+  {
+   "role": "Tên màu (nhãn dán)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "dòng 2 mô tả ≈25 px; emoji ☕ (Rose Presso) / 🌹 (Allure Rose) — AppleColorEmoji 80×0.93 px",
+   "sample": "ROSE PRESSO / Màu hồng quế",
+   "from": "88a211 / 03 리뷰 / 그룹 93 / 시나몬 로즈☕ ROSE PRESSO (76×0.93 px); Allure: 'ALLURE ROSE / Hồng ánh tím nhạt'"
+  },
+  {
+   "role": "pill (hộp chữ)",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trên hộp #D26465 598×98 (사각형 1014)",
+   "sample": "2 màu Rose mới",
+   "from": "88a211 / (VN) Raw Glow Gel Tint_Rose Espresso_1 / 03 리뷰 / 2 màu Rose mới (120 px)"
+  },
+  {
+   "role": "tiêu đề phụ",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#D26465",
+   "effects": "none",
+   "sample": "Tiếp nối cơn sốt cháy hàng #RawRose",
+   "from": "88a211 / 03 리뷰 / Tiếp nối cơn sốt cháy hàng #RawRose (92.4×0.92 px) — câu bán hàng, không dùng trong template"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (serif)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "sentence",
+   "color": "#D26465",
+   "effects": "số: font-variant-numeric lining-nums",
+   "sample": "Hiệu ứng căng bóng ẩm mượt",
+   "from": "88a211 / (VN) Raw Glow Gel Tint_Rose Espresso_1 / 그룹 125 / Hiệu ứng căng bóng ẩm mượt (120 px)"
+  },
+  {
+   "role": "Tên bộ sưu tập (trang look)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 102,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#D26465",
+   "effects": "số: font-variant-numeric lining-nums (brand master)",
+   "sample": "2 màu MỚI",
+   "from": "_Gel_Tint_..._Rose_Espresso_3_647603 / 01 new look / Title / 2 màu MỚI (200×0.948 px)"
+  },
+  {
+   "role": "Chú thích (khung oval LOOK)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trên oval 207×81 (타원 1058); số lining-nums",
+   "sample": "LOOK 1",
+   "from": "647603 / 01 new look / 01 로즈 프레소 / LOOK 1 (60 px)"
+  },
+  {
+   "role": "Tên màu (look)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 61,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#D26465",
+   "effects": "none",
+   "sample": "ROSE PRESSO",
+   "from": "647603 / 01 new look / 01 로즈 프레소 / ROSE PRESSO (120×0.948 px); 02 얼루어 로즈 / ALLURE ROSE"
+  },
+  {
+   "role": "Chú thích (credit look)",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#A65648 (look 1) / #9D4051 (look 2)",
+   "effects": "trên thẻ trắng nghiêng",
+   "sample": "MẮT | Single eye shadow 21 Mocha Presso, 22 Allure Rose",
+   "from": "647603 / (VN) Raw Glow Gel Tint_Rose Espresso_3 / 01 new look / MẮT | … (45×1.25 px)"
+  },
+  {
+   "role": "caption (bubble lời mời)",
+   "font_original": "NotoSansCJKkr-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#2A2A2A",
+   "effects": "trong bubble trắng bo tròn có bóng",
+   "sample": "Xem hình ảnh thực tế từ người dùng!",
+   "from": "647603 / 01 new look / Title / 그룹 123 (75 px)"
+  },
+  {
+   "role": "Số thứ tự",
+   "font_original": "Optima-BoldItalic (không có trong kit)",
+   "font_kit": "Constantia Bold Italic (thay thế gần)",
+   "font_kit_file": "fonts/constanz.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 45,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "outer glow #EE8AA6 67% b46@2000; đặt trên vết tách cà phê 모양 707 (80%); số lining-nums; hoặc dùng PNG element number_01_cup_hairline",
+   "sample": "01",
+   "from": "88a211 / (VN) Raw Glow Gel Tint_Rose Espresso_2 / 01 / title / 01 (110×0.764 px)"
+  },
+  {
+   "role": "collection title (ảnh chính 800)",
+   "font_original": "raster — khớp mắt Constantia Italic + Constantia",
+   "font_kit": "Constantia Italic / Constantia Regular",
+   "font_kit_file": "fonts/constani.ttf; fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 108,
+   "tracking": -15,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "trên dải mauve #BC6D72 đáy ảnh; dòng trên 'Raw Glow Gel Tint' ≈40 px",
+   "sample": "Rose Presso Collection",
+   "from": "Description/…RosePresso_VN_Rose_Espresso_1.png (800×800, text raster, đo mắt)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "rose_presso_emboss",
+   "text": "ROSE PRESSO",
+   "desc": "Chữ serif trang trí xếp 2 tầng so le: 'ROSE' trên (chữ R, S lớn có móc xoắn), 'PRESSO' dưới lệch phải; nét như chữ nổi: viền ngoài hồng đậm, lòng chữ hồng nhạt có vân khắc trắng, bóng mềm — như chữ in nổi trên tách sứ. Ký tự cuối kết bằng một khối vuông nghiêng viền nổi. Bản trắng: 1 dòng ngang 'ROSE PRESSO', trắng đặc, dùng trên nền mocha/mauve ở 80% opacity.",
+   "asset": "assets/rgt_rose_presso__lettering__rose_presso_emboss_pink_stacked.webp",
+   "variants": [
+    "assets/rgt_rose_presso__lettering__rose_presso_white_horizontal.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Smart Object key copy Rose Presso: Main_Vertical / Sub_Horizontal)",
+   "recipe": "Serif trang trí kiểu art-nouveau, chữ hoa có móc xoắn; ROSE / PRESSO 2 dòng, dòng 2 lệch phải ≈ 20% và to hơn ≈ 1.15×; fill #F4C9CC, stroke ngoài 3% chiều cao chữ #D9868A, Bevel emboss mềm highlight trắng, inner shadow #C86F74 nhẹ. Bản trắng: fill #FFFFFF, opacity 80%.",
+   "ai_prompt": "Ornate embossed serif lettering 'ROSE' on top and 'PRESSO' below shifted right, art-nouveau capitals with curly swashes, light rose-pink fill with darker rose outline and soft white emboss highlights like raised lettering on a pink porcelain coffee cup, the last letter ending in a small tilted square, transparent background.",
+   "when": "Lockup/cover của bộ Rose Presso; bản hồng trên nền hồng phấn, bản trắng trên nền mocha/mauve hoặc texture ombre.",
+   "dont": [
+    "Không gõ lại bằng font",
+    "Bản trắng không đặt trên nền sáng",
+    "Không dùng chữ jelly RAW GLOW thay cho lettering này"
+   ],
+   "svg": "assets/rgt_rose_presso__lettering__rose_presso_emboss_pink_stacked.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color_compact, 27 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_rose_presso__lettering__rose_presso_white_horizontal.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "sticker_oval",
+   "name": "Sticker màu hình oval",
+   "type": "sticker",
+   "asset": "assets/rgt_rose_presso__element__sticker_oval_rose_presso.webp",
+   "desc": "Oval nghiêng ~-8°, gradient hồng nâu, vòng viền trắng 1 px lùi vào, chữ trắng đậm tên shade + mô tả + emoji (☕ Rose Presso / 🌹 Allure Rose). Bản Allure Rose: rgt_rose_presso__element__sticker_oval_allure_rose.png.",
+   "spec": "383×161 px @1080 (710×298 px @2000); viền trắng 1 px lùi vào khoảng 10 px; đổ bóng #86A5D4 43% (d2 b8); chữ 38 px + 25 px.",
+   "when": "Gắn tên shade cạnh texture/sản phẩm",
+   "placement": "Chồng lên mép vệt son/sản phẩm, 2 sticker chéo nhau (trái-trên / phải-dưới)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "look_pill",
+   "name": "Oval LOOK + tên shade",
+   "type": "pill",
+   "asset": "assets/rgt_rose_presso__element__pill_look_1_rose_presso.webp",
+   "desc": "Oval nhỏ gradient #EC8F8F → #F1BFC7 với 'LOOK 1' Constantia trắng, dưới là tên shade Akkurat-Bold #D26465. Bản 2: rgt_rose_presso__element__pill_look_2_allure_rose.png.",
+   "spec": "Hình oval 207×81 px @1080 (383×150 @2000); drop shadow #D07E8C opacity 43%, distance 4, blur 3; inner glow trắng 11%; bevel 30",
+   "when": "Đầu mỗi look card",
+   "placement": "Góc trên trái (look 1) / phải (look 2) của khung ảnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "look_frame",
+   "name": "Khung ảnh look nghiêng",
+   "type": "frame",
+   "asset": "assets/rgt_rose_presso__element__spec_look_frame.webp",
+   "desc": "Ảnh model trong khung trắng, nghiêng ~-5°, bóng mềm nâu hồng.",
+   "spec": "Khung 779×989 px @1080 (1443×1831 @2000); ảnh thụt vào ≈17 px; drop shadow #9F7671 opacity 42%, distance 0, blur 10 @2000",
+   "when": "Thẻ Look (Look card)",
+   "placement": "Giữa trang, chồng lên vệt son lớn phía sau",
+   "svg": "assets/rgt_rose_presso__element__spec_look_frame.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "credit_card",
+   "name": "Thẻ credit nghiêng",
+   "type": "card",
+   "asset": "assets/rgt_rose_presso__element__card_tilted_white.webp",
+   "desc": "Thẻ chữ nhật trắng nghiêng nhẹ, viền mảnh hồng, chứa dòng credit MẮT/MÁ/MÔI.",
+   "spec": "819×205 px @1080 (1516×379@2000); chữ credit Noto Sans CJK KR Bold 30 px #A65648/#9D4051",
+   "when": "Dưới khung ảnh look",
+   "placement": "Chồng góc dưới khung ảnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "number_cup",
+   "name": "Số thứ tự trên vết tách cà phê",
+   "type": "divider",
+   "asset": "assets/rgt_rose_presso__element__number_01_cup_hairline.webp",
+   "desc": "Hai đường kẻ mảnh hồng hai bên, giữa là vết tách cà phê hồng mờ và số '01' nghiêng trắng có quầng hồng.",
+   "spec": "917×140 px @1080 (1699×259 @2000); hình chiếc cốc 707 độ mờ 80%; số dùng font Optima-BoldItalic 45 px",
+   "when": "Đánh số mục (01, 02…) trên trang dài/slide",
+   "placement": "Căn giữa, ngay trên heading mục",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "coffee_cup_icon",
+   "name": "Icon tách cà phê",
+   "type": "icon",
+   "asset": "assets/rgt_rose_presso__element__icon_coffee_cup_sharp.webp",
+   "desc": "Hình tách + đĩa đặc màu #DB6165; bản mờ (blur) rgt_rose_presso__element__icon_coffee_cup_blur.png là cách dùng trong nguồn.",
+   "spec": "bản sắc 170×130 px (nhỏ — chỉ dùng ≤ 170 px); bản mờ 307×259 px",
+   "when": "Nền số thứ tự, điểm nhấn nhỏ",
+   "placement": "Sau số / cạnh tiêu đề",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "review_bubble",
+   "name": "Bubble đánh giá",
+   "type": "card",
+   "asset": "assets/rgt_rose_presso__element__bubble_review_empty.webp",
+   "desc": "Bubble trắng bo góc lớn có đuôi góc dưới phải, bevel mềm, bóng hồng xám.",
+   "spec": "830×334 px @1080 (1537×619@2000); drop shadow #AC9090 50% d15 b50@2000; bevel shadow #C88A86; nội dung: 5 sao + trích dẫn (không đưa trích dẫn/claim vào template)",
+   "when": "Trích dẫn người dùng (cần nguồn duyệt)",
+   "placement": "Dưới sticker/texture",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "drybrush_ombre",
+   "name": "Texture cọ khô ombre",
+   "type": "texture",
+   "asset": "assets/rgt_rose_presso__texture__drybrush_ombre_rose_mocha.webp",
+   "desc": "Vệt cọ khô dọc như sơn loang: trên hồng phấn #EDCECB, giữa vệt rách #E2B1AC, dưới mauve đặc #BB6A72.",
+   "spec": "1970×1754 px; nguồn dùng opacity 90%; scale theo chiều ngang, phần mauve ở dưới",
+   "when": "Nền cover/ảnh chính, nền trang statement",
+   "placement": "Toàn khung hoặc nửa dưới",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "rose_box",
+   "name": "Hộp chữ '2 màu Rose mới'",
+   "type": "tab",
+   "asset": "assets/rgt_rose_presso__element__spec_rose_box.webp",
+   "desc": "Chữ nhật đặc #D26465 chữ trắng đậm.",
+   "spec": "598×98 px @1080 (1108×182 px @2000), bo góc 0.",
+   "when": "Nhấn thông tin ra mắt",
+   "placement": "Căn giữa dưới câu dẫn",
+   "svg": "assets/rgt_rose_presso__element__spec_rose_box.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "jelly_pill_dewy",
+   "name": "Pill jelly #DewyGlowTint",
+   "type": "pill",
+   "asset": "assets/rgt_rose_presso__element__spec_jelly_pill_dewy.webp",
+   "desc": "Như jelly pill của line nhưng tông san hô ấm.",
+   "spec": "812×149 px @1080 (1503×276 @2000), bo góc 50%; CSS linear-gradient(90deg,#EE9295,#F07575) (màu hiển thị) — hiệu ứng lớp: Gradient Overlay -180° #F39797→#F1BFC7 + Satin #FDB3B3 82% + Bevel b30 shadow #F3AF97 + Inner Glow trắng 11% + Drop Shadow #D07E8C 43% d4 b3",
+   "when": "Hashtag chính trên khối model",
+   "placement": "Căn giữa dưới câu dẫn 2 dòng",
+   "svg": "assets/rgt_rose_presso__element__spec_jelly_pill_dewy.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "coffee_cup_blur_hq",
+   "name": "Icon tách cà phê mờ (HQ)",
+   "type": "icon",
+   "asset": "assets/rgt_rose_presso__element__icon_coffee_cup_blur.webp",
+   "desc": "Chi tiết tách cà phê làm mờ nhẹ từ PSD gốc Rose Presso.",
+   "spec": "Đặt lớp L1 làm chiều sâu nền café ấm áp; không che sản phẩm hay lettering.",
+   "when": "Tạo bối cảnh Rose Presso trên Story / Feed",
+   "placement": "Góc nền phía sau sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_jelly_pill",
+   "name": "Pill bóng 3D kiểu #DewyGlowTint (Rose Presso)",
+   "type": "pill",
+   "asset": "assets/rgt_rose_presso__element__kit_jelly_pill.webp",
+   "svg": "assets/rgt_rose_presso__element__kit_jelly_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn viên thuốc bóng nổi 3D sắc hồng đất có viền sáng kính bên trong — bám sát 100% mẫu pill thực tế của KV Rose Presso HQ.",
+   "spec": "Gradient hồng mocha mềm, viền phản xạ trắng bên trong; dùng thay chữ Việt tự do (#DewyGlowTint, LOOK 1, LOOK 2).",
+   "when": "Đặt làm nhãn hashtag trung tâm trên ảnh mẫu hoặc nhãn LOOK 1 / LOOK 2",
+   "placement": "Phía trên ảnh chân dung hoặc góc đầu khối look ở lớp L3"
+  },
+  {
+   "id": "kit_tilted_polaroid",
+   "name": "Khung ảnh nghiêng kèm bảng công thức (Look Card HQ)",
+   "type": "card",
+   "asset": "assets/rgt_rose_presso__element__kit_tilted_polaroid.webp",
+   "svg": "assets/rgt_rose_presso__element__kit_tilted_polaroid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Khung ảnh trắng nghiêng nhẹ 2.2° gắn liền ô công thức MẮT | MÁ | MÔI nét mảnh — bám đúng bố cục đặc trưng nhất của Rose Presso HQ.",
+   "spec": "Nền trắng sạch đổ bóng mềm 12%, ô công thức viền mảnh 0.9 px bên dưới ảnh.",
+   "when": "Trình bày công thức trang điểm toàn mặt theo từng màu R026 / R027",
+   "placement": "Chính giữa bố cục Story 9:16 hoặc Feed 4:5 ở lớp L2"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "lockup_cups",
+   "name": "Lettering + tên bộ sưu tập + tách xếp chồng",
+   "format": "4x5",
+   "ref": "refs/rgt_rose_presso__ref__lettering_lockup_stacked_cups.webp",
+   "zones": [
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.1,
+     "y": 0.0,
+     "w": 0.2926,
+     "h": 0.16,
+     "px": [
+      108,
+      0,
+      316,
+      216
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering rose_presso_emboss (hồng)"
+    },
+    {
+     "name": "Tên bộ sưu tập",
+     "x": 0.0741,
+     "y": 0.1481,
+     "w": 0.4926,
+     "h": 0.0237,
+     "px": [
+      80,
+      200,
+      532,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "hince Rose Presso Collection #D16262",
+     "layer_note": "Đặt lớp L4 chồng có chủ đích trên 'lettering' (L3)"
+    },
+    {
+     "name": "body",
+     "x": 0.0741,
+     "y": 0.1956,
+     "w": 0.6963,
+     "h": 0.0533,
+     "px": [
+      80,
+      264,
+      752,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "body 2 dòng"
+    },
+    {
+     "name": "Đạo cụ",
+     "x": 0.1481,
+     "y": 0.2726,
+     "w": 0.7519,
+     "h": 0.7274,
+     "px": [
+      160,
+      368,
+      812,
+      982
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "tách + đĩa sứ hồng xếp chồng, kem sữa, tuýp R026"
+    }
+   ],
+   "rules": [
+    "Nền lockup_bg",
+    "Lettering + chữ căn trái, khối tách lệch phải-dưới"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1067,
+    1600
+   ]
+  },
+  {
+   "id": "dewy_pill_model",
+   "name": "Câu dẫn + #DewyGlowTint + model",
+   "format": "9x16",
+   "ref": "refs/rgt_rose_presso__ref__dewyglowtint_pill_model.webp",
+   "zones": [
+    {
+     "name": "tiêu đề chính",
+     "x": 0.037,
+     "y": 0.0792,
+     "w": 0.9259,
+     "h": 0.0625,
+     "px": [
+      40,
+      152,
+      1000,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "headline VN 2 dòng #2A2A2A"
+    },
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.1111,
+     "y": 0.1667,
+     "w": 0.763,
+     "h": 0.0667,
+     "px": [
+      120,
+      320,
+      824,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "element jelly_pill_dewy"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.0,
+     "y": 0.25,
+     "w": 1.0,
+     "h": 0.75,
+     "px": [
+      0,
+      480,
+      1080,
+      1440
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "model cầm tuýp R026"
+    }
+   ],
+   "rules": [
+    "Nền dewy_bg (mocha → hồng sáng)"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    800,
+    1600
+   ]
+  },
+  {
+   "id": "stickers_texture",
+   "name": "2 màu Rose mới + sticker quanh vệt son",
+   "format": "9x16",
+   "ref": "refs/rgt_rose_presso__ref__stickers_texture_review_bubble.webp",
+   "zones": [
+    {
+     "name": "dòng dẫn (lead)",
+     "x": 0.04,
+     "y": 0.0846,
+     "w": 0.92,
+     "h": 0.0515,
+     "px": [
+      40,
+      184,
+      920,
+      112
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "subtitle 2 dòng"
+    },
+    {
+     "name": "Hộp",
+     "x": 0.232,
+     "y": 0.1397,
+     "w": 0.552,
+     "h": 0.0441,
+     "px": [
+      232,
+      304,
+      552,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element rose_box"
+    },
+    {
+     "name": "chất liệu / kết cấu (texture)",
+     "x": 0.196,
+     "y": 0.1985,
+     "w": 0.764,
+     "h": 0.5,
+     "px": [
+      196,
+      432,
+      764,
+      1088
+     ],
+     "grid_cols": "col 3–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "vệt son 2 màu + đầu cọ"
+    },
+    {
+     "name": "Sticker A",
+     "x": 0.102,
+     "y": 0.2316,
+     "w": 0.354,
+     "h": 0.0735,
+     "px": [
+      102,
+      504,
+      354,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Sticker Allure Rose",
+     "layer_note": "L4 đặt trên: texture (L1)"
+    },
+    {
+     "name": "Sticker B",
+     "x": 0.57,
+     "y": 0.4265,
+     "w": 0.358,
+     "h": 0.0662,
+     "px": [
+      570,
+      928,
+      358,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn dán Rose Presso",
+     "layer_note": "L4 đặt trên: texture (L1)"
+    },
+    {
+     "name": "đánh giá (review)",
+     "x": 0.18,
+     "y": 0.5809,
+     "w": 0.756,
+     "h": 0.1691,
+     "px": [
+      180,
+      1264,
+      756,
+      368
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element review_bubble",
+     "layer_note": "L3 đặt trên: texture (L1)"
+    }
+   ],
+   "rules": [
+    "Nền trắng/hồng rất nhạt",
+    "Hai sticker chéo nhau quanh texture"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2176
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2136
+    ]
+   },
+   "ref_size": [
+    736,
+    1600
+   ]
+  },
+  {
+   "id": "look_card",
+   "name": "Thẻ Look (Look card)",
+   "format": "4x5",
+   "ref": "refs/rgt_rose_presso__ref__look_cards_tilted_frames.webp",
+   "zones": [
+    {
+     "name": "Vệt swatch 1",
+     "x": 0.04,
+     "y": 0.1459,
+     "w": 0.96,
+     "h": 0.3482,
+     "px": [
+      40,
+      496,
+      960,
+      1184
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền vệt son bóng Rose Presso chéo cỡ lớn"
+    },
+    {
+     "name": "Vệt swatch 2",
+     "x": 0.0,
+     "y": 0.5859,
+     "w": 1.0,
+     "h": 0.3882,
+     "px": [
+      0,
+      1992,
+      1000,
+      1320
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền vệt son bóng Allure Rose chéo cỡ lớn"
+    },
+    {
+     "name": "Khung 1",
+     "x": 0.336,
+     "y": 0.2259,
+     "w": 0.664,
+     "h": 0.2729,
+     "px": [
+      336,
+      768,
+      664,
+      928
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Khung ảnh chân dung người mẫu Look 1 viền trắng",
+     "layer_note": "L1 đặt trên: smear 1 (L0)"
+    },
+    {
+     "name": "khung 2 (frame 2)",
+     "x": 0.0,
+     "y": 0.6447,
+     "w": 0.648,
+     "h": 0.2659,
+     "px": [
+      0,
+      2192,
+      648,
+      904
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Khung ảnh chân dung người mẫu Look 2 viền trắng",
+     "layer_note": "L1 đặt trên: smear 2 (L0)"
+    },
+    {
+     "name": "Sản phẩm 1",
+     "x": 0.04,
+     "y": 0.3812,
+     "w": 0.312,
+     "h": 0.16,
+     "px": [
+      40,
+      1296,
+      312,
+      544
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Chai son tint Look 1 và nắp cọ mở",
+     "layer_note": "L2 đặt trên: smear 1 (L0), frame 1 (L1)"
+    },
+    {
+     "name": "Sản phẩm 2",
+     "x": 0.608,
+     "y": 0.7906,
+     "w": 0.32,
+     "h": 0.1553,
+     "px": [
+      608,
+      2688,
+      320,
+      528
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Chai son tint Look 2 và nắp cọ mở",
+     "layer_note": "L2 đặt trên: smear 2 (L0), frame 2 (L1)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.232,
+     "y": 0.0494,
+     "w": 0.536,
+     "h": 0.04,
+     "px": [
+      232,
+      168,
+      536,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "2 màu MỚI"
+    },
+    {
+     "name": "tiêu đề phụ",
+     "x": 0.102,
+     "y": 0.0988,
+     "w": 0.796,
+     "h": 0.0471,
+     "px": [
+      102,
+      336,
+      796,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "XEM HÌNH ẢNH THỰC TẾ TỪ NGƯỜI DÙNG! speech bubble"
+    },
+    {
+     "name": "Tên màu 1",
+     "x": 0.072,
+     "y": 0.2047,
+     "w": 0.42,
+     "h": 0.0259,
+     "px": [
+      72,
+      696,
+      420,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ROSE PRESSO",
+     "layer_note": "L3 đặt trên: smear 1 (L0), frame 1 (L1)"
+    },
+    {
+     "name": "Credit 1",
+     "x": 0.352,
+     "y": 0.4847,
+     "w": 0.648,
+     "h": 0.0612,
+     "px": [
+      352,
+      1648,
+      648,
+      208
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Look 1 MẮT/MÁ/MÔI credit card",
+     "layer_note": "L3 đặt trên: smear 1 (L0), frame 1 (L1)"
+    },
+    {
+     "name": "Tên màu 2",
+     "x": 0.508,
+     "y": 0.6071,
+     "w": 0.42,
+     "h": 0.0259,
+     "px": [
+      508,
+      2064,
+      420,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ALLURE ROSE",
+     "layer_note": "L3 đặt trên: smear 2 (L0)"
+    },
+    {
+     "name": "Credit 2",
+     "x": 0.0,
+     "y": 0.8941,
+     "w": 0.648,
+     "h": 0.0612,
+     "px": [
+      0,
+      3040,
+      648,
+      208
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Thẻ credit Look 2 EYE/CHEEK/LIP",
+     "layer_note": "L3 đặt trên: smear 2 (L0), frame 2 (L1), product 2 (L2)"
+    },
+    {
+     "name": "Nhãn Look 1 dạng viên",
+     "x": 0.072,
+     "y": 0.1694,
+     "w": 0.186,
+     "h": 0.0235,
+     "px": [
+      72,
+      576,
+      186,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Thẻ pill LOOK 1",
+     "layer_note": "L4 đặt trên: smear 1 (L0)"
+    },
+    {
+     "name": "Nhãn Look 2 dạng viên",
+     "x": 0.726,
+     "y": 0.5741,
+     "w": 0.172,
+     "h": 0.0235,
+     "px": [
+      726,
+      1952,
+      172,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Thẻ pill LOOK 2",
+     "layer_note": "L4 đặt trên: smear 2 (L0)"
+    }
+   ],
+   "rules": [
+    "Look 2 lật gương (pill phải, khung trái)",
+    "Vệt son lớn mờ phía sau khung"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     3400
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     3360
+    ]
+   },
+   "ref_size": [
+    471,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Tuýp Raw Glow Gel Tint thân hồng nâu (R026) / mauve (R027), đặt trong/ cạnh tách sứ hồng, có kem sữa phía trên.",
+  "model": "Model nữ tóc đen dài, sơ mi mocha hoặc váy satin hồng, nền mocha xám; ảnh look: model cầm tuýp gần mặt, ánh sáng mềm.",
+  "background": "Hồng phấn → mocha xám; texture cọ khô ombre hồng → mauve.",
+  "light": "Mềm, ấm, hơi hazy; bóng đổ dài nhẹ trên mặt bàn.",
+  "props": "Tách + đĩa sứ hồng xếp chồng, kem sữa, hạt cà phê, khay phấn mắt (Mocha Presso / Allure Rose)."
+ },
+ "copy_voice": "Ấm, tinh tế, gợi quán cà phê: 'rose trầm dịu', 'espresso mềm mượt', 'hồng quế'. Giữ tiếng Anh: Rose Presso, Allure Rose, #DewyGlowTint, LOOK 1. Không dùng câu bán hàng ('cháy hàng') hay claim trong template.",
+ "do": [
+  "Dùng lettering ROSE PRESSO thật (hồng trên nền sáng, trắng trên mocha)",
+  "Có ít nhất một yếu tố cà phê (tách sứ hồng, vết tách, hạt cà phê) hoặc texture ombre",
+  "Sticker oval nghiêng cho tên shade",
+  "Mọi chữ Constantia có số: font-variant-numeric: lining-nums",
+  "Khổ 9:16: nội dung trong content box, nền/texture phủ kín khung",
+  "[Q06] Giữ unit tách riêng rgt_rose_presso (R026 Rose Presso, R027 Allure Rose) vì hệ visual cà phê/mocha khác hẳn Milky Soap; ghi chú đồng bộ cột Collection trong TSV sau."
+ ],
+ "dont": [
+  "Không dùng bong bóng xà phòng/tường gạch men của Milky Soap",
+  "Không dùng nền xanh",
+  "Không dùng tiêu đề thạch Constantia Italic kiểu Milky Soap cho tên shade (Rose Presso dùng chữ đậm sans phẳng)",
+  "Không đưa trích dẫn review, 'cháy hàng', % vào template"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rgt_rose_presso__ref__dewyglowtint_pill_model.webp",
+   "shows": "Câu dẫn + pill #DewyGlowTint + model nền mocha"
+  },
+  {
+   "file": "refs/rgt_rose_presso__ref__lettering_lockup_stacked_cups.webp",
+   "shows": "Lettering ROSE PRESSO hồng + tên bộ sưu tập + tách sứ xếp chồng"
+  },
+  {
+   "file": "refs/rgt_rose_presso__ref__stickers_texture_review_bubble.webp",
+   "shows": "Hộp '2 màu Rose mới', 2 sticker oval quanh vệt son, bubble review"
+  },
+  {
+   "file": "refs/rgt_rose_presso__ref__number_cup_heading.webp",
+   "shows": "Số 01 trên vết tách cà phê giữa đường kẻ (heading bên dưới là cấp line)"
+  },
+  {
+   "file": "refs/rgt_rose_presso__ref__look_cards_tilted_frames.webp",
+   "shows": "2 màu MỚI + look card nghiêng LOOK 1 / LOOK 2 + thẻ credit"
+  },
+  {
+   "file": "refs/rgt_rose_presso__ref__ombre_model_page6.webp",
+   "shows": "Trang texture ombre + model váy satin + lettering trắng ngang"
+  },
+  {
+   "file": "refs/rgt_rose_presso__ref__main_800_set.webp",
+   "shows": "8 ảnh chính 800×800"
+  },
+  {
+   "file": "refs/rgt_rose_presso__ref__main_800_01_model_title.webp",
+   "shows": "Ảnh chính 1: model + 'Rose Presso Collection' trên dải mauve"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering rose_presso_emboss",
+    "texture drybrush_ombre",
+    "element sticker_oval ×2",
+    "product R026",
+    "product R027",
+    "element coffee_cup_icon"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "texture drybrush_ombre",
+    "element jelly_pill_dewy (CSS)",
+    "lettering rose_presso_emboss",
+    "element sticker_oval ×2",
+    "element number_cup",
+    "product R026",
+    "product R027"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "BLOCKER_Q06",
+   "question": "Tên bộ sưu tập: catalog (facts.json) KHÔNG có 'Rose Presso Collection' — R026/R027 nằm trong 25' S/S Milky Soap Collection. File thiết kế ghi 'hince Rose Presso Collection' (88a211) và 'Rose Presso Collection' (ảnh chính); web chính hãng ghi 'Rosepresso (2025 F/W)'; Rose_Espresso_3 xếp R026 vào nhóm layer 'FW' riêng. Đã tách unit vì hệ thiết kế khác hẳn Milky Soap (mocha/cà phê vs bọt xà phòng/gạch men). Chủ cần xác nhận tên chuẩn và có sửa catalog không.",
+   "decision": "Đã chốt (26/11/2026): Giữ tách unit riêng rgt_rose_presso (R026 Rose Presso, R027 Allure Rose) vì hệ visual cà phê/mocha khác hẳn Milky Soap; ghi chú cập nhật lại cột Collection trong TSV sau.",
+   "source": "Chủ duyệt 26/11/2026 (Q06)"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Mô tả shade có 2 phiên bản: sticker 'Màu hồng quế' / 'Hồng ánh tím nhạt' và thẻ swatch 'Hồng quế pha espresso' (R026) — dùng bản nào?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Akkurat/Akkurat-Bold thiếu tiếng Việt → thay Be Vietnam Pro; Optima-BoldItalic không có trong kit → Constantia Bold Italic hoặc PNG number_cup.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font và size 'Rose Presso Collection' trên ảnh chính 800 là đo mắt (text đã raster).",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "Ký tự cuối của lettering (khối vuông nghiêng) là tách/viên đường? — mô tả theo hình.",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Màu sticker lấy từ composite (layer fill là gradient chưa đọc được).",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Jelly pill #DewyGlowTint có thể là component cấp line (Milky Soap dùng cùng kiểu với #Refreshing Glow Tint) — lead đối chiếu với lines/rgt.",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Template chưa có logo hince (thuộc brand master).",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "APPROVED_Q06",
+   "question": "[Q06] Rose Presso Collection (R026 Rose Presso, R027 Allure Rose): file thiết kế HQ & web tách thành collection riêng (2025 F/W, mood cà phê/mocha), còn catalog TSV xếp R026/R027 vào 25' S/S Milky Soap — giữ unit riêng rgt_rose_presso (đồng thời cập nhật TSV sau) hay gộp vào Milky Soap? (Đề xuất mặc định: Giữ unit riêng vì hệ visual khác hẳn Milky Soap.)",
+   "decision": "Đã chốt (26/11/2026): Giữ tách unit riêng rgt_rose_presso (R026 Rose Presso, R027 Allure Rose) vì hệ visual cà phê/mocha khác hẳn Milky Soap; ghi chú cập nhật lại cột Collection trong TSV sau.",
+   "source": "Chủ duyệt 26/11/2026 (Q06)"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (Rose Presso Collection): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lettering 'ROSE PRESSO' serif trang trí kiểu chữ nổi viền (emboss outline) hồng nhạt, xếp 2 tầng so le ROSE / .",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #D26465 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (Rose Presso Collection): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (Rose Presso Collection): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (Rose Presso Collection): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

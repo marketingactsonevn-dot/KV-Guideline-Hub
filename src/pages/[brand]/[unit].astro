@@ -1,0 +1,61 @@
+---
+import BrandShell from '../../components/BrandShell.svelte';
+import HubLayout from '../../layouts/HubLayout.astro';
+import { BRANDS, BRAND_LIST, cleanName, withBase } from '../../lib/brands';
+import { buildFlatOrder, loadBrandFormats, loadBrandIndex, loadUIDict, loadUnitDossier } from '../../lib/brands.server';
+import type { BrandIndex, BrandSlug } from '../../lib/types';
+
+export function getStaticPaths() {
+  const paths: { params: { brand: BrandSlug; unit: string } }[] = [];
+  for (const b of BRAND_LIST) {
+    const idx = loadBrandIndex(b.slug);
+    for (const u of idx.units) {
+      paths.push({ params: { brand: b.slug, unit: u.id } });
+    }
+  }
+  return paths;
+}
+
+const brandSlug = Astro.params.brand as BrandSlug;
+const unitId = Astro.params.unit as string;
+const brand = BRANDS[brandSlug];
+const idx = loadBrandIndex(brandSlug);
+const allIndexes: Record<BrandSlug, BrandIndex> = {
+  hince: loadBrandIndex('hince'),
+  bbia: loadBrandIndex('bbia'),
+};
+const fmt = loadBrandFormats(brandSlug);
+const uiDict = loadUIDict(brandSlug);
+const rec = loadUnitDossier(brandSlug, unitId)!;
+const flatOrder = buildFlatOrder(brandSlug, idx);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: `${brand.name} · ${cleanName(rec.data.name)} — KV & Design Guideline`,
+  description: rec.data.use_when || rec.data.story || `${brand.name} ${rec.data.name} visual guideline`,
+  inLanguage: ['vi', 'en', 'ko'],
+  isPartOf: { '@type': 'WebSite', name: `${brand.name} KV Guideline` },
+};
+---
+<HubLayout
+  title={`${cleanName(rec.data.name)} · ${brand.name} KV Guideline`}
+  description={rec.data.use_when || rec.data.story || `${brand.name} ${rec.data.name} visual & design dossier`}
+  {brandSlug}
+  {jsonLd}
+  unitJson={rec.data}
+>
+  <BrandShell
+    client:load
+    {brandSlug}
+    pageKind="unit"
+    activeId={unitId}
+    basePath={withBase('')}
+    {uiDict}
+    {idx}
+    {allIndexes}
+    {fmt}
+    {flatOrder}
+    {rec}
+  />
+</HubLayout>

@@ -1,0 +1,1120 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "lst",
+ "name": "BBIA Lucky Shine Tint",
+ "catalog": "BBIA/bbia_lucky_shine_tint",
+ "product_type": "gloss lip tint (square glass bottle, rose-gold cap)",
+ "use_when": "Thiết kế ảnh/video cho BBIA Lucky Shine Tint (son tint bóng, 8 màu 01 Lucky Nude – 08 Lucky Fig), kể cả KV mở bán màu mới 06–08.",
+ "aliases": [
+  "BBIA Lucky Shine Tint",
+  "Lucky Shine Tint",
+  "LUCKY SHINE TINT",
+  "lucky shine",
+  "luckyshine",
+  "LST",
+  "Lucky Glow",
+  "son tint bóng BBIA",
+  "son bóng tint BBIA",
+  "son BBIA Lucky Shine",
+  "BBIA Lucky Shine",
+  "BBIA lucky tint",
+  "Lucky Shine Tin",
+  "Lucky Shiny Tint",
+  "Luckey Shine Tint",
+  "BBIA Glow Series",
+  "Đây là son gì vậy nhỉ",
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "01 Lucky Nude",
+  "02 Lucky Pink",
+  "03 Lucky Peach",
+  "04 Lucky Mauve",
+  "05 Lucky Plum",
+  "06 Lucky Rosy",
+  "07 Lucky Nuts",
+  "08 Lucky Fig",
+  "Lucky Nude",
+  "Lucky Pink",
+  "Lucky Peach",
+  "Lucky Mauve",
+  "Lucky Plum",
+  "Lucky Rosy",
+  "Lucky Nuts",
+  "Lucky Fig"
+ ],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Lucky Nude",
+   "hex": "#D78A80",
+   "desc_vn": "Nude be ấm"
+  },
+  {
+   "code": "02",
+   "name": "Lucky Pink",
+   "hex": "#D68189",
+   "desc_vn": "Hồng sữa"
+  },
+  {
+   "code": "03",
+   "name": "Lucky Peach",
+   "hex": "#E2737A",
+   "desc_vn": "Đào ngọt"
+  },
+  {
+   "code": "04",
+   "name": "Lucky Mauve",
+   "hex": "#CC6883",
+   "desc_vn": "Hồng tím dịu"
+  },
+  {
+   "code": "05",
+   "name": "Lucky Plum",
+   "hex": "#AA4759",
+   "desc_vn": "Mận chín"
+  },
+  {
+   "code": "06",
+   "name": "Lucky Rosy",
+   "hex": "#CD7B85",
+   "desc_vn": "Hồng đất"
+  },
+  {
+   "code": "07",
+   "name": "Lucky Nuts",
+   "hex": "#BA7B6A",
+   "desc_vn": "Nâu hạt"
+  },
+  {
+   "code": "08",
+   "name": "Lucky Fig",
+   "hex": "#C06563",
+   "desc_vn": "Hồng mận pha nâu"
+  }
+ ],
+ "shades_note": "Codes, names, hex from research/BBIA/bbia_lucky_shine_tint/facts.json; desc_vn from the shade cards on the description page (SVN-UniversExtended-Regular captions). 06–08 were launched later ('Thêm màu mới').",
+ "story": "Son tint bóng của BBIA Glow Series: lọ thủy tinh vuông, nắp trụ ánh vàng hồng, lớp son trong mọng. Trang mô tả dùng nền be đào ấm (#F4E5DE → #F8EBE3), chữ 'Lucky Shine Tint' dạng serif tròn màu tím hồng #896873, người mẫu tóc mái đen áo sơ mi trắng, mép giấy xé màu kem nối các khối ảnh. Bảng màu: 8 thẻ môi bóng macro + dải màu có vệt sáng chéo + nhãn '01 LUCKY NUDE / NUDE BE ẤM'. KV mở bán (06–31.08) chuyển sang nền trắng hồng, lọ nằm chéo, pill hồng đỏ 'MỞ BÁN CHÍNH THỨC', con dấu tròn 'Deal chỉ 3 Ngày', thẻ giấy kẹp ghim 'MUA 1 TẶNG 1' với gương tim, nút đen 'CHỐT ĐƠN NGAY'.",
+ "mood_keywords": [
+  "Bóng mọng nước",
+  "be đào ấm",
+  "Tiêu đề serif màu tím mauve",
+  "giấy kem xé cạnh",
+  "Bảng màu hồng trầm dịu",
+  "ánh sáng ban ngày dịu nhẹ"
+ ],
+ "signature": [
+  "Chữ 'Lucky Shine Tint' serif bo tròn màu tím hồng #896873 (2 dòng 'Lucky / Shine Tint' hoặc 1 dòng) — PNG lettering, không có font tương đương trong kit",
+  "Nền be đào ấm: gradient #F4E5DE → #F8EBE3, khối điểm nhấn #F2E1D9; chữ nâu tím #463A40 / #414042, không dùng đen thuần",
+  "Mép giấy xé màu kem #F8EBE3 làm đường chuyển giữa khối chữ và khối ảnh",
+  "Thẻ màu: môi bóng macro + dải màu son có 2 vệt sáng trắng chéo góc phải + nhãn Pretendard SemiBold in hoa + mô tả VN Univers Ext in hoa xám",
+  "Nhãn trong ngoặc tròn có khoảng trắng: '(  color chart  )', '( point 01 )', '( TIP RENEWAL )' — Univers Extended Bold in hoa",
+  "KV mở bán: pill hồng đỏ #AD4858 chữ trắng, con dấu oval viền trắng, thẻ giấy trắng kẹp ghim + tag 'MUA 1 TẶNG 1', nút đen #1A1A1A"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Lucky_Shine_Tint_Description_VIE_01_08_VN_5c2637",
+   "what": "Trang mô tả 1000×23357: type, exports, preview — nguồn chính"
+  },
+  {
+   "file": "research/_psd/BBIA/e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48",
+   "what": "Banner 4 artboard (Apple Edition / Lucky Shine Tint / Nudy Slim Eyeliner / Lip Oil Essence) — dùng artboard 2 'BN LAUCHING_LUCKY SHINE TINT' (exports 023–042)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Lucky Shine Tint/Extra",
+   "what": "PNG mở bán màu mới 06–08 (SIS 1:1, APP 4:5, SKU OFFICIAL STORE) — tên file ghi 'Apple_Edition' nhưng nội dung là Lucky Shine Tint"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Lucky Shine Tint/Nukki",
+   "what": "Product + texture cut-outs, 8 shades"
+  },
+  {
+   "file": "research/BBIA/bbia_lucky_shine_tint/facts.json",
+   "what": "Codes, names, hex, catalog (4.5g)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F4E5DE",
+   "from": "LST page preview (y 30, hero top)",
+   "use": "nền be đào trên cùng"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8EBE3",
+   "from": "LST page preview (y 2300) + torn paper export 009 fill",
+   "use": "nền kem / giấy xé"
+  },
+  {
+   "role": "nền",
+   "hex": "#F2E1D9",
+   "from": "LST page preview (point 01 block y 10300)",
+   "use": "khối điểm nhấn"
+  },
+  {
+   "role": "nền",
+   "hex": "#FAF5F4",
+   "from": "Launch APP 4:5 PNG (x 600 y 30)",
+   "use": "nền KV mở bán"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "LST page (colour chart, shade cards y 5900–9900)",
+   "use": "nền bảng màu"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#896873",
+   "from": "lettering export 012 (dominant opaque colour)",
+   "use": "chữ Lucky Shine Tint"
+  },
+  {
+   "role": "chữ",
+   "hex": "#463A40",
+   "from": "LST PSD headlines/body (Pretendard SemiBold/Regular)",
+   "use": "tiêu đề, thân bài"
+  },
+  {
+   "role": "chữ",
+   "hex": "#414042",
+   "from": "LST PSD color chart + shade labels",
+   "use": "nhãn màu, (color chart)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DD8A93",
+   "from": "LST PSD '(không bặm môi)'",
+   "use": "nhấn chữ trong câu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E79AA3",
+   "from": "LST PSD layer diagram 'Lớp màng phủ'",
+   "use": "sơ đồ lớp son"
+  },
+  {
+   "role": "chữ",
+   "hex": "#AB9B95",
+   "from": "LST PSD layer diagram 'Môi'",
+   "use": "nhãn phụ nhạt"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C06674",
+   "from": "LST PSD notice line 4",
+   "use": "lưu ý quan trọng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#AD4858",
+   "from": "Banner b92b48 exports 023 / 026 / 042 (pill, tag, seal)",
+   "use": "pill MỞ BÁN, tag, con dấu"
+  },
+  {
+   "role": "CTA",
+   "hex": "#1A1A1A",
+   "from": "Banner b92b48 export 039 (CHỐT ĐƠN NGAY)",
+   "use": "nút CTA"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Hero tông đào (peach)",
+   "stops": [
+    [
+     "#F4E5DE",
+     0
+    ],
+    [
+     "#F8EBE3",
+     60
+    ],
+    [
+     "#FCFAFB",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "LST page preview hero (y 30 → 2300) + launch bg"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên dòng sản phẩm",
+   "font_original": "custom lettering (smart object)",
+   "font_kit": "PNG lettering lucky_shine_tint_*; no kit equivalent",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 120,
+   "tracking": 0,
+   "leading": 0.95,
+   "case": "title",
+   "color": "#896873",
+   "effects": "always the PNG; Baskerville only as an emergency fallback",
+   "sample": "Lucky\nShine Tint",
+   "from": "LST PSD smart objects 007 / 012 / 039"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 20,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#463A40",
+   "effects": "centred under the title, ' / ' divider",
+   "sample": "8 màu / 4.5g",
+   "from": "LST PSD '8 màu / 4.5g' (28 px @1000)"
+  },
+  {
+   "role": "tiêu đề chính",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 52,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#463A40",
+   "effects": "centred; hero quote uses 65 px with curly quotes",
+   "sample": "Phiên bản hoàn thiện của tint bóng",
+   "from": "LST PSD 포인트01/02 (48 px @1000); quote 60 px"
+  },
+  {
+   "role": "Lời giới thiệu (2 độ đậm)",
+   "font_original": "Pretendard-Regular + SemiBold",
+   "font_kit": "Be Vietnam Pro Regular / SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 50,
+   "tracking": -25,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#414042",
+   "effects": "line 1 Regular 50 px, line 2 SemiBold 58 px",
+   "sample": "Không ngả quá ấm cũng không quá lạnh\nGam màu muted, tinh tế",
+   "from": "LST PSD (46 / 54 px @1000)"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": -25,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#463A40",
+   "effects": "key phrase in SemiBold; emphasis word in #DD8A93",
+   "sample": "Chỉ một thỏi son là hoàn thiện lớp môi căng bóng.",
+   "from": "LST PSD 포인트 (38–40 px @1000)"
+  },
+  {
+   "role": "Nhãn trong ngoặc",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#463A40",
+   "effects": "text in round brackets with spaces; 'color chart' version 58 px, tracking -25, #414042",
+   "sample": "( point 01 )",
+   "from": "LST PSD '( point 01 )' 28 px; '(  color chart  )' 54 px @1000"
+  },
+  {
+   "role": "nhãn màu (shade)",
+   "font_original": "Pretendard-SemiBold + SVN-UniversExtended-Regular",
+   "font_kit": "Be Vietnam Pro SemiBold / SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": 0,
+   "leading": 1.05,
+   "case": "upper",
+   "color": "#414042",
+   "effects": "VN description 26 px caps, tracking -25, under it, 50% opacity grey",
+   "sample": "01 Lucky Nude\nNude be ấm",
+   "from": "LST PSD 컬러쉐이드_입술 (40 / 24 px @1000)"
+  },
+  {
+   "role": "Nhãn biểu đồ / bảng màu",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -20,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "code in brackets before the name",
+   "sample": "(01) Lucky Nude",
+   "from": "LST PSD 컬러차트 (20 px @1000)"
+  },
+  {
+   "role": "Dòng chân trang",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": -10,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "on photo, ~50% white",
+   "sample": "Full and plump with a rippling shine",
+   "from": "LST PSD 최하단 (28 px @1000)"
+  },
+  {
+   "role": "Tiêu đề ra mắt",
+   "font_original": "UniversLTStd-BoldEx (type layer)",
+   "font_kit": "SVN-Univers Extended Bold (or lettering lucky_shine_tint_caps_black)",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#1A1A1A",
+   "effects": "under the rose 'MỞ BÁN CHÍNH THỨC' pill",
+   "sample": "LUCKY SHINE TINT",
+   "from": "Banner b92b48 export 038 (618×42 @1200 artboard)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "lucky_shine_tint_stacked_mauve",
+   "text": "Lucky Shine Tint",
+   "desc": "Serif bo tròn tương phản cao màu mauve dịu, xếp tầng 'Lucky' phía trên 'Shine Tint'.",
+   "asset": "assets/lst__lettering__lucky_shine_tint_stacked_mauve.webp",
+   "variants": [
+    "assets/lst__lettering__lucky_shine_tint_line_mauve.webp",
+    "assets/lst__lettering__lucky_shine_tint_line_white.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Smart Object)",
+   "recipe": "Dùng file PNG. Dùng màu mauve #896873 trên nền sáng; dùng bản 1 dòng màu trắng (opacity 70% trong file nguồn) trên nền ảnh chụp.",
+   "ai_prompt": "Soft rounded serif wordmark 'Lucky Shine Tint', two lines, dusty mauve #896873, elegant and friendly, transparent background",
+   "when": "Hero, footer, mọi loại cover.",
+   "dont": [
+    "không dùng màu đen",
+    "Không thêm viền hoặc đổ bóng."
+   ],
+   "svg": "assets/lst__lettering__lucky_shine_tint_stacked_mauve.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#896873), 17 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/lst__lettering__lucky_shine_tint_line_mauve.svg",
+    "assets/lst__lettering__lucky_shine_tint_line_white.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "lucky_shine_tint_caps_black",
+   "text": "LUCKY SHINE TINT",
+   "desc": "Tiêu đề key visual ra mắt bằng chữ hoa giãn rộng, màu gần đen.",
+   "asset": "assets/lst__lettering__lucky_shine_tint_caps_black.webp",
+   "variants": [],
+   "font_original": "Univers LT Std Bold Extended (lớp chữ trên banner)",
+   "recipe": "SVN-Univers Extended Bold 40 px viết hoa #1A1A1A, căn giữa bên dưới thanh pill.",
+   "ai_prompt": "Extended bold sans all caps 'LUCKY SHINE TINT', near-black, transparent background",
+   "when": "Chỉ dùng cho banner sale / launch.",
+   "dont": [
+    "Không dùng cho giao diện trang chi tiết sản phẩm (description page)."
+   ],
+   "svg": "assets/lst__lettering__lucky_shine_tint_caps_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#1A1A1A), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "torn_paper_cream",
+   "name": "Viền giấy kem xé",
+   "type": "texture",
+   "asset": "assets/lst__element__torn_paper_cream.webp",
+   "desc": "Mảnh giấy màu kem #F8EBE3 với mép dưới xé rách tự nhiên; đặt phủ lên phần trên của khối ảnh.",
+   "spec": "@1080: toàn chiều rộng 1080×316; lật dọc (scaleY(-1)) khi ảnh nằm phía trên",
+   "when": "Giữa khối chữ và khối ảnh",
+   "placement": "mép trên của ảnh, chồng lên ảnh ~60 px",
+   "from": "LST PSD Vector Smart Object 009",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "card_shade",
+   "name": "Thẻ màu",
+   "type": "card",
+   "asset": "assets/lst__element__card_shade_01_lucky_nude.webp",
+   "desc": "Ảnh macro môi bóng + dải màu shade có hai đường nhấn chéo trắng + nhãn '01 LUCKY NUDE / NUDE BE ẤM'. Mỗi shade một thẻ: card_shade_01_lucky_nude … card_shade_08_lucky_fig. Các thẻ 02, 06 và 08 có gắn sẵn hình bầu dục 'BEST'.",
+   "spec": "@1080: mỗi ô 518×600 px, xếp 2 cột, cách nhau 5 px",
+   "when": "Dải màu, bài đăng swatch",
+   "placement": "Lưới 2 cột trên nền trắng",
+   "from": "LST PSD 컬러쉐이드_입술 groups 042–077",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "best_oval",
+   "name": "Nhãn oval BEST",
+   "type": "badge",
+   "asset": "assets/lst__element__spec_best_oval.webp",
+   "desc": "Hình oval màu hồng hoa hồng với vòng viền trắng mảnh và chữ 'BEST' trắng.",
+   "spec": "@1080: hình elip 156×84 px, nền #AD4858, viền trắng 2 px thụt vào 4 px; chữ Be Vietnam Pro SemiBold 42 px màu trắng, tracking -40",
+   "when": "Chỉ dùng cho các màu được thương hiệu gắn nhãn bán chạy (02, 06, 08 trên trang gốc)",
+   "placement": "cuối bên phải hàng nhãn màu",
+   "from": "LST PSD Ellipse 2 copy 082–084 + 'BEST' text",
+   "svg": "assets/lst__element__spec_best_oval.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "chart_color_tone",
+   "name": "Bảng màu (warm/cool × light/dark)",
+   "type": "chart",
+   "asset": "assets/lst__element__chart_color_tone.webp",
+   "desc": "Biểu đồ trục chữ thập với chấm màu bóng, nhãn '(0N) LUCKY …', sticker BEST trên màu 02/06/08; kèm tiêu đề '(  COLOR CHART  )'.",
+   "spec": "@1080: 943×1202 px; dựng lại: trục 1 px #CFC8C8, nhãn SVN-Univers Extended Regular 22 px viết hoa",
+   "when": "Các trang bảng màu",
+   "placement": "Căn giữa trên nền trắng",
+   "from": "LST PSD 컬러차트 group 013",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_band",
+   "name": "Dải màu shade kèm vệt sáng chéo",
+   "type": "texture",
+   "asset": "assets/lst__element__spec_shade_band.webp",
+   "desc": "Dải phẳng cùng màu shade dưới ảnh môi, có hai nét chéo trắng mảnh gần đầu bên phải.",
+   "spec": "@1080: 518×143 px, nền = mã HEX của màu son, hai đường kẻ trắng 3 px nghiêng 50°, cách nhau 18 px, bắt đầu cách mép phải 60 px",
+   "when": "Bên dưới mọi ảnh cận môi",
+   "placement": "Ngay dưới ảnh môi",
+   "from": "LST PSD Rectangle 2 (043, 048 …)",
+   "svg": "assets/lst__element__spec_shade_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pill_mo_ban",
+   "name": "Pill ra mắt sắc hồng rose",
+   "type": "pill",
+   "asset": "assets/lst__element__pill_mo_ban_chinh_thuc_rose.webp",
+   "desc": "Pill bo tròn màu hồng hoa hồng với chữ in hoa trắng 'MỞ BÁN CHÍNH THỨC'.",
+   "spec": "@1080: 378×54 px, bo góc 27, nền #AD4858, chữ Be Vietnam Pro Bold 24 px màu trắng viết hoa",
+   "when": "Phần trên cùng của KV ra mắt",
+   "placement": "Căn giữa phía trên tiêu đề ra mắt",
+   "from": "Banner b92b48 export 023",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "seal_deal",
+   "name": "Tem ưu đãi hình oval",
+   "type": "badge",
+   "asset": "assets/lst__element__seal_deal_3_ngay_rose.webp",
+   "desc": "Con dấu oval màu hồng hoa hồng có vòng viền trắng: 'DEAL CHỈ / 3 Ngày / 6.8 - 8.8' (ngày đã gộp cứng; cần dựng lại cho ưu đãi khác).",
+   "spec": "@1080: 244×150 px, rotate -8°; script numerals; replace text with [ƯU ĐÃI]",
+   "when": "Ưu đãi giới hạn thời gian",
+   "placement": "Góc trên bên phải, chồng lên hàng tiêu đề",
+   "from": "Banner b92b48 export 042",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tag_gift_clip",
+   "name": "Thẻ quà tặng kẹp giấy",
+   "type": "sticker",
+   "asset": "assets/lst__element__tag_mua1tang1_clip.webp",
+   "desc": "Nhãn màu hồng hoa hồng xoay -6° kèm kẹp giấy bạc và chữ trắng 'MUA 1 TẶNG 1', đặt trên thẻ giấy trắng chứa quà tặng.",
+   "spec": "@1080: 310×92 px; thẻ trắng 300×330 bên dưới kèm đổ bóng nhẹ",
+   "when": "Quà tặng kèm khi mua hàng (GWP)",
+   "placement": "cột phải, phía trên ảnh quà tặng",
+   "from": "Banner b92b48 export 026",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gwp_heart_mirror",
+   "name": "Quà tặng gương trái tim",
+   "type": "card",
+   "asset": "assets/lst__element__gwp_heart_mirror.webp",
+   "desc": "Pink heart pocket mirror with BBIA, hanging tab; caption 'GƯƠNG XINH'.",
+   "spec": "@1080: 262×275 px",
+   "when": "Khối quà tặng",
+   "placement": "Bên trong thẻ quà tặng",
+   "from": "Banner b92b48 export 025",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "button_cta_black",
+   "name": "Nút CTA đen",
+   "type": "pill",
+   "asset": "assets/lst__element__button_chot_don_black.webp",
+   "desc": "Hình chữ nhật bo góc màu gần đen với chữ trắng 'CHỐT ĐƠN NGAY'.",
+   "spec": "@1080: 378×70 px, bo góc 8, nền #1A1A1A, chữ Be Vietnam Pro Bold 34 px màu trắng viết hoa",
+   "when": "Mọi KV khuyến mãi",
+   "placement": "Góc dưới-phải hoặc căn giữa phía dưới sản phẩm",
+   "from": "Banner b92b48 export 039",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_row_new",
+   "name": "Hàng ảnh môi màu mới",
+   "type": "card",
+   "asset": "assets/lst__element__swatch_row_new_06_07_08.webp",
+   "desc": "Ba khung ảnh cận môi bóng viền mềm (06, 07, 08) kèm đĩa tròn mã màu hồng nhỏ, đặt dưới dòng serif nghiêng 'Thêm màu mới – Chuẩn gu nàng'.",
+   "spec": "@1080: 610×210 px",
+   "when": "Launch of 06–08",
+   "placement": "Dưới tiêu đề ra mắt, nửa bên phải",
+   "from": "Banner b92b48 export 027",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_color_chart",
+   "name": "Bản đồ sắc độ 4 góc (LUCKY SHINE TINT)",
+   "type": "chart",
+   "asset": "assets/lst__element__kit_color_chart.webp",
+   "svg": "assets/lst__element__kit_color_chart.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục 0.8 px SÁNG/TỐI/ẤM/LẠNH kèm viên màu 45° kế thừa trực tiếp từ Color Chart BBIA HQ.",
+   "spec": "Nền trắng sạch thoáng, không thừa đường kẻ.",
+   "when": "Trang so sánh màu sắc giúp khách chọn đúng sắc độ phù hợp tông da",
+   "placement": "Chính giữa ảnh 4:5 hoặc 1:1 ở lớp L2"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (LUCKY SHINE TINT)",
+   "type": "bar",
+   "asset": "assets/lst__element__kit_shade_index_bar.webp",
+   "svg": "assets/lst__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45° chuẩn BBIA.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chú thích mã màu trên bài swatch môi hoặc ảnh SKU",
+   "placement": "Dưới chân ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_model_title",
+   "name": "Hero: người mẫu + tiêu đề xếp chồng",
+   "format": "custom",
+   "ref": "refs/lst__ref__hero_title_model.webp",
+   "zones": [
+    {
+     "name": "phần mở đầu (intro)",
+     "x": 0.102,
+     "y": 0.09,
+     "w": 0.796,
+     "h": 0.04,
+     "px": [
+      102,
+      216,
+      796,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn giới thiệu 2 dòng, font Pretendard 38 px"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.0,
+     "y": 0.14,
+     "w": 1.0,
+     "h": 0.6,
+     "px": [
+      0,
+      336,
+      1000,
+      1440
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Người mẫu cầm lọ sản phẩm"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.18,
+     "y": 0.76,
+     "w": 0.64,
+     "h": 0.1233,
+     "px": [
+      180,
+      1824,
+      640,
+      296
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering xếp chồng màu mauve"
+    },
+    {
+     "name": "logo",
+     "x": 0.43,
+     "y": 0.92,
+     "w": 0.14,
+     "h": 0.0133,
+     "px": [
+      430,
+      2208,
+      140,
+      32
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA"
+    }
+   ],
+   "rules": [
+    "Tỷ lệ tính theo hero 1000×2404",
+    "Nền chuyển sắc tông đào"
+   ],
+   "target_format": "custom",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2400
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2360
+    ]
+   },
+   "ref_size": [
+    666,
+    1600
+   ]
+  },
+  {
+   "id": "shade_cards_2col",
+   "name": "Các thẻ màu",
+   "format": "custom",
+   "ref": "refs/lst__ref__shade_cards.webp",
+   "zones": [
+    {
+     "name": "thẻ trái",
+     "x": 0.0,
+     "y": 0.0256,
+     "w": 0.508,
+     "h": 0.2244,
+     "px": [
+      0,
+      64,
+      508,
+      560
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "card_shade odd"
+    },
+    {
+     "name": "thẻ phải",
+     "x": 0.508,
+     "y": 0.0256,
+     "w": 0.492,
+     "h": 0.2244,
+     "px": [
+      508,
+      64,
+      492,
+      560
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "card_shade even"
+    }
+   ],
+   "rules": [
+    "4 hàng, nền trắng, khe hở 5 px"
+   ],
+   "target_format": "custom",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2496
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2456
+    ]
+   },
+   "ref_size": [
+    640,
+    1600
+   ]
+  },
+  {
+   "id": "launch_1x1",
+   "name": "KV ra mắt dạng vuông",
+   "format": "1x1",
+   "ref": "refs/lst__ref__launch_new_shades_1x1.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.0444,
+     "y": 0.037,
+     "w": 0.0778,
+     "h": 0.0296,
+     "px": [
+      48,
+      40,
+      84,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA"
+    },
+    {
+     "name": "nhãn pill + tiêu đề",
+     "x": 0.2296,
+     "y": 0.037,
+     "w": 0.5704,
+     "h": 0.1259,
+     "px": [
+      248,
+      40,
+      616,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nhãn pill_mo_ban + LUCKY SHINE TINT"
+    },
+    {
+     "name": "Con dấu",
+     "x": 0.7444,
+     "y": 0.0296,
+     "w": 0.2111,
+     "h": 0.1185,
+     "px": [
+      804,
+      32,
+      228,
+      128
+     ],
+     "grid_cols": "col 10–12",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "seal_deal",
+     "layer_note": "Đặt lớp L4 chồng có chủ đích trên 'pill + title' (L3)"
+    },
+    {
+     "name": "Hàng swatch",
+     "x": 0.4889,
+     "y": 0.1778,
+     "w": 0.4667,
+     "h": 0.163,
+     "px": [
+      528,
+      192,
+      504,
+      176
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "swatch_row_new"
+    },
+    {
+     "name": "các chai sản phẩm",
+     "x": 0.0444,
+     "y": 0.2,
+     "w": 0.5444,
+     "h": 0.7481,
+     "px": [
+      48,
+      216,
+      588,
+      808
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3 chai xếp chéo + đầu cọ",
+     "layer_note": "L2 đặt trên: swatch row (L1)"
+    },
+    {
+     "name": "thẻ quà tặng (gift card)",
+     "x": 0.6667,
+     "y": 0.4,
+     "w": 0.2889,
+     "h": 0.363,
+     "px": [
+      720,
+      432,
+      312,
+      392
+     ],
+     "grid_cols": "col 9–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "tag + heart mirror + GƯƠNG XINH"
+    },
+    {
+     "name": "CTA + Chú thích nhỏ",
+     "x": 0.6667,
+     "y": 0.8,
+     "w": 0.2889,
+     "h": 0.163,
+     "px": [
+      720,
+      864,
+      312,
+      176
+     ],
+     "grid_cols": "col 9–12",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nút bấm + điều kiện áp dụng"
+    }
+   ],
+   "rules": [
+    "Nền #FAF5F4 kết hợp ánh sáng cửa sổ dịu nhẹ",
+    "Thân chai luôn đặt nghiêng góc 30–40°"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1200,
+    1200
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai thủy tinh vuông nắp trụ vàng hồng và chữ BBIA trắng; đầu cọ kèm giọt son bóng; thân chai thường đặt chéo",
+  "model": "Mẫu Hàn mái bằng đen, sơ mi trắng + cà vạt đen, môi bóng (ảnh chỉ có trong trang nguồn).",
+  "background": "gradient đào be ấm; giấy xé màu kem; nền trắng cho bảng màu/chart",
+  "light": "Ánh sáng ban ngày dịu nhẹ kèm bóng khung cửa sổ trên các KV ra mắt",
+  "props": "Gương trái tim quà tặng (chỉ dịp ra mắt)"
+ },
+ "copy_voice": "Nhẹ nhàng, hỏi-đáp ('Đây là son gì vậy nhỉ?'), nói về độ bóng, trong trẻo, tông muted; không hứa độ bền/hiệu quả bằng số.",
+ "do": [
+  "Dùng PNG chữ Lucky Shine Tint màu tím hồng trên nền sáng",
+  "Giữ chữ nâu tím #463A40 thay vì đen",
+  "Thẻ màu dùng đúng tên + mô tả VN theo facts/thẻ gốc",
+  "KV bán hàng dùng nền trắng hồng và đặt lọ chéo"
+ ],
+ "dont": [
+  "Không thêm 'BEST' cho màu khác khi chưa có duyệt",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không lấy chữ đen Univers của KV mở bán làm tiêu đề cho trang mô tả",
+  "Không ghi ngày/giá cụ thể — dùng [ƯU ĐÃI]"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lst__ref__hero_title_model.webp",
+   "shows": "Hero: các dòng mở đầu, mẫu cầm chai sản phẩm, tiêu đề xếp tầng màu tím khói mauve, logo BBIA"
+  },
+  {
+   "file": "refs/lst__ref__lineup_model_paper.webp",
+   "shows": "torn paper edge, quote 'Đây là son gì vậy nhỉ?', bottle line-up on cubes, one-line title + '8 màu / 4.5g'"
+  },
+  {
+   "file": "refs/lst__ref__color_chart.webp",
+   "shows": "(color chart) scatter + 'Gam màu muted, tinh tế' intro"
+  },
+  {
+   "file": "refs/lst__ref__shade_cards.webp",
+   "shows": "8 thẻ màu kèm huy hiệu bầu dục BEST"
+  },
+  {
+   "file": "refs/lst__ref__point01_model.webp",
+   "shows": "tiêu đề ( point 01 ) + ảnh cận cảnh model"
+  },
+  {
+   "file": "refs/lst__ref__application_tip.webp",
+   "shows": "application steps (không bặm môi) + TIP RENEWAL before/after"
+  },
+  {
+   "file": "refs/lst__ref__point02_bottle.webp",
+   "shows": "( point 02 ) thân son + đầu cọ + timeline độ bền màu"
+  },
+  {
+   "file": "refs/lst__ref__point03_layers.webp",
+   "shows": "( point 03 ) môi căng bóng + sơ đồ lớp"
+  },
+  {
+   "file": "refs/lst__ref__glow_series_compare.webp",
+   "shows": "Bảng so sánh BBIA GLOW SERIES"
+  },
+  {
+   "file": "refs/lst__ref__footer_notice.webp",
+   "shows": "( NOTICE ) + ảnh footer với tiêu đề trắng"
+  },
+  {
+   "file": "refs/lst__ref__launch_new_shades_1x1.webp",
+   "shows": "KV ra mắt tỷ lệ 1:1 cho các màu mới 06–08"
+  },
+  {
+   "file": "refs/lst__ref__launch_app_4x5.webp",
+   "shows": "KV ra mắt tỷ lệ 4:5 (trang chủ app)"
+  },
+  {
+   "file": "refs/lst__ref__launch_sku_official_1x1.webp",
+   "shows": "SKU với cụm lockup BBIA | OFFICIAL STORE"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gradient peach hero",
+    "lettering lucky_shine_tint_stacked_mauve",
+    "spec line",
+    "element torn_paper_cream",
+    "products 02, 06, 08 + textures 01, 04",
+    "shade label",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering lucky_shine_tint_line_mauve",
+    "spec line",
+    "products 01, 03, 04 (group 644 px) + shade label",
+    "headline 56 px 2 lines",
+    "headline",
+    "element button_cta_black (rebuilt, [CTA])",
+    "element torn_paper_cream (flipped)",
+    "texture smears",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B3_CLAIM",
+   "question": "'BEST' trên 02 / 06 / 08 còn đúng không (là nhãn bán chạy — có được dùng tiếp)?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font gốc của chữ 'Lucky Shine Tint' (smart object) là gì? Kit không có font tương đương",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Các file mở bán 06–08 có tên 'Apple_Edition' — LST có thuộc Apple Edition không (plan og_apple không gồm lst)?",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Ảnh người mẫu chỉ có trong smart object (export rỗng) — có ảnh gốc dùng được cho KV mới không?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Bảng so sánh BBIA GLOW SERIES (Lucky Shine Tint / Glow Tint / L'eau Tint) chấm sao độ bóng/bám màu — có dùng lại được không?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Lucky Shine Tint): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Chữ 'Lucky Shine Tint' serif bo tròn màu tím hồng #896873 (2 dòng 'Lucky / Shine Tint' hoặc 1 dòng) — PNG lett.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #AD4858 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Lucky Shine Tint): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Lucky Shine Tint): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Lucky Shine Tint): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

@@ -1,0 +1,3401 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "rgt_blue_dive",
+ "name": "Blue Dive Collection",
+ "product_type": "lip tint (Raw Glow Gel Tint R008–R010) + eye palette (All-Round Eye Palette 04–05)",
+ "use_when": "Thiết kế ảnh/video cho bộ sưu tập hince Blue Dive (Blue Dive Edition): son Raw Glow Gel Tint R008 Rare, R009 Raw Lilac, R010 Raw Cherry và bảng mắt All-Round Eye Palette 04 Heather Blue, 05 Rose Fuzz; màu core của từng line thì dùng unit line (rgt, arep).",
+ "aliases": [
+  "Blue Dive",
+  "Blue Dive Collection",
+  "Blue Dive Edition",
+  "Bluedive",
+  "BlueDive",
+  "Blue-Dive",
+  "blue dive",
+  "bluedive",
+  "Bộ sưu tập Blue Dive",
+  "BST Blue Dive",
+  "Raw Glow Gel Tint Blue Dive",
+  "Son gel tint hince Raw Glow Gel Tint Blue Dive",
+  "R008",
+  "Rare",
+  "R008 Rare",
+  "08 Rare",
+  "R009",
+  "Raw Lilac",
+  "R009 Raw Lilac",
+  "09 Raw Lilac",
+  "R010",
+  "Raw Cherry",
+  "R010 Raw Cherry",
+  "10 Raw Cherry",
+  "Raw Chery",
+  "R010 Raw Chery",
+  "hince All-Round Eye Palette Blue Dive",
+  "All-Round Eye Palette Blue Dive",
+  "All Round Eye Palette Blue Dive",
+  "All-Round Eye Pallette",
+  "Blue Dive Edition All-Round Eye Palette",
+  "Bảng Phấn Mắt 5 Màu hince All-Round Eye Palette",
+  "bảng phấn mắt hince Blue Dive",
+  "bảng mắt hince Blue Dive",
+  "AREP Blue Dive",
+  "04 Heather Blue",
+  "Heather Blue",
+  "04",
+  "05 Rose Fuzz",
+  "Rose Fuzz",
+  "05"
+ ],
+ "applies_to_lines": [
+  "rgt",
+  "arep"
+ ],
+ "shades": [
+  {
+   "line": "rgt",
+   "code": "R008",
+   "name": "Rare",
+   "hex": "#E0757B",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R008].hex (catalog swatch)",
+   "type_colors": {
+    "shade_head": "#E3747B",
+    "serif_label": "#C18088",
+    "season_pill": [
+     "#F09094",
+     "#F28F94"
+    ],
+    "bottle_label_band": "#9C5250"
+   },
+   "copy": {
+    "section_descriptor": "Một tông màu nude trung tính",
+    "grid_descriptor": "Điềm tĩnh / Nền trung tính nhạt",
+    "season": "Tông màu mùa hè/mùa xuân",
+    "card_body": "Một tông màu nude trung tính với độ ấm nhẹ, mang lại vẻ ngoài tự nhiên và tinh tế",
+    "hashtags": [
+     "#PaleLip",
+     "#BaseLip",
+     "#CoolNeutral"
+    ],
+    "from": "fid04 type 'Một tông màu nude trung tính' + chips y1665; fid01 grid descriptor + season pill; fid07 gel card body"
+   }
+  },
+  {
+   "line": "rgt",
+   "code": "R009",
+   "name": "Raw Lilac",
+   "hex": "#E26080",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R009].hex (catalog swatch)",
+   "type_colors": {
+    "shade_head": "#DA6B87",
+    "serif_label": "#C77592",
+    "season_pill": [
+     "#FA6491",
+     "#FF6692"
+    ],
+    "bottle_label_band": "#963559"
+   },
+   "copy": {
+    "section_descriptor": "Màu hồng lilac lạnh dễ sử dụng",
+    "grid_descriptor": "Tử đinh hương thô / Mát mẻ, màu hồng hoa cà",
+    "season": "Tông màu mùa hè/mùa đông",
+    "card_body": "Màu hồng lilac lạnh dễ sử dụng, mang lại vẻ ngoài dịu dàng nhưng đầy sức sống",
+    "hashtags": [
+     "#Wearable",
+     "#CoolLilac",
+     "#SummerCoolLip"
+    ],
+    "band": "#LilacCode",
+    "over_photo": [
+     "Kiểu trang điểm màu hoa cà",
+     "tươi mát, dễ dùng với chút ánh ngọc trai xanh"
+    ],
+    "look_card": [
+     "EYE | Bảng màu mắt 04 Heather Blue",
+     "LIP | Raw Glow Gel Tint 09 Raw Lilac"
+    ],
+    "from": "fid03 type 'Màu hồng lilac lạnh dễ sử dụng', chips y3664, '#LilacCode', over-photo copy, look card; fid01 grid; fid07 gel card body"
+   }
+  },
+  {
+   "line": "rgt",
+   "code": "R010",
+   "name": "Raw Cherry",
+   "hex": "#AC1A40",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R010].hex (catalog swatch)",
+   "type_colors": {
+    "shade_head": "#CF2747",
+    "serif_label": "#9D3B50",
+    "season_pill": [
+     "#DE2F50",
+     "#D32546"
+    ],
+    "bottle_label_band": "#7D1C3E"
+   },
+   "copy": {
+    "section_descriptor": "Tông màu cherry burgundy lạnh",
+    "grid_descriptor": "Anh đào sống / Màu đỏ tía anh đào lạnh tươi sáng",
+    "season": "Tông mùa hè/mùa đông lạnh",
+    "card_body": "Tông màu cherry burgundy lạnh, giúp làm sáng bừng và sắc nét khuôn mặt",
+    "hashtags": [
+     "#ColdCherry",
+     "#WinterCoolLip"
+    ],
+    "hashtags_dropped": [
+     "#VeganLip (claim, needs legal check)"
+    ],
+    "from": "fid04 type 'Tông màu cherry burgundy lạnh' + chips y3437; fid01 grid descriptor (3 lines in source) + season pill; fid07 gel card body. Display name always 'Raw Cherry' (SKU file names say 'Raw Chery')"
+   }
+  },
+  {
+   "line": "arep",
+   "code": "04",
+   "name": "Heather Blue",
+   "hex": "#E4A6C0",
+   "hex_from": "research/hince/hince_all_round_eye_palette/facts.json shades[04].hex (catalog swatch, Cool)",
+   "type_colors": {
+    "tone_tag": "#96AAC7",
+    "hashtag": "#7D9ABA",
+    "shade_title_light": "#7E94AC",
+    "shade_title_dark": "#393135",
+    "name_bar": "#EDC4E2",
+    "page_background": "#F3E8EE",
+    "pans": [
+     {
+      "no": 1,
+      "name": "Grato",
+      "finish": "Lì",
+      "color": "#E4C3D5"
+     },
+     {
+      "no": 2,
+      "name": "Glisten",
+      "finish": "Nhũ",
+      "color": "#EBC7CD"
+     },
+     {
+      "no": 3,
+      "name": "Coast",
+      "finish": "Nhũ",
+      "color": "#B8A1AB"
+     },
+     {
+      "no": 4,
+      "name": "Posy",
+      "finish": "Lì",
+      "color": "#DEA0B9"
+     },
+     {
+      "no": 5,
+      "name": "Repose",
+      "finish": "Lì",
+      "color": "#9E797B"
+     }
+    ]
+   },
+   "copy": {
+    "tone_tag": "COOL",
+    "subtitle": "Màu hồng oải hương mát mẻ | Cool Pink Lavender",
+    "hashtags": [
+     "#Tông nhẹ",
+     "#Lilac Core"
+    ],
+    "hashtags_dropped": [
+     "#COOL best (possible claim, see open)"
+    ],
+    "intro": "Tạo cảm giác bình tĩnh / Tâm trạng tràn đầy năng lượng với / tông hồng oải hương mát mẻ",
+    "name_bar": "Cool Lavender Pink",
+    "pan_copy": [
+     [
+      "Grato",
+      "Màu mịn đẹp, rõ nét / Tông hồng oải hương",
+      "Nền và má"
+     ],
+     [
+      "Glisten",
+      "Màu hồng be ánh nhũ / Tỏa sáng nhẹ nhàng",
+      "Highlight và kẻ bọng mắt"
+     ],
+     [
+      "Coast",
+      "Tông xanh trắng trong suốt / Ánh nhũ ngọc trai",
+      "Nhấn nhũ ngọc trai"
+     ],
+     [
+      "Posy",
+      "Tông hồng tươi mát / Ánh bóng quyến rũ",
+      "Màu nhấn và shadow"
+     ],
+     [
+      "Repose",
+      "Màu tím nâu đậm mát mẻ / Shadow & lớp lót hoàn hảo",
+      "Shadow và kẻ mắt"
+     ]
+    ],
+    "from": "eye05 (be6634) header type + pan rows (name, finish tag, 2-line description, use chip); eye04 (d5597e) intro; eye03 (a1c3fb) name bar. Pan colours = the finish-tag ink of each pan on eye05"
+   }
+  },
+  {
+   "line": "arep",
+   "code": "05",
+   "name": "Rose Fuzz",
+   "hex": "#CF958B",
+   "hex_from": "research/hince/hince_all_round_eye_palette/facts.json shades[05].hex (catalog swatch, Warm)",
+   "type_colors": {
+    "tone_tag": "#B3C5CB",
+    "hashtag": "#8DAEB7",
+    "shade_title_light": "#8CAAAF",
+    "shade_title_dark": "#3A3236",
+    "name_bar": "#FEA096",
+    "page_background": "#EFE4EB",
+    "pans": [
+     {
+      "no": 1,
+      "name": "Florid",
+      "finish": "Lì ánh nhũ",
+      "color": "#F4C0C2"
+     },
+     {
+      "no": 2,
+      "name": "Lazy",
+      "finish": "Nhũ",
+      "color": "#F9D2D7"
+     },
+     {
+      "no": 3,
+      "name": "Radiant",
+      "finish": "Nhũ",
+      "color": "#F7D5CF"
+     },
+     {
+      "no": 4,
+      "name": "Mellow",
+      "finish": "Lì",
+      "color": "#C99591"
+     },
+     {
+      "no": 5,
+      "name": "Repose",
+      "finish": "Lì + Ngọc trai",
+      "color": "#947875"
+     }
+    ]
+   },
+   "copy": {
+    "tone_tag": "WARM",
+    "subtitle": "Tông hoa hồng đào mềm mại | Soft Peach Rose",
+    "hashtags": [
+     "#Warm Neutral",
+     "#Tông sáng",
+     "#Rose fuzz look"
+    ],
+    "intro": "Một bông hồng đào mềm mại nở rộ một cách trang nhã và thể hiện sức sống tuyệt vời.",
+    "name_bar": "Soft Peach Rose",
+    "pan_copy": [
+     [
+      "Florid",
+      "Soft Peach mềm mại với ánh ngọc trai lung linh, tạo cảm giác tươi mới và tràn đầy sinh lực",
+      "Nền và má"
+     ],
+     [
+      "Lazy",
+      "Sảng khoái như quả / đào tươi",
+      "Highlight và kẻ bọng mắt"
+     ],
+     [
+      "Radiant",
+      "Sắc vàng đào lấp lánh ánh nắng ấm",
+      "Nhấn nhũ ngọc trai"
+     ],
+     [
+      "Mellow",
+      "Hoa hồng indie êm đềm và nhẹ nhàng",
+      "Màu nhấn và shadow"
+     ],
+     [
+      "Repose",
+      "Đính ngọc trai xanh trên nền sô cô la nâu",
+      "Shadow và kẻ mắt"
+     ]
+    ],
+    "from": "eye07 (b2233f) header type + pan rows (name, finish tag, description, use chip); eye06 (52148d) intro; eye03 (a1c3fb) name bar"
+   }
+  }
+ ],
+ "story": "Rung cảm mát mẻ với một giọt màu xanh. Một giọt màu xanh đã được thêm vào ba màu Raw Glow Gel Tint mới: Rare, Raw Lilac, Raw Cherry. Tông màu lạnh được thêm một cách tinh tế, các biến thể tone lạnh với độ đậm nhạt khác nhau. Cùng bộ sưu tập, bảng mắt All-Round Eye Palette Blue Dive Edition có hai bảng 04 Heather Blue (Cool) và 05 Rose Fuzz (Warm). (Ghép từ câu VN gốc của hince: fid01 kicker, fid03 headline, fid02 intro, fid07 sub-line; câu bảng mắt chỉ ghép tên + COOL/WARM từ eye01/eye05/eye07 và facts.json.)",
+ "mood_keywords": [
+  "mát mẻ",
+  "một giọt màu xanh",
+  "tone lạnh",
+  "Tông lạnh",
+  "xanh tím periwinkle",
+  "Tím oải hương",
+  "nền mặt nước phản chiếu",
+  "Ánh sáng high-key",
+  "sạch sẽ, tinh gọn",
+  "tím lilac"
+ ],
+ "signature": [
+  "Cụm chữ Bluedive (mẫu chủ 04): wordmark xanh hoàng gia (#2B66B4 → #3863A9) — gồm chữ 'Blue' serif dày tương phản cao + 'dive' nét mảnh hẹp + gạch chân lượn sóng vẽ tay — đặt trên dòng phụ 'Raw Glow Gel Tint' màu lavender có quầng sáng dịu và ánh tỏa tròn tím lavender ở góc dưới trái (#D7D4FC → #9583C5); đặt giữa phía trên, rộng 40–55% khung. Luôn dùng file PNG, không gõ chữ. Bản xanh periwinkle nhạt #81A4D8 (fid07) là biến thể.",
+  "Blue type replaces the line's grey: serif caps title Constantia Bold #5E83C3 ('MÀU SẮC MỚI') + KintoSans Bold caps headline #698BC6, all centred.",
+  "Chai tím oải hương bán trong suốt (#8D84B6) có dải nhãn đúng màu shade, đặt trên nền 'mặt nước' chuyển sắc trắng → tím oải hương → xanh periwinkle (#FFFFFF → #F4F2FD → #ABC9FF) kèm giọt nước đọng trên bề mặt.",
+  "Small flat periwinkle tags with no radius or round: MỚI rectangle #81A4DC, round NEW badge #81A4DA, NEW pill #6184C0.",
+  "Mã hóa màu theo từng shade: tiêu đề shade (in hoa đậm, số có kích thước 0.61× tên màu) và nhãn font serif kiểu Constantia mang đúng sắc độ của từng shade; nhãn mùa dùng hiệu ứng chuyển mờ phản chiếu từ chính màu shade đó.",
+  "Điểm nhấn tím lilac trên trang look: dải '#LilacCode' và huy hiệu đa giác 'COOL BEST' màu #DA9FBD; chip hashtag vuông trắng đặt trên dải hồng nhạt.",
+  "Bảng phấn mắt (All-Round Eye Palette Blue Dive Edition): nền trang hồng tím nhạt #F3E8EE có ánh sáng oải hương hắt từ bên phải (#F6E4F4 / #C6C9DF); tiêu đề serif xanh tím nhạt 'Blue Dive Edition / All-Round Eye Palette' #6080B7; mỗi bảng gồm nhãn tone phẳng (COOL #96AAC7 / WARM #B3C5CB) phía trên tên serif đậm '04 Heather Blue' (#393135, số font sans nhỏ), dòng phụ Akkurat 'VN | EN' và dòng hashtag xanh chữ HOA đậm; vỏ hộp bán trong suốt màu xanh tím (04) hoặc bạc hà (05) kèm swatch phấn lì/nhũ tán vụn.",
+  "Bố cục hàng ô phấn: ảnh cận mắt | ô nền trắng ngà #F9FAFC chứa '1 Grato' font Constantia #535152 + chữ hiệu ứng (Lì / Nhũ) theo màu riêng của ô phấn + mô tả 2 dòng | vệt phấn nghiền kèm chip công dụng bo góc trắng ('Nền và má')."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_01_324790",
+   "what": "01.psd 1000×5925: hero with lavender RAW GLOW lettering (Background raster), 'Màu Gel Phát Sáng Nhẹ' type, new-colours grid (MỚI tag, kicker, Constantia title, gel/lip tiles, serif shade labels, descriptors, season pills with reflected gradients)"
+  },
+  {
+   "file": "research/_psd/hince/_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_02_2ea77f",
+   "what": "02.psd 1000×2125: 'BẢNG MÀU SẮC' colour axis of all 10 shades with Akkurat labels and NEW pills on 08/09/10"
+  },
+  {
+   "file": "research/_psd/hince/_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_03_7b4d76",
+   "what": "03.psd 1000×3844: BLUE DIVE PACKAGE hero (exactly 4:5 top 1250 px), R009 Raw Lilac section, #LilacCode band, COOL BEST badge, over-photo copy with drop shadow, look card, hashtag chips"
+  },
+  {
+   "file": "research/_psd/hince/_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_04_bb9f7c",
+   "what": "04.psd 1000×3592: R008 Rare and R010 Raw Cherry shade sections (≈9:16 block 1000×1800), hashtag chips"
+  },
+  {
+   "file": "research/_psd/hince/_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_07_4e7f54",
+   "what": "07.psd 1000×5371: the only Bluedive logotype (Background raster, box 347,1741–627,1849), 'Màu sắc mới' title, sky-haze background, gel cards with round NEW badges, white title card"
+  },
+  {
+   "file": "research/_psd/hince/nt_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_08_05_a16b12",
+   "what": "08_05.psd 1200×7147: image-only page (smart object photos), no type layers"
+  },
+  {
+   "file": "research/_psd/hince/nt_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_08_04_6e7e34",
+   "what": "08_04.psd 1000×1401: package design page, pink KintoSans Bold headline on #FDFDFF band, periwinkle water floor with water drops"
+  },
+  {
+   "file": "research/_psd/hince/und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_02_2bad11",
+   "what": "Eye palette page 02 (same collection): Constantia Italic blue question title, POINT pill with blue gradient"
+  },
+  {
+   "file": "research/_psd/hince/und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_03_a1c3fb",
+   "what": "Eye palette page 03: KintoSans Bold blue caps headline #6183BF, Constantia/Constantia Italic shade labels"
+  },
+  {
+   "file": "research/_psd/hince/und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_01_17e3ed",
+   "what": "eye01 1000×3353: hero, 'Blue Dive Edition / All-Round Eye Palette' periwinkle serif lettering (Background raster box 149,185–843,312), white caps headlines over the photo"
+  },
+  {
+   "file": "research/_psd/hince/und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_04_d5597e",
+   "what": "eye04 1000×2826: 04 Heather Blue intro: light serif shade title (raster box 77,229–540,291, #7E94AC), intro type, open palette with swatches, white → pink → lavender background"
+  },
+  {
+   "file": "research/_psd/hince/und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_05_be6634",
+   "what": "eye05 1000×3106: 04 Heather Blue shade header (COOL tag raster, dark serif title raster, Akkurat sub-line, hashtag type), pan chart photo, 5 pan rows (type layers: name, finish, description, use chip), skin swatch strip"
+  },
+  {
+   "file": "research/_psd/hince/und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_06_52148d",
+   "what": "eye06 1000×2826: 05 Rose Fuzz intro (shade title raster box 77,229–443,291, #8CAAAF)"
+  },
+  {
+   "file": "research/_psd/hince/und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_07_b2233f",
+   "what": "eye07 1000×3107: 05 Rose Fuzz header (WARM tag raster) + pan rows, same build as eye05"
+  },
+  {
+   "file": "research/_psd/hince/und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_08_d7c5b6",
+   "what": "eye08 1000×4810: glitter close-ups with Constantia Italic '# Dots Glitter' / '# Luster Beam' on pale bands, 'Cách sử dụng' how-to"
+  },
+  {
+   "file": "research/_psd/hince/und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_09_c55570",
+   "what": "eye09 1000×6390: finish comparison (Nhũ / Lì / Lì + Ngọc trai) with blue bold caps headlines; type roles only"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince All-Round Eye Palette/Nukki/",
+   "what": "palette cut-outs (all named …hince-blue-dive-collection…): 04-heather-blue product a044b17021658b82c337 (open), 45504590ce42f4fb88e0 (closed), textures 400636e38ff07f9a3364 (glitter), 280ac5e08a6935983dc6 (pink matte); 05-rose-fuzz product 5673d6fe2af3bb0f380f (open), 6ad0af58e4fc9cd29b4d (closed), textures 88205772d1b1d3b4ad32 (brown crumble), b1dacf9366b4b838d2c4 (peach shimmer); shade-unconfirmed carton c625e820852d2cee2818. Not used: carton e5cce65d8c4fd90bfe7f, textures 04 99b5…/c02d…/eaef…, 05 1513…/3350…/bb88…"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/GWP/hince Water Gloss/hince_Water_Gloss_GWP_Blue_Dive_Collection_Extra_GWP_Blue_Dive_Edition_Nhũ_Xanh_Water_Texture.png",
+   "what": "Blue Dive Edition GWP: blue glitter water-gel drops → texture__water_gloss_blue_drops. Other Blue Dive GWP files seen, not shipped: Water Gloss tube 'BLUE PEARL WATER GLOSS' + swatch + PSD, keyring pouch, Second Skin Glow Cushion Mini Blue Dive Edition, tote bag, dual brush"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki/ (smears)",
+   "what": "R009 smear = …shade-unconfirmed…texture__0b6f37e5d5f36eab2030.png (median #E76483), R010 smear = …shade-unconfirmed…texture__386c3976f190fe0cf573.png (median #B01B42), assigned by colour like the bottles; 3529fb1a3e223bbcb90f (#D05773, R009?) and b061d45a8aeb0cbc4a8c (#B92647, R010?) are second takes, not shipped"
+  },
+  {
+   "file": "research/hince/hince_all_round_eye_palette/facts.json",
+   "what": "palette collection 'Blue Dive Collection' = 04 Heather Blue, 05 Rose Fuzz; shade hex"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive__RawGel___07.psd",
+   "what": "Background layer read with psd-tools to cut the Bluedive logotype at full resolution (01.psd Background the same way for RAW GLOW)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki/",
+   "what": "product cut-outs: …r008-rare…product__21190e8e21c12d8bd338.png, …shade-unconfirmed…product__cd9730c480df9ef3c0f3.png (R009 by band colour), …shade-unconfirmed…product__d0ab0c9d6cad0e20554c.png (R010 by band colour), …shade-unconfirmed…product__8534abc10f4ca0934ab0.png (blue carton), …r008-rare…texture__49e767d30e53b38f99ba.png (gel smear)"
+  },
+  {
+   "file": "research/_owner_examples/04_blue_dive_logotype.png",
+   "what": "owner's bar (548×266): royal blue Bluedive + lavender 'Raw Glow Gel Tint' sub-line with halo + blurred lavender bottle behind. Royal Bluedive keyed from it at 4× (inpainted background, alpha by projection onto the ink colour); colours, sub-line size/position and layout measured from it. Original source file not found (see open)"
+  },
+  {
+   "file": "/tmp build scripts (not in kit)",
+   "what": "lockup/drops were built by a $TMPDIR script (lockup.py): key + 4× upsample + smoothstep for the wordmark, kit-font render for the sub-line, border-interpolated key for the drops. The earlier blurred-bottle bokeh PNG was removed (rollout lesson 5) and replaced by a CSS radial glow. Palette lettering/tags keyed from eye01/04/05/06/07 Background rasters by palette.py; large cut-outs downscaled (palette ≤1400, textures ≤1024) and pngquant-compressed (PSNR ≈38–46 dB)"
+  },
+  {
+   "file": "research/hince/hince_raw_glow_gel_tint/facts.json",
+   "what": "collection name and shade codes/names/hex"
+  },
+  {
+   "file": "research/_data/font_catalog.json",
+   "what": "KintoSans substitute: Noto Sans CJK KR (official_hince + render_ready latin-vi builds), vn_missing 0"
+  }
+ ],
+ "fid_short": {
+  "fid01": "_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_01_324790",
+  "fid02": "_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_02_2ea77f",
+  "fid03": "_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_03_7b4d76",
+  "fid04": "_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_04_bb9f7c",
+  "fid07": "_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_07_4e7f54",
+  "fid08_04": "nt_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_08_04_6e7e34",
+  "eye02": "und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_02_2bad11",
+  "eye03": "und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_03_a1c3fb",
+  "eye01": "und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_01_17e3ed",
+  "eye04": "und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_04_d5597e",
+  "eye05": "und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_05_be6634",
+  "eye06": "und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_06_52148d",
+  "eye07": "und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_07_b2233f",
+  "eye08": "und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_08_d7c5b6",
+  "eye09": "und_Eye_Palette_Blue_Dive_Collection_Description_VIE_04_05_BlueDive_09_c55570"
+ },
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#2B66B4",
+   "from": "owner example 04 / Bluedive ink, column median at the left (x131–171 of 548)",
+   "use": "Màu tô Bluedive hoàng gia, đầu trái dải gradient (lockup chính)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#3863A9",
+   "from": "owner example 04 / Bluedive ink, column median at the right (x411–451 of 548)",
+   "use": "Màu tô Bluedive hoàng gia, đầu phải dải gradient"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#3064AA",
+   "from": "owner example 04 / Bluedive ink, median of the darkest stroke pixels (R<70)",
+   "use": "Màu phẳng dự phòng Bluedive hoàng gia"
+  },
+  {
+   "role": "chữ",
+   "hex": "#A1ABDA",
+   "from": "owner example 04 / 'Raw Glow Gel Tint' sub-line, median of the text core",
+   "use": "màu tô dòng phụ của lockup"
+  },
+  {
+   "role": "chữ",
+   "hex": "#A9B3E0",
+   "from": "owner example 04 / 'Raw Glow Gel Tint' sub-line, median of all text + halo pixels",
+   "use": "viền tỏa sáng dòng phụ của lockup"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D7D4FC",
+   "from": "owner example 04 / blurred lavender bottle behind the lockup (sample x20,y150)",
+   "use": "tâm ánh sáng lavender (CSS radial)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#9583C5",
+   "from": "owner example 04 / blurred lavender bottle (sample x40,y200)",
+   "use": "sắc ngoài ánh sáng lavender (CSS radial)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#81A4D8",
+   "from": "fid07 / Background raster, Bluedive logotype box 347,1741–627,1849 (measured ink)",
+   "use": "biến thể Bluedive sáng"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#5E83C3",
+   "from": "fid01 / type 'Màu sắc mới'",
+   "use": "Tên bộ sưu tập chữ serif IN HOA"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#5C85C9",
+   "from": "fid07 / type 'Màu sắc mới'",
+   "use": "Cùng vai trò ở fid07 (biến thể của #5E83C3)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#6482B5",
+   "from": "fid03 / Background raster 'BLUE DIVE PACKAGE' box 157,208–847,263 (measured ink)",
+   "use": "Tiêu đề bao bì tiếng Anh chữ có chân (serif)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#698BC6",
+   "from": "fid03 / type 'Một giọt màu xanh đã được thêm vào' + 'màu hoa cà đậm'",
+   "use": "Tiêu đề chính và dòng phụ tiếng Việt màu xanh dương"
+  },
+  {
+   "role": "chữ",
+   "hex": "#6183BF",
+   "from": "eye03 (a1c3fb) / type 'Màu xanh ấm nhất và lạnh nhất'",
+   "use": "Tiêu đề chính tiếng Việt màu xanh dương trên các trang bảng mắt"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5E85C3",
+   "from": "eye02 (2bad11) / type 'Sự khác biệt là gì?'",
+   "use": "Tiêu đề câu hỏi chữ serif nghiêng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#81A4DC",
+   "from": "fid01 / shape 'Rectangle 1' (MỚI tag)",
+   "use": "MỚI tag fill"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#81A4DA",
+   "from": "fid07 / Background raster, round NEW badge (measured median)",
+   "use": "Huy hiệu NEW tròn"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#6184C0",
+   "from": "fid02 / Background raster, NEW pill crop 545,565–635,615 (measured median)",
+   "use": "Nhãn pill NEW trên trục màu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DA9FBD",
+   "from": "fid03 / shape 'Rectangle 1' (#LilacCode band); same ink on COOL BEST badge (Background raster)",
+   "use": "màu nhấn lilac trên trang look R009"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DF95A2",
+   "from": "fid08_04 / type 'Thiết kế mang đậm chất hince'",
+   "use": "tiêu đề hồng trên trang thiết kế bao bì"
+  },
+  {
+   "role": "chữ",
+   "hex": "#3B3A39",
+   "from": "fid01 / type 'Rung cảm mát mẻ với một giọt màu xanh'",
+   "use": "Dòng dẫn tối màu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#38393A",
+   "from": "fid04 / type 'Một tông màu nude trung tính' and hashtag chips",
+   "use": "Mô tả màu, chữ trên chip màu, nội dung tiếng Việt trên nền sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#3F3D3E",
+   "from": "fid01 / type 'Điềm tĩnh Nền trung tính nhạt'",
+   "use": "Chú thích trên lưới"
+  },
+  {
+   "role": "chữ",
+   "hex": "#545457",
+   "from": "fid01 / type 'Màu Gel Phát Sáng Nhẹ'",
+   "use": "Dòng tên sản phẩm"
+  },
+  {
+   "role": "chữ",
+   "hex": "#555555",
+   "from": "fid02 / type 'BẢNG MÀU SẮC' + 'Tông màu lạnh được thêm một cách tinh tế'",
+   "use": "Tiêu đề mục và đoạn mở đầu màu xám"
+  },
+  {
+   "role": "chữ",
+   "hex": "#454444",
+   "from": "fid07 / type 'Bảng màu'",
+   "use": "Tiêu đề mục serif màu xám"
+  },
+  {
+   "role": "chữ",
+   "hex": "#474747",
+   "from": "fid08_04 / type ' Lấy cảm hứng từ sự lấp lánh…'",
+   "use": "VN body"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E3747B",
+   "from": "fid04 / Background raster, '08 RARE' head (measured ink)",
+   "use": "Tiêu đề màu R008"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#DA6B87",
+   "from": "fid03 / Background raster, '09 RAW LILAC' head (measured ink)",
+   "use": "Tiêu đề màu R009"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CF2747",
+   "from": "fid04 / Background raster, '10 RAW CHERRY' head (measured ink)",
+   "use": "Tiêu đề màu R010"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C18088",
+   "from": "fid01 / Background raster, serif label '08 RARE' y5077–5112",
+   "use": "Nhãn serif R008"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C77592",
+   "from": "fid01 / Background raster, serif label '09 RAW LILAC' y5077–5115",
+   "use": "Nhãn serif R009"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#9D3B50",
+   "from": "fid01 / Background raster, serif label '10 RAW CHERRY' y5077–5114",
+   "use": "Nhãn serif R010"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B6AAD0",
+   "from": "fid01 / Background raster, RAW GLOW lettering body (crop 60,150–940,360)",
+   "use": "thân lettering hiệu ứng thạch lavender"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A496C4",
+   "from": "fid01 / Background raster, RAW GLOW lettering edge",
+   "use": "viền cạnh lettering"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E6DFF5",
+   "from": "fid01 / Background raster, RAW GLOW lettering inner highlight",
+   "use": "điểm sáng trên lettering"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#8D84B6",
+   "from": "Nukki …product__21190e8e21c12d8bd338.png (R008 bottle, blue-dominant body pixels median)",
+   "use": "Màu thân chai (phụ kiện, chọn màu)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#729AD6",
+   "from": "Nukki …product__8534abc10f4ca0934ab0.png (carton median)",
+   "use": "Hộp giấy màu xanh dương"
+  },
+  {
+   "role": "nền",
+   "hex": "#DDDEE1",
+   "from": "fid04 / Background raster, R008 model photo backdrop (measured)",
+   "use": "Nền ảnh xám lạnh"
+  },
+  {
+   "role": "nền",
+   "hex": "#B6C2CD",
+   "from": "fid03 / Background raster, R009 model photo backdrop (measured)",
+   "use": "Phông nền ảnh màu xám xanh"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "fid04 / shape 'Rectangle 2' (chips); fid07 / shape 'Rectangle 1' (title card)",
+   "use": "Chip màu, thẻ thông tin"
+  },
+  {
+   "role": "nền",
+   "hex": "#FDFDFF",
+   "from": "fid08_04 / shape 'Rectangle 1'",
+   "use": "dải nền gần trắng phía sau tiêu đề hồng"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#6080B7",
+   "from": "eye01 / Background raster 'Blue Dive Edition / All-Round Eye Palette' box 149,185–843,312 (measured ink)",
+   "use": "chữ tiêu đề bảng màu"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#7E94AC",
+   "from": "eye04 / Background raster '04 Heather Blue' box 77,229–540,291 (measured ink)",
+   "use": "tiêu đề shade serif nhạt 04 (trang mở đầu)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#8CAAAF",
+   "from": "eye06 / Background raster '05 Rose Fuzz' box 77,229–443,291 (measured ink)",
+   "use": "tiêu đề shade serif nhạt 05 (trang mở đầu)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#393135",
+   "from": "eye05 / Background raster '04 Heather Blue' header (dark ink median)",
+   "use": "Tiêu đề shade chữ serif tối màu trên header bảng màu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#3A3236",
+   "from": "eye07 / Background raster '05 Rose Fuzz' header (dark ink median)",
+   "use": "Cùng vai trò ở mã 05"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#96AAC7",
+   "from": "eye05 / Background raster COOL tag box 456,156–544,192 (measured fill)",
+   "use": "Tag tông COOL (04)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B3C5CB",
+   "from": "eye07 / Background raster WARM tag box 449,155–550,192 (measured fill)",
+   "use": "Nhãn tông WARM (05)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#7D9ABA",
+   "from": "eye05 / type '#COOL best #Tông nhẹ #Lilac Core'",
+   "use": "Dòng hashtag 04 (bản gốc; độ tương phản 2.4:1 trên nền trang)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#8DAEB7",
+   "from": "eye07 / type '#Warm Neutral  #Tông sáng  #Rose fuzz look'",
+   "use": "Dòng hashtag 05 (bản gốc; độ tương phản 1.9:1 trên nền trang)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5F84C4",
+   "from": "eye03 / type '#Bảng Mắt Mùa Hè'",
+   "use": "Màu mực hashtag xanh dương; các template dùng cho dòng hashtag (độ tương phản 3.15:1)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#6185CE",
+   "from": "eye09 / type 'tông đồng nhất' (KintoSans-Bold caps)",
+   "use": "Tiêu đề in hoa đậm màu xanh dương trên các trang bảng màu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#535152",
+   "from": "eye05 / type pan names + descriptions ('Grato', 'Màu mịn đẹp, rõ nét…')",
+   "use": "tên và mô tả ô phấn"
+  },
+  {
+   "role": "chữ",
+   "hex": "#413F40",
+   "from": "eye05 / type use chips ('Nền và má'); eye08 '# Dots Glitter'",
+   "use": "chữ use-chip, tiêu đề glitter"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5B5B5B",
+   "from": "eye03 / type 'Bảng màu sắc'",
+   "use": "Tiêu đề bảng serif màu xám"
+  },
+  {
+   "role": "nền",
+   "hex": "#F3E8EE",
+   "from": "eye05 / Background raster page ground (y20 #F3E7EF, y120 #F3E8EE, y420 #F5E9F0)",
+   "use": "nền trang bảng màu 04"
+  },
+  {
+   "role": "nền",
+   "hex": "#EFE4EB",
+   "from": "eye07 / Background raster page ground (y20 #EFE4EB, y120 #EEE3EA, y420 #F6E5E8)",
+   "use": "nền trang bảng màu 05"
+  },
+  {
+   "role": "nền",
+   "hex": "#F6E4F4",
+   "from": "eye04 / Background raster top-right (x700,y400 #F7E5F3)",
+   "use": "ánh hồng sáng, góc trên bên phải"
+  },
+  {
+   "role": "nền",
+   "hex": "#C6C9DF",
+   "from": "eye04 / Background raster bottom-right",
+   "use": "ánh sáng lavender ở góc dưới bên phải"
+  },
+  {
+   "role": "nền",
+   "hex": "#F9FAFC",
+   "from": "eye05 / shape 'Rectangle 1' (pan text panel 401,1201–633,1393)",
+   "use": "panel hàng ô phấn"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFEFF",
+   "from": "eye05 / shape 'Rectangle 2' (use chip 765,1343–940,1380)",
+   "use": "nền use chip"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F1EBF7",
+   "from": "eye08 / shape Rectangle behind '# Dots Glitter' (250,390–750,444)",
+   "use": "dải nền tiêu đề nhũ màu lilac"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#FDEDEE",
+   "from": "eye08 / shape Rectangle behind '# Luster Beam' (250,1216–750,1270)",
+   "use": "dải tiêu đề nhũ màu hồng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EDC4E2",
+   "from": "eye03 / shape 'Rectangle 1' behind 'Cool Lavender Pink' (199,910–442,940)",
+   "use": "Thanh tên màu 04"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#FEA096",
+   "from": "eye03 / shape 'Rectangle 1 copy' behind 'Soft Peach Rose' (571,910–789,940)",
+   "use": "Thanh tên màu 05"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E4C3D5",
+   "from": "eye05 / type 'Lì' (Grato finish tag)",
+   "use": "màu ô phấn 04-1 Grato"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#EBC7CD",
+   "from": "eye05 / type 'Nhũ' (Glisten)",
+   "use": "màu ô phấn 04-2 Glisten"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#B8A1AB",
+   "from": "eye05 / type 'Nhũ' (Coast)",
+   "use": "màu ô phấn 04-3 Coast"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#DEA0B9",
+   "from": "eye05 / type 'Lì' (Posy)",
+   "use": "màu ô phấn 04-4 Posy"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#9E797B",
+   "from": "eye05 / type 'Lì' (Repose)",
+   "use": "màu ô phấn 04-5 Repose"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F4C0C2",
+   "from": "eye07 / type 'Lì ánh nhũ' (Florid)",
+   "use": "màu ô phấn 05-1 Florid"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F9D2D7",
+   "from": "eye07 / type 'Nhũ' (Lazy)",
+   "use": "màu ô phấn 05-2 Lazy"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F7D5CF",
+   "from": "eye07 / type 'Nhũ' (Radiant)",
+   "use": "màu ô phấn 05-3 Radiant"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C99591",
+   "from": "eye07 / type 'Lì' (Mellow)",
+   "use": "màu ô phấn 05-4 Mellow"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#947875",
+   "from": "eye07 / type 'Lì + Ngọc trai' (Repose)",
+   "use": "màu ô phấn 05-5 Repose"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "bluedive_royal_fill",
+   "stops": [
+    [
+     "#2B66B4",
+     0
+    ],
+    [
+     "#3863A9",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "owner example 04 / Bluedive ink column medians left→right (row medians are constant #2C65B0–#2D65B1, so no top→bottom ramp was measured)"
+  },
+  {
+   "name": "package_floor_periwinkle",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#FAF9FE",
+     40
+    ],
+    [
+     "#F4F2FD",
+     56
+    ],
+    [
+     "#C2D5FE",
+     72
+    ],
+    [
+     "#ABC9FF",
+     80
+    ],
+    [
+     "#D6E4FB",
+     88
+    ],
+    [
+     "#FFFFFF",
+     96
+    ]
+   ],
+   "angle": 180,
+   "from": "fid03 / Background raster, measured down the centre at y0/500/700/900/1000/1100/1200 of 1250"
+  },
+  {
+   "name": "hero_lavender_floor",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#F8F5FF",
+     50
+    ],
+    [
+     "#E1E7FF",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "fid01 / Background raster y0–1100 (measured; floor reaches #E1E7FF at y1100)"
+  },
+  {
+   "name": "water_floor_blue",
+   "stops": [
+    [
+     "#ECF2FE",
+     0
+    ],
+    [
+     "#DDE8FE",
+     25
+    ],
+    [
+     "#C4D8FE",
+     50
+    ],
+    [
+     "#ADCBFE",
+     75
+    ],
+    [
+     "#94C0FC",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "fid08_04 / Background raster floor band (measured top → bottom), water drops on it"
+  },
+  {
+   "name": "sky_haze_sides",
+   "stops": [
+    [
+     "#E1F1FF",
+     0
+    ],
+    [
+     "#FFFFFF",
+     50
+    ],
+    [
+     "#EAF5FF",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "fid07 / Background raster y1700–1900 (side columns #E1F1FF–#EAF5FF, centre white)"
+  },
+  {
+   "name": "season_pill_r008",
+   "stops": [
+    [
+     "#F09094",
+     0
+    ],
+    [
+     "#F28F94",
+     100
+    ]
+   ],
+   "angle": 0,
+   "type": "reflected, foreground→transparent: opacity 100% from centre to 2195/4096 (53.6%) of the half width, 0% at both ends",
+   "from": "fid01 / shape 'Rectangle 2' fills.gradient"
+  },
+  {
+   "name": "season_pill_r009",
+   "stops": [
+    [
+     "#FA6491",
+     0
+    ],
+    [
+     "#FF6692",
+     100
+    ]
+   ],
+   "angle": 0,
+   "type": "reflected, same opacity ramp",
+   "from": "fid01 / shape 'Rectangle 2 copy' fills.gradient"
+  },
+  {
+   "name": "season_pill_r010",
+   "stops": [
+    [
+     "#DE2F50",
+     0
+    ],
+    [
+     "#D32546",
+     100
+    ]
+   ],
+   "angle": 0,
+   "type": "reflected, same opacity ramp",
+   "from": "fid01 / shape 'Rectangle 2 copy 2' fills.gradient"
+  },
+  {
+   "name": "hashtag_band_pink",
+   "stops": [
+    [
+     "#FEF8F8",
+     0
+    ],
+    [
+     "#FDF1F3",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "fid04 / Background raster y1517–1800 (measured)"
+  },
+  {
+   "name": "point_pill_blue",
+   "stops": [
+    [
+     "#80A4DD",
+     0
+    ],
+    [
+     "#5C86C4",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "eye02 (2bad11) / Background raster POINT pill bbox 90,569–249,628 (measured left/right)"
+  },
+  {
+   "name": "palette_page_lilac",
+   "stops": [
+    [
+     "#F3E7EF",
+     0
+    ],
+    [
+     "#F3E8EE",
+     30
+    ],
+    [
+     "#F5E9F0",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "eye05 / Background raster page ground at y20 / y120 / y420 (measured); 05 uses #EFE4EB → #EEE3EA → #F6E5E8 (eye07)"
+  },
+  {
+   "name": "palette_light_right",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#F6E4F4",
+     60
+    ],
+    [
+     "#C6C9DF",
+     100
+    ]
+   ],
+   "angle": 135,
+   "type": "corner light: white top-left, pink top-right, lavender bottom-right; templates build it as two CSS radial gradients from the right corners over palette_page_lilac",
+   "from": "eye04 / Background raster (left/top white, top-right #F6E4F4, x700 y400 #F7E5F3, bottom-right #C6C9DF; measured)"
+  },
+  {
+   "name": "lavender_glow",
+   "stops": [
+    [
+     "#D7D4FC",
+     0
+    ],
+    [
+     "#B7ACE8",
+     38
+    ],
+    [
+     "#9583C5",
+     70
+    ]
+   ],
+   "angle": 0,
+   "type": "radial ellipse, opacity 95% → 45% → 0% (CSS radial-gradient); replaces the removed blurred-bottle bokeh",
+   "from": "owner example 04 / lavender light behind the lockup (colours sampled x20,y150 and x40,y200); #B7ACE8 is an interpolated mid stop"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Dòng phụ lockup (dưới chữ Bluedive)",
+   "font_original": "unknown — raster in owner example 04 (bold sans, double-storey a, x-height ≈0.73 of cap); KintoSans-Bold is likely (hince VN sans) but not verified",
+   "font_kit": "Noto Sans CJK KR Bold (KintoSans substitute, chosen by side-by-side with Gilroy/Be Vietnam Pro/Inter)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "size_note": "27 px when the whole lockup is 430–440 px wide (feed); scale with the lockup (story 500 px → 31 px). Cap height = 0.103 of the full lockup PNG height",
+   "size_rule": "cap height = 0.1375 × Bluedive wordmark height (wave included); text width = 0.67 × Bluedive width; centre 0.027 × width right of the Bluedive centre; cap top 0.13 × height below the wave bottom",
+   "tracking": 75,
+   "leading": null,
+   "case": "title",
+   "color": "#A1ABDA",
+   "effects": "halo: same text blurred σ≈1.3 px at 548 scale (≈0.4% of Bluedive width) in #A9B3E0 at 75%, under the fill",
+   "sample": "Raw Glow Gel Tint",
+   "from": "owner example 04 / sub-line, text box x181–406, cap top y179.5 of 548×266 (measured); built into assets/rgt_blue_dive__lettering__bluedive_lockup_royal.png"
+  },
+  {
+   "role": "Tên bộ sưu tập (serif in hoa, xanh dương)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "numerals": "lining — Constantia defaults to old-style figures (0 looks like o); brand master rule: always lining. CSS: *{font-variant-numeric:lining-nums!important} at the top of <style> (a font: shorthand on a child resets font-variant-numeric)",
+   "size_px_at_1080": 64.8,
+   "tracking": 0,
+   "leading": 0.87,
+   "case": "upper",
+   "color": "#5E83C3",
+   "effects": "none",
+   "sample": "Màu sắc mới",
+   "from": "fid01 / type 'Màu sắc mới' (60 px, leading 52.2, caps all); fid07 same text tracking -25, leading 47.9, #5C85C9"
+  },
+  {
+   "role": "Tiêu đề mục (serif in hoa, màu xám)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "numerals": "lining — Constantia defaults to old-style figures (0 looks like o); brand master rule: always lining. CSS: *{font-variant-numeric:lining-nums!important} at the top of <style> (a font: shorthand on a child resets font-variant-numeric)",
+   "size_px_at_1080": 64.8,
+   "tracking": -25,
+   "leading": null,
+   "case": "upper",
+   "color": "#555555",
+   "effects": "none",
+   "sample": "BẢNG MÀU SẮC",
+   "from": "fid02 / type 'BẢNG MÀU SẮC' (60 px); fid07 / type 'Bảng màu' 55.5 px #454444 caps"
+  },
+  {
+   "role": "Tiêu đề bao bì EN (serif, ảnh raster)",
+   "font_original": "raster in Background; matches Constantia Regular by glyph widths (not in PSD)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "numerals": "lining (see collection title)",
+   "size_px_at_1080": 78,
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#6482B5",
+   "effects": "none",
+   "sample": "BLUE DIVE PACKAGE",
+   "from": "fid03 / Background raster box 157,208–847,263 (≈72 px at 1000, measured by width match)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (chữ in hoa màu xanh)",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 48.0,
+   "tracking": -25,
+   "leading": null,
+   "case": "upper",
+   "color": "#698BC6",
+   "effects": "none",
+   "sample": "Một giọt màu xanh đã được thêm vào",
+   "from": "fid03 / type 'Một giọt màu xanh đã được thêm vào' (44.4 px, caps all)"
+  },
+  {
+   "role": "Tiêu đề phụ tiếng Việt (chữ in hoa xanh dương)",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.8,
+   "tracking": -10,
+   "leading": null,
+   "case": "upper",
+   "color": "#698BC6",
+   "effects": "none",
+   "sample": "màu hoa cà đậm",
+   "from": "fid03 / type 'màu hoa cà đậm' (31.3 px)"
+  },
+  {
+   "role": "Dòng dẫn tiếng Việt (in hoa tối màu)",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 42.3,
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#3B3A39",
+   "effects": "none",
+   "sample": "Rung cảm mát mẻ với một giọt màu xanh",
+   "from": "fid01 / type 'Rung cảm mát mẻ với một giọt màu xanh' (39.2 px)"
+  },
+  {
+   "role": "Dòng giới thiệu tiếng Việt (in hoa màu xám)",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 39.4,
+   "tracking": -25,
+   "leading": null,
+   "case": "upper",
+   "color": "#555555",
+   "effects": "none",
+   "sample": "Tông màu lạnh được thêm một cách tinh tế",
+   "from": "fid02 / type 'Tông màu lạnh được thêm một cách tinh tế' (36.5 px, caps all); fid07 'Các biến thể tone lạnh với độ đậm nhạt khác nhau' KintoSans-Regular 36.5 #38393A caps"
+  },
+  {
+   "role": "Nhãn tên dòng sản phẩm (in hoa, trong thẻ trắng)",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 39.4,
+   "tracking": -25,
+   "leading": null,
+   "case": "upper",
+   "color": "#505050",
+   "effects": "none",
+   "sample": "Raw Glow gel tint",
+   "from": "fid07 / type 'Raw Glow gel tint' bbox 333,3218–674,3246"
+  },
+  {
+   "role": "Dòng tên sản phẩm (in hoa)",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 53.5,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#545457",
+   "effects": "none",
+   "sample": "Màu Gel Phát Sáng Nhẹ",
+   "from": "fid01 / type 'Màu Gel Phát Sáng Nhẹ' (49.5 px, leading 54.4)"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.6,
+   "tracking": 0,
+   "leading": null,
+   "case": "sentence",
+   "color": "#545457",
+   "effects": "none",
+   "sample": "4ml",
+   "from": "fid01 / type '4ml | …' (27.4 px); the rest of the source line is a product claim, left out of the sample"
+  },
+  {
+   "role": "MỚI tag text",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.9,
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "mới",
+   "from": "fid01 / type 'mới' (30.5 px) on shape 'Rectangle 1' #81A4DC"
+  },
+  {
+   "role": "Mô tả ngắn của màu (dạng lưới, in hoa)",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 22.6,
+   "tracking": 0,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#3F3D3E",
+   "effects": "none",
+   "sample": "Điềm tĩnh / Nền trung tính nhạt",
+   "from": "fid01 / type 'Điềm tĩnh Nền trung tính nhạt' bbox 55,5155–287,5212 (20.9 px, leading 31.3, 2 lines)"
+  },
+  {
+   "role": "Chữ trong thẻ viên nang theo mùa",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 19.8,
+   "tracking": 0,
+   "leading": null,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Tông màu mùa hè/mùa xuân",
+   "from": "fid01 / type 'Tông màu mùa hè/mùa xuân' (18.3 px) on shape 'Rectangle 2'"
+  },
+  {
+   "role": "Mô tả màu (theo mục)",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.8,
+   "tracking": -25,
+   "leading": null,
+   "case": "sentence",
+   "color": "#38393A",
+   "effects": "none",
+   "sample": "Một tông màu nude trung tính",
+   "from": "fid04 / type 'Một tông màu nude trung tính' bbox 295,177–705,211 (31.3 px); fid03 'Màu hồng lilac lạnh dễ sử dụng' same spec"
+  },
+  {
+   "role": "Chữ trong thẻ hashtag",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 26.8,
+   "tracking": -25,
+   "leading": null,
+   "case": "as typed (#CamelCase EN)",
+   "color": "#38393A",
+   "effects": "none",
+   "sample": "#PaleLip",
+   "from": "fid04 / type '#PaleLip' (24.8 px) on shape 'Rectangle 2' #FFFFFF; fid03 '#Wearable' same"
+  },
+  {
+   "role": "#LilacCode band text",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 67.4,
+   "tracking": -25,
+   "leading": null,
+   "case": "as typed",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "#LilacCode",
+   "from": "fid03 / type '#LilacCode' bbox 112,1639–432,1690 (62.4 px) on shape 'Rectangle 1' #DA9FBD"
+  },
+  {
+   "role": "Nội dung look đè lên ảnh",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.8,
+   "tracking": -25,
+   "leading": null,
+   "case": "sentence",
+   "color": "#DA9FBD",
+   "effects": "drop shadow linearBurn #1C1C1C 19%, angle 120°, distance 1, size 2 (CSS ≈ text-shadow 0.5px 0.9px 2px rgba(28,28,28,.19)); line 2 same spec in #FFFFFF",
+   "sample": "Kiểu trang điểm màu hoa cà",
+   "from": "fid03 / type 'Kiểu trang điểm màu hoa cà' (#DA9FBD) + 'tươi mát, dễ dùng với chút ánh ngọc trai xanh' (#FFFFFF), 31.3 px, effects DropShadow"
+  },
+  {
+   "role": "Dòng thẻ look",
+   "font_original": "KintoSans-Medium + KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Medium / Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 26.8,
+   "tracking": -25,
+   "leading": null,
+   "case": "as typed",
+   "color": "#38393A",
+   "effects": "none",
+   "sample": "LIP | Raw Glow Gel Tint 09 Raw Lilac",
+   "from": "fid03 / type 'LIP | Raw Glow Gel Tint 09 Raw Lilac' (24.8 px, Medium for 'LIP', Regular for the rest)"
+  },
+  {
+   "role": "Chữ nội dung thẻ gel (trắng trên nền swatch)",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 22.6,
+   "tracking": -25,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Một tông màu nude trung tính với độ ấm nhẹ, mang lại vẻ ngoài tự nhiên và tinh tế",
+   "from": "fid07 / type 'Một tông màu nude trung tính với độ ấm nhẹ…' bbox 541,2304–950,2359 (20.9 px, leading 31.3)"
+  },
+  {
+   "role": "Tiêu đề thiết kế (hồng chủ đạo, in hoa)",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 50.8,
+   "tracking": -10,
+   "leading": null,
+   "case": "upper",
+   "color": "#DF95A2",
+   "effects": "none",
+   "sample": "Thiết kế mang đậm chất hince",
+   "from": "fid08_04 / type 'Thiết kế mang đậm chất hince' (47 px) on shape 'Rectangle 1' #FDFDFF"
+  },
+  {
+   "role": "Nội dung tiếng Việt",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.2,
+   "tracking": -10,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#474747",
+   "effects": "none",
+   "sample": "Lấy cảm hứng từ sự lấp lánh của nguyên liệu thô",
+   "from": "fid08_04 / type ' Lấy cảm hứng từ sự lấp lánh của nguyên liệu thô…' (29.8 px, leading 44.7)"
+  },
+  {
+   "role": "Tiêu đề câu hỏi (serif in nghiêng, xanh dương)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "numerals": "lining (see collection title)",
+   "size_px_at_1080": 52.9,
+   "tracking": -25,
+   "leading": null,
+   "case": "sentence",
+   "color": "#5E85C3",
+   "effects": "none",
+   "sample": "Sự khác biệt là gì?",
+   "from": "eye02 (2bad11) / type 'Sự khác biệt là gì?' (49 px)"
+  },
+  {
+   "role": "Tiêu đề trang mắt (xanh dương, in hoa)",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 42.3,
+   "tracking": -25,
+   "leading": null,
+   "case": "upper",
+   "color": "#6183BF",
+   "effects": "none",
+   "sample": "Màu xanh ấm nhất và lạnh nhất",
+   "from": "eye03 (a1c3fb) / type 'Màu xanh ấm nhất và lạnh nhất' (39.2 px, caps all)"
+  },
+  {
+   "role": "Nhãn phụ serif in nghiêng (ghi chú tông màu)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "numerals": "lining (see collection title)",
+   "size_px_at_1080": 26.8,
+   "tracking": -25,
+   "leading": 1.26,
+   "case": "sentence",
+   "color": "#8498B3",
+   "effects": "none",
+   "sample": "Cho / tone lạnh",
+   "from": "eye03 (a1c3fb) / type 'Cho tone lạnh' (24.8 px, leading 31.3, 2 lines); 'Cho tone ấm' #9BADB1"
+  },
+  {
+   "role": "Nhãn shade trên bảng màu (chỉ tiếng Anh)",
+   "font_original": "Akkurat / Akkurat-Bold",
+   "font_kit": "Noto Sans Regular (substitute, not width-checked)",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 15.6,
+   "tracking": 0,
+   "leading": null,
+   "case": "lower",
+   "color": "#C5646C",
+   "effects": "none",
+   "sample": "08 rare",
+   "from": "fid02 / type '08 rare' (14.4 px, #C5646C); '09 raw lilac' #DF7D98; '10 raw cherry' #C72C4C. Akkurat local files have vn_missing 102, so EN only"
+  },
+  {
+   "role": "Tiêu đề màu bảng màu (serif tối màu, phần đầu)",
+   "font_original": "raster in eye05/eye07 Background; serif matches Constantia Regular by shape (pan names on the same page are Constantia type layers), number '04' is a small sans",
+   "font_kit": "Constantia Regular + Noto Sans CJK KR Regular for the number",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "numerals": "lining (see collection title)",
+   "size_px_at_1080": 52,
+   "tracking": 0,
+   "leading": null,
+   "case": "title",
+   "color": "#393135",
+   "effects": "number '04' in Noto Sans CJK KR Regular 31 px (21 px tall at 1000), same baseline, 10 px gap before the name",
+   "sample": "04 Heather Blue",
+   "from": "eye05 / Background raster: 'H' cap height 33 px at 1000 (y222–254) ÷ Constantia cap 0.6865 = 48 px → 52 at 1080; title box x347–652, y220–255"
+  },
+  {
+   "role": "Tiêu đề màu bảng màu (serif sáng màu, phần mở đầu)",
+   "font_original": "raster in eye04/eye06 Background (same serif + small sans number)",
+   "font_kit": "keep the PNG lettering shade_title_arep",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "numerals": "lining",
+   "size_px_at_1080": 75.5,
+   "tracking": 0,
+   "leading": null,
+   "case": "title",
+   "color": "#7E94AC",
+   "effects": "05 Rose Fuzz in #8CAAAF; number '04' is a small light sans 18 px tall at 1000, on the baseline",
+   "sample": "04 Heather Blue",
+   "from": "eye04 / Background raster box 77,229–540,291: 'H' cap height 48 px at 1000 ÷ Constantia cap 0.6865 = 70 px → 75.5 at 1080 (measured on the keyed PNG)"
+  },
+  {
+   "role": "Dòng phụ bảng màu VN | EN (Akkurat)",
+   "font_original": "Akkurat",
+   "font_kit": "Noto Sans Regular (substitute, not width-checked)",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26.8,
+   "tracking": 0,
+   "leading": null,
+   "case": "sentence",
+   "color": "#474747",
+   "effects": "none",
+   "sample": "Màu hồng oải hương mát mẻ | Cool Pink Lavender",
+   "from": "eye05 / type box 244,287–781,313 (24.8 px); eye07 'Tông hoa hồng đào mềm mại | Soft Peach Rose'. Source sets VN in Akkurat although local Akkurat lacks VN glyphs → kit uses Noto Sans"
+  },
+  {
+   "role": "Dòng hashtag bảng màu (xanh dương đậm, in hoa)",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.2,
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#7D9ABA",
+   "effects": "source ink #7D9ABA (04) / #8DAEB7 (05) is 2.4:1 / 1.9:1 on the page ground; templates use #5F84C4 (eye03 hashtag ink, 3.15:1)",
+   "sample": "#Tông nhẹ #Lilac Core",
+   "from": "eye05 / type '#COOL best #Tông nhẹ #Lilac Core' box 271,355–746,387 (26.1 px); '#COOL best' left out of the sample (see open)"
+  },
+  {
+   "role": "Tên ô phấn (serif)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "numerals": "lining",
+   "size_px_at_1080": 49,
+   "tracking": -10,
+   "leading": null,
+   "case": "title",
+   "color": "#535152",
+   "effects": "pan number 1–5 before the name in a small sans (raster in source); feed_4x5_palette sets names at 40 px to fit 5 columns",
+   "sample": "Grato",
+   "from": "eye05 / type 'Grato' box 412,1222–518,1253 (45.4 px); Glisten, Coast, Posy, Repose same"
+  },
+  {
+   "role": "Thẻ tag hiệu ứng bề mặt ô màu",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.7,
+   "tracking": 0,
+   "leading": null,
+   "case": "sentence",
+   "color": "#E4C3D5",
+   "effects": "colour = the pan's own colour (shades[].type_colors.pans[].color), right of the pan name on its baseline; the light pans are ≈1.5:1 on #F9FAFC, so templates put the pan colour in a chip fill with #413F40 text (white on Repose)",
+   "sample": "Nhũ",
+   "from": "eye05 / type 'Lì' 534,1225–555,1252, 'Nhũ' 566,1486–621,1511 (30.3 px); eye07 'Lì ánh nhũ', 'Lì + Ngọc trai'"
+  },
+  {
+   "role": "Mô tả ô phấn",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.4,
+   "tracking": -10,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#535152",
+   "effects": "none",
+   "sample": "Màu mịn đẹp, rõ nét / Tông hồng oải hương",
+   "from": "eye05 / type box 412,1296–638,1356 (23.5 px, 2 lines)"
+  },
+  {
+   "role": "Chữ trong thẻ chip công dụng",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.2,
+   "tracking": 0,
+   "leading": null,
+   "case": "sentence",
+   "color": "#413F40",
+   "effects": "on element use_chip (#FFFEFF)",
+   "sample": "Nền và má",
+   "from": "eye05 / type 'Nền và má' 782,1348–906,1372 (26.1 px) on shape 'Rectangle 2' 765,1343–940,1380"
+  },
+  {
+   "role": "Nội dung giới thiệu bảng màu",
+   "font_original": "KintoSans-Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.2,
+   "tracking": 0,
+   "leading": 1.35,
+   "case": "sentence",
+   "color": "#474747",
+   "effects": "none",
+   "sample": "Tạo cảm giác bình tĩnh",
+   "from": "eye04 / type box 131,387–535,494 (26.1 px, 3 lines)"
+  },
+  {
+   "role": "Tiêu đề nhũ glitter (serif nghiêng, trên dải băng)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "numerals": "lining",
+   "size_px_at_1080": 56.4,
+   "tracking": 0,
+   "leading": null,
+   "case": "as typed",
+   "color": "#413F40",
+   "effects": "on a flat band #F1EBF7 or #FDEDEE, 500×54 at 1000",
+   "sample": "# Dots Glitter",
+   "from": "eye08 / type '# Dots Glitter' on Rectangle 250,390–750,444; '# Luster Beam' on 250,1216–750,1270 (52.2 px)"
+  },
+  {
+   "role": "Tiêu đề hiệu ứng kết thúc (xanh dương đậm, in hoa)",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 50.8,
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#6185CE",
+   "effects": "none",
+   "sample": "tông đồng nhất",
+   "from": "eye09 / type (47 px)"
+  },
+  {
+   "role": "Nhãn hiệu ứng bề mặt (serif, in hoa)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "numerals": "lining",
+   "size_px_at_1080": 56.4,
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#505050",
+   "effects": "none",
+   "sample": "Lì + Ngọc trai",
+   "from": "eye09 / type 'Nhũ', 'Lì', 'Lì + Ngọc trai' (52.2 px)"
+  },
+  {
+   "role": "Tiêu đề bảng biểu đồ màu (serif xám, in hoa)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "numerals": "lining",
+   "size_px_at_1080": 69.2,
+   "tracking": 0,
+   "leading": null,
+   "case": "upper",
+   "color": "#5B5B5B",
+   "effects": "none",
+   "sample": "Bảng màu sắc",
+   "from": "eye03 / type 'Bảng màu sắc' box 273,185–729,248 (64.1 px)"
+  },
+  {
+   "role": "Chữ trên thanh tên màu",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "numerals": "lining",
+   "size_px_at_1080": 26.8,
+   "tracking": 0,
+   "leading": null,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "on a flat bar #EDC4E2 (04) / #FEA096 (05); white on these is ≈1.5–2:1 — use only as in the source chart, large enough, or ask",
+   "sample": "Cool Lavender Pink",
+   "from": "eye03 / type 216,915–416,933 on Rectangle 1 199,910–442,940; 'Soft Peach Rose' on Rectangle 1 copy (24.8 px)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "bluedive_lockup_royal",
+   "text": "Bluedive / Raw Glow Gel Tint",
+   "desc": "Chữ thiết kế bộ sưu tập MAIN, dựng lại theo mẫu 04 của chủ. Wordmark Bluedive xanh hoàng gia (cùng nét vẽ bản fid07 nhưng giãn chữ rộng hơn và đường sóng dài hơn, bắt đầu dưới bên trái chữ 'B' và kéo qua khỏi chữ 'e' cuối), tô chuyển sắc xanh hoàng gia gần phẳng #2B66B4 → #3863A9 từ trái sang phải, không viền/bóng. Căn giữa bên dưới là tên dòng 'Raw Glow Gel Tint' bằng chữ sans đậm màu oải hương #A1ABDA kèm quầng sáng oải hương dịu #A9B3E0; phía sau góc dưới-trái cụm chữ có ánh sáng oải hương dịu (thành phần lavender_glow, CSS).",
+   "asset": "assets/rgt_blue_dive__lettering__bluedive_lockup_royal.webp",
+   "variants": [
+    "assets/rgt_blue_dive__lettering__bluedive_royal.webp",
+    "assets/rgt_blue_dive__lettering__bluedive.webp",
+    "assets/rgt_blue_dive__lettering__bluedive_trace.svg",
+    "assets/rgt_blue_dive__lettering__bluedive_trace_4x.webp"
+   ],
+   "font_original": "Bluedive: lettering tùy chỉnh (tách nền từ mẫu 04 của chủ sở hữu, bản 4× = 1441×638 px lockup, 1457×539 px wordmark); dòng phụ dựng bằng font kit Noto Sans CJK KR Bold (xem mục typography 'lockup sub-line').",
+   "recipe": "Dùng file PNG lockup (rõ tốt tới rộng ≈720 px; viền xuất phát từ ảnh dạng JPEG 548 px phóng 4× nên hơi mềm/rung khi xem trên 1:1). Khi bỏ dòng phụ thì dùng bluedive_royal.png. Dựng lại dòng phụ bằng Noto Sans CJK KR Bold theo size_rule trong mục typography; fill #A1ABDA trên lớp hào quang Gaussian #A9B3E0 75%. Ánh sáng: đặt hiệu ứng tỏa tròn CSS lavender_glow phía sau góc dưới trái sao cho phủ lên chữ 'B' và phần đầu dòng phụ (tuyệt đối không dùng bản sao sản phẩm làm mờ).",
+   "ai_prompt": "Collection logotype 'Bluedive': 'Blue' in a heavy high-contrast condensed serif, 'dive' in a thin narrow serif, one baseline, a long hand-drawn wavy underline from below the B to past the last e, solid royal blue #2C65B0; centred below it the words 'Raw Glow Gel Tint' in a bold rounded sans, soft lavender #A1ABDA with a gentle lavender glow; behind the lower left a soft round lavender light; white to pale sky-blue background, clean high-key beauty look.",
+   "when": "Lockup tiêu đề mặc định cho mọi visual son tint Blue Dive (feed, story, thumbnail, banner): căn giữa phía trên dưới logo hince, rộng 40–50% chiều ngang canvas (feed 430/1080, story 500/1080 trong khung nội dung). Visual bảng mắt dùng arep_title thay thế (không đặt wordmark Bluedive trên các trang bảng mắt).",
+   "dont": [
+    "Không gõ lại 'Bluedive' bằng font chữ thường.",
+    "Không đổi màu wordmark (chỉ dùng bản xanh royal hoặc bản sáng #81A4D8)",
+    "Không đặt dòng phụ (sub-line) bằng màu xanh royal",
+    "Không thêm nét viền (stroke), bóng đổ (drop shadow) hay phát sáng (glow) lên wordmark.",
+    "Không kéo giãn; không đặt lên ảnh không có nền sáng (chưa có ví dụ ở file nguồn)"
+   ],
+   "svg": "assets/rgt_blue_dive__lettering__bluedive_lockup_royal.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 39 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_blue_dive__lettering__bluedive_royal.svg",
+    "assets/rgt_blue_dive__lettering__bluedive.svg",
+    "assets/rgt_blue_dive__lettering__bluedive_trace.svg",
+    "assets/rgt_blue_dive__lettering__bluedive_trace_4x.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "bluedive",
+   "text": "Bluedive",
+   "desc": "BIẾN THỂ (nhạt, fid07). Wordmark một từ liền: 'Blue' dùng serif hẹp độ tương phản cao nét dày (nét dọc đậm, nét nối siêu mảnh); 'dive' nét mảnh hẹp nằm trên cùng đường baseline. Một nét sóng vẽ tay lượn bên dưới chữ, đi từ đuôi dưới bên trái (y 98 trên 108) lên đỉnh sóng dưới 'lu' (y≈70), võng xuống đáy dưới 'ed' (y≈81) rồi vươn ra đuôi trên bên phải (y≈51), khiến tổng thể cụm lockup dốc lên khoảng 10.4° từ trái sang phải. Tô màu phẳng #81A4D8, không viền, không đổ bóng, không chuyển sắc. Kích thước gốc 280×108 px trên canvas 1000 (302 px ở khổ 1080).",
+   "asset": "assets/rgt_blue_dive__lettering__bluedive.webp",
+   "variants": [
+    "assets/rgt_blue_dive__lettering__bluedive_trace.svg",
+    "assets/rgt_blue_dive__lettering__bluedive_trace_4x.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (dạng raster trong fid07 Background, vùng khung 347,1741–627,1849)",
+   "recipe": "Dùng file PNG tới khoảng 1.2× (rộng ≈340 px); cỡ lớn hơn dùng SVG trace (từ contour trace, phần đuôi nét hơi ngắn hơn bản gốc). Chỉ dựng lại khi cả hai đều không dùng được: 'Blue' dùng serif kiểu Didone đậm hẹp ngang, 'dive' dùng serif mảnh hẹp ngang cùng tỉ lệ cap/x-height như PNG trên chung một baseline; vẽ nét gạch chân lượn sóng đi qua 4 điểm trên (tỉ lệ theo khung; y đo thực tế, x đọc theo vị trí chữ: đuôi 0.00,0.91 → đỉnh ≈0.30,0.65 → đáy ≈0.62,0.75 → đuôi 1.00,0.47), độ dày nét bằng nét mảnh (hairline) của 'Blue'; fill #81A4D8.",
+   "ai_prompt": "The word 'Bluedive' as a clean flat logotype: 'Blue' in a heavy high-contrast condensed serif, 'dive' in a thin narrow serif, lowercase after the capital B, one baseline, with a single hand-drawn wavy underline that starts low at the left, rises under 'lu', dips under 'ed' and ends high at the right, whole lockup tilted up about 10 degrees; solid periwinkle blue #81A4D8, no outline, no shadow, transparent background, vector-sharp.",
+   "when": "Bản Light: như ở fid07, tiêu đề nhỏ (≈28% chiều rộng) đặt ngay phía trên tiêu đề serif 'MÀU SẮC MỚI' với khoảng cách ≈3.4% chiều rộng khung (34 px trên 1000), dùng cho trang detail dài; các vị trí khác dùng royal lockup.",
+   "dont": [
+    "Không bao giờ gõ lại bằng font chữ.",
+    "Không dùng màu nào khác ngoài #81A4D8 (không có phối màu nào khác trong file gốc).",
+    "Không thêm viền, đổ bóng, phát sáng (glow) hay chuyển sắc (gradient).",
+    "Không kéo giãn hoặc chỉnh thẳng độ nghiêng 10.4°",
+    "Không phóng to file PNG quá ~1.2×, hãy dùng file SVG",
+    "Không xuất hiện trên ảnh chụp trong file gốc: chỉ giữ trên nền trắng hoặc nền trời."
+   ],
+   "svg": "assets/rgt_blue_dive__lettering__bluedive.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#81A4D8), 6 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_blue_dive__lettering__bluedive_trace.svg",
+    "assets/rgt_blue_dive__lettering__bluedive_trace_4x.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "raw_glow_lavender",
+   "text": "RAW GLOW",
+   "desc": "Chữ jelly RAW GLOW của dòng sản phẩm theo phối màu lavender Blue Dive: nét chữ gel bo tròn phồng nổi với thân màu lavender #B6AAD0, viền đậm hơn #A496C4 và các vệt highlight mảnh bên trong #E6DFF5, tạo cảm giác như thạch trong mờ. Kích thước crop gốc 880×210 trên canvas 1000.",
+   "asset": "assets/rgt_blue_dive__lettering__raw_glow_lavender.webp",
+   "variants": [
+    "assets/rgt_blue_dive__lettering__raw_glow_lavender_onbg.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (dạng raster trong fid01 Background, vùng cắt 60,150–940,360)",
+   "recipe": "File PNG tách nền giữ lại thân chữ, viền và vùng sáng (các vệt sáng được lấp lại bằng phép closing 7 px); còn vài đốm mờ nhỏ gần baseline. Trên mọi nền không phải gradient trắng→lavender của hero, hãy dùng bản cắt _onbg (giữ nền gốc) hoặc asset RAW GLOW tách theo dòng đã đổi màu. Dựng lại: chữ sans đậm bo tròn dạng phồng, tô #B6AAD0, viền trong tối dần về #A496C4, thêm hai vệt sáng mảnh màu trắng-lavender (#E6DFF5) ở góc trên bên trái mỗi chữ.",
+   "ai_prompt": "The words 'RAW GLOW' as glossy translucent lavender jelly letters, rounded and inflated, body colour #B6AAD0 with slightly darker edges #A496C4 and thin pale lilac highlight streaks #E6DFF5, soft and wet-looking, on a white to pale lavender gradient, no hard shadow, high-key beauty lighting.",
+   "when": "Hero của trang bộ sưu tập (phần trên fid01) phía trên tên dòng sản phẩm; quy chuẩn dòng (lines/rgt) quyết định dáng chữ lettering, mục này chỉ quy định màu Blue Dive.",
+   "dont": [
+    "Không bao giờ gõ lại bằng font chữ.",
+    "Không ghép chung với wordmark Bluedive trong cùng một lockup nếu chưa có xác nhận của chủ sở hữu (chưa tìm thấy nguồn owner example 04)",
+    "Không dùng file PNG đã tách nền trên nền tối"
+   ],
+   "svg": "assets/rgt_blue_dive__lettering__raw_glow_lavender.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#B7ABD0), 11 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_blue_dive__lettering__raw_glow_lavender_onbg.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "shade_head",
+   "text": "08 RARE / 09 RAW LILAC / 10 RAW CHERRY",
+   "desc": "Header cho mục màu shade: mã số + tên màu dùng sans-serif grotesk đậm viết hoa toàn bộ, mang đúng màu của shade (#E3747B / #DA6B87 / #CF2747). Chiều cao chữ số bằng 0.61× chiều cao chữ tên màu (28 px so với 46 px trên khổ 1000), dùng chung đường chân chữ, khoảng cách 14 px; căn giữa phía trên mô tả.",
+   "asset": "assets/rgt_blue_dive__lettering__shade_head_r008_rare.webp",
+   "variants": [
+    "assets/rgt_blue_dive__lettering__shade_head_r009_raw_lilac.webp",
+    "assets/rgt_blue_dive__lettering__shade_head_r010_raw_cherry.webp"
+   ],
+   "font_original": "Dạng raster trong layer Background (fid04 vùng 389,93–611,155 và 277,1949–731,2027; fid03 vùng 317,1341–691,1403); độ rộng ký tự khớp nhóm grotesk giống Arial Bold, không có font gốc trong PSD",
+   "recipe": "Dùng các file PNG. Với mã màu chưa có sẵn: dùng chữ sans-serif grotesque đậm viết hoa (lựa chọn gần nhất trong kit là Noto Sans CJK KR Bold), chiều cao chữ in hoa tên màu 46/1000 chiều rộng canvas, số cỡ 0.61× trên chung một baseline, khoảng cách 0.3× chiều cao chữ tên màu, màu lấy theo shade_head trong shades[].type_colors.",
+   "ai_prompt": "Clean flat text '08 RARE' in a bold grotesque sans, all caps, the number smaller (about 60% of the name height) on the same baseline, solid coral #E3747B, transparent background.",
+   "when": "Đầu mỗi mục shade (9:16 shade spotlight) và làm nhãn nhỏ trước các thẻ hashtag.",
+   "dont": [
+    "giữ đúng tên màu theo facts.json (Rare, Raw Lilac, Raw Cherry) — không dùng lỗi chính tả SKU 'Raw Chery'",
+    "Không dùng màu của shade khác"
+   ],
+   "svg": "assets/rgt_blue_dive__lettering__shade_head_r008_rare.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E3747B), 5 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_blue_dive__lettering__shade_head_r009_raw_lilac.svg",
+    "assets/rgt_blue_dive__lettering__shade_head_r010_raw_cherry.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "shade_serif_label",
+   "text": "08 RARE / 09 RAW LILAC / 10 RAW CHERRY",
+   "desc": "Nhãn tên shade serif nhỏ trong lưới màu mới: chữ hoa serif kiểu Constantia kèm chữ số đồng chiều cao (lining figures), chiều cao chữ hoa ≈21 px trên khổ 1000, dùng sắc độ trầm của từng shade (#C18088 / #C77592 / #9D3B50).",
+   "asset": "assets/rgt_blue_dive__lettering__shade_serif_r008_rare.webp",
+   "variants": [
+    "assets/rgt_blue_dive__lettering__shade_serif_r009_raw_lilac.webp",
+    "assets/rgt_blue_dive__lettering__shade_serif_r010_raw_cherry.webp"
+   ],
+   "font_original": "Dạng raster trong Background của fid01 (vùng y5077–5115); khớp chữ hoa Constantia dùng số thẳng hàng (số mặc định của Constantia là kiểu old-style)",
+   "recipe": "Phương án thay thế bằng live text: Constantia Regular (fonts/constan.ttf), viết hoa, font-variant-numeric: lining-nums, cỡ ≈ 30 px ở khung 1080 (chiều cao chữ hoa 23 px), màu lấy từ shades[].type_colors.serif_label.",
+   "ai_prompt": "Small elegant serif label '09 RAW LILAC', Constantia-like, all caps with lining numerals, muted pink #C77592, transparent background.",
+   "when": "Nhãn cột nằm dưới các ô gel/môi trong lưới 3 màu, phía trên dòng mô tả chữ in hoa.",
+   "dont": [
+    "Không dùng kiểu số cổ điển (old-style figures)",
+    "Không in đậm"
+   ],
+   "svg": "assets/rgt_blue_dive__lettering__shade_serif_r008_rare.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#C18088), 3 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_blue_dive__lettering__shade_serif_r009_raw_lilac.svg",
+    "assets/rgt_blue_dive__lettering__shade_serif_r010_raw_cherry.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "arep_title",
+   "text": "Blue Dive Edition / All-Round Eye Palette",
+   "desc": "Tiêu đề bảng mắt của collection: 2 dòng căn giữa dùng humanist serif (dạng Constantia), màu xanh tím periwinkle #6080B7, không hiệu ứng — dòng nhỏ 'Blue Dive Edition' (x-height ≈ 1/3 dòng chính) phía trên dòng lớn 'All-Round Eye Palette'. Nguồn 694×127 px trên khung 1000 (750 ở 1080).",
+   "asset": "assets/rgt_blue_dive__lettering__arep_title_blue_dive_edition.webp",
+   "variants": [],
+   "font_original": "Dạng raster trong Background của eye01 (vùng 149,185–843,312); dáng chữ khớp Constantia Regular (chưa kiểm tra độ rộng)",
+   "recipe": "Dùng file PNG tới ≈1.1× (rộng ≈760 px). Dựng lại: Constantia Regular, chiều cao chữ in hoa dòng chính ≈0.06 chiều rộng canvas, dòng trên cỡ ≈0.45× dòng chính, đều màu #6080B7, căn giữa, khoảng cách dòng ≈0.1 cỡ dòng chính.",
+   "ai_prompt": "Two centred lines of elegant humanist serif text, small 'Blue Dive Edition' above large 'All-Round Eye Palette', solid periwinkle blue #6080B7, flat, transparent background.",
+   "when": "Tiêu đề của mọi visual bảng mắt Blue Dive (feed_4x5_palette: rộng 560 px ngay dưới logo hince).",
+   "dont": [
+    "Không gõ lại chữ khi file PNG dùng vừa",
+    "Không dùng màu nào khác (chỉ ghi nhận dùng mã màu #6080B7).",
+    "Không ghép chung với wordmark Bluedive nếu chưa có phê duyệt của chủ sở hữu (không có file nguồn nào dùng cả hai)"
+   ],
+   "svg": "assets/rgt_blue_dive__lettering__arep_title_blue_dive_edition.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#6080B7), 19 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "shade_title_arep",
+   "text": "04 Heather Blue / 05 Rose Fuzz",
+   "desc": "Tiêu đề màu nhạt ở các trang giới thiệu bảng màu: số sans nét mảnh cỡ nhỏ + tên serif cỡ lớn (dạng Constantia), mỗi bảng một màu — 04 #7E94AC (xám xanh), 05 #8CAAAF (xám ngọc). Căn trái trong file gốc (x 77 trên 1000). Phiên bản tiêu đề tối (#393135) ở các trang sơ đồ ô màu được gõ bằng live text (kiểu chữ 'palette shade title (dark serif, header)').",
+   "asset": "assets/rgt_blue_dive__lettering__shade_title_04_heather_blue.webp",
+   "variants": [
+    "assets/rgt_blue_dive__lettering__shade_title_05_rose_fuzz.webp"
+   ],
+   "font_original": "Dạng raster trong Background của eye04 (vùng 77,229–540,291) và eye06 (vùng 77,229–443,291)",
+   "recipe": "Dùng các file PNG (rõ nét tới ≈1.2×). Dựng lại bằng Constantia Regular (chiều cao chữ 'H' in hoa 48 px tại 1000) cùng phần số dùng Noto Sans CJK KR Regular cao 18 px trên chung một baseline, khoảng cách ≈0.25 chiều cao chữ in hoa.",
+   "ai_prompt": "Text '04 Heather Blue': a small light sans number '04' then a large elegant serif 'Heather Blue', one baseline, flat muted blue-grey #7E94AC, transparent background.",
+   "when": "Phần giới thiệu bảng mắt: đặt cạnh hoặc phía trên đoạn giới thiệu, bên phải là bảng mở và swatch (eye04/eye06).",
+   "dont": [
+    "giữ đúng tên màu theo facts.json (04 Heather Blue, 05 Rose Fuzz)",
+    "Không hoán đổi hai màu với nhau",
+    "Độ tương phản ≈2.6:1 trên nền nhạt (3.1:1 trên nền trắng): chỉ dùng cho cỡ chữ lớn"
+   ],
+   "svg": "assets/rgt_blue_dive__lettering__shade_title_04_heather_blue.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#7E94AC), 9 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_blue_dive__lettering__shade_title_05_rose_fuzz.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "tag_moi",
+   "name": "MỚI tag",
+   "type": "tab",
+   "asset": "assets/rgt_blue_dive__element__tag_moi.webp",
+   "desc": "Khung chữ nhật phẳng nhỏ màu xanh tím góc vuông, chữ 'mới' in hoa màu trắng.",
+   "spec": "87×36 px @1080 (81×33 @1000), bo góc 0, nền #81A4DC, không viền/đổ bóng; chữ KintoSans-Regular 30.5→32.9 px viết hoa màu trắng, căn giữa. Bản dựng thực tế = hộp CSS + Noto Sans CJK KR Regular.",
+   "when": "Đánh dấu khối màu mới",
+   "placement": "Căn giữa ngay phía trên dòng kicker (fid01 y3963, kicker tại y4030)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_new_round",
+   "name": "Huy hiệu NEW tròn",
+   "type": "badge",
+   "asset": "assets/rgt_blue_dive__element__badge_new_round.webp",
+   "desc": "Hình tròn phẳng màu xanh tím periwinkle với chữ 'NEW' trắng.",
+   "spec": "Đường kính 79 px tại 1080 (73 px tại 1000), nền #81A4DA, chữ trắng dạng raster (giữ nguyên PNG), không viền/bóng.",
+   "when": "Mỗi màu mới (08/09/10) gắn một nhãn.",
+   "placement": "góc trên phải mỗi thẻ gel, chồng lên mép thẻ (fid07 x860–975); trên ảnh sản phẩm đặt như sticker ở góc trên phải nắp chai (template: left 51% − 22 px, top −24 px của khung Nukki) — không đè lên tên màu",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_new",
+   "name": "nhãn pill NEW",
+   "type": "pill",
+   "asset": "assets/rgt_blue_dive__element__pill_new.webp",
+   "desc": "Pill bo tròn nhỏ màu xanh tím đậm với chữ 'NEW' trắng.",
+   "spec": "70×33 px @1080 (65×31 px @1000), nền #6184C0, chữ raster trắng; bo góc được vẽ sẵn trong ảnh raster (không phải shape layer) — dùng trực tiếp file PNG.",
+   "when": "Trên bảng màu hoặc danh sách kết hợp màu cũ và màu mới.",
+   "placement": "ngay sau tên màu mới trên trục màu (fid02)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_season",
+   "name": "Thẻ tông màu theo mùa (cho từng màu)",
+   "type": "pill",
+   "asset": "assets/rgt_blue_dive__element__pill_season_r008.webp",
+   "desc": "Thanh ngang theo màu shade mờ dần sang trong suốt ở hai đầu (gradient đối xứng), chữ trắng ở trên. Biến thể: assets/rgt_blue_dive__element__pill_season_r009.png, assets/rgt_blue_dive__element__pill_season_r010.png.",
+   "spec": "295×56 px ở 1080 (hình gốc 273×52 ở 1000; file PNG xuất ra là 271×49 do cắt bớt hai đầu mờ), bo góc 0, gradient season_pill_r008/r009/r010 (phần giữa đặc 53.6% chiều rộng, mỗi bên mờ dần 23.2%); chữ KintoSans-Medium 18.3→19.8 px trắng viết thường hoa đầu câu, căn giữa. Ở file gốc chữ bị tràn vào phần mờ; với font kit rộng hơn, template dùng pill 320 px, độ mờ hai đầu 12% và chữ 18 px để chữ trắng nằm trọn trên nền đặc và toàn bộ pill nằm gọn trong x 40–1040.",
+   "when": "Nhóm tông màu theo mùa của từng màu.",
+   "placement": "Cuối mỗi cột shade, phía dưới dòng mô tả viết hoa (fid01 y5267–5319)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "band_lilaccode",
+   "name": "#LilacCode band",
+   "type": "tab",
+   "asset": "assets/rgt_blue_dive__element__band_lilaccode.webp",
+   "desc": "Hình chữ nhật phẳng màu tím lilac với hashtag trắng lớn.",
+   "spec": "448×76 px @1080 (415×70 px @1000), bo góc 0, nền #DA9FBD; chữ '#LilacCode' font KintoSans-Bold 62.4→67.4 px trắng, tracking -25.",
+   "when": "Trang look R009 Raw Lilac; chỉ dựng hashtag màu khác theo cùng cấu trúc khi chủ dự án duyệt (hiện chỉ có #LilacCode).",
+   "placement": "Căn trái trên ảnh look (x 0.064 chiều rộng), phía trên hai dòng chữ đè ảnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_cool_best",
+   "name": "Badge đa giác COOL BEST",
+   "type": "badge",
+   "asset": "assets/rgt_blue_dive__element__badge_cool_best.webp",
+   "desc": "Huy hiệu đa giác 9–10 cạnh màu tím lilac (gần tròn) với chữ 'COOL BEST' dùng font serif dáng hẹp.",
+   "spec": "Rộng ≈ 174 px tại 1080 (161 tại 1000), nền #DA9FBD, chữ dạng raster (giữ nguyên PNG).",
+   "when": "Chỉ dùng khi chủ dự án xác nhận 'COOL BEST' không phải cam kết quảng cáo (xem mục đang mở); không dùng trong template.",
+   "placement": "mép phải ảnh look R009, ngang hàng với dải #LilacCode (fid03 x770–985, y1580–1780)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "chip_hashtag",
+   "name": "Thẻ hashtag màu trắng",
+   "type": "tab",
+   "asset": "assets/rgt_blue_dive__element__spec_chip_hashtag.webp",
+   "desc": "Chip trắng trơn góc vuông chứa một hashtag tiếng Anh dạng CamelCase.",
+   "spec": "Chiều cao 32 px ở khung 1080 (30 px ở khung 1000), bo góc 0, nền #FFFFFF, padding hai bên ≈37–45 px, khoảng cách giữa các chip 14–18 px; chữ KintoSans-Regular 24.8→26.8 px #38393A tracking -25. Xếp thành hàng 3 chip trên nền gradient hashtag_band_pink.",
+   "when": "Phần dưới cùng của mỗi mục màu.",
+   "placement": "Hàng fid04 x156–683 tại y1662–1692 (tỷ lệ 0.92 chiều cao khối 1800); hàng fid03 x228–851 tại y3661",
+   "svg": "assets/rgt_blue_dive__element__spec_chip_hashtag.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "title_card_white",
+   "name": "Thẻ tiêu đề màu trắng",
+   "type": "card",
+   "asset": "assets/rgt_blue_dive__element__spec_title_card_white.webp",
+   "desc": "Hình chữ nhật trắng phẳng chứa tên dòng sản phẩm IN HOA đặt trên vùng thẻ gel.",
+   "spec": "694×191 px @1080 (643×177 px @1000), bo góc 0, nền #FFFFFF, không đổ bóng; phần dưới (y3218–3246 trong thẻ y3108–3285) chứa dòng chữ 'Raw Glow gel tint' font KintoSans-Medium 36.5→39.4 px #505050 in hoa, tracking -25.",
+   "when": "Nhãn tên dòng sản phẩm trong trang bộ sưu tập",
+   "placement": "Căn giữa (fid07 x184–827); xem refs/rgt_blue_dive__ref__gel_cards_new_badge.jpg",
+   "svg": "assets/rgt_blue_dive__element__spec_title_card_white.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "band_design_white",
+   "name": "Dải tiêu đề trắng ngà",
+   "type": "shape",
+   "asset": "assets/rgt_blue_dive__element__spec_band_design_white.webp",
+   "desc": "Dải màu rất nhạt phía sau tiêu đề chính màu hồng.",
+   "spec": "918×76 px @1080 (850×70 @1000), bo góc 0, nền #FDFDFF",
+   "when": "Trang thiết kế bao bì.",
+   "placement": "fid08_04 x80–930, y177–247, headline căn giữa trên đó",
+   "svg": "assets/rgt_blue_dive__element__spec_band_design_white.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pill_point",
+   "name": "Pill POINT (trang bảng mắt)",
+   "type": "pill",
+   "asset": "assets/rgt_blue_dive__element__spec_pill_point.webp",
+   "desc": "Tag viên thuốc gradient xanh dương gắn nhãn POINT trên các trang bảng mắt cùng bộ sưu tập.",
+   "spec": "≈ 173×65 px tại 1080 (160×60 tại 1000), chuyển sắc point_pill_blue từ trái sang phải; màu/cỡ chữ chưa đo (dạng raster).",
+   "when": "Chú thích tính năng nổi bật",
+   "placement": "eye02 x90–249, y569–628; xem refs/rgt_blue_dive__ref__collection_type_eye_palette.jpg",
+   "svg": "assets/rgt_blue_dive__element__spec_pill_point.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "water_drops_floor",
+   "name": "Giọt nước trên bề mặt bóng",
+   "type": "texture",
+   "asset": "assets/rgt_blue_dive__element__water_drop_round.webp",
+   "desc": "Giọt nước trong suốt (giọt tròn + giọt nhỏ) đọng trên mặt sàn bóng, biểu tượng 'dive' (nước) của bộ sưu tập. Biến thể: assets/rgt_blue_dive__element__water_drop_small.png. Cắt từ nền fid08_04 Background (giọt tròn: vùng 156,1218–249,1275; giọt nhỏ: 332,1266–394,1304) bằng kỹ thuật tách viền nội suy để giữ nguyên vùng sáng/viền bóng và đặt khớp trên mọi nền xanh nhạt.",
+   "spec": "Kích thước gốc 92×57 và 57×38 px @1000 (≈99×62 và 62×41 @1080); phóng tối đa ≈2.5× (chất liệu vốn mềm); phối cảnh nằm ngang (nhìn mặt sàn góc thấp), giữ tỷ lệ rộng:cao ≈1.6:1. Nền sàn gradient water_floor_blue; thêm bóng phản chiếu lật ngược của sản phẩm độ mờ 20–25%, mờ dần hết trong 45% chiều cao.",
+   "when": "Ảnh sản phẩm và nền; phủ đầy phần dưới của khung 9:16 xuống sát mép dưới.",
+   "placement": "trên mặt sàn quanh/dưới sản phẩm, 3–6 giọt kích thước khác nhau, giọt lớn hơn ở dưới (gần hơn); không đặt dưới chữ",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "lavender_glow",
+   "name": "Ánh sáng tím oải hương phía sau cụm lockup (CSS)",
+   "type": "light",
+   "asset": "assets/rgt_blue_dive__element__spec_lavender_glow.webp",
+   "desc": "Ánh sáng tím oải hương tròn dịu phía sau góc dưới-trái cụm lockup Bluedive, theo mẫu tham chiếu 04 (ánh sáng từ chai làm mờ hậu cảnh). Dựng hoàn toàn bằng CSS radial gradient — đã bỏ file PNG làm mờ cũ vì bị lỗi hiển thị thành ô vuông xám.",
+   "spec": "CSS: radial-gradient(ellipse at center, rgba(215,212,252,.95) 0%, rgba(183,172,232,.45) 38%, rgba(149,131,197,0) 70%) trên khung ≈0.9× chiều rộng lockup × 0.72× chiều rộng lockup (story: 440×360 tại left 30, top 320 cho lockup 500 px tại left 254, top 384). Gradient lavender_glow. Đặt dưới mọi lớp (z 0); phần hiển thị phải kết thúc phía trên tiêu đề màu.",
+   "when": "Phía sau cụm chữ trên ảnh hero, story và thumbnail.",
+   "placement": "Giữa gần góc dưới-trái của cụm lockup, có thể tràn mép trái; tuyệt đối không đè lên tên shade hoặc nội dung chữ",
+   "svg": "assets/rgt_blue_dive__element__spec_lavender_glow.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "gel_smear",
+   "name": "Vệt chất son gel tint (theo từng màu)",
+   "type": "texture",
+   "asset": "assets/rgt_blue_dive__texture__smear_r008_rare.webp",
+   "desc": "Vệt gel bóng theo từng shade: R008 Rare (Nukki r008-rare texture 49e767…, 1400×1170), R009 Raw Lilac và R010 Raw Cherry (Nukki chưa xác nhận shade 0b6f37… / 386c39…, gán theo màu #E76483 / #B01B42; xem mục mở). Biến thể: assets/rgt_blue_dive__texture__smear_r009_raw_lilac.png (1400×929), assets/rgt_blue_dive__texture__smear_r010_raw_cherry.png (1400×1068).",
+   "spec": "Đặt phía sau thân chai, chồng lấn ≈1/3; dùng vệt kem đúng mã màu với chai, tuyệt đối không chỉnh màu vệt kem của shade này sang shade khác.",
+   "when": "Tiêu điểm màu.",
+   "placement": "Phía sau và lệch phải sản phẩm (fid04 hiển thị giọt gel ở mép phải ảnh)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "box_blue_carton",
+   "name": "Hộp giấy Blue Dive",
+   "type": "shape",
+   "asset": "assets/rgt_blue_dive__product__BOX_blue_carton.webp",
+   "desc": "Hộp giấy xanh tím nhạt periwinkle (#729AD6) tách nền (Nukki) (file chưa xác nhận mã shade, chỉ có vỏ hộp).",
+   "spec": "Ảnh sản phẩm, giữ nguyên tỷ lệ; kích thước gốc 621×1400 (Nukki 726×1638).",
+   "when": "Ảnh bao bì / bộ sưu tập.",
+   "placement": "Bên cạnh hoặc phía sau các chai",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tag_tone",
+   "name": "Nhãn tông COOL / WARM (bảng phấn)",
+   "type": "tab",
+   "asset": "assets/rgt_blue_dive__element__tag_cool.webp",
+   "desc": "Hình chữ nhật phẳng nhỏ góc vuông, chữ sans-serif in hoa đậm màu trắng: COOL #96AAC7 cho 04 Heather Blue, WARM #B3C5CB cho 05 Rose Fuzz. Biến thể: assets/rgt_blue_dive__element__tag_warm.png. Ảnh cắt đặc vừa khít thẻ tag (không chừa nền thừa).",
+   "spec": "COOL 88×36 @1000 (95×39 @1080), WARM 101×37 (109×40); bo góc 0; chữ trắng tương phản ≈2.4:1 (COOL) / 1.8:1 (WARM) — thiết kế gốc, giữ file PNG, không thu nhỏ dưới tỉ lệ 1:1 ở mức 1080.",
+   "when": "Phía trên tiêu đề từng ô màu bảng phấn.",
+   "placement": "Căn giữa phía trên tiêu đề tông màu tối (eye05 y156–192, mép trên chữ in hoa tiêu đề y222)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pan_row",
+   "name": "Hàng ô phấn (ảnh mắt + khung chữ + swatch)",
+   "type": "card",
+   "asset": "assets/rgt_blue_dive__element__spec_pan_row.webp",
+   "desc": "Mỗi ô phấn một hàng: bên trái là ảnh cận cảnh mắt, khung chữ trắng ngà gồm số thứ tự + tên ô phấn (Constantia) + nhãn hiệu ứng cùng màu ô phấn + mô tả 2 dòng, bên phải là swatch phấn vỡ kèm chip hướng dẫn sử dụng màu trắng đè ở phần dưới.",
+   "spec": "Hàng 1000×≈248 @1000 (1080×268), xếp chồng với khe nhạt ≈10 px; ảnh mắt x 0–349, bảng chữ #F9FAFC x 349–≈690 (tên màu tại x 412, y +21; mô tả tại y +95, chip tại y +142…179 tính từ mép trên hàng), swatch x ≈690–1000. Vai trò chữ: tên ô màu, thẻ chất phấn (finish), mô tả ô màu, chữ chip công dụng.",
+   "when": "Giải thích từng ô phấn (trang chi tiết, slide carousel, story 9:16 tối đa 3 hàng).",
+   "placement": "eye05 y1201–2545 (5 hàng); xem refs/rgt_blue_dive__ref__arep_pan_rows_04.jpg. Tên pan/hiệu ứng/copy lấy tại shades[].type_colors.pans và shades[].copy.pan_copy",
+   "svg": "assets/rgt_blue_dive__element__spec_pan_row.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "use_chip",
+   "name": "Nhãn hướng dẫn sử dụng màu trắng",
+   "type": "pill",
+   "asset": "assets/rgt_blue_dive__element__spec_use_chip.webp",
+   "desc": "Viên nang bo tròn màu trắng đặt trên ô swatch, ghi rõ vị trí dùng từng ô phấn ('Nền và má', 'Highlight và kẻ bọng mắt'…).",
+   "spec": "175×37 ở 1000 cho 'Nền và má' (189×40 ở 1080), độ rộng co giãn theo chữ (padding ≈20 px), bo góc bằng nửa chiều cao, nền #FFFEFF, chữ KintoSans-Medium 26.1→28.2 px #413F40.",
+   "when": "Các hàng ô phấn.",
+   "placement": "căn phải đè lên nửa dưới vệt swatch (eye05 x765–940, y +142 ở hàng 1)",
+   "svg": "assets/rgt_blue_dive__element__spec_use_chip.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "finish_chip",
+   "name": "Nhãn hiệu ứng finish (cấu trúc kit)",
+   "type": "tab",
+   "asset": "assets/rgt_blue_dive__element__spec_finish_chip.webp",
+   "desc": "Biến thể cho định dạng nhỏ: đặt chữ hiệu ứng (Lì / Nhũ / Lì ánh nhũ / Lì + Ngọc trai) trong chip góc vuông tô màu ô phấn, vì chữ màu phấn trên nền trắng ở bản gốc quá nhạt, khó đọc khi thu về kích thước feed.",
+   "spec": "Chiều cao 36 px ở khung 1080, padding 0 18 px, bo góc 0, nền lấy theo màu ô phấn, chữ Noto Sans CJK KR Medium 24 px #413F40 (chuyển sang chữ trắng trên màu 04 Repose #9E797B và 05 Repose #947875 do độ tương phản chữ tối dưới 3:1).",
+   "when": "templates/feed_4x5_palette.html pan row; for big detail pages keep the source build (finish word coloured).",
+   "placement": "Dưới tên ô phấn, căn giữa trong cột",
+   "svg": "assets/rgt_blue_dive__element__spec_finish_chip.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "glitter_band",
+   "name": "Dải tiêu đề phủ nhũ",
+   "type": "tab",
+   "asset": "assets/rgt_blue_dive__element__spec_glitter_band.webp",
+   "desc": "Dải băng phẳng màu nhạt chứa tên nhũ chữ serif nghiêng ('# Dots Glitter', '# Luster Beam').",
+   "spec": "540×58 px @1080 (500×54 px @1000), bo góc 0, nền #F1EBF7 (tím lilac) hoặc #FDEDEE (hồng); chữ Constantia Italic 52.2→56.4 px #413F40 căn giữa.",
+   "when": "Các phần cận cảnh nhũ / kết cấu",
+   "placement": "Căn giữa phía trên ảnh macro (eye08 x250–750, y390 và y1216); xem refs/rgt_blue_dive__ref__arep_glitter_texture.jpg",
+   "svg": "assets/rgt_blue_dive__element__spec_glitter_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "palette_product",
+   "name": "Ảnh tách nền All-Round Eye Palette Blue Dive Edition",
+   "type": "shape",
+   "asset": "assets/rgt_blue_dive__product__04_heather_blue_open.webp",
+   "desc": "Hộp phấn mắt vuông vỏ bán trong suốt gồm 5 ô (1 ô cao + 4 ô nhỏ): 04 Heather Blue vỏ tím xanh trong, 05 Rose Fuzz vỏ xanh bạc hà trong; bản mở nắp dựng đứng lộ chữ 'hince' phản chiếu trên nắp. Biến thể: assets/rgt_blue_dive__product__04_heather_blue_closed.png (1200×909), assets/rgt_blue_dive__product__05_rose_fuzz_open.png (1172×1400), assets/rgt_blue_dive__product__05_rose_fuzz_closed.png (1200×909), assets/rgt_blue_dive__product__BOX_palette_carton.png (1100×853, hộp giấy xanh nhạt in lặp lại chữ 'ALL-ROUND EYE PALETTE', chưa xác nhận shade).",
+   "spec": "Ảnh mở nắp 1181×1400; giữ đúng tỷ lệ và bóng đổ mềm Nukki; mỗi màu hiển thị dùng một ảnh tách nền riêng, tuyệt đối không chỉnh màu từ 04 sang 05.",
+   "when": "Mọi visual bảng phấn: mở nắp cho phần giới thiệu màu/ô phấn, đóng nắp cho thiết kế vỏ, kèm hộp giấy cho ảnh bộ sản phẩm.",
+   "placement": "Căn giữa hoặc phải, đặt swatch cùng tông màu phía sau mép dưới (eye04)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "palette_swatches",
+   "name": "Swatch phấn nén vỡ vụn từ bảng màu",
+   "type": "texture",
+   "asset": "assets/rgt_blue_dive__texture__swatch_04_heather_blue_glitter.webp",
+   "desc": "Swatch phấn nghiền từ bộ texture Nukki: 04 nhũ (vảy trắng-tím lilac, dự kiến ô 3 Coast) và 04 vệt hồng lì (dự kiến Grato hoặc Posy); 05 nâu vụn (dự kiến Repose) và 05 đào nhũ mịn (dự kiến Radiant hoặc Lazy). Việc đối chiếu ô phấn chỉ ước lượng bằng mắt (xem ảnh mở nắp). Các biến thể: assets/rgt_blue_dive__texture__swatch_04_heather_blue_pink_matte.png (485×1024), assets/rgt_blue_dive__texture__swatch_05_rose_fuzz_brown_crumble.png (860×1024), assets/rgt_blue_dive__texture__swatch_05_rose_fuzz_peach_shimmer.png (1024×745).",
+   "spec": "Glitter 1024×975; đặt phía sau mép dưới bảng phấn, chồng lấp khoảng 20–30%; giữ nguyên màu gốc.",
+   "when": "Ảnh sản phẩm của bảng phấn.",
+   "placement": "Phía sau góc dưới-trái và dưới-phải hộp sản phẩm (bên phải ở eye04)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "water_gloss_drops",
+   "name": "Giọt water-gel nhũ xanh dương (GWP)",
+   "type": "texture",
+   "asset": "assets/rgt_blue_dive__texture__water_gloss_blue_drops.webp",
+   "desc": "Hai giọt gel nước xanh trong suốt chứa nhũ bạc mịn (một lớn, một nhỏ) trích từ ảnh texture của quà tặng GWP Water Gloss thuộc Blue Dive Edition — đây là texture của Water Gloss tặng kèm, không phải của son tint hay bảng mắt.",
+   "spec": "836×1024; chỉ dùng làm chi tiết trang trí (gợi chất 'nước' của Blue Dive); tỉ lệ phóng đại ≤1.2×; không chú thích là chất tint hay kết cấu bảng phấn",
+   "when": "Visual quà tặng (GWP) / bộ sản phẩm, hoặc dùng làm chi tiết nước nhấn cạnh sản phẩm Blue Dive",
+   "placement": "Trên mặt sàn hoặc ở góc, tránh xa phần chữ",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "water_drop_small_hq",
+   "name": "Giọt nước nhỏ (HQ)",
+   "type": "shape",
+   "asset": "assets/rgt_blue_dive__element__water_drop_small.webp",
+   "desc": "Giọt nước trong suốt cắt từ PSD gốc Blue Dive.",
+   "spec": "Đặt rải nhẹ quanh lọ son ở lớp L1/L2, không đè chữ hay mặt mẫu.",
+   "when": "Nhấn hiệu ứng mát lạnh, mọng nước Blue Dive",
+   "placement": "Quanh thân son hoặc vùng nền nước",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu Việt hóa sẵn dùng (BLUE DIVE COLLEC)",
+   "type": "pill",
+   "asset": "assets/rgt_blue_dive__element__kit_shade_pill.webp",
+   "svg": "assets/rgt_blue_dive__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn mã màu kính mảnh sạch nét (SVG chỉnh chữ tự do) bổ trợ cho kho element HQ có sẵn khi cần thay nhanh mã màu tiếng Việt.",
+   "spec": "Nền trắng 95%, viền 1.1 px bám bảng màu thật, số Constantia lining-nums.",
+   "when": "Gắn mã màu trên bài swatch hoặc ảnh bán hàng mà không phải tách chữ Hàn",
+   "placement": "Góc dưới vùng sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "package_trio_floor",
+   "name": "Ảnh hero bao bì: 3 chai trên mặt nước",
+   "format": "4x5",
+   "ref": "refs/rgt_blue_dive__ref__package_hero.webp",
+   "zones": [
+    {
+     "name": "Tiêu đề tiếng Anh phông serif",
+     "x": 0.1556,
+     "y": 0.1659,
+     "w": 0.6889,
+     "h": 0.0415,
+     "px": [
+      168,
+      224,
+      744,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề bộ sản phẩm tiếng Anh 'BLUE DIVE PACKAGE' (hoặc chữ kiểu Bluedive)"
+    },
+    {
+     "name": "Tiêu đề chính tiếng Việt",
+     "x": 0.0444,
+     "y": 0.2311,
+     "w": 0.8741,
+     "h": 0.0474,
+     "px": [
+      48,
+      312,
+      944,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề chính tiếng Việt (chữ in hoa màu xanh)"
+    },
+    {
+     "name": "Dòng phụ",
+     "x": 0.3556,
+     "y": 0.2844,
+     "w": 0.2593,
+     "h": 0.0296,
+     "px": [
+      384,
+      384,
+      280,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề phụ tiếng Việt (chữ in hoa xanh dương)"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.1778,
+     "y": 0.4089,
+     "w": 0.6444,
+     "h": 0.3437,
+     "px": [
+      192,
+      552,
+      696,
+      464
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Chai R008 · R009 (nghiêng) · R010, mặt nhãn hướng về camera",
+     "layer_note": "L2 đặt trên: floor (L0)"
+    },
+    {
+     "name": "mặt nền (floor)",
+     "x": 0.0,
+     "y": 0.563,
+     "w": 1.0,
+     "h": 0.397,
+     "px": [
+      0,
+      760,
+      1080,
+      536
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "nền gradient package_floor_periwinkle, đậm nhất (#ABC9FF) tại y 0.80 ngay dưới đáy chai"
+    }
+   ],
+   "rules": [
+    "Nguồn fid03 y0–1250 có kích thước chuẩn 1000×1250 (4:5).",
+    "Toàn bộ chữ căn giữa, xếp dọc từ tiêu đề EN serif → tiêu đề chính in hoa đậm màu xanh dương → dòng phụ in hoa nét vừa, nằm trong vùng trắng 30% trên cùng",
+    "Thứ tự chai từ trái→phải R008, R009, R010 (theo màu dải nhãn); chai ở giữa nghiêng ≈20–25° (căn bằng mắt), hai chai ngoài đứng thẳng",
+    "Tọa độ x/y vùng sản phẩm đọc từ bản xem trước tỷ lệ 1/2 (±0.01)."
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1250
+   ]
+  },
+  {
+   "id": "shade_section_9x16",
+   "name": "Mục tiêu điểm sắc màu",
+   "format": "9x16",
+   "ref": "refs/rgt_blue_dive__ref__shade_section_r008.webp",
+   "zones": [
+    {
+     "name": "Đầu mục màu",
+     "x": 0.3926,
+     "y": 0.05,
+     "w": 0.2074,
+     "h": 0.0375,
+     "px": [
+      424,
+      96,
+      224,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering shade_head (theo màu shade)"
+    },
+    {
+     "name": "dòng mô tả",
+     "x": 0.2963,
+     "y": 0.1,
+     "w": 0.4037,
+     "h": 0.0167,
+     "px": [
+      320,
+      192,
+      436,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả màu (theo mục)"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.1542,
+     "w": 1.0,
+     "h": 0.6875,
+     "px": [
+      0,
+      296,
+      1080,
+      1320
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh môi/mặt người mẫu trên nền #DDDEE1, giọt gel ở mép phải"
+    },
+    {
+     "name": "Ảnh lồng cận môi",
+     "x": 0.037,
+     "y": 0.7625,
+     "w": 0.3556,
+     "h": 0.125,
+     "px": [
+      40,
+      1464,
+      384,
+      240
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Ảnh cận swatch môi lồng ở góc dưới trái tấm hình",
+     "layer_note": "L3 đặt trên: photo (L0), pink band (L0)"
+    },
+    {
+     "name": "Dải hồng",
+     "x": 0.0,
+     "y": 0.8417,
+     "w": 1.0,
+     "h": 0.1583,
+     "px": [
+      0,
+      1616,
+      1080,
+      304
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "gradient hashtag_band_pink"
+    },
+    {
+     "name": "các ô màu (chip)",
+     "x": 0.1556,
+     "y": 0.925,
+     "w": 0.5444,
+     "h": 0.0167,
+     "px": [
+      168,
+      1776,
+      588,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "3 × chip_hashtag",
+     "layer_note": "L3 đặt trên: pink band (L0)"
+    }
+   ],
+   "rules": [
+    "Nguồn fid04 y0–1800 (1000×1800, cao hơn tỷ lệ 9:16 khoảng 1,2%); các tỷ lệ tính theo khối này.",
+    "Khi đăng bài, phần tiêu đề (y 0.05) và các chip (y 0.92) nằm ngoài vùng nội dung an toàn đa nền tảng (x 120–888, y 288–1248 trên khổ 1080×1920): sử dụng templates/story_9x16.html để căn vừa trong vùng này — logo hince ở y 324–360 (rộng 121), cụm lockup ở y 384–605 (rộng 500) với lớp lavender_glow phía sau góc dưới trái, tiêu đề shade ở y 622–702 (cao 80) + huy hiệu NEW, dòng mô tả ở y 714, sản phẩm + vệt gel ở y 772–1186 (43% chiều cao vùng nội dung), các chip ở y 1200–1240, tất cả căn giữa theo tâm vùng x 504.",
+    "Nội dung từng shade (mô tả, hashtag) lấy từ shades[].copy; vệt swatch và sản phẩm phải cùng một màu",
+    "Dưới khung (y 1248–1920) không đặt chữ: phần nền nước gradient, bóng phản chiếu sản phẩm lật ngược 22% và 5 giọt nước chạy sát mép dưới. Bỏ dải hashtag hồng ở bản gốc trên tỷ lệ 9:16 (chip trắng đặt trên mặt nền)",
+    "Áp dụng cùng cấu trúc cho R009 (fid03 y1250–3844) và R010 (fid04 y1800+)."
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    889,
+    1600
+   ]
+  },
+  {
+   "id": "feed_new_colours",
+   "name": "Ba màu mới (feed)",
+   "format": "4x5",
+   "ref": "refs/rgt_blue_dive__ref__new_colours_grid.webp",
+   "zones": [
+    {
+     "name": "MỚI tag",
+     "x": 0.4519,
+     "y": 0.0474,
+     "w": 0.0963,
+     "h": 0.0356,
+     "px": [
+      488,
+      64,
+      104,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Badge xanh MỚI căn giữa trên"
+    },
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.1,
+     "y": 0.1007,
+     "w": 0.8,
+     "h": 0.0237,
+     "px": [
+      108,
+      136,
+      864,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "RUNG CẢM MÁT MẺ VỚI MỘT GIỌT MÀU XANH"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.2778,
+     "y": 0.1422,
+     "w": 0.4444,
+     "h": 0.0474,
+     "px": [
+      300,
+      192,
+      480,
+      64
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "MÀU SẮC MỚI"
+    },
+    {
+     "name": "Hàng vệt chất",
+     "x": 0.0,
+     "y": 0.2489,
+     "w": 1.0,
+     "h": 0.3141,
+     "px": [
+      0,
+      336,
+      1080,
+      424
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "3 cột vệt gel bóng 08–10"
+    },
+    {
+     "name": "Hàng ảnh môi",
+     "x": 0.0,
+     "y": 0.563,
+     "w": 1.0,
+     "h": 0.1896,
+     "px": [
+      0,
+      760,
+      1080,
+      256
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "3 ảnh cận môi thoa son bóng 08–10"
+    },
+    {
+     "name": "Cột màu",
+     "x": 0.0,
+     "y": 0.7704,
+     "w": 1.0,
+     "h": 0.1719,
+     "px": [
+      0,
+      1040,
+      1080,
+      232
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "3 cột tên màu 08 RARE, 09 RAW LILAC, 10 RAW CHERRY + mô tả + tag mùa"
+    }
+   ],
+   "rules": [
+    "Bố cục điều chỉnh (= templates/feed_4x5.html): thứ tự xếp dọc theo lưới fid01 (MỚI → kicker → tiêu đề serif → ô màu → nhãn serif → mô tả → tag mùa) với cụm Bluedive từ fid07 đặt trên cùng",
+    "Lưới fid01 có kích thước 1000×~1520 (y 3880–5400); các hàng ô gạch được thay bằng ảnh chai tách nền Nukki để vừa khổ 4:5",
+    "3 cột bằng nhau, mỗi cột căn giữa (nhãn fid01 tại x108–227, 404–611, 717–947)",
+    "Giữ nội dung chính trong vùng x 34–1046 để không bị cắt khi hiển thị lưới 3:4 trên Instagram.",
+    "Descriptors must stay 2 lines in the 320 px columns: R010 uses 'Anh đào sống / Màu đỏ tía anh đào lạnh' (source adds 'tươi sáng' on a 3rd line; full text in shades[].copy.grid_descriptor)."
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1520
+   ]
+  },
+  {
+   "id": "palette_shade_header",
+   "name": "Tiêu đề màu bảng mắt + sơ đồ từng ô phấn",
+   "format": "4x5",
+   "ref": "refs/rgt_blue_dive__ref__arep_cool_tag_pan_chart_04.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền gradient hồng oải hương nhạt"
+    },
+    {
+     "name": "Nhãn tông màu",
+     "x": 0.4519,
+     "y": 0.1304,
+     "w": 0.0963,
+     "h": 0.0296,
+     "px": [
+      488,
+      176,
+      104,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pill xanh xám COOL",
+     "layer_note": "L4 đặt trên: background (L0)"
+    },
+    {
+     "name": "Tiêu đề màu",
+     "x": 0.3111,
+     "y": 0.1778,
+     "w": 0.3778,
+     "h": 0.0415,
+     "px": [
+      336,
+      240,
+      408,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "04 Heather Blue",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "Dòng phụ",
+     "x": 0.2,
+     "y": 0.237,
+     "w": 0.6,
+     "h": 0.0356,
+     "px": [
+      216,
+      320,
+      648,
+      48
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Màu hồng oải hương mát mẻ | Cool Pink Lavender",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "hashtag",
+     "x": 0.2556,
+     "y": 0.3022,
+     "w": 0.4889,
+     "h": 0.0356,
+     "px": [
+      276,
+      408,
+      528,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#COOL BEST #TÔNG NHẸ #LILAC CORE",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "Bảng ô màu",
+     "x": 0.1,
+     "y": 0.3733,
+     "w": 0.8,
+     "h": 0.4563,
+     "px": [
+      108,
+      504,
+      864,
+      616
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "5 khối phấn vỡ xếp theo layout bảng mắt kèm tên từng ô",
+     "layer_note": "L1 đặt trên: background (L0)"
+    }
+   ],
+   "rules": [
+    "Nguồn eye05 y0–1200 (1000×1200); các tỷ lệ tính theo khối này. Toàn bộ chữ căn giữa tại x 0.5, nền trang palette_page_lilac.",
+    "Vùng biểu đồ ô màu ước lượng bằng mắt từ bản xem trước (±0.01); tên ô màu trên biểu đồ là dạng raster (không đo đạc).",
+    "05 Rose Fuzz = eye07, dùng chung bố cục với tag WARM và hashtag màu #8DAEB7"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1200
+   ]
+  },
+  {
+   "id": "palette_pan_rows",
+   "name": "Các hàng ô phấn (5 × ảnh mắt + chữ + swatch)",
+   "format": "detail",
+   "ref": "refs/rgt_blue_dive__ref__arep_pan_rows_04.webp",
+   "zones": [
+    {
+     "name": "ảnh mắt",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.352,
+     "h": 0.82,
+     "px": [
+      0,
+      0,
+      352,
+      1312
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cột trái 5 ảnh cận mắt đánh từng ô màu"
+    },
+    {
+     "name": "Khung văn bản",
+     "x": 0.352,
+     "y": 0.02,
+     "w": 0.312,
+     "h": 0.79,
+     "px": [
+      352,
+      32,
+      312,
+      1264
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Cột giữa 5 tên ô màu, chất phấn và mô tả"
+    },
+    {
+     "name": "swatch màu",
+     "x": 0.664,
+     "y": 0.0,
+     "w": 0.336,
+     "h": 0.82,
+     "px": [
+      664,
+      0,
+      336,
+      1312
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cột phải 5 vệt phấn vỡ kèm pill gợi ý vị trí dùng"
+    },
+    {
+     "name": "Swatch trên da",
+     "x": 0.0,
+     "y": 0.83,
+     "w": 1.0,
+     "h": 0.17,
+     "px": [
+      0,
+      1328,
+      1000,
+      272
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Dải swatch 5 màu trên da dọc ở đáy"
+    }
+   ],
+   "rules": [
+    "Nguồn eye05 y1150–2750 (1000×1600); các tỷ lệ tính theo khối này.",
+    "Thứ tự hàng khớp với thứ tự ô màu 1–5 (Grato, Glisten, Coast, Posy, Repose); file gốc ghi nhầm '4' cho Repose — sửa thành 5.",
+    "Nội dung lấy từ shades[].copy.pan_copy (tên, mô tả, chip công dụng)"
+   ],
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1600
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1560
+    ]
+   },
+   "ref_size": [
+    1000,
+    1600
+   ]
+  },
+  {
+   "id": "feed_palette_shade",
+   "name": "Feed bảng màu mắt (1 bảng màu)",
+   "format": "4x5",
+   "ref": "refs/rgt_blue_dive__ref__arep_shade_header_04.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1920,
+      1080
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền gradient hồng tím nhạt"
+    },
+    {
+     "name": "Tiêu đề màu",
+     "x": 0.0792,
+     "y": 0.3407,
+     "w": 0.4875,
+     "h": 0.1185,
+     "px": [
+      152,
+      368,
+      936,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "04 Heather Blue lớn bên trái",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "Dòng phụ",
+     "x": 0.1167,
+     "y": 0.563,
+     "w": 0.4042,
+     "h": 0.2,
+     "px": [
+      224,
+      608,
+      776,
+      216
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả 3 dòng bên dưới trái",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.6583,
+     "y": 0.2889,
+     "w": 0.2833,
+     "h": 0.3407,
+     "px": [
+      1264,
+      312,
+      544,
+      368
+     ],
+     "grid_cols": "col 9–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng mắt 5 ô trong suốt 04 Heather Blue kèm vệt phấn phía sau",
+     "layer_note": "L2 đặt trên: background (L0)"
+    }
+   ],
+   "rules": [
+    "Bố cục điều chỉnh (= templates/feed_4x5_palette.html): cụm tiêu đề eye05 (tag → tiêu đề → dòng phụ → hashtag) dưới logo hince và arep_title, ảnh sản phẩm eye04 ở giữa, 5 ô phấn eye05 xếp thành 1 hàng ở dưới cùng",
+    "Nền: palette_page_lilac + palette_light_right dưới dạng chuyển sắc tỏa tròn CSS từ các góc bên phải.",
+    "Giữ nội dung chính trong vùng x 34–1046.",
+    "05 Rose Fuzz: dùng tag_warm, ảnh sản phẩm/texture 05, các ô phấn và màu sắc lấy từ shades[05]"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "16x9",
+    "canvas": [
+     1920,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 112,
+    "gutter": 32,
+    "margin": {
+     "top": 64,
+     "right": 112,
+     "bottom": 64,
+     "left": 112
+    },
+    "baseline": 8,
+    "safe_zone": [
+     112,
+     64,
+     1808,
+     1016
+    ]
+   },
+   "ref_size": [
+    1000,
+    620
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai vuông bán trong sắc tím lavender-periwinkle (thân #8D84B6) kèm dải nhãn theo màu shade và logo hince; hộp giấy xanh #729AD6. Bố cục bộ 3 chai với chai giữa đặt nghiêng; chai đơn kèm vệt gel cho trang spotlight từng màu. Chỉ dùng ảnh tách nền Nukki: assets/rgt_blue_dive__product__R008_rare.png, assets/rgt_blue_dive__product__R009_raw_lilac.png, assets/rgt_blue_dive__product__R010_raw_cherry.png (phân biệt R009/R010 qua màu dải nhãn, xem ảnh mở nắp), assets/rgt_blue_dive__product__BOX_blue_carton.png. Bảng mắt: hộp vuông bán trong (04 xanh tím trong, 05 bạc hà trong), mở nắp dựng đứng hoặc đóng nắp, phía sau có bột phấn nghiền; assets/rgt_blue_dive__product__04_heather_blue_open.png v.v. (element palette_product).",
+  "model": "Cận cảnh môi/mặt, làn da tự nhiên, phông studio xám lạnh (#DDDEE1) hoặc xanh xám (#B6C2CD); ô ảnh nhỏ swatch môi đặt ở góc.",
+  "background": "Nền trắng sáng high-key ở phía trên chuyển dần sang sắc lavender (#F4F2FD) và 'water floor' xanh tím periwinkle (#ABC9FF); hai bên phủ sương xanh trời nhạt (#E1F1FF). Trang bảng mắt: nền hồng tử đinh hương nhạt #F3E8EE (05: #EFE4EB) với ánh sáng hồng/lavender hắt từ bên phải (#F6E4F4 / #C6C9DF).",
+  "light": "Ánh sáng studio tông lạnh, đều và dịu; phản chiếu bóng trên thân chai và mặt sàn; không dùng tông ấm.",
+  "props": "Giọt nước trong suốt trên bề mặt, giọt và vệt gel của tint. Không dùng hoa, vải hay các đạo cụ khác xuất hiện trong ảnh nguồn."
+ },
+ "copy_voice": "Headline tiếng Việt ngắn (4–8 từ), thường viết HOA, dùng từ ngữ gợi cảm giác mát lạnh: 'mát mẻ', 'một giọt màu xanh', 'tone lạnh', 'màu hoa cà'. Giữ tiếng Anh cho tên BST (Blue Dive / Bluedive), tên màu, 'NEW', 'Raw Glow gel tint' và các chip hashtag CamelCase tiếng Anh (#LilacCode, #PaleLip, #BaseLip, #CoolNeutral, #CoolLilac). Mô tả màu: một câu đơn giản diễn tả sắc độ thực tế.",
+ "do": [
+  "Đặt ảnh Bluedive PNG ở chính giữa phía trên tiêu đề serif xanh dương trên mọi visual của bộ sưu tập.",
+  "Dùng màu xanh dương (#5E83C3 / #698BC6) cho tiêu đề và headline; giữ chữ nội dung màu xám đậm #38393A–#474747.",
+  "Phân biệt màu cho từng shade theo bộ màu tiêu đề/nhãn/pill trong shades[].type_colors",
+  "Giữ các tag phẳng: không đổ bóng, bo góc vuông cho tag MỚI, chip, dải band và thẻ card.",
+  "Dùng dải chuyển sắc mặt nước (water-floor gradient) bên dưới sản phẩm.",
+  "Dùng đúng tên trong catalog: R008 Rare, R009 Raw Lilac, R010 Raw Cherry.",
+  "Font Constantia luôn dùng số thẳng hàng (lining figures): dòng đầu tiên trong thẻ <style> của mọi template là *{font-variant-numeric:lining-nums!important}",
+  "Đặt logo hince (bản brand master, phiên bản màu trên các nền sáng này) ở chính giữa phía trên trên mọi ảnh feed và story.",
+  "Visual bảng mắt: gồm arep_title + nhãn COOL/WARM + '04 Heather Blue' / '05 Rose Fuzz' + tên từng ô phấn đúng theo shades[].type_colors.pans",
+  "Hiệu ứng ánh sáng dùng CSS radial gradient (lavender_glow, palette_light_right)."
+ ],
+ "dont": [
+  "Không gõ lại bằng font các chữ Bluedive, RAW GLOW, tiêu đề shade hoặc nhãn serif khi đã có sẵn file PNG",
+  "Không dùng màu tiêu đề hồng/xám mặc định của dòng sản phẩm cho tiêu đề Blue Dive",
+  "Không thêm đổ bóng ngoài bóng linearBurn 19% cho chữ đè trên ảnh",
+  "Không đưa các claim (vegan, %, 'COOL BEST' khi chưa duyệt) vào mẫu thử hoặc template",
+  "Không dùng nền tông ấm hoặc ánh sáng ngả ấm",
+  "Không dùng cách viết sai 'Raw Chery' trong bất kỳ chữ hiển thị nào (tên file vẫn có thể giữ nguyên)",
+  "Không tạo hiệu ứng bokeh/ánh sáng bằng cách làm mờ bản sao sản phẩm",
+  "Không hiển thị '#COOL best' hoặc '#VeganLip' khi chưa được duyệt",
+  "Không thể hiện giọt Water Gloss GWP như chất son tint hoặc kết cấu bảng mắt"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rgt_blue_dive__ref__bluedive_title_block.webp",
+   "shows": "fid07 y1500–2100: Bluedive lockup above 'Màu sắc mới', sky haze background"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__hero_raw_glow_lavender.webp",
+   "shows": "fid01 y0–1500: hero chữ 'RAW GLOW' tím lavender và dòng tên sản phẩm"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__package_hero.webp",
+   "shows": "fid03 y0–1250 (4:5): 'BLUE DIVE PACKAGE', 3 chai son trên nền sàn xanh tím periwinkle"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__new_colours_grid.webp",
+   "shows": "fid01 y3880–5400: MỚI tag, kicker, title, tiles, serif labels, descriptors, season pills"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__shade_section_r009.webp",
+   "shows": "fid03 y1250–3844: mục R009, dải '#LilacCode', huy hiệu 'COOL BEST', thẻ look và các chip màu"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__shade_section_r008.webp",
+   "shows": "fid04 y0–1800: mục màu R008 (≈9:16) gồm tiêu đề, mô tả, ảnh mẫu, ô cận môi, dải hồng và các chip màu"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__gel_cards_new_badge.webp",
+   "shows": "fid07 y2080–3300: các thẻ gel kèm huy hiệu NEW tròn, thẻ tiêu đề trắng"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__colour_axis_new_pills.webp",
+   "shows": "fid02 y100–1150: BẢNG MÀU SẮC colour axis, NEW pills"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__water_drops_floor.webp",
+   "shows": "fid08_04: headline thiết kế màu hồng trên dải trắng, nền mặt nước xanh tím periwinkle kèm giọt nước"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__collection_type_eye_palette.webp",
+   "shows": "Trang bảng mắt 01 (phần đầu), 02, 03 (bao bì): đồng bộ màu chữ Blue Dive, pill POINT và font Constantia Italic"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__arep_shade_header_04.webp",
+   "shows": "eye04 y0–620: chữ serif mảnh '04 Heather Blue', đoạn mở đầu, bảng mắt mở kèm swatch màu trên nền trắng → hồng → tím lavender"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__arep_cool_tag_pan_chart_04.webp",
+   "shows": "eye05 y0–1200: nhãn COOL, tiêu đề tối '04 Heather Blue', dòng phụ, hashtag, bảng ô màu kèm tên shade"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__arep_pan_rows_04.webp",
+   "shows": "eye05 y1150–2750: 5 hàng ô màu (ảnh mắt, tên + finish, mô tả, swatch + chip hướng dẫn dùng) và swatch trên da"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__arep_warm_tag_pan_chart_05.webp",
+   "shows": "eye07 y0–1200: nhãn WARM, tiêu đề '05 Rose Fuzz' và bảng ô màu"
+  },
+  {
+   "file": "refs/rgt_blue_dive__ref__arep_glitter_texture.webp",
+   "shows": "eye08 y250–1450: dải '# Dots Glitter' và ảnh macro nhũ glitter"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "brand logo color",
+    "lettering bluedive_lockup_royal",
+    "lettering shade_serif_label ×3",
+    "element tag_moi (CSS)",
+    "element badge_new_round ×3 (on bottle caps)",
+    "element pill_season ×3 (CSS gradients)",
+    "product R008/R009/R010",
+    "gradient package_floor_periwinkle",
+    "gradient sky_haze_sides",
+    "layout feed_new_colours",
+    "rule Constantia lining-nums"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "brand logo color",
+    "lettering bluedive_lockup_royal",
+    "element lavender_glow (CSS)",
+    "lettering shade_head r008",
+    "element badge_new_round",
+    "element gel_smear",
+    "element water_drops_floor ×5",
+    "element chip_hashtag (CSS)",
+    "product R008 + reflection",
+    "gradient water_floor_blue",
+    "gradient sky_haze_sides",
+    "layout shade_section_9x16",
+    "rule Constantia lining-nums"
+   ],
+   "swap": "R009 / R010: shade_head + smear + product of that shade, descriptor and hashtags from shades[].copy"
+  },
+  {
+   "id": "feed_4x5_palette",
+   "format": "4x5",
+   "html": "templates/feed_4x5_palette.html",
+   "uses": [
+    "brand logo color",
+    "lettering arep_title",
+    "element tag_tone (COOL)",
+    "typography palette shade title (dark serif, header)",
+    "typography palette sub-line",
+    "typography palette hashtag line",
+    "product palette 04 open",
+    "element palette_swatches (glitter + pink matte)",
+    "element pan_row → finish_chip ×5",
+    "gradient palette_page_lilac",
+    "gradient palette_light_right (CSS radials)",
+    "layout feed_palette_shade",
+    "rule Constantia lining-nums"
+   ],
+   "swap": "05 Rose Fuzz: tag_warm, product 05 open, textures 05, pans Florid/Lazy/Radiant/Mellow/Repose with their colours and finishes from shades[05].type_colors.pans, sub-line/hashtags from shades[05].copy. No 9:16 palette template: build it from story_9x16 structure + feed_palette_shade zones"
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B4_VECTOR",
+   "question": "Owner example 04 (royal Bluedive + lavender 'Raw Glow Gel Tint' + bokeh): this lockup is not in the 17 by_tag files; the main lockup PNG is keyed from the 548 px example and upsampled 4× (edges slightly soft/wobbly). Which file is it from? Is there a vector or hi-res logo?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Royal Bluedive colour: measured near-flat (#2B66B4 left → #3863A9 right, rows constant); no top→bottom dark-light ramp was measurable in the example. If the original has a gradient, please send the file.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Lockup sub-line font is unknown (raster); built in Noto Sans CJK KR Bold, tracking +75, sized by measurement. Confirm the real font (KintoSans-Bold?).",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Example 04's Bluedive has wider letter spacing and a longer wave than fid07's: two official versions, or one redrawn? Royal = main, fid07 light = variant, as asked by the lead.",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "The blurred-bottle bokeh of example 04 is now a CSS radial glow (lavender_glow); the old built PNG was removed (rollout lesson 5). Water drops are cut from fid08_04 at 1:1 and are small (92/57 px).",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "assets/rgt_blue_dive__lettering__bluedive_trace.svg is a contour trace made from the 280 px fid07 raster (tails slightly shorter). OK to use until the original vector is found?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Fonts of raster type are not in the PSDs: 'BLUE DIVE PACKAGE' (matches Constantia Regular by width), shade heads (Arial-Bold-like grotesque), COOL BEST (condensed Didone-like serif). Please confirm the real fonts.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "COOL BEST badge: 9 or 10 sides (measured ≈9–10), and is 'COOL BEST' a claim? Kept out of templates.",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Nukki cd9730c480df9ef3c0f3 and d0ab0c9d6cad0e20554c are named 'shade-unconfirmed'; used as R009 Raw Lilac and R010 Raw Cherry by label-band colour (#963559, #7D1C3E). Confirm. Smears: shade-unconfirmed textures 0b6f… (#E76483) → R009 and 386c… (#B01B42) → R010 by colour (catalog #E26080 / #AC1A40); 3529… and b061… are second takes, not shipped. Confirm.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "SKU/file name says 'Raw Chery'; facts.json says 'Raw Cherry' — facts.json used.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "'Thuần chay và dịu nhẹ' (fid01) and '#VeganLip' (fid04) are claims: left out of samples/templates. Confirm they need legal check.",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Eye palette added 25/11 (applies_to_lines rgt + arep, per ROLLOUT_PLAN). May the royal Bluedive lockup also be used on palette visuals? No palette page shows it; feed_4x5_palette uses arep_title only.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Palette swatch textures → pan mapping is by eye (04 glitter = Coast?, 04 pink matte = Grato or Posy?, 05 brown crumble = Repose?, 05 peach shimmer = Radiant or Lazy?); unused Nukki textures 04 99b5…/c02d…/eaef…, 05 1513…/3350…/bb88… not checked one by one. Confirm or name the files by pan.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Palette carton c625e820852d2cee2818 is 'shade-unconfirmed' (light-blue box, no shade mark visible); is it the same box for 04 and 05? e5cce65d8c4fd90bfe7f not used.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "'#COOL best' (eye05 hashtag) — claim or tone label? Left out of samples/templates; the COOL/WARM tone tags are kept (tone, not a ranking).",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Source contrast is low in several palette elements: hashtags #7D9ABA / #8DAEB7 (2.4 / 1.9:1), white on COOL/WARM tags (2.4 / 1.8:1), pan finish words in pan colour on white (≈1.5:1). Templates use #5F84C4 hashtags and pan-colour finish chips; OK to keep these kit adaptations?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "BLOCKER_Q12",
+   "question": "eye05 pan row 5 prints '4 Repose' (source typo); kit uses 5.",
+   "decision": "Gom vào câu chặn việc [Q12] trình chủ duyệt (mặc định: sửa lỗi chính tả rõ ràng từ bản gốc; thống nhất nhãn mô tả tiếng Việt, giữ tên dòng/shade/POINT theo catalog).",
+   "source": "BLOCKER Q12"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Palette VN sub-line is set in Akkurat in the source (local Akkurat has no VN glyphs); kit uses Noto Sans Regular. Real VN font?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Korean names of the palette / Blue Dive not found in sources; not in aliases.",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Blue Dive GWP items (Water Gloss tube + swatch, keyring pouch, Second Skin Glow Cushion Mini Blue Dive Edition, tote bag, dual brush) are not shipped as cut-outs; only the Water Gloss blue drops texture. Needed?",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "hince logo colour on Blue Dive: color logo (#A46C68) used per brand rule 'Color on light ground'; brand master lists 'collection title colour' as an open option. In 9:16 the logo is centred on the content-box axis x 504 (not 540) to share one axis with the lockup.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "R010 grid descriptor is cut to 2 lines in feed_4x5 ('tươi sáng' dropped to fit 320 px columns); full source text kept in shades[].copy.",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "KintoSans has no local file: Noto Sans CJK KR (Regular/Medium latin-vi builds, Bold official_hince) used as substitute by width/shape. Lead: src2/hince/fonts.json does not exist yet; please add these 3 files (I did not write the shared file).",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Gel card geometry on fid07 (cards with round NEW badges) not measured: ref only.",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_LAYOUT",
+   "question": "PSD leading 31.3 px on single-line runs looks like a default value; leading is given only for multi-line runs.",
+   "decision": "Phương án mặc định: Áp dụng hệ design grid 8 px chuẩn và số đo x/y/w/h đã đo lại trên ảnh tham chiếu trong bản v4 (mục C); chèn logo đúng vị trí theo BRAND.md.",
+   "source": "FORMATS.json v4 + BRAND.md"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Middle bottle tilt (≈20–25°) and product zone in package_trio_floor were read by eye from the preview.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "No Korean spelling of 'Blue Dive' found in sources; not added to aliases.",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (Blue Dive Collection): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Bluedive lockup (owner example 04): royal blue wordmark (#2B66B4 → #3863A9) — heavy high-contrast serif 'Blue'.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #3A6DB2 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (Blue Dive Collection): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (Blue Dive Collection): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (Blue Dive Collection): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

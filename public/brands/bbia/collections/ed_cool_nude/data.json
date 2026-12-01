@@ -1,0 +1,1233 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "ed_cool_nude",
+ "name": "Cool Nude Edition",
+ "catalog": "BBIA/bbia_ready_to_wear_eye_palette",
+ "catalogs": [
+  "BBIA/bbia_ready_to_wear_water_lipstick",
+  "BBIA/bbia_ready_to_wear_eye_palette",
+  "BBIA/bbia_last_auto_gel_eyeliner"
+ ],
+ "product_type": "eye palette + lipstick + gel eyeliner (edition shades of three lines)",
+ "use_when": "Thiết kế ảnh/video cho BBIA Cool Nude Edition (bản hợp tác cùng Dustmoth): bảng mắt Ready To Wear Eye Palette 06 Cool Standard, son Ready To Wear Water Lipstick 05 Wet Plum, bút kẻ mắt Last Auto Gel Eyeliner 16 Cool Beige / 17 Pink Quartz.",
+ "aliases": [
+  "Cool Nude Edition",
+  "Coolnude Edition",
+  "Cool Nude",
+  "Coolnude",
+  "Cool-Nude",
+  "BBIA Cool Nude",
+  "BBIA Cool Nude Edition",
+  "Cool Nude Collection",
+  "Cool Nued",
+  "Cool Nude Edtion",
+  "Coolnude Editon",
+  "Kool Nude",
+  "쿨 누드 에디션",
+  "쿨누드 에디션",
+  "쿨 누드",
+  "쿨누드",
+  "먼지나방 에디션",
+  "삐아 먼지나방",
+  "삐아 x 먼지나방",
+  "먼지나방",
+  "Munjinabang",
+  "Munji Nabang",
+  "Munjinabang Edition",
+  "BBIA x Munjinabang",
+  "phiên bản Cool Nude",
+  "BST Cool Nude",
+  "nude lạnh",
+  "hồng nude lạnh",
+  "tông lạnh",
+  "BBIA Ready To Wear Eye Palette",
+  "Ready To Wear Eye Palette",
+  "RTW Eye Palette",
+  "bảng mắt BBIA Ready To Wear",
+  "bảng phấn mắt BBIA",
+  "BBIA Ready To Wear Water Lipstick",
+  "Ready To Wear Water Lipstick",
+  "RTW Water Lipstick",
+  "son thỏi BBIA Ready To Wear",
+  "BBIA Last Auto Gel Eyeliner",
+  "Last Auto Gel Eyeliner",
+  "LAGE",
+  "bút kẻ mắt gel BBIA",
+  "chì kẻ mắt BBIA",
+  "Auto Gel Eyeliner",
+  "06 Cool Standard",
+  "Cool Standard",
+  "쿨 스탠다드",
+  "06 쿨 스탠다드",
+  "05 Wet Plum",
+  "Wet Plum",
+  "웻 플럼",
+  "16 Cool Beige",
+  "Cool Beige",
+  "쿨 베이지",
+  "17 Pink Quartz",
+  "Pink Quartz",
+  "핑크 쿼츠",
+  "Pink Quarts",
+  "rtwep 06",
+  "rtwl 05",
+  "lage 16",
+  "lage 17",
+  "Vanilla",
+  "Lilac",
+  "Rose Hip",
+  "Mauvish",
+  "Shell Peach",
+  "Hazel"
+ ],
+ "applies_to_lines": [
+  "rtwl",
+  "rtwep",
+  "lage"
+ ],
+ "shades": [
+  {
+   "line": "rtwep",
+   "code": "06",
+   "name": "Cool Standard",
+   "hex": "#E9C3C0",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[06]",
+   "accent": "#B888A3",
+   "desc_vi": "Tông hồng nude lạnh",
+   "pans": [
+    "Vanilla",
+    "Lilac",
+    "Rose Hip",
+    "Mauvish",
+    "Shell Peach",
+    "Hazel"
+   ]
+  },
+  {
+   "line": "rtwl",
+   "code": "05",
+   "name": "Wet Plum",
+   "hex": "#8E556D",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[05]",
+   "desc_vi": "Mận berry"
+  },
+  {
+   "line": "lage",
+   "code": "16",
+   "name": "Cool Beige",
+   "hex": "#FFDFD6",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[16]",
+   "accent": "#FFCBBD",
+   "desc_vi": "Hồng be nhạt"
+  },
+  {
+   "line": "lage",
+   "code": "17",
+   "name": "Pink Quartz",
+   "hex": "#F2BECE",
+   "hex_from": "research/BBIA/bbia_last_auto_gel_eyeliner/facts.json shades[17]",
+   "accent": "#ECABC3",
+   "desc_vi": "Nhũ nền hồng"
+  }
+ ],
+ "story": "Cool Nude Edition (ra mắt 16–21/08/2023) được BBIA phát triển cùng studio màu cá nhân Munjinabang (먼지나방), mang sắc thái nude lạnh ánh hồng tím dịu. Bộ sưu tập gồm Ready To Wear Eye Palette 06 Cool Standard, Ready To Wear Water Lipstick 05 Wet Plum, Last Velvet Tint V40 / V41, Last Auto Gel Eyeliner 16 Cool Beige / 17 Pink Quartz và chì mày Slim S6 / S7. Toàn bộ dòng sản phẩm được chụp chung trên phông nền hồng-tím hai tông (tường đậm hơn sàn), kết hợp vệt son và nét chì thật; bộ ảnh này được lưu trong thư mục Concept Shot của cả RTWL, RTWEP và LAGE.",
+ "mood_keywords": [
+  "nude lạnh",
+  "hồng tím nhạt",
+  "tím lilac",
+  "mận berry",
+  "Acrylic trong suốt",
+  "bóng đổ sắc nét",
+  "tối giản",
+  "personal color tông lạnh"
+ ],
+ "signature": [
+  "Chữ 'Coolnude Edition' (viết liền một từ) serif kiểu Scotch, xen chữ nghiêng, tô gradient dọc hồng tím #D6B9CA → #AD859C, đặt giữa dưới logo BBIA — chỉ có trong SKU bảng mắt 06",
+  "Phông hai tông hồng-tím: tường #E8D0DE / #DDC1D0 đậm hơn sàn #F1E6EE / #EDE3EC; cả gia đình sản phẩm (bảng mắt, son, tint, chì kẻ, chì mày) đứng hoặc nằm cùng nhau",
+  "Mỗi sản phẩm đi kèm dấu màu thật: vệt son Wet Plum #AF546B, nét chì kẻ hồng (16/17), vệt tint, đường chì mày",
+  "Bảng mắt 06 trên nền lilac #F1E7F0 với bóng đổ acrylic cứng có ánh khúc xạ",
+  "Nhãn màu SKU: tròn màu nhấn #B888A3 số trắng '06', tên 'Cool Standard' Univers Extended Bold cùng màu; nhãn LAGE là hình chữ nhật màu (16 #FFCBBD, 17 #ECABC3) chữ trắng IN HOA"
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_06_Cool_Standard_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
+   "what": "SKU 1000×1000: 'Coolnude Edition' gradient lettering (y120–163, x319–680) and shade label (y774–874). Named 'Apple_Edition' by mistake (whole SKU folder)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Description/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_No_model_RTW_Eye_Palette_ColorChart__VN_03.jpg",
+   "what": "Description page: Cool Standard hero 3936–5435 (lilac, hard acrylic shadow), header 5537–5845, chips 5951–6701, swatch strip 6749–7149. Flat JPG."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Concept Shot/",
+   "what": "BBIA_Ready_To_Wear_Eye_Palette_Concept_Product_09–13.jpg: the Cool Nude family shoot (flatlay 09, standing 10, two palettes 11, hard shadow 12, pans 13). The same photos are in Water Lipstick Concept_Product_01–04 and Last Auto Gel Eyeliner Concept_Product_11–14; file names do not say 'Cool Nude' — identified by the products."
+  },
+  {
+   "file": "research/_psd/BBIA/eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2",
+   "what": "RTWL 2025 PSD: smart objects '삐아_먼지나방_에디션_레디_투_웨어_워터_립스틱_01/02' (Wet Plum on a pink podium, Wet Plum with smear) and '…쿨-누드-에디션_제형' (the 05 smear); label fonts and colours"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Description/",
+   "what": "BBIA_Last_Auto_Gel_Eyeliner_Cool_Nude_Edition_Description_Cool_Nude_Auto_Gel_Eyeliner_{2,9,11,13}.gif (1000×350/469): hand swatch, aegyosal / eyeliner / lip-liner tutorials with numbered dots above pencils and scribbles"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/SKU/BBIA_Last_Auto_Gel_Eyeliner_16_COOL_BEIGE_SKU_Single_SKU.jpg",
+   "what": "LAGE SKU 16 / 17: colour label rectangle (x544–863, y324–375) with white caps, pencil pair, eye swatch photo"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki/",
+   "what": "pencil cut-outs 16 (…product__616fac53…) / 17 (…product__91aa7087…) 397×6509 and scribble textures 16 (d63dfe0f…) / 17 (40a1553e…)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Nukki/bbia__bbia-ready-to-wear-water-lipstick__05-wet-plum__bbia-cool-nude-edition__no-pack__product__4a931983c227ae92298d.png",
+   "what": "lipstick cut-out 05"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__06-cool-standard__bbia-cool-nude-edition__no-pack__product__34ce2ec13ad33ad2e886.png",
+   "what": "palette cut-out 06"
+  },
+  {
+   "file": "research/_web/bbia_official.md",
+   "what": "press releases 2023-08-16 / 08-21 (먼지나방 co-development, product list, KR names)"
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "what": "VN descriptors; collection 'Cool Nude Edition' for all three lines"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#B888A3",
+   "from": "SKU 06_Cool_Standard PNG, median of the label circle x231–331 y774–874",
+   "use": "Hình tròn, tên shade, tiêu đề mục (#B787A2 trong trang chi tiết)"
+  },
+  {
+   "role": "Chữ lettering trên",
+   "hex": "#D6B9CA",
+   "from": "assets/ed_cool_nude__lettering__coolnude_edition.png, ink of the top third (per-row key of SKU 06)",
+   "use": "điểm đầu gradient wordmark"
+  },
+  {
+   "role": "Chữ lettering dưới",
+   "hex": "#AD859C",
+   "from": "same PNG, bottom third",
+   "use": "điểm cuối gradient wordmark"
+  },
+  {
+   "role": "nền tường",
+   "hex": "#E8D0DE",
+   "from": "RTWEP Concept_Product_10 wall sample (upper)",
+   "use": "tường trên của set hai tông"
+  },
+  {
+   "role": "nền tường",
+   "hex": "#DDC1D0",
+   "from": "RTWEP Concept_Product_10 wall sample (near the horizon)",
+   "use": "phần tường dưới, ngay phía trên đường sàn"
+  },
+  {
+   "role": "nền sàn",
+   "hex": "#F1E6EE",
+   "from": "RTWEP Concept_Product_10 floor sample",
+   "use": "Nền sàn / nền trang"
+  },
+  {
+   "role": "nền sàn",
+   "hex": "#EDE3EC",
+   "from": "RTWEP Concept_Product_10 floor sample (front)",
+   "use": "Điểm cuối dải gradient nền sàn"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1E7F0",
+   "from": "Description _03 Cool Standard hero, lilac seamless sample (also CP12)",
+   "use": "Nền tím lilac cho trang sản phẩm đơn"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCC6D3",
+   "from": "RTWEP Concept_Product_09 flatlay, bottom sample",
+   "use": "Phía đổ bóng của ảnh flatlay"
+  },
+  {
+   "role": "Bục trưng bày",
+   "hex": "#EAD0DD",
+   "from": "RTWL smart object 삐아_먼지나방_에디션_…_01.jpg podium sample",
+   "use": "bục trưng bày / các hình khối"
+  },
+  {
+   "role": "chất liệu / kết cấu (texture)",
+   "hex": "#AF546B",
+   "from": "RTWL PSD smart object '05 웻 플럼 제형' mean colour",
+   "use": "Vệt chất son Wet Plum"
+  },
+  {
+   "role": "chữ",
+   "hex": "#8E556D",
+   "from": "research/BBIA/bbia_ready_to_wear_water_lipstick/facts.json shades[05] Wet Plum",
+   "use": "Màu mận đậm cho tagline trên nền tường hồng (tùy chọn template)"
+  },
+  {
+   "role": "màu nền nhãn",
+   "hex": "#FFCBBD",
+   "from": "LAGE SKU 16 label rectangle median",
+   "use": "Nhãn 16 Cool Beige"
+  },
+  {
+   "role": "màu nền nhãn",
+   "hex": "#ECABC3",
+   "from": "LAGE SKU 17 label rectangle median",
+   "use": "Nhãn 17 Pink Quartz"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2B2B2B",
+   "from": "SKU sub line y844–858",
+   "use": "Dòng chữ small caps"
+  },
+  {
+   "role": "chữ",
+   "hex": "#323232",
+   "from": "research/_psd/…9bedb2 meta.json 02 컬러라인 labels",
+   "use": "Nhãn thỏi son"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#F1DBD8",
+   "from": "Description _03 chip Vanilla",
+   "use": "Ô sáng nhất trên lưới chip"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#E2CDD0",
+   "from": "Description _03 chip Lilac",
+   "use": "lưới ô màu (chip)"
+  },
+  {
+   "role": "khay phấn (pan)",
+   "hex": "#AC9183",
+   "from": "Description _03 chip Hazel",
+   "use": "Ô đậm nhất trên lưới chip"
+  }
+ ],
+ "chip_grid": {
+  "06 Cool Standard": [
+   [
+    "Vanilla",
+    "#F1DBD8",
+    "Màu kem Vani"
+   ],
+   [
+    "Lilac",
+    "#E2CDD0",
+    "Màu tím nhạt"
+   ],
+   [
+    "Rose Hip",
+    "#E7BDBC",
+    "Màu hoa hồng nhạt"
+   ],
+   [
+    "Mauvish",
+    "#C6A4A4",
+    "Màu hồng mận"
+   ],
+   [
+    "Shell Peach",
+    "#FAD3CF",
+    "Màu hồng trung tính"
+   ],
+   [
+    "Hazel",
+    "#AC9183",
+    "Màu nâu khói"
+   ]
+  ],
+  "from": "Description _03 chips (500×250 each); names/descriptors as printed"
+ },
+ "gradients": [
+  {
+   "name": "two_tone_set (template)",
+   "stops": [
+    [
+     "#E8D0DE",
+     0
+    ],
+    [
+     "#DDC1D0",
+     60
+    ],
+    [
+     "#F1E6EE",
+     60.2
+    ],
+    [
+     "#EDE3EC",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Concept_Product_10 wall/floor samples; horizon position is a template choice (photo horizon ≈ 0.55–0.65)"
+  },
+  {
+   "name": "lettering_gradient",
+   "stops": [
+    [
+     "#D6B9CA",
+     0
+    ],
+    [
+     "#AD859C",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "per-row ink of the keyed SKU 06 lettering"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Wordmark phiên bản (chữ nghệ thuật)",
+   "font_original": "Scotch / Miller-like display serif, mixed roman and italic (SKU art only)",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 60,
+   "tracking": 0,
+   "leading": 1,
+   "case": "title",
+   "color": "#AD859C",
+   "effects": "vertical gradient #D6B9CA → #AD859C baked in the PNG; cap height ≈40 px at 1000 (size estimated)",
+   "sample": "Coolnude Edition",
+   "from": "SKU 06_Cool_Standard PNG bbox [319,120,680,163]"
+  },
+  {
+   "role": "Tên màu SKU",
+   "font_original": "Univers Extended Bold look-alike (flat PNG)",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1,
+   "case": "title",
+   "color": "#B888A3",
+   "effects": "cap height 36 px at 1000",
+   "sample": "Cool Standard",
+   "from": "SKU 06 PNG y789–825, x362–769"
+  },
+  {
+   "role": "Dòng phụ SKU",
+   "font_original": "plain sans caps (flat PNG)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23,
+   "tracking": 20,
+   "leading": 1,
+   "case": "upper",
+   "color": "#2B2B2B",
+   "effects": "cap height 15 px at 1000; tracking estimated",
+   "sample": "READY TO WEAR EYE PALETTE",
+   "from": "SKU 06 PNG y844–858"
+  },
+  {
+   "role": "Nhãn số đóng vòng tròn",
+   "font_original": "light sans numerals (flat PNG)",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44,
+   "tracking": 0,
+   "leading": 1,
+   "case": "numeric",
+   "color": "#FFFFFF",
+   "effects": "white on a 108 px #B888A3 circle",
+   "sample": "06",
+   "from": "SKU 06 PNG circle x231–331 y774–874"
+  },
+  {
+   "role": "Tiêu đề phân mục (số + tên)",
+   "font_original": "Baskerville-like serif numerals + sans caps (flat JPG)",
+   "font_kit": "SFU Baskerville Book Medium + Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookMedium.TTF; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40.5,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#B787A2",
+   "effects": "cap height 27 px at 1000",
+   "sample": "06 COOL STANDARD",
+   "from": "Description _03 header y5537–5845"
+  },
+  {
+   "role": "body",
+   "font_original": "sans regular (flat JPG)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.37,
+   "case": "sentence",
+   "color": "#101010",
+   "effects": "flush left x≈77 at 1000",
+   "sample": "Sự hòa quyện hoàn hảo của những tone màu hồng lạnh",
+   "from": "Description _03 header body copy"
+  },
+  {
+   "role": "Chú thích ảnh hero",
+   "font_original": "serif italic number + serif name, white (flat JPG)",
+   "font_kit": "SFU Baskerville Book Italic + Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF; fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "white on the lilac photo is low-contrast in the source; in new work use #8E556D or a darker photo area",
+   "sample": "06 Cool Standard",
+   "from": "Description _03 hero caption ending y≈5337"
+  },
+  {
+   "role": "Tên ô phấn/chip + mô tả",
+   "font_original": "serif pan name + sans descriptor, white (flat JPG)",
+   "font_kit": "SFU Baskerville Book Regular + Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "descriptor 26 px under the name",
+   "sample": "Vanilla / Màu kem Vani",
+   "from": "Description _03 chips y5951–6701"
+  },
+  {
+   "role": "Nhãn thỏi son",
+   "font_original": "UniversLTStd-BoldEx 20/30 at 1000, tracking -10",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#323232",
+   "effects": "number 21.6 px over the name; chart variant '05 Wet Plum | Màu mận berry trầm' = SVN-Univers Extended Regular 37.8 + Be Vietnam Pro Light 30.2",
+   "sample": "05 / Wet Plum",
+   "from": "research/_psd/BBIA/eady_To_Wear_Water_Lipstick_Description_VIE_VN_2025_RTW_Water_Lipstick_9bedb2 / 02 컬러라인, 04_컬러차트 / 05"
+  },
+  {
+   "role": "Nhãn màu LAGE",
+   "font_original": "bold sans caps, white (flat JPG)",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.5,
+   "tracking": 0,
+   "leading": 1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "centred in a 313×50 (at 1000) rectangle filled #FFCBBD / #ECABC3; white on these fills is low-contrast in the source",
+   "sample": "16 COOL BEIGE",
+   "from": "LAGE SKU 16/17 label text y341–358 (cap 17 px at 1000)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "coolnude_edition",
+   "text": "Coolnude Edition",
+   "desc": "Một dòng, viết liền 'Coolnude'; serif display kiểu Scotch với một số ký tự nghiêng (vd. 'l', 'd'), chuyển sắc dọc từ hồng tím nhạt ở trên xuống mauve ở dưới. Căn giữa dưới logo BBIA trên nền trắng hoặc hồng nhạt. Chỉ có bản raster (rộng ≈360 px trên khổ 1000), tách nền theo từng hàng và upscale 3×.",
+   "asset": "assets/ed_cool_nude__lettering__coolnude_edition.webp",
+   "font_original": "Display serif chưa xác định (chỉ có bản raster)",
+   "recipe": "Phép xấp xỉ cho kích thước mới: SFU Baskerville Book Italic với tô chữ linear-gradient CSS #D6B9CA → #AD859C — không phải font gốc.",
+   "ai_prompt": "the words Coolnude Edition in one line of elegant Scotch-style serif mixing roman and italic letters, filled with a soft vertical gradient from pale lilac pink to mauve, centred on a pale pink background",
+   "when": "Tiêu đề edition trên mọi layout Cool Nude.",
+   "dont": [
+    "Không tách thành 'Cool Nude' trong wordmark (tên trên catalog có dấu cách, còn artwork viết liền)",
+    "Không đặt lên nền tường tối khi chưa kiểm tra độ tương phản",
+    "Không phóng to vượt quá chiều rộng ~700 px"
+   ],
+   "svg": "assets/ed_cool_nude__lettering__coolnude_edition.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#B088A0), 26 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "shade_label_rtwep_06",
+   "name": "Nhãn màu SKU 06 Cool Standard",
+   "type": "label",
+   "asset": "assets/ed_cool_nude__element__shade_label_rtwep_06_cool_standard.webp",
+   "desc": "#B888A3 circle with white '06', 'Cool Standard' in accent, sub READY TO WEAR EYE PALETTE",
+   "spec": "Hình tròn Ø100 px ở khung 1000 + tên 54 px (khung 1080) + phụ đề 23 px.",
+   "when": "Dưới bảng phấn",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "label_lage_16",
+   "name": "Nhãn LAGE 16 COOL BEIGE",
+   "type": "label",
+   "asset": "assets/ed_cool_nude__element__label_lage_16_cool_beige.webp",
+   "desc": "Hình chữ nhật phẳng màu #FFCBBD với chữ in hoa màu trắng",
+   "spec": "313×50 ở 1000 → 338×54 ở 1080; chữ Be Vietnam Pro SemiBold 25.5 px trắng, căn giữa.",
+   "when": "Cạnh cây chì màu 16 / nét vẽ nguệch ngoạc",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "label_lage_17",
+   "name": "Nhãn LAGE 17 PINK QUARTZ",
+   "type": "label",
+   "asset": "assets/ed_cool_nude__element__label_lage_17_pink_quartz.webp",
+   "desc": "Hình chữ nhật phẳng màu #ECABC3 với chữ in hoa màu trắng",
+   "spec": "as 16, fill #ECABC3",
+   "when": "Cạnh cây chì màu 17 / nét vẽ nguệch ngoạc",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_lilac_acrylic",
+   "name": "Ảnh KV — Cool Standard trên nền tím lilac với bóng đổ acrylic sắc nét",
+   "type": "photo",
+   "asset": "assets/ed_cool_nude__element__photo_lilac_acrylic.webp",
+   "desc": "Bảng màu 06 mở nắp đặt chồng lên hộp đóng cùng loại, nền tím lilac liền mạch, bóng đổ ánh sáng sắc nét (đã cắt bỏ phần chú thích)",
+   "spec": "1000×1314; khung có viền hoặc tràn lề toàn phần",
+   "when": "Ảnh hero bảng màu đơn",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_family_flatlay",
+   "name": "Ảnh concept — flatlay trọn bộ sản phẩm",
+   "type": "photo",
+   "asset": "assets/ed_cool_nude__element__photo_family_flatlay.webp",
+   "desc": "Wet Plum kèm vệt màu, Cool Standard kèm vệt quệt từ ô phấn, chì kẻ hồng kèm nét phác, son tint nhung kèm vệt son và chì kẻ mày trên nền hồng nhạt chuyển sắc #F2E5EE → #DCC6D3.",
+   "spec": "1273×2000; dùng cho nền tràn viền và phần đáy khung hình; màu mép trên khớp với nền sàn #F1E6EE",
+   "when": "Tổng quan dòng sản phẩm / edition",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_family_standing",
+   "name": "Ảnh concept — bộ sản phẩm đứng trên bối cảnh hai tông màu",
+   "type": "photo",
+   "asset": "assets/ed_cool_nude__element__photo_family_standing.webp",
+   "desc": "Son tint, son thỏi, bảng màu và chì kẻ đặt đứng trên sàn trước bức tường hồng đậm hơn.",
+   "spec": "1333×2000; tràn viền (full-bleed)",
+   "when": "Tổng quan edition",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "two_tone_set",
+   "name": "Bộ màu hồng hai tông (CSS)",
+   "type": "background",
+   "spec": "linear-gradient(180deg, #E8D0DE 0%, #DDC1D0 60%, #F1E6EE 60.2%, #EDE3EC 100%); sản phẩm đặt trên đường chân trời kèm bóng tiếp xúc mềm",
+   "desc": "Bộ concept dựng lại cho layout chữ live.",
+   "when": "Layout dòng sản phẩm có ảnh tách nền",
+   "asset": "assets/ed_cool_nude__element__spec_two_tone_set.webp",
+   "svg": "assets/ed_cool_nude__element__spec_two_tone_set.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "colour_marks",
+   "name": "Ký hiệu màu sắc sản phẩm",
+   "type": "texture",
+   "spec": "Mỗi sản phẩm dùng một vệt thật: texture rtwl_05_wet_plum (vệt bôi), lage_16 / lage_17 (nét vẽ); đặt cạnh hoặc dưới sản phẩm tương ứng, tuyệt đối không đổi màu",
+   "desc": "Các hình cắt tách nền vệt kem và nét vẽ nguệch ngoạc.",
+   "when": "Đi kèm mọi ảnh sản phẩm tách nền",
+   "asset": "assets/ed_cool_nude__element__spec_colour_marks.webp",
+   "svg": "assets/ed_cool_nude__element__spec_colour_marks.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "chip_grid",
+   "name": "Lưới chip ô phấn 2×3",
+   "type": "swatch",
+   "spec": "6 ô màu phẳng 500×250 px @1000; tô màu từ chip_grid; tên ô màu SFU Baskerville 41 px trắng, mô tả 26 px.",
+   "desc": "Dựng lại bằng CSS",
+   "when": "Chi tiết màu",
+   "asset": "assets/ed_cool_nude__element__spec_chip_grid.webp",
+   "svg": "assets/ed_cool_nude__element__spec_chip_grid.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tutorial_dots",
+   "name": "Chấm đánh số hướng dẫn LAGE",
+   "type": "badge",
+   "spec": "Các vòng tròn đặc nhỏ đánh số 1–3 phía trên mỗi cây chì, bên dưới có vệt swatch nét vẽ (bảng phải GIF 9 / 11); kích thước chưa đo cụ thể",
+   "desc": "Khung hướng dẫn trang điểm bọng mắt / kẻ mắt",
+   "when": "Nội dung hướng dẫn sử dụng LAGE",
+   "asset": "assets/ed_cool_nude__element__spec_tutorial_dots.webp",
+   "svg": "assets/ed_cool_nude__element__spec_tutorial_dots.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ 8 ô phấn mắt tối giản (COOL NUDE EDITIO)",
+   "type": "frame",
+   "asset": "assets/ed_cool_nude__element__kit_pan_grid.webp",
+   "svg": "assets/ed_cool_nude__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ 8 ô màu đánh số mảnh 0.8 px trình bày công thức phối màu mắt gọn sạch.",
+   "spec": "Nền trắng thoáng, màu ô lấy từ bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) hoặc ảnh phụ sàn",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã bảng màu (COOL NUDE EDITIO)",
+   "type": "bar",
+   "asset": "assets/ed_cool_nude__element__kit_shade_index_bar.webp",
+   "svg": "assets/ed_cool_nude__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn Swiss 1.2 px kèm viên swatch 45° đọc nhanh trên di động.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chân ảnh bảng phấn mắt trên sàn và social",
+   "placement": "Phần dưới bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "sku_edition_card",
+   "name": "Thẻ SKU: logo, chữ Coolnude, bảng màu, nhãn tên màu",
+   "format": "1x1",
+   "ref": "refs/ed_cool_nude__ref__sku_rtwep_06_cool_standard.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4333,
+     "y": 0.0519,
+     "w": 0.1333,
+     "h": 0.037,
+     "px": [
+      468,
+      56,
+      144,
+      40
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA đen"
+    },
+    {
+     "name": "biểu trưng chữ (wordmark)",
+     "x": 0.3333,
+     "y": 0.1185,
+     "w": 0.3333,
+     "h": 0.0444,
+     "px": [
+      360,
+      128,
+      360,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering coolnude_edition"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.2,
+     "y": 0.2741,
+     "w": 0.6,
+     "h": 0.4519,
+     "px": [
+      216,
+      296,
+      648,
+      488
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Mặt trước bảng phấn trên nền trắng"
+    },
+    {
+     "name": "nhãn",
+     "x": 0.2296,
+     "y": 0.7704,
+     "w": 0.5407,
+     "h": 0.1037,
+     "px": [
+      248,
+      832,
+      584,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element shade_label_rtwep_06"
+    }
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "rtwep_shade_section",
+   "name": "Khối chi tiết: hero tông tử đinh hương, header, lưới chip, dải swatch",
+   "format": "1000 wide, 3213 tall",
+   "ref": "refs/ed_cool_nude__ref__rtwep_06_section.webp",
+   "zones": [
+    {
+     "name": "phần đầu (header)",
+     "x": 0.0593,
+     "y": 0.0583,
+     "w": 0.4185,
+     "h": 0.15,
+     "px": [
+      64,
+      112,
+      452,
+      288
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "06 COOL STANDARD + mô tả bảng màu hồng nude lạnh"
+    },
+    {
+     "name": "ảnh chủ đạo (hero)",
+     "x": 0.5185,
+     "y": 0.0083,
+     "w": 0.363,
+     "h": 0.2208,
+     "px": [
+      560,
+      16,
+      392,
+      424
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng phấn mắt 06 Cool Standard + bột phấn"
+    },
+    {
+     "name": "huy hiệu (badge)",
+     "x": 0.7926,
+     "y": 0.0208,
+     "w": 0.0889,
+     "h": 0.0875,
+     "px": [
+      856,
+      40,
+      96,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Tem chứng nhận V-Label VEGAN",
+     "layer_note": "L4 đặt trên: hero photo (L2)"
+    },
+    {
+     "name": "các ô màu (chip)",
+     "x": 0.0,
+     "y": 0.2708,
+     "w": 1.0,
+     "h": 0.4375,
+     "px": [
+      0,
+      520,
+      1080,
+      840
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Grid 2x3 kết cấu và tên 6 ô màu mắt"
+    },
+    {
+     "name": "dải swatch màu",
+     "x": 0.0,
+     "y": 0.7417,
+     "w": 1.0,
+     "h": 0.2375,
+     "px": [
+      0,
+      1424,
+      1080,
+      456
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Dải 6 vệt swatch trên da"
+    }
+   ],
+   "target_format": "1000 wide, 3213 tall",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    952,
+    1600
+   ]
+  },
+  {
+   "id": "family_flatlay",
+   "name": "Flatlay concept: từng sản phẩm kèm dấu màu tương ứng (phân vùng ước lượng)",
+   "format": "2:3 portrait",
+   "ref": "refs/ed_cool_nude__ref__concept_flatlay.webp",
+   "zones": [
+    {
+     "name": "son thỏi + vệt chất (smear)",
+     "x": 0.414,
+     "y": 0.051,
+     "w": 0.434,
+     "h": 0.2704,
+     "px": [
+      414,
+      80,
+      434,
+      424
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Wet Plum và vệt chất son"
+    },
+    {
+     "name": "bảng màu (palette)",
+     "x": 0.414,
+     "y": 0.352,
+     "w": 0.406,
+     "h": 0.25,
+     "px": [
+      414,
+      552,
+      406,
+      392
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng mắt Cool Standard mở nắp kèm vệt phấn"
+    },
+    {
+     "name": "các cây chì",
+     "x": 0.0,
+     "y": 0.398,
+     "w": 0.414,
+     "h": 0.2245,
+     "px": [
+      0,
+      624,
+      414,
+      352
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bút chì hồng đặt chéo + nét vẽ phác"
+    },
+    {
+     "name": "Son tint + vệt chất",
+     "x": 0.04,
+     "y": 0.6224,
+     "w": 0.452,
+     "h": 0.2296,
+     "px": [
+      40,
+      976,
+      452,
+      360
+     ],
+     "grid_cols": "col 1–6",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Son velvet tint và vệt tán"
+    },
+    {
+     "name": "Bút kẻ mày",
+     "x": 0.586,
+     "y": 0.6224,
+     "w": 0.414,
+     "h": 0.1786,
+     "px": [
+      586,
+      976,
+      414,
+      280
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Chì kẻ mày + đường kẻ phân cách"
+    }
+   ],
+   "target_format": "2:3 portrait",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1568
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1528
+    ]
+   },
+   "ref_size": [
+    1019,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Trọn bộ các sản phẩm cùng phiên bản: RTW Eye Palette 06 (vỏ acrylic trong), Water Lipstick 05, Last Velvet Tint V40/V41, Auto Gel Eyeliner 16/17, Eyebrow Pencil Slim S6/S7",
+  "background": "Phông dựng hai tông hồng-tử đinh hương nhạt (tường #E8D0DE/#DDC1D0, sàn #F1E6EE) hoặc phông vô cực tử đinh hương #F1E7F0",
+  "props": "Chỉ dùng dấu vết từ chính sản phẩm: vệt son thỏi, vệt son tint, nét vẽ chì, vệt quẹt phấn",
+  "light": "Ánh sáng sáng, lạnh, đều; bóng đổ trong suốt sắc nét kèm hiệu ứng khúc xạ ánh sáng từ khối acrylic",
+  "model": "Không có trong các file của phiên bản"
+ },
+ "copy_voice": "Nhẹ, gọn, tông lạnh: câu ngắn kiểu tư vấn màu cá nhân (nude lạnh, hồng tím nhạt, mận berry). Giữ tiếng Anh cho tên màu và pan. Được dùng claim có trong thiết kế HQ gốc (dịch sang tiếng Việt theo catalog TSV); không tự thêm claim ngoài nguồn HQ.",
+ "do": [
+  "Thể hiện bộ sưu tập đồng bộ theo gia đình sản phẩm: đặt bảng mắt, son thỏi và chì kẻ cùng nhau trên phông nền hai tông hồng.",
+  "Đặt dấu vết màu thật của từng sản phẩm (vệt quẹt, nét vẽ) ngay bên cạnh sản phẩm.",
+  "Giữ wordmark gradient trên nền nhạt ngay bên dưới logo đen.",
+  "Dùng #8E556D hoặc #2B2B2B cho chữ trên nền tường hồng; chỉ dùng chữ trắng trên các vùng ảnh tối hơn"
+ ],
+ "dont": [
+  "Không dùng concept Apple Edition — các file SKU chỉ bị đặt nhầm tên",
+  "Không dùng tông cam đào/cam ấm; phiên bản này theo tông lạnh",
+  "Không thêm hiệu ứng kim tuyến hay lấp lánh giả; ánh nhũ chỉ xuất hiện ở ảnh chất sản phẩm thật (17 Pink Quartz là màu có nhũ)",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "[Q09] KHÔNG nhắc hoặc hiển thị tên/tài khoản KOL hợp tác Hàn Quốc cũ (먼지나방 / Munjinabang; MYU / @seomyumyu) trên ấn phẩm Việt Nam trừ khi có xác nhận gia hạn hợp đồng."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ed_cool_nude__ref__sku_rtwep_06_cool_standard.webp",
+   "shows": "SKU 06: logo, chữ Coolnude Edition chuyển sắc, bảng phấn và nhãn màu"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__rtwep_06_hero.webp",
+   "shows": "Ảnh hero Cool Standard tông tử đinh hương với bóng đổ acrylic sắc nét và chú thích"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__rtwep_06_section.webp",
+   "shows": "tiêu đề đầu trang, lưới ô màu, dải swatch"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__concept_flatlay.webp",
+   "shows": "Ảnh flatlay cả dòng kèm vệt màu và nét vẽ tay"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__concept_standing.webp",
+   "shows": "Ảnh cả dòng sản phẩm đặt đứng trên phông hai tông màu"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__concept_rtwep_shadow.webp",
+   "shows": "Ảnh Cool Standard với hiệu ứng bóng đổ khúc xạ sắc nét"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__rtwl_podium.webp",
+   "shows": "Wet Plum trên bục hồng (smart object phiên bản Meonjinabang)"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__rtwl_smear_shot.webp",
+   "shows": "Thỏi Wet Plum đặt nằm cạnh vệt chất son"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__lage_tutorial_aegyosal.webp",
+   "shows": "GIF LAGE 9 khung hình: hướng dẫn vẽ bọng mắt aegyosal, chấm đánh số + nét vẽ tay"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__lage_tutorial_liner.webp",
+   "shows": "GIF LAGE 11 khung hình: hướng dẫn kẻ mắt"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__sku_lage_16_cool_beige.webp",
+   "shows": "LAGE SKU 16 kèm nhãn hình chữ nhật"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__sku_lage_17_pink_quartz.webp",
+   "shows": "LAGE SKU 17"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__rtwl_lineup_05.webp",
+   "shows": "Dòng sản phẩm RTWL 2025: 05 Wet Plum"
+  },
+  {
+   "file": "refs/ed_cool_nude__ref__rtwl_chart_05.webp",
+   "shows": "Bảng màu RTWL hàng 05"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering coolnude_edition",
+    "element two_tone_set",
+    "element shade_label_rtwep_06",
+    "element label_lage_16",
+    "element label_lage_17",
+    "product rtwep 06",
+    "product rtwl 05",
+    "product lage 16/17",
+    "texture rtwl 05",
+    "texture lage 16/17"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering coolnude_edition",
+    "element two_tone_set",
+    "element photo_family_flatlay",
+    "element shade_label_rtwep_06",
+    "element label_lage_16",
+    "element label_lage_17",
+    "product rtwep 06",
+    "product rtwl 05",
+    "product lage 16/17",
+    "texture rtwl 05"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Concept photos (RTWEP CP09–13, RTWL CP01–04, LAGE CP11–14) are not named 'Cool Nude' — identified by the products; confirm they are the edition shoot?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Wordmark 'Coolnude Edition' exists only ~360 px wide at 1000 (upscaled 3×) and is written as one word while the catalog says 'Cool Nude Edition' — which spelling in VN posts; hi-res file?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "LAGE GIF tutorials: numbered dots 1/2/3 — which dot is 16, 17 and the third (non-edition?) pencil is not stated",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Last Velvet Tint V40/V41 and Eyebrow Pencil Slim S6/S7 are part of the edition (press, concept photos) but not in applies_to_lines — add those lines?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "BLOCKER_Q09",
+   "question": "Can we name the 먼지나방 (Munjinabang) collaboration in VN content?",
+   "decision": "Đã chốt (26/11/2026): Không nhắc hoặc hiển thị tên/handle KOL hợp tác Hàn Quốc cũ (먼지나방 / Munjinabang ở Cool Nude; MYU / @seomyumyu ở Aegyosal Pencil) trên ấn phẩm Việt Nam trừ khi có xác nhận gia hạn hợp đồng.",
+   "source": "Chủ duyệt 26/11/2026 (Q09)"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "RTWEP 06 smudge texture in Nukki looks like the Custom Coffee one (#5F4E48) — not used; need the right file?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "APPROVED_Q09",
+   "question": "[Q09] Tên và handle KOL collab Hàn Quốc trong nguồn cũ (먼지나방 / Munjinabang ở Cool Nude; MYU / @seomyumyu ở Aegyosal Pencil): còn hạn hợp đồng để nhắc/hiển thị trên ấn phẩm VN hiện tại không? (Đề xuất mặc định: Không nhắc tên/handle KOL collab Hàn trừ khi có xác nhận gia hạn hợp đồng.)",
+   "decision": "Đã chốt (26/11/2026): Không nhắc hoặc hiển thị tên/handle KOL hợp tác Hàn Quốc cũ (먼지나방 / Munjinabang ở Cool Nude; MYU / @seomyumyu ở Aegyosal Pencil) trên ấn phẩm Việt Nam trừ khi có xác nhận gia hạn hợp đồng.",
+   "source": "Chủ duyệt 26/11/2026 (Q09)"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Cool Nude Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Chữ 'Coolnude Edition' (viết liền một từ) serif kiểu Scotch, xen chữ nghiêng, tô gradient dọc hồng tím #D6B9CA.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #AF546B với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Cool Nude Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Cool Nude Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Cool Nude Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

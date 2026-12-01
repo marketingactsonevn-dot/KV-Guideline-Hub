@@ -1,0 +1,1244 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "loe",
+ "name": "BBIA Lip Oil Essense",
+ "product_type": "tinh chất dưỡng môi (tuýp 8g)",
+ "catalog": "BBIA/bbia_lip_oil_essense",
+ "use_when": "Thiết kế ảnh/video cho tinh chất dưỡng môi dạng tuýp BBIA Lip Oil Essense (bao bì ghi 'Lip Oil Essence'): 01 Butter Essence (không màu) và 02 Rose Essence (hồng nhẹ). Bản Apple Edition trong thư mục Extra không thuộc unit này.",
+ "aliases": [
+  "BBIA Lip Oil Essense",
+  "BBIA Lip Oil Essence",
+  "Lip Oil Essense",
+  "Lip Oil Essence",
+  "lip oil essence",
+  "LIP OIL ESSENCE",
+  "Lip Oil Esence",
+  "tinh chất dưỡng môi BBIA",
+  "tuýp dưỡng môi BBIA",
+  "dầu dưỡng môi BBIA",
+  "립 오일 에센스",
+  "삐아 립 오일 에센스",
+  "loe",
+  "Giàu dưỡng, nhẹ vương",
+  "01",
+  "Butter Essence",
+  "01 Butter Essence",
+  "Butter Escence",
+  "02",
+  "Rose Essence",
+  "02 Rose Essence"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Butter Essence",
+   "hex": "#E9E9E9",
+   "hex_from": "research/BBIA/bbia_lip_oil_essense/facts.json shades[01] (catalog; core)"
+  },
+  {
+   "code": "02",
+   "name": "Rose Essence",
+   "hex": "#B45558",
+   "hex_from": "research/BBIA/bbia_lip_oil_essense/facts.json shades[02] (catalog; core)"
+  }
+ ],
+ "story": "Lip Oil Essence là tinh chất dưỡng môi dạng tuýp mới, 'giàu dưỡng, nhẹ vương': bơ hạt mỡ kết hợp dầu dưỡng trong một tuýp thon có đầu silicone trong. Trang VN 2026 S/S dùng tông xanh xám lạnh, toàn bộ chữ Univers Extended màu slate, ảnh model sáng trong và bộ chọn màu kiểu trình phát nhạc '#01 BUTTER ESSENCE ◀ ❚❚ ▶'.",
+ "mood_keywords": [
+  "slate lạnh",
+  "xanh xám nhạt",
+  "Univers Extended toàn trang",
+  "trong veo",
+  "giọt tinh chất",
+  "trình phát nhạc",
+  "2026 S/S",
+  "tối giản biên tập"
+ ],
+ "signature": [
+  "Toàn bộ chữ là Univers Extended màu slate #485A6C (tiêu đề Bold in hoa, body Regular), nhãn phụ xanh xám nhạt #939DB4 — không dùng font thứ hai",
+  "Nền xanh xám rất nhạt #E6EBEF / #E8F0F2 / #E4E9ED xen trắng; ảnh model sáng, lạnh, trong",
+  "Tuýp thon đầu silicone trong: 01 kem bơ, 02 hồng đất; luôn đi với giọt tinh chất bóng hình giọt nước (trong suốt cho 01, hồng cho 02)",
+  "Bộ chọn màu kiểu trình phát nhạc: hàng '#01 BUTTER ESSENCE / KHÔNG MÀU' trên thẻ trắng bo góc với nút ◀◀ ❚❚ ▶▶ xanh xám; hàng màu khác mờ đi",
+  "Chữ đổi màu khi chạm ảnh: 'GIÀU DƯỠNG, NHẸ VƯƠNG' slate trên nền trắng, chuyển trắng ở phần đè lên ảnh",
+  "Nhãn dọc mép ảnh '2026 S/S · LIP OIL ESSENCE · 2 màu | 8g' Univers Ext Bold xanh xám xoay 90°; thẻ thành phần 2 ô (ô slate chữ trắng + ô trắng chữ slate)"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f",
+   "what": "VN Description 1000×21847 (PSB 677 MB): intro, lineup, so sánh balm/essence, Point 01–04, lookbook + trình phát màu, thẻ màu 01/02, cẩm nang, product cut"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Lip Oil Essense/Description/BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence.psb",
+   "what": "PSB gốc: tách nhóm 재생(01) (thẻ trình phát) bằng psd-tools"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Lip Oil Essense/Nukki",
+   "what": "Nukki tuýp + giọt tinh chất 01 Butter Essence, 02 Rose Essence (5464×8192)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Lip Oil Essense/Swatch",
+   "what": "swatch môi 01/02 (bản _0227)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Lip Oil Essense/SKU",
+   "what": "SKU + 4 ảnh concept 1000×1000"
+  },
+  {
+   "file": "research/BBIA/bbia_lip_oil_essense/facts.json",
+   "what": "tên shade, hex, 8g, 'Tinh chất dưỡng môi'"
+  }
+ ],
+ "palette": [
+  {
+   "role": "chữ",
+   "hex": "#485A6C",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 01 인트로 / LIP OIL ESSENCE",
+   "use": "mọi tiêu đề, headline, body"
+  },
+  {
+   "role": "chữ",
+   "hex": "#939DB4",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 04 포인트 1 / txt / POINT 01",
+   "use": "nhãn POINT, chú thích, nhãn dọc, mô tả màu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#787E8B",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 01 인트로 / 2 màu | 8g",
+   "use": "spec, dòng phụ cẩm nang"
+  },
+  {
+   "role": "chữ",
+   "hex": "#323E49",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 03 룩북 롤링 / 01 / ... / 그룹 7 / #01 Butter Essence",
+   "use": "tên màu trong trình phát"
+  },
+  {
+   "role": "chữ",
+   "hex": "#070709",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 03 룩북 롤링 / 버터에센스 (đoạn Bold)",
+   "use": "nhấn từ khóa trong câu xanh xám nhạt"
+  },
+  {
+   "role": "chữ",
+   "hex": "#FFFFFF",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 제품컷 / 그룹 12 / 그룹 13 / lip oil essence",
+   "use": "chữ trên ảnh / product cut"
+  },
+  {
+   "role": "nền",
+   "hex": "#E6EBEF",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (20,40)",
+   "use": "nền intro"
+  },
+  {
+   "role": "nền",
+   "hex": "#E8F0F2",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (20,400)",
+   "use": "nền ảnh model intro"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1F2F4",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (20,1900), 01 인트로 / 사각형 1 복사",
+   "use": "nền lineup"
+  },
+  {
+   "role": "nền",
+   "hex": "#E4E9ED",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (20,5000), 04 포인트 1 / 사각형 12",
+   "use": "nền Point 01"
+  },
+  {
+   "role": "nền",
+   "hex": "#E2E6EF",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (20,8300)",
+   "use": "nền Point 02"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (20,12600)",
+   "use": "nền lookbook, thẻ màu, cẩm nang"
+  },
+  {
+   "role": "nền",
+   "hex": "#EFEFEF",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (20,14760), 03 룩북 롤링 / 사각형 8 복사",
+   "use": "dải nền sau thẻ trình phát"
+  },
+  {
+   "role": "nền",
+   "hex": "#D0D1D3",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (20,20800), 제품컷 / 그룹 12 / 사각형 685",
+   "use": "nền product cut (chữ trắng)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F8F8F8",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (100,14770), 03 룩북 롤링 / 그룹 1 / 재생(01) / 사각형 7",
+   "use": "ô thumbnail texture trong trình phát"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#939DB6",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (900,14770), 03 룩북 롤링 / 그룹 1 / 재생(01)",
+   "use": "nút ◀◀ ❚❚ ▶▶"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#485A6C",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 04 포인트 1 / 박스 / 그룹 11 복사 (điểm 200,20)",
+   "use": "ô trái thẻ thành phần (chữ trắng)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#576D7A",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (600,10500)",
+   "use": "tông ảnh slate dưới chữ đổi màu"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E9E9E9",
+   "from": "research/BBIA/bbia_lip_oil_essense/facts.json shades[01]",
+   "use": "01 Butter Essence"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#B45558",
+   "from": "research/BBIA/bbia_lip_oil_essense/facts.json shades[02]",
+   "use": "02 Rose Essence"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nền sương lạnh (cool mist)",
+   "stops": [
+    [
+     "#E6EBEF",
+     0
+    ],
+    [
+     "#E8F0F2",
+     30
+    ],
+    [
+     "#F1F2F4",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (20,40) (20,400) (20,1900)"
+  },
+  {
+   "name": "Nền xám ảnh cắt sản phẩm",
+   "stops": [
+    [
+     "#D0D1D3",
+     0
+    ],
+    [
+     "#CACECF",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / preview.jpg (20,20800) (500,21300)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên dòng sản phẩm",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold (hoặc PNG lip_oil_essence_slate / _white)",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 81,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#485A6C",
+   "effects": "canh giữa đầu trang; bản trắng trên ảnh product cut",
+   "sample": "Lip Oil Essence",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 01 인트로 / LIP OIL ESSENCE"
+  },
+  {
+   "role": "kicker (dòng dẫn trên)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#485A6C",
+   "effects": "trên tên dòng",
+   "sample": "môi mềm nhẹ tênh",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 01 인트로 / Cấp ẩm vượt trội, môi mềm nhẹ tênh"
+  },
+  {
+   "role": "Chữ phủ trên ảnh",
+   "font_original": "SVN-UniversExtended-Black",
+   "font_kit": "SVN-Univers Extended Black",
+   "font_kit_file": "fonts/SVN-Univers Extended Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -20,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#485A6C",
+   "effects": "2 dòng canh phải, dòng 2 thụt vào; trên vùng sáng của ảnh model (không đè mặt)",
+   "sample": "Dưỡng ẩm chuyên sâu,\rnhẹ tênh thoải mái.",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 01 인트로 / DƯỠNG ẨM CHUYÊN SÂU, nhẹ tênh thoải mái."
+  },
+  {
+   "role": "Tên mục",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -30,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#485A6C",
+   "effects": "canh giữa trên lineup",
+   "sample": "Lip Oil Essence",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 01 인트로 / Lip Oil Essence"
+  },
+  {
+   "role": "Dòng hashtag",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 2.14,
+   "case": "title",
+   "color": "#485A6C",
+   "effects": "hashtag viết liền, cách 1 space",
+   "sample": "#BơHạtMỡ #DưỡngMôiMỗiNgày #TinhChấtDưỡngMôi",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 01 인트로 / #BơHạtMỡ #DưỡngMôiMỗiNgày #TinhChấtDưỡngMôi"
+  },
+  {
+   "role": "thông số",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#787E8B",
+   "effects": "ngăn '  |  '",
+   "sample": "2 màu  |  8g",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 01 인트로 / 2 màu | 8g"
+  },
+  {
+   "role": "chú thích",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -20,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#939DB4",
+   "effects": "2 dòng canh giữa, nhỏ",
+   "sample": "Nuôi dưỡng làn môi ẩm mượt,\rtràn đầy sức sống mỗi ngày.",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 01 인트로 / Nuôi dưỡng làn môi ẩm mượt…"
+  },
+  {
+   "role": "Nhãn so sánh",
+   "font_original": "SVN-UniversExtended-Bold + Regular",
+   "font_kit": "SVN-Univers Extended Bold; SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -50,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#485A6C",
+   "effects": "dòng 2 'Lip Oil Essence' Regular 26 px #939DB4",
+   "sample": "Tinh chất dưỡng môi",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 02 모델 / 누끼 / 에센스 / TINH CHẤT DƯỠNG MÔI"
+  },
+  {
+   "role": "Thẻ tag mới",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 18,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#485A6C",
+   "effects": "trong pill nhỏ trên thẻ sản phẩm",
+   "sample": "dạng tuýp mới",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 02 모델 / 누끼 / 에센스 / new / dạng tuýp mới"
+  },
+  {
+   "role": "nhãn điểm nổi bật",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#939DB4",
+   "effects": "canh giữa trên headline",
+   "sample": "Point 02",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 04 포인트 2 / txt 복사 / POINT 02"
+  },
+  {
+   "role": "Tiêu đề điểm nổi bật",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -30,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#485A6C",
+   "effects": "2 dòng canh giữa",
+   "sample": "Thiết kế dạng tuýp tiện lợi,\rGọn nhẹ và Vệ sinh",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 04 포인트 2 / txt 복사 / Thiết kế dạng tuýp tiện lợi…"
+  },
+  {
+   "role": "Nội dung điểm nổi bật",
+   "font_original": "SVN-UniversExtended-Regular (+ Bold nhấn)",
+   "font_kit": "SVN-Univers Extended Regular; SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf; fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -30,
+   "leading": 1.17,
+   "case": "sentence",
+   "color": "#485A6C",
+   "effects": "dòng nhấn Bold",
+   "sample": "Nói không với việc dùng tay lấy son dính dớp.",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 04 포인트 2 / txt 복사 / Nói không với việc dùng tay lấy son dính dớp."
+  },
+  {
+   "role": "Chữ hiển thị tách hai màu",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold (hoặc PNG giau_duong_nhe_vuong_white cho phần trên ảnh)",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#939DB4",
+   "effects": "2 dòng, dòng 2 thụt vào; phần đè lên ảnh đổi sang #FFFFFF (2 lớp chữ cùng vị trí, lớp trắng cắt theo khung ảnh)",
+   "sample": "Giàu dưỡng,\rnhẹ vương",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / Lip_Oil_Essence / GIÀU DƯỠNG, NHẸ VƯƠNG"
+  },
+  {
+   "role": "Nhãn chữ dọc",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#939DB4",
+   "effects": "xoay 90°, chạy dọc mép phải ảnh model, 3 đoạn cách xa nhau",
+   "sample": "2026 S/S",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 04 포인트 2 / 모델이미지 / 2026 S/S"
+  },
+  {
+   "role": "Tên màu kiểu trình phát",
+   "font_original": "SVN-UniversExtended-Bold + Regular",
+   "font_kit": "SVN-Univers Extended Bold; SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37,
+   "tracking": -30,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#323E49",
+   "effects": "dòng 2 mô tả màu Regular 26 px #939DB4; hàng không phát mờ 40%",
+   "sample": "#01 Butter Essence\rKhông màu",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 03 룩북 롤링 / 그룹 1 / 재생(01) / 그룹 7"
+  },
+  {
+   "role": "tiêu đề màu (shade)",
+   "font_original": "SVN-UniversExtended-Bold + Regular",
+   "font_kit": "SVN-Univers Extended Bold; SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -30,
+   "leading": 1.08,
+   "case": "upper",
+   "color": "#485A6C",
+   "effects": "mô tả 2 dòng Regular 32 px #939DB4 bên dưới",
+   "sample": "02 Rose Essence\rSắc hồng trong trẻo,",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 03 포인트 3 / 02 / 02 ROSE ESSENCE…"
+  },
+  {
+   "role": "Nhãn thành phần",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": -30,
+   "leading": 1.37,
+   "case": "upper",
+   "color": "#485A6C",
+   "effects": "dưới ô ảnh thành phần, dấu '+' '=' Univers Ext Bold 34 px giữa các ô",
+   "sample": "Bơ hạt mỡ",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 04 포인트 1 / 표 / 시어버터 / BƠ HẠT MỠ"
+  },
+  {
+   "role": "Tiêu đề đầu hướng dẫn",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1.6,
+   "case": "upper",
+   "color": "#485A6C",
+   "effects": "dòng phụ Regular 32 px #787E8B",
+   "sample": "Cẩm nang dưỡng môi",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 가이드 / Cẩm nang dưỡng môi"
+  },
+  {
+   "role": "Tiêu đề phụ trang kết",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "ngăn bằng ' · ', dưới LIP OIL ESSENCE trắng trên nền xám #D0D1D3",
+   "sample": "Dưỡng môi · Bơ hạt mỡ · Tinh chất dầu dưỡng",
+   "from": "BBIA_Lip_Oil_Essense_Description_VIE_Lip_Oil_Essence_a5521f / 제품컷 / 그룹 12 / 그룹 13 / DƯỠNG MÔI · BƠ HẠT MỠ · TINH CHẤT DẦU DƯỠNG"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "lip_oil_essence",
+   "text": "LIP OIL ESSENCE",
+   "desc": "Tên dòng Univers Extended Bold in hoa một dòng, slate trên nền sáng, trắng trên ảnh/nền xám.",
+   "asset": "assets/loe__lettering__lip_oil_essence_slate.webp",
+   "variants": [
+    "assets/loe__lettering__lip_oil_essence_white.webp"
+   ],
+   "font_original": "UniversLTStd-BoldEx 75 / 70 px @1000",
+   "recipe": "SVN-Univers Extended Bold 81 px caps, tracking -0.03em, #485A6C (hoặc #FFFFFF)",
+   "ai_prompt": "Slate blue wide extended bold caps 'LIP OIL ESSENCE', single line, transparent background",
+   "when": "Cover, header, end card.",
+   "dont": [
+    "không đổi sang font khác họ Univers Extended",
+    "bao bì ghi 'Essence' — giữ chính tả này trên chữ thiết kế"
+   ],
+   "svg": "assets/loe__lettering__lip_oil_essence_slate.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#485A6C), 7 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/loe__lettering__lip_oil_essence_white.svg"
+   ],
+   "ink_tone": "dark",
+   "dark_stage_asset": "assets/loe__lettering__lip_oil_essence_white.webp"
+  },
+  {
+   "id": "giau_duong_nhe_vuong",
+   "text": "GIÀU DƯỠNG, NHẸ VƯƠNG",
+   "desc": "Câu display 2 dòng Univers Ext Bold, dòng 2 thụt vào; đổi màu slate → trắng ở phần chạm ảnh.",
+   "asset": "assets/loe__lettering__giau_duong_nhe_vuong_white.webp",
+   "variants": [],
+   "font_original": "SVN-UniversExtended-Bold 50 px @1000",
+   "recipe": "2 lớp chữ trùng vị trí: lớp dưới #939DB4, lớp trên #FFFFFF bị cắt (clip-path) theo khung ảnh bên phải; 54 px caps, leading 1.1",
+   "ai_prompt": "Wide extended bold caps 'GIÀU DƯỠNG, NHẸ VƯƠNG' in two indented lines, white, transparent background",
+   "when": "section chuyển ý có ảnh model bên cạnh",
+   "dont": [
+    "không đặt lên mặt model"
+   ],
+   "svg": "assets/loe__lettering__giau_duong_nhe_vuong_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 13 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "player_card",
+   "name": "Thẻ trình phát màu",
+   "type": "card",
+   "asset": "assets/loe__element__player_card_01_butter_essence.webp",
+   "desc": "Thẻ trắng bo góc có bóng nhẹ: ô thumbnail giọt tinh chất, '#01 BUTTER ESSENCE / KHÔNG MÀU', nút ◀◀ ❚❚ ▶▶ xanh xám. Màu khác dựng lại bằng HTML theo spec.",
+   "spec": "@1080: 1024×173 (PNG gốc 948×160 @1000), radius 12 px, thumbnail 105×105 #F8F8F8, tên 37 px #323E49, mô tả 26 px #939DB4, nút #939DB6; hàng màu không phát: không nền, opacity .4",
+   "when": "chọn/giới thiệu màu",
+   "placement": "trên dải #EFEFEF dưới ảnh lookbook",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "ingredient_tag",
+   "name": "Thẻ thành phần 2 ô",
+   "type": "pill",
+   "asset": "assets/loe__element__spec_ingredient_tag.webp",
+   "desc": "Ô trái nền slate #485A6C chữ trắng (tên thành phần), ô phải nền trắng chữ slate (công dụng), sát nhau không bo góc.",
+   "spec": "@1080: cao 55 px, padding 14 px, Univers Ext Regular 24 px; 2 thẻ xếp so le",
+   "when": "nêu thành phần trên ảnh",
+   "placement": "góc ảnh macro, không đè lên môi",
+   "svg": "assets/loe__element__spec_ingredient_tag.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "ingredient_equation",
+   "name": "Phép cộng thành phần",
+   "type": "frame",
+   "asset": "assets/loe__element__spec_ingredient_equation.webp",
+   "desc": "3 ô vuông trắng bo nhẹ (ảnh thành phần / sản phẩm) nối bằng '+' và '=', nhãn in hoa nhỏ dưới mỗi ô.",
+   "spec": "@1080: ô 189×189, khoảng 120 px, dấu 34 px #485A6C, nhãn 20 px",
+   "when": "giải thích công thức",
+   "placement": "dưới headline Point, nền #E4E9ED",
+   "svg": "assets/loe__element__spec_ingredient_equation.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "vertical_label",
+   "name": "Nhãn dọc mép ảnh",
+   "type": "badge",
+   "asset": "assets/loe__element__spec_vertical_label.webp",
+   "desc": "Chữ Univers Ext Bold #939DB4 xoay 90° chạy dọc mép ảnh, 3 đoạn: '2026 S/S', 'LIP OIL ESSENCE', '2 màu | 8g'.",
+   "spec": "@1080: 26 px, mỗi đoạn cách 250 px, sát mép phải ảnh 20 px",
+   "when": "ảnh model full người",
+   "placement": "mép phải khung ảnh",
+   "svg": "assets/loe__element__spec_vertical_label.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tube_drop_pair",
+   "name": "Tuýp + giọt tinh chất",
+   "type": "sticker",
+   "asset": "assets/loe__product__02_rose_essence_texture.webp",
+   "desc": "Tuýp đứng (loe__product__0N_<shade>.png) với giọt tinh chất bóng cùng màu (…_texture.png) đặt sau, lệch vào trong.",
+   "spec": "@1080: tuýp rộng ≥160 px; giọt rộng ~330 px; hai cặp 01/02 cách nhau sao cho cả nhóm ≥ 620 px",
+   "when": "lineup, bài màu",
+   "placement": "nền xanh xám nhạt hoặc trắng",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_color_chart",
+   "name": "Bản đồ sắc độ 4 góc (LIP OIL ESSENSE)",
+   "type": "chart",
+   "asset": "assets/loe__element__kit_color_chart.webp",
+   "svg": "assets/loe__element__kit_color_chart.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục 0.8 px SÁNG/TỐI/ẤM/LẠNH kèm viên màu 45° kế thừa trực tiếp từ Color Chart BBIA HQ.",
+   "spec": "Nền trắng sạch thoáng, không thừa đường kẻ.",
+   "when": "Trang so sánh màu sắc giúp khách chọn đúng sắc độ phù hợp tông da",
+   "placement": "Chính giữa ảnh 4:5 hoặc 1:1 ở lớp L2"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (LIP OIL ESSENSE)",
+   "type": "bar",
+   "asset": "assets/loe__element__kit_shade_index_bar.webp",
+   "svg": "assets/loe__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45° chuẩn BBIA.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chú thích mã màu trên bài swatch môi hoặc ảnh SKU",
+   "placement": "Dưới chân ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Cấu trúc trang chi tiết (VN 2026 S/S)",
+   "format": "detail_1000w",
+   "ref": "refs/loe__ref__hero_title_model.webp",
+   "zones": [
+    {
+     "name": "phần mở đầu (intro)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.0833,
+     "px": [
+      0,
+      0,
+      1080,
+      160
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "kicker + LIP OIL ESSENCE + ảnh model, câu overlay Black"
+    },
+    {
+     "name": "dàn sản phẩm (lineup)",
+     "x": 0.0,
+     "y": 0.0833,
+     "w": 1.0,
+     "h": 0.0792,
+     "px": [
+      0,
+      160,
+      1080,
+      152
+     ],
+     "grid_cols": "full bleed",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Lip Oil Essence + hashtag + spec + 2 tuýp"
+    },
+    {
+     "name": "So sánh Balm và Essence",
+     "x": 0.0,
+     "y": 0.1625,
+     "w": 1.0,
+     "h": 0.0583,
+     "px": [
+      0,
+      312,
+      1080,
+      112
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "2 thẻ sản phẩm Son sáp / Tinh chất"
+    },
+    {
+     "name": "Điểm nhấn 01–02",
+     "x": 0.0,
+     "y": 0.2208,
+     "w": 1.0,
+     "h": 0.25,
+     "px": [
+      0,
+      424,
+      1080,
+      480
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "POINT + headline slate + ảnh + thẻ thành phần + phép cộng"
+    },
+    {
+     "name": "Nền chia màu + người mẫu",
+     "x": 0.0,
+     "y": 0.475,
+     "w": 1.0,
+     "h": 0.0958,
+     "px": [
+      0,
+      912,
+      1080,
+      184
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "GIÀU DƯỠNG, NHẸ VƯƠNG + ảnh model + nhãn dọc"
+    },
+    {
+     "name": "Điểm nhấn 03 + khung phát",
+     "x": 0.0,
+     "y": 0.575,
+     "w": 1.0,
+     "h": 0.1083,
+     "px": [
+      0,
+      1104,
+      1080,
+      208
+     ],
+     "grid_cols": "full bleed",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "lookbook trượt + trình phát màu"
+    },
+    {
+     "name": "Thẻ màu",
+     "x": 0.0,
+     "y": 0.6875,
+     "w": 1.0,
+     "h": 0.0958,
+     "px": [
+      0,
+      1320,
+      1080,
+      184
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "01 BUTTER ESSENCE / 02 ROSE ESSENCE + ảnh tuýp, giọt, môi"
+    },
+    {
+     "name": "Điểm nhấn 04 + hướng dẫn + phần kết",
+     "x": 0.0,
+     "y": 0.7833,
+     "w": 1.0,
+     "h": 0.2167,
+     "px": [
+      0,
+      1504,
+      1080,
+      416
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Point 04, cẩm nang balm/essence, product cut nền xám chữ trắng"
+    }
+   ],
+   "rules": [
+    "Một họ font Univers Extended cho mọi chữ",
+    "Màu chữ chỉ slate / xanh xám / trắng"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    889,
+    1600
+   ]
+  },
+  {
+   "id": "feed_duo",
+   "name": "Feed 4:5 — 2 màu + trình phát",
+   "format": "4x5",
+   "ref": "refs/loe__ref__point03_player.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.152,
+     "y": 0.0801,
+     "w": 0.696,
+     "h": 0.1185,
+     "px": [
+      152,
+      184,
+      696,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "kicker + LIP OIL ESSENCE + thông số"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.118,
+     "y": 0.2683,
+     "w": 0.764,
+     "h": 0.4634,
+     "px": [
+      118,
+      616,
+      764,
+      1064
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "2 tuýp + 2 giọt"
+    },
+    {
+     "name": "Khung phát video",
+     "x": 0.152,
+     "y": 0.7491,
+     "w": 0.696,
+     "h": 0.101,
+     "px": [
+      152,
+      1720,
+      696,
+      232
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "thẻ trình phát 01"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.102,
+     "y": 0.8711,
+     "w": 0.796,
+     "h": 0.0801,
+     "px": [
+      102,
+      2000,
+      796,
+      184
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tiêu đề chính font Univers Ext Bold"
+    }
+   ],
+   "rules": [
+    "Nhãn dọc 2026 S/S ở mép phải"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2296
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2256
+    ]
+   },
+   "ref_size": [
+    696,
+    1600
+   ]
+  },
+  {
+   "id": "story_duo_player",
+   "name": "Story 9:16 — 2 tuýp + trình phát",
+   "format": "9x16",
+   "ref": "refs/loe__ref__lineup_tubes.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.0889,
+     "y": 0.1333,
+     "w": 0.8222,
+     "h": 0.1333,
+     "px": [
+      96,
+      256,
+      888,
+      256
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'LIP OIL ESSENCE' + hashtags + '2 màu | 8g'"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.037,
+     "y": 0.3167,
+     "w": 0.8963,
+     "h": 0.4667,
+     "px": [
+      40,
+      608,
+      968,
+      896
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "4 tuýp tinh chất dầu dưỡng môi kèm nắp",
+     "layer_note": "L2 đặt trên: floor (L0)"
+    },
+    {
+     "name": "mặt nền (floor)",
+     "x": 0.0,
+     "y": 0.7583,
+     "w": 1.0,
+     "h": 0.2417,
+     "px": [
+      0,
+      1456,
+      1080,
+      464
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Bề mặt sàn studio trắng"
+    },
+    {
+     "name": "tagline",
+     "x": 0.3111,
+     "y": 0.8417,
+     "w": 0.3889,
+     "h": 0.0292,
+     "px": [
+      336,
+      1616,
+      420,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tagline tiếng Việt 2 dòng ở phần chân trang",
+     "layer_note": "L3 đặt trên: floor (L0)"
+    },
+    {
+     "name": "logo",
+     "x": 0.4,
+     "y": 0.8958,
+     "w": 0.2,
+     "h": 0.0333,
+     "px": [
+      432,
+      1720,
+      216,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Wordmark 'BBIA' màu tối",
+     "layer_note": "L4 đặt trên: floor (L0)"
+    }
+   ],
+   "rules": [
+    "Chữ và sản phẩm trong x 120–888, y 288–1248; nhóm sản phẩm ≥ 620 px, khối chữ + sản phẩm phủ ≥ 70% chiều cao box"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    914,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "tuýp thon đầu silicone trong, 01 kem bơ, 02 hồng đất, chữ LIP OIL ESSENCE + BBIA; giọt tinh chất bóng",
+  "model": "nữ Hàn tóc đen mái bằng, áo trắng/jeans, ánh sáng lạnh trong; macro môi bóng",
+  "background": "xanh xám rất nhạt, trắng, xám product cut",
+  "light": "sáng lạnh, đều, highlight trắng trên môi và giọt",
+  "props": "nhẫn/kính/túi (ảnh cầm tuýp), quả bơ hạt mỡ cho thành phần"
+ },
+ "copy_voice": "VN ngắn, nhẹ: 'Giàu dưỡng, nhẹ vương', 'Ẩm mượt căng bóng, ngậm nước trong veo', 'Nuôi dưỡng làn môi ẩm mượt'; headline in hoa Univers Extended; giữ EN cho tên dòng và tên màu ('#01 Butter Essence').",
+ "do": [
+  "Dùng duy nhất họ Univers Extended",
+  "Giữ chữ slate trên nền sáng, trắng trên ảnh tối/xám",
+  "Gọi tên màu '01 Butter Essence', '02 Rose Essence'"
+ ],
+ "dont": [
+  "Không dùng màu ấm/đỏ làm nền (chỉ trong sản phẩm 02)",
+  "Không dùng hình Apple Edition (thư mục Extra)",
+  "Không đưa %, kết quả thử nghiệm hay huy hiệu vào bài SNS",
+  "Không đặt chữ/thẻ lên mặt model"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/loe__ref__hero_title_model.webp",
+   "shows": "intro: LIP OIL ESSENCE slate + ảnh model + câu overlay"
+  },
+  {
+   "file": "refs/loe__ref__lineup_tubes.webp",
+   "shows": "lineup 2 tuýp + hashtag + spec"
+  },
+  {
+   "file": "refs/loe__ref__balm_vs_essence.webp",
+   "shows": "2 thẻ sản phẩm Son sáp / Tinh chất, pill 'dạng tuýp mới'"
+  },
+  {
+   "file": "refs/loe__ref__point01_ingredient_tags.webp",
+   "shows": "Point 01: ảnh cầm tuýp + thẻ thành phần 2 ô"
+  },
+  {
+   "file": "refs/loe__ref__ingredient_equation.webp",
+   "shows": "phép cộng thành phần 3 ô"
+  },
+  {
+   "file": "refs/loe__ref__point02_tube_hand.webp",
+   "shows": "Point 02: tuýp + giọt, headline 2 dòng"
+  },
+  {
+   "file": "refs/loe__ref__giau_duong_echo_model.webp",
+   "shows": "chữ đổi màu + ảnh model + nhãn dọc 2026 S/S"
+  },
+  {
+   "file": "refs/loe__ref__point03_player.webp",
+   "shows": "Point 03: lookbook + trình phát màu"
+  },
+  {
+   "file": "refs/loe__ref__shade_cards_01_02.webp",
+   "shows": "01 BUTTER ESSENCE / 02 ROSE ESSENCE + ảnh ghép 3 ô"
+  },
+  {
+   "file": "refs/loe__ref__guide_balm_essence.webp",
+   "shows": "Cẩm nang dưỡng môi: Lip Oil Balm vs Lip Oil Essence"
+  },
+  {
+   "file": "refs/loe__ref__product_cut_end.webp",
+   "shows": "product cut nền xám + LIP OIL ESSENCE trắng"
+  },
+  {
+   "file": "refs/loe__ref__swatch_01_butter_essence.webp",
+   "shows": "swatch môi 01"
+  },
+  {
+   "file": "refs/loe__ref__swatch_02_rose_essence.webp",
+   "shows": "swatch môi 02"
+  },
+  {
+   "file": "refs/loe__ref__sku_concept_01.webp",
+   "shows": "Concept SKU 1000×1000"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering lip_oil_essence (slate)",
+    "element tube_drop_pair ×2",
+    "element player_card",
+    "element vertical_label",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering lip_oil_essence (slate)",
+    "element tube_drop_pair ×2",
+    "element player_card",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Catalog/TSV viết 'Essense', bao bì và Description viết 'Essence' (Description còn có '#01 BUTTER ESCENCE'). Chữ trên thiết kế theo bao bì 'Essence' — xác nhận.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Bản Apple Edition (Extra) chưa có line/collection nhận — có cần unit riêng không?",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Giọt tinh chất 02 Rose Essence trong Nukki có vệt điểm ảnh vỡ ở đuôi (góc trên phải) — cần bản Nukki sạch.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Chữ đổi màu 'GIÀU DƯỠNG, NHẸ VƯƠNG': lớp slate trong PSB bị ảnh che một phần, chỉ ship lớp trắng; hiệu ứng dựng lại bằng công thức.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Point 01 (tỷ lệ % thành phần) và Point 04 (thử nghiệm kích ứng, EVE VEGAN) là claim — chỉ để tham khảo trang chi tiết, không đưa vào template.",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Lip Oil Essense): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Toàn bộ chữ là Univers Extended màu slate #485A6C (tiêu đề Bold in hoa, body Regular), nhãn phụ xanh xám nhạt .",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #B45558 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Lip Oil Essense): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Lip Oil Essense): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Lip Oil Essense): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

@@ -1,0 +1,1448 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "psbp",
+ "name": "hince Pore-Shot Blur Primer",
+ "catalog": "hince/hince_pore_shot_blur_primer",
+ "product_type": "primer",
+ "use_when": "Thiết kế ảnh/video cho kem lót hince Pore-Shot Blur Primer (chai pump màu peach nude 30ml, một phiên bản duy nhất, không có màu/shade).",
+ "aliases": [
+  "Pore-Shot Blur Primer",
+  "hince Pore-Shot Blur Primer",
+  "Pore Shot Blur Primer",
+  "Poreshot Blur Primer",
+  "Pore-shot primer",
+  "Pore Shot",
+  "PoreShot",
+  "Pore-Shot",
+  "Blur Primer",
+  "AI Blur Primer",
+  "AI BLUR PRIMER",
+  "Oil Control Primer",
+  "kem lót hince",
+  "kem lót làm mờ lỗ chân lông hince",
+  "kem lót mờ lỗ chân lông",
+  "kem lót blur hince",
+  "kem lót jelly hince",
+  "primer hince",
+  "포어샷 블러 프라이머",
+  "포어샷",
+  "psbp",
+  "#KemLótMờLỗChânLông",
+  "#KemLótHiệuỨngAI",
+  "#ChấtThạchMờMịn",
+  "#KhóaNềnSiêuBám",
+  "#SmoothBlur AI Skin",
+  "Jelly Blur Texture",
+  "Perfect Pre Base Line",
+  "pore shot blur primmer",
+  "pore short blur primer"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "",
+   "name": "",
+   "hex": "#FDDBC6",
+   "hex_from": "research/hince/hince_pore_shot_blur_primer/facts.json (catalog; single SKU, no shade name)"
+  }
+ ],
+ "shades_note": "Single SKU without shade code or name (facts.json + HINCE_PRODUCT_INFO.tsv: 'Primer dạng jelly màu peach nude'). Product cut-outs use code 00.",
+ "story": "Pore-Shot Blur Primer là kem lót jelly-to-blur của hince: một chạm làm mờ lỗ chân lông như bật filter AI, kết cấu thạch ẩm mượt chuyển sang mịn mờ và giữ lớp nền bám lâu. Ngôn ngữ thiết kế là nền peach-nude mờ như ánh sáng qua kính, chai pump màu da với vệt kem quấn quanh, chữ Akkurat đậm màu đất nung (#D7916B) và hashtag tiếng Việt viết liền, xen các dải nâu cacao với chữ trắng.",
+ "mood_keywords": [
+  "nude đào",
+  "hiệu ứng mờ mềm mại",
+  "Tệp da tự nhiên",
+  "Thạch chuyển lì",
+  "Bộ lọc AI",
+  "cam đất terracotta",
+  "Nâu ca cao",
+  "Tối giản chuẩn lâm sàng"
+ ],
+ "signature": [
+  "Nền đào nude làm mờ mềm: quầng sáng đào dịu (#F2BA99 → #FEEDE3) chuyển mờ dần sang trắng ngà #F9F4F1 / #FFFEFD; tuyệt đối không dùng màu gắt hay tông lạnh.",
+  "Chai vòi nhấn màu da (in Pantone 7514C) đặt thẳng đứng cùng vệt kem lướt chéo qua phía trước hoặc phía sau thân chai.",
+  "Tiêu đề 'Pore-Shot Blur Primer' / 'AI BLUR PRIMER' dùng font Akkurat Bold màu terracotta #D7916B–#E09F7C (file PNG chuẩn), kết hợp lettering chính thức serif 'Pore Shot' + nghiêng 'Blur Primer' cho các key visual",
+  "Vietnamese hashtags written as one word (#KemLótHiệuỨngAI #ChấtThạchMờMịn #KhóaNềnSiêuBám) in Noto Sans Bold terracotta #D99774, with Noto Sans #604440 brown copy",
+  "Tiêu đề điểm nhấn: hình oval terracotta viền mờ mềm với số nghiêng trắng 01/02/03, dòng dẫn chữ hoa nhỏ và hashtag lớn; thanh 3 tab (01 02 03) với tab đang chọn màu trắng",
+  "Dải màu nâu ca cao #866D5A / #A47D5E kết hợp tiêu đề IN HOA màu trắng + cam đào nhạt #FFE3CE ('MỘT CHẠM') đặt trên ảnh cận cảnh làn da.",
+  "Pill viên nang chuyển sắc #E2B59E → #CB8563 chữ trắng Noto Sans Bold, đi kèm các viên nang câu hỏi màu trắng có bóng đổ nhẹ."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1",
+   "what": "VN Long Description part 1 (1000×20387): 100 text layers - every type role, size, colour, tracking; layer exports for tab bar, numeral oval, Akkurat title renders; section order"
+  },
+  {
+   "file": "research/_psd/hince/hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_2_bf754e",
+   "what": "VN Long Description part 2 (1000×17613): point 03, vegan/test badges, vacuum pump, HƯỚNG DẪN SỬ DỤNG, BƯỚC steps, PERFECT PRE BASE LINE comparison (Korean table kept from HQ)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Pore-Shot Blur Primer/Description/hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1.png / _2.png",
+   "what": "flattened pages: colour samples, ref crops"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Pore-Shot Blur Primer/Extra/hince_Pore_Shot_Blur_Primer_Extra_7514C.png / _7514C_01.png / _white.png / _white_01.png",
+   "what": "official line lettering (serif 'Pore Shot' + italic sans 'Blur Primer'), Pantone 7514C and white"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Pore-Shot Blur Primer/Extra/hince_Pore_Shot_Blur_Primer_Extra.jpg",
+   "what": "blurred peach ground photo (3601×2480) used behind the SKU and hero product"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Pore-Shot Blur Primer/Nukki/*.png",
+   "what": "2 bottle cut-outs, 2 texture cut-outs (round dollop, smear)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Pore-Shot Blur Primer/SKU/hince_Pore_Shot_Blur_Primer_SKU_Pore_shot_Blur_Primer.png",
+   "what": "SKU 1:1: bottle + smear on peach blur, rose footer band with hince OFFICIAL STORE"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Pore-Shot Blur Primer/Description/hince_Pore_Shot_Blur_Primer_Description_Short_Ver_Pore_shot_Blur_Primer_01..08.png",
+   "what": "Short version 1200×1200 cards"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F9F4F1",
+   "from": "Description_1.png pixel (30,30) - hero ground (layer shape_bg)",
+   "use": "Nền trắng ngà hero/trang"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8E7DD",
+   "from": "Description_1.png pixel (30,1850) - hero ground bottom",
+   "use": "Đáy chuyển sắc hero"
+  },
+  {
+   "role": "nền",
+   "hex": "#F2BA99",
+   "from": "Extra.jpg pixel (0.3 W, 0.3 H) - peach blur core",
+   "use": "Ánh sáng đậm nhất của nền đào làm mờ"
+  },
+  {
+   "role": "nền",
+   "hex": "#FEEDE3",
+   "from": "Extra.jpg pixel (0.9 W, 0.9 H)",
+   "use": "viền ngoài của quầng sáng đào"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1E2D6",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / exports/101_shape__2_7.png (section bg)",
+   "use": "nền section màu đào phía sau thanh tab"
+  },
+  {
+   "role": "nền",
+   "hex": "#866D5A",
+   "from": "Description_1.png pixel (30,5000) - band 03(*gif) (layer shape '6' #816755)",
+   "use": "cocoa band behind 'MỘT CHẠM'"
+  },
+  {
+   "role": "nền",
+   "hex": "#A47D5E",
+   "from": "Description_1.png pixel (30,7700) - con_2 strip (export 018_shape__2.png #A37C5E)",
+   "use": "dải ca cao nhạt hơn chứa 3 ưu điểm chữ trắng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D99774",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / '#KemLótHiệuỨngAI' (NotoSans-Bold)",
+   "use": "Hashtag, chữ số, từ khóa"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#D7916B",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / 01 / 'Pore-Shot Blur Primer' (Akkurat-Bold)",
+   "use": "Tên sản phẩm"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#E09F7C",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / title / 'AI BLUR PRIMER' and '#KemLótMờLỗChânLông'",
+   "use": "Tiêu đề display tiếng Anh, hashtag hero"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#D09E84",
+   "from": "Extra_7514C.png - opaque pixel median",
+   "use": "Chữ serif 'Pore Shot' (Pantone 7514C)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#604440",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / point kicker + body runs",
+   "use": "Toàn bộ văn bản nội dung và chữ dẫn"
+  },
+  {
+   "role": "chữ",
+   "hex": "#846A57",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / con / 'Lớp nền không tì vết…' and '30ml | …'",
+   "use": "Tiêu đề hero, thông tin meta sản phẩm"
+  },
+  {
+   "role": "chữ",
+   "hex": "#FFE3CE",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / 03(*gif) / 'Che phủ lỗ chân lông…' + line 2 of the band headline",
+   "use": "chữ màu đào nhạt trên dải nền ca cao"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#CB8563",
+   "from": "Description_1.png pixel (500,200) - hero pill bottom",
+   "use": "Capsule gradient (điểm dừng dưới)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#E2B59E",
+   "from": "Description_1.png pixel (110,120) - hero pill top",
+   "use": "Capsule gradient (điểm dừng trên)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#D08C6A",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / exports/150_shape__642.png (card title bar)",
+   "use": "Thanh tiêu đề thẻ đánh giá, thanh DURA COAT (#D38F6C)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#755447",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / exports/074_shape__560.png",
+   "use": "Thanh tiêu đề của thẻ ảnh trước/sau; nhãn 'SAU' #56372B"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#604440",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / exports/127_shape__542.png",
+   "use": "dark capsule label ('Mẫu thử nội bộ')"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DDCCC0",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / title / '02', '03' (inactive tab numerals)",
+   "use": "Chữ số của tab chưa kích hoạt"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#FDDBC6",
+   "from": "facts.json",
+   "use": "Màu sản phẩm (thân chai, chất jelly)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nền hero",
+   "stops": [
+    [
+     "#F9F4F1",
+     0
+    ],
+    [
+     "#FAEFE8",
+     90
+    ],
+    [
+     "#F8E7DD",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Description_1.png column x 20 sampled y 0–1875 (layer shape_bg)"
+  },
+  {
+   "name": "Viên nang gradient",
+   "stops": [
+    [
+     "#E2B59E",
+     0
+    ],
+    [
+     "#CB8563",
+     85
+    ]
+   ],
+   "angle": 180,
+   "from": "Description_1.png hero pill x 82–926, y 117–215 (column x 110)"
+  },
+  {
+   "name": "Ánh đào tỏa mờ (peach blur glow)",
+   "stops": [
+    [
+     "#F2BA99",
+     0
+    ],
+    [
+     "#F8D5C2",
+     45
+    ],
+    [
+     "#FEEDE3",
+     100
+    ]
+   ],
+   "angle": 135,
+   "from": "Extra.jpg samples (0.3,0.3) (0.5,0.5) (0.9,0.9); prefer the texture asset psbp__texture__peach_blur_ground.png"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề dòng sản phẩm (tiếng Anh)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "PNG only (Akkurat has no Vietnamese); fallback Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 90.7,
+   "tracking": -15,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#D7916B",
+   "effects": "none; use the PNG lettering title_pore_shot_blur_primer_akkurat when possible",
+   "sample": "Pore-Shot Blur Primer",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / 01 / 'Pore-Shot Blur Primer' (84 px)"
+  },
+  {
+   "role": "Chữ display tiếng Anh",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "PNG only; fallback Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 113.4,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#E09F7C",
+   "effects": "none",
+   "sample": "AI BLUR PRIMER",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / title / 'AI BLUR PRIMER' (105 px)"
+  },
+  {
+   "role": "Dòng hashtag dưới tiêu đề",
+   "font_original": "NotoSans-SemiBold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -15,
+   "leading": 1.29,
+   "case": "title",
+   "color": "#604440",
+   "effects": "none; centred, 2 lines",
+   "sample": "#KemLótHiệuỨngAI #ChấtThạchMờMịn / #KhóaNềnSiêuBám",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / 01 / bbox 168,3292"
+  },
+  {
+   "role": "Thông tin phụ sản phẩm",
+   "font_original": "NotoSans-Regular",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -35,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#846A57",
+   "effects": "' | ' separator with 2 spaces each side",
+   "sample": "30ml  |  Thuần chay & Dịu nhẹ",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / 01 / bbox 269,3406"
+  },
+  {
+   "role": "Tiêu đề chính hero",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48.6,
+   "tracking": -20,
+   "leading": 1.11,
+   "case": "sentence",
+   "color": "#846A57",
+   "effects": "none; 2 lines centred",
+   "sample": "Lớp nền không tì vết / ngay dưới ống kính sắc nét",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / con / bbox 209,268"
+  },
+  {
+   "role": "Hashtag trang hero",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 75.6,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#E09F7C",
+   "effects": "none",
+   "sample": "#KemLótMờLỗChânLông",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / con / bbox 79,381"
+  },
+  {
+   "role": "Chữ trong thẻ viên thuốc",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -30,
+   "leading": 1.14,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "on the gradient capsule",
+   "sample": "Được khuyên dùng bởi các Phát thanh viên / & MC bản tin mua sắm",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / con / bbox 145,129"
+  },
+  {
+   "role": "Dòng dẫn điểm nhấn (in hoa)",
+   "font_original": "NotoSans-SemiBold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -15,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#604440",
+   "effects": "none",
+   "sample": "MỘT CHẠM, XÓA MỜ LỖ CHÂN LÔNG",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / text / bbox 268,9421"
+  },
+  {
+   "role": "Hashtag điểm nổi bật",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 75.6,
+   "tracking": -15,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#D99774",
+   "effects": "none; 81 px for #ChấtThạchMờMịn / #KhóaNềnSiêuBám (75 px runs)",
+   "sample": "#KemLótHiệuỨngAI",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / text / bbox 263,9469"
+  },
+  {
+   "role": "Số đếm điểm nhấn (trên khung oval)",
+   "font_original": "Kepler3VFItalic-CaptionItalic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "centred on the soft terracotta oval asset",
+   "sample": "01",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / 01 / '01' (65 px)"
+  },
+  {
+   "role": "Số thứ tự tab",
+   "font_original": "Kepler3VFItalic-CaptionItalic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#D99774",
+   "effects": "inactive tabs #DDCCC0; the tab bar asset already contains them",
+   "sample": "01 02 03",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / title / '01' '02' '03' (50 px)"
+  },
+  {
+   "role": "Phụ đề điểm nhấn (2 dòng)",
+   "font_original": "NotoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -25,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#604440",
+   "effects": "centred",
+   "sample": "Làn da mịn màng, / làm mờ khuyết điểm hoàn hảo như filter AI",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / 05_point_01(*gif) / bbox 108,9598"
+  },
+  {
+   "role": "Tiêu đề dải băng (trên nền nâu cocoa)",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 97.1,
+   "tracking": -25,
+   "leading": 1.11,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "line 1 white, line 2 #FFE3CE",
+   "sample": "MỘT CHẠM",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / 03(*gif) / 'MỘT CHẠM' (89.9 px)"
+  },
+  {
+   "role": "Dòng dẫn nhập dải băng (trên nền nâu cocoa)",
+   "font_original": "NotoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -25,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#FFE3CE",
+   "effects": "none",
+   "sample": "Che phủ lỗ chân lông, Lâu trôi, Kiểm soát dầu",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / 03(*gif) / bbox 92,4589"
+  },
+  {
+   "role": "Tiêu đề chính 2 tông màu",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 59.4,
+   "tracking": -15,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#D99774",
+   "effects": "line 1 #D99774, line 2 #5E423E",
+   "sample": "Kết cấu chuyển hóa / từ dạng thạch sang mịn mờ",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / 2 / bbox 104,17002 (60 px) and txt / bbox 59,9743 (55 px)"
+  },
+  {
+   "role": "body",
+   "font_original": "NotoSans-Regular",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.57,
+   "case": "sentence",
+   "color": "#604440",
+   "effects": "key words SemiBold",
+   "sample": "Công thức giàu tinh chất nước giúp tệp vào da hoàn hảo",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / 4 / bbox 63,20149"
+  },
+  {
+   "role": "Nhãn câu hỏi dạng viên nang",
+   "font_original": "NotoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.2,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "second half #D99774; white capsule 910×90 px, drop shadow",
+   "sample": "Có loại kem lót nào che phủ hoàn hảo lỗ chân lông to không?",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / con / bbox 127,3745"
+  },
+  {
+   "role": "Tiêu đề thẻ ảnh",
+   "font_original": "NotoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.6,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#F7F4F2",
+   "effects": "on #755447 bar 79 px tall",
+   "sample": "Che phủ lỗ chân lông to",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / img_1 / bbox 321,10049"
+  },
+  {
+   "role": "Tiêu đề phân mục (font serif)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 75.6,
+   "tracking": -10,
+   "leading": 1.1,
+   "case": "sentence",
+   "color": "#D99774",
+   "effects": "caps version 59.4 px ('HƯỚNG DẪN SỬ DỤNG', 'MẸO KẾT HỢP HOÀN HẢO')",
+   "sample": "Thuần chay & Dịu nhẹ",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_2_bf754e / 04 / bbox 167,7093"
+  },
+  {
+   "role": "Chú thích cuối trang",
+   "font_original": "NotoSans-Regular",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23.8,
+   "tracking": -10,
+   "leading": 1.27,
+   "case": "sentence",
+   "color": "#535353",
+   "effects": "white on cocoa bands",
+   "sample": "*Hình ảnh nhằm mục đích minh họa cho người tiêu dùng.",
+   "from": "hince_Pore_Shot_Blur_Primer_Description_VIE_Pore_shot_Blur_Primer_1_1ea8f1 / con_3 / bbox 208,14465"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "pore_shot_serif",
+   "text": "Pore Shot / Blur Primer",
+   "desc": "Lettering chính thức của dòng: 'Pore Shot' dùng serif hẹp cao tương phản mạnh (nét mảnh hairline, đầu nét tròn), 'Blur Primer' cỡ nhỏ dùng grotesk mảnh nghiêng căn phải bên dưới 'Shot'. Màu phẳng Pantone 7514C terracotta (#D09E84) hoặc trắng, không hiệu ứng.",
+   "asset": "assets/psbp__lettering__pore_shot_h_terracotta.webp",
+   "variants": [
+    "assets/psbp__lettering__pore_shot_h_white.webp",
+    "assets/psbp__lettering__pore_shot_stack_terracotta.webp",
+    "assets/psbp__lettering__pore_shot_stack_white.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Extra_7514C.png; Extra_BX_fin là artwork vỏ hộp)",
+   "recipe": "Không có font tương đương trong kit: nếu không dùng được PNG, thay bằng PNG tiêu đề Akkurat cho 'Pore-Shot Blur Primer'; tuyệt đối không dùng Constantia để giả nét serif.",
+   "ai_prompt": "The words 'Pore Shot' in a tall condensed high-contrast didone serif, flat terracotta (#D09E84), with 'Blur Primer' small in light italic sans underneath right-aligned, transparent background, cosmetic packaging lettering",
+   "when": "Key visual, cover, layout kiểu bao bì; màu terracotta trên nền trắng/gần trắng, màu trắng trên nền cocoa hoặc ảnh.",
+   "dont": [
+    "Tuyệt đối không gõ lại chữ.",
+    "Màu đất nung (terracotta) có độ tương phản thấp trên nền peach glow: chỉ giữ trên nền #F9F4F1 hoặc sáng hơn.",
+    "Phiên bản xếp tầng (_stack) không có dòng 'Blur Primer' — hãy thêm file PNG tiêu đề hoặc dùng font thay thế Akkurat ở bên dưới."
+   ],
+   "svg": "assets/psbp__lettering__pore_shot_h_terracotta.svg",
+   "svg_source": "original_vector",
+   "svg_note": "Trích trực tiếp từ vector gốc hince_Pore_Shot_Blur_Primer_Extra_BX_fin.ai tr.5 (Pore Shot)",
+   "svg_variants": [
+    "assets/psbp__lettering__pore_shot_h_white.svg",
+    "assets/psbp__lettering__pore_shot_stack_terracotta.svg",
+    "assets/psbp__lettering__pore_shot_stack_white.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "title_akkurat",
+   "text": "Pore-Shot Blur Primer",
+   "desc": "Tiêu đề sản phẩm theo bản dàn trang Description VN: font Akkurat Bold, màu terracotta #D7916B, một dòng; xuất trực tiếp từ layer chữ PSD (đúng font và kerning gốc).",
+   "asset": "assets/psbp__lettering__title_pore_shot_blur_primer_akkurat.webp",
+   "variants": [],
+   "font_original": "Akkurat-Bold 84 px (xuất từ type layer)",
+   "recipe": "Be Vietnam Pro Bold 90.7 px, tracking -15, #D7916B (hơi rộng hơn Akkurat).",
+   "ai_prompt": "n/a - use the PNG or the font recipe",
+   "when": "Ngay dưới sản phẩm hero.",
+   "dont": [
+    "Chỉ phóng tối đa ~1.1× (bản render rộng 833 px) — nếu cần kích thước lớn hơn, hãy dựng theo hướng dẫn cấu trúc (recipe)."
+   ],
+   "svg": "assets/psbp__lettering__title_pore_shot_blur_primer_akkurat.svg",
+   "svg_source": "original_vector",
+   "svg_note": "Trích trực tiếp từ vector gốc hince_Pore_Shot_Blur_Primer_Extra_BX_fin.ai tr.5 (Pore Shot)",
+   "ink_tone": "color"
+  },
+  {
+   "id": "ai_blur_primer",
+   "text": "AI BLUR PRIMER",
+   "desc": "Chữ HOA display 1 dòng dùng font Akkurat Bold #E09F7C, đặt phía trên danh sách claim ở trang AI-blur.",
+   "asset": "assets/psbp__lettering__ai_blur_primer_akkurat.webp",
+   "variants": [],
+   "font_original": "Akkurat-Bold 105 px (xuất từ type layer)",
+   "recipe": "Be Vietnam Pro Bold 113.4 px viết hoa, tracking -20, #E09F7C.",
+   "ai_prompt": "n/a",
+   "when": "Visual thể hiện hiệu ứng AI-filter / làm mờ",
+   "dont": [
+    "Không dùng làm tên sản phẩm chính thức — đây là tên gọi thân mật (nickname)"
+   ],
+   "svg": "assets/psbp__lettering__ai_blur_primer_akkurat.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E09F7C), 9 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "badge_soft_oval",
+   "name": "Hình oval đánh số màu đất nung dịu",
+   "type": "badge",
+   "asset": "assets/psbp__element__badge_soft_oval.webp",
+   "desc": "Hình elip ngang tông đất nung (#D99774) có viền tỏa mềm rộng (hiệu ứng airbrush), số in nghiêng trắng căn giữa.",
+   "spec": "Asset 193×117 px ở 1000 → 226×137 px ở 1080; đặt chữ số Constantia Italic 70.2 px #FFFFFF căn giữa (asset gốc chưa có số).",
+   "when": "Tiêu đề Point 01 / 02 / 03",
+   "placement": "Bên trái cụm kicker + hashtag, căn giữa dọc theo hashtag",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tab_bar",
+   "name": "Thanh tab Point 01 02 03",
+   "type": "tab",
+   "asset": "assets/psbp__element__tab_bar_01_03.webp",
+   "desc": "Ba tab bằng nhau trải hết chiều ngang, bo tròn góc trên; tab đang chọn nền trắng kèm số nghiêng màu terracotta, các tab không chọn nền #F4EDE8 nhạt với số màu #DDCCC0 (asset hiển thị tab 01 đang chọn).",
+   "spec": "1000×100 trên bản 1000 → 1080×108; đặt sát mép dưới của phần nền đào phía trên sao cho tab trắng đang chọn nối liền với phần nền trắng bên dưới. Khi chọn tab 02/03, dựng bằng CSS: tab rộng 330 px, bo tròn đỉnh 20 px, trạng thái chọn #FFFFFF, chưa chọn #F4EDE8, số dùng font Constantia Italic 54 px.",
+   "when": "Đầu mỗi mục điểm nhấn (Point)",
+   "placement": "Toàn bề ngang, ngay phía trên tiêu đề point",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gradient_capsule",
+   "name": "Pill con nhộng chuyển sắc",
+   "type": "pill",
+   "asset": "assets/psbp__element__spec_gradient_capsule.webp",
+   "desc": "Viên nang bản rộng chuyển sắc terracotta theo chiều dọc kèm bóng đổ mềm, chứa 1–2 dòng chữ trắng in đậm.",
+   "spec": "912×106 px @1080 (x 0.082–0.926), bo góc 53 px, nền linear-gradient(180deg,#E2B59E 0%,#CB8563 85%), box-shadow 0 6px 14px rgba(150,95,70,.25); chữ Noto Sans Bold 37.8 px màu trắng căn giữa, giãn dòng 1.14",
+   "when": "Dòng gợi ý / chứng thực xã hội ở đầu ảnh hero",
+   "placement": "Phía trên cùng vùng hero, căn giữa",
+   "svg": "assets/psbp__element__spec_gradient_capsule.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "question_capsule",
+   "name": "Nút capsule câu hỏi màu trắng",
+   "type": "pill",
+   "asset": "assets/psbp__element__spec_question_capsule.webp",
+   "desc": "Viên nang trắng có bóng đổ mềm chứa câu hỏi khách hàng; phần nêu vấn đề (pain point) tô màu terracotta.",
+   "spec": "~910×90 px @1080, bo góc 45 px, nền #FFFFFF, box-shadow 0 4px 12px rgba(96,68,64,.18); chữ Noto Sans Medium 29.2 px #000000 + #D99774; xếp chồng 3 thanh cách nhau 50 px, lệch nhẹ so le theo trục x.",
+   "when": "Mở đầu nêu vấn đề trước khi đưa giải pháp",
+   "placement": "Căn giữa trên nền nâu dịu/hồng đào",
+   "svg": "assets/psbp__element__spec_question_capsule.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "image_card_header",
+   "name": "Thẻ ảnh kèm thanh tiêu đề màu cacao",
+   "type": "card",
+   "asset": "assets/psbp__element__spec_image_card_header.webp",
+   "desc": "Thẻ ảnh góc vuông có thanh tiêu đề màu nâu ca cao ở cạnh trên và nhãn 'SAU' màu tối ở góc dưới-phải.",
+   "spec": "Chiều rộng thẻ 866 px @1080 (x 0.099–0.901); thanh tiêu đề 79 px #755447, chữ Noto Sans Medium 35.6 px #F7F4F2 căn giữa; nhãn 'SAU' 133×57 px #56372B, Noto Sans SemiBold 29 px #F7F4F2.",
+   "when": "Ảnh trước/sau hoặc cận cảnh kết cấu",
+   "placement": "Xếp chồng dọc với khoảng cách 24 px",
+   "svg": "assets/psbp__element__spec_image_card_header.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "cocoa_band",
+   "name": "Dải màu cocoa",
+   "type": "shape",
+   "asset": "assets/psbp__element__spec_cocoa_band.webp",
+   "desc": "Khối phẳng toàn chiều rộng màu nâu ca cao với tiêu đề IN HOA trắng và ảnh cận da lồng vào.",
+   "spec": "Nền #866D5A (dải sáng hơn #A47D5E); tiêu đề chính Noto Sans Bold 97.1 px trắng + #FFE3CE; ảnh lồng 974×654 px, góc vuông; chú thích chân trang trắng 23.8 px.",
+   "when": "The main promise ('MỘT CHẠM')",
+   "placement": "Tràn viền toàn khung",
+   "svg": "assets/psbp__element__spec_cocoa_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "cream_smear",
+   "name": "Vệt kem / giọt kem",
+   "type": "texture",
+   "asset": "assets/psbp__texture__swatch_smear.webp",
+   "desc": "Vệt kem thạch màu cam đào nude (mép trái tán mềm) và một giọt kem tròn xoáy ốc, cả hai đều tách nền (Nukki).",
+   "spec": "Vệt smear 1024×819, dạng tròn 1024×1024; xoay vệt smear -15° đến -25° để quét chéo sau/trên thân chai; chỉ dùng trên nền sáng.",
+   "when": "Xung quanh thân chai, mô tả ưu điểm kết cấu",
+   "placement": "Phía sau nửa trên thân chai hoặc đặt nổi bên cạnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "peach_blur_ground",
+   "name": "Nền mờ sắc đào",
+   "type": "texture",
+   "asset": "assets/psbp__texture__peach_blur_ground.webp",
+   "desc": "Ảnh nền ánh sáng cam đào xóa phông (lấy từ Extra.jpg) — nền nhận diện đặc trưng của dòng.",
+   "spec": "1024×705, dùng background-size: cover (ảnh mềm nên phóng lớn không lộ rạn); thêm lớp phủ gần trắng tại vùng đặt chữ.",
+   "when": "Hero, SKU và thẻ sản phẩm",
+   "placement": "Tràn viền toàn khung",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_bottle",
+   "name": "Ảnh tách nền chai vòi nhấn",
+   "type": "card",
+   "asset": "assets/psbp__product__00_bottle_front.webp",
+   "desc": "Chai trụ tông màu da có nắp, in chữ logo hince + PORE-SHOT BLUR PRIMER màu cam đất; có kèm cả phiên bản có bóng đổ.",
+   "spec": "Tỷ lệ khung 0.242 (mặt trước) — dáng cao và mảnh: bố trí chiếm 0.40–0.55 chiều cao canvas; tuyệt đối không bóp méo.",
+   "when": "Mọi hình ảnh sản phẩm",
+   "placement": "Đặt thẳng đứng, căn giữa hoặc ở 1/3 bên trái",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_skin_ruler",
+   "name": "Thước 4 tông da tối giản (PORE-SHOT BLUR P)",
+   "type": "chart",
+   "asset": "assets/psbp__element__kit_skin_ruler.webp",
+   "svg": "assets/psbp__element__kit_skin_ruler.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thước đối chiếu 4 sắc độ da gọn sạch chuẩn Constantia lining-nums giúp khách chọn tông nền nhanh.",
+   "spec": "Nền trắng 96%, viền mảnh 1 px, không thừa đường kẻ.",
+   "when": "Hướng dẫn chọn tông da trên Feed, Story hoặc ảnh phụ sàn TMĐT",
+   "placement": "Nửa dưới bố cục ở lớp L3"
+  },
+  {
+   "id": "kit_frosted_3point",
+   "name": "Thẻ 3 chỉ số kính mờ (PORE-SHOT BLUR P)",
+   "type": "card",
+   "asset": "assets/psbp__element__kit_frosted_3point.webp",
+   "svg": "assets/psbp__element__kit_frosted_3point.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thẻ nền trắng kính mờ 01 · 02 · 03 học theo chuẩn detail page hince Hàn — trình bày độ che phủ, độ ẩm, độ bám.",
+   "spec": "Bo 18 px, số Constantia mảnh, vạch ngăn 0.9 px.",
+   "when": "Chân ảnh người mẫu hoặc ảnh cận lớp nền trên da",
+   "placement": "Chân bố cục 4:5 hoặc 1:1 ở lớp L2/L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "product_title",
+   "name": "Sản phẩm + vệt chất son + cụm tiêu đề xếp tầng",
+   "format": "9x16",
+   "ref": "refs/psbp__ref__product_title_page.webp",
+   "zones": [
+    {
+     "name": "hình ảnh sản phẩm (visual)",
+     "x": 0.0741,
+     "y": 0.05,
+     "w": 0.8593,
+     "h": 0.7292,
+     "px": [
+      80,
+      96,
+      928,
+      1400
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Thân chai kèm vệt kem trên nền hồng đào mờ"
+    },
+    {
+     "name": "logo",
+     "x": 0.7778,
+     "y": 0.0708,
+     "w": 0.1556,
+     "h": 0.025,
+     "px": [
+      840,
+      136,
+      168,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "logotype hince (bản gốc: góc trên phải; template tuân theo logo_placement của thương hiệu)",
+     "layer_note": "L4 đặt trên: product visual (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.0815,
+     "y": 0.75,
+     "w": 0.837,
+     "h": 0.0375,
+     "px": [
+      88,
+      1440,
+      904,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "title_akkurat",
+     "layer_note": "L3 đặt trên: product visual (L0)"
+    },
+    {
+     "name": "hashtag",
+     "x": 0.1704,
+     "y": 0.8083,
+     "w": 0.6519,
+     "h": 0.0417,
+     "px": [
+      184,
+      1552,
+      704,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "dòng hashtag 2 dòng"
+    },
+    {
+     "name": "thông tin phụ (meta)",
+     "x": 0.2667,
+     "y": 0.8708,
+     "w": 0.4556,
+     "h": 0.0167,
+     "px": [
+      288,
+      1672,
+      492,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Thông tin phụ sản phẩm"
+    }
+   ],
+   "rules": [
+    "Đo trên Description part 1, vùng y 1878–3631 (1000×1753).",
+    "Căn theo trục giữa",
+    "Nền chuyển mờ dần sang trắng ở phía dưới phần chữ."
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    913,
+    1600
+   ]
+  },
+  {
+   "id": "point_header",
+   "name": "Đầu mục Point (tab + số khung bầu dục + nhãn dẫn + hashtag)",
+   "format": "4x5",
+   "ref": "refs/psbp__ref__point_header_tabs_01.webp",
+   "zones": [
+    {
+     "name": "Thanh thẻ",
+     "x": 0.0,
+     "y": 0.0283,
+     "w": 1.0,
+     "h": 0.1226,
+     "px": [
+      0,
+      24,
+      1000,
+      104
+     ],
+     "grid_cols": "full bleed",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "tab_bar"
+    },
+    {
+     "name": "Chữ số trong khung bầu dục",
+     "x": 0.04,
+     "y": 0.3208,
+     "w": 0.218,
+     "h": 0.1509,
+     "px": [
+      40,
+      272,
+      218,
+      128
+     ],
+     "grid_cols": "col 1–3",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "badge_soft_oval + numeral"
+    },
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.274,
+     "y": 0.3208,
+     "w": 0.608,
+     "h": 0.0472,
+     "px": [
+      274,
+      272,
+      608,
+      40
+     ],
+     "grid_cols": "col 4–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng dẫn point IN HOA"
+    },
+    {
+     "name": "Hashtag",
+     "x": 0.258,
+     "y": 0.3774,
+     "w": 0.702,
+     "h": 0.0943,
+     "px": [
+      258,
+      320,
+      702,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Hashtag điểm nổi bật"
+    },
+    {
+     "name": "phụ (sub)",
+     "x": 0.102,
+     "y": 0.5283,
+     "w": 0.796,
+     "h": 0.1132,
+     "px": [
+      102,
+      448,
+      796,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả phụ point 2 dòng"
+    },
+    {
+     "name": "Tiêu đề chính 2 tông màu",
+     "x": 0.04,
+     "y": 0.6981,
+     "w": 0.92,
+     "h": 0.1415,
+     "px": [
+      40,
+      592,
+      920,
+      120
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề bằng chứng xã hội tùy chọn"
+    }
+   ],
+   "rules": [
+    "Đo trên Description part 1, vùng y 9150–10000 (1000×850).",
+    "Nền trắng bên dưới các tab, nền đào ở phía trên"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     848
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     808
+    ]
+   },
+   "ref_size": [
+    1000,
+    850
+   ]
+  },
+  {
+   "id": "cocoa_band_4x5",
+   "name": "Dải cam kết màu cacao",
+   "format": "4x5",
+   "ref": "refs/psbp__ref__brown_band_one_touch.webp",
+   "zones": [
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.1,
+     "y": 0.1185,
+     "w": 0.8,
+     "h": 0.0356,
+     "px": [
+      108,
+      160,
+      864,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng dẫn dải băng #FFE3CE"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.1222,
+     "y": 0.1659,
+     "w": 0.7556,
+     "h": 0.1541,
+     "px": [
+      132,
+      224,
+      816,
+      208
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề dải băng 2 dòng"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0444,
+     "y": 0.3733,
+     "w": 0.9111,
+     "h": 0.4741,
+     "px": [
+      48,
+      504,
+      984,
+      640
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh cận cảnh da kèm khung ngoặc lấy nét (focus brackets)"
+    },
+    {
+     "name": "Chú thích cuối trang",
+     "x": 0.1222,
+     "y": 0.8652,
+     "w": 0.7556,
+     "h": 0.0237,
+     "px": [
+      132,
+      1168,
+      816,
+      32
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "chú thích cuối trang màu trắng"
+    }
+   ],
+   "rules": [
+    "Đo trên Description part 1, vùng y 4435–5716 (1000×1281).",
+    "Flat #866D5A"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1281
+   ]
+  },
+  {
+   "id": "ai_blur_list",
+   "name": "Danh sách claim AI BLUR PRIMER",
+   "format": "9x16",
+   "ref": "refs/psbp__ref__ai_blur_primer_page.webp",
+   "zones": [
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.1333,
+     "y": 0.075,
+     "w": 0.7333,
+     "h": 0.0625,
+     "px": [
+      144,
+      144,
+      792,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Font Noto Sans Bold/Regular cỡ 43.2 px",
+     "layer_note": "L3 đặt trên: bottle (L2)"
+    },
+    {
+     "name": "Hiển thị",
+     "x": 0.1111,
+     "y": 0.1542,
+     "w": 0.7778,
+     "h": 0.0417,
+     "px": [
+      120,
+      296,
+      840,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ai_blur_primer lettering",
+     "layer_note": "L3 đặt trên: bottle (L2)"
+    },
+    {
+     "name": "Chai sản phẩm",
+     "x": 0.0,
+     "y": 0.0917,
+     "w": 0.8,
+     "h": 0.9083,
+     "px": [
+      0,
+      176,
+      864,
+      1744
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thân chai tràn mép trái (layer gốc x -392…796), làm mờ nét ở phần rìa"
+    },
+    {
+     "name": "Danh sách thông điệp",
+     "x": 0.5778,
+     "y": 0.3292,
+     "w": 0.3556,
+     "h": 0.6,
+     "px": [
+      624,
+      632,
+      384,
+      1152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "4 hàng: nhãn 2 dòng 30 px + đường kẻ + số lớn (placeholder 00%)",
+     "layer_note": "L3 đặt trên: bottle (L2)"
+    }
+   ],
+   "rules": [
+    "Đo trên part 1, vùng y 5713–7611.",
+    "Các con số là kết quả kiểm nghiệm — chỉ dùng làm dữ liệu giữ chỗ"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    843,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai vòi nhấn bề mặt lì tông màu da (#FDDBC6 / in Pantone 7514C), vòi trắng trong ảnh mở nắp; các giọt và vệt kem thạch đào.",
+  "model": "Gương mặt K-beauty trong trẻo tự nhiên, ảnh cận macro làn da (lỗ chân lông, mũi, má) kèm khung lấy nét mềm; MC/host Việt Nam trong thẻ đánh giá",
+  "background": "Ánh sáng hồng đào xóa phông, nền gần trắng, các dải màu nâu ca cao phẳng",
+  "light": "Ánh sáng khuếch tán mềm, rạng rỡ, hơi mờ ảo (như hiệu ứng filter làm mờ)",
+  "props": "Chỉ dùng vệt kem; không dùng hoa hay đạo cụ cứng"
+ },
+ "copy_voice": "VN ngắn, nhiều hashtag viết liền có dấu (#KemLótHiệuỨngAI), giọng chia sẻ thực tế 'một chạm, xóa mờ lỗ chân lông', so sánh với filter/app chỉnh ảnh. Từ EN giữ nguyên: AI Filter, Blur, Primer, Jelly. Số %, giờ, kết quả test chỉ dùng placeholder 00.00% / 00H.",
+ "do": [
+  "Giữ mọi nền màu peach-nude hoặc gần trắng; dùng texture peach blur cho ảnh hero.",
+  "Hiển thị lọ sản phẩm thẳng đứng và kích thước lớn (do dáng lọ mảnh).",
+  "Ghép lọ sản phẩm cùng một vệt kem.",
+  "Mở đầu mỗi phần công dụng bằng thanh tab + số khung oval + hashtag.",
+  "Dùng Noto Sans cho toàn bộ chữ tiếng Việt; chỉ dùng Akkurat qua các file PNG sẵn có"
+ ],
+ "dont": [
+  "Dùng font Akkurat (không hỗ trợ tiếng Việt) cho văn bản tiếng Việt",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Dùng nền tông lạnh/xám hoặc màu cam bão hòa cao",
+  "Không đặt chữ màu đất nung trên vùng ánh cam đào đậm nhất (#F2BA99) — độ tương phản quá thấp",
+  "Dùng nội dung bảng so sánh tiếng Hàn trong thiết kế VN"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/psbp__ref__hero_recommended_by_mc.webp",
+   "shows": "hero: gradient capsule, 2-line headline, #KemLótMờLỗChânLông, 2 testimonial cards with terracotta title bars"
+  },
+  {
+   "file": "refs/psbp__ref__product_title_page.webp",
+   "shows": "Chai sản phẩm và vệt kem trên nền đào mờ, tiêu đề font Akkurat, dòng hashtag và thông số"
+  },
+  {
+   "file": "refs/psbp__ref__question_pills.webp",
+   "shows": "3 khung pill câu hỏi màu trắng trên ảnh tông nâu dịu"
+  },
+  {
+   "file": "refs/psbp__ref__brown_band_one_touch.webp",
+   "shows": "cocoa band: MỘT CHẠM headline, skin close-up with focus brackets"
+  },
+  {
+   "file": "refs/psbp__ref__ai_blur_primer_page.webp",
+   "shows": "Ảnh trưng bày AI BLUR PRIMER + danh sách claim + chai sản phẩm cắt cúp"
+  },
+  {
+   "file": "refs/psbp__ref__point_header_tabs_01.webp",
+   "shows": "tab bar 01–03, oval numeral, kicker + #KemLótHiệuỨngAI, 2-tone headline"
+  },
+  {
+   "file": "refs/psbp__ref__before_after_cards.webp",
+   "shows": "Các thẻ ảnh có thanh tiêu đề #755447 và nhãn 'SAU'"
+  },
+  {
+   "file": "refs/psbp__ref__point_header_02_texture.webp",
+   "shows": "point 02 #ChấtThạchMờMịn, arm swatch with dark/terracotta labels"
+  },
+  {
+   "file": "refs/psbp__ref__vegan_tests.webp",
+   "shows": "Thuần chay & Dịu nhẹ serif title, circular test badges"
+  },
+  {
+   "file": "refs/psbp__ref__how_to_steps.webp",
+   "shows": "HƯỚNG DẪN SỬ DỤNG, BƯỚC 1–4 steps, Pore Primer highlighted"
+  },
+  {
+   "file": "refs/psbp__ref__short_ver_01.webp",
+   "shows": "Thẻ bản rút gọn tỷ lệ 1:1"
+  },
+  {
+   "file": "refs/psbp__ref__sku_square.webp",
+   "shows": "SKU tỉ lệ 1:1 kèm dải chân trang màu hồng rose"
+  },
+  {
+   "file": "refs/psbp__ref__usp_swatch_arm.webp",
+   "shows": "Swatch trên tay: mẫu nội bộ vs ảnh chụp Pore-Shot"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout point_header",
+    "element tab_bar",
+    "element badge_soft_oval",
+    "element image_card_header",
+    "texture peach_blur_ground",
+    "element cream_smear",
+    "element product_bottle",
+    "type point kicker / point hashtag / point sub / image card header / footnote",
+    "brand logo color"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout product_title",
+    "lettering pore_shot_serif",
+    "texture peach_blur_ground",
+    "element cream_smear",
+    "element product_bottle (laid diagonally: footprint 675 px wide, the slim bottle cannot reach 320 px upright)",
+    "type hashtag line / product meta",
+    "brand logo color"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Is the serif 'Pore Shot' lettering (Extra_7514C) cleared for VN social, or only for packaging (Extra_BX_fin)? No VN layout uses it.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Kepler Italic (numerals) and Akkurat (EN titles) are not in the kit: confirm Constantia Italic / Be Vietnam Pro Bold as substitutes.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Claims in the Description (55 %/30 % pore improvement, 24H, 100 % satisfaction, 706 người, Probe-M clinical) - which may appear in social posts, with which footnote?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Testimonial hosts/MCs (Chae Rin, Show Genie) - can their photos and names be reused outside the Description?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "'Thuần chay & Dịu nhẹ' certification: confirm wording allowed in ads.",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Pore-Shot Blur Primer): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Peach-nude soft-focus ground: a blurred peach glow (#F2BA99 → #FEEDE3) fading to near-white #F9F4F1 / #FFFEFD;.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #CB8563 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Pore-Shot Blur Primer): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Pore-Shot Blur Primer): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Pore-Shot Blur Primer): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

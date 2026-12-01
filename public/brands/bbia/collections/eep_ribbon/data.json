@@ -1,0 +1,497 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "eep_ribbon",
+ "name": "Ribbon Edition",
+ "product_type": "eye palette",
+ "use_when": "Thiết kế cho BBIA Essential Eye Palette màu 01 Your Mauve hoặc 02 Your Peach (Ribbon Edition); dùng hệ thống của line eep, unit này chỉ thêm dấu hiệu nơ/ruy băng.",
+ "aliases": [
+  "Ribbon Edition",
+  "ribbon",
+  "BBIA Ribbon Edition",
+  "Essential Eye Palette Ribbon Edition",
+  "bảng mắt nơ BBIA",
+  "phấn mắt nơ",
+  "ribbon palette",
+  "리본 에디션",
+  "01",
+  "Your Mauve",
+  "01 Your Mauve",
+  "02",
+  "Your Peach",
+  "02 Your Peach",
+  "Blanc",
+  "Blush",
+  "Ruffle",
+  "Suede",
+  "Sha",
+  "Tulle",
+  "Toe Shoes",
+  "Velvet",
+  "Pleats",
+  "Warmer",
+  "Chiffon",
+  "Rose",
+  "Frill",
+  "Leotard",
+  "Tutu",
+  "Shirring",
+  "Flat",
+  "Warm up",
+  "Jubiler",
+  "French"
+ ],
+ "applies_to_lines": [
+  "eep"
+ ],
+ "shades": [
+  {
+   "line": "eep",
+   "code": "01",
+   "name": "Your Mauve",
+   "hex": "#F0D7D6",
+   "hex_from": "research/BBIA/bbia_essential_eye_palette/facts.json shades[01]"
+  },
+  {
+   "line": "eep",
+   "code": "02",
+   "name": "Your Peach",
+   "hex": "#E8B7AE",
+   "hex_from": "research/BBIA/bbia_essential_eye_palette/facts.json shades[02]"
+  }
+ ],
+ "story": "Ribbon Edition là tên catalog của hai màu 01 Your Mauve và 02 Your Peach. Không có file thiết kế riêng: trang VN 2025 của line kể cả hai màu bằng đúng hệ thống eep; dấu hiệu riêng duy nhất là chiếc nơ — in nổi trên ô phấn, trên huy hiệu hồng ở thanh tên màu, và tên ô theo chủ đề ba lê/ruy băng.",
+ "mood_keywords": [
+  "Ruy băng",
+  "Balletcore",
+  "Nơ ruy băng",
+  "hồng phấn",
+  "tím mauve dịu",
+  "Hồng đào"
+ ],
+ "signature": [
+  "Dùng nguyên diện mạo dòng eep (lettering serif đen, nền hồng phấn, pill viên nhộng viền 1 px, bảng phấn chụp chính diện căn giữa) — đọc lines/eep trước.",
+  "Dấu hiệu nơ: badge viên nang màu hồng #E69DB0 gắn hình nơ trắng ở đầu bên phải của pill tên màu '01 / YOUR MAUVE'.",
+  "Họa tiết nơ dập nổi trên các ô phấn (2 nơ trên ô 2, 1 nơ trên ô 7 và ô 10) — luôn dùng ảnh tách nền (Nukki) thật của bảng phấn, không tự vẽ nơ lên sản phẩm khác.",
+  "Tên các ô phấn chủ đề ballet/ruy băng dùng font Univers Extended: 01 Blanc, Blush, Ruffle, Suede, Sha, Tulle, Toe Shoes, Velvet, Pleats, Warmer; 02 Chiffon, Rose, Frill, Leotard, Tutu, Shirring, Flat, Warm up, Jubiler, French."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Essential_Eye_Palette_Description_VIE_VN_2025_fa6ce0",
+   "what": "Shade blocks 01/02: bow badge in the capsule, pan names, sub-headlines; no edition-only page exists"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Essential Eye Palette/Nukki",
+   "what": "Cut-outs named '__bbia-ribbon-edition__' for 01 and 02"
+  },
+  {
+   "file": "research/BBIA/bbia_essential_eye_palette/facts.json",
+   "what": "Collection 'Ribbon Edition' = 01 Your Mauve, 02 Your Peach"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#E69DB0",
+   "from": "fa6ce0 / 03 포인트 3 / 01 / 눈발색 / 1호 / 호수명 (run 2) + bow badge (export 085)",
+   "use": "Nền huy hiệu nơ, đường nhấn"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F0D7D6",
+   "from": "facts.json 01 Your Mauve",
+   "use": "Điểm nhấn 01, chấm swatch"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E8B7AE",
+   "from": "facts.json 02 Your Peach",
+   "use": "Màu nhấn 02, chấm swatch"
+  },
+  {
+   "role": "chữ",
+   "hex": "#111111",
+   "from": "fa6ce0 / 03 포인트 3 / 02 / 눈발색 / 01 / TT",
+   "use": "chữ và viền pill"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5DCE2",
+   "from": "fa6ce0 preview.jpg (20,1700)",
+   "use": "Phần nền sàn của bài feed / story"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Nhãn viên thuốc (màu sắc)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "inside the outlined capsule with the bow badge",
+   "sample": "your peach",
+   "from": "fa6ce0 / 03 포인트 3 / 02 / 눈발색 / 01 / TT (40 px @1000)"
+  },
+  {
+   "role": "Tiêu đề phụ của màu",
+   "font_original": "Pretendard-Light + Pretendard-SemiBold #E69DB0",
+   "font_kit": "Be Vietnam Pro Light; Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.49,
+   "case": "sentence",
+   "color": "#111111",
+   "effects": "line 2 #E69DB0",
+   "sample": "Gam màu đào nhẹ nhàng, bắt sáng trong trẻo\nBảng màu đào ấm trong trẻo",
+   "from": "fa6ce0 / 03 포인트 3 / 02 / 눈발색 / 1호 / 호수명 (35 px @1000)"
+  },
+  {
+   "role": "Tên ô phấn",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.7,
+   "tracking": -25,
+   "leading": 1.07,
+   "case": "title",
+   "color": "#000000",
+   "effects": "white on dark pans",
+   "sample": "Toe Shoes",
+   "from": "fa6ce0 / 03 포인트 3 / 01 / 눈발색 / 개별발색 / 07 (26.6 px @1000)"
+  },
+  {
+   "role": "Mã + tên màu (nhãn line-up)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.43,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "none",
+   "sample": "01. YOUR mauve",
+   "from": "fa6ce0 / 02 홋수별 / 그룹 2 복사 / 07 (35 px @1000)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "essential_eye_palette_black",
+   "text": "Essential Eye Palette",
+   "desc": "Sử dụng lettering của dòng sản phẩm (không có lettering riêng cho edition).",
+   "asset": null,
+   "font_original": "against-Regular",
+   "recipe": "Sử dụng ../../lines/eep/assets/eep__lettering__essential_eye_palette_black.png (đơn vị line); các template tại đây chỉ dùng chung file do lead sao chép khi cần — đơn vị này không xuất kèm file riêng để tránh trùng lặp logotype.",
+   "ai_prompt": "see lines/eep",
+   "when": "Title",
+   "dont": [
+    "Không dùng lettering 'Ribbon Edition' (không có trong file gốc); nếu cần nhãn tên, hãy gõ một dòng chữ HOA bằng font Univers Extended Bold."
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "bow_badge",
+   "name": "Huy hiệu nơ hồng",
+   "type": "badge",
+   "asset": "assets/eep_ribbon__element__badge_ribbon_pink.webp",
+   "desc": "Nhãn viên nang màu hồng #E69DB0 kèm nơ trắng — dấu nhận diện phiên bản.",
+   "spec": "@1080: 112×46; đặt ở đầu bên phải viên nang mã màu, cách mép 20 px",
+   "when": "Mọi tag màu dạng viên thuốc của 01/02; có thể đặt độc lập cạnh tên màu",
+   "placement": "Căn giữa theo chiều dọc trong khung capsule",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bow_pan",
+   "name": "Khay phấn dập nổi hình nơ",
+   "type": "texture",
+   "asset": "assets/eep_ribbon__texture__pan_bow_emboss_01.webp",
+   "desc": "Ảnh cận ô phấn số 2 của bảng 01 Your Mauve với hai hình nơ dập nổi (tách từ ảnh Nukki).",
+   "spec": "Cắt 200×214; dùng làm khung ảnh chi tiết vuông với viền 1 px #111111 và bo góc 12 px.",
+   "when": "Chú thích chi tiết họa tiết ruy băng",
+   "placement": "Bên cạnh hoặc phía dưới bảng phấn",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "eyelid_swatch",
+   "name": "Cụm dải swatch bầu mắt 01/02",
+   "type": "texture",
+   "asset": "assets/eep_ribbon__texture__eyelid_swatch_02_your_peach.webp",
+   "desc": "Bảng swatch 10 ô trên da cho từng màu (file 01 và 02).",
+   "spec": "899×465 @1000",
+   "when": "Chi tiết trang trí bên dưới hộp nội dung story",
+   "placement": "Tràn viền toàn khung",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ 8 ô phấn mắt tối giản (RIBBON EDITION)",
+   "type": "frame",
+   "asset": "assets/eep_ribbon__element__kit_pan_grid.webp",
+   "svg": "assets/eep_ribbon__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ 8 ô màu đánh số mảnh 0.8 px trình bày công thức phối màu mắt gọn sạch.",
+   "spec": "Nền trắng thoáng, màu ô lấy từ bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) hoặc ảnh phụ sàn",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã bảng màu (RIBBON EDITION)",
+   "type": "bar",
+   "asset": "assets/eep_ribbon__element__kit_shade_index_bar.webp",
+   "svg": "assets/eep_ribbon__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn Swiss 1.2 px kèm viên swatch 45° đọc nhanh trên di động.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chân ảnh bảng phấn mắt trên sàn và social",
+   "placement": "Phần dưới bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "feed_duo",
+   "name": "Feed: hai màu Ribbon",
+   "format": "4x5",
+   "ref": "refs/eep_ribbon__ref__lineup_bow_pans.webp",
+   "zones": [
+    {
+     "name": "bảng màu 01",
+     "x": 0.2556,
+     "y": 0.0,
+     "w": 0.4889,
+     "h": 0.16,
+     "px": [
+      276,
+      0,
+      528,
+      216
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng mắt 01 Your Mauve (phần dưới)"
+    },
+    {
+     "name": "nhãn",
+     "x": 0.3333,
+     "y": 0.2015,
+     "w": 0.3333,
+     "h": 0.0296,
+     "px": [
+      360,
+      272,
+      360,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "01. YOUR MAUVE"
+    },
+    {
+     "name": "Bảng màu 02",
+     "x": 0.2556,
+     "y": 0.3378,
+     "w": 0.4889,
+     "h": 0.2133,
+     "px": [
+      276,
+      456,
+      528,
+      288
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng mắt 02 Your Peach"
+    },
+    {
+     "name": "nhãn 02",
+     "x": 0.3333,
+     "y": 0.5926,
+     "w": 0.3333,
+     "h": 0.0296,
+     "px": [
+      360,
+      800,
+      360,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "02. YOUR PEACH"
+    },
+    {
+     "name": "Bảng màu 03",
+     "x": 0.2556,
+     "y": 0.7289,
+     "w": 0.4889,
+     "h": 0.2015,
+     "px": [
+      276,
+      984,
+      528,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng mắt 03 Your Hearting"
+    },
+    {
+     "name": "Nhãn 03",
+     "x": 0.2963,
+     "y": 0.9719,
+     "w": 0.4259,
+     "h": 0.0281,
+     "px": [
+      320,
+      1312,
+      460,
+      38
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "03. YOUR HEARTING"
+    }
+   ],
+   "rules": [
+    "Giữ nguyên thứ tự và khoảng cách giống phần COLOR LINE UP của dòng sản phẩm",
+    "Huy hiệu nơ chỉ xuất hiện một lần cho mỗi màu"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1100
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki 01/02 góc chính diện (thấy rõ họa tiết nơ dập nổi)",
+  "model": "Giống line eep",
+  "background": "trắng → hồng phấn",
+  "light": "Ánh sáng dịu, đều",
+  "props": "Không có ruy băng thật trong file nguồn — không tự thêm ruy băng lụa"
+ },
+ "copy_voice": "Theo phong cách eep; tên màu VIẾT HOA trong nhãn pill ('01 / YOUR MAUVE'), sub-headline 2 dòng với dòng thứ 2 dùng màu hồng SemiBold.",
+ "do": [
+  "Tham chiếu mục lines/eep cho mọi quy tắc chưa được liệt kê tại đây.",
+  "Hiển thị rõ các ô phấn dập nổi hình nơ thật.",
+  "Chỉ dùng huy hiệu chiếc nơ (bow badge) cho màu 01/02"
+ ],
+ "dont": [
+  "Không tự tạo logotype Ribbon Edition, phụ kiện ruy-băng lụa hay họa tiết nơ",
+  "Không dùng huy hiệu trái tim hoặc khay phấn hình tim (chỉ dành cho 03 Hearting Edition)"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/eep_ribbon__ref__shade_01_pill_pan_names.webp",
+   "shows": "Khung capsule màu kèm huy hiệu nơ, tiêu đề phụ và lưới tên ô phấn phong cách ballet"
+  },
+  {
+   "file": "refs/eep_ribbon__ref__lineup_bow_pans.webp",
+   "shows": "Line-up bảng mắt 01/02 với ô phấn dập nổi hình nơ và nhãn chữ IN HOA"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "products 01 + 02",
+    "element bow_badge",
+    "eep capsule pill"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "product 02",
+    "element bow_badge",
+    "element bow_pan",
+    "element eyelid_swatch 02"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "No edition-only design files exist (no KV, banner or lettering 'Ribbon Edition') — is the edition shown anywhere else (Shopee banner, GWP)?",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Should 'Ribbon Edition' be written on designs at all, or only used as a catalog name?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Ribbon Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Giữ nguyên look của line eep (lettering serif đen, nền hồng phấn, nút pill viên nang viền 1 px, căn giữa.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #E69DB0 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Ribbon Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Ribbon Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Ribbon Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

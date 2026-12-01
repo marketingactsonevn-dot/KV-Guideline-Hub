@@ -1,0 +1,40 @@
+---
+import BrandShell from '../../components/BrandShell.svelte';
+import HubLayout from '../../layouts/HubLayout.astro';
+import { BRANDS, BRAND_LIST, withBase } from '../../lib/brands';
+import { buildFlatOrder, loadBrandFormats, loadBrandIndex, loadUIDict } from '../../lib/brands.server';
+import type { BrandIndex, BrandSlug } from '../../lib/types';
+
+export function getStaticPaths() {
+  return BRAND_LIST.map(b => ({ params: { brand: b.slug } }));
+}
+
+const brandSlug = Astro.params.brand as BrandSlug;
+const brand = BRANDS[brandSlug];
+const idx = loadBrandIndex(brandSlug);
+const allIndexes: Record<BrandSlug, BrandIndex> = {
+  hince: loadBrandIndex('hince'),
+  bbia: loadBrandIndex('bbia'),
+};
+const fmt = loadBrandFormats(brandSlug);
+const uiDict = loadUIDict(brandSlug);
+const flatOrder = buildFlatOrder(brandSlug, idx);
+---
+<HubLayout
+  title={`${brand.name} · AI Agent Protocol | KV.ARCHIVE`}
+  description={`Machine-readable AI Agent endpoints, live 1:1 find.py query tester, and offline Kit v4 for ${brand.name}.`}
+  {brandSlug}
+>
+  <BrandShell
+    client:load
+    {brandSlug}
+    pageKind="ai-guide"
+    activeId="ai-guide"
+    basePath={withBase('')}
+    {uiDict}
+    {idx}
+    {allIndexes}
+    {fmt}
+    {flatOrder}
+  />
+</HubLayout>

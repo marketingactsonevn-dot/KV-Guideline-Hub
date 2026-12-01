@@ -1,0 +1,1627 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "rgt",
+ "name": "hince Raw Glow Gel Tint",
+ "product_type": "lip tint",
+ "catalog": "hince/hince_raw_glow_gel_tint",
+ "use_when": "Thiết kế ảnh/video cho hince Raw Glow Gel Tint (son gel tint, ống thường): hệ thống chung của dòng; màu thuộc một collection thì đọc thêm COLLECTION.md mà find.py chỉ.",
+ "aliases": [
+  "Raw Glow Gel Tint",
+  "raw glow",
+  "rawglow",
+  "RAW GLOW GEL TINT",
+  "son gel tint hince",
+  "로 글로우 젤 틴트",
+  "로글로우",
+  "gel tint",
+  "R001",
+  "R002",
+  "R003",
+  "R004",
+  "R005",
+  "R006",
+  "R007",
+  "R008",
+  "R009",
+  "R010",
+  "R011",
+  "R012",
+  "R013",
+  "R014",
+  "R015",
+  "R016",
+  "R017",
+  "R026",
+  "R027",
+  "R031",
+  "R032",
+  "R033",
+  "R037",
+  "R038",
+  "Bare",
+  "Raw Rose",
+  "Rawpricot",
+  "Fever",
+  "Hibiscus",
+  "Raw Grape",
+  "Chill"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "R001",
+   "name": "Bare",
+   "hex": "#C86D5F",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)"
+  },
+  {
+   "code": "R002",
+   "name": "Raw Rose",
+   "hex": "#C04647",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)"
+  },
+  {
+   "code": "R003",
+   "name": "Rawpricot",
+   "hex": "#ED5848",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)"
+  },
+  {
+   "code": "R004",
+   "name": "Fever",
+   "hex": "#CC2939",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)"
+  },
+  {
+   "code": "R005",
+   "name": "Hibiscus",
+   "hex": "#E22A51",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)"
+  },
+  {
+   "code": "R006",
+   "name": "Raw Grape",
+   "hex": "#A84258",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)"
+  },
+  {
+   "code": "R007",
+   "name": "Chill",
+   "hex": "#A32B43",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)"
+  }
+ ],
+ "shades_note": "The line has 25 shades in 6 collections (facts.json). Only the 24' S/S launch shades are listed here; each collection folder lists its own shades. Shade code is written two ways: 'R002' (SKU images, color chart tiles) and '02' (Description shade rows, look labels, Mini).",
+ "story": "Raw Glow Gel Tint là son gel tint của hince lấy cảm hứng từ vẻ lấp lánh của nguyên liệu thô: chất gel trong như thạch, tạo hiệu ứng môi căng bóng tự nhiên (Raw-Glow Finish) và lên màu rõ hơn qua từng lớp. Ngôn ngữ thiết kế của dòng là chữ RAW GLOW dạng thạch bóng (jelly) vẽ tay, nền hồng phấn nhạt, serif Constantia cho tiêu đề và ảnh macro môi bóng ướt.",
+ "mood_keywords": [
+  "Trong mọng kiểu thạch",
+  "bóng mượt",
+  "mộc mạc, tự nhiên",
+  "trong mờ",
+  "Cận cảnh môi căng bóng",
+  "hồng phấn",
+  "font serif nét mềm",
+  "Khoảng trắng thoáng sạch"
+ ],
+ "signature": [
+  "Chữ vẽ RAW GLOW dạng chữ thạch bóng (nét phồng bo tròn, viền sáng trắng ở cạnh trên mỗi nét, đổ bóng trong dịu, không viền ngoài) — luôn dùng file PNG gốc, mỗi bộ sưu tập một màu; căn giữa, thường chiếm 0.80–0.90 chiều rộng khung",
+  "Hệ thống hồng phấn: gradient đầu trang #F1BFC7 -> #FCF8F9, tiêu đề hồng rose #DC97A3, chữ #484848; tuyệt đối không dùng hồng gắt ngoài màu shade",
+  "Constantia là giọng điệu chủ đạo của dòng: tiêu đề EN/VN dùng Constantia Regular hoặc Italic (70.2 px@1080, tracking -25), tên màu dùng Constantia (IN HOA ở hàng Description, viết hoa chữ cái đầu ở ảnh SKU); chữ sans (Akkurat/KintoSans) chỉ dùng cho chữ nhỏ.",
+  "Pill thạch bóng 'POINT n' (nền #F5D1D7, bóng hồng rose #D07E8C, phát sáng trong màu trắng, vát nổi bevel) đặt phía trên mỗi tiêu đề mục công dụng.",
+  "Nhãn màu: thẻ hoặc dải màu shade có vân vệt son tint thật + chữ Constantia trắng (mã nhỏ, tên lớn) + ảnh macro môi đặt bên cạnh hoặc phía trên.",
+  "Sản phẩm trưng bày theo cặp: lọ đóng nắp + lọ mở nắp lộ đầu cọ gel, vỏ nhám mờ tông nude có nhãn quấn 'hince' theo màu shade, đổ bóng xám dịu",
+  "Ảnh macro môi bóng (bắt sáng ướt, nền da hồng dịu) kết hợp các viên thạch cầu 3D của từng màu làm chấm nhận diện màu."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e",
+   "what": "Long Description VN (2000-wide artboards 01-07): page system, all type roles, pills, gradients, coat bar, how-to-use bar, packaging block; exports 014 lettering, 044 coat bar, 063 progress bar, 096-137 shade rows"
+  },
+  {
+   "file": "research/_psd/hince/_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79",
+   "what": "8 square main images 800x800 (VN): hero lettering on model, product title page, color chart grid, POINT pages, axis chart"
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_SKU_A_nh_Chi_nh_800x800_868cd0",
+   "what": "English version of the 8 main images (same layout)"
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_SKU_02_800x800_ee8b3d",
+   "what": "R007 Chill SKU image: geometry of the shade SKU layout (photo 75% + shade band 25% + Constantia label + nukki pair)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_01_fixed.jpg ... _07.jpg",
+   "what": "flattened Long pages (1200 wide = 0.6 of artboard) used for refs and keyed pill crops"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki/",
+   "what": "product cut-outs 3000x3000 (closed + open pair) and per-shade sphere / smear textures"
+  },
+  {
+   "file": "research/_psd/hince/el_Tint_Description_VIE_26_27_RosePresso_Long_ver_VN_Rose_Espresso_1_2_88a211",
+   "what": "coral RAW GLOW lettering variant (layer '로 글로우 그래픽 pink 196U_2', export 041)"
+  },
+  {
+   "file": "research/_psd/hince/y_Soap_Collection_Description_VIE_16_17_Milky_Soap_VN_Milky_Soap_1_2_3_71a62f",
+   "what": "light-pink RAW GLOW lettering variant (layer '로 글로우 그래픽 pink 196U_2', export 125)"
+  },
+  {
+   "file": "research/_psd/hince/_Tint_Blue_Dive_Collection_Description_VIE_08_09_10_BlueDive_RawGel_01_324790",
+   "what": "lavender RAW GLOW lettering, flattened in Background (keyed crop from preview)"
+  },
+  {
+   "file": "research/_psd/hince/nt_ON_MUTE_Collection_Description_VIE_31_33_ON_MUTE_VN_ON_MUTE_02_Full_1c46cd",
+   "what": "ON MUTE re-uses the rose 아트웍 53.psb lettering (seen in preview at [80,112,921,271])"
+  },
+  {
+   "file": "research/hince/hince_raw_glow_gel_tint/facts.json",
+   "what": "catalog: collections, shade codes, names, hex, 4ml"
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#DC97A3",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 한끗 / RAW GLOW (Constantia-Bold) and 03 / 하우투 / HOW TO USE",
+   "use": "signature rose for titles, VN headlines, 'Sau', LƯU Ý, section accents"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DFA0AB",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 한끗 / The New Glow ('New Glow' run) and 03 / 빌더블 (KintoSans-Bold run)",
+   "use": "Từ nhấn in đậm trong chữ nội dung xám"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EDB0B9",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 2 / T ('đôi môi căng mọng' run)",
+   "use": "Từ nhấn mạnh trong ảnh chính vuông"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1BFC7",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / 사각형 19 복사 4 (gradient start)",
+   "use": "Đỉnh gradient trang, mảng nền hồng toàn phần, nền sơ đồ lớp phủ"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCF8F9",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / 사각형 19 복사 4 (gradient end)",
+   "use": "thân trang nền gần trắng"
+  },
+  {
+   "role": "nền",
+   "hex": "#FBF7F9",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / 사각형 19 복사 5",
+   "use": "Nền thân trang phẳng bên dưới dải gradient"
+  },
+  {
+   "role": "nền",
+   "hex": "#F3EFF0",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 한끗 / 사각형 23 복사 5 and 03 / 하우투 / 사각형 25",
+   "use": "panel hồng xám nhạt, rãnh thanh tiến trình"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F5D1D7",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / 사각형 516 복사",
+   "use": "Màu nền nhãn viên thuốc jelly POINT"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#D07E8C",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / 사각형 516 복사 (DropShadow)",
+   "use": "bóng đổ pill, bóng hồng dịu"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#E38897",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 01 / 가격 / 사각형 20",
+   "use": "Màu nền phẳng cho thẻ pill NEW"
+  },
+  {
+   "role": "chữ",
+   "hex": "#484848",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / RAW GLOW Điều gì tạo nên sự khác biệt?",
+   "use": "chữ chính và tiêu đề màu xám"
+  },
+  {
+   "role": "chữ",
+   "hex": "#535351",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 2 / T",
+   "use": "Chữ nội dung trong ảnh vuông"
+  },
+  {
+   "role": "chữ",
+   "hex": "#555555",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 07 / nt",
+   "use": "notes / LƯU Ý body"
+  },
+  {
+   "role": "chữ",
+   "hex": "#393939",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 06 / 선릿 / LIP | 02 RAW ROSE",
+   "use": "nhãn sản phẩm của look"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D84740",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 2 엠비언트 / WARM BEST",
+   "use": "Chữ trên huy hiệu WARM BEST"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#CD5164",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 3 레어 모먼트 복사 / COOL BEST",
+   "use": "Chữ trên huy hiệu COOL BEST"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A65A67",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 05 / 개선 / 속보습 / 18.24%",
+   "use": "Chữ số cỡ lớn (Constantia-Bold); kết quả kiểm nghiệm chỉ xuất hiện trên trang chính thức, không dùng trong mẫu thử"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#93BAC6",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 03 / 하우투 / Lớp phủ",
+   "use": "Màu tông lạnh duy nhất: 'coating layer' trong sơ đồ mặt cắt môi"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F6A69E",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 03 / 빌더블 / 그룹 15 (1 lớp segment)",
+   "use": "Thanh độ phủ lớp 1"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F28E87",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 03 / 빌더블 / 그룹 15 (2 lớp segment)",
+   "use": "Thanh độ phủ lớp 2"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E04F4D",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 03 / 빌더블 / 그룹 15 (3 lớp segment)",
+   "use": "Thanh độ phủ lớp 3"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Đầu trang hồng phấn (powder pink)",
+   "stops": [
+    [
+     "#F1BFC7",
+     0
+    ],
+    [
+     "#FCF8F9",
+     77
+    ]
+   ],
+   "angle": 180,
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / 사각형 19 복사 4 (Photoshop a-90, stops 0 / 3137 of 4096)"
+  },
+  {
+   "name": "Màu tô thanh tiến trình",
+   "stops": [
+    [
+     "#DB96A2",
+     100
+    ],
+    [
+     "#DB96A2",
+     0
+    ]
+   ],
+   "angle": 270,
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 03 / 하우투 / 사각형 25 복사 (single colour fading to transparent, a180) on track 사각형 25 #F3EFF0 with InnerShadow #DC97A2 20% d10 s9"
+  },
+  {
+   "name": "Thanh mặt cắt hướng dẫn (how-to)",
+   "stops": [
+    [
+     "#E7A8B2",
+     0
+    ],
+    [
+     "#F1BFC7",
+     16
+    ],
+    [
+     "#F1BFC7",
+     100
+    ]
+   ],
+   "angle": 0,
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 03 / 하우투 / 사각형 24 복사 10"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề dòng sản phẩm (display tiếng Anh)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 97.2,
+   "tracking": -25,
+   "leading": 0.94,
+   "case": "upper",
+   "color": "#DC97A3",
+   "effects": "none",
+   "sample": "RAW GLOW",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 한끗 / RAW GLOW"
+  },
+  {
+   "role": "Tiêu đề trang (EN) + câu hỏi tiếng Việt",
+   "font_original": "Constantia (title) + Merriweather-Regular (VN line)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 108,
+   "tracking": -25,
+   "leading": 0.7,
+   "case": "upper",
+   "color": "#484848",
+   "effects": "none; VN line below at 54 px tracking -25 leading 1.4",
+   "sample": "RAW GLOW / Điều gì tạo nên sự khác biệt?",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / RAW GLOW Điều gì tạo nên sự khác biệt?"
+  },
+  {
+   "role": "Tiêu đề mục (tiếng Anh)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -25,
+   "leading": 1.31,
+   "case": "upper",
+   "color": "#DC97A3",
+   "effects": "none (also #484848 for COLOR CHART)",
+   "sample": "HOW TO USE",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 03 / 하우투 / HOW TO USE"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (serif nghiêng)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 67.5,
+   "tracking": -20,
+   "leading": 1.22,
+   "case": "sentence",
+   "color": "#DC97A3",
+   "effects": "none; white when on a photo (54 px, tracking -20, leading 1.07)",
+   "sample": "Màu sắc tuyệt đẹp & sống động",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 5 / Màu sắc tuyệt đẹp & sống động"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (sans-serif in hoa)",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 67.8,
+   "tracking": -25,
+   "leading": 1.27,
+   "case": "upper",
+   "color": "#DC97A3",
+   "effects": "none; white 59.4 px on photo pages",
+   "sample": "Màu đậm và căng đều / trong mỗi lớp son",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 03 / 포인트2 / Màu đậm và căng đều trong mỗi lớp son"
+  },
+  {
+   "role": "Phụ đề tiếng Việt (serif, phía trên tiêu đề viết hoa)",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 57.3,
+   "tracking": -25,
+   "leading": 1.55,
+   "case": "sentence",
+   "color": "#DC97A3",
+   "effects": "none",
+   "sample": "Màu sắc nhẹ nhàng & sống động",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 03 / 포인트2 / Màu sắc nhẹ nhàng & sống động"
+  },
+  {
+   "role": "Tagline tiếng Anh phía trên tiêu đề tiếng Việt",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -25,
+   "leading": 1.31,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none (on pink photo panel)",
+   "sample": "Raw-Glow Finish",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트1 / Raw-Glow Finish"
+  },
+  {
+   "role": "Nhãn viên thuốc ('POINT n')",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "sits in the jelly pill (element pill_point_jelly); font-variant-numeric: lining-nums (brand master: Constantia always lining figures; CSS `*{font-variant-numeric:lining-nums!important}` because a `font:` shorthand resets it)",
+   "sample": "POINT 1",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 02 / 포인트3개 / POINT 1 복사"
+  },
+  {
+   "role": "Tên sản phẩm",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 63.5,
+   "tracking": -20,
+   "leading": 1.31,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none (Long page version 81 px at 80% opacity)",
+   "sample": "RAW GLOW GEL TINT",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 2 / T / RAW GLOW GEL TINT"
+  },
+  {
+   "role": "Thông số sản phẩm (dung tích)",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -20,
+   "leading": 1.93,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "separator is a Korean 'ㅣ' (Gulim); use a thin '|'",
+   "sample": "4ml | Vegan & Mild",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 01 / 가격 / RAW GLOW GET TINT 4ml ㅣ Vegan & Mild"
+  },
+  {
+   "role": "Chữ trên nhãn pill NEW",
+   "font_original": "Akkurat-Bold (EN) / NotoSansCJKkr-Bold ('Mới' VN)",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.7,
+   "tracking": -15,
+   "leading": 1.09,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on flat pill #E38897 (EN 'NEW' 27 px Akkurat-Bold tracking -20)",
+   "sample": "Mới",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 2 /  Mới"
+  },
+  {
+   "role": "Nội dung tiếng Việt",
+   "font_original": "Akkurat + NotoSansCJKkr-Bold highlight",
+   "font_kit": "Be Vietnam Pro Regular (highlight: Noto Sans CJK KR Bold)",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -25,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#535351",
+   "effects": "key phrase in #EDB0B9 bold",
+   "sample": "Màu son dễ dàng chồng lớp, mang lại đôi môi căng mọng tự nhiên",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 2 / T / Màu son dễ dàng chồng lớp"
+  },
+  {
+   "role": "Văn bản thân bài tiếng Việt (trang Long)",
+   "font_original": "Akkurat / KintoSans-Regular + KintoSans-Bold highlight",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": -25,
+   "leading": 1.81,
+   "case": "sentence",
+   "color": "#484848",
+   "effects": "highlight run Be Vietnam Pro Bold #DFA0AB",
+   "sample": "Lên màu ngay với lớp son đầu tiên",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 03 / 빌더블 / Lên màu ngay với lớp son đầu tiên"
+  },
+  {
+   "role": "Mã màu (dải SKU)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.72,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "font-variant-numeric: lining-nums (brand master: Constantia always lining figures; CSS `*{font-variant-numeric:lining-nums!important}` because a `font:` shorthand resets it)",
+   "sample": "R007",
+   "from": "hince_Raw_Glow_Gel_Tint_SKU_02_800x800_ee8b3d / Group 1 copy / 07 칠 / R007 Chill"
+  },
+  {
+   "role": "Tên màu (dải SKU)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 63.5,
+   "tracking": 0,
+   "leading": 1.17,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none; left-aligned under the code",
+   "sample": "Chill",
+   "from": "hince_Raw_Glow_Gel_Tint_SKU_02_800x800_ee8b3d / Group 1 copy / 07 칠 / R007 Chill"
+  },
+  {
+   "role": "Nhãn màu (ô bảng màu)",
+   "font_original": "Akkurat (code) + Constantia (name)",
+   "font_kit": "Constantia Regular (code: Be Vietnam Pro Regular 21.6)",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31.1,
+   "tracking": 0,
+   "leading": 0.91,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "on a shade-smear strip under the lip photo; font-variant-numeric: lining-nums (brand master: Constantia always lining figures; CSS `*{font-variant-numeric:lining-nums!important}` because a `font:` shorthand resets it)",
+   "sample": "R001. Bare",
+   "from": "_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 3 / Group 9 / 1 / R001. Bare"
+  },
+  {
+   "role": "Nhãn màu (hàng mô tả)",
+   "font_original": "Akkurat 27 (number) + Constantia 40.5 (name) + Akkurat 24.3 (VN descriptor)",
+   "font_kit": "Constantia Regular (number/descriptor: Be Vietnam Pro Regular)",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40.5,
+   "tracking": -10,
+   "leading": 0.93,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "centred on the shade card; font-variant-numeric: lining-nums (brand master: Constantia always lining figures; CSS `*{font-variant-numeric:lining-nums!important}` because a `font:` shorthand resets it)",
+   "sample": "02 RAW ROSE / Màu hồng ấm",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 2 엠비언트 / 02 RAW ROSE Màu hồng ấm"
+  },
+  {
+   "role": "Chữ trong huy hiệu (badge)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -20,
+   "leading": 1.18,
+   "case": "upper",
+   "color": "#D84740",
+   "effects": "two lines in a white circle; COOL BEST uses #CD5164",
+   "sample": "WARM / BEST",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 1~3 / 2 엠비언트 / WARM BEST"
+  },
+  {
+   "role": "Nhãn trục biểu đồ",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -25,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#DA9087",
+   "effects": "LIGHT #DA9087, DEEP #7B2030, WARM #D04539, COOL #D51C48",
+   "sample": "LIGHT",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 04 / 차크 / 그룹 33 / LIGHT"
+  },
+  {
+   "role": "Nhãn bước thoa lớp",
+   "font_original": "KintoSans-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.6,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#FFFFFF",
+   "effects": "centred in each coat-bar segment",
+   "sample": "1 lớp",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 03 / 빌더블 / 그룹 15 / 1 lớp"
+  },
+  {
+   "role": "Tiêu đề bao bì",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title (chữ hince luôn viết thường)",
+   "color": "#DC97A3",
+   "effects": "'NEW' above it in 32.4 px #F1BFC7",
+   "sample": "hince Signature Packaging",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 05 / 패키지 / NEW hince Signature Packaging"
+  },
+  {
+   "role": "Tiêu đề ghi chú (Notes)",
+   "font_original": "Merriweather-Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -5,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#DC97A3",
+   "effects": "Mini uses Constantia 54.6 for the same role",
+   "sample": "LƯU Ý",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 07 / nt / LƯU Ý"
+  },
+  {
+   "role": "Số thứ tự (cỡ lớn)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -5,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#A65A67",
+   "effects": "'%' at 43.2 px; only for figures the brand supplies; font-variant-numeric: lining-nums (brand master: Constantia always lining figures; CSS `*{font-variant-numeric:lining-nums!important}` because a `font:` shorthand resets it)",
+   "sample": "00.00%",
+   "from": "hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_VN_423f8e / 05 / 개선 / 속보습 / 18.24%"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "raw_glow_jelly_rose",
+   "text": "RAW GLOW",
+   "desc": "Chữ thiết kế chính: một dòng chữ phong cách Art Nouveau nhún nhảy có đầu tròn (chữ A và W có nét vòng, chữ G uốn xoắn, chữ L có chân ngang dài dưới chữ O). Từng nét là ống thạch căng mọng màu hồng rose (trung vị #E1A1AB) với điểm sáng trắng sắc dọc mép trên, lõi trong sáng hơn và viền dưới hơi sẫm; không viền, bóng đổ cực dịu phía dưới. Tỉ lệ 5.3:1.",
+   "asset": "assets/rgt__lettering__raw_glow_rose.webp",
+   "variants": [
+    "assets/rgt__lettering__raw_glow_coral.webp",
+    "assets/rgt__lettering__raw_glow_light_pink.webp",
+    "assets/rgt__lettering__raw_glow_lavender.webp",
+    "assets/rgt__lettering__raw_glow_pearl_stacked.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Vector Smart Object .ai, không phải font)",
+   "recipe": "Không có font trùng khớp. Nếu không dùng được PNG: vẽ chữ bằng nét đơn bo tròn (độ dày nét ~0.17× chiều cao chữ hoa) theo màu shade, thêm inner bevel (kích thước 10% độ dày nét, highlight trắng 90%, shadow tối hơn 20%), một đường bóng trắng ở cạnh trên, inner glow trắng 25%, và drop shadow cùng tông màu tối hơn 40% ở opacity 15%, blur 2% chiều cao.",
+   "ai_prompt": "The words RAW GLOW in one line of glossy pink jelly 3D lettering, bubbly rounded art-nouveau letterforms with ball terminals, looped A and W, curled G, translucent gummy candy material with bright white specular highlights on the top edge of each stroke, soft pink #E1A1AB, no outline, isolated on transparent background, product-launch K-beauty title",
+   "when": "Hero của mọi thiết kế Raw Glow Gel Tint (ảnh bìa, intro video, thumbnail). Bộ 24' S/S, ON MUTE và ảnh SKU gốc dùng phiên bản màu rose này.",
+   "dont": [
+    "Không gõ lại 'RAW GLOW' bằng font chữ thường.",
+    "Không tô lại bằng màu phẳng hoặc thêm viền/nét (outline/stroke).",
+    "Không kéo giãn hoặc đặt lên vùng ảnh tối, nhiều chi tiết thiếu độ tương phản.",
+    "Không sử dụng biến thể màu của bộ sưu tập này cho bộ sưu tập khác."
+   ],
+   "svg": "assets/rgt__lettering__raw_glow_rose.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E1A0A9), 12 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt__lettering__raw_glow_coral.svg",
+    "assets/rgt__lettering__raw_glow_light_pink.svg",
+    "assets/rgt__lettering__raw_glow_lavender.svg",
+    "assets/rgt__lettering__raw_glow_pearl_stacked.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "raw_glow_jelly_coral",
+   "text": "RAW GLOW",
+   "desc": "Cùng nét vẽ với tông hồng san hô ấm hơn (trung vị #F2A3A2), lấy từ trang Rose Presso / Allure Rose Long.",
+   "asset": "assets/rgt__lettering__raw_glow_coral.webp",
+   "variants": [],
+   "font_original": "Lettering tùy chỉnh (smart object PNG)",
+   "recipe": "as raw_glow_jelly_rose, colour #F2A3A2",
+   "ai_prompt": "The words RAW GLOW in glossy coral-pink jelly 3D lettering, bubbly rounded letterforms with ball terminals, gummy candy material, white highlights on top edges, isolated on transparent background",
+   "when": "Chỉ dùng cho thiết kế Rose Presso (26/27) — đầu mối Rose Presso quyết định phương án dùng cuối.",
+   "dont": [
+    "Không bao giờ gõ lại bằng font chữ."
+   ],
+   "svg": "assets/rgt__lettering__raw_glow_coral.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#F1A2A2), 13 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "raw_glow_jelly_light_pink",
+   "text": "RAW GLOW",
+   "desc": "Cùng nét vẽ với tông hồng sáng và lạnh hơn (trung vị #F0B4BE), lấy từ trang Milky Soap Long.",
+   "asset": "assets/rgt__lettering__raw_glow_light_pink.webp",
+   "variants": [],
+   "font_original": "Lettering tùy chỉnh (smart object PNG)",
+   "recipe": "as raw_glow_jelly_rose, colour #F0B4BE",
+   "ai_prompt": "The words RAW GLOW in glossy pale milky-pink jelly 3D lettering, bubbly rounded letterforms with ball terminals, gummy candy material, white highlights on top edges, isolated on transparent background",
+   "when": "Các thiết kế 25' S/S Milky Soap",
+   "dont": [
+    "Không bao giờ gõ lại bằng font chữ."
+   ],
+   "svg": "assets/rgt__lettering__raw_glow_light_pink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#F0B3BE), 13 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "raw_glow_jelly_lavender",
+   "text": "RAW GLOW",
+   "desc": "Cùng nét vẽ ở phiên bản màu oải hương (Blue Dive). Chỉ tồn tại ở dạng gộp phẳng trong nền Description Blue Dive, nên PNG này là bản cắt tách nền từ ảnh xem trước 1000 px (809×153): độ phân giải thấp hơn và có viền bóng tối mờ khi đặt trên nền tối.",
+   "asset": "assets/rgt__lettering__raw_glow_lavender.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (ảnh raster đã gộp lớp)",
+   "recipe": "Giống raw_glow_jelly_rose, màu tím lavender lấy mẫu từ file PNG.",
+   "ai_prompt": "The words RAW GLOW in glossy lavender jelly 3D lettering, bubbly rounded letterforms with ball terminals, gummy candy material, white highlights on top edges, isolated on transparent background",
+   "when": "Thiết kế Blue Dive, chỉ dùng trên nền sáng, chiều rộng tối đa ~800 px",
+   "dont": [
+    "Không phóng to quá 100%.",
+    "Không bao giờ gõ lại bằng font chữ."
+   ],
+   "svg": "assets/rgt__lettering__raw_glow_lavender.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#B6ABD0), 15 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "raw_glow_jelly_pearl_stacked",
+   "text": "RAW / GLOW",
+   "desc": "Phiên bản xếp 2 dòng (RAW ở trên, GLOW ở dưới rộng hơn) kiểu jelly trắng ngọc trai sữa (trung vị #E9E4E3) với sắc bóng xám hồng; vector smart object xuất ở 2400 px. Áp dụng chế độ hòa trộn HARD_LIGHT đè lên ảnh sản phẩm hồng ở trang Long 07.",
+   "asset": "assets/rgt__lettering__raw_glow_pearl_stacked.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (Vector Smart Object)",
+   "recipe": "Giống raw_glow_jelly_rose dạng 2 dòng, fill #E9E4E3, bóng đổ sắc xám hồng đậm hơn 10%.",
+   "ai_prompt": "The words RAW and GLOW stacked in two lines, milky pearl-white glossy jelly 3D lettering, bubbly rounded letterforms with ball terminals, translucent, soft grey-pink shading, isolated on transparent background",
+   "when": "Trên ảnh sản phẩm/swatch hồng hoặc ảnh tối nơi bản hồng bị chìm.",
+   "dont": [
+    "không đặt trên nền trắng (bị mất nét)",
+    "Không bao giờ gõ lại bằng font chữ."
+   ],
+   "svg": "assets/rgt__lettering__raw_glow_pearl_stacked.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E7E3E1), 18 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "pill_point_jelly",
+   "name": "Pill hiệu ứng thạch POINT",
+   "type": "pill",
+   "asset": "assets/rgt__element__pill_point_jelly.webp",
+   "desc": "Viên nang jelly hồng bóng với chữ 'POINT 1' font Constantia Bold trắng; ảnh tách nền cắt từ JPG Long page 02 (tỉ lệ 0.6) đã phục hồi chữ bên trong.",
+   "spec": "Hình chữ nhật bo góc 174×66 px @1080 (322×123 @2000), bán kính = chiều cao/2, tô #F5D1D7, lớp phủ gradient (sáng hơn ở trên), phát sáng trong (inner glow) trắng 27% cỡ 15 px, nổi khối (bevel/emboss) cỡ 5 px highlight trắng mềm, đổ bóng #D07E8C 86% khoảng cách 2 px cỡ 4 px góc 110°. Chữ Constantia Bold 32.4 px trắng, tracking 0 ('POINT' + khoảng trắng + số).",
+   "when": "Phía trên mọi tiêu đề công dụng (POINT 1/2/3)",
+   "placement": "Căn giữa theo trục trang, cách phía trên tiêu đề mục 40-60 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_new_flat",
+   "name": "Pill NEW (phẳng)",
+   "type": "pill",
+   "asset": "assets/rgt__element__pill_new_flat.webp",
+   "desc": "Viên nhộng phẳng màu hồng rose với chữ 'NEW' trắng.",
+   "spec": "102x45 px at 1080 (189x83 at 2000), radius = height/2, fill #E38897, no effects. Text Akkurat-Bold 27 px white tracking -20 (VN version: 'Mới' Noto Sans CJK KR Bold 29.7 px).",
+   "when": "Phía trên tên sản phẩm trên trang sản phẩm",
+   "placement": "Căn giữa, ngay phía trên tiêu đề",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_warm_best",
+   "name": "Huy hiệu tròn WARM BEST",
+   "type": "badge",
+   "asset": "assets/rgt__element__badge_warm_best_circle.webp",
+   "desc": "Hình tròn trắng chứa chữ 2 dòng 'WARM / BEST' màu đỏ, font Akkurat Bold.",
+   "spec": "Hình tròn 92 px @1080 (170 @2000), nền #FFFFFF, không viền, không bóng đổ. Chữ Akkurat-Bold 21.6 px #D84740, tracking -20, leading 1.18, căn giữa.",
+   "when": "Trên thẻ màu hoặc ô bảng màu của màu gợi ý tông ấm (24' S/S: R002 Raw Rose)",
+   "placement": "Góc trên-phải thẻ shade, thụt vào 25 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_cool_best",
+   "name": "Badge tròn COOL BEST",
+   "type": "badge",
+   "asset": "assets/rgt__element__badge_cool_best_circle.webp",
+   "desc": "Cùng mẫu huy hiệu đó, chữ màu #CD5164.",
+   "spec": "as badge_warm_best, text #CD5164",
+   "when": "Màu khuyên dùng cho tông lạnh (24' S/S: R006 Raw Grape)",
+   "placement": "Góc trên-phải thẻ shade / góc trên-trái ô trong bảng màu vuông",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "coat_bar",
+   "name": "Coat bar 1 / 2 / 3 lớp",
+   "type": "tab",
+   "asset": "assets/rgt__element__tab_coat_bar_3_steps.webp",
+   "desc": "Full-width strip of three equal segments, light to deep red, labelled '1 lớp', '2 lớp', '3 lớp'.",
+   "spec": "Chiều cao 52 px ở khổ 1080 (96 px ở khổ 2000), chia 3 đoạn bằng nhau mỗi đoạn 1/3 chiều rộng: #F6A69E, #F28E87, #E04F4D (layer blend DISSOLVE trong file gốc cho hiệu ứng phẳng). Nhãn Be Vietnam Pro Medium 25.6 px màu trắng, căn giữa.",
+   "when": "Phía trên hàng 3 ảnh swatch theo lớp (màu chồng lớp)",
+   "placement": "Toàn bộ bề ngang vùng nội dung, sát mép trên của hàng ảnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "progress_bar",
+   "name": "Thanh tiến trình chuyển sắc",
+   "type": "shape",
+   "asset": "assets/rgt__element__shape_progress_bar_gradient.webp",
+   "desc": "Thanh rãnh bo tròn màu xám hồng nhạt với phần tô màu hồng hoa hồng nhạt dần về bên trái.",
+   "spec": "714×43 px @1080 (1323×80 px @2000), bo góc = chiều cao/2, nền thanh #F3EFF0 kèm bóng trong #DC97A2 20% d10 s9; phần tô #DB96A2 mờ dần thành trong suốt về phía đầu.",
+   "when": "Thang so sánh (Độ bóng / Độ lâu trôi / Độ bền màu) — chỉ dùng thanh mức độ, tuyệt đối không tự bịa số liệu",
+   "placement": "Mỗi hàng một màu, đặt bên phải nhãn KintoSans Bold màu hồng rose",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_pair",
+   "name": "Cặp sản phẩm (đóng nắp + mở nắp)",
+   "type": "card",
+   "asset": "assets/rgt__product__R002_raw_rose.webp",
+   "desc": "Ảnh tách nền (Nukki) chai 4ml: chai đóng nắp bên trái, thân mở kèm đầu cọ gel bên phải; vỏ hồng nhám nude, nhãn quấn 'hince' cùng màu shade, bóng đổ xám nhẹ.",
+   "spec": "Nguồn 3000×3000, khung bao sản phẩm 1302×1554; giữ nguyên cả hai phần đi liền nhau; bóng đổ đã tích hợp sẵn trong PNG.",
+   "when": "Ảnh SKU, trang sản phẩm, thẻ kết",
+   "placement": "Góc dưới phải ảnh SKU, chồng lên mép ảnh/dải băng khoảng ~6% chiều cao",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_closed",
+   "name": "Chai đóng nắp (bao bì ngoài)",
+   "type": "card",
+   "asset": "assets/rgt__product__00_closed_packaging.webp",
+   "desc": "Một chai đóng nắp chụp chính diện, bao bì tông nude có nhãn 'hince'.",
+   "spec": "Ảnh tách nền 853×2143; không có thông tin màu — dùng khi không nêu tên màu cụ thể",
+   "when": "Visual đại diện dòng sản phẩm không gắn mã màu cụ thể",
+   "placement": "Ở giữa hoặc 1/3 bên phải",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_sphere",
+   "name": "Khối cầu màu chất jelly",
+   "type": "texture",
+   "asset": "assets/rgt__texture__R002_raw_rose_sphere.webp",
+   "desc": "Glossy 3D sphere filled with the tint colour, specular highlight upper-left.",
+   "spec": "Khối cầu 1270 px; dùng ở kích thước 100 px (khổ 1080) làm chấm màu trên biểu đồ (187 px ở khổ 2000).",
+   "when": "Bảng màu, bộ chọn màu, chuyển cảnh màu video; các hình cầu lớn cắt cúp (150-660 px @1080) làm nền đáy khung 9:16 dưới hộp nội dung (templates/story_9x16.html)",
+   "placement": "Trên nền trắng hoặc hồng nhạt, kèm nhãn shade đặt bên cạnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_jelly_pill",
+   "name": "Pill bóng 3D chuẩn dòng (RAW GLOW GEL TIN)",
+   "type": "pill",
+   "asset": "assets/rgt__element__kit_jelly_pill.webp",
+   "svg": "assets/rgt__element__kit_jelly_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Pill bóng 3D thanh lịch chuẩn dòng Raw Glow / Water Liquid Glow HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (RAW GLOW GEL TIN)",
+   "type": "pill",
+   "asset": "assets/rgt__element__kit_shade_pill.webp",
+   "svg": "assets/rgt__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "sku_shade_square",
+   "name": "Ảnh màu SKU (ảnh + dải tên màu)",
+   "format": "1x1",
+   "ref": "refs/rgt__ref__sku_shade_square.webp",
+   "zones": [
+    {
+     "name": "ảnh cận môi (macro)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.7481,
+     "px": [
+      0,
+      0,
+      1080,
+      808
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh cận môi bóng đánh màu sản phẩm trên nền da hồng dịu"
+    },
+    {
+     "name": "dải màu (shade band)",
+     "x": 0.0,
+     "y": 0.7481,
+     "w": 1.0,
+     "h": 0.2519,
+     "px": [
+      0,
+      808,
+      1080,
+      272
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Màu shade + kết cấu vệt chất son của cùng dòng tint"
+    },
+    {
+     "name": "Mã màu (shade)",
+     "x": 0.0444,
+     "y": 0.8222,
+     "w": 0.1556,
+     "h": 0.037,
+     "px": [
+      48,
+      888,
+      168,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "R007 — Constantia 43.2 px trắng",
+     "layer_note": "L3 đặt trên: shade band (L0)"
+    },
+    {
+     "name": "Tên màu (shade)",
+     "x": 0.0444,
+     "y": 0.8593,
+     "w": 0.3667,
+     "h": 0.0667,
+     "px": [
+      48,
+      928,
+      396,
+      72
+     ],
+     "grid_cols": "col 1–5",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ 'Chill' — Constantia Bold 63.5 px màu trắng",
+     "layer_note": "L3 đặt trên: shade band (L0)"
+    },
+    {
+     "name": "cặp sản phẩm",
+     "x": 0.7222,
+     "y": 0.6815,
+     "w": 0.2333,
+     "h": 0.2963,
+     "px": [
+      780,
+      736,
+      252,
+      320
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Cặp sản phẩm tách nền đặt đè lên mép trên của dải màu",
+     "layer_note": "L2 đặt trên: lip macro photo (L0), shade band (L0)"
+    }
+   ],
+   "rules": [
+    "Thông số tọa độ từ hince_Raw_Glow_Gel_Tint_SKU_02_800x800_ee8b3d (ảnh [-1,-1,801,601], dải màu [-1,599,801,801], chữ [51,660,157,739], ảnh tách nền nukki [568,546,751,781])",
+    "Chữ luôn ở góc dưới-trái, sản phẩm luôn ở góc dưới-phải",
+    "Không đặt logo trên ảnh này"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "product_title_square",
+   "name": "Trang tiêu đề sản phẩm",
+   "format": "1x1",
+   "ref": "refs/rgt__ref__product_title_square.webp",
+   "zones": [
+    {
+     "name": "NEW / Mới pill",
+     "x": 0.4333,
+     "y": 0.037,
+     "w": 0.1333,
+     "h": 0.0667,
+     "px": [
+      468,
+      40,
+      144,
+      72
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pill hồng 'MỚI' căn giữa trên"
+    },
+    {
+     "name": "Tên sản phẩm",
+     "x": 0.2,
+     "y": 0.1111,
+     "w": 0.6,
+     "h": 0.0667,
+     "px": [
+      216,
+      120,
+      648,
+      72
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "RAW GLOW GEL TINT"
+    },
+    {
+     "name": "tiêu đề phụ",
+     "x": 0.0444,
+     "y": 0.1926,
+     "w": 0.9111,
+     "h": 0.0444,
+     "px": [
+      48,
+      208,
+      984,
+      48
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Màu son dễ dàng chồng lớp, mang lại đôi môi căng mọng tự nhiên"
+    },
+    {
+     "name": "hình ảnh sản phẩm (visual)",
+     "x": 0.0444,
+     "y": 0.2667,
+     "w": 0.9556,
+     "h": 0.5556,
+     "px": [
+      48,
+      288,
+      1032,
+      600
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thỏi Raw Glow Gel Tint cùng chùm nho hồng bóng"
+    },
+    {
+     "name": "Chú thích cuối trang",
+     "x": 0.1,
+     "y": 0.8296,
+     "w": 0.8,
+     "h": 0.1333,
+     "px": [
+      108,
+      896,
+      864,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả bộ sưu tập Raw Glow 4 dòng căn giữa"
+    }
+   ],
+   "rules": [
+    "Ảnh thứ 2 trong bộ 8 ảnh (_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79 / 2)",
+    "Căn trục giữa, chừa nhiều khoảng trắng thoáng"
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    398,
+    398
+   ]
+  },
+  {
+   "id": "hero_lettering_on_photo",
+   "name": "Hero: lettering RAW GLOW trên ảnh mẫu",
+   "format": "1x1",
+   "ref": "refs/rgt__ref__hero_lettering_on_photo.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh người mẫu / môi tông hồng, chủ thể nằm ở 3/4 phía trên"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.0444,
+     "y": 0.7852,
+     "w": 0.9111,
+     "h": 0.1704,
+     "px": [
+      48,
+      848,
+      984,
+      184
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "PNG chất thạch RAW GLOW của bộ sưu tập",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    }
+   ],
+   "rules": [
+    "Lấy từ tệp Raw Glow Gel Tint Description 800×800 (_Raw_Glow_Gel_Tint_Description_VIE_RawGel_Short_VN_A_nh_Chi_nh_800x800_940a79), vùng artwork 53 [40,628,760,764]",
+    "Không thêm chữ khác lên ảnh hero"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "point_section",
+   "name": "Mục lợi ích (POINT n)",
+   "format": "4x5",
+   "ref": "refs/rgt__ref__point_index.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.3606,
+     "px": [
+      0,
+      0,
+      1000,
+      776
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Vùng chuyển sắc hồng pastel dịu phía trên"
+    },
+    {
+     "name": "hình ảnh chủ đạo (visual)",
+     "x": 0.0,
+     "y": 0.3606,
+     "w": 1.0,
+     "h": 0.6394,
+     "px": [
+      0,
+      776,
+      1000,
+      1376
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh chân dung người mẫu thoa Raw Glow Gel Tint chuyển mờ từ mép trên"
+    },
+    {
+     "name": "Tagline tiếng Anh",
+     "x": 0.258,
+     "y": 0.0892,
+     "w": 0.484,
+     "h": 0.0558,
+     "px": [
+      258,
+      192,
+      484,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "RAW GLOW",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "Tiêu đề chính tiếng Việt",
+     "x": 0.18,
+     "y": 0.1487,
+     "w": 0.64,
+     "h": 0.0409,
+     "px": [
+      180,
+      320,
+      640,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Điều gì tạo nên sự khác biệt?",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "nội dung 1 (body 1)",
+     "x": 0.072,
+     "y": 0.2639,
+     "w": 0.264,
+     "h": 0.0558,
+     "px": [
+      72,
+      568,
+      264,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả POINT 1",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "nội dung 2 (body 2)",
+     "x": 0.352,
+     "y": 0.2639,
+     "w": 0.272,
+     "h": 0.0743,
+     "px": [
+      352,
+      568,
+      272,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả POINT 2",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "nội dung 3 (body 3)",
+     "x": 0.648,
+     "y": 0.2639,
+     "w": 0.25,
+     "h": 0.0743,
+     "px": [
+      648,
+      568,
+      250,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả POINT 3",
+     "layer_note": "L3 đặt trên: background (L0)"
+    },
+    {
+     "name": "Thẻ pill POINT 1",
+     "x": 0.118,
+     "y": 0.223,
+     "w": 0.156,
+     "h": 0.0297,
+     "px": [
+      118,
+      480,
+      156,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn pill POINT 1",
+     "layer_note": "L4 đặt trên: background (L0)"
+    },
+    {
+     "name": "Thẻ pill POINT 2",
+     "x": 0.414,
+     "y": 0.223,
+     "w": 0.156,
+     "h": 0.0297,
+     "px": [
+      414,
+      480,
+      156,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn pill POINT 2",
+     "layer_note": "L4 đặt trên: background (L0)"
+    },
+    {
+     "name": "Thẻ pill POINT 3",
+     "x": 0.726,
+     "y": 0.223,
+     "w": 0.156,
+     "h": 0.0297,
+     "px": [
+      726,
+      480,
+      156,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn pill POINT 3",
+     "layer_note": "L4 đặt trên: background (L0)"
+    }
+   ],
+   "rules": [
+    "Chuyển thể theo thứ tự module trang Long (02 / Point 1, 03 / Point 2): pill → tagline EN → tiêu đề VN → hình ảnh → nội dung; chiều cao vùng tính theo tỷ lệ module đó, không đo trên file 4:5"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2152
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2112
+    ]
+   },
+   "ref_size": [
+    743,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Cặp Nukki (đóng nắp + mở đầu cọ) trên nền trắng/hồng, bóng xám nhẹ bên dưới; hoặc chụp sản phẩm cùng đạo cụ tươi (nho, trái cây, đá lạnh) trong studio hồng sáng",
+  "model": "Cận cảnh cắt sát mặt hoặc môi K-beauty, da rất sáng tông hồng, môi ướt bóng với các điểm sáng trắng nhỏ sắc nét",
+  "background": "Chuyển sắc từ trắng sang hồng phấn (#FCF8F9 / #F1BFC7); dải màu theo shade kèm vệt son tint; không dùng tông tối",
+  "light": "Ánh sáng chính diện sáng dịu, điểm bắt sáng sắc nét trên môi và chất gel",
+  "props": "Kết cấu thạch / đá / trái cây, khối cầu màu 3D bóng mượt, vệt gel tán."
+ },
+ "copy_voice": "VN ngắn, mềm, giàu cảm giác (căng mọng, trong veo, mọng nước, thoải mái); tiêu đề 1-2 dòng; giữ nguyên các từ EN: RAW GLOW, Raw-Glow Finish, POINT, NEW, HOW TO USE, COLOR CHART, LOOK, tên shade (Raw Rose...). Câu kết thường có dấu '!' nhẹ ('Đợi 10 giây!'). Không số liệu nếu brand không cung cấp.",
+ "do": [
+  "Dùng PNG RAW GLOW gốc đúng màu của bộ sưu tập",
+  "Giữ font Constantia cho mọi tiêu đề và tên shade; chỉ dùng font sans cho nội dung nhỏ.",
+  "Dùng đúng vân quẹt (smear texture) và màu riêng của từng shade trên các dải màu",
+  "Hiển thị cả lọ đóng nắp và mở nắp cùng nhau.",
+  "Giữ khoảng trống trắng/hồng rộng rãi và trục căn giữa trên các trang kiểu Description.",
+  "Chỉ gắn vòng tròn trắng WARM/COOL BEST cho các shade khuyên dùng đúng như brand quy định (R002 / R006 trong bộ sưu tập 24' S/S).",
+  "Bật số thẳng hàng (lining figures) cho mọi đoạn chữ Constantia có số (R002, 02, POINT 1, 00.00%): tuyệt đối không để kiểu số mặc định lệch dòng như 'Ro02'.",
+  "Với khổ 9:16, giữ nội dung nằm trong content box [120,288,888,1248] nhưng để nền (gradient + texture cắt biên) phủ kín toàn bộ khung 1080x1920, bao gồm cả phần một phần ba dưới."
+ ],
+ "dont": [
+  "Không gõ lại chữ RAW GLOW bằng font chữ",
+  "Dùng nền tối hoặc nền bão hòa cao phía sau tên dòng sản phẩm",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không trộn màu lettering của hai bộ sưu tập trong cùng một thiết kế",
+  "Dùng nguyên văn tiêu đề sản phẩm trang Long 'RAW GLOW GEL TINT' (lỗi chính tả ở file nguồn) — hãy viết đúng 'RAW GLOW GEL TINT'"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rgt__ref__long_ver_overview.webp",
+   "shows": "Toàn bộ 7 trang Mô tả dài đặt cạnh nhau: nhịp điệu trang, xen kẽ hồng/trắng"
+  },
+  {
+   "file": "refs/rgt__ref__point_index.webp",
+   "shows": "Tiêu đề RAW GLOW, 3 nhãn viên nang POINT hiệu ứng thạch và mục lục công dụng (Long 02)"
+  },
+  {
+   "file": "refs/rgt__ref__how_to_use.webp",
+   "shows": "Khối HOW TO USE: các thanh tiến trình và hình mặt cắt môi thể hiện lớp phủ xanh dương"
+  },
+  {
+   "file": "refs/rgt__ref__product_title_block.webp",
+   "shows": "Pill NEW + tên sản phẩm + dòng dung tích + hình ảnh sản phẩm"
+  },
+  {
+   "file": "refs/rgt__ref__hashtag_block.webp",
+   "shows": "Khối hero hashtag trên ảnh: 'RAW GLOW' và tagline tiếng Việt màu trắng"
+  },
+  {
+   "file": "refs/rgt__ref__packaging_block.webp",
+   "shows": "Khối 'hince Signature Packaging'"
+  },
+  {
+   "file": "refs/rgt__ref__main_image_set_1x1.webp",
+   "shows": "8 ảnh chính vuông (VN): hero, sản phẩm, bảng màu, POINT 1-3, hướng dẫn sử dụng, biểu đồ trục"
+  },
+  {
+   "file": "refs/rgt__ref__sku_shade_square.webp",
+   "shows": "Ảnh SKU màu R002 Raw Rose: ảnh chụp + dải màu + nhãn Constantia + cặp ảnh tách nền (nukki)"
+  },
+  {
+   "file": "refs/rgt__ref__hero_lettering_on_photo.webp",
+   "shows": "Ảnh chính 1: chữ RAW GLOW màu hồng rose ở chân ảnh người mẫu"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout point_section",
+    "lettering raw_glow_jelly_rose",
+    "element pill_point_jelly",
+    "element product_pair",
+    "element badge_warm_best",
+    "gradient page top powder pink",
+    "type section title / headline VN (sans caps) / shade code + name"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout product_title_square",
+    "lettering raw_glow_jelly_rose",
+    "element pill_new_flat",
+    "element product_pair",
+    "element shade_sphere",
+    "type product title / body VN / shade code + name"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B6_HEX",
+   "question": "Coral and light-pink letterings both come from layers named '로 글로우 그래픽 pink 196U_2' (Pantone 196U?) but render in different pinks (#F2A3A2 vs #F0B4BE). Which is the official colour of each collection?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Lavender (Blue Dive) lettering exists only flattened in the Background; is there an original PNG/AI file?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Akkurat and KintoSans have no Vietnamese; designers fall back to MyriadPro for diacritics. Confirm substitutes: Akkurat -> Be Vietnam Pro, KintoSans -> Be Vietnam Pro, Merriweather -> Constantia. (DFVN Inter is visually closer to Akkurat but its kit file names contain spaces, which the template checker cannot load.)",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "BLOCKER_Q12",
+   "question": "Long page product title reads 'RAW GLOW GET TINT' (typo). Confirm the official spelling 'RAW GLOW GEL TINT'.",
+   "decision": "Gom vào câu chặn việc [Q12] trình chủ duyệt (mặc định: sửa lỗi chính tả rõ ràng từ bản gốc; thống nhất nhãn mô tả tiếng Việt, giữ tên dòng/shade/POINT theo catalog).",
+   "source": "BLOCKER Q12"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Which shade colours are official band colours of the SKU images? The PSD only has R007 (band #E6B5C4 under a smear, photo ground #DF877A); R001-R006 bands were measured from JPGs (see collection).",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Are the 3D shade spheres from the Nukki folder approved for social use, or only for the Description chart?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Raw Glow Gel Tint): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: lettering RAW GLOW dạng chữ jelly bóng bẩy (nét bo tròn phồng, vệt sáng trắng phản chiếu ở phần trên).",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #D84740 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Raw Glow Gel Tint): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Raw Glow Gel Tint): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Raw Glow Gel Tint): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

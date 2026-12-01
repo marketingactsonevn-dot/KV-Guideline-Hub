@@ -1,0 +1,852 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "cb_chaltteok",
+ "name": "Chaltteok Blush",
+ "product_type": "jelly-powder blush (compact + silicone puff)",
+ "use_when": "Thiết kế banner/ảnh ra mắt, coming soon, mở bán, quà tặng kèm cho BBIA Chaltteok Blush; hệ thống chữ, lettering, bảng màu và motif giao diện dùng theo line cb.",
+ "aliases": [
+  "Chaltteok Blush",
+  "Chaltteok Blush launching",
+  "Chaltteok Blush coming soon",
+  "Coming soon Chaltteok",
+  "MỞ BÁN CHÍNH THỨC",
+  "mở bán Chaltteok Blush",
+  "ra mắt Chaltteok Blush",
+  "Chaltteok launch",
+  "BN LAUNCHING",
+  "SKU LAUNCHING",
+  "Pink Pouch",
+  "mua 1 tặng 1 Chaltteok",
+  "B1G1 Pouch",
+  "Má Hồng Bánh Nếp mới"
+ ],
+ "applies_to_lines": [
+  "cb"
+ ],
+ "shades": [
+  {
+   "line": "cb",
+   "code": "01",
+   "name": "Milk Chaltteok",
+   "hex": "#F9FAF7",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[01] (catalog)"
+  },
+  {
+   "line": "cb",
+   "code": "02",
+   "name": "Tangerine Chaltteok",
+   "hex": "#FF9D74",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[02] (catalog)"
+  },
+  {
+   "line": "cb",
+   "code": "03",
+   "name": "Strawberry Chaltteok",
+   "hex": "#E69EB9",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[03] (catalog)"
+  },
+  {
+   "line": "cb",
+   "code": "04",
+   "name": "Peach Chaltteok",
+   "hex": "#FFABB1",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[04] (catalog)"
+  },
+  {
+   "line": "cb",
+   "code": "05",
+   "name": "Chestnut Chaltteok",
+   "hex": "#D29C88",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[05] (catalog)"
+  },
+  {
+   "line": "cb",
+   "code": "06",
+   "name": "Fig Chaltteok",
+   "hex": "#CD888A",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[06] (catalog)"
+  },
+  {
+   "line": "cb",
+   "code": "07",
+   "name": "Meoru Chaltteok",
+   "hex": "#BA7F95",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[07] (catalog)"
+  },
+  {
+   "line": "cb",
+   "code": "08",
+   "name": "Red Bean Chaltteok",
+   "hex": "#976556",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[08] (catalog)"
+  }
+ ],
+ "story": "Collection 'Chaltteok Blush' trùng tên và trùng toàn bộ 8 màu với line cb. Phần riêng chỉ là bộ banner ra mắt: Coming soon, MỞ BÁN CHÍNH THỨC + ngày, quà tặng kèm túi Pink Pouch, nút MUA NGAY.",
+ "mood_keywords": [
+  "Sắp ra mắt",
+  "mở bán",
+  "quà tặng",
+  "swatch màu dạng ảnh polaroid",
+  "hồng phấn",
+  "nút mua"
+ ],
+ "signature": [
+  "Dùng nguyên look của line cb (lettering Chaltteok Blush phồng, NEW, Univers Extended, motif giao diện, nền hồng phấn); collection chỉ thêm các yếu tố ra mắt dưới đây.",
+  "Tiêu đề ngày mở bán chữ tròn đậm hồng #E7829B viền trắng ('MỞ BÁN CHÍNH THỨC 00.00') ngay trên logotype.",
+  "Polaroid swatch má nghiêng ±8° có tên shade hồng ở viền dưới (04 Peach / 06 Fig), vệt phấn cùng màu sau sản phẩm.",
+  "Khối quà tặng: ô hồng #FFB0BD chữ 'MUA / TẶNG 1' trắng + ô trắng bo góc chứa túi Pink Pouch; nút pill #F195AA 'MUA NGAY' + icon giỏ hàng; dòng điều kiện nhỏ #333333.",
+  "Bản Coming soon: nền macro mặt phấn hồng #EE979B→#C8868F, chữ 'Coming soon' phồng trắng-hồng giữa khung."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/eok_Blush_Chaltteok_Blush_Extra_LAUNCHING_SIS_LAUNCHING_1409_LAUNCHING_11d26c",
+   "what": "PSD 2 artboard: BN 1200×1500 + SKU 1000×1000 (chữ sống, polaroid, pouch, nút MUA NGAY)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Chaltteok Blush/Extra/BBIA_Chaltteok_Blush_Chaltteok_Blush_Extra_COMING_BN_COMING_SOON.png",
+   "what": "banner Coming soon 1200×1500 (chỉ raster)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Chaltteok Blush/Extra/…LAUNCHING_WEB_Home_*_LAUNCHING1409_PC/APP.png",
+   "what": "banner web home ngang 1920×600"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFF6F9",
+   "from": "BN_LAUNCHING.jpg pixel (20,20)",
+   "use": "nền trên (trái)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFE9EC",
+   "from": "BN_LAUNCHING.jpg pixel (1180,20)",
+   "use": "nền trên (phải)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "BN_LAUNCHING.jpg pixel (20,1480)",
+   "use": "nền dưới / ô quà trắng (export 008)"
+  },
+  {
+   "role": "nền",
+   "hex": "#EE979B",
+   "from": "COMING_SOON.png pixel (20,20)",
+   "use": "nền macro phấn (trên)"
+  },
+  {
+   "role": "nền",
+   "hex": "#C8868F",
+   "from": "COMING_SOON.png pixel (1180,1480)",
+   "use": "nền macro phấn (dưới, tối)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F195AA",
+   "from": "…11d26c / MUA NGAY / Rectangle 12 copy (export 004)",
+   "use": "nút MUA NGAY"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFB0BD",
+   "from": "…11d26c / +Gift / Rectangle 1 copy (export 007)",
+   "use": "ô quà tặng hồng"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFB0BC",
+   "from": "…11d26c / +B1G1 POUCH / Rectangle 12 copy (export 016)",
+   "use": "pill 'mua 1 tặng 1' bản SKU"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F3AEBB",
+   "from": "…11d26c / +Gift 'chaltteok' Bold; 'Pink Pouch' bản SKU",
+   "use": "từ khóa / tên quà trên nền trắng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#FEA5B3",
+   "from": "COMING_SOON.png pixel (600,1300) dòng 'HẸN BẠN…'",
+   "use": "chữ phụ bản coming soon"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#E7829B",
+   "from": "BN_LAUNCHING.jpg median vùng tiêu đề 99–624 × 165–205",
+   "use": "tiêu đề MỞ BÁN (fill, viền trắng)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#333333",
+   "from": "…11d26c / MUA NGAY [807,1327,1101,1428] Pretendard 17",
+   "use": "điều kiện ưu đãi"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nền blush ra mắt",
+   "stops": [
+    [
+     "#FFF6F9",
+     0
+    ],
+    [
+     "#FFE9EC",
+     45
+    ],
+    [
+     "#FFFFFF",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BN_LAUNCHING.jpg pixel (20,20) → (1180,20) → (20,1480)"
+  },
+  {
+   "name": "Nền phấn Coming Soon",
+   "stops": [
+    [
+     "#EE979B",
+     0
+    ],
+    [
+     "#C8868F",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "COMING_SOON.png pixel (20,20) → (1180,1480)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề ra mắt",
+   "font_original": "Dongle-Bold",
+   "font_kit": "Nunito ExtraBold",
+   "font_kit_file": "fonts/Nunito-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 59,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#E7829B",
+   "effects": "text layer trắng + layer style: fill hồng #E7829B (median raster), stroke trắng ~5 px, viền ngoài hồng nhạt",
+   "sample": "MỞ BÁN CHÍNH THỨC 00.00",
+   "from": "…11d26c / BN / main_txt / TITLE [99,162,624,203] Dongle-Bold 65 px @1200; SKU TITLE 70 px @1000; màu = median BN_LAUNCHING.jpg vùng 99–624 × 165–205"
+  },
+  {
+   "role": "Nút CTA",
+   "font_original": "PretendardVariable-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trong pill #F195AA + icon giỏ hàng trắng",
+   "sample": "MUA NGAY",
+   "from": "…11d26c / BN / MUA NGAY [839,1260,1021,1286] 35 px @1200"
+  },
+  {
+   "role": "Thông tin ưu đãi quà tặng",
+   "font_original": "PretendardVariable-ExtraBold",
+   "font_kit": "Be Vietnam Pro ExtraBold",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 50,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "số '1' 135 px cạnh chữ; tên quà SemiBold 20 px viết hoa",
+   "sample": "MUA / TẶNG",
+   "from": "…11d26c / BN / +Gift / TITLE [138,1263,287,1374] 55 px; '1' 150 px; 'Pink Pouch' 22 px"
+  },
+  {
+   "role": "Điều khoản (chữ chú thích nhỏ)",
+   "font_original": "PretendardVariable-SemiBold + Medium",
+   "font_kit": "Be Vietnam Pro SemiBold + Medium",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 15,
+   "tracking": 0,
+   "leading": 1.18,
+   "case": "sentence",
+   "color": "#333333",
+   "effects": "dòng 1 SemiBold, còn lại Medium, căn giữa dưới nút",
+   "sample": "*Số lượng có hạn",
+   "from": "…11d26c / BN / MUA NGAY [807,1327,1101,1428] 17 px @1200"
+  },
+  {
+   "role": "Dòng giới thiệu (banner)",
+   "font_original": "SVN-UniversExtended-Regular + Bold",
+   "font_kit": "SVN-Univers Extended Regular + Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf; fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 18,
+   "tracking": -50,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "từ khóa Bold #F3AEBB (như line cb)",
+   "sample": "Má xinh chuẩn \"chaltteok\"!",
+   "from": "…11d26c / BN / +Gift [56,555,383,677] 20 px @1200"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "chaltteok_blush_puffy",
+   "text": "Chaltteok Blush",
+   "desc": "Bản sao logotype 2 dòng của line cb để template collection chỉ dùng assets của chính nó.",
+   "asset": "assets/cb_chaltteok__lettering__chaltteok_blush_puffy.webp",
+   "variants": [
+    "assets/cb_chaltteok__lettering__chaltteok_blush_oneline.webp"
+   ],
+   "font_original": "vector",
+   "recipe": "xem cb.lettering chaltteok_blush_puffy; bản 1 dòng (348×52 @1000) cho SKU/banner ngang",
+   "ai_prompt": "see line cb",
+   "when": "mọi banner ra mắt",
+   "dont": [
+    "không sửa riêng ở collection"
+   ],
+   "svg": "assets/cb_chaltteok__lettering__chaltteok_blush_puffy.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 5 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/cb_chaltteok__lettering__chaltteok_blush_oneline.svg"
+   ],
+   "ink_tone": "light"
+  },
+  {
+   "id": "coming_soon_puffy",
+   "text": "Coming soon",
+   "desc": "Chữ 'Coming soon' phồng viền trắng trên nền macro phấn; chỉ có trong PNG banner gộp, không tách được.",
+   "asset": null,
+   "variants": [],
+   "font_original": "raster (cùng kiểu logotype)",
+   "recipe": "Nunito ExtraBold 2 dòng, fill #FFB0BC, stroke trắng 8 px, bóng hồng #C8868F mờ; hoặc xin file gốc.",
+   "ai_prompt": "Cute chubby rounded wordmark 'Coming soon' in soft pink with thick white outline and puffy 3D highlight, two lines, transparent background.",
+   "when": "teaser trước ngày mở bán",
+   "dont": [
+    "không dùng sau khi đã mở bán"
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "polaroid_swatch",
+   "name": "Polaroid swatch má",
+   "type": "frame",
+   "asset": "assets/cb_chaltteok__element__polaroid_04_peach_chaltteok.webp",
+   "desc": "Ảnh crop má trong khung polaroid trắng, tên shade hồng + icon trái cây ở viền dưới; có 04 Peach và 06 Fig.",
+   "spec": "PNG 239×220 (@1200) → tối đa 300 px rộng @1080; xoay -8…+8°, hai tấm chồng nhẹ",
+   "when": "banner ra mắt, cạnh sản phẩm",
+   "placement": "trái-dưới sản phẩm, so le",
+   "from": "…11d26c exports 001/002 [70,763,437,1108]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gift_block",
+   "name": "Khối quà tặng",
+   "type": "card",
+   "asset": "assets/cb_chaltteok__element__gift_pink_pouch.webp",
+   "desc": "Ô hồng #FFB0BD (chữ ưu đãi trắng) nối ô trắng bo góc chứa ảnh túi Pink Pouch.",
+   "spec": "@1080: khối 524×189 (ô hồng 251 + ô trắng 274, radius 14); pouch 205 px rộng trong ô trắng",
+   "when": "khi có quà tặng kèm",
+   "placement": "dưới trái, ngang hàng nút MUA NGAY",
+   "from": "…11d26c exports 007/008/011 [104,1226,687,1439]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "cta_pill",
+   "name": "Nút MUA NGAY",
+   "type": "pill",
+   "asset": "assets/cb_chaltteok__element__pill_cta_pink.webp",
+   "desc": "Pill hồng #F195AA, chữ trắng đậm viết hoa + icon giỏ hàng trắng (cb_chaltteok__element__icon_cart.png).",
+   "spec": "@1080: 272×48 (303×53 @1200) hoặc lớn hơn cho story; icon 43×33 cách chữ 10 px",
+   "when": "mọi banner bán hàng",
+   "placement": "dưới phải hoặc giữa dưới",
+   "from": "…11d26c exports 004/005/006 [805,1247,1108,1300]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "launch_swipe",
+   "name": "Vệt phấn banner",
+   "type": "texture",
+   "asset": "assets/cb_chaltteok__texture__swipe_launch.webp",
+   "desc": "Vệt phấn hồng đào xoay chéo, mép trên vụn, đuôi mờ (đã có sẵn feather trong PSD).",
+   "spec": "PNG 395×419; đặt sau sản phẩm",
+   "when": "Phía sau hộp phấn",
+   "placement": "sau-trái compact",
+   "from": "…11d26c export 000 [-103,754,414,1286]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "icon_cart_hq",
+   "name": "Icon giỏ hàng nhỏ (HQ)",
+   "type": "icon",
+   "asset": "assets/cb_chaltteok__element__icon_cart.webp",
+   "desc": "Icon giỏ hàng mini cắt từ PSD Chaltteok Blush.",
+   "spec": "Kích thước 36–56 px @1080, đi kèm pill CTA hoặc khung UI.",
+   "when": "Điểm nhấn CTA / thẻ sản phẩm Chaltteok",
+   "placement": "Bên cạnh chữ CTA hoặc góc thanh cửa sổ",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_minimal_window",
+   "name": "Khung cửa sổ pastel mảnh 1 px (CHALTTEOK BLUSH)",
+   "type": "frame",
+   "asset": "assets/cb_chaltteok__element__kit_minimal_window.webp",
+   "svg": "assets/cb_chaltteok__element__kit_minimal_window.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Khung cửa sổ pastel nét 1.2 px sạch thoáng đúng ngôn ngữ UI của dòng.",
+   "spec": "Nét mảnh 1–1.2 px, bám sát bảng màu thật của unit.",
+   "when": "Chứa ảnh cận má / thông số chất phấn trên Feed 4:5",
+   "placement": "Chính giữa hoặc dưới mô tả ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (CHALTTEOK BLUSH)",
+   "type": "bar",
+   "asset": "assets/cb_chaltteok__element__kit_shade_index_bar.webp",
+   "svg": "assets/cb_chaltteok__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45°.",
+   "spec": "Góc vuông 0 px, dễ đọc ở cỡ nhỏ.",
+   "when": "Chú thích màu má hồng trên bài swatch và sàn TMĐT",
+   "placement": "Chân khung bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "bn_launching",
+   "name": "Banner mở bán 4:5 (BN 1200×1500)",
+   "format": "4x5",
+   "ref": "refs/cb_chaltteok__ref__bn_launching.webp",
+   "zones": [
+    {
+     "name": "logo + tiêu đề ngày + logotype",
+     "x": 0.1,
+     "y": 0.0593,
+     "w": 0.4667,
+     "h": 0.32,
+     "px": [
+      108,
+      80,
+      504,
+      432
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "BBIA, MỞ BÁN CHÍNH THỨC, Chaltteok Blush, intro 3 dòng",
+     "layer_note": "L4 đặt trên: model (L0)"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.4111,
+     "y": 0.0,
+     "w": 0.5889,
+     "h": 0.8,
+     "px": [
+      444,
+      0,
+      636,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "model cầm compact chạm má (bên phải)"
+    },
+    {
+     "name": "polaroid + vệt phấn",
+     "x": 0.0,
+     "y": 0.4978,
+     "w": 0.3556,
+     "h": 0.3615,
+     "px": [
+      0,
+      672,
+      384,
+      488
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "polaroid_swatch × 2 + launch_swipe"
+    },
+    {
+     "name": "quà + CTA",
+     "x": 0.1,
+     "y": 0.8119,
+     "w": 0.8,
+     "h": 0.1481,
+     "px": [
+      108,
+      1096,
+      864,
+      200
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "gift_block trái, cta_pill + điều kiện phải",
+     "layer_note": "L4 đặt trên: polaroid + vệt phấn (L1)"
+    }
+   ],
+   "rules": [
+    "chữ không đè lên mặt model",
+    "khối quà/CTA luôn ở dải dưới"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1500
+   ]
+  },
+  {
+   "id": "coming_soon",
+   "name": "Teaser Coming soon (1200×1500)",
+   "format": "4x5",
+   "ref": "refs/cb_chaltteok__ref__coming_soon.webp",
+   "zones": [
+    {
+     "name": "Logo + \"Coming soon\"",
+     "x": 0.2,
+     "y": 0.083,
+     "w": 0.6,
+     "h": 0.2489,
+     "px": [
+      216,
+      112,
+      648,
+      336
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "BBIA trắng + chữ phồng",
+     "layer_note": "L4 đặt trên: nền macro phấn (L0)"
+    },
+    {
+     "name": "nền macro phấn",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "macro mặt phấn hồng full bleed"
+    },
+    {
+     "name": "dòng hẹn",
+     "x": 0.2,
+     "y": 0.8,
+     "w": 0.6,
+     "h": 0.1007,
+     "px": [
+      216,
+      1080,
+      648,
+      136
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "câu phụ trắng + dòng hẹn hồng nhạt",
+     "layer_note": "L3 đặt trên: nền macro phấn (L0)"
+    }
+   ],
+   "rules": [
+    "không sản phẩm, không giá"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1500
+   ]
+  },
+  {
+   "id": "sku_launching",
+   "name": "SKU mở bán 1:1",
+   "format": "1x1",
+   "ref": "refs/cb_chaltteok__ref__sku_launching.webp",
+   "zones": [
+    {
+     "name": "lockup + tiêu đề",
+     "x": 0.1,
+     "y": 0.037,
+     "w": 0.8,
+     "h": 0.2,
+     "px": [
+      108,
+      40,
+      864,
+      216
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "BBIA | OFFICIAL STORE, MỞ BÁN CHÍNH THỨC, logotype 1 dòng"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.0444,
+     "y": 0.2815,
+     "w": 0.5444,
+     "h": 0.6519,
+     "px": [
+      48,
+      304,
+      588,
+      704
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "4 compact chồng + NEW"
+    },
+    {
+     "name": "quà",
+     "x": 0.6444,
+     "y": 0.2963,
+     "w": 0.3111,
+     "h": 0.4222,
+     "px": [
+      696,
+      320,
+      336,
+      456
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "pill 'mua 1 tặng 1' + ô trắng pouch"
+    }
+   ],
+   "rules": [
+    "nền hồng phấn sáng"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "compact Chaltteok (dùng cut-out line cb); túi Pink Pouch nơ kem",
+  "model": "như line cb; trong banner model ở nửa phải, chữ ở nửa trái",
+  "background": "hồng phấn sáng #FFF6F9→#FFE9EC→trắng; teaser dùng macro phấn #EE979B→#C8868F",
+  "light": "sáng mềm",
+  "props": "polaroid, vệt phấn, túi quà"
+ },
+ "copy_voice": "Theo line cb; thêm câu bán hàng ngắn viết hoa (MỞ BÁN CHÍNH THỨC, MUA NGAY). Ngày, ưu đãi, quà và điều kiện luôn là placeholder cho tới khi có brief: [NGÀY] / 00.00, [ƯU ĐÃI], [QUÀ TẶNG], [CTA].",
+ "do": [
+  "Giữ logotype của line cb làm tâm điểm",
+  "Đặt khối quà + CTA ở dải dưới",
+  "Dùng polaroid swatch cạnh sản phẩm",
+  "[Q08] Giữ tách unit collection (phần launch/campaign) song song với unit line (hệ core) để định tuyến tìm kiếm chính xác."
+ ],
+ "dont": [
+  "Không lặp lại ngày 14.09 hay 'mua 1 tặng 1' khi chưa có brief",
+  "Chữ trắng chỉ đặt trong ô quà #FFB0BD, nút #F195AA hoặc trên macro phấn; không đặt trên gradient nền sáng",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3)."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/cb_chaltteok__ref__bn_launching.webp",
+   "shows": "banner mở bán 4:5"
+  },
+  {
+   "file": "refs/cb_chaltteok__ref__coming_soon.webp",
+   "shows": "teaser Coming soon"
+  },
+  {
+   "file": "refs/cb_chaltteok__ref__sku_launching.webp",
+   "shows": "SKU mở bán 1:1"
+  },
+  {
+   "file": "refs/cb_chaltteok__ref__web_home_pc.webp",
+   "shows": "Banner trang chủ web khổ ngang"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gradient launch blush",
+    "typography launch title",
+    "lettering chaltteok_blush_puffy",
+    "product 04 + launch_swipe",
+    "element polaroid_swatch 04/06",
+    "element gift_block + cta_pill + terms",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient launch blush",
+    "typography launch title",
+    "lettering chaltteok_blush_puffy",
+    "product 04 (400 px) + launch_swipe",
+    "element polaroid_swatch 04/06",
+    "element cta_pill + terms",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "BLOCKER_Q08",
+   "question": "Collection 'Chaltteok Blush' trùng tên và trùng cả 8 màu với line cb: có nên gộp vào line, chỉ giữ phần ra mắt ở đây (như hiện tại)?",
+   "decision": "Đã chốt (26/11/2026): Giữ tách các collection trùng sản phẩm/visual với line (cb_chaltteok ↔ cb, lb_renew ↔ lb, c_the_moment ↔ ssf/sscc) — collection giữ phần launch/campaign, line giữ hệ core, bảo toàn định tuyến tìm kiếm.",
+   "source": "Chủ duyệt 26/11/2026 (Q08)"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font Dongle (tiêu đề mở bán) không có trong font_catalog: đang thay Nunito ExtraBold — xin font hoặc duyệt bản thay.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "'Coming soon' và tiêu đề 'MỞ BÁN CHÍNH THỨC' chỉ có raster/text có hiệu ứng: chưa có PNG tách nền.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Pink Pouch là quà của đợt 14.09: còn dùng cho đợt sau không?",
+   "decision": "Đã chốt (26/11/2026): Bỏ hẳn tag 'MỚI'/mùa cũ/số màu cũ ở bài evergreen; luôn thay quà GWP/giá/ngày mở bán bằng thông tin đợt hiện tại; được giữ badge BEST nếu có trong nguồn HQ gốc.",
+   "source": "Chủ duyệt 26/11/2026 (Q11)"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Chưa có cut-out model của banner (model là ảnh gộp trong PSD).",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "APPROVED_Q08",
+   "question": "[Q08] Các collection trùng 100% sản phẩm/visual với line (BBIA cb_chaltteok ↔ cb, lb_renew ↔ lb; hince c_the_moment ↔ ssf/sscc): giữ tách unit riêng để định tuyến khi brief gọi tên collection, hay gộp hẳn vào line? (Đề xuất mặc định: Giữ tách — collection giữ phần launch/campaign, line giữ hệ core, tránh mất định tuyến tìm kiếm.)",
+   "decision": "Đã chốt (26/11/2026): Giữ tách các collection trùng sản phẩm/visual với line (cb_chaltteok ↔ cb, lb_renew ↔ lb, c_the_moment ↔ ssf/sscc) — collection giữ phần launch/campaign, line giữ hệ core, bảo toàn định tuyến tìm kiếm.",
+   "source": "Chủ duyệt 26/11/2026 (Q08)"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Chaltteok Blush): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Dùng nguyên look của line cb (lettering Chaltteok Blush phồng, NEW, Univers Extended, motif giao diện, nền hồn.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #E7829B với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Chaltteok Blush): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Chaltteok Blush): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Chaltteok Blush): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

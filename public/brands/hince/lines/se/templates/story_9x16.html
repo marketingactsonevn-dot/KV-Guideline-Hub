@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Single Eyeshadow story 9x16</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* hince Single Eyeshadow (line, compact) - layout sku_card in 9:16, shade Sand Vibe, 1080x1920.
+     Source: SKU card SAND_VIBE (case front-on over its own powder, white ground) + card _01 (name bold sans caps #222222).
+     Sand Vibe has a brown and a pink pan: brown swipe upper left, pink swipe lower right, both behind the case and ending above y 1060.
+     Product 640 px wide; product + text cover y 420-1236 of the content box 288-1248; name and caption sit on clean white.
+     Extra swipes below y 1248 are decoration only. */
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Bold.ttf"); font-weight: 700; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #FFFFFF; }
+  .abs { position: absolute; }
+  .box { left: 120px; width: 768px; text-align: center; }
+  .s1 { left: 30px; top: 384px; width: 560px; transform: rotate(-6deg); }
+  .s2 { left: 500px; top: 516px; width: 530px; }
+  .s3 { left: -70px; top: 1470px; width: 600px; transform: rotate(10deg); }
+  .s4 { left: 430px; top: 1400px; width: 720px; transform: rotate(-8deg); }
+  .logo { left: 480px; top: 324px; width: 121px; }
+  .prod { left: 220px; top: 420px; width: 640px; filter: drop-shadow(0 26px 30px rgba(0,0,0,0.14)); }
+  .name { top: 1100px; color: #222222; font: 700 72px/1 "Noto Sans"; text-transform: uppercase; }
+  .cap { top: 1200px; color: #222222; font: 700 28px/1.3 "Noto Sans"; letter-spacing: 0.04em; }
+
+html{overflow:hidden;background:#FFFFFF;}
+</style>
+</head>
+<body>
+<div class="c">
+  <img class="abs s1" src="../assets/se__element__texture_swipe_sand_vibe_brown.webp" alt="">
+  <img class="abs s2" src="../assets/se__element__texture_swipe_sand_vibe.webp" alt="">
+  <img class="abs s3" src="../assets/se__element__texture_swipe_sand_vibe_brown.webp" alt="">
+  <img class="abs s4" src="../assets/se__element__texture_swipe_sand_vibe.webp" alt="">
+  <img class="abs logo" src="../../../brand/assets/brand__logo__logotype_black.webp" alt="hince">
+  <img class="abs prod" src="../assets/se__product__sand_vibe.webp" alt="Sand Vibe">
+  <div class="abs box name">Sand Vibe</div>
+  <div class="abs box cap">PHẤN MẮT 1 Ô · 1.7G</div>
+</div>
+</body>
+</html>

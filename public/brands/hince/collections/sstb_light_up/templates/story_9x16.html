@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Light Up Collection story 9x16</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* hince Light Up Collection - launch story 1080x1920, layout launch_hero with a flat #2A5E99 sky (data.json).
+     Content inside x 120-888, y 288-1248 (src2/_shared/FORMATS.json), axis x = 504.
+     Coral panel with the huge top-right corner rises under the bottles; swatch cut-outs fill the lower third. */
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constan.ttf"); font-weight: 400; }
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constani.ttf"); font-weight: 400; font-style: italic; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #2A5E99; }
+  .abs { position: absolute; }
+  .coral { left: 0; top: 1060px; width: 1080px; height: 860px; background: #F8D5CB; border-top-right-radius: 345px; }
+  .logo { left: 444px; top: 324px; width: 121px; }
+  .kicker { left: 120px; width: 768px; top: 384px; text-align: center; color: #FFFFFF;
+            font: 400 38.8px/1 "Constantia"; letter-spacing: -0.06em; }
+  .lettering { left: 268px; top: 430px; width: 473px; }
+  .sub { left: 120px; width: 768px; top: 676px; text-align: center; color: #FFFFFF;
+         font: 400 49.7px/1.3 "Noto Sans"; letter-spacing: -0.02em; }
+  .d1 { left: -40px; top: 1330px; width: 380px; }
+  .d2 { left: 330px; top: 1420px; width: 420px; }
+  .d3 { left: 690px; top: 1350px; width: 440px; }
+  .b { top: 812px; height: 390px; }  /* group 188-820 = 632 px wide (>= 620) */
+  .b1 { left: 188px; } .b2 { left: 412px; } .b3 { left: 636px; }
+  .lab { top: 1206px; width: 224px; text-align: center; font: italic 400 33.4px/1.2 "Constantia";
+         letter-spacing: -0.02em; white-space: nowrap; }
+  .l1 { left: 168px; color: #CC726B; } .l2 { left: 392px; color: #4C5750; } .l3 { left: 616px; color: #5A5886; }
+
+html{overflow:hidden;background:#2A5E99;}
+</style>
+</head>
+<body>
+<div class="c">
+  <div class="abs coral"></div>
+  <img class="abs d1" src="../assets/sstb_light_up__texture__light_peach_swatch.webp" alt="">
+  <img class="abs d2" src="../assets/sstb_light_up__texture__muted_green_swatch.webp" alt="">
+  <img class="abs d3" src="../assets/sstb_light_up__texture__pale_lavender_swatch.webp" alt="">
+  <img class="abs logo" src="../../../brand/assets/brand__logo__logotype_white.webp" alt="hince">
+  <div class="abs kicker">Light Up Collection</div>
+  <img class="abs lettering" src="../assets/sstb_light_up__lettering__light_up_your_day_white.webp" alt="Light Up your day">
+  <div class="abs sub">Làm cho ngày mới của bạn<br>trở nên tươi sáng hơn</div>
+  <img class="abs b b1" src="../assets/sstb_light_up__product__light_peach_bottle.webp" alt="Light Peach">
+  <img class="abs b b2" src="../assets/sstb_light_up__product__muted_green_bottle.webp" alt="Muted Green">
+  <img class="abs b b3" src="../assets/sstb_light_up__product__pale_lavender_bottle.webp" alt="Pale Lavender">
+  <div class="abs lab l1">Light Peach</div>
+  <div class="abs lab l2">Muted Green</div>
+  <div class="abs lab l3">Pale Lavender</div>
+</div>
+</body>
+</html>

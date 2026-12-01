@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>ON MUTE story 9x16</title>
+<!-- Layout hero_intro (5a416d / 01_도비라), shifted into the all-platform content box [120,288,888,1248]. -->
+<style>
+*{font-variant-numeric:lining-nums!important}
+@font-face{font-family:"OM Inter";font-weight:300;src:url("../../../fonts/DFVN Inter-Light.otf") format("opentype")}
+@font-face{font-family:"OM Inter";font-weight:400;src:url("../../../fonts/DFVN Inter-Regular.otf") format("opentype")}
+@font-face{font-family:"OM Inter";font-weight:500;src:url("../../../fonts/DFVN Inter-Medium.otf") format("opentype")}
+:root{--ink:#001111;--meta:#788082}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:#D9DFE5}
+.canvas{position:relative;width:1080px;height:1920px;overflow:hidden;
+  /* icy_hero_ground: samples 5a416d (30,30) #D9DFE5 and (960,400) #EEF2F5 */
+  background:linear-gradient(160deg,#D9DFE5 0%,#EEF2F5 60%);
+  font-family:"OM Inter",sans-serif;color:var(--ink)}
+.abs{position:absolute;display:block}
+.mist{left:-191px;top:-189px;width:1462px}
+/* key graphic: white echo lettering at 38% (97/255), only the O arcs show */
+.key{left:-635px;top:-60px;width:7146px;opacity:.38}
+.photo{left:0;top:800px;width:1080px;height:1120px;object-fit:cover;object-position:50% 0;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 20%);mask-image:linear-gradient(to bottom,transparent 0,#000 20%)}
+.grain{left:0;top:0;width:1080px;height:1920px;object-fit:cover;opacity:.4;pointer-events:none}
+.logo{left:450px;top:318px;width:179px}
+.title{left:192px;top:392px;width:696px}
+.stack{position:absolute;left:192px;top:584px;width:696px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.headline{font-weight:400;font-size:48px;letter-spacing:.01em;line-height:1.3;opacity:.9;text-wrap:balance}
+.sub{margin-top:18px;font-weight:400;font-size:36px;letter-spacing:-.01em;line-height:1.4;text-wrap:balance}
+.meta{margin-top:26px;font-weight:400;font-size:34px;line-height:1.2;color:var(--meta);white-space:pre}
+.meta .div{font-weight:300}
+.switch{left:130px;top:1130px;width:302px}
+
+html{overflow:hidden;background:#D9DFE5;}
+</style>
+</head>
+<body>
+<div class="canvas">
+  <img class="abs mist" src="../assets/rgt_on_mute__texture__mist_gradient_arc.webp" alt="">
+  <img class="abs key" src="../assets/rgt_on_mute__lettering__on_mute_echo_white.webp" alt="">
+  <!-- photo slot: refs photo (look-201, R031 Vague) — usage rights open, see data.json -->
+  <img class="abs photo" src="../refs/rgt_on_mute__ref__photo_model_r031_product.webp" alt="">
+  <img class="abs grain" src="../assets/rgt_on_mute__texture__noise_grain.webp" alt="">
+
+  <img class="abs logo" src="../assets/rgt_on_mute__element__logo_hince_ink.webp" alt="hince">
+  <img class="abs title" src="../assets/rgt_on_mute__lettering__on_mute_echo_ink.webp" alt="ON MUTE">
+  <div class="stack">
+    <p class="headline">Tắt mọi ồn ào. Bật chính mình</p>
+    <p class="sub">Khi mọi ồn ào lắng xuống, sắc màu của bạn cất tiếng</p>
+    <p class="meta">Raw Glow Gel Tint  <span class="div">I</span>  3 màu mới</p>
+  </div>
+  <img class="abs switch" src="../assets/rgt_on_mute__element__switch_on_mute.webp" alt="ON | MUTE">
+</div>
+</body>
+</html>

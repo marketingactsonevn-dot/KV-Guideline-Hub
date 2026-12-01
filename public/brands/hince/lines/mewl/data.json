@@ -1,0 +1,1274 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "mewl",
+ "name": "hince Mood Enhancer Water Liquid Glow",
+ "product_type": "lip tint (son tint bóng, glossy water tint, 4ml)",
+ "catalog": "hince/hince_mood_enhancer_water_liquid_glow",
+ "use_when": "Thiết kế ảnh/video cho son tint bóng hince Mood Enhancer Water Liquid Glow (vỏ trắng, mã W0xx): hệ thống chung của dòng; màu W001–W009 thuộc The Beginning Collection (đọc thêm mewl_the_beginning), W0011–W0013 vỏ hồng thuộc Pink Reason (đọc mewl_pink_reason).",
+ "aliases": [
+  "hince Mood Enhancer Water Liquid Glow",
+  "Mood Enhancer Water Liquid Glow",
+  "Water Liquid Glow",
+  "Water Glow",
+  "Water Glow Tint",
+  "Water Liquid Glow Tint",
+  "mood enhancer water",
+  "water liquid",
+  "MEWL",
+  "mewl",
+  "son tint bóng hince",
+  "son tint bóng Water Liquid Glow",
+  "son hince vỏ trắng",
+  "hince water glow",
+  "hince liquid glow",
+  "무드인핸서 워터 리퀴드 글로우",
+  "워터 리퀴드 글로우",
+  "W001",
+  "New Allure",
+  "W002",
+  "Borderless",
+  "W003",
+  "Harmonious",
+  "W004",
+  "Ambient",
+  "W005",
+  "Influence",
+  "W006",
+  "Refined",
+  "W007",
+  "Gifted",
+  "W008",
+  "Classical",
+  "W009",
+  "Rare Moment",
+  "Rare moment",
+  "W001 New Allure",
+  "W002 Borderless",
+  "W003 Harmonious",
+  "W004 Ambient",
+  "W005 Influence",
+  "W006 Refined",
+  "W007 Gifted",
+  "W008 Classical",
+  "W009 Rare Moment",
+  "W0011",
+  "Blushed",
+  "W0012",
+  "Cherished",
+  "W0013",
+  "Addicted",
+  "W011",
+  "W012",
+  "W013",
+  "RISE SHINE OPEN",
+  "RISE·SHINE·OPEN",
+  "Mini",
+  "W001 New Allure Mini",
+  "W003 Harmonious Mini"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "W001",
+   "name": "New Allure",
+   "hex": "#BE6269",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "title_color": "#B05963",
+   "vn": "Màu be hồng"
+  },
+  {
+   "code": "W002",
+   "name": "Borderless",
+   "hex": "#DE745D",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "title_color": "#BC6758",
+   "vn": "Màu be đào"
+  },
+  {
+   "code": "W003",
+   "name": "Harmonious",
+   "hex": "#C0433B",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "title_color": "#CC685A",
+   "vn": "Màu hồng cam"
+  },
+  {
+   "code": "W004",
+   "name": "Ambient",
+   "hex": "#D35F57",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "title_color": "#C45E58",
+   "vn": "Màu san hô nhạt"
+  },
+  {
+   "code": "W005",
+   "name": "Influence",
+   "hex": "#C11A4F",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "title_color": "#B62842",
+   "vn": "Màu đỏ hồng"
+  },
+  {
+   "code": "W006",
+   "name": "Refined",
+   "hex": "#943E45",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "title_color": null,
+   "vn": "Màu tím nâu"
+  },
+  {
+   "code": "W007",
+   "name": "Gifted",
+   "hex": "#A43F27",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "title_color": "#A6492B",
+   "vn": "Màu nâu cam"
+  },
+  {
+   "code": "W008",
+   "name": "Classical",
+   "hex": "#96081D",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "title_color": "#9F001D",
+   "vn": "Màu đỏ thuần"
+  },
+  {
+   "code": "W009",
+   "name": "Rare Moment",
+   "hex": "#BB6050",
+   "hex_from": "research/hince/hince_mood_enhancer_water_liquid_glow/facts.json",
+   "title_color": "#AC4C3E",
+   "vn": "Màu be"
+  }
+ ],
+ "shades_note": "Line core = 9 màu W001–W009 (catalog gắn The Beginning Collection). W0011 Blushed, W0012 Cherished, W0013 Addicted (vỏ hồng) ở unit mewl_pink_reason. title_color = màu chữ tên màu trên trang shade (research/_psd/hince/ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9, type layers '<tên màu>'); W006 Refined không đọc được run màu (xem open). vn = mô tả màu trong HINCE_PRODUCT_INFO.tsv cột Product DESCRIPTION.",
+ "story": "Son tint bóng dạng nước của hince: lớp màu trong veo, bóng ẩm như vừa thoa nước, giữ đúng sắc khí riêng của từng người (\"Nâng tầm sắc khí\"). Trang mô tả dựng quanh từng sắc son: ảnh mẫu ánh sáng ấm, tên màu serif lớn đúng màu son, lip macro bóng và tấm gradient màu son như mặt nước.",
+ "mood_keywords": [
+  "trong veo",
+  "bóng nước",
+  "ấm áp",
+  "thanh lịch",
+  "bóng mượt",
+  "serif mềm",
+  "gradient màu son",
+  "ánh sáng ban ngày"
+ ],
+ "signature": [
+  "Tên màu là chữ serif Constantia lớn (97 px @1080), Title Case, tô đúng màu của son đó (New Allure #B05963, Classical #9F001D…), số thứ tự 2 chữ số nhỏ phía trên cùng màu.",
+  "Tấm 'shade panel': gradient chéo của chính màu son (đậm góc trên phải → nhạt góc dưới trái) với ô ảnh gloss/thạch bóng đặt giữa — luôn đi cặp với lip macro bóng nước bên trái.",
+  "Ảnh mẫu full-width có góc dưới phải bo tròn lớn (≈0.12 W), phần còn lại vuông; nền trang trắng.",
+  "Huy hiệu số thứ tự hình thoi lệch (rhombus) hồng #D47379 với số trắng, đặt giữa trên tiêu đề section.",
+  "Tiêu đề section serif (Palatino → kit Constantia) 65 px màu đen 80 %, thân chữ Noto Sans 32 px, cụm đầu đậm (Bold) rồi Regular.",
+  "Vỏ trắng sữa, nắp tròn, viền vàng hồng mảnh, đáy trong thấy màu son + chữ hince; luôn chụp cặp thân + cọ.",
+  "Lettering mảnh 'RISE·SHINE·OPEN' (nét hairline trắng, chữ cao hẹp) dùng ở hero/campaign The Beginning."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9",
+   "what": "PSB trang mô tả VN 14 artboard (1000 px): font/size/màu mọi type layer, shade panel 12/13 사본, RISE·SHINE·OPEN smart object (export 014), artboard 03 shade page"
+  },
+  {
+   "file": "research/_psd/hince/hince_Mood_Enhancer_Water_Liquid_Glow_SKU_Mini_sku_Mini_29d429",
+   "what": "SKU Mini 800×800: mã + tên Constantia 32 / Constantia-Bold 32 #A46C68, pill 'Mini'"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_Descriptions_03_New_Allure.jpg",
+   "what": "trang shade W001: bố cục, góc bo ảnh (đo trên JPG 1000×2647)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg",
+   "what": "huy hiệu thoi '01', tiêu đề section, dải texture 4 màu"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/SKU/",
+   "what": "SKU 01–09 (panel gradient bóng + mã/tên trắng + lip macro), Ảnh Chính"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Nukki/",
+   "what": "cut-out sản phẩm + texture từng màu (3000×3000)"
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/HINCE_PRODUCT_INFO.tsv",
+   "what": "mô tả màu VN, loại sản phẩm, dung tích"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg pixel (445,155)",
+   "use": "nền trang, mọi section chữ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#000000",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 03뉴얼루어 / Màu be hồng sẽ thêm một cấp… (layer opacity 204 = 80 %)",
+   "use": "thân chữ và tiêu đề section, luôn ở opacity 80 % (hiển thị ≈ #333333)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#7B686B",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 13 / LÀM THẾ NÀO ĐỂ CẢI THIỆN TÂM TRẠNG CỦA BẠN",
+   "use": "tiêu đề section viết HOA (taupe hồng)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#86787A",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 14 / COLORS",
+   "use": "tiêu đề COLORS của lưới màu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D47379",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg pixel (500,180) (vector diamond)",
+   "use": "huy hiệu thoi số thứ tự"
+  },
+  {
+   "role": "chữ",
+   "hex": "#865C5D",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 01 / MOOD ENHANCER WATER LIQUID GLOW",
+   "use": "dòng tên line viết HOA, chân trang"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#A46C68",
+   "from": "hince_Mood_Enhancer_Water_Liquid_Glow_SKU_Mini_sku_Mini_29d429 / W001 New Allure + Rectangle 2",
+   "use": "mã/tên trên SKU nền trắng và pill 'Mini' (cũng = logo color của brand)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#ECECEB",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 14 / New Allure (COLORS tile)",
+   "use": "tên màu trắng ngà trên ô gradient màu"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#B05963",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 03뉴얼루어 / New Allure",
+   "use": "tên màu W001"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#BC6758",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 04보더리스 / Borderless",
+   "use": "tên màu W002"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CC685A",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 05하모니어스 / Harmonious",
+   "use": "tên màu W003"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C45E58",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 07엠비언트 / Ambient",
+   "use": "tên màu W004"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#B62842",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 08인플루언스 / Influence",
+   "use": "tên màu W005"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#A6492B",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 10기프티드 / Gifted",
+   "use": "tên màu W007"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#9F001D",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 06클래시컬 / Classical",
+   "use": "tên màu W008"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#AC4C3E",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 11레어모먼트 / Rare moment",
+   "use": "tên màu W009"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Bảng màu shade W001 New Allure",
+   "stops": [
+    [
+     "#CE575F",
+     0
+    ],
+    [
+     "#E3938F",
+     50
+    ],
+    [
+     "#F2CAC0",
+     100
+    ]
+   ],
+   "angle": 225,
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / exports/034_shape__12_9.png sampled at (0.9,0.05) (0.5,0.5) (0.1,0.95)",
+   "use": "card shade panel; đậm góc trên phải → nhạt góc dưới trái"
+  },
+  {
+   "name": "Bảng màu shade W002 Borderless",
+   "stops": [
+    [
+     "#E78961",
+     0
+    ],
+    [
+     "#E37B5F",
+     50
+    ],
+    [
+     "#E0785D",
+     100
+    ]
+   ],
+   "angle": 225,
+   "from": "86b9f9 / exports/045_shape__12_9.png same sampling"
+  },
+  {
+   "name": "Bảng màu shade W003 Harmonious",
+   "stops": [
+    [
+     "#E98C65",
+     0
+    ],
+    [
+     "#E57F5D",
+     50
+    ],
+    [
+     "#E17A5E",
+     100
+    ]
+   ],
+   "angle": 225,
+   "from": "86b9f9 / exports/054_shape__12_15.png same sampling"
+  },
+  {
+   "name": "Bảng màu shade W004 Ambient",
+   "stops": [
+    [
+     "#E08477",
+     0
+    ],
+    [
+     "#E2958D",
+     50
+    ],
+    [
+     "#DFA099",
+     100
+    ]
+   ],
+   "angle": 225,
+   "from": "86b9f9 / exports/076_shape__12_15.png same sampling"
+  },
+  {
+   "name": "Bảng màu shade W005 Influence",
+   "stops": [
+    [
+     "#E9C0C4",
+     0
+    ],
+    [
+     "#E37291",
+     50
+    ],
+    [
+     "#E02E4F",
+     100
+    ]
+   ],
+   "angle": 225,
+   "from": "86b9f9 / exports/085_shape__12_16.png same sampling (đảo chiều: nhạt góc trên phải)"
+  },
+  {
+   "name": "Bảng màu shade W007 Gifted",
+   "stops": [
+    [
+     "#EFB156",
+     0
+    ],
+    [
+     "#D66E09",
+     50
+    ],
+    [
+     "#CF5C13",
+     100
+    ]
+   ],
+   "angle": 225,
+   "from": "86b9f9 / exports/103_shape__12_15.png same sampling"
+  },
+  {
+   "name": "Bảng màu shade W008 Classical",
+   "stops": [
+    [
+     "#D3343C",
+     0
+    ],
+    [
+     "#E7878C",
+     50
+    ],
+    [
+     "#EABAC2",
+     100
+    ]
+   ],
+   "angle": 225,
+   "from": "86b9f9 / exports/065_shape__12_16.png same sampling"
+  },
+  {
+   "name": "Bảng màu shade W009 Rare Moment",
+   "stops": [
+    [
+     "#EFA68E",
+     0
+    ],
+    [
+     "#DA856E",
+     50
+    ],
+    [
+     "#BB5F46",
+     100
+    ]
+   ],
+   "angle": 225,
+   "from": "86b9f9 / exports/113_shape__12_16.png same sampling"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên màu (shade)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 97.2,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#B05963",
+   "effects": "none; màu = title_color của shade",
+   "sample": "New Allure",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 03뉴얼루어 / New Allure (90 px @1000, leading_px 56.6 = 1 dòng)"
+  },
+  {
+   "role": "Mã màu (shade)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.7,
+   "tracking": -20,
+   "leading": 1.29,
+   "case": "upper",
+   "color": "#B05963",
+   "effects": "none; số 2 chữ số (01–09) đặt giữa, 53 px @1080 trên baseline tên màu",
+   "sample": "01",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 03뉴얼루어 / 01 (34 px @1000)"
+  },
+  {
+   "role": "body",
+   "font_original": "NotoSans-Bold + NotoSans-Regular",
+   "font_kit": "Noto Sans Bold / Regular",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf; fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -20,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "opacity 80 %; cụm mô tả màu đầu câu Bold, phần còn lại Regular; căn giữa",
+   "sample": "Màu be hồng sẽ thêm một cấp độ thanh lịch mới cho vẻ ngoài của bạn.",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 03뉴얼루어 / Màu be hồng sẽ thêm một cấp… (30 px, leading 48)"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "PalatinoLinotype-Roman",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "opacity 80 %; căn giữa, 2 dòng",
+   "sample": "Tông màu ấm nhưng trung tính",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 02 / Tông màu ấm nhưng trung tính (60 px, leading 72)"
+  },
+  {
+   "role": "Tiêu đề phân mục (chữ in hoa)",
+   "font_original": "PalatinoLinotype-Roman",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -20,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#7B686B",
+   "effects": "none",
+   "sample": "LÀM THẾ NÀO ĐỂ CẢI THIỆN TÂM TRẠNG CỦA BẠN",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 13 / LÀM THẾ NÀO ĐỂ CẢI THIỆN TÂM TRẠNG CỦA BẠN"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (hero)",
+   "font_original": "NotoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "opacity 80 %; dòng 2 là tên line viết HOA cùng cỡ",
+   "sample": "Nâng tầm sắc khí\nWATER LIQUID GLOW",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 01 / Nâng tầm sắc khí WATER LIQUID GLOW (60 px)"
+  },
+  {
+   "role": "Số trong huy hiệu",
+   "font_original": "WalkwayExpandBlack",
+   "font_kit": "Montserrat Medium (chỉ chữ số)",
+   "font_kit_file": "fonts/Montserrat-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "đặt giữa huy hiệu thoi #D47379",
+   "sample": "01",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 02 / 01 (WalkwayExpandBlack 20 px)"
+  },
+  {
+   "role": "Chú thích tab tông màu",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.1,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "chữ trắng ở mép dưới ô ảnh texture",
+   "sample": "Warm yet Neutral Tones",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 02 / Warm yet Neutral Tones (26 px)"
+  },
+  {
+   "role": "Tiêu đề lưới",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#86787A",
+   "effects": "none",
+   "sample": "COLORS",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 14 / COLORS (65 px)"
+  },
+  {
+   "role": "Tên shade trên ô lưới",
+   "font_original": "Constantia + Akkurat (số)",
+   "font_kit": "Constantia Regular (số: Be Vietnam Pro Regular 28.1)",
+   "font_kit_file": "fonts/constan.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 58.3,
+   "tracking": -20,
+   "leading": 0.92,
+   "case": "title",
+   "color": "#ECECEB",
+   "effects": "số Akkurat 26 px @1000 phía trên tên, cùng màu",
+   "sample": "New Allure",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 14 / New Allure + 01 (Constantia 54, Akkurat 26)"
+  },
+  {
+   "role": "Chú thích tên dòng sản phẩm",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23.8,
+   "tracking": 20,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#865C5D",
+   "effects": "none",
+   "sample": "MOOD ENHANCER WATER LIQUID GLOW",
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 01 / MOOD ENHANCER WATER LIQUID GLOW (22 px, tracking 20)"
+  },
+  {
+   "role": "Mã màu + tên màu SKU",
+   "font_original": "Constantia + Constantia-Bold",
+   "font_kit": "Constantia Regular / Bold",
+   "font_kit_file": "fonts/constan.ttf; fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.06,
+   "case": "title",
+   "color": "#A46C68",
+   "effects": "2 dòng căn giữa: mã Regular, tên Bold; trên SKU ảnh màu (01–09) cùng cỡ nhưng trắng #FFFFFF",
+   "sample": "W001\nNew Allure",
+   "from": "hince_Mood_Enhancer_Water_Liquid_Glow_SKU_Mini_sku_Mini_29d429 / W001 New Allure (32 px @800)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.7,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "trong pill #A46C68 bo tròn, 122×34 px @1080",
+   "sample": "Mini",
+   "from": "hince_Mood_Enhancer_Water_Liquid_Glow_SKU_Mini_sku_Mini_29d429 / Mini + Rectangle 2 (90×25 @800)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "rise_shine_open",
+   "text": "RISE·SHINE·OPEN",
+   "desc": "Chữ in hoa hairline cực mảnh, thân cao hẹp, nét đơn đều (không tương phản), các từ nối bằng chấm giữa; R/S có đuôi cong mảnh, O tròn hở. Màu trắng #FFFFFF trên ảnh ấm (mustard/apricot). Tỉ lệ 7.5:1.",
+   "asset": "assets/mewl__lettering__rise_shine_open_white.webp",
+   "variants": [],
+   "font_original": "Lettering tùy chỉnh (Vector Smart Object)",
+   "recipe": "Nếu không dùng được PNG: font hairline condensed geometric caps (vd. weight Thin của một display sans hẹp), tracking +40, chấm giữa '·' cao giữa x-height, cỡ cap = 0.13 chiều rộng khối; trắng phẳng, không bóng.",
+   "ai_prompt": "The words RISE·SHINE·OPEN in ultra-thin hairline uppercase display letters, tall and narrow, monoline white strokes, small round middle dots between words, elegant fashion-magazine lettering, transparent background",
+   "when": "CHỈ dùng cho bài thuộc chiến dịch The Beginning (quyết định B8 — không dùng cho bài core thông thường).",
+   "dont": [
+    "không gõ lại bằng font thường",
+    "không đổi sang màu khác trắng khi chưa có nguồn",
+    "không đặt trên nền trắng (nét mảnh biến mất)"
+   ],
+   "from": "ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 01 / Vector Smart Object (export 014, 791×106 @1000, bbox 105,1262–896,1368)",
+   "svg": "assets/mewl__lettering__rise_shine_open_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 11 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "badge_diamond",
+   "name": "Huy hiệu số hình thoi lệch",
+   "type": "badge",
+   "asset": "assets/mewl__element__badge_diamond_01.webp",
+   "desc": "Hình thoi dẹt lệch (đỉnh trên lệch phải, đỉnh dưới lệch trái), màu hồng #D47379, số '01' trắng ở giữa.",
+   "spec": "109×42 px @1080 (101×39 @1000); fill #D47379; số Montserrat Medium 21.6 px trắng (gốc WalkwayExpandBlack 20); CSS: clip-path polygon(0 50%, 55% 0, 100% 50%, 45% 100%)",
+   "when": "đánh số section 01/02/03 trên tiêu đề",
+   "placement": "giữa ngang, cách đỉnh tiêu đề section 25–30 px",
+   "from": "86b9f9 / 02 / 01 + vector shape (ColorOverlay #D47379); PNG cắt từ Descriptions_02_1.jpg (440,150)-(580,215)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "card_shade_panel",
+   "name": "Tấm gradient màu son + ô gloss",
+   "type": "card",
+   "asset": "assets/mewl__element__card_shade_panel_W001.webp",
+   "desc": "Khung gradient màu son W001 (đậm góc trên phải → nhạt góc dưới trái) với ô ảnh son bóng/thạch đặt giữa, không viền, không bo.",
+   "spec": "khung 555×755 px @1080 (514×699 @1000); ô trong 393×582 (364×539) căn giữa, lề ngang 81 px; gradient theo bảng gradients 'shade panel <code>'",
+   "when": "nửa phải của khối 'lip macro + panel' ở trang shade; nửa trái là lip macro",
+   "placement": "nửa phải, mép phải sát mép canvas",
+   "from": "86b9f9 / 03뉴얼루어 / shapes [2934,1729,3448,2428] + [3007,1807,3371,2346] (clipped smart objects); PNG từ export 030 artboard 03 crop (498,1729)-(1000,2427)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "card_shade_gradient",
+   "name": "Gradient màu son trơn",
+   "type": "card",
+   "asset": "assets/mewl__element__card_shade_gradient_W001.webp",
+   "desc": "Tấm gradient trơn của màu W001 (không ô gloss).",
+   "spec": "511×696 @1000; dựng CSS bằng gradients 'shade panel <code>' cho màu khác",
+   "when": "nền ô COLORS, nền SKU bên trái",
+   "placement": "nửa canvas",
+   "from": "86b9f9 / 03뉴얼루어 / 12 사본 9 (export 034)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_round_corner",
+   "name": "Ảnh mẫu bo góc dưới phải",
+   "type": "frame",
+   "asset": "assets/mewl__element__spec_photo_round_corner.webp",
+   "desc": "Ảnh mẫu tràn ngang, chỉ góc dưới phải bo tròn lớn, 3 góc còn lại vuông.",
+   "spec": "border-bottom-right-radius ≈ 0.12 W (≈130 px ở khung 1080; đo 110–120 px ở khung 1000: mép phải bo cong từ y 1150 đến y 1262 trên ảnh cao 1262 px).",
+   "when": "hero/shade page: ảnh mẫu trên nền trắng",
+   "placement": "full width, sát mép trên",
+   "from": "Description_03_New_Allure.jpg rows 1150–1262 (đo)",
+   "svg": "assets/mewl__element__spec_photo_round_corner.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tone_tab",
+   "name": "Ô ảnh texture có chú thích tông",
+   "type": "card",
+   "asset": "assets/mewl__element__spec_tone_tab.webp",
+   "desc": "2 ô ảnh texture cạnh nhau (nền xanh trời + vệt son), chú thích Constantia trắng 'Warm yet Neutral Tones' / 'Cool but Neutral Tones' ở mép dưới.",
+   "spec": "mỗi ô ≈ 477×597 px @1080 (442×553 @1000), khe 0; chữ 28 px trắng, lề dưới 24 px",
+   "when": "giải thích nhóm tông ấm/lạnh",
+   "placement": "dưới tiêu đề section, giữa trang",
+   "from": "86b9f9 / 02 / shapes 609, 608 + Warm yet Neutral Tones",
+   "svg": "assets/mewl__element__spec_tone_tab.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "colors_grid_tile",
+   "name": "Hàng lưới COLORS",
+   "type": "card",
+   "asset": "assets/mewl__element__spec_colors_grid_tile.webp",
+   "desc": "Mỗi hàng = lip macro (trái) + ô gradient màu son (phải) có số + tên màu trắng ngà ở giữa.",
+   "spec": "mỗi ô 552×350 px @1080 (511×324 @1000), không khe; số Be Vietnam Pro 28 px, tên Constantia 58 px #ECECEB",
+   "when": "trang bảng màu",
+   "placement": "toàn chiều ngang, xếp dọc dưới 'COLORS'",
+   "from": "86b9f9 / 14 / group 1–9 (shape 4 사본 n)",
+   "svg": "assets/mewl__element__spec_colors_grid_tile.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "product_pair",
+   "name": "Cặp thân + cọ",
+   "type": "card",
+   "asset": "assets/mewl__product__W001_new_allure.webp",
+   "desc": "Cut-out vỏ trắng + cọ đứng song song, thân trái cọ phải.",
+   "spec": "PNG 944×1800; trong template đặt cao 0.38–0.45 H canvas",
+   "when": "mọi bố cục sản phẩm",
+   "placement": "giữa hoặc nửa trái",
+   "from": "Nukki/…w001-new-allure…product__630e3be2cc49db0fb619.png",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_smear",
+   "name": "Vệt son bóng",
+   "type": "texture",
+   "asset": "assets/mewl__texture__smear_W001_new_allure.webp",
+   "desc": "Vệt son trong bóng có highlight trắng, nền trong suốt.",
+   "spec": "PNG 1206×1400; W008: assets/mewl__texture__smear_W008_classical.png.",
+   "when": "sau/chéo sản phẩm, trang trí nền 9:16",
+   "placement": "chồng sau sản phẩm, xoay ≤ 20°",
+   "from": "Nukki/…w001…texture__2250b49752fb6eefb54a.png; …w008…texture__5209c246c523d626e803.png",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_gloss_inset",
+   "name": "Ảnh gloss thạch",
+   "type": "texture",
+   "asset": "assets/mewl__texture__gloss_inset_W001_new_allure.webp",
+   "desc": "Ảnh macro bề mặt son như thạch/nước, highlight trắng mềm.",
+   "spec": "360×536 @1000 (gốc clip); dùng làm ô trong của card_shade_panel",
+   "when": "ô gloss trong panel",
+   "placement": "giữa panel",
+   "from": "86b9f9 / 03뉴얼루어 / 13 사본 11 (export 036)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_jelly_pill",
+   "name": "Pill bóng 3D chuẩn dòng (MOOD ENHANCER WA)",
+   "type": "pill",
+   "asset": "assets/mewl__element__kit_jelly_pill.webp",
+   "svg": "assets/mewl__element__kit_jelly_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Pill bóng 3D thanh lịch chuẩn dòng Raw Glow / Water Liquid Glow HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (MOOD ENHANCER WA)",
+   "type": "pill",
+   "asset": "assets/mewl__element__kit_shade_pill.webp",
+   "svg": "assets/mewl__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "shade_section",
+   "name": "Trang shade: ảnh mẫu → tên màu → lip macro + panel",
+   "format": "4x5",
+   "ref": "refs/mewl__ref__shade_page_W001.webp",
+   "zones": [
+    {
+     "name": "model photo (bo góc dưới phải)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.3988,
+     "px": [
+      0,
+      0,
+      1000,
+      1056
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "element photo_round_corner"
+    },
+    {
+     "name": "Mã màu (shade)",
+     "x": 0.43,
+     "y": 0.429,
+     "w": 0.14,
+     "h": 0.0302,
+     "px": [
+      430,
+      1136,
+      140,
+      80
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "shade code Constantia 36.7 màu title_color"
+    },
+    {
+     "name": "Tên màu (shade)",
+     "x": 0.152,
+     "y": 0.4653,
+     "w": 0.696,
+     "h": 0.0695,
+     "px": [
+      152,
+      1232,
+      696,
+      184
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "shade name Constantia 97.2 màu title_color"
+    },
+    {
+     "name": "mô tả",
+     "x": 0.152,
+     "y": 0.5438,
+     "w": 0.696,
+     "h": 0.0725,
+     "px": [
+      152,
+      1440,
+      696,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "body Noto Sans 32.4 (Bold cụm màu + Regular)"
+    },
+    {
+     "name": "ảnh cận môi (macro)",
+     "x": 0.0,
+     "y": 0.6405,
+     "w": 0.492,
+     "h": 0.3595,
+     "px": [
+      0,
+      1696,
+      492,
+      952
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ảnh lip macro bóng (hoặc product_pair trên gradient nhạt)"
+    },
+    {
+     "name": "bảng màu (shade panel)",
+     "x": 0.492,
+     "y": 0.6405,
+     "w": 0.508,
+     "h": 0.3595,
+     "px": [
+      492,
+      1696,
+      508,
+      952
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "element card_shade_panel"
+    }
+   ],
+   "rules": [
+    "tỉ lệ gốc trang 1000×2647: ảnh 0–0.476, mã 0.505, tên 0.526–0.552, mô tả 0.564–0.605, khối macro+panel 0.653–0.917",
+    "nền trắng; chữ căn giữa",
+    "tên màu luôn đúng title_color của màu đó"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2648
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2608
+    ]
+   },
+   "ref_size": [
+    604,
+    1600
+   ]
+  },
+  {
+   "id": "sku_shade_square",
+   "name": "SKU: panel màu + sản phẩm | lip macro",
+   "format": "1x1",
+   "ref": "refs/mewl__ref__sku_W001.webp",
+   "zones": [
+    {
+     "name": "bảng màu (shade panel)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.4889,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      528,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "gradient bóng màu son (sóng nước)"
+    },
+    {
+     "name": "mã màu + tên",
+     "x": 0.1,
+     "y": 0.0815,
+     "w": 0.3111,
+     "h": 0.0667,
+     "px": [
+      108,
+      88,
+      336,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "SKU shade code + name, trắng",
+     "layer_note": "L3 đặt trên: shade panel (L0)"
+    },
+    {
+     "name": "cặp sản phẩm",
+     "x": 0.1,
+     "y": 0.2593,
+     "w": 0.3111,
+     "h": 0.6444,
+     "px": [
+      108,
+      280,
+      336,
+      696
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "product_pair",
+     "layer_note": "L2 đặt trên: shade panel (L0)"
+    },
+    {
+     "name": "ảnh cận môi (macro)",
+     "x": 0.4889,
+     "y": 0.0,
+     "w": 0.5111,
+     "h": 1.0,
+     "px": [
+      528,
+      0,
+      552,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh lip macro đeo màu"
+    }
+   ],
+   "rules": [
+    "chữ trắng chỉ trên panel màu trung–đậm",
+    "không logo trên SKU màu; SKU nền trắng có 'hince OFFICIAL' góc dưới phải"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "colors_grid",
+   "name": "Lưới COLORS",
+   "format": "4x5",
+   "ref": "refs/mewl__ref__texture_tabs_page.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.304,
+     "y": 0.0403,
+     "w": 0.4,
+     "h": 0.0605,
+     "px": [
+      304,
+      80,
+      400,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tiêu đề lưới COLORS"
+    },
+    {
+     "name": "Các hàng",
+     "x": 0.0,
+     "y": 0.129,
+     "w": 1.0,
+     "h": 0.8508,
+     "px": [
+      0,
+      256,
+      1000,
+      1688
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "colors_grid_tile × n (lip macro | gradient + tên)"
+    }
+   ],
+   "rules": [
+    "mỗi hàng cao 0.3 W",
+    "tên màu trắng ngà #ECECEB trên gradient của chính màu đó"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1984
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1944
+    ]
+   },
+   "ref_size": [
+    808,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "vỏ trắng sữa, viền vàng hồng, đáy trong thấy màu son; luôn cặp thân + cọ; chụp thẳng, bóng đổ mềm",
+  "model": "mẫu châu Á, da căng bóng, ánh sáng ban ngày ấm; lip macro môi bóng nước có highlight trắng",
+  "background": "trắng cho trang chữ; ảnh nền ấm (mustard/apricot/đất hồng) cho hero; gradient màu son cho panel",
+  "light": "ánh sáng mềm ấm, highlight trắng trên môi và vệt son",
+  "props": "vệt son, giọt nước/thạch bóng; không prop rời"
+ },
+ "copy_voice": "Tiếng Việt ngắn, mềm, giọng gợi cảm xúc ('Nâng tầm sắc khí', 'thêm một cấp độ thanh lịch mới'); tên màu và tên line giữ tiếng Anh; câu mô tả màu bắt đầu bằng cụm màu in đậm (vd. 'Màu be hồng').",
+ "do": [
+  "Tên màu đúng title_color của màu đó",
+  "Ghép lip macro bóng với panel gradient màu son",
+  "Nền trắng, nhiều khoảng thở, chữ căn giữa",
+  "Dùng cut-out Nukki thật, cặp thân + cọ"
+ ],
+ "dont": [
+  "Không dùng vỏ hồng (Pink Reason) cho màu W001–W009",
+  "Không tô tên màu bằng màu chung của brand",
+  "Không làm bokeh bằng ảnh sản phẩm mờ",
+  "Không thêm claim (%, test, 'không gây kích ứng')"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/mewl__ref__shade_page_W001.webp",
+   "shows": "trang shade W001: ảnh bo góc, tên màu serif màu son, lip macro + panel"
+  },
+  {
+   "file": "refs/mewl__ref__texture_tabs_page.webp",
+   "shows": "huy hiệu thoi 01, tiêu đề section, dải texture 4 màu, tone tabs"
+  },
+  {
+   "file": "refs/mewl__ref__hero_page.webp",
+   "shows": "hero: ảnh mẫu nền ấm + headline 'Nâng tầm sắc khí / WATER LIQUID GLOW'"
+  },
+  {
+   "file": "refs/mewl__ref__sku_W001.webp",
+   "shows": "SKU màu: panel gradient bóng + mã/tên trắng + lip macro"
+  },
+  {
+   "file": "refs/mewl__ref__sku_main_1.webp",
+   "shows": "ảnh chính SKU"
+  },
+  {
+   "file": "refs/mewl__ref__sku_main_2.webp",
+   "shows": "ảnh chính SKU 2"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout shade_section (biến thể không ảnh mẫu)",
+    "element badge_diamond",
+    "element card_shade_panel",
+    "product W001",
+    "type section title / shade code / shade name / body / line name caption",
+    "logo color"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient shade panel W008 Classical (full frame)",
+    "lettering rise_shine_open",
+    "product W008",
+    "texture smear W008",
+    "type shade code / shade name (trắng)",
+    "logo white"
+   ]
+  }
+ ],
+ "campaign_lettering_rule": "Lettering 'RISE·SHINE·OPEN' thuộc chiến dịch The Beginning — chỉ dùng cho bài chiến dịch The Beginning, không dùng mặc định cho bài core (quyết định B8). Tên dòng viết chuẩn theo catalog TSV: hince Mood Enhancer Water Liquid Glow.",
+ "resolved_decisions": [
+  {
+   "topic": "B4_VECTOR",
+   "question": "W006 Refined: không đọc được màu chữ tên màu trong PSB (artboard 09 không có type layer tên) — cần xác nhận #?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "RISE·SHINE·OPEN là lettering của chiến dịch The Beginning (xuất hiện cả trang ndep 05) hay của riêng line? Hiện ghi ở cả hai unit.",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Bản Mini (W001/W003 Mini, ống nhỏ) có SKU riêng nhưng không có unit — cần unit 'mewl_mini' extends mewl?",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font gốc Palatino/WalkwayExpand không có trong kit: đang thay Constantia/Montserrat — chủ duyệt?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Dòng 'Mood Enhancer Water Liquid Glow' trên Shopee/TikTok gọi là gì (Water Glow Tint?) — cần tên VN chính thức.",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Mood Enhancer Water Liquid Glow): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Tên màu là chữ serif Constantia lớn (97 px @1080), Title Case, tô đúng màu của son đó (New Allure #B05963, Cla.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #9F001D hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Mood Enhancer Water Liquid Glow): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Mood Enhancer Water Liquid Glow): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Mood Enhancer Water Liquid Glow): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

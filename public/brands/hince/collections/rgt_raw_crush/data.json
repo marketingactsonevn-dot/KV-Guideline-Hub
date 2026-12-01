@@ -1,0 +1,1688 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "rgt_raw_crush",
+ "name": "Raw Crush Collection",
+ "product_type": "lip tint",
+ "use_when": "Thiết kế cho Raw Crush Collection của hince Raw Glow Gel Tint (màu R011–R015) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+ "aliases": [
+  "Raw Crush",
+  "RAW CRUSH",
+  "raw crush collection",
+  "bộ sưu tập Raw Crush",
+  "로우 크러쉬",
+  "2024 F/W RAW GLOW COLLECTION",
+  "24 F/W",
+  "R011",
+  "Chai",
+  "R012",
+  "Raw Fig",
+  "R013",
+  "Pink Pepper",
+  "R014",
+  "Raw Coco",
+  "R015",
+  "Bite",
+  "Sunghoon",
+  "ENHYPEN SUNGHOON"
+ ],
+ "applies_to_lines": [
+  "rgt"
+ ],
+ "shades": [
+  {
+   "code": "R011",
+   "name": "Chai",
+   "hex": "#BE6C68",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R011]"
+  },
+  {
+   "code": "R012",
+   "name": "Raw Fig",
+   "hex": "#AC3A47",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R012]"
+  },
+  {
+   "code": "R013",
+   "name": "Pink Pepper",
+   "hex": "#E2465D",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R013]"
+  },
+  {
+   "code": "R014",
+   "name": "Raw Coco",
+   "hex": "#9B4B4C",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R014]"
+  },
+  {
+   "code": "R015",
+   "name": "Bite",
+   "hex": "#9F1634",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R015]"
+  }
+ ],
+ "story": "RAW CRUSH là bộ sưu tập Raw Glow Gel Tint mùa 2024 F/W: trái cây dập, hạt tiêu hồng đập vỡ, sô-cô-la — 'trở lại, táo bạo hơn'. Ba từ khoá được in thành thanh hashtag: #TỰ NHIÊN #TÁO BẠO #CHÂN THẬT. Trang chi tiết gọi đây là 'bộ sưu tập táo bạo và đậm chất nghệ thuật', đi cùng hình ảnh đại diện ENHYPEN SUNGHOON gợi cảm xúc sâu lắng và cá tính. 5 sắc màu từ nude hồng ánh nâu (Chai) tới đỏ lạnh (Bite).",
+ "mood_keywords": [
+  "mộc mạc, tự nhiên",
+  "Rung động",
+  "táo bạo, đậm nét",
+  "chân thực",
+  "rực rỡ (vivid)",
+  "táo bạo",
+  "chân thật",
+  "tự nhiên",
+  "rượu vang",
+  "trái cây dập",
+  "đậm chất nghệ thuật"
+ ],
+ "signature": [
+  "Bộ duy nhất của Raw Glow Gel Tint dùng nền TỐI: gradient rượu vang #3D0101 → #4A0F11 → #330102, trên đó một khối panel đỏ phẳng #E85D60 → #BB2E37 (trái sáng, phải tối) chứa sản phẩm.",
+  "Chữ RAW CRUSH vẽ tay bằng cọ khô thành gel 3D bóng màu rượu vang (2 dòng so le: RAW trái-trên, CRUSH lệch phải-dưới, chữ nghiêng lên ~12°), luôn đè lên mép trên panel đỏ — dùng PNG thật lettering raw_crush_brush_3d, không gõ lại bằng font.",
+  "Lockup chữ serif trắng 'RAW CRUSH' (≈127 px @1080) + kicker '2024 F/W RAW GLOW COLLECTION' phía trên + thanh hashtag chữ nhật đỏ #980716 '#TỰ NHIÊN #TÁO BẠO #CHÂN THẬT' ngay dưới, căn giữa trên nền đỏ #BD3C3F → #7C212A.",
+  "Header shade: dải trắng cao ≈32% chiều ngang có bụi sắc tố (speckle) cùng màu shade, tên shade serif hoa lớn (≈123 px) màu shade bên trái, mô tả đậm nhỏ (≈36 px) dưới, vệt/khối son bóng bị cắt ở mép phải.",
+  "Sản phẩm đặt trong mảnh kính/băng vỡ hoặc trên trụ tròn đỏ, giọt son nhỏ giọt từ đầu cọ; đạo cụ thật theo tên shade: hạt tiêu hồng, quả sung, trà chai, sô-cô-la.",
+  "Tag 'MỚI' đỏ sẫm: chữ nhật #740000 chữ trắng đậm (trang chi tiết) và pill nhỏ #C83067 chữ 'MỚI' nghiêng (bảng màu 800×800).",
+  "Model nam ENHYPEN SUNGHOON áo da, nền đỏ tối; headline trắng đậm IN HOA 2 dòng góc dưới trái."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_Long_ver_VIE_raw_crush_1_1.jpg",
+   "what": "Trang dài 2000×10487 (flatten, không layer): hero lettering 3D + panel đỏ + kính vỡ, lockup serif + thanh hashtag, model Sunghoon + headline. Nguồn độ phân giải cao nhất của KV Raw Crush."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_Long_ver_VIE_raw_crush_1_2.jpg",
+   "what": "Trang 2000×3667: dải tối #20060D, lettering RAW CRUSH nhỏ 2 dòng (bản keyed), câu 'Bộ sưu tập táo bạo và đậm chất nghệ thuật', bóng model trên nền đỏ."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_Long_ver_Shopee_CUT_VIE_raw_crush_*.jpg",
+   "what": "Bản cắt Shopee 893–1000 px: 2_1_01 tag MỚI + tiêu đề nghiêng 'CHÂN THẬT VÀ TỰ NHIÊN HƠN' + quạt vệt son; 3_01…3_09 header từng shade; 7_01 lettering phẳng magenta + '5 MÀU SẮC MỚI'."
+  },
+  {
+   "file": "research/_psd/hince/Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_2_Ma_u_Sunghoon_645e06",
+   "what": "Ảnh chính 800×800 có layer: hashtag Constantia-Italic hoa xếp bậc thang, subtitle trộn Constantia-Italic + Noto Sans CJK KR Bold, nền đỏ, sản phẩm trên trụ đỏ."
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_3_9295c3",
+   "what": "Bảng màu 800×800: 'Bảng màu'/'Màu mới' Constantia-Italic, dải '2024 F/W ( RAW CRUSH )' gom R011–R015."
+  },
+  {
+   "file": "research/_psd/hince/hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_7_fb8ea9",
+   "what": "Bản đồ tông 800×800: nhãn trục Constantia-Bold hoa, tag 'mới' NotoSansCJKkr-Bold nghiêng giả trên pill #C83067."
+  },
+  {
+   "file": "research/_psd/hince/*VIE_4_8ccd38, *VIE_5_aced06, *VIE_6_696b8e, *VIE_8_45d83d, *Trang_Chi_Tiết_Web_Tiếng_Anh_p2_VN_40889e",
+   "what": "Nội dung cấp line (POINT, swatch layer, clinical, GLOW LIP TINT GUIDE, RAW CRUSH PACKAGE trên satin hồng) — để lines/rgt, không lặp lại ở đây."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki/",
+   "what": "Ảnh sản phẩm 3000×3000 R011–R015 và texture sphere/smear từng shade."
+  },
+  {
+   "file": "research/_web/hince_official.md (D13)",
+   "what": "PR Nhật 2024-08-19: chủ đề crushed fruit, cracked pink pepper, chocolate; 'back, and bolder'; mood raw/crush/bold/real/vivid."
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#3D0101",
+   "from": "raw_crush_1_1.jpg (long, flatten) px(20,0) — đỉnh hero; trùng nền trong asset lettering 3D",
+   "use": "nền trên cùng của gradient rượu vang"
+  },
+  {
+   "role": "nền",
+   "hex": "#4A0F11",
+   "from": "Shopee_CUT raw_crush_1_1_01.jpg px y600 (sampled)",
+   "use": "giữa gradient rượu vang"
+  },
+  {
+   "role": "nền",
+   "hex": "#330102",
+   "from": "Shopee_CUT raw_crush_1_1_01.jpg đáy (sampled)",
+   "use": "đáy gradient rượu vang"
+  },
+  {
+   "role": "nền",
+   "hex": "#20060D",
+   "from": "raw_crush_1_2.jpg dải tối (sampled)",
+   "use": "dải tối chứa lettering nhỏ + câu dẫn"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E85D60",
+   "from": "raw_crush_1_1.jpg px(400,1500) panel đỏ, cạnh trái",
+   "use": "panel đỏ — phía sáng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#BB2E37",
+   "from": "raw_crush_1_1.jpg px(1600,1500) panel đỏ, cạnh phải",
+   "use": "panel đỏ — phía tối"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#861B21",
+   "from": "v1 dossier §9.3 (lettering 3D thân chữ) + asset lettering 3D",
+   "use": "thân chữ RAW CRUSH 3D (lõi tối #6D1318)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#AC0150",
+   "from": "Shopee_CUT raw_crush_7_01.jpg median ink của lettering phẳng",
+   "use": "lettering RAW CRUSH phẳng magenta trên nền trắng"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#980716",
+   "from": "raw_crush_1_1.jpg px(315..1689,4565..4686) thanh hashtag",
+   "use": "thanh hashtag #TỰ NHIÊN #TÁO BẠO #CHÂN THẬT"
+  },
+  {
+   "role": "nền",
+   "hex": "#BD3C3F",
+   "from": "Shopee_CUT raw_crush_1_1_03.jpg đỉnh (sampled)",
+   "use": "nền lockup — trên"
+  },
+  {
+   "role": "nền",
+   "hex": "#7C212A",
+   "from": "Shopee_CUT raw_crush_1_1_03.jpg đáy (sampled)",
+   "use": "nền lockup — dưới"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#740000",
+   "from": "Shopee_CUT raw_crush_2_1_01.jpg tag MỚI (sampled)",
+   "use": "tag chữ nhật MỚI"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#750001",
+   "from": "Shopee_CUT raw_crush_2_1_01.jpg tiêu đề nghiêng (sampled)",
+   "use": "tiêu đề Constantia nghiêng hoa trên nền trắng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#A23860",
+   "from": "Shopee_CUT raw_crush_7_01.jpg '5 MÀU SẮC MỚI' median ink",
+   "use": "tiêu đề hoa serif trên nền trắng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#575654",
+   "from": "Shopee_CUT raw_crush_7_01.jpg body median ink",
+   "use": "body trên nền trắng"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C77269",
+   "from": "Shopee_CUT raw_crush_3_07.jpg tên CHAI (sampled)",
+   "use": "màu chữ header R011 Chai"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CF5155",
+   "from": "Shopee_CUT raw_crush_3_01.jpg tên RAW FIG (sampled)",
+   "use": "màu chữ header R012 Raw Fig"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#DA3A56",
+   "from": "Shopee_CUT raw_crush_3_05.jpg tên PINK PEPPER median ink",
+   "use": "màu chữ header R013 Pink Pepper"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#993F3F",
+   "from": "v1 dossier §9.3 (RC_3_09 RAW COCO)",
+   "use": "màu chữ header R014 Raw Coco"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#A50225",
+   "from": "Shopee_CUT raw_crush_3_03.jpg tên BITE (sampled)",
+   "use": "màu chữ header R015 Bite"
+  },
+  {
+   "role": "nền",
+   "hex": "#C14041",
+   "from": "645e06 preview px(10..60,10..60)",
+   "use": "nền ảnh chính 800 — trên"
+  },
+  {
+   "role": "nền",
+   "hex": "#B22D2F",
+   "from": "645e06 preview px(10..60,740..790)",
+   "use": "nền ảnh chính 800 — dưới"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#B63B40",
+   "from": "9295c3 preview dải 'Màu mới' (sampled)",
+   "use": "dải nhóm R011–R015 trong bảng màu"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#C83067",
+   "from": "fb8ea9 preview / Rectangle 1 (tag 'mới') sampled",
+   "use": "pill 'MỚI' nhỏ"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "wine_page",
+   "stops": [
+    [
+     "#3D0101",
+     0
+    ],
+    [
+     "#4A0F11",
+     45
+    ],
+    [
+     "#330102",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Shopee_CUT raw_crush_1_1_01.jpg trên/giữa/đáy (sampled, không layer)"
+  },
+  {
+   "name": "red_panel",
+   "stops": [
+    [
+     "#E85D60",
+     0
+    ],
+    [
+     "#BB2E37",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "raw_crush_1_1.jpg hàng y1500, x400 → x1600 (sampled)"
+  },
+  {
+   "name": "lockup_red",
+   "stops": [
+    [
+     "#BD3C3F",
+     0
+    ],
+    [
+     "#7C212A",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Shopee_CUT raw_crush_1_1_03.jpg đỉnh → đáy (sampled)"
+  },
+  {
+   "name": "main800_red",
+   "stops": [
+    [
+     "#C14041",
+     0
+    ],
+    [
+     "#B22D2F",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "645e06 preview (sampled)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập (lockup serif)",
+   "font_original": "không có layer — khớp mắt Constantia Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 127,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "RAW CRUSH",
+   "from": "raw_crush_1_1.jpg px(330..1670,4200..4556): cap cao 164 px @2000 → 88.6 @1080 ÷ 0.70 cap-height Constantia; rộng dòng 701 px @1080"
+  },
+  {
+   "role": "kicker (trên title)",
+   "font_original": "không có layer — khớp mắt Noto Sans CJK KR Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 42,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "2024 F/W RAW GLOW COLLECTION",
+   "from": "raw_crush_1_1.jpg lockup dòng 1: cap 57 px @2000 → 31 @1080 ÷ 0.73"
+  },
+  {
+   "role": "Nhãn viên thuốc (thanh hashtag)",
+   "font_original": "không có layer — khớp mắt Noto Sans CJK KR Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "#TỰ NHIÊN #TÁO BẠO #CHÂN THẬT",
+   "from": "raw_crush_1_1.jpg px(417..1589,4581..4670) chữ trong thanh #980716"
+  },
+  {
+   "role": "Tên màu (tiêu đề đầu mục)",
+   "font_original": "không có layer — khớp mắt Constantia Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 123,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "màu shade (palette role shade)",
+   "effects": "none",
+   "sample": "PINK PEPPER",
+   "from": "Shopee_CUT raw_crush_3_05.jpg px(45..639,116..187): cap 71 px @893 → 86 @1080 ÷ 0.70"
+  },
+  {
+   "role": "Mô tả ngắn của màu (tiêu đề đầu mục)",
+   "font_original": "không có layer — khớp mắt Noto Sans CJK KR Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "cùng màu tên shade",
+   "effects": "none",
+   "sample": "Màu cánh hồng khô",
+   "from": "Shopee_CUT raw_crush_3_05.jpg px(45..287,211..242); các shade khác: 'Màu nude hồng ánh nâu' (3_07), 'Màu hồng ánh đỏ MLBB' (3_01), 'Nâu choco ánh cam' (3_09), 'Màu đỏ lạnh' (3_03)"
+  },
+  {
+   "role": "headline VN (trên ảnh model)",
+   "font_original": "không có layer — khớp mắt Noto Sans CJK KR Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 72,
+   "tracking": 0,
+   "leading": 1.18,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "CHO ĐÔI MÔI BẠN VẺ NGOÀI / CUỐN HÚT VÀ SẮC NÉT",
+   "from": "Shopee_CUT raw_crush_1_1_04.jpg px(65..922,1351..1479): cap 48 px @1000, baseline step 79"
+  },
+  {
+   "role": "subtitle (dẫn headline)",
+   "font_original": "không có layer — khớp mắt Noto Sans CJK KR Light/Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Hiệu ứng căng bóng hoàn hảo",
+   "from": "Shopee_CUT raw_crush_1_1_04.jpg px(66..584,1286..1329)"
+  },
+  {
+   "role": "section title (nghiêng hoa)",
+   "font_original": "không có layer — khớp mắt Constantia Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 63,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#750001",
+   "effects": "none",
+   "sample": "CHÂN THẬT VÀ TỰ NHIÊN HƠN",
+   "from": "Shopee_CUT raw_crush_2_1_01.jpg (ước lượng từ bề rộng dòng ≈91% trang)"
+  },
+  {
+   "role": "headline VN (serif hoa trên trắng)",
+   "font_original": "không có layer — khớp mắt Constantia Regular",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 73,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#A23860",
+   "effects": "none; số dùng font-variant-numeric: lining-nums (quy định brand master hince)",
+   "sample": "5 MÀU SẮC MỚI",
+   "from": "Shopee_CUT raw_crush_7_01.jpg px(254..746,155..202)"
+  },
+  {
+   "role": "caption (hashtag bậc thang)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35,
+   "tracking": -25,
+   "leading": 1.42,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none; mỗi dòng lệch phải 40 px @1080 so với dòng trên, bước dòng 50 px",
+   "sample": "#Tự nhiên / #táo bạo / #chân thật",
+   "from": "Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_2_Ma_u_Sunghoon_645e06 / #Tự nhiên, #táo bạo, #chân thật (bbox cao 28 @800; size run 15 không khớp bbox nên lấy theo bbox)"
+  },
+  {
+   "role": "subtitle (trộn 2 font)",
+   "font_original": "Constantia-Italic + NotoSansCJKkr-Bold",
+   "font_kit": "Constantia Italic + Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/constani.ttf; fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence + upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Màu sắc Táo bạo hơn SON TINT BÓNG CĂNG MỌNG VÀ TRONG TRẺO",
+   "from": "645e06 / Màu sắc Táo bạo hơn; 645e06 / Son Tint bóng căng mọng và trong trẻo (bbox cao 23–28 @800)"
+  },
+  {
+   "role": "collection title (trang bảng màu)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 80,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Bảng màu",
+   "from": "hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_3_9295c3 / Bảng màu (59 px @800)"
+  },
+  {
+   "role": "pill (dải nhóm shade mới)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 45,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "trên dải #B63B40",
+   "sample": "Màu mới",
+   "from": "9295c3 / Màu mới (33 px @800); nhãn phụ trái '2024 F/W ( RAW CRUSH )', phải 'Bộ sưu tập Raw Glow' NotoSansCJKkr-Regular 12 px @800 → 16 px, hoa"
+  },
+  {
+   "role": "shade code (tag mới)",
+   "font_original": "NotoSansCJKkr-Bold (faux italic)",
+   "font_kit": "Noto Sans CJK KR Bold, font-style oblique",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 14,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "faux italic; trên pill #C83067 72×38 px",
+   "sample": "MỚI",
+   "from": "hince_Raw_Glow_Gel_Tint_Raw_Crush_Collection_Description_VIE_7_fb8ea9 / mới (10 px @800)"
+  },
+  {
+   "role": "caption (nhãn trục tông)",
+   "font_original": "Constantia-Bold",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28,
+   "tracking": -10,
+   "leading": 1.19,
+   "case": "upper",
+   "color": "#841E33",
+   "effects": "none; các trục khác #DA9689 (Tông sáng), #DE1647 (Tông lạnh), #C84B39 (Tông ấm)",
+   "sample": "Tông trầm",
+   "from": "fb8ea9 / Tông trầm (21 px @800)"
+  },
+  {
+   "role": "Mã màu + tên màu (chip màu)",
+   "font_original": "Constantia-Italic (nhãn bảng màu)",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "font-variant-numeric: lining-nums (bắt buộc — Constantia mặc định số old-style 'Ro11'; quy định brand master hince)",
+   "sample": "R011 Chai",
+   "from": "9295c3 nhãn ô màu 'R011. Chai' (preview; trong nguồn số đang old-style)"
+  },
+  {
+   "role": "body",
+   "font_original": "không có layer — khớp mắt Noto Sans CJK KR Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#FFFFFF trên nền tối / #575654 trên nền trắng",
+   "effects": "none",
+   "sample": "Bộ sưu tập táo bạo và đậm chất nghệ thuật",
+   "from": "raw_crush_1_2.jpg dải tối; Shopee_CUT raw_crush_7_01.jpg body (ink 36 px @1000 gồm dấu)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "raw_crush_brush_3d",
+   "text": "RAW CRUSH",
+   "desc": "Chữ hoa vẽ tay bằng cọ khô, nét gel dày như son đặc: 2 dòng so le — 'RAW' trái-trên, 'CRUSH' lệch phải-dưới khoảng 1/3 bề ngang; cả cụm nghiêng lên phải ~12°. Thân chữ đỏ rượu vang #861B21 → lõi #6D1318, mép sáng đỏ hồng, vệt phản quang trắng sắc như nhựa ướt, bóng đổ tối mềm. Trên trang gốc nằm vắt ngang: nửa trên trên nền rượu vang tối, nửa dưới đè lên mép trên panel đỏ.",
+   "asset": "assets/rgt_raw_crush__lettering__raw_crush_brush_3d_on_wine_bg.webp",
+   "variants": [
+    "assets/rgt_raw_crush__lettering__raw_crush_brush_wine.webp",
+    "assets/rgt_raw_crush__lettering__raw_crush_brush_magenta_flat.webp"
+   ],
+   "font_original": "custom lettering (raster trong JPG flatten, không có file layer)",
+   "recipe": "Bản dựng lại (không có layer gốc để đo): vẽ RAW và CRUSH bằng cọ tròn khô cứng, nét đều ~0.09 chiều cao chữ, đầu nét tròn phồng; xếp 2 dòng, dòng 2 lệch phải 33% bề ngang, xoay cả cụm -12°. Fill #861B21; Bevel & Emboss Smooth depth cao, size ≈ 0.04 chiều cao chữ, highlight trắng 90% Screen, shadow #3D0101 70%; Inner Shadow #4A0A0E; Drop Shadow #200000 45% d≈0.02h b≈0.05h; thêm vệt phản quang trắng dọc nét. Tỉ lệ khối: rộng ≈ 2.0 × cao.",
+   "ai_prompt": "Hand-painted 3D gel lettering reading 'RAW' on the first line and 'CRUSH' on the second line shifted right, all caps, thick dry-brush strokes that look like glossy wet wine-red lip tint (#861B21 body, #6D1318 core), sharp white specular highlights, soft dark drop shadow, whole block tilted up to the right about 12 degrees, sitting half over a near-black wine background (#3D0101) and half over a flat coral-red panel (#E85D60 to #BB2E37), editorial K-beauty key visual, no other text.",
+   "when": "Hero / ảnh bìa / slide mở của mọi nội dung Raw Crush; luôn trên nền rượu vang hoặc đỏ.",
+   "dont": [
+    "Không gõ lại bằng font brush hay bất kỳ font nào",
+    "Không đổi màu sang hồng pastel hay tím",
+    "Không làm thẳng (bỏ góc nghiêng) hoặc xếp 1 dòng ở bản 3D",
+    "Bản _on_wine_bg có nền: chỉ đặt lên nền gradient rượu vang + panel đỏ cùng màu (mép đã có feather trong template); đáy giữa asset đã được lấp bằng gradient panel 445×64 px để bỏ mép sản phẩm của ảnh gốc",
+    "Bản keyed brush_wine chỉ 436×218 px: không phóng quá ~1.2× (≤ 520 px rộng)"
+   ],
+   "svg": "assets/rgt_raw_crush__lettering__raw_crush_brush_3d_on_wine_bg.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 90 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_raw_crush__lettering__raw_crush_brush_wine.svg",
+    "assets/rgt_raw_crush__lettering__raw_crush_brush_magenta_flat.svg"
+   ],
+   "ink_tone": "deep_color"
+  },
+  {
+   "id": "raw_crush_brush_flat",
+   "text": "RAW CRUSH",
+   "desc": "Cùng nét cọ khô nhưng 1 dòng, phẳng, màu magenta-rượu #AC0150, đặt trên nền trắng làm nhãn đầu mục ('RAW CRUSH' trên '5 MÀU SẮC MỚI').",
+   "asset": "assets/rgt_raw_crush__lettering__raw_crush_brush_magenta_flat.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (raster, JPG 1000 px)",
+   "recipe": "Như raw_crush_brush_3d nhưng 1 dòng, không bevel/shadow, fill phẳng #AC0150, nghiêng nhẹ ~3°.",
+   "ai_prompt": "Single-line hand-brushed all-caps word 'RAW CRUSH' in flat magenta-wine colour #AC0150, dry brush texture, slight upward tilt, on a pure white background, no shadow.",
+   "when": "Nhãn nhỏ trên trang nền trắng/hồng nhạt (đầu mục, header bảng shade).",
+   "dont": [
+    "Asset chỉ 335×59 px — tối đa ~400 px rộng",
+    "Không dùng trên nền tối (thiếu tương phản)"
+   ],
+   "svg": "assets/rgt_raw_crush__lettering__raw_crush_brush_magenta_flat.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 24 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "raw_crush_serif_lockup",
+   "text": "2024 F/W RAW GLOW COLLECTION / RAW CRUSH",
+   "desc": "Lockup chữ gõ trắng: dòng kicker sans nhỏ hoa căn giữa, dưới là 'RAW CRUSH' serif hoa lớn; khoảng cách kicker→title ≈ 0.3× cap title. Đi kèm thanh hashtag #980716 cách dưới 48 px @1080.",
+   "asset": "assets/rgt_raw_crush__lettering__raw_crush_serif_lockup_white.webp",
+   "variants": [],
+   "font_original": "chữ gõ nhưng nguồn là JPG flatten (khớp mắt Constantia + Noto Sans CJK KR)",
+   "recipe": "Kicker Noto Sans CJK KR Regular 42 px hoa trắng; title Constantia Regular 127 px hoa trắng tracking 0; căn giữa; title rộng ≈ 65% khung.",
+   "ai_prompt": "Centered white typographic lockup: small sans-serif caps line '2024 F/W RAW GLOW COLLECTION' above a large classic serif caps title 'RAW CRUSH', on a deep red gradient background, minimal and editorial.",
+   "when": "Trang giới thiệu bộ sưu tập, đầu video, ảnh chính TMĐT.",
+   "dont": [
+    "Chỉ có màu trắng — chỉ đặt trên nền đỏ/rượu vang",
+    "Không thay chữ trong PNG; cần chữ khác thì dựng bằng recipe"
+   ],
+   "svg": "assets/rgt_raw_crush__lettering__raw_crush_serif_lockup_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 31 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "hashtag_bar",
+   "name": "Thanh hashtag đỏ",
+   "type": "tab",
+   "asset": "assets/rgt_raw_crush__element__bar_hashtag_tu_nhien_tao_bao_chan_that.webp",
+   "desc": "Chữ nhật đỏ đặc #980716 góc vuông, chữ trắng đậm hoa '#TỰ NHIÊN #TÁO BẠO #CHÂN THẬT' căn giữa.",
+   "spec": "742×66 px @1080 (1374×122 @2000); góc 0; chữ 40 px Noto Sans CJK KR Bold trắng; padding ngang ≈ 52 px",
+   "when": "Ngay dưới lockup RAW CRUSH hoặc dưới panel hero",
+   "placement": "Căn giữa ngang, cách đáy title 48 px @1080",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tag_moi_rect",
+   "name": "Tag MỚI chữ nhật",
+   "type": "tab",
+   "asset": "assets/rgt_raw_crush__element__tag_moi.webp",
+   "desc": "Chữ nhật đỏ sẫm #740000 chữ trắng đậm 'MỚI'.",
+   "spec": "158×70 px @1080 (146×65 @1000); góc 0; chữ ≈ 40 px trắng sans đậm",
+   "when": "Đánh dấu trang/section 5 shade mới",
+   "placement": "Giữa mép trên section, dính sát mép",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tag_moi_pill",
+   "name": "Tag 'MỚI' pill nhỏ",
+   "type": "badge",
+   "asset": "assets/rgt_raw_crush__element__spec_tag_moi_pill.webp",
+   "desc": "Pill bo tròn hồng-đỏ #C83067, chữ 'MỚI' trắng nghiêng giả.",
+   "spec": "72×38 px @1080 (53×28 @800); radius 50%; chữ Noto Sans CJK KR Bold 14 px oblique, tracking -10",
+   "when": "Gắn cạnh tên shade mới trên bảng màu / biểu đồ tông",
+   "placement": "Ngay trên tên shade",
+   "svg": "assets/rgt_raw_crush__element__spec_tag_moi_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "red_panel",
+   "name": "Panel đỏ hero",
+   "type": "shape",
+   "asset": "assets/rgt_raw_crush__element__spec_red_panel.webp",
+   "desc": "Khối chữ nhật phẳng đỏ san hô → đỏ đậm, góc vuông, chứa sản phẩm (gốc có mảnh kính vỡ quanh sản phẩm).",
+   "spec": "x 0.10–0.90, y ≈ 0.25–0.79 của hero; linear-gradient(90deg,#E85D60,#BB2E37); không viền, không bóng",
+   "when": "Hero dọc / feed",
+   "placement": "Mép trên panel nằm ở 62.5% chiều cao asset lettering 3D (đường giao nền tối/đỏ trong PNG)",
+   "svg": "assets/rgt_raw_crush__element__spec_red_panel.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_header_band",
+   "name": "Dải header shade có bụi sắc tố",
+   "type": "card",
+   "asset": "assets/rgt_raw_crush__element__spec_shade_header_band.webp",
+   "desc": "Dải trắng tràn ngang, bụi sắc tố li ti + vài giọt tròn cùng màu shade phun ở mép trên, tên shade serif hoa + mô tả đậm bên trái, khối son bóng bị cắt ở mép phải.",
+   "spec": "cao 0.32 × bề ngang (285/893); tên x 0.05 y 0.41–0.66 (123 px); mô tả y 0.74–0.85 (36 px); khối son x 0.62–1.0 (cắt mép); speckle dùng texture pigment_speckle_* đổi hue theo shade",
+   "when": "Mở đầu phần giới thiệu từng shade, slide shade trong video",
+   "placement": "Trên ảnh model/close-up của shade",
+   "svg": "assets/rgt_raw_crush__element__spec_shade_header_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pigment_speckle",
+   "name": "Bụi sắc tố phun",
+   "type": "texture",
+   "asset": "assets/rgt_raw_crush__texture__pigment_speckle_spray_pink.webp",
+   "desc": "Hạt màu li ti + giọt tròn, tách từ header PINK PEPPER (hồng) và BITE (đỏ); bản đỏ có giọt son bóng.",
+   "spec": "636×105 và 480×105 px (nguồn 893 px — độ phân giải thấp, dùng ≤ 1.5×); alpha = color-to-alpha trên nền trắng",
+   "when": "Mép trên dải header, góc trang trắng",
+   "placement": "Tràn mép trên, mật độ dày ở góc",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pigment_speckle_red",
+   "name": "Bụi sắc tố đỏ",
+   "type": "texture",
+   "asset": "assets/rgt_raw_crush__texture__pigment_speckle_spray_red.webp",
+   "desc": "Biến thể đỏ (BITE) có 1–2 giọt son bóng lớn.",
+   "spec": "480×105 px",
+   "when": "Header shade đỏ",
+   "placement": "Mép trên",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_textures",
+   "name": "Texture son từng shade",
+   "type": "texture",
+   "asset": "assets/rgt_raw_crush__texture__R015_bite_brush_smear_droplets.webp",
+   "desc": "Sphere bóng (R011, R012, R013, R014) và vệt cọ có giọt văng (R015) từ Nukki, nền trong suốt.",
+   "spec": "sphere 1278×1279 px; R015 2241×2100 px; R015 mép mờ trắng nên trên nền tối thấy quầng xám nhẹ — ưu tiên nền đỏ/trắng",
+   "when": "Bảng shade, chip màu, nền phía sau sản phẩm",
+   "placement": "Sau hoặc cạnh sản phẩm; chip hàng ngang",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "broken_glass",
+   "name": "Mảnh kính/băng vỡ quanh sản phẩm",
+   "type": "shape",
+   "asset": "assets/rgt_raw_crush__element__spec_broken_glass.webp",
+   "desc": "Mảnh kính trong suốt, mép sắc, phản quang trắng bao quanh tuýp son trong hero.",
+   "spec": "Chỉ có trong ảnh chụp (không có PNG tách) — phải chụp/AI tạo; cao ≈ 1.1× tuýp",
+   "when": "Hero",
+   "placement": "Bao quanh sản phẩm trong panel đỏ",
+   "svg": "assets/rgt_raw_crush__element__spec_broken_glass.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_wine_panel",
+   "name": "Khung nền rượu vang ánh chéo (Raw Crush HQ)",
+   "type": "frame",
+   "asset": "assets/rgt_raw_crush__element__kit_wine_panel.webp",
+   "svg": "assets/rgt_raw_crush__element__kit_wine_panel.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Khung nền tối rượu vang #3D0101 cắt vệt sáng mảnh — đồng điệu bảng màu tối duy nhất của dòng Raw Glow.",
+   "spec": "Góc vuông 0 px, độ tương phản cao cho chữ trắng hoặc lettering đỏ berry.",
+   "when": "Khung nền Story / Feed / Thumbnail cho bộ Raw Crush",
+   "placement": "Lớp L1/L2 theo lưới cột"
+  },
+  {
+   "id": "kit_jelly_pill",
+   "name": "Pill bóng 3D sắc berry (Raw Crush)",
+   "type": "pill",
+   "asset": "assets/rgt_raw_crush__element__kit_jelly_pill.webp",
+   "svg": "assets/rgt_raw_crush__element__kit_jelly_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Pill bóng 3D sắc đỏ berry sâu đồng bộ hệ nhãn viên thuốc của dòng Raw Glow.",
+   "spec": "Viền phản xạ trắng mảnh bên trong, chữ trắng rõ nét.",
+   "when": "Nhãn hashtag hoặc tên màu trên ảnh mẫu / packshot Raw Crush",
+   "placement": "Trên hoặc dưới cụm chữ chính ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_panel",
+   "name": "Hero lettering 3D + panel đỏ",
+   "format": "9x16",
+   "ref": "refs/rgt_raw_crush__ref__hero_3d_lettering_broken_glass.webp",
+   "zones": [
+    {
+     "name": "nền",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1440
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền studio màu rượu vang tối trầm"
+    },
+    {
+     "name": "khung bảng (panel)",
+     "x": 0.1,
+     "y": 0.2389,
+     "w": 0.8,
+     "h": 0.7611,
+     "px": [
+      108,
+      344,
+      864,
+      1096
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Khung chữ nhật trung tâm màu đỏ thẫm rực rỡ",
+     "layer_note": "L1 đặt trên: background (L0)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.1778,
+     "y": 0.3444,
+     "w": 0.6444,
+     "h": 0.6111,
+     "px": [
+      192,
+      496,
+      696,
+      880
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thỏi son tint hồng bọc trong lớp vỏ băng/thủy tinh trong suốt vỡ nét",
+     "layer_note": "L2 đặt trên: background (L0), panel (L1)"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.1222,
+     "y": 0.1,
+     "w": 0.7556,
+     "h": 0.2611,
+     "px": [
+      132,
+      144,
+      816,
+      376
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ nổi 3D hiệu ứng gel bóng RAW CRUSH",
+     "layer_note": "L3 đặt trên: background (L0), panel (L1), product (L2)"
+    }
+   ],
+   "rules": [
+    "Lettering luôn đè mép trên panel",
+    "Không đặt chữ khác lên vùng lettering",
+    "Toạ độ là phần trên trang dài (2000×2916) — gần 2:3; với 9:16 giữ nguyên thứ tự dọc trong content box"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1097,
+    1600
+   ]
+  },
+  {
+   "id": "lockup_podium",
+   "name": "Lockup serif + hashtag + sản phẩm trên trụ",
+   "format": "3x4",
+   "ref": "refs/rgt_raw_crush__ref__lockup_hashtag_bar_podium.webp",
+   "zones": [
+    {
+     "name": "Dòng dẫn + Tiêu đề",
+     "x": 0.1778,
+     "y": 0.0222,
+     "w": 0.6444,
+     "h": 0.1167,
+     "px": [
+      192,
+      32,
+      696,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering raw_crush_serif_lockup"
+    },
+    {
+     "name": "Thanh hashtag",
+     "x": 0.1778,
+     "y": 0.1556,
+     "w": 0.6741,
+     "h": 0.0444,
+     "px": [
+      192,
+      224,
+      728,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "element hashtag_bar"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.1,
+     "y": 0.2389,
+     "w": 0.8,
+     "h": 0.5222,
+     "px": [
+      108,
+      344,
+      864,
+      752
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "2 tuýp + trụ tròn đỏ, giọt son nhỏ"
+    },
+    {
+     "name": "tên sản phẩm",
+     "x": 0.2,
+     "y": 0.7889,
+     "w": 0.6,
+     "h": 0.0889,
+     "px": [
+      216,
+      1136,
+      648,
+      128
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "RAW GLOW GEL TINT + dòng phụ (cấp line)"
+    }
+   ],
+   "rules": [
+    "Nền gradient lockup_red",
+    "Toàn bộ chữ trắng, căn giữa"
+   ],
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1190,
+    1600
+   ]
+  },
+  {
+   "id": "shade_header",
+   "name": "Header shade trên ảnh model",
+   "format": "4x5",
+   "ref": "refs/rgt_raw_crush__ref__shade_headers_speckle_smear.webp",
+   "zones": [
+    {
+     "name": "Dải 1",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.2,
+     "px": [
+      0,
+      0,
+      1080,
+      384
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải tiêu đề 1 (CHAI) với nền chấm hạt"
+    },
+    {
+     "name": "Dải 2",
+     "x": 0.0,
+     "y": 0.2,
+     "w": 1.0,
+     "h": 0.2,
+     "px": [
+      0,
+      384,
+      1080,
+      384
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải tiêu đề 2 (RAW FIG)"
+    },
+    {
+     "name": "Dải 3",
+     "x": 0.0,
+     "y": 0.4,
+     "w": 1.0,
+     "h": 0.2,
+     "px": [
+      0,
+      768,
+      1080,
+      384
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải tiêu đề 3 (PINK PEPPER)"
+    },
+    {
+     "name": "Dải 4",
+     "x": 0.0,
+     "y": 0.6,
+     "w": 1.0,
+     "h": 0.2,
+     "px": [
+      0,
+      1152,
+      1080,
+      384
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải tiêu đề 4 (RAW COCO)"
+    },
+    {
+     "name": "Dải 5",
+     "x": 0.0,
+     "y": 0.8,
+     "w": 1.0,
+     "h": 0.2,
+     "px": [
+      0,
+      1536,
+      1080,
+      384
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải tiêu đề 5 (BITE)"
+    },
+    {
+     "name": "Vệt swatch 1",
+     "x": 0.637,
+     "y": 0.0333,
+     "w": 0.363,
+     "h": 0.1667,
+     "px": [
+      688,
+      64,
+      392,
+      320
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Vệt son bóng màu CHAI bên phải",
+     "layer_note": "L1 đặt trên: band 1 (L0)"
+    },
+    {
+     "name": "Vệt swatch 2",
+     "x": 0.6519,
+     "y": 0.225,
+     "w": 0.3481,
+     "h": 0.175,
+     "px": [
+      704,
+      432,
+      376,
+      336
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Vệt son bóng RAW FIG bên phải",
+     "layer_note": "L1 đặt trên: band 2 (L0)"
+    },
+    {
+     "name": "Vệt chất 3",
+     "x": 0.7222,
+     "y": 0.4458,
+     "w": 0.2778,
+     "h": 0.1542,
+     "px": [
+      780,
+      856,
+      300,
+      296
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Vệt son bóng màu PINK PEPPER bên phải",
+     "layer_note": "L1 đặt trên: band 3 (L0)"
+    },
+    {
+     "name": "Vệt chất 4",
+     "x": 0.7,
+     "y": 0.6333,
+     "w": 0.3,
+     "h": 0.1667,
+     "px": [
+      756,
+      1216,
+      324,
+      320
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Vệt son bóng RAW COCO bên phải",
+     "layer_note": "L1 đặt trên: band 4 (L0)"
+    },
+    {
+     "name": "Vệt chất 5",
+     "x": 0.5333,
+     "y": 0.8333,
+     "w": 0.4667,
+     "h": 0.1667,
+     "px": [
+      576,
+      1600,
+      504,
+      320
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Vệt son bóng màu BITE bên phải",
+     "layer_note": "L1 đặt trên: band 5 (L0)"
+    },
+    {
+     "name": "Tên màu 1",
+     "x": 0.0519,
+     "y": 0.0542,
+     "w": 0.3037,
+     "h": 0.0667,
+     "px": [
+      56,
+      104,
+      328,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "CHAI",
+     "layer_note": "L3 đặt trên: band 1 (L0)"
+    },
+    {
+     "name": "Mô tả ngắn 1",
+     "x": 0.0519,
+     "y": 0.1292,
+     "w": 0.3037,
+     "h": 0.0292,
+     "px": [
+      56,
+      248,
+      328,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Màu nude hồng ánh nâu",
+     "layer_note": "L3 đặt trên: band 1 (L0)"
+    },
+    {
+     "name": "Tên màu 2",
+     "x": 0.0519,
+     "y": 0.275,
+     "w": 0.4667,
+     "h": 0.0583,
+     "px": [
+      56,
+      528,
+      504,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "RAW FIG",
+     "layer_note": "L3 đặt trên: band 2 (L0)"
+    },
+    {
+     "name": "Mô tả ngắn 2",
+     "x": 0.0519,
+     "y": 0.35,
+     "w": 0.3037,
+     "h": 0.0292,
+     "px": [
+      56,
+      672,
+      328,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Màu hồng ánh đỏ MLBB",
+     "layer_note": "L3 đặt trên: band 2 (L0)"
+    },
+    {
+     "name": "Tên màu 3",
+     "x": 0.0519,
+     "y": 0.475,
+     "w": 0.6704,
+     "h": 0.0542,
+     "px": [
+      56,
+      912,
+      724,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "PINK PEPPER",
+     "layer_note": "L3 đặt trên: band 3 (L0)"
+    },
+    {
+     "name": "Mô tả ngắn 3",
+     "x": 0.0519,
+     "y": 0.5458,
+     "w": 0.2593,
+     "h": 0.0292,
+     "px": [
+      56,
+      1048,
+      280,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Màu cánh hồng khô",
+     "layer_note": "L3 đặt trên: band 3 (L0)"
+    },
+    {
+     "name": "Tên màu 4",
+     "x": 0.0519,
+     "y": 0.675,
+     "w": 0.6074,
+     "h": 0.0542,
+     "px": [
+      56,
+      1296,
+      656,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "RAW COCO",
+     "layer_note": "L3 đặt trên: band 4 (L0)"
+    },
+    {
+     "name": "Mô tả ngắn 4",
+     "x": 0.0519,
+     "y": 0.7458,
+     "w": 0.2593,
+     "h": 0.0292,
+     "px": [
+      56,
+      1432,
+      280,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nâu choco ánh cam",
+     "layer_note": "L3 đặt trên: band 4 (L0)"
+    },
+    {
+     "name": "Tên màu 5",
+     "x": 0.0519,
+     "y": 0.875,
+     "w": 0.2815,
+     "h": 0.0542,
+     "px": [
+      56,
+      1680,
+      304,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "BITE",
+     "layer_note": "L3 đặt trên: band 5 (L0)"
+    },
+    {
+     "name": "Mô tả ngắn 5",
+     "x": 0.0519,
+     "y": 0.9458,
+     "w": 0.1593,
+     "h": 0.0292,
+     "px": [
+      56,
+      1816,
+      172,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Màu đỏ lạnh",
+     "layer_note": "L3 đặt trên: band 5 (L0)"
+    }
+   ],
+   "rules": [
+    "Tên + mô tả cùng màu shade",
+    "Speckle luôn tràn ra mép trên"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    893,
+    1449
+   ]
+  },
+  {
+   "id": "model_headline",
+   "name": "Model + headline đậm góc dưới trái",
+   "format": "4x5",
+   "ref": "refs/rgt_raw_crush__ref__model_sunghoon_headline.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1000,
+      1576
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "model áo da trên nền đỏ tối"
+    },
+    {
+     "name": "Câu dẫn nhập",
+     "x": 0.064,
+     "y": 0.8579,
+     "w": 0.522,
+     "h": 0.0305,
+     "px": [
+      64,
+      1352,
+      522,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "subtitle dẫn",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.064,
+     "y": 0.8985,
+     "w": 0.864,
+     "h": 0.0863,
+     "px": [
+      64,
+      1416,
+      864,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "headline VN trắng hoa 2 dòng",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    }
+   ],
+   "rules": [
+    "Đáy ảnh tối dần về #330102 để chữ trắng đọc được"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1576
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1536
+    ]
+   },
+   "ref_size": [
+    1016,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Tuýp Raw Glow Gel Tint màu shade (Nukki R011–R015), thường 1–2 tuýp, nắp mở với đầu cọ nhỏ giọt son; đặt trong mảnh kính vỡ hoặc trên trụ tròn đỏ mờ.",
+  "model": "ENHYPEN SUNGHOON (nam) áo da đen sờn, trang điểm môi bóng; model nữ tóc tết cho Pink Pepper; ánh mắt thẳng, không cười.",
+  "background": "Rượu vang tối #3D0101–#330102 hoặc đỏ #C14041–#B22D2F; trang shade dùng dải trắng có bụi sắc tố.",
+  "light": "Ánh sáng gắt từ trên, phản quang trắng sắc trên gel và kính; tương phản cao, vùng tối sâu.",
+  "props": "Hạt tiêu hồng (Pink Pepper), quả sung có in chữ 'raw crush' (Raw Fig), trà/chai, sô-cô-la/giấy bạc (Raw Coco), quả mọng đỏ (Bite); mảnh kính/băng vỡ."
+ },
+ "copy_voice": "Ngắn, mạnh, nhịp 3 từ khoá: tự nhiên – táo bạo – chân thật. Tên bộ sưu tập và shade giữ tiếng Anh viết hoa (RAW CRUSH, PINK PEPPER); mô tả shade 3–5 chữ ('Màu đỏ lạnh', 'Nâu choco ánh cam'). Headline VN in hoa 2 dòng, câu dẫn thường 1 dòng. Không dùng số liệu/claim.",
+ "do": [
+  "Dùng nền tối rượu vang cho hero/cover — đây là khác biệt lớn nhất với các bộ pastel khác",
+  "Đặt lettering 3D đè mép panel đỏ",
+  "Ghép thanh hashtag #980716 với lockup serif trắng",
+  "Dùng màu chữ đúng từng shade ở header",
+  "Giữ tên shade đúng catalog: Chai, Raw Fig, Pink Pepper, Raw Coco, Bite",
+  "Mọi chữ Constantia có số: font-variant-numeric: lining-nums",
+  "Khổ 9:16: nội dung trong content box 120–888 × 288–1248, nền/texture phủ kín cả khung"
+ ],
+ "dont": [
+  "Không dùng nền pastel hồng/xanh của Milky Soap/Blue Dive cho Raw Crush hero",
+  "Không gõ RAW CRUSH bằng font brush thay lettering",
+  "Không dùng jelly lettering RAW GLOW làm tiêu đề bộ này (đó là chữ cấp line)",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không phóng asset JPG-gốc vượt độ phân giải ghi trong spec"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rgt_raw_crush__ref__hero_3d_lettering_broken_glass.webp",
+   "shows": "Hero: lettering 3D đè panel đỏ, tuýp trong kính vỡ, nền rượu vang"
+  },
+  {
+   "file": "refs/rgt_raw_crush__ref__lockup_hashtag_bar_podium.webp",
+   "shows": "Lockup serif trắng + thanh hashtag #980716 + sản phẩm trên trụ đỏ"
+  },
+  {
+   "file": "refs/rgt_raw_crush__ref__model_sunghoon_headline.webp",
+   "shows": "Model Sunghoon + headline trắng đậm góc dưới trái"
+  },
+  {
+   "file": "refs/rgt_raw_crush__ref__dark_band_small_lettering.webp",
+   "shows": "Dải tối với lettering nhỏ 2 dòng + câu dẫn, ảnh sản phẩm trong gel đỏ"
+  },
+  {
+   "file": "refs/rgt_raw_crush__ref__shade_headers_speckle_smear.webp",
+   "shows": "5 tiêu đề màu: CHAI, RAW FIG, PINK PEPPER, RAW COCO, BITE"
+  },
+  {
+   "file": "refs/rgt_raw_crush__ref__moi_tag_italic_title.webp",
+   "shows": "Tag MỚI + tiêu đề Constantia nghiêng hoa + quạt vệt son có nhãn nghiêng"
+  },
+  {
+   "file": "refs/rgt_raw_crush__ref__flat_lettering_page.webp",
+   "shows": "Lettering phẳng magenta + '5 MÀU SẮC MỚI' + thẻ shade"
+  },
+  {
+   "file": "refs/rgt_raw_crush__ref__main_800_hashtags_podium.webp",
+   "shows": "Ảnh chính 800: hashtag nghiêng bậc thang, sản phẩm trên trụ đỏ"
+  },
+  {
+   "file": "refs/rgt_raw_crush__ref__main_800_new_shades_band.webp",
+   "shows": "Bảng màu: dải 'Màu mới' 2024 F/W (RAW CRUSH) R011–R015"
+  },
+  {
+   "file": "refs/rgt_raw_crush__ref__main_800_shade_map_moi.webp",
+   "shows": "Bản đồ tông với pill MỚI #C83067"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering raw_crush_brush_3d",
+    "element red_panel",
+    "element hashtag_bar",
+    "texture R011–R015 sphere/smear",
+    "product R012"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering raw_crush_brush_3d",
+    "element red_panel",
+    "element hashtag_bar",
+    "element tag_moi_rect",
+    "product R015"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "KV Raw Crush (hero, lockup, header shade, model) chỉ có JPG flatten (trang dài 2000 px, bản cắt 893–1000 px) — không có PSD/AI. Font của các vai trò này là khớp mắt, size ước từ chiều cao nét. Cần file gốc để lấy font/size/hiệu ứng chính xác.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Lettering RAW CRUSH: bản 3D chỉ có kèm nền (1540×792); bản trong suốt chỉ 436×218 (keyed) và bản phẳng 335×59. Cần file vector/PSD lettering để có PNG trong suốt full-res.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Màu chủ của lettering: 3D rượu vang (#861B21) hay phẳng magenta (#AC0150)? Khi nào dùng bản nào?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Màu header R014 Raw Coco lấy từ v1 (#993F3F), chưa đo lại trên file hiện có.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Mảnh kính vỡ và đạo cụ chỉ có trong ảnh chụp — có được dùng AI tạo lại không?",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Quyền dùng hình ENHYPEN SUNGHOON cho nội dung mới tại VN (thời hạn, kênh)?",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Tag 'MỚI' / nhãn '2024 F/W' còn dùng được không khi bộ sưu tập không còn mới?",
+   "decision": "Đã chốt (26/11/2026): Bỏ hẳn tag 'MỚI'/mùa cũ/số màu cũ ở bài evergreen; luôn thay quà GWP/giá/ngày mở bán bằng thông tin đợt hiện tại; được giữ badge BEST nếu có trong nguồn HQ gốc.",
+   "source": "Chủ duyệt 26/11/2026 (Q11)"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Texture R014 chọn sphere 9ad6…; R011/R013 có bản smear nhưng mép mờ trắng (lỗi trên nền tối) nên chưa đưa vào.",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Bản template chưa có logo hince: logo thuộc brand master — lead ghép theo quy tắc vị trí của brand.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "APPROVED_Q11",
+   "question": "[Q11] Nhãn thời điểm cũ ('MỚI', '2024 F/W', '2025 S/S', số màu cũ '17 Màu') và quà GWP / ngày giá mở bán đợt cũ (Pink Pouch 14.09, gương Hearting, 290K): có bỏ hẳn tag 'MỚI'/mùa cũ khi làm bài evergreen và luôn thay quà/giá/ngày bằng placeholder theo đợt hiện tại? (Đề xuất mặc định: Bỏ tag MỚI/mùa cũ ở bài evergreen; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại; giữ badge BEST nếu có trong nguồn HQ gốc.)",
+   "decision": "Đã chốt (26/11/2026): Bỏ hẳn tag 'MỚI'/mùa cũ/số màu cũ ở bài evergreen; luôn thay quà GWP/giá/ngày mở bán bằng thông tin đợt hiện tại; được giữ badge BEST nếu có trong nguồn HQ gốc.",
+   "source": "Chủ duyệt 26/11/2026 (Q11)"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (Raw Crush Collection): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Bộ duy nhất của Raw Glow Gel Tint dùng nền TỐI: gradient rượu vang #3D0101 → #4A0F11 → #330102, trên đó một kh.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #7C1D27 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (Raw Crush Collection): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (Raw Crush Collection): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (Raw Crush Collection): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

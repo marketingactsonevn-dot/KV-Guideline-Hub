@@ -1,0 +1,461 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "rtwep_nude",
+ "name": "Nude Edition",
+ "product_type": "eye palette (6 pans, 5g)",
+ "use_when": "Thiết kế cho BBIA Ready To Wear Eye Palette 01 Nude Blush hoặc 02 Mood Blush (Nude Edition); dùng nguyên hệ của line rtwep, unit này chỉ chốt màu nhấn, ảnh và tên ô của 2 bảng.",
+ "aliases": [
+  "Nude Edition",
+  "BBIA Nude Edition",
+  "Ready To Wear Nude Edition",
+  "RTW Nude",
+  "bảng mắt nude BBIA",
+  "bảng mắt hồng nude",
+  "01",
+  "Nude Blush",
+  "01 Nude Blush",
+  "02",
+  "Mood Blush",
+  "02 Mood Blush",
+  "Smoother",
+  "Sheer",
+  "Fleur",
+  "Allure",
+  "Bare",
+  "Deeper",
+  "Soft",
+  "Dazzling",
+  "Cozy",
+  "Toffee",
+  "Mellow",
+  "Hush"
+ ],
+ "applies_to_lines": [
+  "rtwep"
+ ],
+ "shades": [
+  {
+   "line": "rtwep",
+   "code": "01",
+   "name": "Nude Blush",
+   "hex": "#F8CBBA",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[01]",
+   "accent": "#C67760",
+   "pans": [
+    "Smoother",
+    "Sheer",
+    "Fleur",
+    "Allure",
+    "Bare",
+    "Deeper"
+   ],
+   "copy": "Gam màu lì chân thực, tựa như làn da của bạn / Phấn nhũ ẩm lấp lánh"
+  },
+  {
+   "line": "rtwep",
+   "code": "02",
+   "name": "Mood Blush",
+   "hex": "#DBB9A7",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[02]",
+   "accent": "#935F45",
+   "pans": [
+    "Soft",
+    "Dazzling",
+    "Cozy",
+    "Toffee",
+    "Mellow",
+    "Hush"
+   ],
+   "copy": "Xoa dịu những xúc cảm, màu sắc mờ lì / Nhũ kim cương tỏa sáng lấp lánh"
+  }
+ ],
+ "story": "Nude Edition là tên catalog của hai bảng đầu dòng: 01 Nude Blush (hồng nude, Spring) và 02 Mood Blush (be nâu ấm, Autumn). Không có file thiết kế riêng cho edition: trang VN 01–08 kể hai bảng bằng đúng hệ thống của line (ảnh tĩnh vật, khối thông tin, lưới 6 ô, swatch tay).",
+ "mood_keywords": [
+  "tông nude",
+  "Tệp da tự nhiên",
+  "lì mịn (soft matte)",
+  "nhũ mịn lấp lánh",
+  "Hằng ngày",
+  "be ấm"
+ ],
+ "signature": [
+  "Dùng nguyên diện mạo dòng rtwep — đọc lines/rtwep trước.",
+  "01 Nude Blush: màu nhấn hồng đất #C67760; ảnh tĩnh vật đặt trên nền đá xám.",
+  "02 Mood Blush: màu nhấn nâu #935F45; ảnh tĩnh vật đặt trên nền đào ấm #E7CDBE.",
+  "Tên ô phấn dùng font serif tiếng Anh: 01 Smoother/Sheer/Fleur/Allure/Bare/Deeper, 02 Soft/Dazzling/Cozy/Toffee/Mellow/Hush."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_b176e7",
+   "what": "page_01: 01 and 02 blocks (photos, info rows, pan grids, arm swatches); no edition-only file exists"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki",
+   "what": "Lid-closed cut-outs 01 (451ca4…) and 02 (39077a…)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#C67760",
+   "from": "b176e7 page_01.jpg box (100,3170,505,3252) ink",
+   "use": "Tiêu đề 01, tên ô màu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#935F45",
+   "from": "b176e7 page_01.jpg box (90,6990,520,7090) ink",
+   "use": "Tiêu đề 02, tên ô màu"
+  },
+  {
+   "role": "nền",
+   "hex": "#E7CDBE",
+   "from": "b176e7 page_01.jpg (20,5700)",
+   "use": "Nền ảnh tĩnh vật 02"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "b176e7 page_01.jpg (20,3000)",
+   "use": "page"
+  },
+  {
+   "role": "chữ",
+   "hex": "#202020",
+   "from": "b176e7 page_01.jpg box (100,3290,690,3470) ink",
+   "use": "các đoạn mô tả"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Số thứ tự màu ở phần đầu mục",
+   "font_original": "MillerText-SemiBold (inferred, as line)",
+   "font_kit": "SFU Baskerville Medium",
+   "font_kit_file": "fonts/SFUBaskervilleBookMedium.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#935F45",
+   "effects": "accent per shade",
+   "sample": "02",
+   "from": "b176e7 page_01.jpg box (112,7021,506,7059)"
+  },
+  {
+   "role": "Tên màu ở phần đầu mục",
+   "font_original": "Pretendard-Regular (inferred)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#935F45",
+   "effects": "accent per shade",
+   "sample": "MOOD BLUSH",
+   "from": "b176e7 page_01.jpg box (112,7021,506,7059): cap 39 @1400"
+  },
+  {
+   "role": "Mô tả màu (shade)",
+   "font_original": "Pretendard-Light (inferred)",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -20,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#202020",
+   "effects": "3 lines",
+   "sample": "Xoa dịu những xúc cảm,\nmàu sắc mờ lì\nNhũ kim cương tỏa sáng lấp lánh",
+   "from": "b176e7 page_01.jpg box (112,7134,673,7289)"
+  },
+  {
+   "role": "Tên ô phấn",
+   "font_original": "MillerText (inferred)",
+   "font_kit": "SFU Baskerville Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "white on the pan macro; accent colour when set on white",
+   "sample": "Dazzling",
+   "from": "b176e7 page_01.jpg 02 grid (0,7481,1400,8532)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "line_lettering",
+   "text": "Color Chart / READY TO WEAR EYE PALETTE",
+   "desc": "Không có lettering riêng cho edition; sử dụng lettering của dòng sản phẩm.",
+   "asset": null,
+   "variants": [],
+   "font_original": "Đường nét / line (raster)",
+   "recipe": "Sử dụng ../../lines/rtwep/assets/rtwep__lettering__color_chart_red.png + rtwep__lettering__ready_to_wear_eye_palette_black.png, hoặc gõ lại chữ theo chuẩn typography của lines/rtwep (SFU Baskerville 84 px #A8171D + SVN-Univers Extended Bold 57 px viết hoa).",
+   "ai_prompt": "",
+   "when": "Headers",
+   "dont": [
+    "Không tự tạo logotype 'Nude Edition'"
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "photo_mood_blush_02",
+   "name": "Ảnh tĩnh vật 02 trên nền đào ấm",
+   "type": "photo",
+   "asset": "assets/rtwep_nude__element__photo_mood_blush_02.webp",
+   "desc": "Bảng phấn 02 mở nắp trên nền cam đào ấm (cắt phía trên phần chữ overlay gốc).",
+   "spec": "RGB 1400×899; làm mềm biên tại các cạnh tiếp xúc với nền khác",
+   "when": "Ảnh hero feed cho 02 / phiên bản edition",
+   "placement": "phía trên, hết chiều ngang",
+   "from": "b176e7 page_01.jpg (0,5646,1400,6545)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_arm_swatch_02",
+   "name": "Dải swatch trên tay mã 02",
+   "type": "photo",
+   "asset": "assets/rtwep_nude__element__photo_arm_swatch_02.webp",
+   "desc": "Sáu vệt swatch trên tay của màu 02.",
+   "spec": "RGB 1400×561",
+   "when": "Dải trang trí",
+   "placement": "Toàn chiều rộng, làm mềm mép",
+   "from": "b176e7 page_01.jpg (0,8599,1400,9160)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "duo_info",
+   "name": "Cặp thông tin hai màu",
+   "type": "card",
+   "asset": "assets/rtwep_nude__element__spec_duo_info.webp",
+   "desc": "Bố cục 2 cột, mỗi cột gồm: bảng màu, tiêu đề dùng màu nhấn riêng và đoạn mô tả 3 dòng.",
+   "spec": "@1080: cột rộng 370–420 px, khe cột 50 px; tiêu đề cột 34–40 px",
+   "when": "Tổng quan bộ sưu tập (Edition)",
+   "placement": "centre",
+   "from": "line element shade_info_row",
+   "svg": "assets/rtwep_nude__element__spec_duo_info.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ 6 ô phấn mắt tối giản (NUDE EDITION)",
+   "type": "frame",
+   "asset": "assets/rtwep_nude__element__kit_pan_grid.webp",
+   "svg": "assets/rtwep_nude__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ 6 ô màu đánh số mảnh 0.8 px trình bày công thức phối màu mắt gọn sạch.",
+   "spec": "Nền trắng thoáng, màu ô lấy từ bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) hoặc ảnh phụ sàn",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã bảng màu (NUDE EDITION)",
+   "type": "bar",
+   "asset": "assets/rtwep_nude__element__kit_shade_index_bar.webp",
+   "svg": "assets/rtwep_nude__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn Swiss 1.2 px kèm viên swatch 45° đọc nhanh trên di động.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chân ảnh bảng phấn mắt trên sàn và social",
+   "placement": "Phần dưới bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "feed_duo",
+   "name": "Feed: ảnh + hai màu",
+   "format": "4x5",
+   "ref": "refs/rtwep_nude__ref__shade_02_photo_info.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.4504,
+     "px": [
+      0,
+      0,
+      1080,
+      608
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "photo_mood_blush_02, phần đáy làm mờ (feather) sang trắng"
+    },
+    {
+     "name": "các bảng màu (palette)",
+     "x": 0.1,
+     "y": 0.4681,
+     "w": 0.8,
+     "h": 0.2311,
+     "px": [
+      108,
+      632,
+      864,
+      312
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "01 + 02 Nukki"
+    },
+    {
+     "name": "thông tin",
+     "x": 0.1,
+     "y": 0.723,
+     "w": 0.8,
+     "h": 0.1481,
+     "px": [
+      108,
+      976,
+      864,
+      200
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tiêu đề + mô tả"
+    }
+   ],
+   "rules": [
+    "Trang nền trắng",
+    "Chỉ dùng màu nhấn cho tiêu đề (header)"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1318,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki 01/02 đóng nắp",
+  "model": "none",
+  "background": "trang trắng; ảnh tĩnh vật trên đá xám (01) và nền đào ấm (02)",
+  "light": "ánh sáng ban ngày dịu nhẹ",
+  "props": "none"
+ },
+ "copy_voice": "Theo guideline của line: mỗi màu 2–3 dòng tiếng Việt ngắn, giữ tên ô phấn bằng tiếng Anh.",
+ "do": [
+  "Xem thêm mục lines/rtwep cho các nội dung không liệt kê tại đây",
+  "Giữ nguyên các dòng mô tả từ bản gốc (xem shades[].copy)"
+ ],
+ "dont": [
+  "Không tự tạo logotype hoặc huy hiệu Nude Edition",
+  "Không dùng huy hiệu BEST / VEGAN (claim)"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rtwep_nude__ref__shade_01_info_grid.webp",
+   "shows": "01 hàng thông tin + lưới ô phấn"
+  },
+  {
+   "file": "refs/rtwep_nude__ref__shade_02_photo_info.webp",
+   "shows": "02 ảnh tĩnh vật + lớp phủ + hàng thông tin"
+  },
+  {
+   "file": "refs/rtwep_nude__ref__shade_02_grid.webp",
+   "shows": "02 lưới ô phấn + ảnh swatch tay"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "photo_mood_blush_02",
+    "products 01 + 02",
+    "duo_info",
+    "photo_arm_swatch_02"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "products 01 + 02",
+    "duo_info",
+    "photo_arm_swatch_02"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "No edition-only design files exist — should 'Nude Edition' appear on designs at all, or is it only a catalog name?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "02 photo overlay colour (white) is by eye",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Nude Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Uses the rtwep line look unchanged — read lines/rtwep first.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #C67760 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Nude Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Nude Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Nude Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

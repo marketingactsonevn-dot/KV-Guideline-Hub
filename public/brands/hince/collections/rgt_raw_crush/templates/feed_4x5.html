@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Raw Crush feed 4x5</title>
+<style>
+*{font-variant-numeric:lining-nums!important}
+/* rgt_raw_crush — feed 1080x1350. Assets/fonts: see ../data.json */
+@font-face{font-family:"Constantia";font-style:normal;font-weight:400;src:url("../../../fonts/constan.ttf")}
+@font-face{font-family:"Constantia";font-style:italic;font-weight:400;src:url("../../../fonts/constani.ttf")}
+@font-face{font-family:"Noto Sans CJK KR";font-weight:400;src:url("../../../fonts/NotoSansCJKkr-Regular.latin-vi.otf")}
+@font-face{font-family:"Noto Sans CJK KR";font-weight:700;src:url("../../../fonts/NotoSansCJKkr-Bold.otf")}
+html,body{margin:0;padding:0}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden;
+  background:linear-gradient(180deg,#3D0101 0%,#4A0F11 45%,#330102 100%)}
+.c img{position:absolute;display:block}
+/* red panel: gradient red_panel */
+.panel{position:absolute;left:108px;top:300px;width:864px;height:660px;
+  background:linear-gradient(90deg,#E85D60 0%,#BB2E37 100%)}
+/* 3D lettering PNG carries its own background: its dark/red seam sits at 62.5% of its height = panel top */
+.lettering{left:129px;top:33px;width:832px;height:428px;z-index:3;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 6%,#000 97%,transparent 100%);
+  -webkit-mask-composite:source-in;mask-composite:intersect}
+.product{left:343px;top:470px;height:460px;z-index:2;filter:drop-shadow(0 18px 26px rgba(51,1,2,.45))}
+.bar{left:169px;top:995px;width:742px;height:66px}
+.body{position:absolute;left:60px;right:60px;top:1088px;text-align:center;color:#fff;
+  font:400 30px/1.5 "Noto Sans CJK KR",sans-serif}
+.chips{position:absolute;left:140px;top:1150px;width:800px;display:flex}
+.chip{width:160px;text-align:center;color:#fff;font:italic 400 24px/1.2 "Constantia",serif}
+.chip img{position:static;width:92px;height:92px;margin:0 auto 10px;object-fit:contain}
+
+html{overflow:hidden;background:linear-gradient(180deg,#3D0101 0%,#4A0F11 45%,#330102 100%);}
+</style>
+</head>
+<body>
+<div class="c">
+  <div class="panel"></div>
+  <img class="product" src="../assets/rgt_raw_crush__product__R012_raw_fig.webp" alt="R012 Raw Fig">
+  <img class="lettering" src="../assets/rgt_raw_crush__lettering__raw_crush_brush_3d_on_wine_bg.webp" alt="RAW CRUSH">
+  <img class="bar" src="../assets/rgt_raw_crush__element__bar_hashtag_tu_nhien_tao_bao_chan_that.webp" alt="#TỰ NHIÊN #TÁO BẠO #CHÂN THẬT">
+  <div class="body">Bộ sưu tập táo bạo và đậm chất nghệ thuật · 5 sắc màu mới</div>
+  <div class="chips">
+    <div class="chip"><img src="../assets/rgt_raw_crush__texture__R011_chai_sphere.webp" alt="">R011 Chai</div>
+    <div class="chip"><img src="../assets/rgt_raw_crush__texture__R012_raw_fig_sphere.webp" alt="">R012 Raw Fig</div>
+    <div class="chip"><img src="../assets/rgt_raw_crush__texture__R013_pink_pepper_sphere.webp" alt="">R013 Pink Pepper</div>
+    <div class="chip"><img src="../assets/rgt_raw_crush__texture__R014_raw_coco_sphere.webp" alt="">R014 Raw Coco</div>
+    <div class="chip"><img src="../assets/rgt_raw_crush__texture__R015_bite_brush_smear_droplets.webp" alt="">R015 Bite</div>
+  </div>
+</div>
+</body>
+</html>

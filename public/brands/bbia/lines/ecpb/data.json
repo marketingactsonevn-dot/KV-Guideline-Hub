@@ -1,0 +1,1389 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "ecpb",
+ "name": "BBIA Eye & Cheek Primer Balm",
+ "product_type": "eye & cheek primer balm (cream balm in jar)",
+ "catalog": "BBIA/bbia_eye_and_cheek_primer_balm",
+ "use_when": "Thiết kế ảnh/video cho BBIA Eye & Cheek Primer Balm (balm lót màu mắt và má, hũ tròn nắp nhung) màu 01–07; dòng chưa có edition nào.",
+ "aliases": [
+  "BBIA Eye & Cheek Primer Balm",
+  "Eye & Cheek Primer Balm",
+  "Eye and Cheek Primer Balm",
+  "Eye Cheek Primer Balm",
+  "Primer Balm",
+  "primer balm",
+  "balm mắt má",
+  "balm lót mắt má",
+  "sáp lót mắt má BBIA",
+  "kem mắt má BBIA",
+  "hũ balm mắt má",
+  "삐아 프라이머 밤",
+  "프라이머 밤",
+  "ECPB",
+  "ecpb",
+  "eye cheek balm",
+  "eye & cheek balm",
+  "01 Pure Balm",
+  "02 Grace Balm",
+  "03 Moody Balm",
+  "04 Innocent Balm",
+  "05 Mystic Balm",
+  "06 Fresh Balm",
+  "07 Soft Balm",
+  "Pure Balm",
+  "Grace Balm",
+  "Moody Balm",
+  "Innocent Balm",
+  "Mystic Balm",
+  "Fresh Balm",
+  "Soft Balm",
+  "Be trong trẻo",
+  "Be latte dịu nhẹ",
+  "Nâu be trầm",
+  "Be hồng rose",
+  "Hồng dusty",
+  "Đỏ san hô",
+  "Be đào",
+  "PRIMER FIT",
+  "ONE-COLOR MOOD",
+  "SOFT BLENDING"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Pure Balm",
+   "hex": "#E7BB95",
+   "hex_from": "research/BBIA/bbia_eye_and_cheek_primer_balm/facts.json shades[01] (catalog)",
+   "vn_label": "Be trong trẻo",
+   "card_hex": "#E7C0AF"
+  },
+  {
+   "code": "02",
+   "name": "Grace Balm",
+   "hex": "#D6A88F",
+   "hex_from": "research/BBIA/bbia_eye_and_cheek_primer_balm/facts.json shades[02] (catalog)",
+   "vn_label": "Be latte dịu nhẹ",
+   "card_hex": "#D7A29A"
+  },
+  {
+   "code": "03",
+   "name": "Moody Balm",
+   "hex": "#C99277",
+   "hex_from": "research/BBIA/bbia_eye_and_cheek_primer_balm/facts.json shades[03] (catalog)",
+   "vn_label": "Nâu be trầm",
+   "card_hex": "#C6978D"
+  },
+  {
+   "code": "04",
+   "name": "Innocent Balm",
+   "hex": "#C08C79",
+   "hex_from": "research/BBIA/bbia_eye_and_cheek_primer_balm/facts.json shades[04] (catalog)",
+   "vn_label": "Be hồng rose",
+   "card_hex": "#DBA19F"
+  },
+  {
+   "code": "05",
+   "name": "Mystic Balm",
+   "hex": "#BC8A86",
+   "hex_from": "research/BBIA/bbia_eye_and_cheek_primer_balm/facts.json shades[05] (catalog)",
+   "vn_label": "Hồng dusty",
+   "card_hex": "#C1828B"
+  },
+  {
+   "code": "06",
+   "name": "Fresh Balm",
+   "hex": "#B87B77",
+   "hex_from": "research/BBIA/bbia_eye_and_cheek_primer_balm/facts.json shades[06] (catalog)",
+   "vn_label": "Đỏ san hô",
+   "card_hex": "#C98185"
+  },
+  {
+   "code": "07",
+   "name": "Soft Balm",
+   "hex": "#D39181",
+   "hex_from": "research/BBIA/bbia_eye_and_cheek_primer_balm/facts.json shades[07] (catalog)",
+   "vn_label": "Be đào",
+   "card_hex": "#E19C97"
+  }
+ ],
+ "story": "Môi má đã có đôi, sao mắt má chưa có cặp? Eye & Cheek Primer Balm là một hũ kết hợp màu và lót, tán lên mí mắt và gò má để phối tông mắt má chỉ trong một bước. Chất balm êm, tán mềm, để lại lớp màu rõ và đều; 7 màu từ be trong đến hồng đất và đỏ san hô.",
+ "mood_keywords": [
+  "mood đơn sắc",
+  "tone pairing mắt má",
+  "pastel sương sớm",
+  "be hồng da",
+  "mềm như balm",
+  "Studio tối giản",
+  "Tóc mái kiểu idol Hàn"
+ ],
+ "signature": [
+  "Nền pastel rất nhạt chuyển dọc: trắng xanh sương #F2FAFD ở trên → trắng → hồng phấn #FDE1DD/#FFF5F3 ở dưới; không bao giờ là màu đậm phủ kín.",
+  "Tiêu đề tính năng EN in hoa Arial Bold đen #272727 tracking -25, luôn có eyebrow 'POINT n' hồng #E29C98 nhỏ ở trên và một dòng VN #544441 ở dưới, căn giữa.",
+  "Chữ VN dạng câu trong nâu hồng #A66D64 (Helvetica Neue Medium) cho headline; thân chữ nâu #493733/#544441 — không dùng đen thuần cho chữ VN.",
+  "Hũ tròn nắp mở (nắp nhung dày nghiêng trên, đế trong suốt viền trắng) + vệt balm chéo cùng màu; xếp kim tự tháp 1-2-3 hũ cho line-up.",
+  "Thẻ màu: khung bo 30 px tô màu shade, 2 ô ảnh viền trắng 2 px (trái cận mắt-má, phải texture + hũ mở tràn mép dưới), chú thích trắng 'mã + tên VN' + tên EN đậm.",
+  "Chữ viết tay NanumBrush nhỏ (EN) làm điểm nhấn: 'One color brings harmony / to your eyes and cheeks.', thẻ 'BEST', 'TIP.', '1Coat/2Coats/3Coats'.",
+  "Thanh/khung trắng bo tròn với glow hồng #E29C98 10–20% (hashtag row, thẻ bước, thẻ lưu ý) thay cho bóng xám."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Eye_and_Cheek_Primer_Balm_Description_VIE_V4_Ch_Duy_t_Editable_a93d58",
+   "what": "VN Description PSB 1000×23590 (V4 chờ duyệt): toàn bộ type roles, thẻ màu 01–07, hashtag rows, POINT 1–3, HOW TO USE, LƯU Ý, outro camera card; preview.jpg dùng để lấy mẫu màu"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Eye & Cheek Primer Balm/Nukki/*_Product_Mở_Nắp.png",
+   "what": "7 cut-out hũ mở nắp 3840×5760 → assets ecpb__product__0n_*"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Eye & Cheek Primer Balm/Swatch/*_Texture_Tách_Nền.png",
+   "what": "7 vệt texture tách nền → assets ecpb__product__0n_*_texture"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Eye & Cheek Primer Balm/Concept Shot/",
+   "what": "ảnh model (tóc mái đen, búi cao, cầm hũ cạnh má) và product concept (kim tự tháp hũ) — imagery"
+  },
+  {
+   "file": "research/BBIA/bbia_eye_and_cheek_primer_balm/facts.json",
+   "what": "tên + mã + hex 7 màu (core)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F2FAFD",
+   "from": "…a93d58 / preview.jpg (30,20) & (20,6300), 인트로 / Rectangle 1; POINT 1 / Rectangle 1",
+   "use": "nền trên của hero và đầu mỗi POINT (trắng xanh sương)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "…a93d58 / preview.jpg (20,2200), (20,4250)",
+   "use": "điểm giữa gradient, nền NOTICE, thẻ"
+  },
+  {
+   "role": "nền",
+   "hex": "#FDE1DD",
+   "from": "…a93d58 / preview.jpg (20,8000), POINT 1 / Rectangle 1 (đáy)",
+   "use": "đáy gradient phần POINT 1 (hồng phấn)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFF5F3",
+   "from": "…a93d58 / preview.jpg (20,9500), (20,19000), POINT 1 / Rectangle 1 copy; POINT 3 / Rectangle 1",
+   "use": "nền phẳng HOW TO USE và POINT 3"
+  },
+  {
+   "role": "nền",
+   "hex": "#FAFFFF",
+   "from": "…a93d58 / preview.jpg (20,15500), POINT 2 / Rectangle 1",
+   "use": "nền phần COLOR SHADE (thẻ màu)"
+  },
+  {
+   "role": "nền",
+   "hex": "#EBCFCE",
+   "from": "…a93d58 / preview.jpg (10,5100), 제품소개 nền gradient",
+   "use": "giữa dải hồng sau kim tự tháp hũ"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#A66D64",
+   "from": "…a93d58 / 인트로 / main_txt 'Một hũ kết hợp màu và lót…'",
+   "use": "headline VN, tiêu đề mục VN, tên sản phẩm, nhãn BƯỚC"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#272727",
+   "from": "…a93d58 / POINT 1 / txt 'PRIMER FIT'",
+   "use": "tiêu đề POINT EN in hoa; chữ viết tay trên nền sáng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E29C98",
+   "from": "…a93d58 / POINT 1 / txt 'POINT 1'; POINT 2 / 컬러 쉐이드 / txt 'COLOR SHADE'; glow của 해시태그 Rectangle 3",
+   "use": "eyebrow POINT, tiêu đề COLOR SHADE, glow thẻ, chữ viết tay outro"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E09D95",
+   "from": "…a93d58 / preview.jpg (125,10860), HOW TO USE / STEP 2 / TIP / txt / Rectangle 659",
+   "use": "pill 'TIP.'"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C6978C",
+   "from": "…a93d58 / POINT 2 / 컬러 쉐이드 / 03 / 베스트 (stroke + text)",
+   "use": "chữ 'BEST' trên thẻ màu 03"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#96685F",
+   "from": "…a93d58 / 제품소개 / 해시태그 / '#PRIMER FIT'",
+   "use": "chữ hashtag trong thanh trắng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#544441",
+   "from": "…a93d58 / 인트로 / main_txt 'Môi má đã có đôi…'; POINT 1 / txt sub",
+   "use": "câu hỏi intro, dòng phụ dưới tiêu đề POINT"
+  },
+  {
+   "role": "chữ",
+   "hex": "#493733",
+   "from": "…a93d58 / 개발스토리 말풍선 body; HOW TO USE / STEP 1 / txt",
+   "use": "thân chữ, mô tả bước"
+  },
+  {
+   "role": "chữ",
+   "hex": "#352B29",
+   "from": "…a93d58 / POINT 1 / SIGNATURE POINT; NOTICE 'LƯU Ý KHI SỬ DỤNG'",
+   "use": "tiêu đề phụ EN/VN (SIGNATURE POINT, HOW TO USE, LƯU Ý)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E7C0AF",
+   "from": "…a93d58 / preview.jpg (700,14771), POINT 2 / 컬러 쉐이드 / 01 / Rectangle 4",
+   "use": "nền thẻ màu 01 Pure Balm"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D7A29A",
+   "from": "…a93d58 / preview.jpg (700,15243), 컬러 쉐이드 / 02 / Rectangle 4",
+   "use": "nền thẻ màu 02 Grace Balm"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C6978D",
+   "from": "…a93d58 / preview.jpg (700,15713), 컬러 쉐이드 / 03 / Rectangle 4",
+   "use": "nền thẻ màu 03 Moody Balm"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#DBA19F",
+   "from": "…a93d58 / preview.jpg (700,16185), 컬러 쉐이드 / 04 / Rectangle 4",
+   "use": "nền thẻ màu 04 Innocent Balm"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C1828B",
+   "from": "…a93d58 / preview.jpg (700,16656), 컬러 쉐이드 / 05 / Rectangle 4",
+   "use": "nền thẻ màu 05 Mystic Balm"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C98185",
+   "from": "…a93d58 / preview.jpg (700,17126), 컬러 쉐이드 / 06 / Rectangle 4",
+   "use": "nền thẻ màu 06 Fresh Balm"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E19C97",
+   "from": "…a93d58 / preview.jpg (700,17598), 컬러 쉐이드 / 07 / Rectangle 4",
+   "use": "nền thẻ màu 07 Soft Balm"
+  },
+  {
+   "role": "nền",
+   "hex": "#111111",
+   "from": "…a93d58 / preview.jpg (20,23500), Copyright background",
+   "use": "chỉ dải LICENSED BY BBIA cuối trang"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Sương hero (phần mở đầu)",
+   "stops": [
+    [
+     "#F3F4F8",
+     0
+    ],
+    [
+     "#F2FAFD",
+     25
+    ],
+    [
+     "#F7FCFF",
+     70
+    ],
+    [
+     "#FFFFFF",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "…a93d58 / 인트로 / Rectangle 1 (preview x990 sampled y0→2200)"
+  },
+  {
+   "name": "Điểm nhấn chuyển mờ (mist → blush)",
+   "stops": [
+    [
+     "#F2FAFD",
+     0
+    ],
+    [
+     "#FCFDFF",
+     66
+    ],
+    [
+     "#FDE1DD",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "…a93d58 / POINT 1 / Rectangle 1 (preview x20 y6300→8000)"
+  },
+  {
+   "name": "Dải nền sản phẩm (trắng → rose → trắng)",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#F1E8E9",
+     15
+    ],
+    [
+     "#EBCFCE",
+     40
+    ],
+    [
+     "#E8CBCD",
+     60
+    ],
+    [
+     "#FBF5F5",
+     85
+    ],
+    [
+     "#FFFFFF",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "…a93d58 / 제품소개 / 009 group bg (preview x10 y4300→6100)"
+  },
+  {
+   "name": "Nền blush kết trang (outro)",
+   "stops": [
+    [
+     "#F5E6E3",
+     0
+    ],
+    [
+     "#F5E1E0",
+     40
+    ],
+    [
+     "#FFEAE7",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "…a93d58 / 아웃트로 / Rectangle 1 (preview x990 y22380→22780)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "HelveticaNeue-Medium",
+   "font_kit": "Inter Medium (DFVN)",
+   "font_kit_file": "fonts/DFVN Inter-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 58,
+   "tracking": 0,
+   "leading": 1.22,
+   "case": "sentence",
+   "color": "#A66D64",
+   "effects": "none",
+   "sample": "Một hũ kết hợp màu và lót, phối mắt má thật dễ.",
+   "from": "…a93d58 / 인트로 / main_txt (54 px @1000, ld 66)"
+  },
+  {
+   "role": "Câu hỏi dẫn nhập",
+   "font_original": "HelveticaNeue",
+   "font_kit": "Inter Regular (DFVN)",
+   "font_kit_file": "fonts/DFVN Inter-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 0,
+   "leading": 1.32,
+   "case": "sentence",
+   "color": "#544441",
+   "effects": "none",
+   "sample": "Môi má đã có đôi, sao mắt má chưa có cặp?",
+   "from": "…a93d58 / 인트로 / main_txt (38 px @1000, ld 50)"
+  },
+  {
+   "role": "Tiêu đề mục tiếng Việt / tên sản phẩm",
+   "font_original": "HelveticaNeue-Medium",
+   "font_kit": "Inter Medium (DFVN)",
+   "font_kit_file": "fonts/DFVN Inter-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 55,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#A66D64",
+   "effects": "none",
+   "sample": "BBIA Eye & Cheek Primer Balm",
+   "from": "…a93d58 / 제품소개 / txt (51 px @1000); 개발스토리 'Câu chuyện ra đời của sản phẩm.' 48 px ld 59"
+  },
+  {
+   "role": "Dòng dẫn trên tiêu đề điểm nhấn",
+   "font_original": "Arial-BoldMT",
+   "font_kit": "Arial Bold",
+   "font_kit_file": "fonts/arialbd.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#E29C98",
+   "effects": "none",
+   "sample": "POINT 1",
+   "from": "…a93d58 / POINT 1 / txt (29 px @1000)"
+  },
+  {
+   "role": "Tiêu đề điểm nhấn (EN)",
+   "font_original": "Arial-BoldMT",
+   "font_kit": "Arial Bold",
+   "font_kit_file": "fonts/arialbd.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 76,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#272727",
+   "effects": "none; 'COLOR SHADE' dùng #E29C98",
+   "sample": "PRIMER FIT",
+   "from": "…a93d58 / POINT 1 / txt (70 px @1000); POINT 2 / 컬러 쉐이드 / txt 'COLOR SHADE' #E29C98"
+  },
+  {
+   "role": "Dòng phụ điểm nhấn (VN)",
+   "font_original": "HelveticaNeue",
+   "font_kit": "Inter Regular (DFVN)",
+   "font_kit_file": "fonts/DFVN Inter-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 0,
+   "leading": 1.34,
+   "case": "sentence",
+   "color": "#544441",
+   "effects": "none",
+   "sample": "Một hũ, phối tông mắt má dễ dàng.",
+   "from": "…a93d58 / POINT 2 / txt (36 px @1000, ld 46.8); POINT 1 / txt 35 px ld 47"
+  },
+  {
+   "role": "section head (EN / LƯU Ý)",
+   "font_original": "HelveticaNeue-Medium",
+   "font_kit": "Inter Medium (DFVN)",
+   "font_kit_file": "fonts/DFVN Inter-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 0,
+   "leading": 1.35,
+   "case": "upper",
+   "color": "#352B29",
+   "effects": "none; 'LƯU Ý KHI SỬ DỤNG' là 52 px",
+   "sample": "HOW TO USE",
+   "from": "…a93d58 / POINT 1 / HOW TO USE (35 px @1000); NOTICE 'LƯU Ý KHI SỬ DỤNG' 48 px"
+  },
+  {
+   "role": "Hashtag chính (dạng pill)",
+   "font_original": "HelveticaNeue-Medium",
+   "font_kit": "Inter Medium (DFVN)",
+   "font_kit_file": "fonts/DFVN Inter-Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 23,
+   "tracking": 0,
+   "leading": 1.35,
+   "case": "upper",
+   "color": "#96685F",
+   "effects": "inside white pill row (element hashtag_row)",
+   "sample": "#ONE-COLOR MOOD",
+   "from": "…a93d58 / 제품소개 / 해시태그 / #ALL-DAY WEAR (21 px @1000)"
+  },
+  {
+   "role": "Văn bản thân bài / mô tả hashtag",
+   "font_original": "HelveticaNeue",
+   "font_kit": "Inter Regular (DFVN)",
+   "font_kit_file": "fonts/DFVN Inter-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 0,
+   "leading": 1.35,
+   "case": "sentence",
+   "color": "#493733",
+   "effects": "none",
+   "sample": "Chất balm tán mềm tự nhiên.",
+   "from": "…a93d58 / 제품소개 / 해시태그 / #SOFT BLENDING (22 px @1000, ld 29.7)"
+  },
+  {
+   "role": "Nhãn bước + nội dung bước hướng dẫn",
+   "font_original": "HelveticaNeue-Bold; HelveticaNeue",
+   "font_kit": "Inter Bold + Inter Regular (DFVN)",
+   "font_kit_file": "fonts/DFVN Inter-Bold.otf; fonts/DFVN Inter-Regular.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 23,
+   "tracking": 0,
+   "leading": 1.38,
+   "case": "upper",
+   "color": "#A66D64",
+   "effects": "label 23 px #A66D64 caps at x 119; text 28 px #493733 at x 292 (@1080)",
+   "sample": "BƯỚC 1 · Tán mỏng lên mí mắt cho sắc màu nhẹ nhàng.",
+   "from": "…a93d58 / POINT 1 / HOW TO USE / STEP 1 / txt (21.1 px + 26 px @1000)"
+  },
+  {
+   "role": "Chú thích màu (trên thẻ màu)",
+   "font_original": "HelveticaNeue-Medium + HelveticaNeue-Bold",
+   "font_kit": "Inter Medium + Inter Bold (DFVN)",
+   "font_kit_file": "fonts/DFVN Inter-Medium.otf; fonts/DFVN Inter-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 29,
+   "tracking": 0,
+   "leading": 1.25,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "template story dùng #544441 (chữ trắng trên thẻ #E19C97 chỉ ~2.2:1) và 30/24/28 px theo luật cỡ chữ kit 26/11; nguồn: line 1: '0n Tên VN' Medium 29 px + EN name Bold 24 px same baseline; line 2: description Medium 23 px; all white on card_hex",
+   "sample": "07 Be đào  Soft Balm",
+   "from": "…a93d58 / V2 | Designed shade captions (27 / 22 / 21 px @1000)"
+  },
+  {
+   "role": "Chữ nhấn viết tay (chỉ tiếng Anh)",
+   "font_original": "NanumBrush",
+   "font_kit": "SVN-HC The Pretender (fallback; NanumBrush không có trong kit)",
+   "font_kit_file": "fonts/SVN-HC The Pretender.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#272727",
+   "effects": "none; #FFFFFF trên ảnh, #E29C98 ở outro",
+   "sample": "One color brings harmony / to your eyes and cheeks.",
+   "from": "…a93d58 / 인트로 (20 px @1000, tr -25) ; 아웃트로 white; 아웃트로 'Eye & Cheek / Primer Balm' 30 px #E29C98"
+  },
+  {
+   "role": "Thẻ tag BEST / TIP",
+   "font_original": "NanumBrush",
+   "font_kit": "SVN-HC The Pretender (fallback)",
+   "font_kit_file": "fonts/SVN-HC The Pretender.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#C6978C",
+   "effects": "BEST: in white pill 157×49 + small heart; TIP.: 33 px white in #E09D95 pill",
+   "sample": "BEST",
+   "from": "…a93d58 / POINT 2 / 컬러 쉐이드 / 03 / 베스트 (24.9 px @1000); HOW TO USE / STEP 2 / TIP / txt 'TIP.' 30.2 px"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "ArialMT",
+   "font_kit": "Arial Regular",
+   "font_kit_file": "fonts/arial.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#272727",
+   "effects": "none",
+   "sample": "7 colors / 5g",
+   "from": "…a93d58 / 제품소개 / txt (25 px @1000)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "eye_cheek_primer_balm_brush",
+   "text": "Eye & Cheek / Primer Balm",
+   "desc": "Tên dòng viết tay NanumBrush, 2 dòng so le (dòng 2 lùi phải), hồng #E29C98, không hiệu ứng. Đây là chữ gõ bằng font viết tay chứ không phải logotype vẽ riêng; dòng không có logotype nào khác.",
+   "asset": "assets/ecpb__lettering__eye_cheek_primer_balm_brush_pink.webp",
+   "variants": [],
+   "font_original": "NanumBrush 30 px @1000, tr -40, ld 40",
+   "recipe": "PNG chỉ 187×60 (cỡ gốc @1000) — không phóng quá 1.5×. Muốn to hơn: gõ lại bằng SVN-HC The Pretender 32 px @1080, #E29C98, tracking -40, dòng 2 lùi ~80 px; ghi rõ là font thay thế.",
+   "ai_prompt": "Small casual Korean-style brush-pen handwriting in soft coral pink (#E29C98) reading 'Eye & Cheek' then 'Primer Balm' on a second line shifted right, thin uneven strokes, transparent background, no effects.",
+   "when": "outro, góc ảnh sản phẩm, chú thích nhỏ cạnh hũ",
+   "dont": [
+    "không dùng làm tiêu đề lớn",
+    "không đổi sang chữ in hoa",
+    "không thêm bóng/viền"
+   ],
+   "svg": "assets/ecpb__lettering__eye_cheek_primer_balm_brush_pink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E29C98), 7 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "shade_card",
+   "name": "Thẻ màu (COLOR SHADE)",
+   "type": "card",
+   "asset": "assets/ecpb__element__spec_shade_card.webp",
+   "desc": "Thẻ chữ nhật bo góc tô màu shade, trong có 2 ô ảnh ghép sát nhau viền trắng: trái cận mắt + má đã đánh màu, phải texture + hũ mở nắp; hũ mở tràn qua mép dưới ô phải; chú thích trắng dưới ô.",
+   "spec": "@1080 (×1.08 từ 854×440): card 922×475, radius 32, fill = shades[].card_hex; inner group inset 26 px trái/phải, 23 px trên; 2 ô 436×367 (ô trái ảnh assets/ecpb__element__photo_eye_cheek_*.png; ô phải trong nguồn là ảnh macro balm phủ kín ô — chưa tách được, dựng lại bằng nền tile_hex (01 #F1D2B6, 05 #C28688, 07 #DD9587, lấy mẫu preview) + vệt texture cùng mã xoay -16°), nhóm 2 ô bo 20 px, stroke ngoài 2 px #FFFFFF; hũ mở 158×239 đặt x 755, y 208 (tính từ góc card), drop shadow tắt; caption ở y 404: '0n Tên VN' Inter Medium 29 #FFFFFF + tên EN Inter Bold 24 #FFFFFF, dòng 2 mô tả Inter Medium 23 #FFFFFF; thẻ BEST (element best_tag) chồng mép phải trên ô phải.",
+   "when": "bảng màu, giới thiệu từng shade",
+   "placement": "xếp dọc cách nhau 32 px, căn giữa trang, lề trái 79 px",
+   "from": "…a93d58 / POINT 2 / 컬러 쉐이드 / 01…07 (Rectangle 4 [73,14371,927,14811], all [97,14393,903,14733] stroke 2 px #FFFFFF, 삐아_프라이머_밤_열린컷_01 [724,14564,870,14785])",
+   "svg": "assets/ecpb__element__spec_shade_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "photo_eye_cheek",
+   "name": "Ô ảnh cận mắt-má theo màu",
+   "type": "card",
+   "asset": "assets/ecpb__element__photo_eye_cheek_07_soft_balm.webp",
+   "desc": "Ô ảnh 400×337 cắt từ thẻ màu: cận mắt + gò má model đã tán balm cùng màu. Có bản 01, 05, 07.",
+   "spec": "dùng nguyên ô chữ nhật (đã có nền ảnh) bên trong shade_card, viền 2 px trắng; không bo góc riêng",
+   "when": "chỉ trong shade_card hoặc ô ảnh viền trắng",
+   "placement": "nửa trái của shade_card",
+   "from": "…a93d58 / POINT 2 / 컬러 쉐이드 / 0n / all / 발색 (crop preview.jpg)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "hashtag_row",
+   "name": "Thanh hashtag trắng",
+   "type": "pill",
+   "asset": "assets/ecpb__element__pill_hashtag_row.webp",
+   "desc": "Thanh pill trắng dài, glow hồng nhẹ, trái là hashtag EN in hoa nâu hồng, phải là mô tả VN một câu.",
+   "spec": "@1080: 846×65, radius 32.5 (pill), fill #FFFFFF, outer glow multiply #E29C98 20% size 9 choke 17%; hashtag Inter Medium 23 #96685F tại x+39; mô tả Inter Regular 24 #493733 tại x+341; xếp 3 thanh cách nhau 12 px. PNG là bản mẫu có chữ '#PRIMER FIT' — khi đổi chữ thì dựng bằng CSS.",
+   "when": "tóm tắt 3 điểm: #PRIMER FIT / #ONE-COLOR MOOD / #SOFT BLENDING",
+   "placement": "dưới ảnh sản phẩm, căn giữa, lề 118 px",
+   "from": "…a93d58 / 제품소개 / 해시태그 / Rectangle 3 [109,5920,892,5980] (OuterGlow multiply #E29C98 20% blur 8 choke 17)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "step_card",
+   "name": "Thẻ ảnh bước dùng",
+   "type": "card",
+   "asset": "assets/ecpb__element__spec_step_card.webp",
+   "desc": "Ảnh cận thao tác (ngón tay tán lên mí/ má) trong khung bo góc, chú thích dưới: nhãn 'BƯỚC n' đậm + câu hướng dẫn.",
+   "spec": "@1080: ảnh 902×565, radius ~22, outer glow multiply #E29C98 10% blur 11; nhãn BƯỚC Inter Bold 23 #A66D64 ở dưới-trái ảnh 43 px; câu Inter Regular 28 #493733 cách nhãn 173 px",
+   "when": "HOW TO USE, mẹo trang điểm",
+   "placement": "giữa trang, lề 89 px",
+   "from": "…a93d58 / POINT 1 / HOW TO USE / STEP 1 / Rectangle 4 [82,9497,917,10020] + txt",
+   "svg": "assets/ecpb__element__spec_step_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tip_bar",
+   "name": "Thanh TIP",
+   "type": "pill",
+   "asset": "assets/ecpb__element__pill_tip_bar.webp",
+   "desc": "Thanh trắng dài có pill hồng nhỏ 'TIP.' chữ viết tay trắng ở đầu, sau là câu mẹo.",
+   "spec": "@1080: bar 902×102 fill #FFFFFF radius 51; pill 102×37 fill #E09D95 radius 18.5 tại x+36 y+32; 'TIP.' The Pretender 33 #FFFFFF; câu Inter Regular 26 #544441 tại x+159",
+   "when": "mẹo trang điểm ngắn",
+   "placement": "ngay dưới step_card",
+   "from": "…a93d58 / HOW TO USE / STEP 2 / TIP / Rectangle 4 [83,10809,918,10903] + Rectangle 659 [116,10839,210,10873]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "best_tag",
+   "name": "Nhãn BEST",
+   "type": "badge",
+   "asset": "assets/ecpb__element__spec_best_tag.webp",
+   "desc": "Pill trắng nhỏ chữ viết tay 'BEST' + trái tim nhỏ, chồng lên mép phải thẻ màu bán chạy.",
+   "spec": "@1080: 157×49 radius 24.5 fill #FFFFFF, drop shadow #FFFFFF 35% angle 45 d5 b3; 'BEST' The Pretender 27 px tracking -40, #C6978C (03) hoặc #E29C98 (07)",
+   "when": "chỉ trên thẻ màu được nguồn đánh BEST (03 Moody Balm, 07 Soft Balm)",
+   "placement": "góc trên-phải thẻ màu, tràn ra ngoài 36 px",
+   "from": "…a93d58 / POINT 2 / 컬러 쉐이드 / 03 / 베스트 / Rectangle 5 [815,15414,960,15459]",
+   "svg": "assets/ecpb__element__spec_best_tag.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "speech_bubble_card",
+   "name": "Thẻ lời kể (bong bóng chat)",
+   "type": "card",
+   "asset": "assets/ecpb__element__spec_speech_bubble_card.webp",
+   "desc": "Thẻ trắng chữ nhật bo nhẹ với bóng hồng lệch chéo, icon bong bóng chat nhỏ màu hồng nổi ở góc trên; xen kẽ trái-phải như đoạn chat.",
+   "spec": "@1080: thẻ ~829×384 (dài theo nội dung), fill #FFFFFF, drop shadow #E29C98 20% angle 135 distance 30 blur 5; icon 45×40 bevel emboss shadow #E29C98 50%; chữ Inter Regular 30 #493733 ld 1.39",
+   "when": "câu chuyện sản phẩm, lời khuyên dạng hội thoại",
+   "placement": "thẻ lệch trái (x 84) rồi lệch phải (x 168), cách nhau ~90 px",
+   "from": "…a93d58 / 개발스토리 / 말풍선_1–3 / Rectangle 4 + icons8-말풍선-48",
+   "svg": "assets/ecpb__element__spec_speech_bubble_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "layer_diagram",
+   "name": "Sơ đồ lớp balm",
+   "type": "card",
+   "asset": "assets/ecpb__element__card_layer_diagram.webp",
+   "desc": "Thẻ trắng bo tròn trong có khối hồng 4 lớp: Dầu dễ bay hơi / Chất tạo màng / Sắc tố màu / Bề mặt da.",
+   "spec": "dùng PNG 651×458 (cỡ @1000 → 703 px @1080); chữ đã có sẵn trong PNG",
+   "when": "giải thích kết cấu (SIGNATURE POINT)",
+   "placement": "giữa trang dưới tiêu đề SIGNATURE POINT",
+   "from": "…a93d58 / POINT 1 / SIGNATURE POINT / 일러스트 (export 024)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "camera_tag",
+   "name": "Sticker máy ảnh 'Primer Balm'",
+   "type": "sticker",
+   "asset": "assets/ecpb__element__sticker_camera_tag.webp",
+   "desc": "Pill hồng #D3A29E có icon camera trắng + chữ viết tay 'Primer Balm', dưới là dòng viết tay đen 'One color brings harmony to your eyes and cheeks.'",
+   "spec": "PNG 166×98 (@1000); dùng tối đa 1.5×",
+   "when": "góc thẻ ảnh kiểu bài đăng/outro",
+   "placement": "góc trên-trái của card_camera_post hoặc cạnh ảnh model",
+   "from": "…a93d58 / 아웃트로 / 소스 / 카메라 (export 138)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "camera_post_card",
+   "name": "Thẻ bài đăng ảnh (outro)",
+   "type": "card",
+   "asset": "assets/ecpb__element__card_camera_post.webp",
+   "desc": "Thẻ trắng đứng bo góc như bài đăng điện thoại: sticker camera trên, 2 ô ảnh (hũ mở, vệt balm) bo góc, glow hồng.",
+   "spec": "PNG 260×602 (@1000); tỏa sáng chế độ Multiply #E29C98 độ mờ 20%, blur 8",
+   "when": "outro, story kết",
+   "placement": "trái ảnh model ở outro, hơi nghiêng 0°",
+   "from": "…a93d58 / 아웃트로 / 소스 (export 132)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "jar_mini_card",
+   "name": "Thẻ hũ nhỏ '7 colors / 5g'",
+   "type": "card",
+   "asset": "assets/ecpb__element__card_jar_mini.webp",
+   "desc": "Thẻ trắng nhỏ bo góc, ảnh hũ mở góc trên, chữ viết tay hồng '7 colors / 5g'.",
+   "spec": "PNG 134×165 (@1000)",
+   "when": "outro, thông số",
+   "placement": "chồng mép dưới phải của camera_post_card",
+   "from": "…a93d58 / 아웃트로 / 소스 (export 141)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_minimal_window",
+   "name": "Khung cửa sổ pastel mảnh 1 px (EYE & CHEEK PRIM)",
+   "type": "frame",
+   "asset": "assets/ecpb__element__kit_minimal_window.webp",
+   "svg": "assets/ecpb__element__kit_minimal_window.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Khung cửa sổ pastel nét 1.2 px sạch thoáng đúng ngôn ngữ UI của dòng.",
+   "spec": "Nét mảnh 1–1.2 px, bám sát bảng màu thật của unit.",
+   "when": "Chứa ảnh cận má / thông số chất phấn trên Feed 4:5",
+   "placement": "Chính giữa hoặc dưới mô tả ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (EYE & CHEEK PRIM)",
+   "type": "bar",
+   "asset": "assets/ecpb__element__kit_shade_index_bar.webp",
+   "svg": "assets/ecpb__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45°.",
+   "spec": "Góc vuông 0 px, dễ đọc ở cỡ nhỏ.",
+   "when": "Chú thích màu má hồng trên bài swatch và sàn TMĐT",
+   "placement": "Chân khung bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Trang Description VN (1000×23590)",
+   "format": "detail_1000w",
+   "ref": "refs/ecpb__ref__hero_intro.webp",
+   "zones": [
+    {
+     "name": "01 vùng mở đầu chủ đạo (intro hero)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.089,
+     "px": [
+      0,
+      0,
+      1000,
+      200
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "gradient hero mist, logo BBIA đen top-centre, câu hỏi intro + headline VN #A66D64, model ôm mặt full chiều ngang, chữ viết tay góc dưới phải"
+    },
+    {
+     "name": "02 Câu chuyện sản phẩm",
+     "x": 0.0,
+     "y": 0.0925,
+     "w": 1.0,
+     "h": 0.0925,
+     "px": [
+      0,
+      208,
+      1000,
+      208
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'Eye & Cheek Primer Balm' viết tay + 'Câu chuyện ra đời của sản phẩm.' + 3 speech_bubble_card so le + chuỗi 3 chấm",
+     "layer_note": "L3 đặt trên: 03 product (L2)"
+    },
+    {
+     "name": "03 Sản phẩm",
+     "x": 0.0,
+     "y": 0.1779,
+     "w": 1.0,
+     "h": 0.089,
+     "px": [
+      0,
+      400,
+      1000,
+      200
+     ],
+     "grid_cols": "full bleed",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "câu VN + tên sản phẩm #A66D64 + '7 colors / 5g' + kim tự tháp hũ trên product band + 3 hashtag_row"
+    },
+    {
+     "name": "04 POINT 1 PRIMER FIT",
+     "x": 0.0,
+     "y": 0.2669,
+     "w": 1.0,
+     "h": 0.2313,
+     "px": [
+      0,
+      600,
+      1000,
+      520
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "eyebrow + title + sub, model cầm hũ, SIGNATURE POINT layer_diagram, HOW TO USE 3 step_card + tip_bar"
+    },
+    {
+     "name": "05 POINT 2 ONE-COLOR MOOD",
+     "x": 0.0,
+     "y": 0.4982,
+     "w": 1.0,
+     "h": 0.2562,
+     "px": [
+      0,
+      1120,
+      1000,
+      576
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "title + model cầm hũ cạnh má, 'COLOR SHADE' hồng + 7 shade_card dọc"
+    },
+    {
+     "name": "06 POINT 3 SOFT BLENDING",
+     "x": 0.0,
+     "y": 0.7544,
+     "w": 1.0,
+     "h": 0.121,
+     "px": [
+      0,
+      1696,
+      1000,
+      272
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "3 vệt balm chồng chéo có tên viết tay trắng, thẻ tán ngón tay, BUILDABLE SHADE 1/2/3 Coats"
+    },
+    {
+     "name": "07 LƯU Ý",
+     "x": 0.0,
+     "y": 0.8754,
+     "w": 1.0,
+     "h": 0.0569,
+     "px": [
+      0,
+      1968,
+      1000,
+      128
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "nền trắng, 3 ảnh vuông bo góc trái + text phải"
+    },
+    {
+     "name": "08 Kết thúc",
+     "x": 0.0,
+     "y": 0.9324,
+     "w": 1.0,
+     "h": 0.0676,
+     "px": [
+      0,
+      2096,
+      1000,
+      152
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "model + camera_post_card + jar_mini_card, chữ viết tay, dải đen LICENSED BY BBIA"
+    }
+   ],
+   "rules": [
+    "mỗi POINT bắt đầu bằng gradient point fade (xanh sương → hồng phấn)",
+    "chữ tiêu đề luôn căn giữa",
+    "ảnh model luôn tràn ngang 1000 px, không đóng khung"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2248
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2208
+    ]
+   },
+   "ref_size": [
+    713,
+    1600
+   ]
+  },
+  {
+   "id": "point_header",
+   "name": "Đầu mục POINT (eyebrow + title EN + sub VN + model)",
+   "format": "detail_1000w",
+   "ref": "refs/ecpb__ref__point_title_model.webp",
+   "zones": [
+    {
+     "name": "Dòng dẫn POINT n",
+     "x": 0.4333,
+     "y": 0.0833,
+     "w": 0.1333,
+     "h": 0.0167,
+     "px": [
+      468,
+      120,
+      144,
+      24
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Arial Bold 31 #E29C98"
+    },
+    {
+     "name": "Tiêu đề tiếng Anh",
+     "x": 0.2,
+     "y": 0.1167,
+     "w": 0.6,
+     "h": 0.0278,
+     "px": [
+      216,
+      168,
+      648,
+      40
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Arial Bold 76 #272727 viết hoa toàn bộ"
+    },
+    {
+     "name": "Tiêu đề phụ tiếng Việt",
+     "x": 0.2,
+     "y": 0.1667,
+     "w": 0.6,
+     "h": 0.0444,
+     "px": [
+      216,
+      240,
+      648,
+      64
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Inter 38 #544441, 2 dòng"
+    },
+    {
+     "name": "ảnh người mẫu",
+     "x": 0.0,
+     "y": 0.25,
+     "w": 1.0,
+     "h": 0.75,
+     "px": [
+      0,
+      360,
+      1080,
+      1080
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "model tóc mái đen cầm hũ cạnh má/mắt, nền trắng xanh tan vào gradient"
+    }
+   ],
+   "rules": [
+    "khoảng trống trên eyebrow ≈ 150 px",
+    "không dùng logotype ở đây — chỉ chữ in Arial Bold"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1432
+   ]
+  },
+  {
+   "id": "shade_card_unit",
+   "name": "Thẻ màu (tỉ lệ trong card)",
+   "format": "card",
+   "ref": "refs/ecpb__ref__shade_cards.webp",
+   "zones": [
+    {
+     "name": "phần đầu (header)",
+     "x": 0.2,
+     "y": 0.1111,
+     "w": 0.6,
+     "h": 0.1389,
+     "px": [
+      216,
+      160,
+      648,
+      200
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "COLOR SHADE + mô tả 7 sắc màu"
+    },
+    {
+     "name": "Ảnh mắt & má",
+     "x": 0.1,
+     "y": 0.35,
+     "w": 0.3889,
+     "h": 0.2278,
+     "px": [
+      108,
+      504,
+      420,
+      328
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh cận mắt-má thẻ 01"
+    },
+    {
+     "name": "Chất kem + hũ sản phẩm",
+     "x": 0.4889,
+     "y": 0.35,
+     "w": 0.4111,
+     "h": 0.2778,
+     "px": [
+      528,
+      504,
+      444,
+      400
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Nền kem tán + hũ sản phẩm mở thẻ 01"
+    },
+    {
+     "name": "chú thích",
+     "x": 0.1,
+     "y": 0.5889,
+     "w": 0.4889,
+     "h": 0.0389,
+     "px": [
+      108,
+      848,
+      528,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "01 Be trong trẻo Pure Balm + mô tả",
+     "layer_note": "L3 đặt trên: texture + jar (L2)"
+    },
+    {
+     "name": "Ảnh mắt & má 2",
+     "x": 0.1,
+     "y": 0.6778,
+     "w": 0.3889,
+     "h": 0.2333,
+     "px": [
+      108,
+      976,
+      420,
+      336
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh cận mắt-má thẻ 02"
+    },
+    {
+     "name": "Chất kem + hũ sản phẩm 2",
+     "x": 0.4889,
+     "y": 0.6778,
+     "w": 0.4111,
+     "h": 0.2833,
+     "px": [
+      528,
+      976,
+      444,
+      408
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Nền kem tán + hũ sản phẩm mở thẻ 02"
+    },
+    {
+     "name": "Chú thích 2",
+     "x": 0.1,
+     "y": 0.9222,
+     "w": 0.4889,
+     "h": 0.05,
+     "px": [
+      108,
+      1328,
+      528,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "02 Be latte dịu nhẹ Grace Balm + mô tả",
+     "layer_note": "L3 đặt trên: texture + jar 2 (L2)"
+    }
+   ],
+   "rules": [
+    "nền card = card_hex của shade, chữ trắng",
+    "BEST chỉ cho 03 và 07"
+   ],
+   "target_format": "card",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1350
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki hũ mở nắp (nắp nhung dày cùng màu balm nghiêng phía trên, đế trong suốt viền trắng, chữ BBIA dập nổi trên nắp) + vệt texture chéo cùng màu; line-up = kim tự tháp 1 hũ mở trên, 2 rồi 3 hũ đóng nắp",
+  "model": "nữ trẻ châu Á, tóc mái đen thẳng, búi cao/ tết, trang điểm tông be-hồng cùng tông mắt má; cầm hũ cạnh má hoặc ôm mặt bằng hai tay; ảnh cận ngón tay tán balm lên mí/ má",
+  "background": "studio trắng xanh rất nhạt hoặc hồng phấn, không hoa văn",
+  "light": "ánh sáng studio mềm, đều, da trong; không bóng gắt",
+  "props": "chỉ ngón tay/ cọ nhỏ ở cảnh HOW TO USE; không đạo cụ khác"
+ },
+ "copy_voice": "Câu VN ngắn, nhẹ, như lời bạn khuyên: 'Một hũ, phối tông mắt má dễ dàng.' Giữ tên tính năng EN in hoa (PRIMER FIT, ONE-COLOR MOOD, SOFT BLENDING) và câu viết tay EN; mô tả màu dạng 'Be đào ửng nhẹ tự nhiên.' Không số liệu, không so sánh.",
+ "do": [
+  "Giữ nền sáng, chuyển dọc xanh sương → trắng → hồng phấn",
+  "Ghép tiêu đề EN in hoa đen với eyebrow POINT hồng và dòng VN nâu",
+  "Dùng đúng card_hex cho thẻ màu, chữ trắng",
+  "Đặt hũ mở cùng vệt balm cùng mã màu",
+  "Dùng glow hồng nhẹ cho thẻ trắng thay vì bóng xám"
+ ],
+ "dont": [
+  "Không dùng nền đậm/đen ngoài dải bản quyền cuối trang",
+  "Không dùng chữ VN đen thuần #000",
+  "Không gõ chữ viết tay bằng font in",
+  "Không ghép hũ màu này với vệt balm màu khác",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3)."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ecpb__ref__hero_intro.webp",
+   "shows": "hero: gradient sương, câu hỏi + headline #A66D64, model ôm mặt"
+  },
+  {
+   "file": "refs/ecpb__ref__story_bubbles.webp",
+   "shows": "speech bubble cards so le, bóng hồng chéo"
+  },
+  {
+   "file": "refs/ecpb__ref__product_pyramid.webp",
+   "shows": "kim tự tháp hũ trên dải hồng + 3 thanh hashtag"
+  },
+  {
+   "file": "refs/ecpb__ref__point_title_model.webp",
+   "shows": "đầu mục POINT 1 PRIMER FIT + model cầm hũ"
+  },
+  {
+   "file": "refs/ecpb__ref__shade_cards.webp",
+   "shows": "COLOR SHADE + thẻ màu 01–02"
+  },
+  {
+   "file": "refs/ecpb__ref__soft_blending_smear.webp",
+   "shows": "POINT 3: 3 vệt balm chồng chéo, tên viết tay"
+  },
+  {
+   "file": "refs/ecpb__ref__outro_camera_card.webp",
+   "shows": "outro: thẻ bài đăng camera, model, dải LICENSED BY BBIA"
+  },
+  {
+   "file": "refs/ecpb__ref__campaign_banner.webp",
+   "shows": "banner chiến dịch ngang (Concept Shot)"
+  },
+  {
+   "file": "refs/ecpb__ref__seven_shade_lineup.webp",
+   "shows": "line-up 7 hũ (Nukki)"
+  },
+  {
+   "file": "refs/ecpb__ref__arm_swatches_01_04.webp",
+   "shows": "Swatch trên tay 01–04"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "point_header (POINT 2 ONE-COLOR MOOD)",
+    "gradient point fade",
+    "product 05 + texture, 07 + texture",
+    "element hashtag_row ×3",
+    "typography handwriting accent",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient hero mist",
+    "typography intro question + headline VN",
+    "product 07 hero 320 px đứng trên panel texture của shade_card",
+    "element shade_card (07 Soft Balm) + best_tag",
+    "lettering eye_cheek_primer_balm_brush",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "NanumBrush (chữ viết tay EN) và Helvetica Neue không có trong kit: đang thay bằng SVN-HC The Pretender và DFVN Inter — cần duyệt hoặc cấp font gốc.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Trang Description là bản 'V4 Chờ Duyệt' — đã là bản cuối chưa?",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Thẻ màu 01–07 có tên VN (Be trong trẻo…) chỉ trong PSB, không có trong catalog/TSV; có dùng chính thức trên sàn không?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Chưa có SKU/e-com PSD (khung sàn, lockup Official Store) riêng cho dòng; SKU chỉ có 1 ảnh 07 + cọ.",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Không có ảnh model tách nền; templates chỉ dùng sản phẩm + ô ảnh cận mắt-má.",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Eye & Cheek Primer Balm): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Nền pastel rất nhạt chuyển dọc: trắng xanh sương #F2FAFD ở trên → trắng → hồng phấn #FDE1DD/#FFF5F3 ở dưới; kh.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #A66D64 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Eye & Cheek Primer Balm): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Eye & Cheek Primer Balm): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Eye & Cheek Primer Balm): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

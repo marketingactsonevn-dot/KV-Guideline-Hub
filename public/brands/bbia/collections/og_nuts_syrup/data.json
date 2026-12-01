@@ -1,0 +1,1459 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "og_nuts_syrup",
+ "name": "Nuts Syrup Edition",
+ "product_type": "lip gloss",
+ "use_when": "Thiết kế cho Nuts Syrup Edition của BBIA Over Glaze (màu 06–08) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+ "aliases": [
+  "Nuts Syrup",
+  "nuts syrup edition",
+  "NutsSyrup",
+  "#NutsGlaze",
+  "Over Glaze FW",
+  "FW Colors",
+  "Over Glaze FW Nuts Syrup Edition",
+  "넛츠 시럽 에디션",
+  "06 Peanut Syrup",
+  "07 Walnut Syrup",
+  "08 Jujube Syrup",
+  "땅콩당",
+  "호두당",
+  "대추당"
+ ],
+ "applies_to_lines": [
+  "og"
+ ],
+ "shades": [
+  {
+   "code": "06",
+   "name": "Peanut Syrup",
+   "hex": "#D9ABAE",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[06] (catalog)"
+  },
+  {
+   "code": "07",
+   "name": "Walnut Syrup",
+   "hex": "#C99C97",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[07] (catalog)"
+  },
+  {
+   "code": "08",
+   "name": "Jujube Syrup",
+   "hex": "#BF8995",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[08] (catalog)"
+  }
+ ],
+ "story": "Nuts Syrup Edition gồm 3 màu Over Glaze thu đông, tái hiện cảm giác siro hạt béo bùi từ đậu phộng, óc chó và táo tàu. Bộ sưu tập ra đời từ mong muốn của khách hàng về các gam màu ấm và trung tính có sắc độ trầm, ít bão hòa. Hệ thị giác chuyển từ hồng kẹo sang hồng be – mauve phủ hạt nhiễu, chữ 'Over Glaze' hiệu ứng thủy tinh trong suốt, nhãn hashtag bán trong suốt và bong bóng thoại màu mauve.",
+ "mood_keywords": [
+  "Mùa thu",
+  "nâu hạt ấm",
+  "be dịu nhẹ",
+  "tím mauve",
+  "trầm dịu",
+  "Ấm áp",
+  "Trong suốt tựa thủy tinh",
+  "Hiệu ứng hạt"
+ ],
+ "signature": [
+  "Chữ 'Over Glaze' bằng thủy tinh trong suốt (serif nghiêng, viền xám bạc, lấp lánh) đặt trên nền mauve — khác hẳn bản hồng bóng của 01–05",
+  "Nền gradient hồng be → mauve (#D7B8B3 → #BD877B) phủ lớp hạt nhiễu màu (alpha ~10%), không dùng hồng kẹo",
+  "Hashtag trong pill trắng mờ dần (alpha 89%→36% trái→phải), chữ mauve #9A6B67, xếp 3+2 dòng giữa",
+  "Bong bóng thoại: chữ nhật mauve #AB6C66 90% + mũi tam giác giữa đáy, chữ trắng; bản trắng 'New Product' chữ serif mauve",
+  "Tiêu đề serif đậm nghiêng mauve #AB6C66 có viền sáng #E4D9D5 + bóng xám ('Color Match', 'Glow Series'), headline sans đậm 'Romantic #NutsGlaze' cùng hiệu ứng",
+  "Chai đứng trước vệt son bóng tạo hình trái tim, tên shade serif trắng ở góc dưới; bộ 3 chai 06–08 xếp chéo chồng nhau",
+  "Nhãn shade CAPS ('06 PEANUT SYRUP') trên thanh màu shade (#A3545B cho 06, #9D5C58 cho 07)"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Description_VIE_06_08_VN_06_08_3f9c43",
+   "what": "PSB 7212×10804, artboards (VN)OVERGLAZE_FW_01…FW_10 (1000 wide): glass lettering, noise, pills, bubbles, Belgiano titles, colour chart, ending"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Description_VIE_06_08_VN_FW_02_b4b731",
+   "what": "FW_02: 'New Product' white bubble, Instagram Live frame (LIVE badge, viewer counter, comments)"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Description_VIE_06_08_VN_FW2025_05_9bb258",
+   "what": "FW_04 combo page: white headline with stroke + shadow on photo, 'Nuts Syrup Edition' white bubble (raster), heart texture behind two bottles"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Description_VIE_06_08_c26730",
+   "what": "PDF of the same page (page_01..10.jpg) used to cross-check"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Description/",
+   "what": "FW_01…FW_10 JPGs, SHORT 06_08 1000² squares (hero, #NutsGlaze tiles, Color Match, Color Chart, Notice, Glow Series)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/SKU/",
+   "what": "06_08 E_COM single + group SKU, WEB 06_08"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/",
+   "what": "product + texture cut-outs 06–08"
+  },
+  {
+   "file": "research/_web/bbia_official.md",
+   "what": "launch 2024-09-09 Zigzag exclusive; 'nutty syrup' concept; calm low-saturation autumn colours; requested by customers"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F5D1CD",
+   "from": "BBIA_Over_Glaze_Description_VIE_06_08_VN_06_08_3f9c43 / (VN)OVERGLAZE_FW_01 / pixel 607 ColorOverlay",
+   "use": "Màu nền cơ bản phần hero bên dưới ảnh"
+  },
+  {
+   "role": "nền",
+   "hex": "#D7B8B3",
+   "from": "SSD Description/…VN__FW_01.jpg (10,1000) — area of shape 741",
+   "use": "Đỉnh dải chuyển sắc hero"
+  },
+  {
+   "role": "nền",
+   "hex": "#BD877B",
+   "from": "SSD Description/…VN__FW_01.jpg (10,1780)",
+   "use": "Đáy dải chuyển sắc hero"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFCFE",
+   "from": "SSD Description/…06_08_SHORT___06_08__01.png (500,15)",
+   "use": "Đỉnh gradient bài đăng vuông"
+  },
+  {
+   "role": "nền",
+   "hex": "#EAC6C4",
+   "from": "SSD Description/…06_08_SHORT___06_08__01.png (500,990)",
+   "use": "Đáy gradient bài đăng vuông"
+  },
+  {
+   "role": "nền",
+   "hex": "#F2E6E6",
+   "from": "SSD Description/…VN__FW_05.jpg (10,10)",
+   "use": "Mục Color Match"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFF6F9",
+   "from": "SSD Description/…VN__FW_09.jpg (10,10)",
+   "use": "point section (bubble + 1 lớp/2 lớp)"
+  },
+  {
+   "role": "nền",
+   "hex": "#EBDBDB",
+   "from": "SSD Description/…VN__FW_10.jpg (10,10)",
+   "use": "Mục trên cùng FW_10"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#AB6C66",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_03 / 신규 3컬러 / 'Romantic #NutsGlaze'; FW_05 / 01컬러매치 / 'Color Match'; FW_09 그룹 34 ColorOverlay",
+   "use": "Tiêu đề và nền bong bóng thoại"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E4D9D5",
+   "from": "…06_08_3f9c43 / FW_03 'Romantic #NutsGlaze' Stroke outside 5 px 38%",
+   "use": "viền sáng của tiêu đề màu mauve"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#9A6B67",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_01 / 메인 / 해시태그 text",
+   "use": "Chữ bên trong thẻ pill hashtag trắng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#815853",
+   "from": "…06_08_3f9c43 / FW_01 / 메인 / 해시태그 group OuterGlow 22% blur 7",
+   "use": "Ánh sáng phát quang sau các pill"
+  },
+  {
+   "role": "chữ",
+   "hex": "#424242",
+   "from": "…06_08_3f9c43 / FW_03 / 신규 3컬러 'A Drop of Nuts in Soft Beige'",
+   "use": "Chữ nội dung / tiêu đề phụ trên nền sáng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C78181",
+   "from": "…06_08_3f9c43 / FW_05 / 01컬러매치 / 가을뮤트 'Tone nhẹ nhàng, tự nhiên'",
+   "use": "tiêu đề tông sáng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B6616D",
+   "from": "…06_08_3f9c43 / FW_05 / 01컬러매치 / 가을딥 'Tone trầm ấm, quyến rũ'",
+   "use": "Tiêu đề tông đậm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B37A74",
+   "from": "…06_08_3f9c43 / FW_09 highlight text",
+   "use": "Phần nhấn mạnh trong nội dung"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A7686B",
+   "from": "…06_08_3f9c43 / FW_10 ingredient names; …FW_02_b4b731 'New Product'",
+   "use": "Tên từ khóa, chữ trong khung thoại trắng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#E3A6A9",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_10 / 수분 caption (UniversLTStd 22)",
+   "use": "Chú thích nhỏ"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#9B5F56",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_10 / 16 엔딩 / txt / 'Nuts Syrup Edition' ColorOverlay (layer opacity 77/255)",
+   "use": "Tên phiên bản (Edition)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#BA7377",
+   "from": "…06_08_3f9c43 / FW_05 '+' between combo shades",
+   "use": "dấu cộng trong bảng phối màu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#9D9D9D",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_08 / Group 11 / 컬러차트 맵 'LIGHT/DEEP/WARM/COOL'",
+   "use": "Nhãn trục bản đồ màu"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#A3545B",
+   "from": "SSD Description/…06_08_SHORT___06_08__01.png label bar (800,915)",
+   "use": "Thanh nhãn cho 06 PEANUT SYRUP"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#9D5C58",
+   "from": "SSD SKU/BBIA_Over_Glaze_07_Walnut_Syrup_SKU_06_08_E_COM_02_Single_SKU.jpg bar y325–375",
+   "use": "Thanh nhãn cho 07 WALNUT SYRUP"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E56379",
+   "from": "SSD Description/…06_08_SHORT___06_08__01.png label bar (800,632)",
+   "use": "Thanh nhãn cho 02 FIG SYRUP khi hiển thị cùng màu cơ bản"
+  },
+  {
+   "role": "chữ",
+   "hex": "#FFF3ED",
+   "from": "…FW2025_05_9bb258 'Được tuyển chọn bởi BBIA…' (OuterGlow #855B4D)",
+   "use": "tiêu đề phụ trắng ấm trên ảnh"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B18883",
+   "from": "…FW2025_05_9bb258 'Makeup với gam hạt ấm áp' Stroke",
+   "use": "viền chữ tiêu đề trắng trên ảnh"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Mặt sàn hero tông mauve",
+   "stops": [
+    [
+     "#D7B8B3",
+     0
+    ],
+    [
+     "#D4B3AA",
+     26
+    ],
+    [
+     "#C59C96",
+     51
+    ],
+    [
+     "#BE918E",
+     77
+    ],
+    [
+     "#BD877B",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "SSD Description/…VN__FW_01.jpg x10 y1000/1200/1400/1600/1780 (shape 741 [-1,852,1002,1791])"
+  },
+  {
+   "name": "Ô vuông blush",
+   "stops": [
+    [
+     "#FFFCFE",
+     0
+    ],
+    [
+     "#F8E7EB",
+     50
+    ],
+    [
+     "#EAC6C4",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "SSD Description/…06_08_SHORT___06_08__01.png (500,15) (30,500) (500,990)"
+  },
+  {
+   "name": "Màu tô thẻ hashtag bo tròn",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#FFFFFF",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "…06_08_3f9c43 / FW_01 / 메인 / 해시태그 / shape 742 (export 020): alpha 226 → 189 → 92 left→right"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập (Over Glaze hiệu ứng thủy tinh)",
+   "font_original": "smart object TITLE (glass lettering, serif italic)",
+   "font_kit": "PNG only (og_nuts_syrup__lettering__over_glaze_glass*.png)",
+   "font_kit_file": "",
+   "vi_ok": false,
+   "size_px_at_1080": 149,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "drop shadow multiply #D17A8C 38% d5 b6 (OuterGlow #E7A4B2 present but disabled)",
+   "sample": "Over Glaze",
+   "from": "BBIA_Over_Glaze_Description_VIE_06_08_VN_06_08_3f9c43 / (VN)OVERGLAZE_FW_01 / 메인 / TITLE [120,1141,881,1279] (height 138 @1000)"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "8colors | 4.5g",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_01 / 메인 [386,1328,613,1358] (32 px @1000); square post uses #BD918D"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#9A6B67",
+   "effects": "none (glow on pill group)",
+   "sample": "#OverGlazeLip",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_01 / 메인 / 해시태그 [129,1481,370,1517] (38 px @1000)"
+  },
+  {
+   "role": "Tiêu đề phụ tiếng Anh / tiếng Việt",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#424242",
+   "effects": "none",
+   "sample": "A Drop of Nuts in Soft Beige",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_03 / 신규 3컬러 [206,3588,792,3636] (50 px @1000)"
+  },
+  {
+   "role": "Tiêu đề chính (tiêu đề hashtag)",
+   "font_original": "Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 76,
+   "tracking": -25,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#AB6C66",
+   "effects": "stroke outside 5 px #E4D9D5 38% / drop shadow #626262 35% d8 b8",
+   "sample": "Romantic #NutsGlaze",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_03 / 신규 3컬러 [163,3673,836,3727] (70 px @1000)"
+  },
+  {
+   "role": "Tiêu đề mục tiếng Anh (serif)",
+   "font_original": "BelgianoSerif-Regular (faux bold + faux italic)",
+   "font_kit": "PNG only for EN titles; VN fallback SFU Baskerville Book MediumItalic",
+   "font_kit_file": "fonts/SFUBaskervilleBookMediumItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 97,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#AB6C66",
+   "effects": "stroke outside 5 px #E4D9D5 38% / drop shadow #626262 35% d8 b8 (ColorOverlay, GradientOverlay, InnerGlow, Bevel present but disabled)",
+   "sample": "Color Match",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_05 / 01컬러매치 [1606,2112,2081,2180] (90 px; 'Over Glaze' 100 px; 'Glow Series' 100 px; 'Notice' 80 px #424242)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (tông màu)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#C78181",
+   "effects": "none",
+   "sample": "Tone nhẹ nhàng, tự nhiên",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_05 / 01컬러매치 / 가을뮤트 [1581,2411,2142,2460] (50 px; deep version #B6616D)"
+  },
+  {
+   "role": "Nội dung tiếng Việt",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 45,
+   "tracking": -25,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#424242",
+   "effects": "none",
+   "sample": "Gợi ý phối màu theo tone",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_05 (42 px @1000)"
+  },
+  {
+   "role": "Nhãn viên thuốc (bong bóng thoại)",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 45,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "#GLAZEcăng mọng",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_09 / 그룹 18 / 그룹 43 / 말풍선 [2767,9698,3120,9737] (42 px)"
+  },
+  {
+   "role": "Nhãn viên thuốc (bong bóng trắng, serif)",
+   "font_original": "GiovanniStd-Book",
+   "font_kit": "PNG only for 'New Product'; VN fallback SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 45,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#A7686B",
+   "effects": "none",
+   "sample": "New Product",
+   "from": "BBIA_Over_Glaze_Description_VIE_06_08_VN_FW_02_b4b731 / group 25 (export 013) (42 px @1000)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (FW_02)",
+   "font_original": "Pretendard-ExtraBold",
+   "font_kit": "Be Vietnam Pro ExtraBold",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#AB6C66",
+   "effects": "drop shadow #626262 / stroke #E4D9D5",
+   "sample": "The Overglaze FW Colors",
+   "from": "…FW_02_b4b731 (60 px @1000)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt trên ảnh",
+   "font_original": "Pretendard-ExtraBold",
+   "font_kit": "Be Vietnam Pro ExtraBold",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#FFF9F6",
+   "effects": "stroke #B18883 / drop shadow #626262",
+   "sample": "Makeup với gam hạt ấm áp",
+   "from": "BBIA_Over_Glaze_Description_VIE_06_08_VN_FW2025_05_9bb258 (60 px @1000)"
+  },
+  {
+   "role": "Tên màu (nhãn ô màu)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "06 Peanut Syrup",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_03 [73,4594,312,4625] (33.1 px @1000)"
+  },
+  {
+   "role": "Tên màu trên thân sản phẩm chính",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 30,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "06 Peanut Syrup",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_07 / 제품 누기_06_땅콩당 [2684,3250,2852,3271] (24 px)"
+  },
+  {
+   "role": "Mã màu + tên màu in hoa (bảng màu/combo)",
+   "font_original": "Pretendard-SemiBold / Pretendard-Light faux bold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 42,
+   "tracking": -30,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none (combo label: white + OuterGlow)",
+   "sample": "06 PEANUT SYRUP",
+   "from": "…06_08_3f9c43 / FW_06/07 colour chart (38.7 px); FW_05 combo '06 \\rPEANUT SYRUP' Light 32 px #FFFFFF"
+  },
+  {
+   "role": "Nhãn màu trong line-up",
+   "font_original": "GiovanniStd-Book",
+   "font_kit": "SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#424242",
+   "effects": "none",
+   "sample": "06 Peanut Syrup",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_05 / 11_전컬러 / 그룹 45 / 제품누끼 / 그룹 49 [1590,4613,1745,4633] (22 px)"
+  },
+  {
+   "role": "Tên phiên bản (Edition)",
+   "font_original": "BelgianoSerif (mixed italic)",
+   "font_kit": "PNG only (lettering nuts_syrup_edition)",
+   "font_kit_file": "",
+   "vi_ok": false,
+   "size_px_at_1080": 39,
+   "tracking": 20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#9B5F56",
+   "effects": "layer opacity 30% (77/255)",
+   "sample": "Nuts Syrup Edition",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_10 / 16 엔딩 / txt [6864,9509,7146,9544] (36 px)"
+  },
+  {
+   "role": "Câu kết",
+   "font_original": "TimesNewRomanPS-ItalicMT",
+   "font_kit": "SFU Baskerville Book Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "a Pump of My Nutty syrup",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_10 / 16 엔딩 / txt [6857,9563,7145,9615] (24 px, right aligned)"
+  },
+  {
+   "role": "Nhãn số lớp (layer)",
+   "font_original": "DFVN-CatchyMager-Regular",
+   "font_kit": "DFVN Catchy Mager Regular",
+   "font_kit_file": "fonts/DFVN Catchy Mager.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#424242",
+   "effects": "none",
+   "sample": "1 lớp",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_09 / 그룹 18 / 그룹 22 [3054,8864,3104,8895] (30 px)"
+  },
+  {
+   "role": "Chú thích nhỏ tiếng Việt",
+   "font_original": "UniversLTStd (VN glyphs fall back to MyriadPro-Regular)",
+   "font_kit": "SVN-Univers Regular",
+   "font_kit_file": "fonts/SVN-Univers Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#E3A6A9",
+   "effects": "none",
+   "sample": "Độ bóng được nâng tầm,",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_10 / 수분 [6541,1311,6886,1359]"
+  },
+  {
+   "role": "Nhãn trục",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 13,
+   "tracking": 20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#9D9D9D",
+   "effects": "none",
+   "sample": "LIGHT",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_08 / Group 11 / 컬러차트 맵 (12 px)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "over_glaze_glass",
+   "text": "Over Glaze",
+   "desc": "Phiên bản chữ thủy tinh của logotype: serif nghiêng tương phản cao (chữ v viết dạng v thường), hiệu ứng chữ kính trong suốt — nền trắng đục bán trong suốt, đổ bóng cạnh xám bạc bên trong từng nét, ánh lấp lánh trắng trên chữ O và G — kèm bóng đổ hồng nhẹ. Dễ đọc trên nền mauve/tối; mờ ảo trên nền trắng.",
+   "asset": "assets/og_nuts_syrup__lettering__over_glaze_glass.webp",
+   "variants": [
+    "assets/og_nuts_syrup__lettering__over_glaze_glass_noshadow.webp",
+    "assets/og_nuts_syrup__lettering__over_glaze_glass_small.webp"
+   ],
+   "font_original": "Smart Object TITLE (không đọc được font bên trong)",
+   "recipe": "Dùng PNG 761×138 @1000 (rộng ≈822 px @1080). Phương án thay thế: SFU Baskerville Book MediumItalic 150 px, tô màu rgba(255,255,255,.35), inner shadow #7A6A6A 40% 2 px, viền trong trắng 1 px, thêm sao lấp lánh, drop shadow #D17A8C 38% 5 px.",
+   "ai_prompt": "The words 'Over Glaze' as clear glass lettering in an elegant italic high-contrast serif, translucent with silver-grey inner edges and tiny white sparkles, soft rosy drop shadow, on a muted mauve beige gradient background with fine grain, K-beauty lip gloss",
+   "when": "Hero, hero vuông (góc trên phải), trang kết (bản nhỏ).",
+   "dont": [
+    "không đặt trên nền trắng hoặc nền quá sáng nếu không dùng bản có bóng",
+    "không đổi sang màu hồng (đó là màu của phiên bản 01–05)",
+    "Không gõ lại bằng font chữ thường."
+   ],
+   "svg": "assets/og_nuts_syrup__lettering__over_glaze_glass.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 56 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/og_nuts_syrup__lettering__over_glaze_glass_noshadow.svg",
+    "assets/og_nuts_syrup__lettering__over_glaze_glass_small.svg"
+   ],
+   "ink_tone": "light"
+  },
+  {
+   "id": "color_match_serif",
+   "text": "Color Match",
+   "desc": "Tiêu đề serif đậm nghiêng màu mauve (#AB6C66) với viền mảnh sáng (#E4D9D5) và bóng đổ xám mềm.",
+   "asset": "assets/og_nuts_syrup__lettering__color_match_mauve.webp",
+   "variants": [
+    "assets/og_nuts_syrup__lettering__over_glaze_serif_mauve.webp"
+   ],
+   "font_original": "BelgianoSerif-Regular 90 px, faux bold + faux italic",
+   "recipe": "SFU Baskerville Book MediumItalic 97 px, #AB6C66; viền ngoài 5 px rgba(228,217,213,.38) (CSS: paint-order stroke, -webkit-text-stroke 10px trên lớp nhân bản phía sau), sau đó thêm drop shadow 0 8px 8px rgba(98,98,98,.35).",
+   "ai_prompt": "'Color Match' in bold italic classic serif, dusty mauve with a thin pale outline and soft grey shadow",
+   "when": "Tiêu đề các mục: Color Match, Color Chart, Glow Series, Over Glaze.",
+   "dont": [
+    "Font Belgiano không hỗ trợ tiếng Việt: tiêu đề tiếng Việt dùng SFU Baskerville Book MediumItalic"
+   ],
+   "svg": "assets/og_nuts_syrup__lettering__color_match_mauve.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 18 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/og_nuts_syrup__lettering__over_glaze_serif_mauve.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "romantic_nutsglaze",
+   "text": "Romantic #NutsGlaze",
+   "desc": "Tiêu đề sans rounded-grotesque nét đậm màu mauve, có viền sáng mảnh và bóng đổ xám.",
+   "asset": "assets/og_nuts_syrup__lettering__romantic_nutsglaze_mauve.webp",
+   "variants": [],
+   "font_original": "Pretendard-Bold 70 px + viền nét + đổ bóng",
+   "recipe": "Be Vietnam Pro Bold 76 px, tracking -25, #AB6C66 + viền #E4D9D5 5 px 38% + bóng đổ #626262 35% 8/8.",
+   "ai_prompt": "'Romantic #NutsGlaze' bold sans serif dusty mauve with pale outline and soft shadow",
+   "when": "Tiêu đề edition phía trên các ô 3 màu",
+   "dont": [],
+   "svg": "assets/og_nuts_syrup__lettering__romantic_nutsglaze_mauve.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 22 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "nuts_syrup_edition",
+   "text": "Nuts Syrup Edition",
+   "desc": "Tên edition dùng serif Belgiano với chữ 'Syrup'/'Edition' nhấn nghiêng, màu nâu-mauve #9B5F56, hiển thị ở độ mờ 30% trên trang kết.",
+   "asset": "assets/og_nuts_syrup__lettering__nuts_syrup_edition_mauve.webp",
+   "variants": [
+    "assets/og_nuts_syrup__lettering__nuts_syrup_edition_faint.webp"
+   ],
+   "font_original": "BelgianoSerif 36 px, tracking 20",
+   "recipe": "_mauve = glyph gốc 100% (ColorOverlay #9B5F56); _faint = như trên trang (30%). Dự phòng: SFU Baskerville Book Regular/Italic 39 px, tracking 20.",
+   "ai_prompt": "'Nuts Syrup Edition' in a delicate classic serif with italic accents, muted brown mauve",
+   "when": "Dưới logotype kính trên visual kết / khung vuông.",
+   "dont": [
+    "Không đặt kích thước lớn hơn logotype"
+   ],
+   "svg": "assets/og_nuts_syrup__lettering__nuts_syrup_edition_mauve.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#9B5F56), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/og_nuts_syrup__lettering__nuts_syrup_edition_faint.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "colour_noise",
+   "name": "Lớp phủ nhiễu hạt màu (colour-noise grain)",
+   "type": "texture",
+   "asset": "assets/og_nuts_syrup__texture__colour_noise_tile.webp",
+   "desc": "Lớp hạt phim (film grain) phủ màu toàn trang trên phần hero và kết trang (RGB trung bình 250,217,203).",
+   "spec": "Ô lặp 1080×1080 px, đã gộp sẵn alpha ≈26/255 (10%); lặp toàn khung hình, chế độ hòa trộn Normal 100% (bản thứ hai trên FW_10 đặt 50%)",
+   "when": "Mọi ảnh hero / khung vuông / kết của Nuts Syrup",
+   "placement": "lớp trên cùng đè lên nền và sản phẩm",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_01 / 노이즈_컬러 smart object",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "hashtag_pill",
+   "name": "Pill hashtag trắng mờ",
+   "type": "pill",
+   "asset": "assets/og_nuts_syrup__element__pill_hashtag_blank.webp",
+   "desc": "Khung viên thuốc chuyển mờ từ trắng sang trong suốt theo chiều trái→phải; chữ hashtag màu tím mauve.",
+   "spec": "@1080: 316×91, bo góc 45.5, trắng alpha 89%→36% từ trái sang phải; nhóm hiệu ứng OuterGlow #815853 22% blur 8; chữ Be Vietnam Pro Medium 41 px tracking -20 #9A6B67 căn giữa; xếp 2 hàng (3 + 2) căn giữa; các pill đặt sát nhau (cách 0–4 px — tách nhau nhờ độ mờ trắng→trong suốt), khoảng cách hàng 38 px (35 @1000, đo trên bộ hashtag xuất file)",
+   "when": "Bên dưới logotype chất liệu thủy tinh trên ảnh hero",
+   "placement": "Khối căn giữa dưới dòng thông số, cách mép dưới 10%",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_01 / 메인 / 해시태그 / shape 742 (export 020; full set export og_nuts_syrup__element__pill_hashtag_set.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "speech_bubble_mauve",
+   "name": "Thẻ bong bóng thoại màu tím mauve",
+   "type": "tab",
+   "asset": "assets/og_nuts_syrup__element__tag_bubble_glaze_cang_mong.webp",
+   "desc": "Khung chữ nhật bo góc có đuôi tam giác nhỏ ở chính giữa cạnh dưới, dạng khung hội thoại.",
+   "spec": "@1080: hộp 429×83 bo góc ≈4, đuôi tam giác 31×27 căn giữa phía dưới, nền #AB6C66 90%; chữ Be Vietnam Pro Medium 45 px tracking -25 #FFFFFF căn giữa",
+   "when": "Above a benefit point ('#GLAZEcăng mọng', '#Cool & Bouncy')",
+   "placement": "Căn giữa phía trên headline của point",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_09 / 그룹 18 / 그룹 43 / 말풍선 (Rectangle 767 + Triangle 768, group 그룹 34 ColorOverlay #AB6C66, opacity 230); second copy export 110",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "speech_bubble_white",
+   "name": "Tag bong bóng thoại trắng (serif)",
+   "type": "tab",
+   "asset": "assets/og_nuts_syrup__element__tag_bubble_new_product_white.webp",
+   "desc": "Cùng bong bóng thoại màu trắng với chữ serif màu tím hồng nhạt ('New Product'; mẫu FW_04 dùng chữ 'Nuts Syrup Edition' trong cùng bong bóng trắng này).",
+   "spec": "@1080: 337×98 tính cả phần đuôi; nền trắng; chữ 45 px #A7686B (dùng SFU Baskerville Book Regular thay cho Giovanni ở bản tiếng Việt)",
+   "when": "Phần mở đầu trang giới thiệu màu mới",
+   "placement": "Căn giữa phía trên headline",
+   "from": "…FW_02_b4b731 / group 25 (export 013: Rectangle 767 + Triangle 768); FW2025_05 raster",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "instagram_live_frame",
+   "name": "Khung màn hình Instagram Live",
+   "type": "frame",
+   "asset": "assets/og_nuts_syrup__element__badge_live.webp",
+   "desc": "Giao diện livestream điện thoại: huy hiệu LIVE màu hồng cánh sen, bộ đếm người xem nền tối kèm icon mắt, các vòng tròn avatar, bình luận chữ trắng, tên tài khoản, thanh nhập liệu, icon tim hồng — dùng để minh họa ý 'theo yêu cầu khách hàng'.",
+   "spec": "@1080: nhãn LIVE 137×46 (gradient hồng cánh sen, chữ trắng); bộ đếm 140×48 nền tối bán trong suốt; bình luận Be Vietnam Pro 35 px #FFFFFF; tên tài khoản Medium 35 px; thanh nhập có đổ bóng #222222; biểu tượng tim #E84AD0",
+   "when": "Chỉ dùng cho story phản hồi khách hàng / cộng đồng; bình luận phải là thật hoặc ghi rõ là mẫu minh họa",
+   "placement": "xem refs/og_nuts_syrup__ref__fw02_live.jpg",
+   "from": "…FW_02_b4b731 / exports 004 (LIVE), 005 (counter); shapes 684/502/678",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "best_heart_badge",
+   "name": "Huy hiệu trái tim BEST màu bạc",
+   "type": "badge",
+   "asset": "assets/og_nuts_syrup__element__badge_best_heart.webp",
+   "desc": "Trái tim nhỏ ánh bạc chrome có chữ 'BEST' màu xám đậm.",
+   "spec": "@1080: 85×73",
+   "when": "Chỉ dùng khi có dữ kiện bán chạy đã được chủ dự án xác nhận (là cam kết quảng cáo)",
+   "placement": "góc trên phải của ô màu bán chạy nhất",
+   "from": "…06_08_3f9c43 / BEST copy 5 [258,3858,337,3926] (FW_03)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "heart_smear",
+   "name": "Hình trái tim syrup phía sau thân chai",
+   "type": "shape",
+   "asset": "assets/og_nuts_syrup__element__spec_heart_smear.webp",
+   "desc": "Vệt son bóng của shade đặt phía sau thân chai sao cho chai che nửa trái, phần đầu tròn và vệt sáng lộ ra ở góc trên-phải tạo dáng trái tim bóng; tên shade kiểu serif trắng ở góc dưới-phải.",
+   "spec": "Chai sản phẩm chiếm ≈ 0.6 chiều rộng cụm ở bên trái; vệt chất son ≈ 0.75 chiều cao cụm, căn thẳng mép trên với nắp; tên shade font SFU Baskerville Book 26 px tracking 30 #FFFFFF ở góc dưới phải.",
+   "when": "Ảnh hero bảng màu cho từng màu",
+   "placement": "bên phải cặp ảnh môi/chất son trong bảng màu",
+   "from": "…06_08_3f9c43 / (VN)OVERGLAZE_FW_06 / 제품 누기_10딸기당, FW_07 / 제품 누기_06_땅콩당 (exports 062/089; ref heart_bottle_06.jpg) — built from Nukki product + texture",
+   "svg": "assets/og_nuts_syrup__element__spec_heart_smear.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "label_bar_card",
+   "name": "Thẻ ảnh môi kèm thanh màu",
+   "type": "card",
+   "asset": "assets/og_nuts_syrup__element__spec_label_bar_card.webp",
+   "desc": "Thẻ ảnh bo tròn (ảnh macro môi) có thanh màu đặc theo màu shade ở đáy và mã + tên shade viết hoa màu trắng.",
+   "spec": "@1080 (từ khung vuông 1000²): thẻ 289×289, bo góc 17; thanh dưới cùng 289×39, #A3545B (06) / #9D5C58 (07) / màu theo tông sản phẩm; chữ Be Vietnam Pro SemiBold 22 px viết hoa màu trắng căn giữa",
+   "when": "Bài đăng vuông và ảnh đơn SKU trên sàn TMĐT",
+   "placement": "cột phải, 2 thẻ xếp chồng cách nhau 22 px",
+   "from": "SSD Description/…06_08_SHORT___06_08__01.png (card x669–937, bar y612–648 / y899–937)",
+   "svg": "assets/og_nuts_syrup__element__spec_label_bar_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "badge_view_counter_hq",
+   "name": "Badge đếm lượt xem UI (HQ)",
+   "type": "badge",
+   "asset": "assets/og_nuts_syrup__element__badge_view_counter.webp",
+   "desc": "Badge giao diện mạng xã hội từ PSD Nuts Syrup.",
+   "spec": "Đặt ở góc ảnh Story/Feed trong safe zone.",
+   "when": "Story / bài social Nuts Syrup",
+   "placement": "Góc trên hoặc dưới khung ảnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_color_chart",
+   "name": "Bản đồ sắc độ 4 góc (NUTS SYRUP EDITI)",
+   "type": "chart",
+   "asset": "assets/og_nuts_syrup__element__kit_color_chart.webp",
+   "svg": "assets/og_nuts_syrup__element__kit_color_chart.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục 0.8 px SÁNG/TỐI/ẤM/LẠNH kèm viên màu 45° kế thừa trực tiếp từ Color Chart BBIA HQ.",
+   "spec": "Nền trắng sạch thoáng, không thừa đường kẻ.",
+   "when": "Trang so sánh màu sắc giúp khách chọn đúng sắc độ phù hợp tông da",
+   "placement": "Chính giữa ảnh 4:5 hoặc 1:1 ở lớp L2"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (NUTS SYRUP EDITI)",
+   "type": "bar",
+   "asset": "assets/og_nuts_syrup__element__kit_shade_index_bar.webp",
+   "svg": "assets/og_nuts_syrup__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45° chuẩn BBIA.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chú thích mã màu trên bài swatch môi hoặc ảnh SKU",
+   "placement": "Dưới chân ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "fw_hero",
+   "name": "Hero trang chi tiết (FW_01)",
+   "format": "detail_1000w",
+   "ref": "refs/og_nuts_syrup__ref__fw01_hero.webp",
+   "zones": [
+    {
+     "name": "Logo BBIA trắng",
+     "x": 0.8222,
+     "y": 0.0417,
+     "w": 0.1185,
+     "h": 0.0167,
+     "px": [
+      888,
+      80,
+      128,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo thương hiệu trắng, góc trên phải",
+     "layer_note": "L4 đặt trên: photo (L0)"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.475,
+     "px": [
+      0,
+      0,
+      1080,
+      912
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh sản phẩm + chất son bóng trên nền #F5D1CD"
+    },
+    {
+     "name": "tiêu đề hiệu ứng kính (glass)",
+     "x": 0.1111,
+     "y": 0.6375,
+     "w": 0.7704,
+     "h": 0.075,
+     "px": [
+      120,
+      1224,
+      832,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering over_glaze_glass"
+    },
+    {
+     "name": "Đường kẻ thông số",
+     "x": 0.3852,
+     "y": 0.7417,
+     "w": 0.2148,
+     "h": 0.0167,
+     "px": [
+      416,
+      1424,
+      232,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'8colors | 4.5g' white"
+    },
+    {
+     "name": "Nhãn hashtag dạng viên 3+2",
+     "x": 0.1111,
+     "y": 0.8125,
+     "w": 0.7852,
+     "h": 0.1083,
+     "px": [
+      120,
+      1560,
+      848,
+      208
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "element hashtag_pill"
+    }
+   ],
+   "rules": [
+    "Nửa dưới là nền sàn chuyển sắc mauve kết hợp hạt noise",
+    "Căn giữa toàn bộ chữ",
+    "Nhịp dọc ở khổ 1000 px: tiêu đề kính cao 138 → khoảng hở 49 → dòng thông số 30 → khoảng hở 94 → các hàng nút pill 85 + 35 + 85; co giãn mọi khoảng cách theo tỉ lệ chiều rộng tiêu đề",
+    "Tỷ lệ tính theo artboard 1000×1790",
+    "9:16: chữ chính nằm trong content box, nhưng gradient, grain, vệt quệt (smear) và đổ bóng phủ toàn khung hình (đuôi vệt quệt tràn cắt mép canvas)"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    894,
+    1600
+   ]
+  },
+  {
+   "id": "square_hero",
+   "name": "Ảnh hero bài đăng vuông (SHORT 01)",
+   "format": "1x1",
+   "ref": "refs/og_nuts_syrup__ref__square_hero.webp",
+   "zones": [
+    {
+     "name": "Cụm nhận diện cửa hàng chính hãng",
+     "x": 0.2556,
+     "y": 0.0519,
+     "w": 0.4889,
+     "h": 0.0519,
+     "px": [
+      276,
+      56,
+      528,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Cụm nhận diện thương hiệu BBIA | OFFICIAL STORE"
+    },
+    {
+     "name": "tiêu đề hiệu ứng kính (glass)",
+     "x": 0.3852,
+     "y": 0.1407,
+     "w": 0.5481,
+     "h": 0.1037,
+     "px": [
+      416,
+      152,
+      592,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering over_glaze_glass, căn phải",
+     "layer_note": "L3 đặt trên: stacked bottles (L2)"
+    },
+    {
+     "name": "thông số",
+     "x": 0.7222,
+     "y": 0.2815,
+     "w": 0.2111,
+     "h": 0.0222,
+     "px": [
+      780,
+      304,
+      228,
+      24
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng thông số màu #BD918D, căn phải"
+    },
+    {
+     "name": "Chai xếp chồng",
+     "x": 0.0667,
+     "y": 0.1481,
+     "w": 0.4222,
+     "h": 0.837,
+     "px": [
+      72,
+      160,
+      456,
+      904
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3 chai xòe chéo hình quạt"
+    },
+    {
+     "name": "Thẻ ảnh môi 1",
+     "x": 0.6667,
+     "y": 0.3778,
+     "w": 0.2889,
+     "h": 0.2667,
+     "px": [
+      720,
+      408,
+      312,
+      288
+     ],
+     "grid_cols": "col 9–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "element label_bar_card"
+    },
+    {
+     "name": "Thẻ ảnh môi 2",
+     "x": 0.6667,
+     "y": 0.6667,
+     "w": 0.2889,
+     "h": 0.2667,
+     "px": [
+      720,
+      720,
+      312,
+      288
+     ],
+     "grid_cols": "col 9–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "element label_bar_card"
+    }
+   ],
+   "rules": [
+    "Nền chuyển sắc 'square blush'",
+    "Cạnh phải của cột đặt tại tọa độ x0.937"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "square_tiles",
+   "name": "Ô 3 màu (#NutsGlaze)",
+   "format": "1x1",
+   "ref": "refs/og_nuts_syrup__ref__square_nutsglaze.webp",
+   "zones": [
+    {
+     "name": "tiêu đề phụ (sub-headline)",
+     "x": 0.2,
+     "y": 0.0444,
+     "w": 0.6,
+     "h": 0.037,
+     "px": [
+      216,
+      48,
+      648,
+      40
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ 'A Drop of Nuts in Soft Beige' màu #424242"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.1778,
+     "y": 0.1111,
+     "w": 0.6444,
+     "h": 0.0519,
+     "px": [
+      192,
+      120,
+      696,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering romantic_nutsglaze"
+    },
+    {
+     "name": "Ô vuông chất liệu",
+     "x": 0.1,
+     "y": 0.2519,
+     "w": 0.8,
+     "h": 0.3556,
+     "px": [
+      108,
+      272,
+      864,
+      384
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "3 cột ảnh macro son bóng, khe trắng 1 px"
+    },
+    {
+     "name": "Ảnh cắt cận môi",
+     "x": 0.1,
+     "y": 0.6074,
+     "w": 0.8,
+     "h": 0.2741,
+     "px": [
+      108,
+      656,
+      864,
+      296
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "3 ảnh cận môi tương ứng"
+    },
+    {
+     "name": "các nhãn",
+     "x": 0.1,
+     "y": 0.9259,
+     "w": 0.8,
+     "h": 0.0296,
+     "px": [
+      108,
+      1000,
+      864,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên màu '06 Peanut Syrup' v.v. căn giữa dưới mỗi cột"
+    }
+   ],
+   "rules": [
+    "Nền trắng",
+    "Biểu tượng trái tim BEST chỉ dùng khi có duyệt của chủ sở hữu"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki các chai 06–08; khi xếp nhóm thì xòe chéo và xếp chồng lớp (như render xếp tầng ở FW_10 / hero vuông); khi đi đơn lẻ thì ghép chai với vệt chất son tạo hình trái tim",
+  "model": "Ảnh cận môi ẩm mượt tông nude-mauve; không dùng ảnh toàn mặt ở các trang này",
+  "background": "Gradient be ánh tím mauve có hạt nhiễu màu; nền trắng cho trang ô màu/bảng biểu; nền phân khu tông #F2E6E6 / #FFF6F9",
+  "light": "Ánh sáng dịu, hơi ấm, độ tương phản thấp; điểm sáng bóng trên môi và vệt son",
+  "props": "Không có trong các file tiếng Việt (đợt ra mắt tại Hàn có hợp tác bánh syrup hạt nhưng không dùng ở đây)"
+ },
+ "copy_voice": "VN nhẹ, ấm, mùa thu: nhấn 'gam hạt', 'tone trầm ấm', 'nhẹ nhàng, tự nhiên'; giữ EN cho tên shade, tên edition và hashtag ('#NutsGlaze', '#OverLipGloss'); headline EN ngắn kiểu 'Romantic #NutsGlaze', 'A Drop of Nuts in Soft Beige'.",
+ "do": [
+  "Dùng logotype hiệu ứng thủy tinh (glass), tuyệt đối không dùng bản bóng màu hồng",
+  "Phủ lớp tile nhiễu màu (colour-noise) lên khung hero và khung kết",
+  "Giữ các thẻ pill màu trắng mờ (frosted white) với chữ màu mauve.",
+  "Dùng thanh màu theo đúng màu shade cho các thẻ thương mại điện tử (e-com)",
+  "Xếp xòe chéo 06–08 thỏi son cho ảnh chụp nhóm"
+ ],
+ "dont": [
+  "Không dùng nền hồng kẹo #FFCFDD (dành riêng cho bộ core 01–05)",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không tự bịa bình luận Instagram làm trích dẫn đánh giá khách hàng thật",
+  "Không dùng font Belgiano/Giovanni bản gốc cho chữ tiếng Việt"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/og_nuts_syrup__ref__fw01_hero.webp",
+   "shows": "Hero: ảnh trên nền sàn tím khói mauve, tiêu đề hiệu ứng thủy tinh, các nút pill"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__fw02_live.webp",
+   "shows": "Bong bóng thoại New Product và khung Instagram Live"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__fw03_tiles.webp",
+   "shows": "Các ô ảnh A Drop of Nuts / Romantic #NutsGlaze"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__fw04_combo.webp",
+   "shows": "headline trắng trên ảnh, bong bóng Nuts Syrup Edition trắng, hiệu ứng texture trái tim"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__fw05_color_match.webp",
+   "shows": "Tiêu đề Color Match, đề mục tông màu và nhãn phối màu"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__fw06_chart.webp",
+   "shows": "Bảng màu kèm chai hình trái tim trên nền gợn sóng"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__fw08_color_chart.webp",
+   "shows": "Bản đồ màu có nhãn trục"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__fw09_bubble.webp",
+   "shows": "mauve speech bubble, 1 lớp/2 lớp"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__fw10_ending.webp",
+   "shows": "Ảnh kết: tiêu đề thủy tinh nhỏ, Nuts Syrup Edition, các chai xếp chồng và hiệu ứng nhiễu hạt"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__square_hero.webp",
+   "shows": "Ảnh hero vuông gồm cụm logo, tiêu đề hiệu ứng kính, các chai xếp xòe quạt và thẻ ảnh môi"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__square_nutsglaze.webp",
+   "shows": "Ô vuông 3 tông màu"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__square_color_match.webp",
+   "shows": "Ô vuông Color Match"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__sku_ecom_single_07.webp",
+   "shows": "Banner thương mại điện tử đơn kèm thanh màu #9D5C58"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__sku_ecom_group.webp",
+   "shows": "Ảnh nhóm các SKU 01–08"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__sku_web_0608.webp",
+   "shows": "WEB SKU: chỉ dùng wordmark, hai thẻ môi"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__heart_bottle_06.webp",
+   "shows": "Chai sản phẩm kèm vệt son hình trái tim và tên màu serif trắng"
+  },
+  {
+   "file": "refs/og_nuts_syrup__ref__stacked_bottles_0608.webp",
+   "shows": "Ảnh render các chai 06/07/08 xếp chồng"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering over_glaze_glass",
+    "lettering nuts_syrup_edition",
+    "element hashtag_pill",
+    "element colour_noise",
+    "element label_bar_card (texture instead of lip photo — no lip photos in assets)",
+    "products 06–08",
+    "brand lockup official store"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering over_glaze_glass",
+    "element speech_bubble_white",
+    "element heart_smear",
+    "element hashtag_pill",
+    "element colour_noise",
+    "product 07 + texture",
+    "brand logo white"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Glass 'Over Glaze' is a smart object; its inner font and exact layer styles are not readable with psd-tools. Is there a master file (AI/PSD) of the glass logotype?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Stacked 3-bottle render and bottle+heart composites exist only as PSD layers (exports 132, 062/089, 093) — may they be shipped as product assets, or must products always come from Nukki (202×558, low-res)?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "BEST badge sits on 06 Peanut Syrup in the source — is that a confirmed best-seller fact for VN?",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Instagram Live frame shows customer comments: reuse only with real comments?",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Square hero spec line '8colors | 4.5g' counts 01–08 together; confirm wording for new visuals.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Original fonts BelgianoSerif, GiovanniStd, TimesNewRoman not in the kit; substitutes SFU Baskerville Book (official BBIA font) — owner to approve.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "Korean launch had a dessert-brand collab (cake, calendar poster, coaster, stickers) — not present in VN files; do not use unless provided.",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Nuts Syrup Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Chữ 'Over Glaze' bằng thủy tinh trong suốt (serif nghiêng, viền xám bạc, lấp lánh) đặt trên nền mauve — khác h.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #E56379 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Nuts Syrup Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Nuts Syrup Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Nuts Syrup Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

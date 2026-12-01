@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Second Skin Foundation story 9x16</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* hince Second Skin Foundation (line) - shade chart + hero bottle 1080x1920, layout shade_chart (data.json).
+     From Description VN fid n_Foundation_The_Moment_Collection_Description_VIE_VIE_Descriptions_VN_41787e artboard 3:
+     diamond #AD7475, chart title #8E7C6D, tiles 사각형 28… (156 px @780), gradient 모래_01 #F8E8D3→#EBC79D, rules 선 2 #866F66,
+     undertone dot 타원 6 복사 2 #F4DFC6. Text + bottle cover y 324–1241 of the content box (x120–888, y288–1248);
+     bottle 320 px wide; gradient bar, rules and smears bleed outside as decoration.    Min type (lead 26/11): headline >= 56 px, body >= 28 px, fine print >= 20 px. */
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constan.ttf"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Kinto Sub"; src: url("../../../fonts/BeVietnamPro-Bold.ttf"); font-weight: 700; }
+  @font-face { font-family: "Akkurat Sub"; src: url("../../../fonts/BeVietnamPro-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Akkurat Sub"; src: url("../../../fonts/BeVietnamPro-Bold.ttf"); font-weight: 700; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #FFFFFF; }
+  .abs { position: absolute; }
+  .bar { left: 0; top: 0; width: 53px; height: 1920px; background: linear-gradient(180deg, #F8E8D3 0%, #EBC79D 100%); }
+  .rule { left: 53px; right: 0; height: 1px; background: #866F66; }
+  .logo { left: 479.5px; top: 324px; width: 121px; }
+  .diamond { left: 511px; top: 378px; width: 58px; height: 22px; background: #AD7475;
+             clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+  .title { left: 120px; width: 768px; top: 410px; text-align: center; color: #8E7C6D; font: 700 56px/1.36 "Kinto Sub"; }
+  .tiles { left: 120px; top: 500px; width: 768px; display: flex; }
+  .tile { width: 192px; }
+  .sq { height: 192px; display: flex; align-items: center; justify-content: center;
+        color: #64585A; font: 400 33.2px/1 "Akkurat Sub"; letter-spacing: -0.02em; }
+  .nm { margin-top: 22px; text-align: center; color: #64585A; font: 400 27.7px/1 "Constantia";
+        letter-spacing: -0.02em; text-transform: uppercase; }
+  .smear { left: 70px; top: 820px; width: 600px; transform: rotate(-10deg); }
+  .prod { left: 250px; top: 760px; width: 320px; filter: drop-shadow(0 18px 30px rgba(97,96,95,.22)); }
+  .shade { left: 640px; top: 880px; color: #64585A; }
+  .shade .name { font: 400 44.3px/1 "Constantia"; letter-spacing: -0.02em; text-transform: uppercase; }
+  .shade .code { font: 400 27.7px/1 "Akkurat Sub"; margin-left: 10px; }
+  .ut { left: 640px; top: 950px; display: flex; align-items: center; gap: 16px; color: #64585A; }
+  .ut .dot { width: 48px; height: 48px; border-radius: 50%; background: #F4DFC6; }
+  .ut .t { font: 400 27.7px/1.45 "Akkurat Sub"; letter-spacing: -0.02em; }
+  .ut .t b { font-weight: 700; }
+  .deco1 { left: 600px; top: 1420px; width: 640px; transform: rotate(-14deg); }
+  .deco2 { left: 20px; top: 1600px; width: 560px; transform: rotate(10deg); }
+
+html{overflow:hidden;background:#FFFFFF;}
+</style>
+</head>
+<body>
+<div class="c">
+  <div class="abs bar"></div>
+  <div class="abs rule" style="top:1290px"></div>
+  <div class="abs rule" style="top:1560px"></div>
+  <img class="abs deco1" src="../assets/ssf__texture__17_porcelain_smear.webp" alt="">
+  <img class="abs deco2" src="../assets/ssf__texture__22_beige_smear.webp" alt="">
+  <img class="abs logo" src="../../../brand/assets/brand__logo__logotype_color.webp" alt="hince">
+  <div class="abs diamond"></div>
+  <div class="abs title">Các gam màu tự nhiên</div>
+  <div class="abs tiles">
+    <div class="tile"><div class="sq" style="background:#FEDFC6">17</div><div class="nm">Porcelain</div></div>
+    <div class="tile"><div class="sq" style="background:#FCDCBD">21</div><div class="nm">Ivory</div></div>
+    <div class="tile"><div class="sq" style="background:#FAD7B4">22</div><div class="nm">Beige</div></div>
+    <div class="tile"><div class="sq" style="background:#F9D2A9">23</div><div class="nm">Sand</div></div>
+  </div>
+  <img class="abs smear" src="../assets/ssf__texture__23_sand_smear.webp" alt="">
+  <img class="abs prod" src="../assets/ssf__product__23_sand.webp" alt="23 Sand">
+  <div class="abs shade"><span class="name">Sand</span><span class="code">23</span></div>
+  <div class="abs ut"><div class="dot"></div><div class="t">Warm Ivory<br><b>ẤM</b></div></div>
+</div>
+</body>
+</html>

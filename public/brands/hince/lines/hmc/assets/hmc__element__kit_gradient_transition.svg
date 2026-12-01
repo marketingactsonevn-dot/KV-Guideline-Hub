@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 98" width="640" height="98"><defs>
+    <linearGradient id="gtb1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#EBB4B6"/><stop offset="100%" stop-color="#D66367"/></linearGradient>
+    <linearGradient id="gtba" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/><stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.94"/><stop offset="100%" stop-color="#FFFFFF"/></linearGradient>
+    </defs>
+    <rect x="16" y="18" width="608" height="62" rx="12" fill="url(#gtb1)"/>
+    <text x="46" y="57" font-family="'Constantia', Georgia, serif" font-size="21" fill="#FFFFFF" letter-spacing="2.5">CREAM</text>
+    <rect x="206" y="46" width="212" height="5" fill="url(#gtba)"/>
+    <polygon points="416,38 435,48.5 416,59" fill="#FFFFFF"/>
+    <text x="594" y="57" text-anchor="end" font-family="'Constantia', Georgia, serif" font-size="21" fill="#FFFFFF" letter-spacing="2.5">POWDER</text>
+    </svg>

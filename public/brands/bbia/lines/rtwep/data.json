@@ -1,0 +1,1104 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "rtwep",
+ "name": "BBIA Ready To Wear Eye Palette",
+ "product_type": "eye palette (6 pans, 5g)",
+ "catalog": "BBIA/bbia_ready_to_wear_eye_palette",
+ "use_when": "Thiết kế cho BBIA Ready To Wear Eye Palette (bảng phấn mắt 6 ô hộp trong) theo hệ chung của dòng: tiêu đề serif đỏ 'Color Chart', CAPS rộng, khối thông tin từng màu, lưới 6 ô có tên serif, bản đồ 4 mùa — edition nào thì đọc thêm collection của edition đó.",
+ "aliases": [
+  "BBIA Ready To Wear Eye Palette",
+  "Ready To Wear Eye Palette",
+  "Ready to wear Eye palette",
+  "RTW Eye Palette",
+  "RTW eye",
+  "RTWEP",
+  "rtwep",
+  "bảng phấn mắt 6 ô BBIA",
+  "bảng mắt Ready To Wear",
+  "bảng mắt RTW",
+  "BBIA RTW palette",
+  "Ready To Wear Eye Pallete",
+  "레디 투 웨어 아이팔레트",
+  "Color Chart",
+  "01",
+  "Nude Blush",
+  "01 Nude Blush",
+  "02",
+  "Mood Blush",
+  "02 Mood Blush",
+  "03",
+  "Dry Flower",
+  "03 Dry Flower",
+  "04",
+  "Vintage Flower",
+  "04 Vintage Flower",
+  "05",
+  "Apricot Blush",
+  "05 Apricot Blush",
+  "06",
+  "Cool Standard",
+  "06 Cool Standard",
+  "07",
+  "Warm Beige",
+  "07 Warm Beige",
+  "Warm Beige",
+  "08",
+  "Cool Gray",
+  "08 Cool Gray",
+  "Cool Grey",
+  "10",
+  "Custom Coffee",
+  "10 Custom Coffee",
+  "11",
+  "Apple Blush",
+  "11 Apple Blush",
+  "Spring Summer Autumn Winter",
+  "bảng màu tổng quan"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Nude Blush",
+   "hex": "#F8CBBA",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[01]",
+   "collection": "Nude Edition",
+   "accent": "#C67760",
+   "season": "Spring",
+   "pans": [
+    "Smoother",
+    "Sheer",
+    "Fleur",
+    "Allure",
+    "Bare",
+    "Deeper"
+   ],
+   "map_label": "#C87F6D"
+  },
+  {
+   "code": "02",
+   "name": "Mood Blush",
+   "hex": "#DBB9A7",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[02]",
+   "collection": "Nude Edition",
+   "accent": "#935F45",
+   "season": "Autumn",
+   "pans": [
+    "Soft",
+    "Dazzling",
+    "Cozy",
+    "Toffee",
+    "Mellow",
+    "Hush"
+   ],
+   "map_label": "#986B55"
+  },
+  {
+   "code": "03",
+   "name": "Dry Flower",
+   "hex": "#E0A897",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[03]",
+   "collection": "Flower Market Edition",
+   "season": "Autumn",
+   "map_label": "#9D6C6C"
+  },
+  {
+   "code": "04",
+   "name": "Vintage Flower",
+   "hex": "#EFB9B2",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[04]",
+   "collection": "Flower Market Edition",
+   "season": "Summer/Autumn axis",
+   "map_label": "#D09597"
+  },
+  {
+   "code": "05",
+   "name": "Apricot Blush",
+   "hex": "#FFBEA7",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[05]",
+   "collection": "Apricot Edition",
+   "season": "Spring",
+   "map_label": "#D9846A"
+  },
+  {
+   "code": "06",
+   "name": "Cool Standard",
+   "hex": "#E9C3C0",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[06]",
+   "collection": "Cool Nude Edition",
+   "season": "Summer",
+   "map_label": "#9E7F8F"
+  },
+  {
+   "code": "07",
+   "name": "Warm Beige",
+   "hex": "#DEB6A6",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[07]",
+   "collection": "Respect Edition",
+   "accent": "#736560",
+   "season": "Autumn",
+   "pans": [
+    "Porcelain",
+    "Lux",
+    "Desert",
+    "Etoffe",
+    "Dusky",
+    "Sepia"
+   ],
+   "map_label": "#796F6C"
+  },
+  {
+   "code": "08",
+   "name": "Cool Gray",
+   "hex": "#C0AAA6",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[08]",
+   "collection": "Respect Edition",
+   "accent": "#72696C",
+   "season": "Winter",
+   "pans": [
+    "Paly",
+    "Carbon",
+    "Cement",
+    "Clay",
+    "Fog",
+    "Stone"
+   ],
+   "map_label": "#7C7879"
+  },
+  {
+   "code": "10",
+   "name": "Custom Coffee",
+   "hex": "#EACBB3",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[10]",
+   "collection": "Cafe;in Edition"
+  },
+  {
+   "code": "11",
+   "name": "Apple Blush",
+   "hex": "#F9B7AD",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[11]",
+   "collection": "Apple Edition"
+  }
+ ],
+ "story": "Bảng phấn mắt 6 ô hộp trong suốt, mỗi bảng là một 'mood' màu nude kể bằng ảnh tĩnh vật (hoa khô, mơ, hoa lay ơn…) và một khối thông tin: số serif + tên CAPS màu của bảng, 2–3 dòng mô tả, lưới 6 ô phấn có tên serif tiếng Anh + ghi chú tiếng Việt, dải swatch trên tay. Trang tổng quan đặt các bảng lên bản đồ 4 mùa Spring–Summer–Autumn–Winter.",
+ "mood_keywords": [
+  "Ảnh tĩnh vật phong cách tạp chí",
+  "Hộp phấn trong suốt",
+  "tông nude",
+  "chữ có chân (serif)",
+  "theo mùa",
+  "Trắng tối giản"
+ ],
+ "signature": [
+  "Hộp phấn 6 ô acrylic trong suốt in logo BBIA trên nắp, chụp theo phong cách tĩnh vật trầm lắng (đá xám, hoa khô, trái cây) và ảnh tách nền (Nukki) xếp hàng.",
+  "Tiêu đề serif đỏ 'Color Chart' (#A8171D) phía trên dòng chữ HOA dáng rộng màu đen 'READY TO WEAR EYE PALETTE' trên nền trắng",
+  "Hàng thông tin shade trên nền trắng: số thứ tự serif đậm + tên in HOA nét thường dùng đúng màu nhấn của bảng (01 #C67760, 02 #935F45, 07 #736560, 08 #72696C), 2–3 dòng tiếng Việt ngắn màu #202020, bảng phấn Nukki nhỏ bên phải.",
+  "Lưới swatch 6 ô phấn bố cục 2×3, chụp macro tràn viền từng ô kèm tên màu tiếng Anh font serif trắng ('Smoother') và chú thích tiếng Việt trắng bên dưới.",
+  "Số nghiêng serif + tên shade serif đặt trực tiếp lên ảnh tĩnh vật ('07 / Warm Beige') bằng màu trắng hoặc #525252",
+  "Bản đồ tông mùa: 'BẢNG MÀU TỔNG QUAN' + chữ serif 'Ready to wear / Eye palette', trục chữ thập đen có chấm tròn ở đầu mút, các bảng mắt đặt theo mùa kèm nhãn dọc màu nhấn của từng shade"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_b176e7",
+   "what": "VN Description 01–08 (PDF, 5 raster pages 1400 wide, no text layers): header, shade blocks 01–08, season map, test, VEGAN, notes — colours sampled and sizes measured here ('b176e7 page_0N')"
+  },
+  {
+   "file": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json",
+   "what": "Codes, names, hex, collections; fonts_by_files of edition PSDs (MillerText/MillerDisplay, UniversLTStd-BoldEx, Pretendard) used to infer the core fonts"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki",
+   "what": "Lid-closed product cut-outs 01–08 (shade read from the image, not only the file name) and single-pan smears 01/02"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "b176e7 page_01.jpg (20,3000)",
+   "use": "Hàng thông tin, nền trang"
+  },
+  {
+   "role": "nền",
+   "hex": "#F2E7EB",
+   "from": "b176e7 page_05.jpg (20,250)",
+   "use": "Phần trên bản đồ mùa (gradient hồng ửng)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FEFEFE",
+   "from": "b176e7 page_05.jpg (20,1300)",
+   "use": "Phần dưới bản đồ mùa (season map)"
+  },
+  {
+   "role": "nền",
+   "hex": "#E0DFDD",
+   "from": "b176e7 page_01.jpg (20,900)",
+   "use": "Nền tĩnh vật hero (đá xám)"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4F4F4",
+   "from": "b176e7 page_04.jpg (20,2000)",
+   "use": "nền tĩnh vật xám nhạt (07/08)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#A8171D",
+   "from": "b176e7 page_01.jpg box (0,300,1400,410) ink",
+   "use": "Tiêu đề serif 'Color Chart'"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#040404",
+   "from": "b176e7 page_01.jpg box (0,540,1400,625) ink",
+   "use": "Chữ in hoa READY TO WEAR EYE PALETTE và tiêu đề trưng bày serif"
+  },
+  {
+   "role": "chữ",
+   "hex": "#202020",
+   "from": "b176e7 page_01.jpg box (100,3290,690,3470) ink",
+   "use": "Mô tả màu (shade)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C67760",
+   "from": "b176e7 page_01.jpg box (100,3170,505,3252) ink",
+   "use": "Tiêu đề 01 và nhãn sơ đồ"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#935F45",
+   "from": "b176e7 page_01.jpg box (90,6990,520,7090) ink",
+   "use": "02 header"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#736560",
+   "from": "b176e7 page_04.jpg box (90,2590,560,2680) ink",
+   "use": "07 header"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#72696C",
+   "from": "b176e7 page_04.jpg box (90,8050,560,8140) ink",
+   "use": "08 header"
+  },
+  {
+   "role": "nhãn",
+   "hex": "#756661",
+   "from": "b176e7 page_05.jpg box (305,1835,430,1895) ink",
+   "use": "Khung tag NEW trên sơ đồ mùa"
+  },
+  {
+   "role": "chữ",
+   "hex": "#525252",
+   "from": "b176e7 page_04.jpg box (450,2090,950,2200) ink",
+   "use": "Chữ serif phủ trên ảnh sáng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D9846A",
+   "from": "b176e7 page_05.jpg box (415,1230,470,1470) ink",
+   "use": "nhãn map theo từng shade (01 #C87F6D, 02 #986B55, 03 #9D6C6C, 04 #D09597, 05 #D9846A, 06 #9E7F8F, 07 #796F6C, 08 #7C7879 — xem shades[].map_label)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Bản đồ mùa tông blush",
+   "stops": [
+    [
+     "#F2E7EB",
+     0
+    ],
+    [
+     "#F4E9ED",
+     25
+    ],
+    [
+     "#FEFEFE",
+     55
+    ],
+    [
+     "#F7F1F3",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "b176e7 page_05.jpg (20,250)/(20,700)/(20,1300)/(20,2300)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề trang (serif, màu đỏ)",
+   "font_original": "not readable (raster); Miller serif family per facts fonts_by_files",
+   "font_kit": "SFU Baskerville Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 84,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#A8171D",
+   "effects": "centred",
+   "sample": "Color Chart",
+   "from": "b176e7 page_01.jpg box (442,317,954,397): ink 81 px @1400"
+  },
+  {
+   "role": "Tên dòng sản phẩm (chữ in hoa)",
+   "font_original": "UniversLTStd-BoldEx (inferred, facts fonts_by_files)",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 57,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#040404",
+   "effects": "full measure under the red title",
+   "sample": "READY TO WEAR EYE PALETTE",
+   "from": "b176e7 page_01.jpg box (62,555,1335,607): cap 53 px, width 1274 @1400"
+  },
+  {
+   "role": "Số thứ tự màu ở phần đầu mục",
+   "font_original": "MillerText-SemiBold (inferred)",
+   "font_kit": "SFU Baskerville Medium",
+   "font_kit_file": "fonts/SFUBaskervilleBookMedium.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#C67760",
+   "effects": "colour = shades[].accent",
+   "sample": "01",
+   "from": "b176e7 page_01.jpg box (128,3192,491,3230)"
+  },
+  {
+   "role": "Tên màu ở phần đầu mục",
+   "font_original": "Pretendard-Regular (inferred)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#C67760",
+   "effects": "16 px after the number; colour = shades[].accent",
+   "sample": "NUDE BLUSH",
+   "from": "b176e7 page_01.jpg box (128,3192,491,3230): cap 39 px @1400"
+  },
+  {
+   "role": "Mô tả màu (shade)",
+   "font_original": "Pretendard-Light (inferred)",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -20,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#202020",
+   "effects": "2–3 short lines, left-aligned",
+   "sample": "Gam màu lì chân thực, tựa như\nlàn da của bạn\nPhấn nhũ ẩm lấp lánh",
+   "from": "b176e7 page_01.jpg box (128,3307,655,3459): line pitch 54 @1400"
+  },
+  {
+   "role": "Tên ô phấn (serif)",
+   "font_original": "MillerText (inferred)",
+   "font_kit": "SFU Baskerville Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "bottom-left of each pan cell, 40 px inset",
+   "sample": "Smoother",
+   "from": "b176e7 page_01.jpg box (52,3840,264,3879)"
+  },
+  {
+   "role": "Ghi chú ô màu",
+   "font_original": "Pretendard-Regular (inferred)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "under the pan name",
+   "sample": "Be kem nhẹ nhàng",
+   "from": "b176e7 page_01.jpg box (53,3910,419,3952)"
+  },
+  {
+   "role": "Số thứ tự phủ trên ảnh",
+   "font_original": "MillerText-SemiBoldItalic (inferred)",
+   "font_kit": "SFU Baskerville Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#525252",
+   "effects": "centred above the overlay name; white on darker photos",
+   "sample": "07",
+   "from": "b176e7 page_04.jpg box (562,2108,845,2199)"
+  },
+  {
+   "role": "Tên phủ trên ảnh",
+   "font_original": "MillerText (inferred)",
+   "font_kit": "SFU Baskerville Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#525252",
+   "effects": "centred near the photo bottom",
+   "sample": "Warm Beige",
+   "from": "b176e7 page_04.jpg box (571,7384,804,7489)"
+  },
+  {
+   "role": "Dòng dẫn phần tổng quan",
+   "font_original": "Pretendard-Light (inferred)",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#0F0D0E",
+   "effects": "centred",
+   "sample": "BẢNG MÀU TỔNG QUAN",
+   "from": "b176e7 page_05.jpg box (378,342,1042,413): width 665 @1400"
+  },
+  {
+   "role": "Tiêu đề tổng quan (serif)",
+   "font_original": "MillerDisplay-Roman (inferred)",
+   "font_kit": "SFU Baskerville Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 100,
+   "tracking": -10,
+   "leading": 0.95,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "2 lines, centred",
+   "sample": "Ready to wear\nEye palette",
+   "from": "b176e7 page_05.jpg box (303,477,1103,624): ink 130 px @1400"
+  },
+  {
+   "role": "Nhãn mùa",
+   "font_original": "Miller serif (inferred)",
+   "font_kit": "SFU Baskerville Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 34,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#000000",
+   "effects": "at the 4 corners of the axes",
+   "sample": "Spring",
+   "from": "b176e7 page_05.jpg box (347,889,468,932)"
+  },
+  {
+   "role": "Nhãn bản đồ màu (xoay dọc)",
+   "font_original": "Univers (inferred)",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 19,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#C67760",
+   "effects": "source: rotated −90°, right of the palette, colour = shade accent. Feed 4:5 at ≥ 18 px: the vertical label is longer than the palette, so set it horizontal, centred under the palette (feed_4x5 uses 20 px)",
+   "sample": "01 Nude Blush",
+   "from": "b176e7 page_05.jpg box (432,1010,449,1199): cap 18 px @1400"
+  },
+  {
+   "role": "Nhãn NEW",
+   "font_original": "not readable",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "box 96×46 #756661 on the palette's top-left corner; text size by eye",
+   "sample": "NEW",
+   "from": "b176e7 page_05.jpg box (305,1835,430,1895)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "ready_to_wear_eye_palette_black",
+   "text": "READY TO WEAR EYE PALETTE",
+   "desc": "Dòng chữ IN HOA gõ bằng font grotesk extended nét đậm, màu đen — xuất sẵn nền trong suốt để tiện sử dụng.",
+   "asset": "assets/rtwep__lettering__ready_to_wear_eye_palette_black.webp",
+   "variants": [
+    "assets/rtwep__lettering__color_chart_red.webp"
+   ],
+   "font_original": "PDF dạng raster (ước đoán dùng UniversLTStd-BoldEx)",
+   "recipe": "SVN-Univers Extended Bold 57 px viết hoa #040404 đặt dưới 'Color Chart' (SFU Baskerville 84 px #A8171D), khoảng cách 60 px.",
+   "ai_prompt": "Words READY TO WEAR EYE PALETTE, bold extended sans caps, black, transparent background",
+   "when": "Tiêu đề dòng trên nền trắng.",
+   "dont": [
+    "Không dùng chữ kiểu viết tay (script lettering).",
+    "Chỉ giữ màu đỏ cho 'Color Chart'"
+   ],
+   "svg": "assets/rtwep__lettering__ready_to_wear_eye_palette_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 54 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rtwep__lettering__color_chart_red.svg"
+   ],
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "shade_info_row",
+   "name": "Hàng thông tin màu shade",
+   "type": "card",
+   "asset": "assets/rtwep__element__spec_shade_info_row.webp",
+   "desc": "Dải trắng gồm số thứ tự + tên IN HOA theo màu nhấn, 2–3 dòng tiếng Việt, bảng phấn tách nền (Nukki) cỡ nhỏ bên phải (bản gốc có badge BEST và VEGAN — lược bỏ).",
+   "spec": "@1080: cao ~330 px; khối chữ tại x 98, tiêu đề 46/40 px, mô tả 27 px / giãn dòng 1.6; bảng màu rộng 270 px tại x 720",
+   "when": "Bên dưới mỗi ảnh màu",
+   "placement": "Toàn chiều rộng",
+   "from": "b176e7 page_01.jpg (0,3071,1400,3502)",
+   "svg": "assets/rtwep__element__spec_shade_info_row.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pan_grid",
+   "name": "Lưới swatch 6 ô phấn",
+   "type": "grid",
+   "asset": "assets/rtwep__element__spec_pan_grid.webp",
+   "desc": "Lưới 2 cột × 3 hàng ảnh cận cảnh ô phấn tràn viền, tên màu font serif + ghi chú tiếng Việt màu trắng ở góc dưới bên trái.",
+   "spec": "@1080: ô 540×270, không khe hở; chữ thụt lề trong 40 px",
+   "when": "Chi tiết màu",
+   "placement": "Toàn chiều rộng dưới hàng thông tin",
+   "from": "b176e7 page_01.jpg (0,3651,1400,4702)",
+   "svg": "assets/rtwep__element__spec_pan_grid.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "photo_hero_01",
+   "name": "Ảnh tĩnh vật — bảng phấn trong suốt trên đá xám",
+   "type": "photo",
+   "asset": "assets/rtwep__element__photo_hero_01.webp",
+   "desc": "Ảnh hero dòng sản phẩm: hộp phấn trong suốt mở nắp đặt trên bề mặt đá xám dưới ánh sáng ban ngày dịu nhẹ.",
+   "spec": "RGB 1175×1800; làm mềm biên (feather bằng mask-image) ở mọi cạnh tiếp xúc với nền khác",
+   "when": "Ảnh feed / hero",
+   "placement": "Tràn viền toàn khung",
+   "from": "b176e7 page_01.jpg (0,842,1400,2987)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "photo_arm_swatch_01",
+   "name": "Dải swatch trên tay mã 01",
+   "type": "photo",
+   "asset": "assets/rtwep__element__photo_arm_swatch_01.webp",
+   "desc": "Sáu vệt swatch trên tay của màu 01 Nude Blush xếp cạnh nhau.",
+   "spec": "RGB 1400×561; dùng làm dải tràn ngang toàn khung, làm mềm biên trên/dưới",
+   "when": "Dải trang trí, mục swatch màu",
+   "placement": "Toàn chiều rộng",
+   "from": "b176e7 page_01.jpg (0,4768,1400,5329)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_smear_01",
+   "name": "Vệt phấn pan 01",
+   "type": "texture",
+   "asset": "assets/rtwep__element__swatch_smear_01_nude_blush.webp",
+   "desc": "Ảnh tách nền vệt phấn nghiền (màu đào nhạt) từ bộ texture Nukki.",
+   "spec": "RGBA 714×1400",
+   "when": "Trang trí, các chú thích kết cấu",
+   "placement": "Tràn khỏi một mép khung",
+   "from": "Nukki 01 texture d66bad…",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_smear_02",
+   "name": "Vệt phấn pan 02",
+   "type": "texture",
+   "asset": "assets/rtwep__element__swatch_smear_02_mood_blush.webp",
+   "desc": "Ảnh tách nền vệt phấn (hồng be).",
+   "spec": "RGBA 714×1400",
+   "when": "Decoration",
+   "placement": "Tràn khỏi một mép khung",
+   "from": "Nukki 02 texture 5a32ce…",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "season_map",
+   "name": "Bản đồ mùa",
+   "type": "shape",
+   "asset": "assets/rtwep__element__spec_season_map.webp",
+   "desc": "Trục chữ thập đen (1.5 px) hai đầu chấm tròn; Spring/Summer ở trên, Autumn/Winter ở dưới; bảng mắt đặt theo mùa (Spring 01, 05; Summer 06; 04 trên trục phải; Autumn 02, 07, 03; Winter 08) kèm nhãn dọc; gắn tag NEW trên các bảng mới nhất.",
+   "spec": "@1080: chấm 10 px; bảng màu rộng ~170–230 px; nhãn dùng màu nhấn, ≥ 18 px trên feed / ≥ 20 px trên story — chỉ đặt dọc khi nhãn vừa chiều cao bảng màu, nếu không đặt ngang bên dưới bảng màu",
+   "when": "Tổng quan dải sản phẩm",
+   "placement": "Căn giữa dưới tiêu đề tổng quan",
+   "from": "b176e7 page_05.jpg (ref season_map)",
+   "svg": "assets/rtwep__element__spec_season_map.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "photo_overlay_label",
+   "name": "Chữ serif phủ trên ảnh",
+   "type": "label",
+   "asset": "assets/rtwep__element__spec_photo_overlay_label.webp",
+   "desc": "Số serif in nghiêng đặt phía trên tên shade chữ serif, căn giữa gần cạnh dưới ảnh tĩnh vật.",
+   "spec": "@1080: mã số 30 px in nghiêng, tên màu 36 px; dùng #525252 trên ảnh sáng và màu trắng trên ảnh tối",
+   "when": "Ảnh màu sản phẩm",
+   "placement": "Chính giữa phía dưới, cách mép 60 px",
+   "from": "b176e7 page_04.jpg (562,2108,845,2199)",
+   "svg": "assets/rtwep__element__spec_photo_overlay_label.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ 6 ô phấn mắt tối giản (READY TO WEAR EY)",
+   "type": "frame",
+   "asset": "assets/rtwep__element__kit_pan_grid.webp",
+   "svg": "assets/rtwep__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ 6 ô màu đánh số mảnh 0.8 px trình bày công thức phối màu mắt gọn sạch.",
+   "spec": "Nền trắng thoáng, màu ô lấy từ bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) hoặc ảnh phụ sàn",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã bảng màu (READY TO WEAR EY)",
+   "type": "bar",
+   "asset": "assets/rtwep__element__kit_shade_index_bar.webp",
+   "svg": "assets/rtwep__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn Swiss 1.2 px kèm viên swatch 45° đọc nhanh trên di động.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chân ảnh bảng phấn mắt trên sàn và social",
+   "placement": "Phần dưới bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Trang Description VN 01–08 (5 trang, rộng 1400)",
+   "format": "detail_1000w",
+   "ref": "refs/rtwep__ref__color_chart_header.webp",
+   "zones": [
+    {
+     "name": "phần đầu (header)",
+     "x": 0.0444,
+     "y": 0.1778,
+     "w": 0.9111,
+     "h": 0.2015,
+     "px": [
+      48,
+      240,
+      984,
+      272
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Color Chart đỏ serif + READY TO WEAR EYE PALETTE đen sans"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.0,
+     "y": 0.4978,
+     "w": 1.0,
+     "h": 0.5022,
+     "px": [
+      0,
+      672,
+      1080,
+      678
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh cận bảng mắt mở nắp phần nửa dưới"
+    }
+   ],
+   "rules": [
+    "Mỗi khối shade lặp lại cùng một thứ tự",
+    "Màu nhấn thay đổi theo từng shade; bố cục giữ nguyên"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1318,
+    1600
+   ]
+  },
+  {
+   "id": "feed_map",
+   "name": "Feed: sơ đồ mùa",
+   "format": "4x5",
+   "ref": "refs/rtwep__ref__season_map.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.152,
+     "y": 0.0714,
+     "w": 0.696,
+     "h": 0.199,
+     "px": [
+      152,
+      112,
+      696,
+      312
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "kicker + tiêu đề serif 2 dòng"
+    },
+    {
+     "name": "bản đồ (map)",
+     "x": 0.102,
+     "y": 0.2704,
+     "w": 0.796,
+     "h": 0.699,
+     "px": [
+      102,
+      424,
+      796,
+      1096
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Bản đồ mùa (season_map) gồm 8 bảng màu"
+    }
+   ],
+   "rules": [
+    "Gradient từ hồng phấn sang trắng",
+    "Logo màu đen ở chính giữa phía trên."
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1568
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1528
+    ]
+   },
+   "ref_size": [
+    1018,
+    1600
+   ]
+  },
+  {
+   "id": "story_shade",
+   "name": "Story: 1 sắc màu",
+   "format": "9x16",
+   "ref": "refs/rtwep__ref__shade_01_info_grid.webp",
+   "zones": [
+    {
+     "name": "phần đầu (header)",
+     "x": 0.1,
+     "y": 0.1304,
+     "w": 0.3889,
+     "h": 0.0474,
+     "px": [
+      108,
+      176,
+      420,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "01 NUDE BLUSH + huy hiệu BEST"
+    },
+    {
+     "name": "thông tin",
+     "x": 0.1,
+     "y": 0.1956,
+     "w": 0.3593,
+     "h": 0.1067,
+     "px": [
+      108,
+      264,
+      388,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả gam màu và kết cấu 3 dòng"
+    },
+    {
+     "name": "bảng màu (palette)",
+     "x": 0.5111,
+     "y": 0.083,
+     "w": 0.3889,
+     "h": 0.2548,
+     "px": [
+      552,
+      112,
+      420,
+      344
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng mắt 6 ô mở nắp kèm vệt phấn phía sau"
+    },
+    {
+     "name": "Huy hiệu thuần chay",
+     "x": 0.7444,
+     "y": 0.0948,
+     "w": 0.1556,
+     "h": 0.0474,
+     "px": [
+      804,
+      128,
+      168,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo chứng nhận eve VEGAN xanh lá",
+     "layer_note": "L4 đặt trên: palette (L2)"
+    },
+    {
+     "name": "Lưới swatch",
+     "x": 0.0,
+     "y": 0.403,
+     "w": 1.0,
+     "h": 0.597,
+     "px": [
+      0,
+      544,
+      1080,
+      806
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Lưới swatch 2x3 macro chất phấn kèm tên từng ô màu"
+    }
+   ],
+   "rules": [
+    "Chữ và bảng màu đặt trong vùng x 120–888, y 288–1248"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1266,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki nhìn từ trên xuống khi đóng nắp (chữ BBIA in trên nắp); ảnh tĩnh vật mở nắp hộp",
+  "model": "Không có ở các trang chính 01–08",
+  "background": "trang trắng; ảnh tĩnh vật trên đá xám, xám nhạt hoặc phối hoa khô/trái cây theo từng phiên bản",
+  "light": "Ánh sáng ban ngày dịu, bóng đổ nhẹ",
+  "props": "Đạo cụ gắn theo từng phiên bản (cẩm tú cầu, lay ơn, mơ, tử đinh hương) — bản thường dùng nền đá/xám trơn"
+ },
+ "copy_voice": "Ngắn, 2–3 dòng: dòng 1 cảm xúc màu ('Xoa dịu những xúc cảm, màu sắc mờ lì'), dòng cuối định danh bảng ('Bảng màu xám lạnh'). Tên ô phấn tiếng Anh serif + ghi chú màu tiếng Việt ('Smoother / Be kem nhẹ nhàng'). Tên bảng CAPS: '01 NUDE BLUSH'.",
+ "do": [
+  "Giữ nền trang trắng để ảnh chụp và các ô màu tự tạo sắc độ.",
+  "Dùng màu accent của từng shade cho tiêu đề và nhãn bản đồ màu (map label) của shade đó",
+  "Xác nhận đúng phiên bản (edition) trực tiếp từ hình ảnh, không dựa vào tên file SKU (tên thư mục SKU trên SSD bị sai)."
+ ],
+ "dont": [
+  "Không chép nhãn BEST, huy hiệu VEGAN hoặc khối kiểm nghiệm da (mọi claim/chứng nhận đều cần được duyệt)",
+  "Không dùng màu đỏ #A8171D cho bất kỳ thành phần nào ngoài tiêu đề 'Color Chart'",
+  "Không lặp lại lỗi chính tả 'Warm Beige' từ bản gốc — viết đúng là Warm Beige"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rtwep__ref__color_chart_header.webp",
+   "shows": "Color Chart với tiêu đề serif đỏ, dòng phụ IN HOA và ảnh sản phẩm chủ đạo"
+  },
+  {
+   "file": "refs/rtwep__ref__shade_01_info_grid.webp",
+   "shows": "01 hàng thông tin và lưới 6 ô phấn kèm tên màu font serif"
+  },
+  {
+   "file": "refs/rtwep__ref__arm_swatch_01.webp",
+   "shows": "Dải swatch trên tay"
+  },
+  {
+   "file": "refs/rtwep__ref__shade_02_photo_info.webp",
+   "shows": "02 ảnh tĩnh vật kèm lớp phủ chữ serif + hàng thông tin"
+  },
+  {
+   "file": "refs/rtwep__ref__shade_03_photo_info.webp",
+   "shows": "03 ảnh tĩnh vật hoa cẩm tú cầu khô (phụ kiện bản giới hạn) + hàng thông tin"
+  },
+  {
+   "file": "refs/rtwep__ref__season_map.webp",
+   "shows": "Tổng quan bản đồ theo mùa với nhãn NEW và nhãn chữ dọc"
+  },
+  {
+   "file": "refs/rtwep__ref__notice_footer.webp",
+   "shows": "Phần lưu ý và chân trang bản quyền"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gradient season map blush",
+    "element season_map",
+    "products 01–08",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering ready_to_wear_eye_palette_black + color_chart_red",
+    "product 01",
+    "element shade_info_row",
+    "photo_arm_swatch_01",
+    "swatch_smear_01"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Core 01–08 Description is a raster PDF: every font is inferred from the edition PSD font lists (Miller → SFU Baskerville, UniversLTStd-BoldEx → SVN-Univers Extended Bold, Pretendard → Be Vietnam Pro) — confirm or provide the layered file",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Accents for 03–06 were not sampled here (edition units BC3 own them); 10/11 are not in this PDF",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "Season placement of 10 Custom Coffee and 11 Apple Blush is unknown",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "No core shade without an edition exists — 01 Nude Blush is used as the line's example shade in templates; OK?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Ready To Wear Eye Palette): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Hộp phấn 6 ô chất liệu acrylic trong suốt có in chữ BBIA trên nắp, chụp theo phong cách tĩnh vật trầm lắng (đá xám, hoa khô,.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #A8171D với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Ready To Wear Eye Palette): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Ready To Wear Eye Palette): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Ready To Wear Eye Palette): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

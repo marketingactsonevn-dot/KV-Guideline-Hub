@@ -1,0 +1,14 @@
+# KV.ARCHIVE — Multi-Brand KV & Design Guideline Hub
+
+> Unified brand visual & design guideline console built for human designers and AI agents. Each brand maintains strict context isolation under `/brands/<slug>/` and its own offline Kit ZIP.
+> Hub URL: https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/
+> Machine Brand Registry: https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands.json
+
+## How AI Agents Should Use This Hub
+1. Identify the target brand from the user request (e.g., `hince` or `BBIA`).
+2. Load ONLY that brand's isolated `llms.txt` or `agents.json` — never mix rules, hex palettes, fonts, or campaign assets across brands.
+3. Every dossier page (`/<brand>/<unit_id>/`) is pre-rendered static HTML with embedded JSON-LD and `<script type="application/json" id="unit-data-json">`.
+
+## Available Brands
+- **hince** (25 lines, 17 collections) — [Brand Portal](https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/) · [llms.txt](https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/llms.txt) · [llms-full.txt](https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/llms-full.txt) · [agents.json](https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/agents.json) · [Offline Kit ZIP](https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261201/hince-KV-Guideline-Kit-v4.zip)
+- **BBIA** (33 lines, 26 collections) — [Brand Portal](https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/) · [llms.txt](https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/llms.txt) · [llms-full.txt](https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/llms-full.txt) · [agents.json](https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/agents.json) · [Offline Kit ZIP](https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261201/BBIA-KV-Guideline-Kit-v4.zip)

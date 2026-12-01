@@ -1,0 +1,6867 @@
+{
+ "schema": "bcpp-kv-agents-v1",
+ "brand": "BBIA",
+ "version": "v4",
+ "entrypoints": {
+  "workflow": "START_HERE.md",
+  "llms_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/llms.txt",
+  "index_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/index.json",
+  "index_md": "INDEX.md",
+  "formats_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/_shared/FORMATS.json",
+  "formats_md": "FORMATS.md",
+  "brand_master_md": "brand/BRAND.md",
+  "brand_master_json": "brand/data.json",
+  "search_cli": "find.py",
+  "brand_portal": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/",
+  "llms_full_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/llms-full.txt",
+  "agents_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/agents.json",
+  "start_here_md": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/START_HERE.md",
+  "i18n_ui": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/_i18n/ui.json",
+  "i18n_unit_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/_i18n/{lang}/{unit_id}.json",
+  "browser_api": "window.KVAgentAPI"
+ },
+ "design_workflow": [
+  "1. Resolve target unit via `python3 find.py \"<brief>\" --json` (or `shade_lookup`/`alias_lookup` below, or site `?q=<brief>`).",
+  "2. Open `BOARD.webp` of the matched unit + parent line to anchor visual direction.",
+  "3. Read in inheritance order: `brand/BRAND.md` -> `lines/<id>/LINE.md` -> `collections/<id>/COLLECTION.md` (collection overrides line; line overrides brand).",
+  "4. Snap every zone to `_shared/FORMATS.json` 8px design grids & platform safe zones (`L0` background to `L4` overlay).",
+  "5. Use authentic `assets/*.svg` and `assets/*.webp` (never retype lettering; follow `graphic_system` density caps & forbidden rules).",
+  "6. Start from `templates/*.html`, preserve `html{overflow:hidden;background:...}`, render and visually inspect before delivery."
+ ],
+ "counts": {
+  "units_total": 60,
+  "lines": 33,
+  "collections": 26
+ },
+ "shade_lookup": {
+  "10": [
+   "ed_choco",
+   "ed_taro",
+   "lb_renew",
+   "og_cafe_in",
+   "og_milky_juicy",
+   "lage",
+   "lb",
+   "rtwep"
+  ],
+  "11": [
+   "ed_watercolor",
+   "lb_renew",
+   "og_apple",
+   "og_milky_juicy",
+   "gt",
+   "lage",
+   "lb",
+   "rtwep"
+  ],
+  "12": [
+   "ed_watercolor",
+   "lb_renew",
+   "lvlt_black",
+   "gt",
+   "lage",
+   "lb",
+   "lvlt",
+   "og"
+  ],
+  "13": [
+   "lb_renew",
+   "og_apple",
+   "og_cafe_in",
+   "gt",
+   "lage",
+   "lb"
+  ],
+  "14": [
+   "ed_mlbb",
+   "lb_renew",
+   "lvlt_black",
+   "og_apple",
+   "og_cafe_in",
+   "lage",
+   "lb",
+   "lvlt"
+  ],
+  "15": [
+   "ed_mlbb",
+   "lb_renew",
+   "lvlt_black",
+   "og_cafe_in",
+   "lage",
+   "lb",
+   "lvlt"
+  ],
+  "16": [
+   "ed_cool_nude",
+   "ed_mlbb",
+   "og_apple"
+  ],
+  "17": [
+   "ed_cool_nude",
+   "ed_eau",
+   "ed_mlbb",
+   "og_apple",
+   "egc",
+   "egcm",
+   "emc",
+   "esc"
+  ],
+  "18": [
+   "ed_ai",
+   "ed_mlbb"
+  ],
+  "19": [
+   "ed_ai",
+   "ed_choco",
+   "ed_eau",
+   "og_caramel_glaze",
+   "esc"
+  ],
+  "20": [
+   "ed_ai",
+   "ed_watercolor",
+   "og_caramel_glaze"
+  ],
+  "21": [
+   "ed_eau",
+   "ed_watercolor",
+   "og_caramel_glaze",
+   "egc",
+   "egcm",
+   "emc",
+   "esc"
+  ],
+  "22": [
+   "ed_eau",
+   "ed_watercolor",
+   "og_caramel_glaze",
+   "esc",
+   "gt"
+  ],
+  "23": [
+   "ed_eau",
+   "ed_watercolor",
+   "gt_global",
+   "lvlt_black",
+   "og_caramel_glaze",
+   "egc",
+   "egcm",
+   "emc",
+   "esc",
+   "lvlt"
+  ],
+  "24": [
+   "ed_watercolor",
+   "gt_global",
+   "lvlt_black",
+   "lvlt"
+  ],
+  "25": [
+   "gt_global",
+   "lvlt_black",
+   "og_cafe_in",
+   "lvlt"
+  ],
+  "26": [
+   "gt_global",
+   "og_cafe_in"
+  ],
+  "27": [
+   "gt_global",
+   "og_cafe_in"
+  ],
+  "28": [
+   "gt"
+  ],
+  "29": [
+   "gt"
+  ],
+  "30": [
+   "gt"
+  ],
+  "39": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "01": [
+   "cb_chaltteok",
+   "ed_ai",
+   "ed_choco",
+   "ed_flower_market",
+   "eep_ribbon",
+   "lb_renew",
+   "lvlt_black",
+   "rtwep_nude",
+   "ser_never_die",
+   "ser_nudy",
+   "aeg",
+   "cb",
+   "dc",
+   "ecpb",
+   "eep",
+   "epp",
+   "gt",
+   "lage",
+   "lb",
+   "lcpe",
+   "lcs",
+   "lep",
+   "lob",
+   "loe",
+   "lpe",
+   "lpp",
+   "lst",
+   "lvlt",
+   "ndbe",
+   "ndm",
+   "ndms",
+   "nlp",
+   "nse",
+   "og",
+   "ogs",
+   "rtwep",
+   "rtwl"
+  ],
+  "milkchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "02": [
+   "cb_chaltteok",
+   "ed_ai",
+   "ed_flower_market",
+   "eep_ribbon",
+   "lb_renew",
+   "lep_ornament",
+   "lvlt_black",
+   "rtwep_nude",
+   "ser_never_die",
+   "ser_nudy",
+   "aeg",
+   "cb",
+   "dc",
+   "ecpb",
+   "eep",
+   "epp",
+   "gt",
+   "lage",
+   "lb",
+   "lcs",
+   "lep",
+   "loe",
+   "lpe",
+   "lpp",
+   "lst",
+   "lvlt",
+   "ndbe",
+   "ndm",
+   "ndms",
+   "nlp",
+   "nse",
+   "og",
+   "ogs",
+   "rtwep",
+   "rtwl"
+  ],
+  "tangerinechaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "03": [
+   "cb_chaltteok",
+   "ed_flower_market",
+   "ed_hearting",
+   "lb_renew",
+   "lep_ornament",
+   "ser_never_die",
+   "ser_nudy",
+   "aeg",
+   "cb",
+   "dc",
+   "ecpb",
+   "eep",
+   "epp",
+   "gt",
+   "lage",
+   "lb",
+   "lep",
+   "lpe",
+   "lpp",
+   "lst",
+   "ndms",
+   "nlp",
+   "nse",
+   "og",
+   "ogs",
+   "rtwep",
+   "rtwl"
+  ],
+  "strawberrychaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "04": [
+   "cb_chaltteok",
+   "ed_apricot",
+   "ed_flower_market",
+   "ed_watercolor",
+   "lb_renew",
+   "lvlt_black",
+   "ser_nudy",
+   "aeg",
+   "cb",
+   "dc",
+   "ecpb",
+   "epp",
+   "gt",
+   "lage",
+   "lb",
+   "lep",
+   "lst",
+   "lvlt",
+   "nlp",
+   "nse",
+   "og",
+   "ogs",
+   "rtwep",
+   "rtwl"
+  ],
+  "peachchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "05": [
+   "cb_chaltteok",
+   "ed_apricot",
+   "ed_cool_nude",
+   "ed_watercolor",
+   "lb_renew",
+   "ser_nudy",
+   "aeg",
+   "cb",
+   "dc",
+   "ecpb",
+   "gt",
+   "lage",
+   "lb",
+   "lep",
+   "lst",
+   "nlp",
+   "nse",
+   "og",
+   "ogs",
+   "rtwep",
+   "rtwl"
+  ],
+  "chestnutchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "06": [
+   "cb_chaltteok",
+   "dc_classy",
+   "ed_cool_nude",
+   "lb_renew",
+   "og_nuts_syrup",
+   "ser_nudy",
+   "aeg",
+   "cb",
+   "ecpb",
+   "lage",
+   "lb",
+   "lst",
+   "nlp",
+   "nse",
+   "ogs",
+   "rtwep"
+  ],
+  "figchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "07": [
+   "cb_chaltteok",
+   "ed_hearting",
+   "lb_renew",
+   "og_apple",
+   "og_nuts_syrup",
+   "rtwep_respect",
+   "ser_nudy",
+   "aeg",
+   "cb",
+   "ecpb",
+   "lage",
+   "lb",
+   "lst",
+   "nlp",
+   "nse",
+   "ogs",
+   "rtwep"
+  ],
+  "meoruchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "08": [
+   "cb_chaltteok",
+   "ed_hearting",
+   "lb_renew",
+   "og_nuts_syrup",
+   "rtwep_respect",
+   "ser_nudy",
+   "cb",
+   "lage",
+   "lb",
+   "lst",
+   "nse",
+   "rtwep"
+  ],
+  "redbeanchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "downyfig": [
+   "dc_classy"
+  ],
+  "moonshower": [
+   "ed_ai"
+  ],
+  "gingerburn": [
+   "ed_ai"
+  ],
+  "mauveburn": [
+   "ed_ai"
+  ],
+  "warmdetail": [
+   "ed_ai",
+   "lcs"
+  ],
+  "cooldetail": [
+   "ed_ai",
+   "lcs"
+  ],
+  "apricotblush": [
+   "ed_apricot",
+   "rtwep"
+  ],
+  "wetapricot": [
+   "ed_apricot",
+   "rtwl"
+  ],
+  "choco": [
+   "ed_choco"
+  ],
+  "chocovillage": [
+   "ed_choco",
+   "lep"
+  ],
+  "downychoco": [
+   "ed_choco"
+  ],
+  "coolstandard": [
+   "ed_cool_nude",
+   "rtwep"
+  ],
+  "wetplum": [
+   "ed_cool_nude",
+   "rtwl"
+  ],
+  "coolbeige": [
+   "ed_cool_nude"
+  ],
+  "pinkquartz": [
+   "ed_cool_nude"
+  ],
+  "fair": [
+   "ed_eau",
+   "egc",
+   "egcm",
+   "emc",
+   "esc"
+  ],
+  "light": [
+   "ed_eau",
+   "egc",
+   "egcm",
+   "emc",
+   "esc"
+  ],
+  "natural": [
+   "ed_eau",
+   "egc",
+   "egcm",
+   "emc",
+   "esc"
+  ],
+  "00": [
+   "ed_eau",
+   "esc",
+   "gt"
+  ],
+  "milk": [
+   "ed_eau",
+   "esc"
+  ],
+  "porcelain": [
+   "ed_eau",
+   "esc"
+  ],
+  "beige": [
+   "ed_eau",
+   "esc"
+  ],
+  "dryflower": [
+   "ed_flower_market",
+   "rtwep"
+  ],
+  "vintageflower": [
+   "ed_flower_market",
+   "rtwep"
+  ],
+  "wetmandarine": [
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "wetrose": [
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "wetcamellia": [
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "berryglaze": [
+   "ed_hearting"
+  ],
+  "09": [
+   "ed_hearting",
+   "ed_taro",
+   "lb_renew",
+   "og_milky_juicy",
+   "ser_nudy",
+   "lage",
+   "lb",
+   "nse"
+  ],
+  "lycheeglaze": [
+   "ed_hearting"
+  ],
+  "yourhearting": [
+   "ed_hearting",
+   "eep"
+  ],
+  "downyangel": [
+   "ed_hearting"
+  ],
+  "downyrosy": [
+   "ed_hearting"
+  ],
+  "daily": [
+   "ed_mlbb"
+  ],
+  "spring": [
+   "ed_mlbb"
+  ],
+  "summer": [
+   "ed_mlbb"
+  ],
+  "autumn": [
+   "ed_mlbb"
+  ],
+  "winter": [
+   "ed_mlbb"
+  ],
+  "v47": [
+   "ed_mlbb"
+  ],
+  "sweetlife": [
+   "ed_mlbb"
+  ],
+  "v48": [
+   "ed_mlbb"
+  ],
+  "joyfullife": [
+   "ed_mlbb"
+  ],
+  "v49": [
+   "ed_mlbb"
+  ],
+  "rosylife": [
+   "ed_mlbb"
+  ],
+  "v50": [
+   "ed_mlbb"
+  ],
+  "lonelylife": [
+   "ed_mlbb"
+  ],
+  "v51": [
+   "ed_mlbb"
+  ],
+  "purplelife": [
+   "ed_mlbb"
+  ],
+  "taroglaze": [
+   "ed_taro"
+  ],
+  "downytaro": [
+   "ed_taro"
+  ],
+  "petal": [
+   "ed_watercolor"
+  ],
+  "bloom": [
+   "ed_watercolor"
+  ],
+  "glowingdrawing": [
+   "ed_watercolor",
+   "lep"
+  ],
+  "bloomingdrawing": [
+   "ed_watercolor",
+   "lep"
+  ],
+  "mutebrown": [
+   "ed_watercolor"
+  ],
+  "peachpastel": [
+   "ed_watercolor"
+  ],
+  "pinkpastel": [
+   "ed_watercolor"
+  ],
+  "rosypastel": [
+   "ed_watercolor"
+  ],
+  "downypetal": [
+   "ed_watercolor"
+  ],
+  "downybloom": [
+   "ed_watercolor"
+  ],
+  "yourmauve": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "yourpeach": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "sweetpomelo": [
+   "gt_global"
+  ],
+  "mellowlychee": [
+   "gt_global"
+  ],
+  "mysticplum": [
+   "gt_global"
+  ],
+  "hazelcoconut": [
+   "gt_global"
+  ],
+  "dryfig": [
+   "gt_global"
+  ],
+  "forgetmenot": [
+   "lb_renew",
+   "lb"
+  ],
+  "camellia": [
+   "lb_renew",
+   "lb"
+  ],
+  "pinkmully": [
+   "lb_renew",
+   "lb"
+  ],
+  "mutedahlia": [
+   "lb_renew",
+   "lb"
+  ],
+  "lavender": [
+   "lb_renew",
+   "lb"
+  ],
+  "sweetpea": [
+   "lb_renew",
+   "lb"
+  ],
+  "lisianthus": [
+   "lb_renew",
+   "lb"
+  ],
+  "fionia": [
+   "lb_renew",
+   "lb"
+  ],
+  "cherish": [
+   "lb_renew",
+   "lb"
+  ],
+  "julietrose": [
+   "lb_renew",
+   "lb"
+  ],
+  "lilycoral": [
+   "lb_renew",
+   "lb"
+  ],
+  "grayish": [
+   "lb_renew",
+   "lb"
+  ],
+  "toffee": [
+   "lb_renew",
+   "lb"
+  ],
+  "cappuccino": [
+   "lb_renew",
+   "lb"
+  ],
+  "cinnamonrose": [
+   "lb_renew",
+   "lb"
+  ],
+  "wishlist": [
+   "lep_ornament",
+   "lep"
+  ],
+  "bucketlist": [
+   "lep_ornament",
+   "lep"
+  ],
+  "extrapure": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "extrabounce": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "extramood": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "sweetboss": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "chillboss": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "edgeboss": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "romanticnote": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "trendynote": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "finalnote": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "feignlonging": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "pinkapplesyrup": [
+   "og_apple"
+  ],
+  "redapplesyrup": [
+   "og_apple"
+  ],
+  "appleblush": [
+   "og_apple",
+   "rtwep"
+  ],
+  "nufig": [
+   "og_apple",
+   "nse"
+  ],
+  "downypinkapple": [
+   "og_apple"
+  ],
+  "downyredapple": [
+   "og_apple"
+  ],
+  "lattesyrup": [
+   "og_cafe_in"
+  ],
+  "maplesyrup": [
+   "og_cafe_in"
+  ],
+  "espressosyrup": [
+   "og_cafe_in"
+  ],
+  "v55": [
+   "og_cafe_in"
+  ],
+  "creamshot": [
+   "og_cafe_in"
+  ],
+  "v56": [
+   "og_cafe_in"
+  ],
+  "doubleshot": [
+   "og_cafe_in"
+  ],
+  "customcoffee": [
+   "og_cafe_in",
+   "rtwep"
+  ],
+  "milkbeige": [
+   "og_cafe_in"
+  ],
+  "maplebeige": [
+   "og_cafe_in"
+  ],
+  "mochaburn": [
+   "og_cafe_in"
+  ],
+  "vanillacaramel": [
+   "og_caramel_glaze"
+  ],
+  "creamcaramel": [
+   "og_caramel_glaze"
+  ],
+  "plumcaramel": [
+   "og_caramel_glaze"
+  ],
+  "berrycaramel": [
+   "og_caramel_glaze"
+  ],
+  "toffeecaramel": [
+   "og_caramel_glaze"
+  ],
+  "apricotplop": [
+   "og_milky_juicy"
+  ],
+  "strawberryplop": [
+   "og_milky_juicy"
+  ],
+  "cherryplop": [
+   "og_milky_juicy"
+  ],
+  "peanutsyrup": [
+   "og_nuts_syrup"
+  ],
+  "walnutsyrup": [
+   "og_nuts_syrup"
+  ],
+  "jujubesyrup": [
+   "og_nuts_syrup"
+  ],
+  "nudeblush": [
+   "rtwep_nude",
+   "rtwep"
+  ],
+  "moodblush": [
+   "rtwep_nude",
+   "rtwep"
+  ],
+  "warmbeige": [
+   "rtwep_respect",
+   "rtwep"
+  ],
+  "coolgray": [
+   "rtwep_respect",
+   "rtwep"
+  ],
+  "matteblack": [
+   "ser_never_die",
+   "ndbe"
+  ],
+  "mattebrown": [
+   "ser_never_die",
+   "ndbe"
+  ],
+  "powerblack": [
+   "ser_never_die",
+   "ndm"
+  ],
+  "powerbrown": [
+   "ser_never_die",
+   "ndm"
+  ],
+  "blackfit": [
+   "ser_never_die",
+   "ndms"
+  ],
+  "brownfit": [
+   "ser_never_die",
+   "ndms"
+  ],
+  "rosefit": [
+   "ser_never_die",
+   "ndms"
+  ],
+  "nudybeige": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudysalmon": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudypeach": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudypink": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudyfig": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudyrosy": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudytoffee": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nucharcoal": [
+   "ser_nudy",
+   "nse"
+  ],
+  "numocha": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nunutty": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nuoat": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nurose": [
+   "ser_nudy",
+   "nse"
+  ],
+  "numauve": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nupeach": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nuvanilla": [
+   "ser_nudy",
+   "nse"
+  ],
+  "volumewhite": [
+   "aeg"
+  ],
+  "volumebeige": [
+   "aeg"
+  ],
+  "volumepeach": [
+   "aeg"
+  ],
+  "blushpink": [
+   "aeg"
+  ],
+  "blushsalmon": [
+   "aeg"
+  ],
+  "shadowginger": [
+   "aeg"
+  ],
+  "shadowrose": [
+   "aeg"
+  ],
+  "downypink": [
+   "dc"
+  ],
+  "downypeach": [
+   "dc"
+  ],
+  "downyapricot": [
+   "dc"
+  ],
+  "downylavender": [
+   "dc"
+  ],
+  "downycoral": [
+   "dc"
+  ],
+  "purebalm": [
+   "ecpb"
+  ],
+  "gracebalm": [
+   "ecpb"
+  ],
+  "moodybalm": [
+   "ecpb"
+  ],
+  "innocentbalm": [
+   "ecpb"
+  ],
+  "mysticbalm": [
+   "ecpb"
+  ],
+  "freshbalm": [
+   "ecpb"
+  ],
+  "softbalm": [
+   "ecpb"
+  ],
+  "purewhite": [
+   "epp"
+  ],
+  "coolblue": [
+   "epp"
+  ],
+  "blossompink": [
+   "epp"
+  ],
+  "lavenderpurple": [
+   "epp"
+  ],
+  "rosy": [
+   "gt"
+  ],
+  "chai": [
+   "gt"
+  ],
+  "vintage": [
+   "gt"
+  ],
+  "mauve": [
+   "gt"
+  ],
+  "cinnamon": [
+   "gt"
+  ],
+  "vinchaud": [
+   "gt"
+  ],
+  "nudy": [
+   "gt"
+  ],
+  "coco": [
+   "gt"
+  ],
+  "maroon": [
+   "gt"
+  ],
+  "blush": [
+   "gt"
+  ],
+  "chilling": [
+   "gt"
+  ],
+  "dreamy": [
+   "gt"
+  ],
+  "cozy": [
+   "gt"
+  ],
+  "noir": [
+   "lage"
+  ],
+  "jazz": [
+   "lage"
+  ],
+  "rosebrown": [
+   "lage"
+  ],
+  "mellowbrown": [
+   "lage"
+  ],
+  "soulbrown": [
+   "lage"
+  ],
+  "chocomousse": [
+   "lage"
+  ],
+  "roseburn": [
+   "lage"
+  ],
+  "angel": [
+   "lage"
+  ],
+  "rosegold": [
+   "lage"
+  ],
+  "weddingpeach": [
+   "lage"
+  ],
+  "linenbeige": [
+   "lage"
+  ],
+  "creambeige": [
+   "lage"
+  ],
+  "peanutbeige": [
+   "lage"
+  ],
+  "almondbeige": [
+   "lage"
+  ],
+  "salmonbeige": [
+   "lage"
+  ],
+  "s1": [
+   "lages"
+  ],
+  "noirs": [
+   "lages"
+  ],
+  "s2": [
+   "lages"
+  ],
+  "jazzs": [
+   "lages"
+  ],
+  "s3": [
+   "lages"
+  ],
+  "mutebrowns": [
+   "lages"
+  ],
+  "s4": [
+   "lages"
+  ],
+  "chocolatbonbons": [
+   "lages"
+  ],
+  "s5": [
+   "lages"
+  ],
+  "soulbrowns": [
+   "lages"
+  ],
+  "cafeaulait": [
+   "lcpe"
+  ],
+  "sheabutter": [
+   "lob"
+  ],
+  "butteressence": [
+   "loe"
+  ],
+  "roseessence": [
+   "loe"
+  ],
+  "sharpenblack": [
+   "lpe"
+  ],
+  "sharpenbrown": [
+   "lpe"
+  ],
+  "chocobrown": [
+   "lpe"
+  ],
+  "cherrymilk": [
+   "lpp"
+  ],
+  "bananamilk": [
+   "lpp"
+  ],
+  "peachmilk": [
+   "lpp"
+  ],
+  "luckynude": [
+   "lst"
+  ],
+  "luckypink": [
+   "lst"
+  ],
+  "luckypeach": [
+   "lst"
+  ],
+  "luckymauve": [
+   "lst"
+  ],
+  "luckyplum": [
+   "lst"
+  ],
+  "luckyrosy": [
+   "lst"
+  ],
+  "luckynuts": [
+   "lst"
+  ],
+  "luckyfig": [
+   "lst"
+  ],
+  "v01": [
+   "lvt"
+  ],
+  "v02": [
+   "lvt"
+  ],
+  "v03": [
+   "lvt"
+  ],
+  "extrared": [
+   "lvt"
+  ],
+  "v04": [
+   "lvt"
+  ],
+  "v05": [
+   "lvt"
+  ],
+  "extraforce": [
+   "lvt"
+  ],
+  "v11": [
+   "lvt"
+  ],
+  "calmboss": [
+   "lvt"
+  ],
+  "v12": [
+   "lvt"
+  ],
+  "v13": [
+   "lvt"
+  ],
+  "seriousboss": [
+   "lvt"
+  ],
+  "v14": [
+   "lvt"
+  ],
+  "v16": [
+   "lvt"
+  ],
+  "moregraceful": [
+   "lvt"
+  ],
+  "v17": [
+   "lvt"
+  ],
+  "morepleasant": [
+   "lvt"
+  ],
+  "v18": [
+   "lvt"
+  ],
+  "morecheerful": [
+   "lvt"
+  ],
+  "v21": [
+   "lvt"
+  ],
+  "realnote": [
+   "lvt"
+  ],
+  "v23": [
+   "lvt"
+  ],
+  "v24": [
+   "lvt"
+  ],
+  "v25": [
+   "lvt"
+  ],
+  "v36": [
+   "lvt"
+  ],
+  "feigncool": [
+   "lvt"
+  ],
+  "v39": [
+   "lvt"
+  ],
+  "v40": [
+   "lvt"
+  ],
+  "summerrose": [
+   "lvt"
+  ],
+  "v41": [
+   "lvt"
+  ],
+  "summerberry": [
+   "lvt"
+  ],
+  "v42": [
+   "lvt"
+  ],
+  "sogoodfig": [
+   "lvt"
+  ],
+  "v43": [
+   "lvt"
+  ],
+  "sogoodplum": [
+   "lvt"
+  ],
+  "v52": [
+   "lvt"
+  ],
+  "chocolife": [
+   "lvt"
+  ],
+  "v53": [
+   "lvt"
+  ],
+  "summermellow": [
+   "lvt"
+  ],
+  "v54": [
+   "lvt"
+  ],
+  "summerblush": [
+   "lvt"
+  ],
+  "peachsyrup": [
+   "og"
+  ],
+  "figsyrup": [
+   "og"
+  ],
+  "grapesyrup": [
+   "og"
+  ],
+  "cherrysyrup": [
+   "og"
+  ],
+  "grapefruitsyrup": [
+   "og"
+  ],
+  "applesyrup": [
+   "og"
+  ],
+  "originalglaze": [
+   "ogs"
+  ],
+  "candyglaze": [
+   "ogs"
+  ],
+  "grapeglaze": [
+   "ogs"
+  ],
+  "figglaze": [
+   "ogs"
+  ],
+  "caramelglaze": [
+   "ogs"
+  ],
+  "chocoglaze": [
+   "ogs"
+  ],
+  "honeyglaze": [
+   "ogs"
+  ]
+ },
+ "alias_lookup": {
+  "chaltteokblush": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "cbchaltteok": [
+   "cb_chaltteok"
+  ],
+  "chaltteokblushlaunching": [
+   "cb_chaltteok"
+  ],
+  "chaltteokblushcomingsoon": [
+   "cb_chaltteok"
+  ],
+  "comingsoonchaltteok": [
+   "cb_chaltteok"
+  ],
+  "mobanchinhthuc": [
+   "cb_chaltteok"
+  ],
+  "mobanchaltteokblush": [
+   "cb_chaltteok"
+  ],
+  "ramatchaltteokblush": [
+   "cb_chaltteok"
+  ],
+  "chaltteoklaunch": [
+   "cb_chaltteok"
+  ],
+  "bnlaunching": [
+   "cb_chaltteok"
+  ],
+  "skulaunching": [
+   "cb_chaltteok"
+  ],
+  "pinkpouch": [
+   "cb_chaltteok",
+   "lvlt_black"
+  ],
+  "mua1tang1chaltteok": [
+   "cb_chaltteok"
+  ],
+  "b1g1pouch": [
+   "cb_chaltteok"
+  ],
+  "mahongbanhnepmoi": [
+   "cb_chaltteok"
+  ],
+  "milkchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "tangerinechaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "strawberrychaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "peachchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "chestnutchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "figchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "meoruchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "redbeanchaltteok": [
+   "cb_chaltteok",
+   "cb"
+  ],
+  "classyedition": [
+   "dc_classy"
+  ],
+  "dcclassy": [
+   "dc_classy"
+  ],
+  "classy": [
+   "dc_classy"
+  ],
+  "downycheekclassy": [
+   "dc_classy"
+  ],
+  "downycheekclassyedition": [
+   "dc_classy"
+  ],
+  "06downyfig": [
+   "dc_classy"
+  ],
+  "downyfig": [
+   "dc_classy"
+  ],
+  "fig": [
+   "dc_classy",
+   "gt_global"
+  ],
+  "makemsung": [
+   "dc_classy"
+  ],
+  "hongbeigedat": [
+   "dc_classy"
+  ],
+  "sungtim": [
+   "dc_classy"
+  ],
+  "다우니피그": [
+   "dc_classy"
+  ],
+  "rtwdownycheek06": [
+   "dc_classy"
+  ],
+  "aiedition": [
+   "ed_ai",
+   "lcs"
+  ],
+  "edai": [
+   "ed_ai"
+  ],
+  "bbiaaiedition": [
+   "ed_ai"
+  ],
+  "aied": [
+   "ed_ai"
+  ],
+  "phienbanai": [
+   "ed_ai"
+  ],
+  "bstai": [
+   "ed_ai"
+  ],
+  "삐아ai에디션": [
+   "ed_ai"
+  ],
+  "ai에디션": [
+   "ed_ai"
+  ],
+  "aifilter": [
+   "ed_ai"
+  ],
+  "aidualstick": [
+   "ed_ai",
+   "lcs"
+  ],
+  "itfeelslikeitsoriginallymine": [
+   "ed_ai"
+  ],
+  "asifitscorrectedwithanaifilter": [
+   "ed_ai"
+  ],
+  "lastcontourstick": [
+   "ed_ai",
+   "lcs"
+  ],
+  "lastcontourstickaiedition": [
+   "ed_ai"
+  ],
+  "buttaokhoivabatsang": [
+   "ed_ai",
+   "lcs"
+  ],
+  "buttaokhoi2dau": [
+   "ed_ai",
+   "lcs"
+  ],
+  "01warmdetail": [
+   "ed_ai",
+   "lcs"
+  ],
+  "warmdetail": [
+   "ed_ai",
+   "lcs"
+  ],
+  "02cooldetail": [
+   "ed_ai",
+   "lcs"
+  ],
+  "cooldetail": [
+   "ed_ai",
+   "lcs"
+  ],
+  "lastautogeleyeliner18": [
+   "ed_ai"
+  ],
+  "18moonshower": [
+   "ed_ai"
+  ],
+  "moonshower": [
+   "ed_ai"
+  ],
+  "lastautogeleyeliner19": [
+   "ed_ai"
+  ],
+  "19gingerburn": [
+   "ed_ai"
+  ],
+  "gingerburn": [
+   "ed_ai"
+  ],
+  "lastautogeleyeliner20": [
+   "ed_ai"
+  ],
+  "20mauveburn": [
+   "ed_ai"
+  ],
+  "mauveburn": [
+   "ed_ai"
+  ],
+  "kematdanggelaiedition": [
+   "ed_ai"
+  ],
+  "lcs01": [
+   "ed_ai"
+  ],
+  "lcs02": [
+   "ed_ai"
+  ],
+  "lage18": [
+   "ed_ai"
+  ],
+  "lage19": [
+   "ed_ai"
+  ],
+  "lage20": [
+   "ed_ai"
+  ],
+  "contourstickai": [
+   "ed_ai"
+  ],
+  "countourstick": [
+   "ed_ai"
+  ],
+  "apricotedition": [
+   "ed_apricot"
+  ],
+  "edapricot": [
+   "ed_apricot"
+  ],
+  "bbiaapricotedition": [
+   "ed_apricot"
+  ],
+  "bbiaapricot": [
+   "ed_apricot"
+  ],
+  "apricotcollection": [
+   "ed_apricot"
+  ],
+  "apricotediton": [
+   "ed_apricot"
+  ],
+  "aprincotedition": [
+   "ed_apricot"
+  ],
+  "apricoted": [
+   "ed_apricot"
+  ],
+  "살구에디션": [
+   "ed_apricot"
+  ],
+  "삐아살구에디션": [
+   "ed_apricot"
+  ],
+  "phienbanquamo": [
+   "ed_apricot"
+  ],
+  "phienbanapricot": [
+   "ed_apricot"
+  ],
+  "bstquamo": [
+   "ed_apricot"
+  ],
+  "quamo": [
+   "ed_apricot"
+  ],
+  "maumo": [
+   "ed_apricot"
+  ],
+  "bbiareadytoweareyepalette": [
+   "ed_apricot",
+   "ed_cool_nude",
+   "ed_flower_market",
+   "rtwep"
+  ],
+  "readytoweareyepalette": [
+   "ed_apricot",
+   "ed_cool_nude",
+   "ed_flower_market",
+   "rtwep"
+  ],
+  "rtweyepalette": [
+   "ed_apricot",
+   "ed_cool_nude",
+   "ed_flower_market",
+   "rtwep"
+  ],
+  "bangmatbbiareadytowear": [
+   "ed_apricot",
+   "ed_cool_nude",
+   "ed_flower_market"
+  ],
+  "bangphanmatbbia": [
+   "ed_apricot",
+   "ed_cool_nude",
+   "ed_flower_market"
+  ],
+  "bbiareadytowearwaterlipstick": [
+   "ed_apricot",
+   "ed_cool_nude",
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "readytowearwaterlipstick": [
+   "ed_apricot",
+   "ed_cool_nude",
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "rtwwaterlipstick": [
+   "ed_apricot",
+   "ed_cool_nude",
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "sonthoibbiareadytowear": [
+   "ed_apricot",
+   "ed_cool_nude",
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "05apricotblush": [
+   "ed_apricot"
+  ],
+  "apricotblush": [
+   "ed_apricot",
+   "rtwep"
+  ],
+  "살구블러쉬": [
+   "ed_apricot"
+  ],
+  "05살구블러쉬": [
+   "ed_apricot"
+  ],
+  "04wetapricot": [
+   "ed_apricot"
+  ],
+  "wetapricot": [
+   "ed_apricot",
+   "rtwl"
+  ],
+  "wetaprikot": [
+   "ed_apricot"
+  ],
+  "웻애프리콧": [
+   "ed_apricot"
+  ],
+  "rtwep05": [
+   "ed_apricot"
+  ],
+  "rtwl04": [
+   "ed_apricot"
+  ],
+  "freshapricot": [
+   "ed_apricot"
+  ],
+  "apricottea": [
+   "ed_apricot"
+  ],
+  "apricotcolor": [
+   "ed_apricot"
+  ],
+  "driedapricot": [
+   "ed_apricot"
+  ],
+  "apricotflower": [
+   "ed_apricot"
+  ],
+  "apricotseeds": [
+   "ed_apricot"
+  ],
+  "chocoedition": [
+   "ed_choco"
+  ],
+  "edchoco": [
+   "ed_choco"
+  ],
+  "choco": [
+   "ed_choco"
+  ],
+  "chocolateedition": [
+   "ed_choco"
+  ],
+  "chocoedtion": [
+   "ed_choco"
+  ],
+  "bbiachoco": [
+   "ed_choco"
+  ],
+  "bbiachocoedition": [
+   "ed_choco"
+  ],
+  "phienbanchoco": [
+   "ed_choco"
+  ],
+  "phienbansocola": [
+   "ed_choco"
+  ],
+  "bosuutapchoco": [
+   "ed_choco"
+  ],
+  "tongchoco": [
+   "ed_choco"
+  ],
+  "nauchoco": [
+   "ed_choco"
+  ],
+  "socola": [
+   "ed_choco"
+  ],
+  "chocolate": [
+   "ed_choco"
+  ],
+  "lasteyepalette01chocovillage": [
+   "ed_choco"
+  ],
+  "01chocovillage": [
+   "ed_choco"
+  ],
+  "chocovillage": [
+   "ed_choco",
+   "lep"
+  ],
+  "glowtint19choco": [
+   "ed_choco"
+  ],
+  "19choco": [
+   "ed_choco"
+  ],
+  "chocobottle": [
+   "ed_choco"
+  ],
+  "19chocobottle": [
+   "ed_choco"
+  ],
+  "readytoweardownycheek10downychoco": [
+   "ed_choco"
+  ],
+  "10downychoco": [
+   "ed_choco"
+  ],
+  "downychoco": [
+   "ed_choco"
+  ],
+  "10choco": [
+   "ed_choco"
+  ],
+  "bangmaumat": [
+   "ed_choco",
+   "ed_watercolor"
+  ],
+  "sontintbong": [
+   "ed_choco",
+   "ed_mlbb",
+   "ed_watercolor"
+  ],
+  "mahongkem": [
+   "ed_choco",
+   "ed_watercolor"
+  ],
+  "sacnauhongsocolangotngao": [
+   "ed_choco"
+  ],
+  "nausuadiudang": [
+   "ed_choco"
+  ],
+  "hongbetram": [
+   "ed_choco"
+  ],
+  "muterosebeige": [
+   "ed_choco"
+  ],
+  "coolnudeedition": [
+   "ed_cool_nude"
+  ],
+  "edcoolnude": [
+   "ed_cool_nude"
+  ],
+  "coolnude": [
+   "ed_cool_nude"
+  ],
+  "bbiacoolnude": [
+   "ed_cool_nude"
+  ],
+  "bbiacoolnudeedition": [
+   "ed_cool_nude"
+  ],
+  "coolnudecollection": [
+   "ed_cool_nude"
+  ],
+  "coolnued": [
+   "ed_cool_nude"
+  ],
+  "coolnudeedtion": [
+   "ed_cool_nude"
+  ],
+  "coolnudeediton": [
+   "ed_cool_nude"
+  ],
+  "koolnude": [
+   "ed_cool_nude"
+  ],
+  "쿨누드에디션": [
+   "ed_cool_nude"
+  ],
+  "쿨누드": [
+   "ed_cool_nude"
+  ],
+  "먼지나방에디션": [
+   "ed_cool_nude"
+  ],
+  "삐아먼지나방": [
+   "ed_cool_nude"
+  ],
+  "삐아x먼지나방": [
+   "ed_cool_nude"
+  ],
+  "먼지나방": [
+   "ed_cool_nude"
+  ],
+  "munjinabang": [
+   "ed_cool_nude"
+  ],
+  "munjinabangedition": [
+   "ed_cool_nude"
+  ],
+  "bbiaxmunjinabang": [
+   "ed_cool_nude"
+  ],
+  "phienbancoolnude": [
+   "ed_cool_nude"
+  ],
+  "bstcoolnude": [
+   "ed_cool_nude"
+  ],
+  "nudelanh": [
+   "ed_cool_nude"
+  ],
+  "hongnudelanh": [
+   "ed_cool_nude"
+  ],
+  "tonglanh": [
+   "ed_cool_nude",
+   "ed_mlbb"
+  ],
+  "bbialastautogeleyeliner": [
+   "ed_cool_nude",
+   "lage"
+  ],
+  "lastautogeleyeliner": [
+   "ed_cool_nude",
+   "lage"
+  ],
+  "lage": [
+   "ed_cool_nude",
+   "lage"
+  ],
+  "butkematgelbbia": [
+   "ed_cool_nude"
+  ],
+  "chikematbbia": [
+   "ed_cool_nude"
+  ],
+  "autogeleyeliner": [
+   "ed_cool_nude",
+   "lage"
+  ],
+  "06coolstandard": [
+   "ed_cool_nude",
+   "rtwep"
+  ],
+  "coolstandard": [
+   "ed_cool_nude",
+   "rtwep"
+  ],
+  "쿨스탠다드": [
+   "ed_cool_nude"
+  ],
+  "06쿨스탠다드": [
+   "ed_cool_nude"
+  ],
+  "05wetplum": [
+   "ed_cool_nude",
+   "rtwl"
+  ],
+  "wetplum": [
+   "ed_cool_nude",
+   "rtwl"
+  ],
+  "웻플럼": [
+   "ed_cool_nude"
+  ],
+  "16coolbeige": [
+   "ed_cool_nude"
+  ],
+  "coolbeige": [
+   "ed_cool_nude"
+  ],
+  "쿨베이지": [
+   "ed_cool_nude"
+  ],
+  "17pinkquartz": [
+   "ed_cool_nude"
+  ],
+  "pinkquartz": [
+   "ed_cool_nude"
+  ],
+  "핑크쿼츠": [
+   "ed_cool_nude"
+  ],
+  "pinkquarts": [
+   "ed_cool_nude"
+  ],
+  "rtwep06": [
+   "ed_cool_nude"
+  ],
+  "rtwl05": [
+   "ed_cool_nude"
+  ],
+  "lage16": [
+   "ed_cool_nude"
+  ],
+  "lage17": [
+   "ed_cool_nude"
+  ],
+  "vanilla": [
+   "ed_cool_nude",
+   "og_cafe_in",
+   "lep"
+  ],
+  "lilac": [
+   "ed_cool_nude"
+  ],
+  "rosehip": [
+   "ed_cool_nude"
+  ],
+  "mauvish": [
+   "ed_cool_nude"
+  ],
+  "shellpeach": [
+   "ed_cool_nude"
+  ],
+  "hazel": [
+   "ed_cool_nude"
+  ],
+  "eauedition": [
+   "ed_eau",
+   "egc",
+   "emc",
+   "esc"
+  ],
+  "edeau": [
+   "ed_eau"
+  ],
+  "bbiaeauedition": [
+   "ed_eau"
+  ],
+  "bosuutapeau": [
+   "ed_eau"
+  ],
+  "bsteau": [
+   "ed_eau"
+  ],
+  "dongeau": [
+   "ed_eau"
+  ],
+  "eauline": [
+   "ed_eau"
+  ],
+  "eaufamily": [
+   "ed_eau"
+  ],
+  "bbiaeau": [
+   "ed_eau"
+  ],
+  "eaucushion": [
+   "ed_eau"
+  ],
+  "eauglowcushion": [
+   "ed_eau",
+   "egc"
+  ],
+  "eauglowcushionmini": [
+   "ed_eau",
+   "egcm"
+  ],
+  "eaumattecushion": [
+   "ed_eau",
+   "emc"
+  ],
+  "eaustayconcealer": [
+   "ed_eau",
+   "esc"
+  ],
+  "오에디션": [
+   "ed_eau"
+  ],
+  "purenessfoundinthewater": [
+   "ed_eau"
+  ],
+  "fair": [
+   "ed_eau",
+   "egc",
+   "egcm",
+   "emc",
+   "esc"
+  ],
+  "light": [
+   "ed_eau",
+   "egc",
+   "egcm",
+   "emc",
+   "esc"
+  ],
+  "natural": [
+   "ed_eau",
+   "egc",
+   "egcm",
+   "emc",
+   "esc"
+  ],
+  "milk": [
+   "ed_eau",
+   "esc"
+  ],
+  "porcelain": [
+   "ed_eau",
+   "rtwep_respect",
+   "esc"
+  ],
+  "beige": [
+   "ed_eau",
+   "esc"
+  ],
+  "flowermarketedition": [
+   "ed_flower_market"
+  ],
+  "edflowermarket": [
+   "ed_flower_market"
+  ],
+  "flowermarket": [
+   "ed_flower_market"
+  ],
+  "bbiaflowermarket": [
+   "ed_flower_market"
+  ],
+  "bbiaflowermarketedition": [
+   "ed_flower_market"
+  ],
+  "flowermarketcollection": [
+   "ed_flower_market"
+  ],
+  "flowermaket": [
+   "ed_flower_market"
+  ],
+  "flowermarkets": [
+   "ed_flower_market"
+  ],
+  "flowermarketedtion": [
+   "ed_flower_market"
+  ],
+  "fmedition": [
+   "ed_flower_market"
+  ],
+  "플라워마켓": [
+   "ed_flower_market"
+  ],
+  "플라워마켓에디션": [
+   "ed_flower_market"
+  ],
+  "삐아플라워마켓": [
+   "ed_flower_market"
+  ],
+  "꽃시장에디션": [
+   "ed_flower_market"
+  ],
+  "phienbanflowermarket": [
+   "ed_flower_market"
+  ],
+  "bosuutapflowermarket": [
+   "ed_flower_market"
+  ],
+  "chohoa": [
+   "ed_flower_market"
+  ],
+  "bstchohoa": [
+   "ed_flower_market"
+  ],
+  "phienbanchohoa": [
+   "ed_flower_market"
+  ],
+  "sonbbiawaterlipstick": [
+   "ed_flower_market"
+  ],
+  "03dryflower": [
+   "ed_flower_market",
+   "rtwep"
+  ],
+  "dryflower": [
+   "ed_flower_market",
+   "rtwep"
+  ],
+  "드라이플라워": [
+   "ed_flower_market"
+  ],
+  "03드라이플라워": [
+   "ed_flower_market"
+  ],
+  "hoakho": [
+   "ed_flower_market"
+  ],
+  "04vintageflower": [
+   "ed_flower_market",
+   "rtwep"
+  ],
+  "vintageflower": [
+   "ed_flower_market",
+   "rtwep"
+  ],
+  "빈티지플라워": [
+   "ed_flower_market"
+  ],
+  "04빈티지플라워": [
+   "ed_flower_market"
+  ],
+  "01wetmandarine": [
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "wetmandarine": [
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "wetmandarin": [
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "웻만다린": [
+   "ed_flower_market"
+  ],
+  "02wetrose": [
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "wetrose": [
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "웻로즈": [
+   "ed_flower_market"
+  ],
+  "03wetcamellia": [
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "wetcamellia": [
+   "ed_flower_market",
+   "rtwl"
+  ],
+  "wetcamelia": [
+   "ed_flower_market"
+  ],
+  "웻카멜리아": [
+   "ed_flower_market"
+  ],
+  "rtwep03": [
+   "ed_flower_market"
+  ],
+  "rtwep04": [
+   "ed_flower_market"
+  ],
+  "rtwl01": [
+   "ed_flower_market"
+  ],
+  "rtwl02": [
+   "ed_flower_market"
+  ],
+  "rtwl03": [
+   "ed_flower_market"
+  ],
+  "veil": [
+   "ed_flower_market"
+  ],
+  "crush": [
+   "ed_flower_market"
+  ],
+  "muhly": [
+   "ed_flower_market"
+  ],
+  "brick": [
+   "ed_flower_market"
+  ],
+  "blossom": [
+   "ed_flower_market"
+  ],
+  "woody": [
+   "ed_flower_market"
+  ],
+  "petal": [
+   "ed_flower_market",
+   "ed_watercolor"
+  ],
+  "bouquet": [
+   "ed_flower_market"
+  ],
+  "posy": [
+   "ed_flower_market"
+  ],
+  "maroon": [
+   "ed_flower_market",
+   "gt"
+  ],
+  "antique": [
+   "ed_flower_market"
+  ],
+  "rick": [
+   "ed_flower_market"
+  ],
+  "heartingedition": [
+   "ed_hearting"
+  ],
+  "edhearting": [
+   "ed_hearting"
+  ],
+  "bbiaheartingedition": [
+   "ed_hearting"
+  ],
+  "hearting": [
+   "ed_hearting"
+  ],
+  "heartingediiton": [
+   "ed_hearting"
+  ],
+  "heartingediitonn": [
+   "ed_hearting"
+  ],
+  "hearttingedition": [
+   "ed_hearting"
+  ],
+  "hearingedition": [
+   "ed_hearting"
+  ],
+  "핫팅에디션": [
+   "ed_hearting"
+  ],
+  "bsthearting": [
+   "ed_hearting"
+  ],
+  "phienbanhearting": [
+   "ed_hearting"
+  ],
+  "phienbangioihan2024": [
+   "ed_hearting"
+  ],
+  "24ss": [
+   "ed_hearting"
+  ],
+  "rosyhearting": [
+   "ed_hearting"
+  ],
+  "rosy": [
+   "ed_hearting",
+   "gt"
+  ],
+  "heartcatcher": [
+   "ed_hearting"
+  ],
+  "fluttercatcher": [
+   "ed_hearting"
+  ],
+  "lovecomeslikemagic": [
+   "ed_hearting"
+  ],
+  "fullofheartthrobbing": [
+   "ed_hearting"
+  ],
+  "hearttinting": [
+   "ed_hearting"
+  ],
+  "heartingmirror": [
+   "ed_hearting"
+  ],
+  "guonghearting": [
+   "ed_hearting"
+  ],
+  "heartingsticker": [
+   "ed_hearting"
+  ],
+  "stickerhearting": [
+   "ed_hearting"
+  ],
+  "bbiaheartmirror": [
+   "ed_hearting"
+  ],
+  "heartcheek": [
+   "ed_hearting"
+  ],
+  "heartblusher": [
+   "ed_hearting"
+  ],
+  "essentialeyepalette03": [
+   "ed_hearting"
+  ],
+  "03yourhearting": [
+   "ed_hearting"
+  ],
+  "yourhearting": [
+   "ed_hearting",
+   "eep"
+  ],
+  "bangphanmat10ohearting": [
+   "ed_hearting"
+  ],
+  "overglazestick08": [
+   "ed_hearting"
+  ],
+  "08berryglaze": [
+   "ed_hearting"
+  ],
+  "berryglaze": [
+   "ed_hearting"
+  ],
+  "overglazestick09": [
+   "ed_hearting"
+  ],
+  "09lycheeglaze": [
+   "ed_hearting"
+  ],
+  "lycheeglaze": [
+   "ed_hearting"
+  ],
+  "sonbutduongbonghearting": [
+   "ed_hearting"
+  ],
+  "readytoweardownycheek07": [
+   "ed_hearting"
+  ],
+  "07downyangel": [
+   "ed_hearting"
+  ],
+  "downyangel": [
+   "ed_hearting"
+  ],
+  "readytoweardownycheek08": [
+   "ed_hearting"
+  ],
+  "08downyrosy": [
+   "ed_hearting"
+  ],
+  "downyrosy": [
+   "ed_hearting"
+  ],
+  "mahongkemhearting": [
+   "ed_hearting"
+  ],
+  "downycheekhearting": [
+   "ed_hearting"
+  ],
+  "rtwdownycheekhearting": [
+   "ed_hearting"
+  ],
+  "eep03": [
+   "ed_hearting"
+  ],
+  "ogs08": [
+   "ed_hearting"
+  ],
+  "ogs09": [
+   "ed_hearting"
+  ],
+  "dc07": [
+   "ed_hearting"
+  ],
+  "dc08": [
+   "ed_hearting"
+  ],
+  "mlbbedition": [
+   "ed_mlbb"
+  ],
+  "edmlbb": [
+   "ed_mlbb"
+  ],
+  "mlbb": [
+   "ed_mlbb"
+  ],
+  "mylipsbutbetter": [
+   "ed_mlbb"
+  ],
+  "mlbbedtion": [
+   "ed_mlbb"
+  ],
+  "bbiamlbb": [
+   "ed_mlbb"
+  ],
+  "bbiamlbbedition": [
+   "ed_mlbb"
+  ],
+  "phienbanmlbb": [
+   "ed_mlbb"
+  ],
+  "sonmlbb": [
+   "ed_mlbb"
+  ],
+  "mausonmlbb": [
+   "ed_mlbb"
+  ],
+  "mlbbcuatoi": [
+   "ed_mlbb"
+  ],
+  "mlbbhoanhao": [
+   "ed_mlbb"
+  ],
+  "tongdacanhan": [
+   "ed_mlbb"
+  ],
+  "sontheomua": [
+   "ed_mlbb"
+  ],
+  "4mua": [
+   "ed_mlbb"
+  ],
+  "springsummerautumnwinter": [
+   "ed_mlbb",
+   "rtwep"
+  ],
+  "mlbb벨벳": [
+   "ed_mlbb"
+  ],
+  "glowtintmlbb": [
+   "ed_mlbb"
+  ],
+  "glowtintmlbbedition": [
+   "ed_mlbb"
+  ],
+  "lastvelvettintmlbb": [
+   "ed_mlbb"
+  ],
+  "lastvelvettintmlbbedition": [
+   "ed_mlbb"
+  ],
+  "glowvelvet": [
+   "ed_mlbb"
+  ],
+  "colorchart": [
+   "ed_mlbb",
+   "lpe",
+   "rtwep"
+  ],
+  "colormatch": [
+   "ed_mlbb"
+  ],
+  "tongam": [
+   "ed_mlbb"
+  ],
+  "glowtint14daily": [
+   "ed_mlbb"
+  ],
+  "14daily": [
+   "ed_mlbb"
+  ],
+  "daily": [
+   "ed_mlbb"
+  ],
+  "dailybottle": [
+   "ed_mlbb"
+  ],
+  "glowtint15spring": [
+   "ed_mlbb"
+  ],
+  "15spring": [
+   "ed_mlbb"
+  ],
+  "spring": [
+   "ed_mlbb"
+  ],
+  "springbottle": [
+   "ed_mlbb"
+  ],
+  "glowtint16summer": [
+   "ed_mlbb"
+  ],
+  "16summer": [
+   "ed_mlbb"
+  ],
+  "summer": [
+   "ed_mlbb"
+  ],
+  "summerbottle": [
+   "ed_mlbb"
+  ],
+  "glowtint17autumn": [
+   "ed_mlbb"
+  ],
+  "17autumn": [
+   "ed_mlbb"
+  ],
+  "autumn": [
+   "ed_mlbb"
+  ],
+  "autumnbottle": [
+   "ed_mlbb"
+  ],
+  "glowtint18winter": [
+   "ed_mlbb"
+  ],
+  "18winter": [
+   "ed_mlbb"
+  ],
+  "winter": [
+   "ed_mlbb"
+  ],
+  "winterbottle": [
+   "ed_mlbb"
+  ],
+  "lastvelvettintv47sweetlife": [
+   "ed_mlbb"
+  ],
+  "v47": [
+   "ed_mlbb"
+  ],
+  "v47sweetlife": [
+   "ed_mlbb"
+  ],
+  "sweetlife": [
+   "ed_mlbb"
+  ],
+  "lastvelvettintv48joyfullife": [
+   "ed_mlbb"
+  ],
+  "v48": [
+   "ed_mlbb"
+  ],
+  "v48joyfullife": [
+   "ed_mlbb"
+  ],
+  "joyfullife": [
+   "ed_mlbb"
+  ],
+  "lastvelvettintv49rosylife": [
+   "ed_mlbb"
+  ],
+  "v49": [
+   "ed_mlbb"
+  ],
+  "v49rosylife": [
+   "ed_mlbb"
+  ],
+  "rosylife": [
+   "ed_mlbb"
+  ],
+  "lastvelvettintv50lonelylife": [
+   "ed_mlbb"
+  ],
+  "v50": [
+   "ed_mlbb"
+  ],
+  "v50lonelylife": [
+   "ed_mlbb"
+  ],
+  "lonelylife": [
+   "ed_mlbb"
+  ],
+  "lastvelvettintv51purplelife": [
+   "ed_mlbb"
+  ],
+  "v51": [
+   "ed_mlbb"
+  ],
+  "v51purplelife": [
+   "ed_mlbb"
+  ],
+  "purplelife": [
+   "ed_mlbb"
+  ],
+  "sonkemnhung": [
+   "ed_mlbb"
+  ],
+  "sontintnhung": [
+   "ed_mlbb"
+  ],
+  "honglanhbaby": [
+   "ed_mlbb"
+  ],
+  "bedao": [
+   "ed_mlbb",
+   "ecpb"
+  ],
+  "hong": [
+   "ed_mlbb"
+  ],
+  "naucam": [
+   "ed_mlbb"
+  ],
+  "man": [
+   "ed_mlbb"
+  ],
+  "hongtrungtinh": [
+   "ed_mlbb"
+  ],
+  "nausanho": [
+   "ed_mlbb"
+  ],
+  "hoaman": [
+   "ed_mlbb"
+  ],
+  "bbiataroedition": [
+   "ed_taro"
+  ],
+  "edtaro": [
+   "ed_taro"
+  ],
+  "taroedition": [
+   "ed_taro"
+  ],
+  "taro": [
+   "ed_taro"
+  ],
+  "khoaimon": [
+   "ed_taro"
+  ],
+  "phienbankhoaimon": [
+   "ed_taro"
+  ],
+  "bsttaro": [
+   "ed_taro"
+  ],
+  "phienbantaro": [
+   "ed_taro"
+  ],
+  "mutetaro": [
+   "ed_taro"
+  ],
+  "glazeshine": [
+   "ed_taro"
+  ],
+  "creamcheek": [
+   "ed_taro"
+  ],
+  "tonechanger": [
+   "ed_taro"
+  ],
+  "metallictrendsyndrome": [
+   "ed_taro"
+  ],
+  "타로에디션": [
+   "ed_taro"
+  ],
+  "overglazestick10": [
+   "ed_taro"
+  ],
+  "10taroglaze": [
+   "ed_taro"
+  ],
+  "taroglaze": [
+   "ed_taro"
+  ],
+  "sonbutduongbongtaro": [
+   "ed_taro"
+  ],
+  "readytoweardownycheek09": [
+   "ed_taro"
+  ],
+  "rtwdownycheek09": [
+   "ed_taro"
+  ],
+  "09downytaro": [
+   "ed_taro"
+  ],
+  "downytaro": [
+   "ed_taro"
+  ],
+  "mahongkemtaro": [
+   "ed_taro"
+  ],
+  "downycheektaro": [
+   "ed_taro"
+  ],
+  "ogs10": [
+   "ed_taro"
+  ],
+  "dc09": [
+   "ed_taro"
+  ],
+  "tarroedition": [
+   "ed_taro"
+  ],
+  "taroediiton": [
+   "ed_taro"
+  ],
+  "watercoloredition": [
+   "ed_watercolor"
+  ],
+  "edwatercolor": [
+   "ed_watercolor"
+  ],
+  "watercolor": [
+   "ed_watercolor"
+  ],
+  "watercolouredition": [
+   "ed_watercolor"
+  ],
+  "watercoloredtion": [
+   "ed_watercolor"
+  ],
+  "bbiawatercolor": [
+   "ed_watercolor"
+  ],
+  "bbiawatercoloredition": [
+   "ed_watercolor"
+  ],
+  "phienbanwatercolor": [
+   "ed_watercolor"
+  ],
+  "phienbanmaunuoc": [
+   "ed_watercolor"
+  ],
+  "bosuutapmaunuoc": [
+   "ed_watercolor"
+  ],
+  "trangdiemmaunuoc": [
+   "ed_watercolor"
+  ],
+  "maunuoc": [
+   "ed_watercolor"
+  ],
+  "sacnuoc": [
+   "ed_watercolor"
+  ],
+  "수채화edition": [
+   "ed_watercolor"
+  ],
+  "수채화에디션": [
+   "ed_watercolor"
+  ],
+  "워터컬러에디션": [
+   "ed_watercolor"
+  ],
+  "tosacxuan": [
+   "ed_watercolor"
+  ],
+  "thecolorofbloom": [
+   "ed_watercolor"
+  ],
+  "bloomingmood": [
+   "ed_watercolor"
+  ],
+  "glowingmood": [
+   "ed_watercolor"
+  ],
+  "lookitem": [
+   "ed_watercolor"
+  ],
+  "newcolor": [
+   "ed_watercolor"
+  ],
+  "matmamoi": [
+   "ed_watercolor"
+  ],
+  "glowtint20petal": [
+   "ed_watercolor"
+  ],
+  "20petal": [
+   "ed_watercolor"
+  ],
+  "petalbottle": [
+   "ed_watercolor"
+  ],
+  "페탈보틀": [
+   "ed_watercolor"
+  ],
+  "glowtint21bloom": [
+   "ed_watercolor"
+  ],
+  "21bloom": [
+   "ed_watercolor"
+  ],
+  "bloom": [
+   "ed_watercolor"
+  ],
+  "bloombottle": [
+   "ed_watercolor"
+  ],
+  "블룸보틀": [
+   "ed_watercolor"
+  ],
+  "lasteyepalette04glowingdrawing": [
+   "ed_watercolor"
+  ],
+  "04glowingdrawing": [
+   "ed_watercolor",
+   "lep"
+  ],
+  "glowingdrawing": [
+   "ed_watercolor",
+   "lep"
+  ],
+  "glowdrawing": [
+   "ed_watercolor",
+   "lep"
+  ],
+  "lasteyepalette05bloomingdrawing": [
+   "ed_watercolor"
+  ],
+  "05bloomingdrawing": [
+   "ed_watercolor",
+   "lep"
+  ],
+  "bloomingdrawing": [
+   "ed_watercolor",
+   "lep"
+  ],
+  "lastautogeleyeliner21mutebrown": [
+   "ed_watercolor"
+  ],
+  "21mutebrown": [
+   "ed_watercolor"
+  ],
+  "mutebrown": [
+   "ed_watercolor"
+  ],
+  "22peachpastel": [
+   "ed_watercolor"
+  ],
+  "peachpastel": [
+   "ed_watercolor"
+  ],
+  "23pinkpastel": [
+   "ed_watercolor"
+  ],
+  "pinkpastel": [
+   "ed_watercolor"
+  ],
+  "24rosypastel": [
+   "ed_watercolor"
+  ],
+  "rosypastel": [
+   "ed_watercolor"
+  ],
+  "lastautogeleyelinermini": [
+   "ed_watercolor"
+  ],
+  "m11": [
+   "ed_watercolor"
+  ],
+  "m13": [
+   "ed_watercolor"
+  ],
+  "m22": [
+   "ed_watercolor"
+  ],
+  "m23": [
+   "ed_watercolor"
+  ],
+  "m24": [
+   "ed_watercolor"
+  ],
+  "readytoweardownycheek11downypetal": [
+   "ed_watercolor"
+  ],
+  "11downypetal": [
+   "ed_watercolor"
+  ],
+  "downypetal": [
+   "ed_watercolor"
+  ],
+  "12downybloom": [
+   "ed_watercolor"
+  ],
+  "downybloom": [
+   "ed_watercolor"
+  ],
+  "rtwdownycheek": [
+   "ed_watercolor",
+   "og_apple",
+   "dc"
+  ],
+  "downycheek": [
+   "ed_watercolor",
+   "dc"
+  ],
+  "downeycheek": [
+   "ed_watercolor",
+   "dc"
+  ],
+  "bangphanmat": [
+   "ed_watercolor"
+  ],
+  "kematgel": [
+   "ed_watercolor"
+  ],
+  "chikemat": [
+   "ed_watercolor"
+  ],
+  "hongdao": [
+   "ed_watercolor",
+   "dc"
+  ],
+  "honglanh": [
+   "ed_watercolor"
+  ],
+  "camsanhodaonhe": [
+   "ed_watercolor"
+  ],
+  "hongnhatlanh": [
+   "ed_watercolor"
+  ],
+  "nautro": [
+   "ed_watercolor"
+  ],
+  "camdaopastel": [
+   "ed_watercolor"
+  ],
+  "hongpastel": [
+   "ed_watercolor"
+  ],
+  "hongphot": [
+   "ed_watercolor"
+  ],
+  "ribbonedition": [
+   "eep_ribbon"
+  ],
+  "eepribbon": [
+   "eep_ribbon"
+  ],
+  "ribbon": [
+   "eep_ribbon"
+  ],
+  "bbiaribbonedition": [
+   "eep_ribbon"
+  ],
+  "essentialeyepaletteribbonedition": [
+   "eep_ribbon"
+  ],
+  "bangmatnobbia": [
+   "eep_ribbon"
+  ],
+  "phanmatno": [
+   "eep_ribbon"
+  ],
+  "ribbonpalette": [
+   "eep_ribbon"
+  ],
+  "리본에디션": [
+   "eep_ribbon"
+  ],
+  "yourmauve": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "01yourmauve": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "yourpeach": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "02yourpeach": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "blanc": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "blush": [
+   "eep_ribbon",
+   "gt"
+  ],
+  "ruffle": [
+   "eep_ribbon"
+  ],
+  "suede": [
+   "eep_ribbon"
+  ],
+  "sha": [
+   "eep_ribbon"
+  ],
+  "tulle": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "toeshoes": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "velvet": [
+   "eep_ribbon"
+  ],
+  "pleats": [
+   "eep_ribbon"
+  ],
+  "warmer": [
+   "eep_ribbon"
+  ],
+  "chiffon": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "rose": [
+   "eep_ribbon"
+  ],
+  "frill": [
+   "eep_ribbon"
+  ],
+  "leotard": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "tutu": [
+   "eep_ribbon",
+   "eep"
+  ],
+  "shirring": [
+   "eep_ribbon"
+  ],
+  "flat": [
+   "eep_ribbon"
+  ],
+  "warmup": [
+   "eep_ribbon"
+  ],
+  "jubiler": [
+   "eep_ribbon"
+  ],
+  "french": [
+   "eep_ribbon"
+  ],
+  "globalversion": [
+   "gt_global"
+  ],
+  "gtglobal": [
+   "gt_global"
+  ],
+  "glowtintglobalversion": [
+   "gt_global"
+  ],
+  "bbiaglowtintglobal": [
+   "gt_global"
+  ],
+  "glowtintglobal": [
+   "gt_global"
+  ],
+  "globalver": [
+   "gt_global"
+  ],
+  "banglobal": [
+   "gt_global"
+  ],
+  "natureglow": [
+   "gt_global"
+  ],
+  "newglowtint": [
+   "gt_global",
+   "gt"
+  ],
+  "glowtint5maumoi": [
+   "gt_global"
+  ],
+  "5maumoiglowtint": [
+   "gt_global"
+  ],
+  "glowtinttraicay": [
+   "gt_global"
+  ],
+  "23sweetpomelo": [
+   "gt_global"
+  ],
+  "24mellowlychee": [
+   "gt_global"
+  ],
+  "25mysticplum": [
+   "gt_global"
+  ],
+  "26hazelcoconut": [
+   "gt_global"
+  ],
+  "27dryfig": [
+   "gt_global"
+  ],
+  "sweetpomelo": [
+   "gt_global"
+  ],
+  "mellowlychee": [
+   "gt_global"
+  ],
+  "mysticplum": [
+   "gt_global"
+  ],
+  "hazelcoconut": [
+   "gt_global"
+  ],
+  "dryfig": [
+   "gt_global"
+  ],
+  "pomelo": [
+   "gt_global"
+  ],
+  "lychee": [
+   "gt_global"
+  ],
+  "plum": [
+   "gt_global"
+  ],
+  "coconut": [
+   "gt_global"
+  ],
+  "renewversion": [
+   "lb_renew"
+  ],
+  "lbrenew": [
+   "lb_renew"
+  ],
+  "renewal": [
+   "lb_renew",
+   "lvlt_black"
+  ],
+  "lastblushrenewal": [
+   "lb_renew"
+  ],
+  "lastblushrenew": [
+   "lb_renew"
+  ],
+  "lastblushmoi": [
+   "lb_renew"
+  ],
+  "lastblushbanmoi": [
+   "lb_renew"
+  ],
+  "phanmalastblushmoi": [
+   "lb_renew"
+  ],
+  "baobimoilastblush": [
+   "lb_renew"
+  ],
+  "renewalpoint": [
+   "lb_renew"
+  ],
+  "new": [
+   "lb_renew"
+  ],
+  "loveinbloom": [
+   "lb_renew",
+   "lb"
+  ],
+  "forgetmenot": [
+   "lb_renew",
+   "lb"
+  ],
+  "camellia": [
+   "lb_renew",
+   "lb"
+  ],
+  "pinkmully": [
+   "lb_renew",
+   "lb"
+  ],
+  "mutedahlia": [
+   "lb_renew",
+   "lb"
+  ],
+  "lavender": [
+   "lb_renew",
+   "lb"
+  ],
+  "sweetpea": [
+   "lb_renew",
+   "lb"
+  ],
+  "lisianthus": [
+   "lb_renew",
+   "lb"
+  ],
+  "fionia": [
+   "lb_renew",
+   "lb"
+  ],
+  "cherish": [
+   "lb_renew",
+   "lb"
+  ],
+  "julietrose": [
+   "lb_renew",
+   "lb"
+  ],
+  "lilycoral": [
+   "lb_renew",
+   "lb"
+  ],
+  "grayish": [
+   "lb_renew",
+   "lb"
+  ],
+  "toffee": [
+   "lb_renew",
+   "rtwep_nude",
+   "lb"
+  ],
+  "cappuccino": [
+   "lb_renew",
+   "lb"
+  ],
+  "cinnamonrose": [
+   "lb_renew",
+   "lb"
+  ],
+  "ornamentedition": [
+   "lep_ornament"
+  ],
+  "lepornament": [
+   "lep_ornament"
+  ],
+  "ornament": [
+   "lep_ornament"
+  ],
+  "colorornament": [
+   "lep_ornament"
+  ],
+  "bosuutapcolorornament": [
+   "lep_ornament"
+  ],
+  "bbiaornament": [
+   "lep_ornament"
+  ],
+  "lasteyepaletteornament": [
+   "lep_ornament"
+  ],
+  "ornamentpalette": [
+   "lep_ornament"
+  ],
+  "bangmattrangsucbbia": [
+   "lep_ornament"
+  ],
+  "bangmaudaquybbia": [
+   "lep_ornament"
+  ],
+  "onetakepalette": [
+   "lep_ornament"
+  ],
+  "오너먼트에디션": [
+   "lep_ornament"
+  ],
+  "wishlist": [
+   "lep_ornament",
+   "lep"
+  ],
+  "02wishlist": [
+   "lep_ornament",
+   "lep"
+  ],
+  "bucketlist": [
+   "lep_ornament",
+   "lep"
+  ],
+  "03bucketlist": [
+   "lep_ornament",
+   "lep"
+  ],
+  "delight": [
+   "lep_ornament",
+   "lep"
+  ],
+  "need": [
+   "lep_ornament",
+   "lep"
+  ],
+  "gift": [
+   "lep_ornament",
+   "lep"
+  ],
+  "love": [
+   "lep_ornament",
+   "lep"
+  ],
+  "happiness": [
+   "lep_ornament",
+   "lep"
+  ],
+  "glory": [
+   "lep_ornament",
+   "lep"
+  ],
+  "challenge": [
+   "lep_ornament"
+  ],
+  "adventure": [
+   "lep_ornament"
+  ],
+  "memory": [
+   "lep_ornament"
+  ],
+  "dream": [
+   "lep_ornament"
+  ],
+  "support": [
+   "lep_ornament"
+  ],
+  "passion": [
+   "lep_ornament"
+  ],
+  "dailymoment": [
+   "lep_ornament"
+  ],
+  "specialmoment": [
+   "lep_ornament"
+  ],
+  "blackedition": [
+   "lvlt_black"
+  ],
+  "lvltblack": [
+   "lvlt_black"
+  ],
+  "bbiablackedition": [
+   "lvlt_black"
+  ],
+  "bbialastvelvetliptintblackedition": [
+   "lvlt_black"
+  ],
+  "lastvelvetliptintblackedition": [
+   "lvlt_black"
+  ],
+  "lastvelvetblackedition": [
+   "lvlt_black"
+  ],
+  "lastvelvettintblackedition": [
+   "lvlt_black"
+  ],
+  "lvltblacklaunching": [
+   "lvlt_black"
+  ],
+  "lvltblackedition": [
+   "lvlt_black"
+  ],
+  "sonbbiavoden": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "sonbbiatuypden": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "sonkemlibbiablackedition": [
+   "lvlt_black"
+  ],
+  "bbiabanden": [
+   "lvlt_black"
+  ],
+  "phienbanden": [
+   "lvlt_black"
+  ],
+  "sutrolaicuahuyenthoai": [
+   "lvlt_black"
+  ],
+  "huyenthoaitrolai": [
+   "lvlt_black"
+  ],
+  "lastvelvetliptintreborn": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "comingsoonjuly2026": [
+   "lvlt_black"
+  ],
+  "lvltpreorder": [
+   "lvlt_black"
+  ],
+  "bbiapreorder0307": [
+   "lvlt_black"
+  ],
+  "moban063107": [
+   "lvlt_black"
+  ],
+  "quapinkpouch": [
+   "lvlt_black"
+  ],
+  "블랙에디션": [
+   "lvlt_black"
+  ],
+  "라스트벨벳립틴트블랙": [
+   "lvlt_black"
+  ],
+  "01extrapure": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "02extrabounce": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "04extramood": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "12sweetboss": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "14chillboss": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "15edgeboss": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "23romanticnote": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "24trendynote": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "25finalnote": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "39feignlonging": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "extrapure": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "extrabounce": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "extramood": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "sweetboss": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "chillboss": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "edgeboss": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "romanticnote": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "trendynote": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "finalnote": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "feignlonging": [
+   "lvlt_black",
+   "lvlt",
+   "lvt"
+  ],
+  "balvtr": [
+   "lvlt_black",
+   "lvlt"
+  ],
+  "appleedition": [
+   "og_apple"
+  ],
+  "ogapple": [
+   "og_apple"
+  ],
+  "2026ssappleedition": [
+   "og_apple"
+  ],
+  "overglazeapple": [
+   "og_apple"
+  ],
+  "애플에디션": [
+   "og_apple"
+  ],
+  "16pinkapplesyrup": [
+   "og_apple"
+  ],
+  "17redapplesyrup": [
+   "og_apple"
+  ],
+  "pinkapplesyrup": [
+   "og_apple"
+  ],
+  "redapplesyrup": [
+   "og_apple"
+  ],
+  "applepinklook": [
+   "og_apple"
+  ],
+  "appleredlook": [
+   "og_apple"
+  ],
+  "taohong": [
+   "og_apple"
+  ],
+  "taodo": [
+   "og_apple"
+  ],
+  "bbiareadytoweareyepaletteapple": [
+   "og_apple"
+  ],
+  "rtweyepalette11": [
+   "og_apple"
+  ],
+  "readytoweareyepalette11appleblush": [
+   "og_apple"
+  ],
+  "11appleblush": [
+   "og_apple"
+  ],
+  "appleblush": [
+   "og_apple",
+   "rtwep"
+  ],
+  "bangphanmat6obbiaapple": [
+   "og_apple"
+  ],
+  "bangphanmat6oappleblush": [
+   "og_apple"
+  ],
+  "bangmauquatao": [
+   "og_apple"
+  ],
+  "appleflesh": [
+   "og_apple"
+  ],
+  "pinkapple": [
+   "og_apple"
+  ],
+  "redapple": [
+   "og_apple"
+  ],
+  "appletree": [
+   "og_apple"
+  ],
+  "appleflower": [
+   "og_apple"
+  ],
+  "appleseeds": [
+   "og_apple"
+  ],
+  "applemakeuplook": [
+   "og_apple"
+  ],
+  "bbianudyslimeyelinerapple": [
+   "og_apple"
+  ],
+  "nudyslimeyeliner07": [
+   "og_apple"
+  ],
+  "07nufig": [
+   "og_apple",
+   "nse"
+  ],
+  "nufig": [
+   "og_apple",
+   "nse"
+  ],
+  "nudyslim": [
+   "og_apple",
+   "nse"
+  ],
+  "kematnudyslim": [
+   "og_apple"
+  ],
+  "kematgelnudeshading": [
+   "og_apple",
+   "nse"
+  ],
+  "hongtrungtinhmem": [
+   "og_apple"
+  ],
+  "bbiareadytoweardownycheekapple": [
+   "og_apple"
+  ],
+  "downycheekapple": [
+   "og_apple"
+  ],
+  "mahongkembbiaapple": [
+   "og_apple"
+  ],
+  "mahongkemdownycheek": [
+   "og_apple"
+  ],
+  "13downypinkapple": [
+   "og_apple"
+  ],
+  "14downyredapple": [
+   "og_apple"
+  ],
+  "downypinkapple": [
+   "og_apple"
+  ],
+  "downyredapple": [
+   "og_apple"
+  ],
+  "mauhongquavamemmai": [
+   "og_apple"
+  ],
+  "maudotaorucro": [
+   "og_apple"
+  ],
+  "hongfigmem": [
+   "og_apple"
+  ],
+  "dotaotuoi": [
+   "og_apple"
+  ],
+  "applepalette": [
+   "og_apple"
+  ],
+  "applecheek": [
+   "og_apple"
+  ],
+  "downycheekappleedition": [
+   "og_apple"
+  ],
+  "cafeinedition": [
+   "og_cafe_in"
+  ],
+  "ogcafein": [
+   "og_cafe_in"
+  ],
+  "cafein": [
+   "og_cafe_in"
+  ],
+  "bbiacafein": [
+   "og_cafe_in"
+  ],
+  "13lattesyrup": [
+   "og_cafe_in"
+  ],
+  "14maplesyrup": [
+   "og_cafe_in"
+  ],
+  "15espressosyrup": [
+   "og_cafe_in"
+  ],
+  "lattesyrup": [
+   "og_cafe_in"
+  ],
+  "maplesyrup": [
+   "og_cafe_in"
+  ],
+  "espressosyrup": [
+   "og_cafe_in"
+  ],
+  "카페인에디션": [
+   "og_cafe_in"
+  ],
+  "bbialastvelvettintcafein": [
+   "og_cafe_in"
+  ],
+  "lastvelvettintcafein": [
+   "og_cafe_in"
+  ],
+  "lvtcafein": [
+   "og_cafe_in"
+  ],
+  "sonkemnhungbbiacafein": [
+   "og_cafe_in"
+  ],
+  "sonkemnhunglilastvelvettint": [
+   "og_cafe_in"
+  ],
+  "v55creamshot": [
+   "og_cafe_in"
+  ],
+  "v56doubleshot": [
+   "og_cafe_in"
+  ],
+  "creamshot": [
+   "og_cafe_in"
+  ],
+  "doubleshot": [
+   "og_cafe_in"
+  ],
+  "v55": [
+   "og_cafe_in"
+  ],
+  "v56": [
+   "og_cafe_in"
+  ],
+  "naucamsua": [
+   "og_cafe_in"
+  ],
+  "naucaphedamda": [
+   "og_cafe_in"
+  ],
+  "bbiareadytoweareyepalettecafein": [
+   "og_cafe_in"
+  ],
+  "rtweyepalette10": [
+   "og_cafe_in"
+  ],
+  "readytoweareyepalette10customcoffee": [
+   "og_cafe_in"
+  ],
+  "10customcoffee": [
+   "og_cafe_in",
+   "rtwep"
+  ],
+  "customcoffee": [
+   "og_cafe_in",
+   "rtwep"
+  ],
+  "coffeebrownpalette": [
+   "og_cafe_in"
+  ],
+  "bangphanmat6obbiacafein": [
+   "og_cafe_in"
+  ],
+  "bangphanmat6ocustomcoffee": [
+   "og_cafe_in"
+  ],
+  "latte": [
+   "og_cafe_in"
+  ],
+  "cinnamon": [
+   "og_cafe_in",
+   "gt"
+  ],
+  "mocha": [
+   "og_cafe_in",
+   "nse"
+  ],
+  "caramel": [
+   "og_cafe_in",
+   "lep"
+  ],
+  "espresso": [
+   "og_cafe_in"
+  ],
+  "bbialastautogeleyelinercafein": [
+   "og_cafe_in"
+  ],
+  "lastautogeleyelinercafein": [
+   "og_cafe_in"
+  ],
+  "kematgelbbiacafein": [
+   "og_cafe_in"
+  ],
+  "kematdanggellastauto": [
+   "og_cafe_in"
+  ],
+  "25milkbeige": [
+   "og_cafe_in"
+  ],
+  "26maplebeige": [
+   "og_cafe_in"
+  ],
+  "27mochaburn": [
+   "og_cafe_in"
+  ],
+  "milkbeige": [
+   "og_cafe_in"
+  ],
+  "maplebeige": [
+   "og_cafe_in"
+  ],
+  "mochaburn": [
+   "og_cafe_in"
+  ],
+  "besuatuoi": [
+   "og_cafe_in"
+  ],
+  "bemapleam": [
+   "og_cafe_in"
+  ],
+  "naumochatram": [
+   "og_cafe_in"
+  ],
+  "decaffeinelook": [
+   "og_cafe_in"
+  ],
+  "signaturelattelook": [
+   "og_cafe_in"
+  ],
+  "doubleshotlook": [
+   "og_cafe_in"
+  ],
+  "dailylattemood": [
+   "og_cafe_in"
+  ],
+  "cafeineyeliner": [
+   "og_cafe_in"
+  ],
+  "cafeinpalette": [
+   "og_cafe_in"
+  ],
+  "caramelglazeseries": [
+   "og_caramel_glaze"
+  ],
+  "ogcaramelglaze": [
+   "og_caramel_glaze"
+  ],
+  "caramelseries": [
+   "og_caramel_glaze"
+  ],
+  "carameledition": [
+   "og_caramel_glaze"
+  ],
+  "ogcaramel": [
+   "og_caramel_glaze"
+  ],
+  "caramelglaze": [
+   "og_caramel_glaze",
+   "ogs"
+  ],
+  "카라멜시리즈": [
+   "og_caramel_glaze"
+  ],
+  "19vanillacaramel": [
+   "og_caramel_glaze"
+  ],
+  "20creamcaramel": [
+   "og_caramel_glaze"
+  ],
+  "21plumcaramel": [
+   "og_caramel_glaze"
+  ],
+  "22berrycaramel": [
+   "og_caramel_glaze"
+  ],
+  "23toffeecaramel": [
+   "og_caramel_glaze"
+  ],
+  "vanillacaramel": [
+   "og_caramel_glaze"
+  ],
+  "creamcaramel": [
+   "og_caramel_glaze"
+  ],
+  "plumcaramel": [
+   "og_caramel_glaze"
+  ],
+  "berrycaramel": [
+   "og_caramel_glaze"
+  ],
+  "toffeecaramel": [
+   "og_caramel_glaze"
+  ],
+  "neutralbest": [
+   "og_caramel_glaze"
+  ],
+  "coolbest": [
+   "og_caramel_glaze"
+  ],
+  "milkyjuicy": [
+   "og_milky_juicy"
+  ],
+  "ogmilkyjuicy": [
+   "og_milky_juicy"
+  ],
+  "overglazeplop": [
+   "og_milky_juicy"
+  ],
+  "plop": [
+   "og_milky_juicy"
+  ],
+  "2025ssoverglaze": [
+   "og_milky_juicy"
+  ],
+  "09apricotplop": [
+   "og_milky_juicy"
+  ],
+  "10strawberryplop": [
+   "og_milky_juicy"
+  ],
+  "11cherryplop": [
+   "og_milky_juicy"
+  ],
+  "살구퐁당": [
+   "og_milky_juicy"
+  ],
+  "딸기퐁당": [
+   "og_milky_juicy"
+  ],
+  "앵두퐁당": [
+   "og_milky_juicy"
+  ],
+  "apricotplop": [
+   "og_milky_juicy"
+  ],
+  "strawberryplop": [
+   "og_milky_juicy"
+  ],
+  "cherryplop": [
+   "og_milky_juicy"
+  ],
+  "nutssyrupedition": [
+   "og_nuts_syrup"
+  ],
+  "ognutssyrup": [
+   "og_nuts_syrup"
+  ],
+  "nutssyrup": [
+   "og_nuts_syrup"
+  ],
+  "nutsglaze": [
+   "og_nuts_syrup"
+  ],
+  "overglazefw": [
+   "og_nuts_syrup"
+  ],
+  "fwcolors": [
+   "og_nuts_syrup"
+  ],
+  "overglazefwnutssyrupedition": [
+   "og_nuts_syrup"
+  ],
+  "넛츠시럽에디션": [
+   "og_nuts_syrup"
+  ],
+  "06peanutsyrup": [
+   "og_nuts_syrup"
+  ],
+  "07walnutsyrup": [
+   "og_nuts_syrup"
+  ],
+  "08jujubesyrup": [
+   "og_nuts_syrup"
+  ],
+  "땅콩당": [
+   "og_nuts_syrup"
+  ],
+  "호두당": [
+   "og_nuts_syrup"
+  ],
+  "대추당": [
+   "og_nuts_syrup"
+  ],
+  "peanutsyrup": [
+   "og_nuts_syrup"
+  ],
+  "walnutsyrup": [
+   "og_nuts_syrup"
+  ],
+  "jujubesyrup": [
+   "og_nuts_syrup"
+  ],
+  "nudeedition": [
+   "rtwep_nude"
+  ],
+  "rtwepnude": [
+   "rtwep_nude"
+  ],
+  "bbianudeedition": [
+   "rtwep_nude"
+  ],
+  "readytowearnudeedition": [
+   "rtwep_nude"
+  ],
+  "rtwnude": [
+   "rtwep_nude"
+  ],
+  "bangmatnudebbia": [
+   "rtwep_nude"
+  ],
+  "bangmathongnude": [
+   "rtwep_nude"
+  ],
+  "nudeblush": [
+   "rtwep_nude",
+   "rtwep"
+  ],
+  "01nudeblush": [
+   "rtwep_nude",
+   "rtwep"
+  ],
+  "moodblush": [
+   "rtwep_nude",
+   "rtwep"
+  ],
+  "02moodblush": [
+   "rtwep_nude",
+   "rtwep"
+  ],
+  "smoother": [
+   "rtwep_nude"
+  ],
+  "sheer": [
+   "rtwep_nude"
+  ],
+  "fleur": [
+   "rtwep_nude"
+  ],
+  "allure": [
+   "rtwep_nude"
+  ],
+  "bare": [
+   "rtwep_nude"
+  ],
+  "deeper": [
+   "rtwep_nude"
+  ],
+  "soft": [
+   "rtwep_nude"
+  ],
+  "dazzling": [
+   "rtwep_nude"
+  ],
+  "cozy": [
+   "rtwep_nude",
+   "gt"
+  ],
+  "mellow": [
+   "rtwep_nude"
+  ],
+  "hush": [
+   "rtwep_nude"
+  ],
+  "respectedition": [
+   "rtwep_respect"
+  ],
+  "rtweprespect": [
+   "rtwep_respect"
+  ],
+  "respect": [
+   "rtwep_respect"
+  ],
+  "bbiarespect": [
+   "rtwep_respect"
+  ],
+  "readytowearrespectedition": [
+   "rtwep_respect"
+  ],
+  "rtwrespect": [
+   "rtwep_respect"
+  ],
+  "bangmatrespectbbia": [
+   "rtwep_respect"
+  ],
+  "bangmattaupebbia": [
+   "rtwep_respect"
+  ],
+  "bangmatxamlanhbbia": [
+   "rtwep_respect"
+  ],
+  "warmbeige": [
+   "rtwep_respect",
+   "rtwep"
+  ],
+  "07warmbeige": [
+   "rtwep_respect",
+   "rtwep"
+  ],
+  "coolgray": [
+   "rtwep_respect",
+   "rtwep"
+  ],
+  "08coolgray": [
+   "rtwep_respect",
+   "rtwep"
+  ],
+  "coolgrey": [
+   "rtwep_respect",
+   "rtwep"
+  ],
+  "lux": [
+   "rtwep_respect"
+  ],
+  "desert": [
+   "rtwep_respect"
+  ],
+  "etoffe": [
+   "rtwep_respect"
+  ],
+  "dusky": [
+   "rtwep_respect"
+  ],
+  "sepia": [
+   "rtwep_respect"
+  ],
+  "paly": [
+   "rtwep_respect"
+  ],
+  "carbon": [
+   "rtwep_respect"
+  ],
+  "cement": [
+   "rtwep_respect"
+  ],
+  "clay": [
+   "rtwep_respect"
+  ],
+  "fog": [
+   "rtwep_respect"
+  ],
+  "stone": [
+   "rtwep_respect"
+  ],
+  "neverdieseries": [
+   "ser_never_die",
+   "ndbe",
+   "ndm",
+   "ndms"
+  ],
+  "serneverdie": [
+   "ser_never_die"
+  ],
+  "bbianeverdie": [
+   "ser_never_die"
+  ],
+  "neverdie": [
+   "ser_never_die",
+   "ndm"
+  ],
+  "dongneverdie": [
+   "ser_never_die"
+  ],
+  "boneverdie": [
+   "ser_never_die"
+  ],
+  "neverdielineup": [
+   "ser_never_die"
+  ],
+  "iwillneverdie": [
+   "ser_never_die",
+   "ndbe",
+   "ndm"
+  ],
+  "pickyourneverdie": [
+   "ser_never_die",
+   "ndm"
+  ],
+  "comboneverdie": [
+   "ser_never_die"
+  ],
+  "neverdiemascaraeyeliner": [
+   "ser_never_die"
+  ],
+  "neverdiebrusheyeliner": [
+   "ser_never_die",
+   "ndbe"
+  ],
+  "neverdiemascara": [
+   "ser_never_die",
+   "ndm"
+  ],
+  "neverdiemascaraslim": [
+   "ser_never_die",
+   "ndms"
+  ],
+  "seriesneverdie": [
+   "ser_never_die"
+  ],
+  "matteblack": [
+   "ser_never_die",
+   "ndbe"
+  ],
+  "mattebrown": [
+   "ser_never_die",
+   "ndbe"
+  ],
+  "powerblack": [
+   "ser_never_die",
+   "ndm"
+  ],
+  "powerbrown": [
+   "ser_never_die",
+   "ndm"
+  ],
+  "blackfit": [
+   "ser_never_die",
+   "ndms"
+  ],
+  "brownfit": [
+   "ser_never_die",
+   "ndms"
+  ],
+  "rosefit": [
+   "ser_never_die",
+   "ndms"
+  ],
+  "nudyseries": [
+   "ser_nudy",
+   "nlp",
+   "nse"
+  ],
+  "sernudy": [
+   "ser_nudy"
+  ],
+  "bbianudyseries": [
+   "ser_nudy"
+  ],
+  "seriesnudy": [
+   "ser_nudy"
+  ],
+  "bonudy": [
+   "ser_nudy"
+  ],
+  "nudy": [
+   "ser_nudy",
+   "gt"
+  ],
+  "nudycollection": [
+   "ser_nudy"
+  ],
+  "nudylippencil": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudyslimeyeliner": [
+   "ser_nudy",
+   "nse"
+  ],
+  "chikemoikematnude": [
+   "ser_nudy"
+  ],
+  "누디시리즈": [
+   "ser_nudy"
+  ],
+  "01nudybeige": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "02nudysalmon": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "03nudypeach": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "04nudypink": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "05nudyfig": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "06nudyrosy": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "07nudytoffee": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "01nucharcoal": [
+   "ser_nudy",
+   "nse"
+  ],
+  "02numocha": [
+   "ser_nudy",
+   "nse"
+  ],
+  "03nunutty": [
+   "ser_nudy",
+   "nse"
+  ],
+  "04nuoat": [
+   "ser_nudy",
+   "nse"
+  ],
+  "05nurose": [
+   "ser_nudy",
+   "nse"
+  ],
+  "06numauve": [
+   "ser_nudy",
+   "nse"
+  ],
+  "08nupeach": [
+   "ser_nudy",
+   "nse"
+  ],
+  "09nuvanilla": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nucharcoal": [
+   "ser_nudy",
+   "nse"
+  ],
+  "numocha": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nunutty": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nuoat": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nurose": [
+   "ser_nudy",
+   "nse"
+  ],
+  "numauve": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nupeach": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nuvanilla": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nudycharcoal": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nudyvanilla": [
+   "ser_nudy",
+   "nse"
+  ],
+  "nudybeige": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudysalmon": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudypeach": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudypink": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudyfig": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudyrosy": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "nudytoffee": [
+   "ser_nudy",
+   "nlp"
+  ],
+  "bbiaaegyosalpencil": [
+   "aeg"
+  ],
+  "aeg": [
+   "aeg"
+  ],
+  "aegyosalpencil": [
+   "aeg"
+  ],
+  "aegyosal": [
+   "aeg"
+  ],
+  "aegyosalstick": [
+   "aeg"
+  ],
+  "chitaobongmat": [
+   "aeg"
+  ],
+  "chibongmatbbia": [
+   "aeg",
+   "lpp"
+  ],
+  "butkebongmat": [
+   "aeg"
+  ],
+  "butkebong": [
+   "aeg"
+  ],
+  "chiaegyosal": [
+   "aeg"
+  ],
+  "bbiaxmyu": [
+   "aeg"
+  ],
+  "bbiamyu": [
+   "aeg"
+  ],
+  "myu": [
+   "aeg"
+  ],
+  "seomyumyu": [
+   "aeg"
+  ],
+  "삐아애교살펜슬": [
+   "aeg"
+  ],
+  "애교살펜슬": [
+   "aeg"
+  ],
+  "aegyosalpencel": [
+   "aeg"
+  ],
+  "aegyosalpensil": [
+   "aeg"
+  ],
+  "volumewhite": [
+   "aeg"
+  ],
+  "01volumewhite": [
+   "aeg"
+  ],
+  "volumebeige": [
+   "aeg"
+  ],
+  "02volumebeige": [
+   "aeg"
+  ],
+  "volumepeach": [
+   "aeg"
+  ],
+  "03volumepeach": [
+   "aeg"
+  ],
+  "blushpink": [
+   "aeg"
+  ],
+  "04blushpink": [
+   "aeg"
+  ],
+  "blushsalmon": [
+   "aeg"
+  ],
+  "05blushsalmon": [
+   "aeg"
+  ],
+  "shadowginger": [
+   "aeg"
+  ],
+  "06shadowginger": [
+   "aeg"
+  ],
+  "shadowrose": [
+   "aeg"
+  ],
+  "07shadowrose": [
+   "aeg"
+  ],
+  "trangnhubatsang": [
+   "aeg"
+  ],
+  "betiepda": [
+   "aeg"
+  ],
+  "daodiunhe": [
+   "aeg"
+  ],
+  "hongphottuoitan": [
+   "aeg"
+  ],
+  "sanhocahoi": [
+   "aeg"
+  ],
+  "nautrungtinh": [
+   "aeg"
+  ],
+  "hongrosetramtrong": [
+   "aeg"
+  ],
+  "bbiachaltteokblush": [
+   "cb"
+  ],
+  "chalttoekblush": [
+   "cb"
+  ],
+  "chaltteok": [
+   "cb"
+  ],
+  "mochicheek": [
+   "cb"
+  ],
+  "mamochi": [
+   "cb"
+  ],
+  "mamochirangro": [
+   "cb"
+  ],
+  "mahongbanhnep": [
+   "cb"
+  ],
+  "phanmachaltteok": [
+   "cb"
+  ],
+  "phanmachaltteokmoi": [
+   "cb"
+  ],
+  "mahongphandeo": [
+   "cb"
+  ],
+  "phanmadeobbia": [
+   "cb"
+  ],
+  "mochimakeuplook": [
+   "cb"
+  ],
+  "찰떡블러쉬": [
+   "cb"
+  ],
+  "01milkchaltteok": [
+   "cb"
+  ],
+  "02tangerinechaltteok": [
+   "cb"
+  ],
+  "03strawberrychaltteok": [
+   "cb"
+  ],
+  "04peachchaltteok": [
+   "cb"
+  ],
+  "05chestnutchaltteok": [
+   "cb"
+  ],
+  "06figchaltteok": [
+   "cb"
+  ],
+  "07meoruchaltteok": [
+   "cb"
+  ],
+  "08redbeanchaltteok": [
+   "cb"
+  ],
+  "softchaltteok": [
+   "cb"
+  ],
+  "bakedchaltteok": [
+   "cb"
+  ],
+  "bbiareadytoweardownycheek": [
+   "dc"
+  ],
+  "readytoweardownycheek": [
+   "dc"
+  ],
+  "makembbia": [
+   "dc"
+  ],
+  "phanmakembbia": [
+   "dc"
+  ],
+  "phanmakemdownycheek": [
+   "dc"
+  ],
+  "mahongkemreadytowear": [
+   "dc"
+  ],
+  "rtw다우니치크": [
+   "dc"
+  ],
+  "다우니치크": [
+   "dc"
+  ],
+  "01downypink": [
+   "dc"
+  ],
+  "02downypeach": [
+   "dc"
+  ],
+  "03downyapricot": [
+   "dc"
+  ],
+  "04downylavender": [
+   "dc"
+  ],
+  "05downycoral": [
+   "dc"
+  ],
+  "downypink": [
+   "dc"
+  ],
+  "downypeach": [
+   "dc"
+  ],
+  "downyapricot": [
+   "dc"
+  ],
+  "downylavender": [
+   "dc"
+  ],
+  "downycoral": [
+   "dc"
+  ],
+  "hongphan": [
+   "dc"
+  ],
+  "daotuoi": [
+   "dc"
+  ],
+  "mochin": [
+   "dc"
+  ],
+  "oaihuong": [
+   "dc"
+  ],
+  "sanho": [
+   "dc"
+  ],
+  "hongsua": [
+   "dc"
+  ],
+  "camsua": [
+   "dc"
+  ],
+  "timlavender": [
+   "dc"
+  ],
+  "camsanhosua": [
+   "dc"
+  ],
+  "다우니핑크": [
+   "dc"
+  ],
+  "다우니피치": [
+   "dc"
+  ],
+  "다우니애프리콧": [
+   "dc"
+  ],
+  "다우니라벤더": [
+   "dc"
+  ],
+  "다우니코랄": [
+   "dc"
+  ],
+  "bbiaeyecheekprimerbalm": [
+   "ecpb"
+  ],
+  "ecpb": [
+   "ecpb"
+  ],
+  "eyecheekprimerbalm": [
+   "ecpb"
+  ],
+  "eyeandcheekprimerbalm": [
+   "ecpb"
+  ],
+  "primerbalm": [
+   "ecpb"
+  ],
+  "balmmatma": [
+   "ecpb"
+  ],
+  "balmlotmatma": [
+   "ecpb"
+  ],
+  "saplotmatmabbia": [
+   "ecpb"
+  ],
+  "kemmatmabbia": [
+   "ecpb"
+  ],
+  "hubalmmatma": [
+   "ecpb"
+  ],
+  "삐아프라이머밤": [
+   "ecpb"
+  ],
+  "프라이머밤": [
+   "ecpb"
+  ],
+  "eyecheekbalm": [
+   "ecpb"
+  ],
+  "01purebalm": [
+   "ecpb"
+  ],
+  "02gracebalm": [
+   "ecpb"
+  ],
+  "03moodybalm": [
+   "ecpb"
+  ],
+  "04innocentbalm": [
+   "ecpb"
+  ],
+  "05mysticbalm": [
+   "ecpb"
+  ],
+  "06freshbalm": [
+   "ecpb"
+  ],
+  "07softbalm": [
+   "ecpb"
+  ],
+  "purebalm": [
+   "ecpb"
+  ],
+  "gracebalm": [
+   "ecpb"
+  ],
+  "moodybalm": [
+   "ecpb"
+  ],
+  "innocentbalm": [
+   "ecpb"
+  ],
+  "mysticbalm": [
+   "ecpb"
+  ],
+  "freshbalm": [
+   "ecpb"
+  ],
+  "softbalm": [
+   "ecpb"
+  ],
+  "betrongtreo": [
+   "ecpb"
+  ],
+  "belattediunhe": [
+   "ecpb"
+  ],
+  "naubetram": [
+   "ecpb"
+  ],
+  "behongrose": [
+   "ecpb"
+  ],
+  "hongdusty": [
+   "ecpb"
+  ],
+  "dosanho": [
+   "ecpb"
+  ],
+  "primerfit": [
+   "ecpb"
+  ],
+  "onecolormood": [
+   "ecpb"
+  ],
+  "softblending": [
+   "ecpb"
+  ],
+  "bbiaessentialeyepalette": [
+   "eep"
+  ],
+  "eep": [
+   "eep"
+  ],
+  "essentialeyepalette": [
+   "eep"
+  ],
+  "essentialpalette": [
+   "eep"
+  ],
+  "essentialeye": [
+   "eep"
+  ],
+  "bangmatbbiaessential": [
+   "eep"
+  ],
+  "bangphanmatbbiaessential": [
+   "eep"
+  ],
+  "phanmatbbia10o": [
+   "eep"
+  ],
+  "bangmat10obbia": [
+   "eep"
+  ],
+  "bbiaesentialeyepalette": [
+   "eep"
+  ],
+  "에센셜아이팔레트": [
+   "eep"
+  ],
+  "삐아에센셜아이팔레트": [
+   "eep"
+  ],
+  "bbiaeauglowcushion": [
+   "egc"
+  ],
+  "egc": [
+   "egc"
+  ],
+  "eauglow": [
+   "egc"
+  ],
+  "oglowcushion": [
+   "egc"
+  ],
+  "oglow": [
+   "egc"
+  ],
+  "cushioneauglow": [
+   "egc"
+  ],
+  "bbiacushionbong": [
+   "egc"
+  ],
+  "phannuocbbia": [
+   "egc"
+  ],
+  "phannuoccangbongbbia": [
+   "egc"
+  ],
+  "cushioncangbongbbia": [
+   "egc"
+  ],
+  "cushionbbiavobac": [
+   "egc"
+  ],
+  "bbiaeaueditioncushion": [
+   "egc"
+  ],
+  "17fair": [
+   "egc",
+   "egcm",
+   "emc",
+   "esc"
+  ],
+  "no17pinkbeige": [
+   "egc"
+  ],
+  "21light": [
+   "egc",
+   "egcm",
+   "emc",
+   "esc"
+  ],
+  "no21beige": [
+   "egc"
+  ],
+  "23natural": [
+   "egc",
+   "egcm",
+   "emc",
+   "esc"
+  ],
+  "no23mediumbeige": [
+   "egc"
+  ],
+  "bbiaeauglowcushionmini": [
+   "egcm"
+  ],
+  "egcm": [
+   "egcm"
+  ],
+  "eauglowmini": [
+   "egcm"
+  ],
+  "cushionminibbia": [
+   "egcm"
+  ],
+  "phannuocminibbia": [
+   "egcm"
+  ],
+  "cushionmini": [
+   "egcm"
+  ],
+  "minicushion4g": [
+   "egcm"
+  ],
+  "egcmini": [
+   "egcm"
+  ],
+  "mini": [
+   "egcm"
+  ],
+  "minisize": [
+   "egcm"
+  ],
+  "bbiaeaumattecushion": [
+   "emc"
+  ],
+  "emc": [
+   "emc"
+  ],
+  "eaumatte": [
+   "emc"
+  ],
+  "omattecushion": [
+   "emc"
+  ],
+  "omatte": [
+   "emc"
+  ],
+  "오매트쿠션": [
+   "emc"
+  ],
+  "cushioneaumatte": [
+   "emc"
+  ],
+  "phannuoclibbia": [
+   "emc"
+  ],
+  "cushionlibbia": [
+   "emc"
+  ],
+  "cushionmattebbia": [
+   "emc"
+  ],
+  "cushionvodenbbia": [
+   "emc"
+  ],
+  "bbiaeaueditioncushionmatte": [
+   "emc"
+  ],
+  "bbiaeaupowderpact": [
+   "epp"
+  ],
+  "epp": [
+   "epp"
+  ],
+  "eaupowderpact": [
+   "epp"
+  ],
+  "eaupowder": [
+   "epp"
+  ],
+  "opowderpact": [
+   "epp"
+  ],
+  "phanphubbia": [
+   "epp"
+  ],
+  "phanphunenbbia": [
+   "epp"
+  ],
+  "phanphuhieuchinhtongda": [
+   "epp"
+  ],
+  "phanphumaubbia": [
+   "epp"
+  ],
+  "powderpactbbia": [
+   "epp"
+  ],
+  "colorfilter": [
+   "epp"
+  ],
+  "eaubaseline": [
+   "epp"
+  ],
+  "01purewhite": [
+   "epp"
+  ],
+  "purewhite": [
+   "epp"
+  ],
+  "02coolblue": [
+   "epp"
+  ],
+  "coolblue": [
+   "epp"
+  ],
+  "03blossompink": [
+   "epp"
+  ],
+  "blossompink": [
+   "epp"
+  ],
+  "04lavenderpurple": [
+   "epp"
+  ],
+  "lavenderpurple": [
+   "epp"
+  ],
+  "bbiaeaustayconcealer": [
+   "esc"
+  ],
+  "esc": [
+   "esc"
+  ],
+  "eaustay": [
+   "esc"
+  ],
+  "ostayconcealer": [
+   "esc"
+  ],
+  "kemchekhuyetdiembbia": [
+   "esc"
+  ],
+  "chekhuyetdiembbia": [
+   "esc"
+  ],
+  "concealerbbia": [
+   "esc"
+  ],
+  "kemchekhuyetdiem2trong1": [
+   "esc"
+  ],
+  "spatulaconcealer": [
+   "esc"
+  ],
+  "concealfoundation": [
+   "esc"
+  ],
+  "foundationsubstitute": [
+   "esc"
+  ],
+  "bbiaeaueditionconcealer": [
+   "esc"
+  ],
+  "00milk": [
+   "esc"
+  ],
+  "no00": [
+   "esc"
+  ],
+  "19porcelain": [
+   "esc"
+  ],
+  "22beige": [
+   "esc"
+  ],
+  "no23": [
+   "esc"
+  ],
+  "bbiaglowtint": [
+   "gt"
+  ],
+  "glowtint": [
+   "gt"
+  ],
+  "glowtintbbia": [
+   "gt"
+  ],
+  "sontintbongbbia": [
+   "gt",
+   "lst"
+  ],
+  "sonbongbbiaglow": [
+   "gt"
+  ],
+  "bbiaglow": [
+   "gt"
+  ],
+  "newglow": [
+   "gt"
+  ],
+  "thenewglow": [
+   "gt"
+  ],
+  "2025newglowtint": [
+   "gt"
+  ],
+  "watergloss": [
+   "gt"
+  ],
+  "waterinktint": [
+   "gt"
+  ],
+  "dailyglow": [
+   "gt"
+  ],
+  "glowtintnew3colors": [
+   "gt"
+  ],
+  "glowtint3maumoi": [
+   "gt"
+  ],
+  "bbiaglowseries": [
+   "gt",
+   "lst"
+  ],
+  "glotint": [
+   "gt"
+  ],
+  "glowtin": [
+   "gt"
+  ],
+  "bbiagt": [
+   "gt"
+  ],
+  "00rosy": [
+   "gt"
+  ],
+  "01chai": [
+   "gt"
+  ],
+  "02vintage": [
+   "gt"
+  ],
+  "03mauve": [
+   "gt"
+  ],
+  "04cinnamon": [
+   "gt"
+  ],
+  "05vinchaud": [
+   "gt"
+  ],
+  "11nudy": [
+   "gt"
+  ],
+  "12coco": [
+   "gt"
+  ],
+  "13maroon": [
+   "gt"
+  ],
+  "22blush": [
+   "gt"
+  ],
+  "28chilling": [
+   "gt"
+  ],
+  "29dreamy": [
+   "gt"
+  ],
+  "30cozy": [
+   "gt"
+  ],
+  "chai": [
+   "gt"
+  ],
+  "vintage": [
+   "gt"
+  ],
+  "mauve": [
+   "gt"
+  ],
+  "vinchaud": [
+   "gt"
+  ],
+  "coco": [
+   "gt"
+  ],
+  "chilling": [
+   "gt"
+  ],
+  "dreamy": [
+   "gt"
+  ],
+  "28chillingbottle": [
+   "gt"
+  ],
+  "29dreamybottle": [
+   "gt"
+  ],
+  "30cozybottle": [
+   "gt"
+  ],
+  "11nudybottles": [
+   "gt"
+  ],
+  "00rosybottle": [
+   "gt"
+  ],
+  "geleyelinerbbia": [
+   "lage"
+  ],
+  "kematgelbbia": [
+   "lage"
+  ],
+  "chikematgelbbia": [
+   "lage"
+  ],
+  "kematdanggel": [
+   "lage"
+  ],
+  "lastgeleyeliner": [
+   "lage"
+  ],
+  "autogelliner": [
+   "lage"
+  ],
+  "bbiaeyeliner": [
+   "lage"
+  ],
+  "catorrabbit": [
+   "lage"
+  ],
+  "cabbit": [
+   "lage"
+  ],
+  "matmeohaymattho": [
+   "lage"
+  ],
+  "라스트오토젤아이라이너": [
+   "lage"
+  ],
+  "삐아젤아이라이너": [
+   "lage"
+  ],
+  "01noir": [
+   "lage"
+  ],
+  "02jazz": [
+   "lage"
+  ],
+  "03rosebrown": [
+   "lage"
+  ],
+  "04mellowbrown": [
+   "lage"
+  ],
+  "05soulbrown": [
+   "lage"
+  ],
+  "06chocomousse": [
+   "lage"
+  ],
+  "07roseburn": [
+   "lage"
+  ],
+  "08angel": [
+   "lage"
+  ],
+  "09rosegold": [
+   "lage"
+  ],
+  "10weddingpeach": [
+   "lage"
+  ],
+  "11linenbeige": [
+   "lage"
+  ],
+  "12creambeige": [
+   "lage"
+  ],
+  "13peanutbeige": [
+   "lage"
+  ],
+  "14almondbeige": [
+   "lage"
+  ],
+  "15salmonbeige": [
+   "lage"
+  ],
+  "noir": [
+   "lage"
+  ],
+  "jazz": [
+   "lage"
+  ],
+  "weddingpeach": [
+   "lage"
+  ],
+  "linenbeige": [
+   "lage"
+  ],
+  "salmonbeige": [
+   "lage"
+  ],
+  "rosebrown": [
+   "lage"
+  ],
+  "mellowbrown": [
+   "lage"
+  ],
+  "soulbrown": [
+   "lage"
+  ],
+  "chocomousse": [
+   "lage"
+  ],
+  "roseburn": [
+   "lage"
+  ],
+  "angel": [
+   "lage"
+  ],
+  "rosegold": [
+   "lage"
+  ],
+  "creambeige": [
+   "lage"
+  ],
+  "peanutbeige": [
+   "lage"
+  ],
+  "almondbeige": [
+   "lage"
+  ],
+  "bbialastautogeleyelinerslim": [
+   "lages"
+  ],
+  "lages": [
+   "lages"
+  ],
+  "lastautogeleyelinerslim": [
+   "lages"
+  ],
+  "geleyelinerslim": [
+   "lages"
+  ],
+  "newgeleyelinerslim": [
+   "lages"
+  ],
+  "autogeleyelinerslim": [
+   "lages"
+  ],
+  "geleyelinerslimbbia": [
+   "lages"
+  ],
+  "kematgelslim": [
+   "lages"
+  ],
+  "chikematslimbbia": [
+   "lages"
+  ],
+  "kematsieumanhbbia": [
+   "lages",
+   "nse"
+  ],
+  "slimlinerbbia": [
+   "lages"
+  ],
+  "s1noirs": [
+   "lages"
+  ],
+  "s2jazzs": [
+   "lages"
+  ],
+  "s3mutebrowns": [
+   "lages"
+  ],
+  "s4chocolatbonbons": [
+   "lages"
+  ],
+  "s5soulbrowns": [
+   "lages"
+  ],
+  "s1deepblack": [
+   "lages"
+  ],
+  "s2deepbrown": [
+   "lages"
+  ],
+  "s3softashbrown": [
+   "lages"
+  ],
+  "s4chocolatebrown": [
+   "lages"
+  ],
+  "s5softshadebrown": [
+   "lages"
+  ],
+  "noirs": [
+   "lages"
+  ],
+  "jazzs": [
+   "lages"
+  ],
+  "chocolatbonbon": [
+   "lages"
+  ],
+  "mutebrowns": [
+   "lages"
+  ],
+  "chocolatbonbons": [
+   "lages"
+  ],
+  "soulbrowns": [
+   "lages"
+  ],
+  "bbialastblush": [
+   "lb"
+  ],
+  "lastblush": [
+   "lb"
+  ],
+  "lastblusher": [
+   "lb"
+  ],
+  "bbialastblusher": [
+   "lb"
+  ],
+  "phanmalastblush": [
+   "lb"
+  ],
+  "phanmabbia": [
+   "lb"
+  ],
+  "phanmahongbbia": [
+   "lb"
+  ],
+  "mahonglastblush": [
+   "lb"
+  ],
+  "maphanbbia": [
+   "lb"
+  ],
+  "phantaokhoibbia": [
+   "lb"
+  ],
+  "phanbatsangbbia": [
+   "lb"
+  ],
+  "highlightlastblush": [
+   "lb"
+  ],
+  "contourlastblush": [
+   "lb"
+  ],
+  "01forgetmenot": [
+   "lb"
+  ],
+  "02camellia": [
+   "lb"
+  ],
+  "03pinkmully": [
+   "lb"
+  ],
+  "04mutedahlia": [
+   "lb"
+  ],
+  "05lavender": [
+   "lb"
+  ],
+  "06sweetpea": [
+   "lb"
+  ],
+  "07lisianthus": [
+   "lb"
+  ],
+  "08fionia": [
+   "lb"
+  ],
+  "09cherish": [
+   "lb"
+  ],
+  "10julietrose": [
+   "lb"
+  ],
+  "11lilycoral": [
+   "lb"
+  ],
+  "12grayish": [
+   "lb"
+  ],
+  "13toffee": [
+   "lb"
+  ],
+  "14cappuccino": [
+   "lb"
+  ],
+  "15cinnamonrose": [
+   "lb"
+  ],
+  "bbialastcontourpeneyeliner": [
+   "lcpe"
+  ],
+  "lcpe": [
+   "lcpe"
+  ],
+  "lastcontourpeneyeliner": [
+   "lcpe"
+  ],
+  "lastcontourpen": [
+   "lcpe"
+  ],
+  "contourpeneyeliner": [
+   "lcpe"
+  ],
+  "contourpenbbia": [
+   "lcpe"
+  ],
+  "butkebongmatbbia": [
+   "lcpe",
+   "lpp"
+  ],
+  "buttaokhoibongmatbbia": [
+   "lcpe"
+  ],
+  "butdobongbongmatbbia": [
+   "lcpe"
+  ],
+  "kebongaegyosalbbia": [
+   "lcpe"
+  ],
+  "milkaegyo": [
+   "lcpe",
+   "lpp"
+  ],
+  "milkaekyo": [
+   "lcpe",
+   "lpp"
+  ],
+  "aegyoseries2": [
+   "lcpe",
+   "lpp"
+  ],
+  "aekyosalshadow": [
+   "lcpe"
+  ],
+  "melloweyeline": [
+   "lcpe"
+  ],
+  "라스트컨투어펜아이라이너": [
+   "lcpe"
+  ],
+  "삐아라스트컨투어펜아이라이너": [
+   "lcpe"
+  ],
+  "cafeaulait": [
+   "lcpe"
+  ],
+  "01cafeaulait": [
+   "lcpe"
+  ],
+  "maunausuanhat": [
+   "lcpe"
+  ],
+  "contourpeneyelinerbbia": [
+   "lcpe"
+  ],
+  "bbialastcontourstick": [
+   "lcs"
+  ],
+  "lcs": [
+   "lcs"
+  ],
+  "lastcontour": [
+   "lcs"
+  ],
+  "contourstickbbia": [
+   "lcs"
+  ],
+  "buttaokhoibbia": [
+   "lcs"
+  ],
+  "taokhoibatsangbbia": [
+   "lcs"
+  ],
+  "shadinghighlighterstick": [
+   "lcs"
+  ],
+  "dualstick": [
+   "lcs"
+  ],
+  "bbiaaieditioncontour": [
+   "lcs"
+  ],
+  "bbialasteyepalette": [
+   "lep"
+  ],
+  "lep": [
+   "lep"
+  ],
+  "lasteyepalette": [
+   "lep"
+  ],
+  "lastpalette": [
+   "lep"
+  ],
+  "lasteye": [
+   "lep"
+  ],
+  "bangmaubbialast": [
+   "lep"
+  ],
+  "bangmatlastbbia": [
+   "lep"
+  ],
+  "bangphanmathinhbangve": [
+   "lep"
+  ],
+  "bangmaumatmamoibbia": [
+   "lep"
+  ],
+  "bbialasteyepallete": [
+   "lep"
+  ],
+  "삐아라스트아이팔레트": [
+   "lep"
+  ],
+  "라스트아이팔레트": [
+   "lep"
+  ],
+  "cottoncandy": [
+   "lep"
+  ],
+  "almond": [
+   "lep"
+  ],
+  "starcandy": [
+   "lep"
+  ],
+  "cocoa": [
+   "lep"
+  ],
+  "bbialipoilbalm": [
+   "lob"
+  ],
+  "lob": [
+   "lob"
+  ],
+  "lipoilbalm": [
+   "lob"
+  ],
+  "lipoilbam": [
+   "lob"
+  ],
+  "sapduongmoibbia": [
+   "lob"
+  ],
+  "sonduongdangsapbbia": [
+   "lob"
+  ],
+  "huduongmoibbia": [
+   "lob"
+  ],
+  "matnamoibbia": [
+   "lob"
+  ],
+  "립오일밤": [
+   "lob"
+  ],
+  "삐아립오일밤": [
+   "lob"
+  ],
+  "buocdautienchodoimoikhoemanh": [
+   "lob"
+  ],
+  "sheabutter": [
+   "lob"
+  ],
+  "01sheabutter": [
+   "lob"
+  ],
+  "bbialipoilessense": [
+   "loe"
+  ],
+  "loe": [
+   "loe"
+  ],
+  "bbialipoilessence": [
+   "loe"
+  ],
+  "lipoilessense": [
+   "loe"
+  ],
+  "lipoilessence": [
+   "loe"
+  ],
+  "lipoilesence": [
+   "loe"
+  ],
+  "tinhchatduongmoibbia": [
+   "loe"
+  ],
+  "tuypduongmoibbia": [
+   "loe"
+  ],
+  "dauduongmoibbia": [
+   "loe"
+  ],
+  "립오일에센스": [
+   "loe"
+  ],
+  "삐아립오일에센스": [
+   "loe"
+  ],
+  "giauduongnhevuong": [
+   "loe"
+  ],
+  "butteressence": [
+   "loe"
+  ],
+  "01butteressence": [
+   "loe"
+  ],
+  "butterescence": [
+   "loe"
+  ],
+  "roseessence": [
+   "loe"
+  ],
+  "02roseessence": [
+   "loe"
+  ],
+  "bbialastpeneyeliner": [
+   "lpe"
+  ],
+  "lpe": [
+   "lpe"
+  ],
+  "lastpeneyeliner": [
+   "lpe"
+  ],
+  "peneyelinerbbia": [
+   "lpe"
+  ],
+  "kematnuocbbia": [
+   "lpe",
+   "ndbe"
+  ],
+  "butkematbbia": [
+   "lpe"
+  ],
+  "kematdangbutbbia": [
+   "lpe"
+  ],
+  "lastpenliner": [
+   "lpe"
+  ],
+  "bbiapenliner": [
+   "lpe"
+  ],
+  "라스트펜아이라이너": [
+   "lpe"
+  ],
+  "01sharpenblack": [
+   "lpe"
+  ],
+  "02sharpenbrown": [
+   "lpe"
+  ],
+  "03chocobrown": [
+   "lpe"
+  ],
+  "sharpenblack": [
+   "lpe"
+  ],
+  "sharpenbrown": [
+   "lpe"
+  ],
+  "chocobrown": [
+   "lpe"
+  ],
+  "sharpen": [
+   "lpe"
+  ],
+  "bbiaeyelinerline": [
+   "lpe"
+  ],
+  "bbialastpowderpencil": [
+   "lpp"
+  ],
+  "lpp": [
+   "lpp"
+  ],
+  "lastpowderpencil": [
+   "lpp"
+  ],
+  "powderpencil": [
+   "lpp"
+  ],
+  "lastpowder": [
+   "lpp"
+  ],
+  "powderpencilbbia": [
+   "lpp"
+  ],
+  "chikebongmatbbia": [
+   "lpp"
+  ],
+  "chikebongmatlastpowderpencil": [
+   "lpp"
+  ],
+  "chiaegyosalbbia": [
+   "lpp"
+  ],
+  "aegyoseries": [
+   "lpp"
+  ],
+  "aekyolinerseries": [
+   "lpp"
+  ],
+  "bbiamilkedition": [
+   "lpp"
+  ],
+  "milkedition": [
+   "lpp"
+  ],
+  "라스트파우더펜슬": [
+   "lpp"
+  ],
+  "삐아라스트파우더펜슬": [
+   "lpp"
+  ],
+  "cherrymilk": [
+   "lpp"
+  ],
+  "01cherrymilk": [
+   "lpp"
+  ],
+  "bananamilk": [
+   "lpp"
+  ],
+  "02bananamilk": [
+   "lpp"
+  ],
+  "peachmilk": [
+   "lpp"
+  ],
+  "03peachmilk": [
+   "lpp"
+  ],
+  "behongsang": [
+   "lpp"
+  ],
+  "bevangnhat": [
+   "lpp"
+  ],
+  "becamdao": [
+   "lpp"
+  ],
+  "lastpowerpencil": [
+   "lpp"
+  ],
+  "lastpowderpensil": [
+   "lpp"
+  ],
+  "bbialuckyshinetint": [
+   "lst"
+  ],
+  "lst": [
+   "lst"
+  ],
+  "luckyshinetint": [
+   "lst"
+  ],
+  "luckyshine": [
+   "lst"
+  ],
+  "luckyglow": [
+   "lst"
+  ],
+  "sonbongtintbbia": [
+   "lst"
+  ],
+  "sonbbialuckyshine": [
+   "lst"
+  ],
+  "bbialuckyshine": [
+   "lst"
+  ],
+  "bbialuckytint": [
+   "lst"
+  ],
+  "luckyshinetin": [
+   "lst"
+  ],
+  "luckyshinytint": [
+   "lst"
+  ],
+  "luckeyshinetint": [
+   "lst"
+  ],
+  "daylasongivaynhi": [
+   "lst"
+  ],
+  "01luckynude": [
+   "lst"
+  ],
+  "02luckypink": [
+   "lst"
+  ],
+  "03luckypeach": [
+   "lst"
+  ],
+  "04luckymauve": [
+   "lst"
+  ],
+  "05luckyplum": [
+   "lst"
+  ],
+  "06luckyrosy": [
+   "lst"
+  ],
+  "07luckynuts": [
+   "lst"
+  ],
+  "08luckyfig": [
+   "lst"
+  ],
+  "luckynude": [
+   "lst"
+  ],
+  "luckypink": [
+   "lst"
+  ],
+  "luckypeach": [
+   "lst"
+  ],
+  "luckymauve": [
+   "lst"
+  ],
+  "luckyplum": [
+   "lst"
+  ],
+  "luckyrosy": [
+   "lst"
+  ],
+  "luckynuts": [
+   "lst"
+  ],
+  "luckyfig": [
+   "lst"
+  ],
+  "bbialastvelvetliptint": [
+   "lvlt"
+  ],
+  "lvlt": [
+   "lvlt"
+  ],
+  "lastvelvetliptint": [
+   "lvlt"
+  ],
+  "bbialvlt": [
+   "lvlt"
+  ],
+  "sonkemlibbia": [
+   "lvlt",
+   "lvt"
+  ],
+  "sonkemlibbialastvelvetliptint": [
+   "lvlt"
+  ],
+  "sonbbialastvelvetliptint": [
+   "lvlt"
+  ],
+  "sontintlibbiavoden": [
+   "lvlt"
+  ],
+  "lastvelvetliptintbaobimoi": [
+   "lvlt"
+  ],
+  "lastvelvetliptintrenewal": [
+   "lvlt"
+  ],
+  "2026newvelvettint": [
+   "lvlt"
+  ],
+  "삐아라스트벨벳립틴트": [
+   "lvlt"
+  ],
+  "라스트벨벳립틴트": [
+   "lvlt"
+  ],
+  "lastvelvetlip": [
+   "lvlt"
+  ],
+  "lasvelvetliptint": [
+   "lvlt"
+  ],
+  "lastvevletliptint": [
+   "lvlt"
+  ],
+  "velvetliptint": [
+   "lvlt"
+  ],
+  "balvtr01r": [
+   "lvlt"
+  ],
+  "balvtr02r": [
+   "lvlt"
+  ],
+  "balvtr04r": [
+   "lvlt"
+  ],
+  "balvtr12r": [
+   "lvlt"
+  ],
+  "balvtr14r": [
+   "lvlt"
+  ],
+  "balvtr15r": [
+   "lvlt"
+  ],
+  "balvtr23r": [
+   "lvlt"
+  ],
+  "balvtr24r": [
+   "lvlt"
+  ],
+  "balvtr25r": [
+   "lvlt"
+  ],
+  "balvtr39r": [
+   "lvlt"
+  ],
+  "여리갑": [
+   "lvlt"
+  ],
+  "생기갑": [
+   "lvlt"
+  ],
+  "무드갑": [
+   "lvlt"
+  ],
+  "다정보스": [
+   "lvlt"
+  ],
+  "매정보스": [
+   "lvlt"
+  ],
+  "예민보스": [
+   "lvlt"
+  ],
+  "로코의정석": [
+   "lvlt"
+  ],
+  "흥행의정석": [
+   "lvlt"
+  ],
+  "막장의정석": [
+   "lvlt"
+  ],
+  "그리운척": [
+   "lvlt"
+  ],
+  "hongsanho": [
+   "lvlt"
+  ],
+  "docam": [
+   "lvlt"
+  ],
+  "camhong": [
+   "lvlt"
+  ],
+  "camchay": [
+   "lvlt"
+  ],
+  "dohong": [
+   "lvlt"
+  ],
+  "doman": [
+   "lvlt"
+  ],
+  "sanhoanhnau": [
+   "lvlt"
+  ],
+  "dohongdat": [
+   "lvlt"
+  ],
+  "donaudat": [
+   "lvlt"
+  ],
+  "doot": [
+   "lvlt"
+  ],
+  "bbialastvelvettint": [
+   "lvt"
+  ],
+  "lvt": [
+   "lvt"
+  ],
+  "lastvelvettint": [
+   "lvt"
+  ],
+  "lastvelvet": [
+   "lvt"
+  ],
+  "velvettint": [
+   "lvt"
+  ],
+  "thenewvelvet": [
+   "lvt"
+  ],
+  "themosticonicvelvettint": [
+   "lvt"
+  ],
+  "sonbbialastvelvettint": [
+   "lvt"
+  ],
+  "sonkembbialastvelvet": [
+   "lvt"
+  ],
+  "sontintnhungbbia": [
+   "lvt"
+  ],
+  "sonkemnhungbbia": [
+   "lvt"
+  ],
+  "sonbbialovuong": [
+   "lvt"
+  ],
+  "bbiavelvettint2025": [
+   "lvt"
+  ],
+  "lastvelvettint2025": [
+   "lvt"
+  ],
+  "moistvelvet": [
+   "lvt"
+  ],
+  "softvelvet": [
+   "lvt"
+  ],
+  "sonnhungduongam": [
+   "lvt"
+  ],
+  "sonnhunglinhe": [
+   "lvt"
+  ],
+  "hoanthienlammoi": [
+   "lvt"
+  ],
+  "bbialastvelvet": [
+   "lvt"
+  ],
+  "bbialastvelettint": [
+   "lvt"
+  ],
+  "lastvelvettin": [
+   "lvt"
+  ],
+  "v01": [
+   "lvt"
+  ],
+  "v02": [
+   "lvt"
+  ],
+  "v03": [
+   "lvt"
+  ],
+  "v04": [
+   "lvt"
+  ],
+  "v05": [
+   "lvt"
+  ],
+  "v11": [
+   "lvt"
+  ],
+  "v12": [
+   "lvt"
+  ],
+  "v13": [
+   "lvt"
+  ],
+  "v14": [
+   "lvt"
+  ],
+  "v16": [
+   "lvt"
+  ],
+  "v17": [
+   "lvt"
+  ],
+  "v18": [
+   "lvt"
+  ],
+  "v21": [
+   "lvt"
+  ],
+  "v23": [
+   "lvt"
+  ],
+  "v24": [
+   "lvt"
+  ],
+  "v25": [
+   "lvt"
+  ],
+  "v36": [
+   "lvt"
+  ],
+  "v39": [
+   "lvt"
+  ],
+  "v40": [
+   "lvt"
+  ],
+  "v41": [
+   "lvt"
+  ],
+  "v42": [
+   "lvt"
+  ],
+  "v43": [
+   "lvt"
+  ],
+  "v52": [
+   "lvt"
+  ],
+  "v53": [
+   "lvt"
+  ],
+  "v54": [
+   "lvt"
+  ],
+  "v01extrapure": [
+   "lvt"
+  ],
+  "v02extrabounce": [
+   "lvt"
+  ],
+  "v03extrared": [
+   "lvt"
+  ],
+  "v04extramood": [
+   "lvt"
+  ],
+  "v05extraforce": [
+   "lvt"
+  ],
+  "v11calmboss": [
+   "lvt"
+  ],
+  "v12sweetboss": [
+   "lvt"
+  ],
+  "v13seriousboss": [
+   "lvt"
+  ],
+  "v14chillboss": [
+   "lvt"
+  ],
+  "v16moregraceful": [
+   "lvt"
+  ],
+  "v17morepleasant": [
+   "lvt"
+  ],
+  "v18morecheerful": [
+   "lvt"
+  ],
+  "v21realnote": [
+   "lvt"
+  ],
+  "v23romanticnote": [
+   "lvt"
+  ],
+  "v24trendynote": [
+   "lvt"
+  ],
+  "v25finalnote": [
+   "lvt"
+  ],
+  "v36feigncool": [
+   "lvt"
+  ],
+  "v39feignlonging": [
+   "lvt"
+  ],
+  "v40summerrose": [
+   "lvt"
+  ],
+  "v41summerberry": [
+   "lvt"
+  ],
+  "v42sogoodfig": [
+   "lvt"
+  ],
+  "v43sogoodplum": [
+   "lvt"
+  ],
+  "v52chocolife": [
+   "lvt"
+  ],
+  "v53summermellow": [
+   "lvt"
+  ],
+  "v54summerblush": [
+   "lvt"
+  ],
+  "extrared": [
+   "lvt"
+  ],
+  "extraforce": [
+   "lvt"
+  ],
+  "extracute": [
+   "lvt"
+  ],
+  "calmboss": [
+   "lvt"
+  ],
+  "seriousboss": [
+   "lvt"
+  ],
+  "moregraceful": [
+   "lvt"
+  ],
+  "morepleasant": [
+   "lvt"
+  ],
+  "morecheerful": [
+   "lvt"
+  ],
+  "realnote": [
+   "lvt"
+  ],
+  "feigncool": [
+   "lvt"
+  ],
+  "summerrose": [
+   "lvt"
+  ],
+  "summerberry": [
+   "lvt"
+  ],
+  "sogoodfig": [
+   "lvt"
+  ],
+  "sogoodplum": [
+   "lvt"
+  ],
+  "chocolife": [
+   "lvt"
+  ],
+  "summermellow": [
+   "lvt"
+  ],
+  "summerblush": [
+   "lvt"
+  ],
+  "bbianeverdiebrusheyeliner": [
+   "ndbe"
+  ],
+  "ndbe": [
+   "ndbe"
+  ],
+  "neverdiebrushliner": [
+   "ndbe"
+  ],
+  "neverdieeyeliner": [
+   "ndbe"
+  ],
+  "neverdiebbia": [
+   "ndbe",
+   "ndm"
+  ],
+  "kematnuocneverdie": [
+   "ndbe"
+  ],
+  "butkematnuocbbiadauco": [
+   "ndbe"
+  ],
+  "butkematneverdie": [
+   "ndbe"
+  ],
+  "perfecteye": [
+   "ndbe"
+  ],
+  "네버다이브러쉬아이라이너": [
+   "ndbe"
+  ],
+  "삐아네버다이브러쉬아이라이너": [
+   "ndbe"
+  ],
+  "01matteblack": [
+   "ndbe"
+  ],
+  "02mattebrown": [
+   "ndbe"
+  ],
+  "den": [
+   "ndbe"
+  ],
+  "nauden": [
+   "ndbe"
+  ],
+  "nerverdie": [
+   "ndbe"
+  ],
+  "bbianeverdiemascara": [
+   "ndm"
+  ],
+  "ndm": [
+   "ndm"
+  ],
+  "mascarabbia": [
+   "ndm"
+  ],
+  "mascaraneverdie": [
+   "ndm"
+  ],
+  "chuotmibbia": [
+   "ndm"
+  ],
+  "mascarachongtroibbia": [
+   "ndm"
+  ],
+  "uonconghoanhao": [
+   "ndm"
+  ],
+  "powercurling": [
+   "ndm"
+  ],
+  "powerlash": [
+   "ndm"
+  ],
+  "powervolume": [
+   "ndm"
+  ],
+  "blackorbrown": [
+   "ndm"
+  ],
+  "네버다이마스카라": [
+   "ndm"
+  ],
+  "삐아네버다이마스카라": [
+   "ndm"
+  ],
+  "01powerblack": [
+   "ndm"
+  ],
+  "02powerbrown": [
+   "ndm"
+  ],
+  "neverdiemascarra": [
+   "ndm"
+  ],
+  "nerverdiemascara": [
+   "ndm"
+  ],
+  "bbianeverdiemascaraslim": [
+   "ndms"
+  ],
+  "ndms": [
+   "ndms"
+  ],
+  "neverdieslim": [
+   "ndms"
+  ],
+  "mascaraslimbbia": [
+   "ndms"
+  ],
+  "neverdieslimmascara": [
+   "ndms"
+  ],
+  "mascaracomanhbbia": [
+   "ndms"
+  ],
+  "chuotmicomanhbbia": [
+   "ndms"
+  ],
+  "mascaraxanhbbia": [
+   "ndms"
+  ],
+  "lightblue": [
+   "ndms"
+  ],
+  "neverdiecurling": [
+   "ndms"
+  ],
+  "dauchaisieumanh": [
+   "ndms"
+  ],
+  "delicatefixing": [
+   "ndms"
+  ],
+  "choosemyeyelashes": [
+   "ndms"
+  ],
+  "네버다이마스카라슬림": [
+   "ndms"
+  ],
+  "삐아네버다이마스카라슬림": [
+   "ndms"
+  ],
+  "01blackfit": [
+   "ndms"
+  ],
+  "02brownfit": [
+   "ndms"
+  ],
+  "03rosefit": [
+   "ndms"
+  ],
+  "maudenanhxam": [
+   "ndms"
+  ],
+  "maunautunhien": [
+   "ndms"
+  ],
+  "mauhongdo": [
+   "ndms"
+  ],
+  "neverdiemascaraslimlightblue": [
+   "ndms"
+  ],
+  "bbianudylippencil": [
+   "nlp"
+  ],
+  "nlp": [
+   "nlp"
+  ],
+  "nudypencil": [
+   "nlp"
+  ],
+  "nudilippencil": [
+   "nlp"
+  ],
+  "chikevienmoibbianudylippencil": [
+   "nlp"
+  ],
+  "chikevienmoibbia": [
+   "nlp"
+  ],
+  "chikemoibbia": [
+   "nlp"
+  ],
+  "chikemoinude": [
+   "nlp"
+  ],
+  "chimoinudy": [
+   "nlp"
+  ],
+  "myfirstlippencil": [
+   "nlp"
+  ],
+  "누디립펜슬": [
+   "nlp"
+  ],
+  "삐아누디립펜슬": [
+   "nlp"
+  ],
+  "bbianudyslimeyeliner": [
+   "nse"
+  ],
+  "nse": [
+   "nse"
+  ],
+  "nudyliner": [
+   "nse"
+  ],
+  "nudyeyeliner": [
+   "nse"
+  ],
+  "kematnudebbia": [
+   "nse"
+  ],
+  "kematgelnude": [
+   "nse"
+  ],
+  "chikematmaunude": [
+   "nse"
+  ],
+  "butkematnudy": [
+   "nse"
+  ],
+  "삐아누디슬림아이라이너": [
+   "nse"
+  ],
+  "누디슬림아이라이너": [
+   "nse"
+  ],
+  "nudeslimeyeliner": [
+   "nse"
+  ],
+  "nudynutty": [
+   "nse"
+  ],
+  "nudymauve": [
+   "nse"
+  ],
+  "nudepeach": [
+   "nse"
+  ],
+  "rosynudeeyes": [
+   "nse"
+  ],
+  "chicnudeeyes": [
+   "nse"
+  ],
+  "softnudeeyes": [
+   "nse"
+  ],
+  "bbiaoverglaze": [
+   "og"
+  ],
+  "overglaze": [
+   "og"
+  ],
+  "overglazelipgloss": [
+   "og"
+  ],
+  "sonbongoverglaze": [
+   "og"
+  ],
+  "오버글레이즈": [
+   "og"
+  ],
+  "01peachsyrup": [
+   "og"
+  ],
+  "02figsyrup": [
+   "og"
+  ],
+  "03grapesyrup": [
+   "og"
+  ],
+  "04cherrysyrup": [
+   "og"
+  ],
+  "05grapefruitsyrup": [
+   "og"
+  ],
+  "피치당": [
+   "og"
+  ],
+  "피그당": [
+   "og"
+  ],
+  "포도당": [
+   "og"
+  ],
+  "체리당": [
+   "og"
+  ],
+  "자몽당": [
+   "og"
+  ],
+  "사과당": [
+   "og"
+  ],
+  "syrupseries": [
+   "og"
+  ],
+  "peachsyrup": [
+   "og"
+  ],
+  "figsyrup": [
+   "og"
+  ],
+  "grapesyrup": [
+   "og"
+  ],
+  "cherrysyrup": [
+   "og"
+  ],
+  "grapefruitsyrup": [
+   "og"
+  ],
+  "applesyrup": [
+   "og"
+  ],
+  "bbiaoverglazestick": [
+   "ogs"
+  ],
+  "ogs": [
+   "ogs"
+  ],
+  "overglazestick": [
+   "ogs"
+  ],
+  "overglazestik": [
+   "ogs"
+  ],
+  "glazestick": [
+   "ogs"
+  ],
+  "sonbutduongbongbbia": [
+   "ogs"
+  ],
+  "sonduongbongoverglazestick": [
+   "ogs"
+  ],
+  "sonthoibongbbia": [
+   "ogs"
+  ],
+  "오버글레이즈스틱": [
+   "ogs"
+  ],
+  "삐아오버글레이즈스틱": [
+   "ogs"
+  ],
+  "tastyglazeradiance": [
+   "ogs"
+  ],
+  "deliciouscoloreasyglaze": [
+   "ogs"
+  ],
+  "glazemenu": [
+   "ogs"
+  ],
+  "banhtrangguong": [
+   "ogs"
+  ],
+  "originalglaze": [
+   "ogs"
+  ],
+  "01originalglaze": [
+   "ogs"
+  ],
+  "candyglaze": [
+   "ogs"
+  ],
+  "02candyglaze": [
+   "ogs"
+  ],
+  "grapeglaze": [
+   "ogs"
+  ],
+  "03grapeglaze": [
+   "ogs"
+  ],
+  "figglaze": [
+   "ogs"
+  ],
+  "04figglaze": [
+   "ogs"
+  ],
+  "05caramelglaze": [
+   "ogs"
+  ],
+  "chocoglaze": [
+   "ogs"
+  ],
+  "06chocoglaze": [
+   "ogs"
+  ],
+  "honeyglaze": [
+   "ogs"
+  ],
+  "07honeyglaze": [
+   "ogs"
+  ],
+  "rtwep": [
+   "rtwep"
+  ],
+  "rtweye": [
+   "rtwep"
+  ],
+  "bangphanmat6obbia": [
+   "rtwep"
+  ],
+  "bangmatreadytowear": [
+   "rtwep"
+  ],
+  "bangmatrtw": [
+   "rtwep"
+  ],
+  "bbiartwpalette": [
+   "rtwep"
+  ],
+  "readytoweareyepallete": [
+   "rtwep"
+  ],
+  "레디투웨어아이팔레트": [
+   "rtwep"
+  ],
+  "bangmautongquan": [
+   "rtwep"
+  ],
+  "rtwl": [
+   "rtwl"
+  ],
+  "waterlipstick": [
+   "rtwl"
+  ],
+  "waterlipstickbbia": [
+   "rtwl"
+  ],
+  "sonthoitintbongbbia": [
+   "rtwl"
+  ],
+  "sonnuocbbia": [
+   "rtwl"
+  ],
+  "레디투웨어워터립스틱": [
+   "rtwl"
+  ],
+  "삐아레디투웨어워터립스틱": [
+   "rtwl"
+  ],
+  "tonenudediudang": [
+   "rtwl"
+  ],
+  "sacnudenhenhang": [
+   "rtwl"
+  ]
+ },
+ "hub_root": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/",
+ "live_site": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/",
+ "data_root": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/",
+ "release_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261201/BBIA-KV-Guideline-Kit-v4.zip",
+ "search_url_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/?q={query}",
+ "languages": [
+  "vi",
+  "en",
+  "ko"
+ ],
+ "default_language": "vi",
+ "canonical_ai_language": "vi",
+ "lang_url_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/?lang={vi|en|ko}"
+}

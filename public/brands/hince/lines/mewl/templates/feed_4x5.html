@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Water Liquid Glow feed 4x5</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* Mood Enhancer Water Liquid Glow — shade spotlight W001 New Allure, 1080x1350.
+     Layout = shade_section without the model photo (data.json): badge → code → name → description → lip/product half + shade panel half. */
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constan.ttf"); font-weight: 400; }
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Bold.ttf"); font-weight: 700; }
+  @font-face { font-family: "Montserrat"; src: url("../../../fonts/Montserrat-Medium.ttf"); font-weight: 500; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #FFFFFF; }
+  .abs { position: absolute; }
+  .hince { left: 480px; top: 45px; width: 121px; }
+  /* rhombus badge (element badge_diamond, #D47379) with the white number */
+  .badge { left: 486px; top: 128px; width: 109px; }
+  .code { left: 0; width: 1080px; top: 202px; text-align: center; color: #B05963; font: 400 36.7px/1 "Constantia"; letter-spacing: -0.02em; }
+  .name { left: 0; width: 1080px; top: 246px; text-align: center; color: #B05963; font: 400 97.2px/1 "Constantia"; letter-spacing: -0.02em; }
+  .desc { left: 140px; width: 800px; top: 368px; text-align: center; color: rgba(0,0,0,.8); font: 400 32.4px/1.6 "Noto Sans"; letter-spacing: -0.02em; }
+  .desc b { font-weight: 700; }
+  .line { left: 0; width: 1080px; top: 512px; text-align: center; color: #865C5D; font: 400 23.8px/1.2 "Constantia"; letter-spacing: 0.02em; }
+  /* lower block: left = product on the palest stop of the W001 panel gradient, right = card_shade_panel (bleeds to the right and bottom edges) */
+  .left { left: 0; top: 599px; width: 540px; height: 751px;
+          background: linear-gradient(225deg, #F2CAC0 0%, #F8E2DC 55%, #FCF2EF 100%); }
+  .glow { left: 40px; top: 640px; width: 460px; height: 640px;
+          background: radial-gradient(ellipse at 50% 45%, rgba(255,255,255,.85) 0%, rgba(255,255,255,0) 68%); }
+  .smear { left: 150px; top: 1010px; width: 380px; transform: rotate(-12deg); opacity: .95; }
+  .prod { left: 116px; top: 650px; height: 620px; }
+  .panel { left: 540px; top: 599px; width: 540px; height: 751px; }
+
+html{overflow:hidden;background:#FFFFFF;}
+</style>
+</head>
+<body>
+<div class="c">
+  <img class="abs hince" src="../../../brand/assets/brand__logo__logotype_color.webp" alt="hince">
+  <img class="abs badge" src="../assets/mewl__element__badge_diamond_01.webp" alt="01">
+  <div class="abs code">01</div>
+  <div class="abs name">New Allure</div>
+  <div class="abs desc"><b>Màu be hồng</b> thêm một nét thanh lịch mới<br>cho vẻ ngoài mỗi ngày của bạn.</div>
+  <div class="abs line">MOOD ENHANCER WATER LIQUID GLOW</div>
+  <div class="abs left"></div>
+  <div class="abs glow"></div>
+  <img class="abs smear" src="../assets/mewl__texture__smear_W001_new_allure.webp" alt="">
+  <img class="abs prod" src="../assets/mewl__product__W001_new_allure.webp" alt="W001 New Allure">
+  <img class="abs panel" src="../assets/mewl__element__card_shade_panel_W001.webp" alt="">
+</div>
+</body>
+</html>

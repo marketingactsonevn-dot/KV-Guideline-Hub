@@ -1,0 +1,971 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "ndep_all_about_attitude",
+ "name": "All About Attitude Collection",
+ "product_type": "eye palette",
+ "use_when": "Thiết kế ảnh/video cho hince New Depth Eyeshadow Palette màu 01 Gentle And Firm hoặc 02 Off Balance (All About Attitude Collection, đợt 5th, thu-đông 2021).",
+ "aliases": [
+  "All About Attitude Collection",
+  "All About Attitude",
+  "all about attitude",
+  "allaboutattitude",
+  "ATTITUDE",
+  "my own attitude",
+  "BST All About Attitude",
+  "bộ sưu tập All About Attitude",
+  "hince attitude",
+  "New Depth 5th",
+  "hince 5th palette",
+  "01",
+  "01 Gentle And Firm",
+  "Gentle And Firm",
+  "Gentle & Firm",
+  "gentle and firm",
+  "gentle firm",
+  "warm palette 01",
+  "02",
+  "02 Off Balance",
+  "Off Balance",
+  "off balance",
+  "offbalance",
+  "cool palette 02",
+  "LOW KEY",
+  "AMBIENT",
+  "DEEP GLOW",
+  "HEAVY DUTY",
+  "CREED",
+  "STAND OUT",
+  "MELLOW UP",
+  "CLEAR CUT",
+  "HARD LINE",
+  "SLEEK DOWN",
+  "BEAR TO WEAR",
+  "OUTDARE",
+  "CARELESS",
+  "FAST LANE",
+  "SLIP OUT",
+  "UP FRONT",
+  "LOW RIDER",
+  "UNCOMMON",
+  "LIBERTY",
+  "New Depth Eyeshadow Palette",
+  "bảng phấn mắt hince New Depth"
+ ],
+ "applies_to_lines": [
+  "ndep"
+ ],
+ "shades": [
+  {
+   "line": "ndep",
+   "code": "01",
+   "name": "Gentle And Firm",
+   "hex": "#D5AF88",
+   "hex_from": "29fb60 / 039_pixel__01 (nền trang màu 01, không phải màu phấn)"
+  },
+  {
+   "line": "ndep",
+   "code": "02",
+   "name": "Off Balance",
+   "hex": "#DCCAF2",
+   "hex_from": "a97d57 / 046_pixel_cool_copy (nền trang màu 02, không phải màu phấn)"
+  }
+ ],
+ "story": "All About Attitude là đợt ra mắt của New Depth Eyeshadow Palette với thông điệp 'my own attitude': chất phấn mịn, đầy màu sắc khai phá góc nhìn và quan điểm mới. 01 Gentle And Firm kết hợp nâu ấm với xanh lam; 02 Off Balance kết hợp tím hoa cà trầm với nâu đỏ.",
+ "mood_keywords": [
+  "Khí chất",
+  "táo bạo, đậm nét",
+  "mang chất tạp chí (editorial)",
+  "Môi đỏ",
+  "vàng cát ấm",
+  "Tím oải hương",
+  "Chuyển sắc ánh ngọc trai"
+ ],
+ "signature": [
+  "Hero 'All About ATTITUDE': chữ ATTITUDE serif tương phản cao chuyển sắc tím → xanh lá → xám tím, 'All'/'About' italic nhỏ ở hai góc, đè lên ảnh hai model áo nâu đỏ trên nền gradient hồng-tím-xanh ngọc (PNG kèm ảnh).",
+  "Logotype 'New Depth EYESHADOW PALETTE' serif hẹp cao màu xanh xám đè lên ảnh model áo lụa nâu đỏ, nền đỏ gạch (PNG kèm ảnh).",
+  "Trang màu: bảng mở nắp giữa khung trên vệt phấn thật của chính bảng; nền giấy vẽ tay cát ấm (01) hoặc lavender loang trắng (02); '01' nhỏ + 'GENTLE & FIRM' Constantia HOA 86 px tracking -30.",
+  "Lưới ô phấn dưới tiêu đề Constantia HOA giãn 'ALL ABOUT ATTITUDE': ảnh mắt | vệt phấn với [nhãn kết cấu] + tên ô Constantia HOA + mô tả màu.",
+  "Ảnh model cận mặt môi đỏ gạch/đỏ rượu, nhãn ảnh Constantia HOA trắng 41.5 px 2 dòng ở góc dưới ('LOW KEY / CLEAR-CUT', 'CREED')."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/_Palette_Description_VIE_5th_VIE_Descriptions_1_Warm_en_780_p1_warm_VN_29fb60",
+   "what": "01 Gentle & Firm: hero '컬렉션메인' (pixel 00_-컬렉션-페이지_eri_cn + type my own attitude), lettering New Depth trên ảnh (Layer 14), trang màu 039, lưới 발색 Layer 3–12 + type, nhãn ảnh model."
+  },
+  {
+   "file": "research/_psd/hince/dow_Palette_Description_VIE_5th_VIE_Descriptions_2_Cool_780_p2_Cool_VN_a97d57",
+   "what": "02 Off Balance: trang màu 046 (lavender), lưới 발색 Layer 25–34 + tên ô, body Akkurat 41.5, khối LƯU Ý."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince New Depth Eyeshadow Palette/Description/hince_New_Depth_Eyeshadow_Palette_Description_VIE_5th_VIE_Descriptions_1_Warm_1200x1500_Cut_p1_warm__1200__VN___*.jpg",
+   "what": "bản cắt 4:5 chính thức (hero 01_01, trang màu 02_01, lưới 03_05) — refs + lettering ATTITUDE."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince New Depth Eyeshadow Palette/Nukki/ (…01-gentle-and-firm…product…7d1567, …02-off-balance…product…0ab7d0)",
+   "what": "cut-out sản phẩm 01, 02"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#C29674",
+   "from": "29fb60 / 039_pixel__01 (góc trên trái)",
+   "use": "đầu gradient giấy cát trang 01"
+  },
+  {
+   "role": "nền",
+   "hex": "#D5AF88",
+   "from": "29fb60 / 039_pixel__01 (giữa)",
+   "use": "giữa gradient cát"
+  },
+  {
+   "role": "nền",
+   "hex": "#EADAC0",
+   "from": "29fb60 / 039_pixel__01 (góc dưới phải)",
+   "use": "cuối gradient cát, vùng chữ"
+  },
+  {
+   "role": "nền",
+   "hex": "#D8C5E9",
+   "from": "a97d57 / 046_pixel_cool_copy (y 0.5, trái)",
+   "use": "đầu gradient lavender trang 02"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCCAF2",
+   "from": "a97d57 / 046_pixel_cool_copy (y 0.6–0.9)",
+   "use": "lavender chính trang 02"
+  },
+  {
+   "role": "nền",
+   "hex": "#F9FAFC",
+   "from": "a97d57 / 046_pixel_cool_copy (mảng loang trắng y 0.8–0.9)",
+   "use": "loang trắng cuối gradient 02"
+  },
+  {
+   "role": "nền",
+   "hex": "#D0BFB5",
+   "from": "29fb60 / 컬렉션메인 / Rectangle 1",
+   "use": "khối nền dưới hero (bị ảnh phủ)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#010101",
+   "from": "29fb60 / GENTLE & FIRM",
+   "use": "tên màu + body trên nền sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#333333",
+   "from": "29fb60 / 발색 / AMBIENT; a97d57 / SLEEK DOWN",
+   "use": "chữ trên vệt phấn sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#000005",
+   "from": "a97d57 / Tìm thấy tự do từ sự kết hợp… (Akkurat 41.5)",
+   "use": "Chữ nội dung trang 02"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DBAB81",
+   "from": "29fb60 / group 2 DropShadow 84%",
+   "use": "màu bóng đổ ấm dưới sản phẩm"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "sand_paper_01",
+   "stops": [
+    [
+     "#C29674",
+     0
+    ],
+    [
+     "#D5AF88",
+     55
+    ],
+    [
+     "#EADAC0",
+     100
+    ]
+   ],
+   "angle": 160,
+   "from": "29fb60 / 039_pixel__01 (lấy mẫu; nền gốc là giấy vẽ tay)"
+  },
+  {
+   "name": "lavender_wash_02",
+   "stops": [
+    [
+     "#D8C5E9",
+     0
+    ],
+    [
+     "#DCCAF2",
+     55
+    ],
+    [
+     "#F9FAFC",
+     100
+    ]
+   ],
+   "angle": 170,
+   "from": "a97d57 / 046_pixel_cool_copy (lấy mẫu; nền gốc loang)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "shade name (trang màu)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 86.4,
+   "tracking": -30,
+   "leading": 0.65,
+   "case": "upper",
+   "color": "#010101",
+   "effects": "none",
+   "sample": "GENTLE & FIRM",
+   "from": "29fb60 / GENTLE & FIRM"
+  },
+  {
+   "role": "body (trang màu)",
+   "font_original": "Akkurat",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": 0,
+   "leading": 1.44,
+   "case": "sentence",
+   "color": "#010101",
+   "effects": "none",
+   "sample": "Khám phá sức mạnh nội tại của bạn bằng sự kết hợp giữa màu nâu ấm và sắc xanh lam",
+   "from": "29fb60 / Khám phá sức mạnh nội tại…"
+  },
+  {
+   "role": "Văn bản thân bài (trang 02)",
+   "font_original": "Akkurat",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41.5,
+   "tracking": -15,
+   "leading": 1.27,
+   "case": "sentence",
+   "color": "#000005",
+   "effects": "none",
+   "sample": "Tìm thấy tự do từ sự kết hợp hài hòa giữa màu tím hoa cà trầm đậm và…",
+   "from": "a97d57 / Tìm thấy tự do từ sự kết hợp…"
+  },
+  {
+   "role": "Tên dòng sản phẩm (mục/section)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#010101",
+   "effects": "none; 2 dòng NEW DEPTH / EYESHADOW PALETTE",
+   "sample": "NEW DEPTH EYESHADOW PALETTE",
+   "from": "29fb60 / NEW DEPTH EYESHADOW PALETTE"
+  },
+  {
+   "role": "hero subline (trên ảnh)",
+   "font_original": "Akkurat",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "my own attitude",
+   "from": "29fb60 / 컬렉션메인 / my own attitude"
+  },
+  {
+   "role": "hero body (trên ảnh)",
+   "font_original": "Akkurat + MyriadPro-Regular (dấu VN)",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.2,
+   "tracking": 0,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Chất phấn mịn, đầy màu sắc biến thế giới trở nên sống động",
+   "from": "29fb60 / 컬렉션메인 / Chất phấn mịn, đầy màu sắc…"
+  },
+  {
+   "role": "pan name (lưới ô phấn)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44.3,
+   "tracking": 0,
+   "leading": 1.12,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none; #333333 trên vệt sáng",
+   "sample": "LOW KEY",
+   "from": "29fb60 / 발색 / LOW KEY"
+  },
+  {
+   "role": "Nhãn hiệu ứng bề mặt (finish)",
+   "font_original": "Akkurat",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.7,
+   "tracking": 0,
+   "leading": 1.8,
+   "case": "lower",
+   "color": "#FFFFFF",
+   "effects": "trong ngoặc vuông",
+   "sample": "[velvet lì]",
+   "from": "29fb60 / 발색 / [velvet lì ]"
+  },
+  {
+   "role": "Mô tả ngắn ô màu",
+   "font_original": "Akkurat",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.5,
+   "tracking": -15,
+   "leading": 1.64,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Màu be vàng nhạt",
+   "from": "29fb60 / 발색 / Màu be vàng nhạt"
+  },
+  {
+   "role": "photo label (nhãn ảnh model)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41.5,
+   "tracking": -20,
+   "leading": 1.4,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none; góc dưới trái/phải ảnh, lề 40 px @780",
+   "sample": "LOW KEY CLEAR-CUT",
+   "from": "29fb60 / LOW KEY CLEAR-CUT"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "all_about_attitude_photo",
+   "text": "All About ATTITUDE",
+   "desc": "'ATTITUDE' serif hiện đại tương phản cao, chữ a/i dạng thường xen chữ hoa, cao ≈ 0.09 khung, rộng ≈ 0.85 khung, chuyển sắc ngang tím → xanh lá → xám tím; 'All' (trái) và 'About' (phải) italic serif tím nhỏ phía trên. Gộp pixel với ảnh hai model trên nền gradient hồng-tím-xanh ngọc; ảnh 4:5 chính thức 1200×1500, phía dưới có chữ trắng 'MY OWN ATTITUDE' + 3 dòng body.",
+   "asset": "assets/ndep_all_about_attitude__lettering__all_about_attitude_on_photo.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (lớp pixel trang collection '00_eri_cn', không có lớp chữ tách riêng)",
+   "recipe": "Serif hiện đại tương phản cao, chữ ATTITUDE in hoa trộn a/i thường; gradient ngang #8B3FBF → #7DC25A → #8C7FA0 (đo bằng mắt); 'All'/'About' italic ≈ 0.35 cao chữ ở hai góc trên.",
+   "ai_prompt": "Beauty campaign cover: the word ATTITUDE in tall modern high-contrast serif with mixed-case letterforms, horizontal gradient purple to green to grey-lavender, small italic serif words 'All' top-left and 'About' top-right, over two Asian models' faces against a pink-purple-teal gradient backdrop.",
+   "when": "Ảnh bìa / slide mở đầu bài 01 hoặc 02; dùng nguyên ảnh full-bleed 4:5.",
+   "dont": [
+    "không tách chữ khỏi ảnh",
+    "không đặt thành ô nổi giữa nền khác",
+    "không phóng quá 1.4×"
+   ],
+   "svg": "assets/ndep_all_about_attitude__lettering__all_about_attitude_on_photo.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 258 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "new_depth_eyeshadow_palette_photo",
+   "text": "New Depth EYESHADOW PALETTE",
+   "desc": "'New' và 'Depth' serif italic nhỏ hai đầu, 'EYESHADOW / PALETTE' serif hẹp cao tương phản mạnh 2 dòng căn giữa, xanh xám (≈ #7FA3A4) chuyển hồng ở phần đè lên da; vẽ phẳng vào ảnh model áo lụa nâu đỏ nền đỏ gạch. Bản cắt 4:5 (780×975) từ Layer 14.",
+   "asset": "assets/ndep_all_about_attitude__lettering__new_depth_eyeshadow_palette_on_photo.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (lớp pixel 'Layer 14')",
+   "recipe": "Didone condensed in hoa cao ≈ 0.09 khung cho EYESHADOW/PALETTE; 'New'/'Depth' italic ≈ 0.4 cao chữ hoa; màu #7FA3A4 blend Color/Overlay để đổi sắc trên da.",
+   "ai_prompt": "Fashion beauty poster: small italic serif 'New' and 'Depth' above, 'EYESHADOW PALETTE' in very tall condensed high-contrast serif capitals on two centered lines, muted teal-grey turning dusty pink where it crosses skin, over a portrait of a woman in a rust silk top on a brick-red background.",
+   "when": "Slide giới thiệu dòng trong đợt All About Attitude; full-bleed.",
+   "dont": [
+    "không cắt chữ khỏi ảnh",
+    "không dùng cho Narrative/The Beginning"
+   ],
+   "svg": "assets/ndep_all_about_attitude__lettering__new_depth_eyeshadow_palette_on_photo.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 319 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "smear_low_key",
+   "name": "Vệt phấn LOW KEY (01, velvet lì, be vàng nhạt)",
+   "type": "texture",
+   "asset": "assets/ndep_all_about_attitude__element__texture_smear_lowkey.webp",
+   "desc": "Vệt phấn ép vỡ thật, trong suốt.",
+   "spec": "576×572 px; rộng 300–460 px @1080; xoay ±25°.",
+   "when": "Trang màu 01, lưới ô phấn 01.",
+   "placement": "sau sản phẩm, tràn mép",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_heavy_duty",
+   "name": "Vệt phấn HEAVY DUTY (01, nhũ mịn pha hạt nhũ)",
+   "type": "texture",
+   "asset": "assets/ndep_all_about_attitude__element__texture_smear_heavyduty.webp",
+   "desc": "Vệt nhũ đồng hạt lớn.",
+   "spec": "611×614 px; rộng 320–460 px.",
+   "when": "Trang 01.",
+   "placement": "góc trên phải",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_creed",
+   "name": "Vệt phấn CREED (01, velvet lì cam gạch trầm)",
+   "type": "texture",
+   "asset": "assets/ndep_all_about_attitude__element__texture_smear_creed.webp",
+   "desc": "Vệt lì cam gạch, mép nứt.",
+   "spec": "609×619 px.",
+   "when": "Trang 01.",
+   "placement": "giữa trái",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_clear_cut",
+   "name": "Vệt phấn CLEAR CUT (01, hạt nhũ sáp dính trắng)",
+   "type": "texture",
+   "asset": "assets/ndep_all_about_attitude__element__texture_smear_clearcut.webp",
+   "desc": "Nhũ trắng ngà hạt xanh nhạt, nửa trong.",
+   "spec": "655×603 px; chỉ trên nền trung bình/đậm.",
+   "when": "Trang 01.",
+   "placement": "trên giữa, sau nắp gương",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_attitude",
+   "name": "Vệt phấn ATTITUDE (01, satin lì xanh trầm)",
+   "type": "texture",
+   "asset": "assets/ndep_all_about_attitude__element__texture_smear_attitude.webp",
+   "desc": "Vệt satin xanh lam xám — ô nhấn của 01.",
+   "spec": "546×474 px.",
+   "when": "Trang 01.",
+   "placement": "phải",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_sleek_down",
+   "name": "Vệt phấn SLEEK DOWN (02, be hồng nhạt)",
+   "type": "texture",
+   "asset": "assets/ndep_all_about_attitude__element__texture_smear_sleekdown.webp",
+   "desc": "Vệt lì be hồng nhạt, mép vỡ.",
+   "spec": "657×625 px; chữ trên vệt dùng #333333.",
+   "when": "Trang 02.",
+   "placement": "góc trên/dưới, tràn mép",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_bear_to_wear",
+   "name": "Vệt phấn BEAR TO WEAR (02, nhũ hồng đào)",
+   "type": "texture",
+   "asset": "assets/ndep_all_about_attitude__element__texture_smear_beartowear.webp",
+   "desc": "Vệt nhũ mịn hồng đào.",
+   "spec": "582×582 px.",
+   "when": "Trang 02.",
+   "placement": "dưới phải",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_outdare",
+   "name": "Vệt phấn OUTDARE (02, đỏ rượu lì)",
+   "type": "texture",
+   "asset": "assets/ndep_all_about_attitude__element__texture_smear_outdare.webp",
+   "desc": "Vệt lì đỏ rượu đậm.",
+   "spec": "631×610 px; chữ trắng trên vệt.",
+   "when": "Trang 02.",
+   "placement": "phải sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_slip_out",
+   "name": "Vệt phấn SLIP OUT (02, hồng đất lì)",
+   "type": "texture",
+   "asset": "assets/ndep_all_about_attitude__element__texture_smear_slipout.webp",
+   "desc": "Vệt lì hồng đất, mép nứt.",
+   "spec": "647×520 px.",
+   "when": "Trang 02.",
+   "placement": "góc trên phải / dưới",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_low_rider",
+   "name": "Vệt phấn LOW RIDER (02, hạt nhũ lớn đồng)",
+   "type": "texture",
+   "asset": "assets/ndep_all_about_attitude__element__texture_smear_lowrider.webp",
+   "desc": "Hạt nhũ lớn đồng-vàng.",
+   "spec": "693×642 px.",
+   "when": "Trang 02.",
+   "placement": "dưới",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_liberty",
+   "name": "Vệt phấn LIBERTY (02, nâu đỏ lì)",
+   "type": "texture",
+   "asset": "assets/ndep_all_about_attitude__element__texture_smear_liberty.webp",
+   "desc": "Vệt lì nâu đỏ, đuôi quét mờ.",
+   "spec": "643×710 px.",
+   "when": "Trang 02.",
+   "placement": "trái sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pan_grid_row",
+   "name": "Hàng lưới ô phấn",
+   "type": "card",
+   "asset": "assets/ndep_all_about_attitude__element__spec_pan_grid_row.webp",
+   "desc": "Ảnh mắt macro | vệt phấn trên nền trắng; chữ căn giữa nửa phải.",
+   "spec": "Hàng 1080×346 @1080 (390×250 trên 780), 2 ô 540×346 không khe; nửa phải nền #FFFFFF (Rectangle 2) + vệt phấn clip; [nhãn] 27.7 / tên ô Constantia 44.3 / mô tả 30.5; tiêu đề trang 'ALL ABOUT ATTITUDE' Constantia HOA giãn chữ 2 dòng.",
+   "when": "Giới thiệu 10 ô của 01 (LOW KEY → HARD LINE) hoặc 02 (SLEEK DOWN → LIBERTY).",
+   "placement": "xếp dọc full-width",
+   "svg": "assets/ndep_all_about_attitude__element__spec_pan_grid_row.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ ô phấn mắt tối giản (ALL ABOUT ATTITU)",
+   "type": "frame",
+   "asset": "assets/ndep_all_about_attitude__element__kit_pan_grid.webp",
+   "svg": "assets/ndep_all_about_attitude__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ ô phấn đánh số mảnh 01–08 giúp trình bày công thức tán màu mắt sạch đẹp chuẩn Hàn.",
+   "spec": "Viền mảnh 0.8 px, ô màu pha nhẹ theo bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) trên Feed 4:5",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (ALL ABOUT ATTITU)",
+   "type": "label",
+   "asset": "assets/ndep_all_about_attitude__element__kit_callout_pointer.webp",
+   "svg": "assets/ndep_all_about_attitude__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng chia tiêu đề và mô tả ngắn.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng.",
+   "when": "Chú thích từng ô phấn hoặc chất phấn trên ảnh macro",
+   "placement": "Trỏ trực tiếp từ ô phấn sang mô tả ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "attitude_hero",
+   "name": "Hero ATTITUDE",
+   "format": "4x5",
+   "ref": "refs/ndep_all_about_attitude__ref__attitude_hero_4x5.webp",
+   "zones": [
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh 2 model ngược chiều trên nền gradient tím-hồng-xanh"
+    },
+    {
+     "name": "dòng phụ",
+     "x": 0.1,
+     "y": 0.0711,
+     "w": 0.8,
+     "h": 0.0415,
+     "px": [
+      108,
+      96,
+      864,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ nghiêng All (trái) và About (phải)",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.0667,
+     "y": 0.1126,
+     "w": 0.8889,
+     "h": 0.1659,
+     "px": [
+      72,
+      152,
+      960,
+      224
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering lớn aTTiTuDe",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    }
+   ],
+   "rules": [
+    "dùng nguyên asset all_about_attitude_on_photo",
+    "chữ thêm (nếu có) trắng ở 20% dưới"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1499
+   ]
+  },
+  {
+   "id": "shade_page",
+   "name": "Trang màu",
+   "format": "4x5",
+   "ref": "refs/ndep_all_about_attitude__ref__shade_page_01_gentle_and_firm.webp",
+   "zones": [
+    {
+     "name": "các vệt chất (smear)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Nền vệt phấn mắt tán full-bleed"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.1778,
+     "y": 0.2,
+     "w": 0.6444,
+     "h": 0.6889,
+     "px": [
+      192,
+      216,
+      696,
+      744
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bảng mắt 10 ô mở nắp chính giữa",
+     "layer_note": "L2 đặt trên: smears (L0)"
+    }
+   ],
+   "rules": [
+    "nền giấy cát (01) / lavender (02)",
+    "vệt phấn đúng bảng",
+    "chữ đen căn giữa"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1200,
+    1212
+   ]
+  },
+  {
+   "id": "pan_grid",
+   "name": "Lưới ô phấn ALL ABOUT ATTITUDE",
+   "format": "4x5",
+   "ref": "refs/ndep_all_about_attitude__ref__pan_grid_all_about_attitude.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2,
+     "y": 0.0,
+     "w": 0.6,
+     "h": 0.1185,
+     "px": [
+      216,
+      0,
+      648,
+      160
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ALL ABOUT / ATTITUDE"
+    },
+    {
+     "name": "hàng 1",
+     "x": 0.0,
+     "y": 0.1304,
+     "w": 1.0,
+     "h": 0.2904,
+     "px": [
+      0,
+      176,
+      1080,
+      392
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh mắt | vệt phấn"
+    },
+    {
+     "name": "hàng 2",
+     "x": 0.0,
+     "y": 0.4207,
+     "w": 1.0,
+     "h": 0.2904,
+     "px": [
+      0,
+      568,
+      1080,
+      392
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh mắt | vệt phấn"
+    },
+    {
+     "name": "hàng 3",
+     "x": 0.0,
+     "y": 0.7111,
+     "w": 1.0,
+     "h": 0.2889,
+     "px": [
+      0,
+      960,
+      1080,
+      390
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh mắt | vệt phấn"
+    }
+   ],
+   "rules": [
+    "không khe giữa ô",
+    "chữ trắng trên vệt tối, #333333 trên vệt sáng"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1455
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Bảng mở nắp chính diện; hoặc hai bảng 01 + 02 đặt chéo trên nền gradient tím-xanh ngọc (ảnh 043, chỉ có trong ref).",
+  "model": "Model châu Á tóc buộc gọn, môi đỏ gạch/đỏ rượu đậm, mắt dùng màu xanh lam (01) hoặc tím hoa cà (02); trang phục nâu đỏ, xanh coban.",
+  "background": "Đỏ gạch, cam đất, gradient hồng-tím-xanh ngọc (hero); trang màu giấy cát / lavender.",
+  "light": "Studio đều, tương phản vừa; bóng đổ ấm #DBAB81 dưới sản phẩm.",
+  "props": "Chỉ phấn nghiền của bảng."
+ },
+ "copy_voice": "Giọng tự tin, khám phá bản thân ('Khám phá sức mạnh nội tại của bạn', 'Tìm thấy tự do…'); 'my own attitude' giữ tiếng Anh; tên ô phấn giữ tiếng Anh HOA.",
+ "do": [
+  "Dùng đúng bộ vệt phấn: 01 = LOW KEY…HARD LINE; 02 = SLEEK DOWN…LIBERTY.",
+  "Tên màu Constantia HOA, số nhỏ phía trên.",
+  "Logo hince đen trên nền sáng, trắng trên ảnh."
+ ],
+ "dont": [
+  "Không dùng vệt phấn 01 cho 02 và ngược lại.",
+  "Không dùng lettering RISE·SHINE·OPEN / TOUCH TO YOUR SCENE (đợt khác).",
+  "Chỉ dùng claim có trong thiết kế HQ gốc / APPROVED CLAIMS catalog TSV (dịch sang tiếng Việt); không tự thêm claim ngoài nguồn HQ."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ndep_all_about_attitude__ref__attitude_hero_4x5.webp",
+   "shows": "Hero All About ATTITUDE 4:5 chính thức"
+  },
+  {
+   "file": "refs/ndep_all_about_attitude__ref__shade_page_01_gentle_and_firm.webp",
+   "shows": "Trang màu 01 trên nền cát"
+  },
+  {
+   "file": "refs/ndep_all_about_attitude__ref__pan_grid_all_about_attitude.webp",
+   "shows": "Lưới ô phấn 01 + tiêu đề ALL ABOUT ATTITUDE"
+  },
+  {
+   "file": "refs/ndep_all_about_attitude__ref__shade_page_02_off_balance.webp",
+   "shows": "Trang màu 02 nền lavender"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout shade_page",
+    "product 01_gentle_and_firm",
+    "smears 01 ×5",
+    "gradient sand_paper_01",
+    "logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout shade_page (9:16)",
+    "product 02_off_balance",
+    "smears 02 ×6",
+    "gradient lavender_wash_02",
+    "logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B4_VECTOR",
+   "question": "Màu chữ lettering ATTITUDE và New Depth là đo bằng mắt (đã gộp pixel) — có file vector/AI gốc không?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Ảnh model / ảnh hai bảng chéo (043) không có bản sạch để làm asset; template chỉ dựng được trang màu.",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Chưa trích 4 vệt phấn còn lại của 02 (BEAR TO WEAR có; CARELESS, FAST LANE, UP FRONT, UNCOMMON chưa) và AMBIENT, DEEP GLOW, STAND OUT, MELLOW UP, HARD LINE của 01.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Hex 'shades' là màu nền trang (không có hex màu phấn đại diện trong facts.json).",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Bản 5th Cool có trang chữ Nhật (001_pixel_4_) — xác nhận không dùng cho VN.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (All About Attitude Collection): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Hero 'All About ATTITUDE': chữ ATTITUDE serif tương phản cao chuyển sắc tím → xanh lá → xám tím, 'All'/'About'.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #C29674 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (All About Attitude Collection): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (All About Attitude Collection): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (All About Attitude Collection): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

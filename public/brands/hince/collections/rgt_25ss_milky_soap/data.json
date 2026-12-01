@@ -1,0 +1,1387 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "rgt_25ss_milky_soap",
+ "name": "25' S/S Milky Soap Collection",
+ "product_type": "lip tint",
+ "use_when": "Thiết kế cho 25' S/S Milky Soap Collection của hince Raw Glow Gel Tint (màu R016, R017) hoặc chiến dịch của collection này; đọc LINE.md của dòng trước.",
+ "aliases": [
+  "Milky Soap",
+  "milky Soap",
+  "Milky Soap Collection",
+  "milky soap collection",
+  "밀키솝",
+  "25 S/S Milky Soap",
+  "Soft Milky",
+  "pop-up Seongsu",
+  "R016",
+  "Raw Berry",
+  "16 RAW BERRY",
+  "로베리",
+  "R017",
+  "Raw Peach",
+  "17 RAW PEACH",
+  "로피치",
+  "#Refreshing Glow Tint"
+ ],
+ "applies_to_lines": [
+  "rgt"
+ ],
+ "shades": [
+  {
+   "code": "R016",
+   "name": "Raw Berry",
+   "hex": "#E0627C",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R016]"
+  },
+  {
+   "code": "R017",
+   "name": "Raw Peach",
+   "hex": "#D8565F",
+   "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json shades[R017]"
+  }
+ ],
+ "story": "Milky Soap (25' S/S) ra mắt tại pop-up Seongsu: trong trẻo như một bánh xà phòng sữa trắng, ánh ẩm như bọt xà phòng — 'Sắc ửng hồng trong trẻo như vừa tắm xong'. Hai sắc 'Soft Milky' mới: Raw Berry, sắc berry sữa tươi tắn, mọng ngọt (dành cho tông da lạnh) và Raw Peach, sắc đào sữa mềm mại, dịu ngọt (dành cho tông da ấm). Bao bì trắng sữa với băng nhãn hồng/cam.",
+ "mood_keywords": [
+  "Sắc sữa dịu nhẹ",
+  "sạch mát như xà phòng",
+  "trong trẻo",
+  "vừa tắm xong",
+  "bọt xà phòng",
+  "pastel dịu nhẹ",
+  "tươi mát, sảng khoái",
+  "trắng sữa dịu nhẹ",
+  "phong cách pop-up Seongsu",
+  "phong cách milky girl"
+ ],
+ "signature": [
+  "Logo 'milky Soap': chữ serif trắng thanh 2 dòng (milky / Soap) trên ô vuông bo mờ như bánh xà phòng — hồng #EEC0C9 hoặc xanh #B3C6E3 (~75% alpha), thường ở góc dưới phải; dùng PNG thật.",
+  "Bong bóng xà phòng ánh cầu vồng (cặp to–nhỏ, cụm) + bánh xà phòng hồng dập chữ hince, trên tường gạch men hồng có lưới ô #F4A1B1 → #F9DCE1.",
+  "Tuýp trắng sữa với băng nhãn hồng (R016) / cam (R017), hai tuýp xếp chéo nhau hoặc đứng cạnh bánh xà phòng vàng kem.",
+  "Pill thạch (jelly pill) bo tròn: gradient #F397A8 → #F1BFC7, bevel nhẹ + inner glow trắng + drop shadow #D07E8C 43%, chữ trắng — '#Refreshing Glow Tint', 'Dành cho tông da lạnh'.",
+  "Tên shade Constantia Italic rất lớn (≈173 px) hiệu ứng thạch gradient: Raw Berry hồng #ED6A83, Raw Peach cam đào #E88471; mô tả màu cùng tông ngay dưới; trang Raw Peach nền kem #FCF1D5.",
+  "Khối pop-up Seongsu: nền xanh sữa #E6EEFB/#F0F4FD, chữ xanh #7AA1DE, dải xanh #9FB8E1 'CHÍNH THỨC RA MẮT', ảnh pop-up dạng polaroid viền trắng xếp nghiêng.",
+  "Badge oval '17 Màu' hồng #EC6981 có vòng viền trắng 1 px lùi vào trong."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/y_Soap_Collection_Description_VIE_16_17_Milky_Soap_VN_Milky_Soap_1_2_3_71a62f",
+   "what": "PSB 6200×12820, 3 artboard 2000 px: hero pill + model, khối pop-up, 'Milky Soap Collection' + logo + bong bóng + tường gạch men, trang Raw Berry / Raw Peach, badge 17 Màu, bánh xà phòng. Font/size/hiệu ứng lấy từ đây."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_25_S_S_Milky_Soap_Collection_Description_VIE_16_17_Milky_Soap_VN___Milky_Soap_1_2_3.psb",
+   "what": "Smart object gốc: 밀키솝 키카피 그래픽+배경 (logo xanh), 버블A/B, 핑크 비누 (bánh xà phòng)."
+  },
+  {
+   "file": "research/_psd/hince/lky_Soap_Collection_Description_VIE_16_17_Milky_Soap_VN_Milky_Soap_4_5_0f5f57",
+   "what": "Artboard 4–5: thẻ shade '2 màu MỚI' với logo nhỏ; phần còn lại (bảng swatch, biểu đồ, cánh tay swatch) là nội dung cấp line."
+  },
+  {
+   "file": "research/_psd/hince/*Milky_Soap_00_3c525f, *Milky_Soap_6_6103f2, *Milky_Soap_7_b27541",
+   "what": "Trang cấp line (CHĂM SÓC MÔI, RAW GLOW, POINT, clinical, cách dùng) — để lines/rgt."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki/hince_Raw_Glow_Gel_Tint_25_S_Milky_Soap_Collection_Product_16_17_Milky_Soap_Milky_Gel_Tint_Product_Nukki_2.psd",
+   "what": "Sản phẩm R016 (layer 16 로베리 + 16 로베리 팁 복사 2 + 그림자 + 레이어 5) — không có PNG R016 riêng."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki/",
+   "what": "R017 product PNG, texture R016 (smear), R017 (sphere)."
+  },
+  {
+   "file": "research/_web/hince_official.md (D14)",
+   "what": "Pop-up Seongsu 2025-05-01; 'clear and transparent like a milky white soap, moist shimmer of soap bubbles'; just-showered flush."
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#ED6A83",
+   "from": "y_Soap_..._1_2_3_71a62f / (VN) Raw Glow Gel Tint_ Milky Soap_2 / 겟더룩 / 그룹 1 / 로베리 / Raw Berry (fill)",
+   "use": "tiêu đề + mô tả Raw Berry"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#E88471",
+   "from": "71a62f / (VN) Raw Glow Gel Tint_ Milky Soap_2 / 겟더룩 / 그룹 1 / 로피치 / Raw Peach (fill)",
+   "use": "tiêu đề + mô tả Raw Peach"
+  },
+  {
+   "role": "chữ",
+   "hex": "#EB5E7A",
+   "from": "71a62f / Milky Soap_2 / 겟더룩 / 그룹 1 / 로베리 / RAW GLOW GEL TINT 16 RAW BERRY",
+   "use": "nhãn sản phẩm Raw Berry"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F397A8",
+   "from": "71a62f / Milky Soap_1 / 에리 모델컷 / 사각형 1080 GradientOverlay stop 0",
+   "use": "jelly pill — đầu đậm (bên phải)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F1BFC7",
+   "from": "71a62f / Milky Soap_1 / 에리 모델컷 / 사각형 1080 GradientOverlay stop 100",
+   "use": "jelly pill — đầu nhạt (bên trái)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FF7C77",
+   "from": "71a62f / Milky Soap_2 / 겟더룩 / 그룹 1 / 사각형 1142 (peach) GradientOverlay stop 0",
+   "use": "jelly pill bản Raw Peach — đầu đậm"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FEC4B9",
+   "from": "71a62f / Milky Soap_2 / 겟더룩 / 그룹 1 / 사각형 1142 (peach) GradientOverlay stop 100",
+   "use": "jelly pill bản Raw Peach — đầu nhạt"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4A1B1",
+   "from": "71a62f / Milky Soap_1 / 그룹 79 / 사각형 1074 (export 018) đỉnh, sampled",
+   "use": "tường gạch men — trên"
+  },
+  {
+   "role": "nền",
+   "hex": "#F9DCE1",
+   "from": "71a62f / Milky Soap_1 / 그룹 79 / 사각형 1074 (export 018) đáy, sampled",
+   "use": "tường gạch men — dưới"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F396A8",
+   "from": "71a62f / Milky Soap_1 / 그룹 79 / 사각형 1080 복사 (sampled trên composite)",
+   "use": "dải '2 sắc màu Soft Milky mới'"
+  },
+  {
+   "role": "nền",
+   "hex": "#FED3DA",
+   "from": "71a62f artboard Milky Soap_1 đỉnh (sampled)",
+   "use": "nền hero — trên"
+  },
+  {
+   "role": "nền",
+   "hex": "#FBE4EA",
+   "from": "71a62f artboard Milky Soap_2 trang Raw Berry (sampled)",
+   "use": "nền trang Raw Berry"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCF1D5",
+   "from": "71a62f / Milky Soap_2 / 겟더룩 / 그룹 1 / 로피치 / 사각형 1085 (sampled)",
+   "use": "nền kem trang Raw Peach"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#7AA1DE",
+   "from": "71a62f / Milky Soap_1 / 드디어 공식 런칭 / Sản phẩm gây sốt tại pop-up Seongsu",
+   "use": "chữ xanh khối pop-up"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#9FB8E1",
+   "from": "71a62f / Milky Soap_1 / 드디어 공식 런칭 / 사각형 1080 복사 7 (sampled)",
+   "use": "dải 'CHÍNH THỨC RA MẮT'"
+  },
+  {
+   "role": "nền",
+   "hex": "#E6EEFB",
+   "from": "71a62f artboard Milky Soap_1 khối pop-up (sampled)",
+   "use": "nền xanh sữa khối pop-up"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EC6981",
+   "from": "71a62f / Milky Soap_2 / 입술 컬러 발색 / 그룹 89 / 타원 869 (sampled composite)",
+   "use": "badge oval 17 Màu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EEC0C9",
+   "from": "asset logo hồng (export 024 벡터 스마트 오브젝트) sampled, alpha ~75%",
+   "use": "ô vuông mờ của logo milky Soap hồng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B3C6E3",
+   "from": "smart object 밀키솝 키카피 그래픽+배경 sampled, alpha ~73%",
+   "use": "ô vuông mờ của logo milky Soap xanh"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2A2A2A",
+   "from": "71a62f / Milky Soap_1 / 에리 모델컷 / Tươi tắn hơn sau mỗi lớp son…",
+   "use": "chữ đen trên nền sáng"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D07E8C",
+   "from": "71a62f / 사각형 1080 DropShadow",
+   "use": "bóng của pill/tiêu đề thạch"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "jelly_berry",
+   "stops": [
+    [
+     "#F397A8",
+     0
+    ],
+    [
+     "#F1BFC7",
+     100
+    ]
+   ],
+   "angle": -180,
+   "from": "71a62f / Milky Soap_1 / 에리 모델컷 / 사각형 1080 GradientOverlay (Photoshop -180°: stop 0 bên phải → CSS linear-gradient(270deg,#F397A8,#F1BFC7))"
+  },
+  {
+   "name": "jelly_peach",
+   "stops": [
+    [
+     "#FF7C77",
+     0
+    ],
+    [
+     "#FEC4B9",
+     100
+    ]
+   ],
+   "angle": -180,
+   "from": "71a62f / Milky Soap_2 / 겟더룩 / 그룹 1 / 사각형 1142 (Raw Peach)"
+  },
+  {
+   "name": "tile_wall",
+   "stops": [
+    [
+     "#F4A1B1",
+     0
+    ],
+    [
+     "#F9DCE1",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "71a62f / 그룹 79 / 사각형 1074 (sampled)"
+  },
+  {
+   "name": "popup_blue",
+   "stops": [
+    [
+     "#EBDDD5",
+     0
+    ],
+    [
+     "#F0F4FD",
+     45
+    ],
+    [
+     "#FCFDFF",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "71a62f artboard Milky Soap_1 y4100–6550 (sampled)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 92,
+   "tracking": 10,
+   "leading": 1.08,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "drop shadow #F397A8 34% blur 51@2000 (≈28 px @1080); PNG có sẵn",
+   "sample": "Milky Soap Collection",
+   "from": "71a62f / (VN) Raw Glow Gel Tint_ Milky Soap_1 / 그룹 79 / Milky Soap Collection (170 px @2000)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 49,
+   "tracking": -15,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Sắc ửng hồng trong trẻo như vừa tắm xong",
+   "from": "71a62f / Milky Soap_1 / 그룹 79 / Sắc ửng hồng trong trẻo như vừa tắm xong (90 px)"
+  },
+  {
+   "role": "pill (dải chữ)",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -15,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "trên dải #F396A8 805×95 px",
+   "sample": "2 sắc màu Soft Milky mới",
+   "from": "71a62f / Milky Soap_1 / 그룹 79 / 2 sắc màu Soft Milky mới (120 px)"
+  },
+  {
+   "role": "pill (hashtag thạch)",
+   "font_original": "Akkurat-Bold (thiếu 102 glyph VN)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 81,
+   "tracking": -15,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "trên jelly pill 920×150",
+   "sample": "#Refreshing Glow Tint",
+   "from": "71a62f / Milky Soap_1 / 에리 모델컷 / #Refreshing Glow Tint (150 px)"
+  },
+  {
+   "role": "subtitle (trên pill hero)",
+   "font_original": "NotoSansCJKkr-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -15,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#2A2A2A",
+   "effects": "none",
+   "sample": "Tươi tắn hơn sau mỗi lớp son / Màu lên đầy đặn mà vẫn trong trẻo",
+   "from": "71a62f / Milky Soap_1 / 에리 모델컷 / Tươi tắn hơn sau mỗi lớp son (100 px, ld 140)"
+  },
+  {
+   "role": "Tên màu (shade)",
+   "font_original": "Constantia-Italic + layer effects",
+   "font_kit": "Constantia Italic (chỉ khi không dùng được PNG)",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 173,
+   "tracking": -5,
+   "leading": 0.8,
+   "case": "title",
+   "color": "#ED6A83",
+   "effects": "Gradient Overlay -180° #F397A8→#F1BFC7; Drop Shadow #D07E8C 43% d4 b3; Inner Glow trắng 11%; Bevel smooth b10; Satin #FDB3C0 82% — dùng PNG lettering title_raw_berry_jelly",
+   "sample": "Raw Berry",
+   "from": "71a62f / Milky Soap_2 / 겟더룩 / 그룹 1 / 로베리 / Raw Berry (320 px)"
+  },
+  {
+   "role": "Tên màu (tông đào)",
+   "font_original": "Constantia-Italic + layer effects",
+   "font_kit": "Constantia Italic (chỉ khi không dùng được PNG)",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 173,
+   "tracking": -5,
+   "leading": 0.8,
+   "case": "title",
+   "color": "#E88471",
+   "effects": "Gradient Overlay #FF7C77→#FEC4B9; Satin #F59C8B; còn lại như Raw Berry — dùng PNG title_raw_peach_jelly",
+   "sample": "Raw Peach",
+   "from": "71a62f / Milky Soap_2 / 겟더룩 / 그룹 1 / 로피치 / Raw Peach (320 px)"
+  },
+  {
+   "role": "subtitle (mô tả shade)",
+   "font_original": "NotoSansCJKkr-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -10,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#ED6A83 (Berry) / #E88471 (Peach)",
+   "effects": "none",
+   "sample": "Sắc berry sữa tươi tắn, mọng ngọt",
+   "from": "71a62f / Milky Soap_2 / 겟더룩 / 그룹 1 / 로베리 / Sắc berry sữa tươi tắn, mọng ngọt (60 px); Peach: 'Sắc đào sữa mềm mại, dịu ngọt'"
+  },
+  {
+   "role": "pill (tông da)",
+   "font_original": "NotoSansCJKkr-Medium",
+   "font_kit": "Noto Sans CJK KR Medium",
+   "font_kit_file": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "trên jelly pill 433×63 (사각형 1142)",
+   "sample": "Dành cho tông da lạnh",
+   "from": "71a62f / Milky Soap_2 / 겟더룩 / 그룹 1 / Dành cho tông da lạnh (70 px); Peach: 'Dành cho tông da ấm'"
+  },
+  {
+   "role": "shade code (nhãn sản phẩm)",
+   "font_original": "Akkurat-Bold (thiếu VN)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -10,
+   "leading": 1.44,
+   "case": "upper",
+   "color": "#EB5E7A (Berry) / #E88471 (Peach)",
+   "effects": "2 dòng: 'RAW GLOW GEL TINT' 27 px, '16 RAW BERRY' 32 px",
+   "sample": "RAW GLOW GEL TINT / 16 RAW BERRY",
+   "from": "71a62f / Milky Soap_2 / 겟더룩 / 그룹 1 / 로베리 / RAW GLOW GEL TINT 16 RAW BERRY (50/60 px)"
+  },
+  {
+   "role": "Chú thích (pop-up)",
+   "font_original": "NotoSansCJKkr-Regular",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": -15,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#7AA1DE",
+   "effects": "none",
+   "sample": "Sản phẩm gây sốt tại pop-up Seongsu",
+   "from": "71a62f / Milky Soap_1 / 드디어 공식 런칭 / Sản phẩm gây sốt tại pop-up Seongsu (72.8×0.91 px)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (pop-up)",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 45,
+   "tracking": -15,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#2A2A2A",
+   "effects": "none",
+   "sample": "Raw Glow Tint ra mắt các màu mới thuộc / Milky Soap",
+   "from": "71a62f / Milky Soap_1 / 드디어 공식 런칭 / Raw Glow Tint ra mắt các màu mới thuộc… (91.1×0.91 px)"
+  },
+  {
+   "role": "pill (dải ra mắt)",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 78,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trên dải #9FB8E1 832×127",
+   "sample": "CHÍNH THỨC RA MẮT",
+   "from": "71a62f / Milky Soap_1 / 드디어 공식 런칭 / Chính thức ra mắt (145 px, all caps)"
+  },
+  {
+   "role": "Số thứ tự (trong huy hiệu)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 79,
+   "tracking": 10,
+   "leading": 0.63,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "dòng 2 'Màu' 37 px; số: font-variant-numeric lining-nums (quy định brand master hince)",
+   "sample": "17 / Màu",
+   "from": "71a62f / Milky Soap_2 / 입술 컬러 발색 / 그룹 89 / 17 Màu (158.2×0.93 px)"
+  },
+  {
+   "role": "Chú thích (huy hiệu NEW)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#F397A8",
+   "effects": "đặt trong bong bóng xà phòng",
+   "sample": "NEW",
+   "from": "71a62f / (VN) Raw Glow Gel Tint_ Milky Soap_2 / 입술 컬러 발색 / NEW (80 px)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "milky_soap_logo",
+   "text": "milky Soap",
+   "desc": "Logotype 2 dòng: 'milky' chữ thường serif tương phản cao (nét mảnh như Didone mềm) và 'Soap' nhỏ hơn bên dưới, màu trắng; nằm giữa ô vuông bo góc lớn, mép nhoè mờ (blur) như bánh xà phòng nhìn qua hơi nước. Bản hồng ô #EEC0C9, bản xanh ô #B3C6E3, ô ~75% alpha.",
+   "asset": "assets/rgt_25ss_milky_soap__lettering__milky_soap_logo_pink.webp",
+   "variants": [
+    "assets/rgt_25ss_milky_soap__lettering__milky_soap_logo_blue_blur_square.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Vector Smart Object của cụm đồ họa key copy và nền Milky Soap)",
+   "recipe": "Ô vuông bo góc ≈ 22% cạnh, fill #EEC0C9 (hoặc #B3C6E3) 75%, Gaussian blur mép ≈ 6% cạnh; chữ 'milky' serif chữ thường tương phản cao, cao x-height ≈ 22% cạnh ô, trắng; 'Soap' cùng font, cỡ ≈ 70%, căn giữa dưới; khoảng cách dòng sát.",
+   "ai_prompt": "Soft logo stamp: the words 'milky' (lowercase) above 'Soap' in an elegant high-contrast white serif, centred on a rounded square with heavily blurred feathered edges in pastel pink (#EEC0C9) like a bar of soap seen through steam, minimal, transparent background.",
+   "when": "Ký hiệu bộ sưu tập: góc dưới phải của cover, thẻ shade (bản nhỏ 'milky Soap' góc trên phải), cuối video.",
+   "dont": [
+    "Không gõ lại bằng font",
+    "Bản hồng (export 024) là ảnh vector rasterize ở 651 px — không phóng quá ~360 px @1080 (kích thước dùng trong nguồn 351 px)",
+    "Không đặt trên nền tối hoặc ảnh rối (mép mờ sẽ bẩn)"
+   ],
+   "svg": "assets/rgt_25ss_milky_soap__lettering__milky_soap_logo_pink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#EEC0C8), 2 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_25ss_milky_soap__lettering__milky_soap_logo_blue_blur_square.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "shade_title_jelly",
+   "text": "Raw Berry / Raw Peach",
+   "desc": "Tên shade Constantia Italic rất lớn với hiệu ứng thạch: gradient ngang từ hồng đậm sang hồng nhạt, bevel mềm, satin hồng, inner glow trắng nhẹ, bóng đổ hồng mảnh — như kẹo dẻo trong.",
+   "asset": "assets/rgt_25ss_milky_soap__lettering__title_raw_berry_jelly.webp",
+   "variants": [
+    "assets/rgt_25ss_milky_soap__lettering__title_raw_peach_jelly.webp"
+   ],
+   "font_original": "Constantia-Italic + hiệu ứng (text layer)",
+   "recipe": "Constantia Italic 173 px @1080, tracking -5; Gradient Overlay -180° #F397A8→#F1BFC7 (peach #FF7C77→#FEC4B9); Satin #FDB3C0 82% (peach #F59C8B); Bevel smooth size 10@2000; Inner Glow trắng 11% Screen; Drop Shadow #D07E8C 43% d4 b3.",
+   "ai_prompt": "The words 'Raw Berry' in large elegant italic serif, glossy pink jelly effect: horizontal gradient #F397A8 to #F1BFC7, soft bevel, satin sheen, thin pink drop shadow, like translucent gummy candy, transparent background.",
+   "when": "Tiêu đề trang/slide từng shade.",
+   "dont": [
+    "Không dùng cho tên shade ngoài Milky Soap (Rose Presso dùng Akkurat-Bold phẳng)",
+    "Không đặt trên nền đậm"
+   ],
+   "svg": "assets/rgt_25ss_milky_soap__lettering__title_raw_berry_jelly.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#F1A8B5), 17 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/rgt_25ss_milky_soap__lettering__title_raw_peach_jelly.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "collection_title_white",
+   "text": "Milky Soap Collection",
+   "desc": "Constantia Regular trắng, tracking +10, bóng hồng mềm #F397A8 34% lan rộng — nằm trên tường gạch men hồng.",
+   "asset": "assets/rgt_25ss_milky_soap__lettering__milky_soap_collection_white_glow.webp",
+   "variants": [],
+   "font_original": "Constantia + drop shadow",
+   "recipe": "Constantia 92 px @1080 trắng tracking 10; Drop Shadow #F397A8 34% blur ≈ 28 px, distance 0.",
+   "ai_prompt": "The words 'Milky Soap Collection' in a classic white serif with a very soft pink glow, transparent background.",
+   "when": "Tiêu đề cover/hero trên nền hồng",
+   "dont": [
+    "Chữ trắng — không dùng trên nền trắng/kem"
+   ],
+   "svg": "assets/rgt_25ss_milky_soap__lettering__milky_soap_collection_white_glow.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 18 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "jelly_pill",
+   "name": "Pill thạch",
+   "type": "pill",
+   "asset": "assets/rgt_25ss_milky_soap__element__pill_jelly_pink.webp",
+   "desc": "Viên thuốc bo tròn hoàn toàn, gradient hồng ngang, mép trên sáng (bevel), bóng hồng mảnh dưới — như thạch/kẹo dẻo. PNG rỗng, chữ đặt bằng HTML.",
+   "spec": "Hero: 920×150 px @1080 (1704×277 @2000), bo tròn 50%; thanh tông da: 433×63 px; CSS: linear-gradient(270deg, #F397A8, #F1BFC7); box-shadow 0 2px 2px rgba(208,126,140,.43), inset 0 0 22px rgba(255,255,255,.11), inset 0 3px 4px rgba(255,255,255,.7), inset 0 -3px 5px rgba(243,151,168,.55); bản peach #FF7C77→#FEC4B9, bóng #E88471",
+   "when": "Hashtag chính (#Refreshing Glow Tint), nhãn tông da",
+   "placement": "Căn giữa, ngay dưới câu dẫn / ngay trên tên shade",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bubbles",
+   "name": "Bong bóng xà phòng ánh cầu vồng",
+   "type": "shape",
+   "asset": "assets/rgt_25ss_milky_soap__element__bubble_pair_a.webp",
+   "desc": "Cặp bong bóng to–nhỏ, viền ánh tím-xanh-vàng cầu vồng, ruột trong. Bản A/B khác góc phản quang.",
+   "spec": "1334×1364 px; dùng 100% opacity; trên nền sáng hoặc trung tính đều ổn",
+   "when": "Trang trí quanh sản phẩm, logo, tiêu đề",
+   "placement": "Góc trên phải / cạnh sản phẩm, có thể tràn mép",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bubbles_soft",
+   "name": "Bong bóng mờ (cụm, đơn)",
+   "type": "shape",
+   "asset": "assets/rgt_25ss_milky_soap__element__bubble_cluster.webp",
+   "desc": "Bong bóng xám-trắng mờ: cụm (021), đơn nhỏ (022), đơn lớn (023).",
+   "spec": "nguồn dùng opacity 45% (cụm), 35% (nhỏ), 60% (lớn); CHỈ trên nền sáng — trên nền tối thành đĩa xám",
+   "when": "Lớp nền xa phía sau",
+   "placement": "Tràn mép trái/phải, sau sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "soap_bar",
+   "name": "Bánh xà phòng hồng dập chữ hince",
+   "type": "shape",
+   "asset": "assets/rgt_25ss_milky_soap__element__soap_bar_pink_hince.webp",
+   "desc": "Bánh xà phòng chữ nhật vát cạnh, hồng sữa #F6DCE0, mặt trên dập nổi khung + chữ hince.",
+   "spec": "1927×1384 px; đặt nghiêng nhẹ, dưới hoặc cạnh tuýp",
+   "when": "Bàn tay/đạo cụ cạnh sản phẩm, bảng swatch",
+   "placement": "Dưới sản phẩm hoặc góc dưới",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tile_wall",
+   "name": "Tường gạch men hồng",
+   "type": "texture",
+   "asset": "assets/rgt_25ss_milky_soap__texture__pink_tile_wall.webp",
+   "desc": "Nền gradient hồng #F4A1B1 → #F9DCE1 với lưới ô gạch men mảnh sáng — như phòng tắm.",
+   "spec": "2019×3297 px, scale theo chiều ngang khung; không xoay",
+   "when": "Nền cover/hero của bộ sưu tập",
+   "placement": "Toàn khung",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_17",
+   "name": "Badge oval 17 Màu",
+   "type": "badge",
+   "asset": "assets/rgt_25ss_milky_soap__element__badge_oval_17_mau.webp",
+   "desc": "Oval hồng #EC6981 có vòng viền trắng 1 px lùi vào, chữ Constantia trắng '17 / Màu'.",
+   "spec": "264×198 px @1080 (hình elip 488×367 @2000); đổ bóng #EB667E 43% khoảng cách 2 nhòe 8; viền trong lùi vào ≈16 px.",
+   "when": "Bảng màu cả line (số màu tại thời điểm Milky Soap)",
+   "placement": "Góc trên phải, đè lên mép tiêu đề",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "soft_milky_band",
+   "name": "Dải chữ hồng",
+   "type": "tab",
+   "asset": "assets/rgt_25ss_milky_soap__element__spec_soft_milky_band.webp",
+   "desc": "Chữ nhật hồng phẳng #F396A8 chứa chữ trắng đậm.",
+   "spec": "805×95 px @1080 (1491×175 @2000), góc 0, chữ Noto Sans CJK KR Bold 65 px trắng",
+   "when": "Dòng nhấn dưới tiêu đề",
+   "placement": "Căn giữa, dưới câu dẫn 20 px",
+   "svg": "assets/rgt_25ss_milky_soap__element__spec_soft_milky_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "launch_band",
+   "name": "Dải xanh CHÍNH THỨC RA MẮT",
+   "type": "tab",
+   "asset": "assets/rgt_25ss_milky_soap__element__spec_launch_band.webp",
+   "desc": "Chữ nhật xanh sữa #9FB8E1 chữ trắng đậm hoa.",
+   "spec": "832×127 px @1080 (1540×235 @2000), góc 0, chữ 78 px",
+   "when": "Khối tin ra mắt / pop-up",
+   "placement": "Căn giữa dưới tiêu đề pop-up",
+   "svg": "assets/rgt_25ss_milky_soap__element__spec_launch_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "polaroid",
+   "name": "Ảnh pop-up kiểu polaroid",
+   "type": "frame",
+   "asset": "assets/rgt_25ss_milky_soap__element__spec_polaroid.webp",
+   "desc": "Ảnh chụp sự kiện trong khung trắng, xếp 3 tấm nghiêng lệch nhau, bóng mềm.",
+   "spec": "Khung 457×529 px @1080 (847×979 @2000), ảnh thụt vào ≈16 px; xoay khoảng -8° đến +6° (ước lượng bằng mắt); drop shadow nhẹ",
+   "when": "Khối pop-up/sự kiện",
+   "placement": "Dưới dải ra mắt, chồng mép nhau",
+   "svg": "assets/rgt_25ss_milky_soap__element__spec_polaroid.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_textures",
+   "name": "Kết cấu màu",
+   "type": "texture",
+   "asset": "assets/rgt_25ss_milky_soap__texture__R017_raw_peach_sphere.webp",
+   "desc": "R017 sphere bóng; R016 vệt son (rgt_25ss_milky_soap__texture__R016_raw_berry_smear.png).",
+   "spec": "R016 smear 1446×2534 — đáy mờ trắng, CHỈ nền sáng; R017 sphere 1274×1275",
+   "when": "Phía sau sản phẩm, chip màu",
+   "placement": "Sau tuýp, lệch phải",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bubble_pair_b_hq",
+   "name": "Cặp bong bóng xà phòng B (HQ)",
+   "type": "shape",
+   "asset": "assets/rgt_25ss_milky_soap__element__bubble_pair_b.webp",
+   "desc": "Cụm bong bóng xà phòng bán trong suốt cắt từ PSD gốc Milky Soap.",
+   "spec": "Đặt lớp L1 phía sau hoặc viền ngoài sản phẩm, opacity 70–95%, không che chữ.",
+   "when": "Tạo cảm giác bọt xà phòng trong trẻo cho Story / Feed Milky Soap",
+   "placement": "Góc trên hoặc cạnh thân son",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bubble_single_large_hq",
+   "name": "Bong bóng đơn cỡ lớn (HQ)",
+   "type": "shape",
+   "asset": "assets/rgt_25ss_milky_soap__element__bubble_single_large.webp",
+   "desc": "Bong bóng xà phòng đơn cỡ lớn cắt từ PSD HQ, ánh phản chiếu cầu vồng nhẹ.",
+   "spec": "Scale ≤ 0.22 W canvas; không xếp quá 3 cụm bong bóng/khung.",
+   "when": "Tạo chiều sâu nền L1 quanh packshot",
+   "placement": "Sau/cạnh sản phẩm, cách lề ≥ 24 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_jelly_pill",
+   "name": "Pill bóng 3D chuẩn dòng (25' S/S MILKY SO)",
+   "type": "pill",
+   "asset": "assets/rgt_25ss_milky_soap__element__kit_jelly_pill.webp",
+   "svg": "assets/rgt_25ss_milky_soap__element__kit_jelly_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Pill bóng 3D thanh lịch chuẩn dòng Raw Glow / Water Liquid Glow HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (25' S/S MILKY SO)",
+   "type": "pill",
+   "asset": "assets/rgt_25ss_milky_soap__element__kit_shade_pill.webp",
+   "svg": "assets/rgt_25ss_milky_soap__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "cover_tile_wall",
+   "name": "Cover tường gạch men + logo",
+   "format": "3x4",
+   "ref": "refs/rgt_25ss_milky_soap__ref__collection_title_logo_bubbles_tile_wall.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.0889,
+     "y": 0.125,
+     "w": 0.8222,
+     "h": 0.05,
+     "px": [
+      96,
+      240,
+      888,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering collection_title_white"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.0519,
+     "y": 0.2,
+     "w": 0.8963,
+     "h": 0.0333,
+     "px": [
+      56,
+      384,
+      968,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "headline VN trắng"
+    },
+    {
+     "name": "dải màu (band)",
+     "x": 0.1111,
+     "y": 0.2458,
+     "w": 0.7704,
+     "h": 0.0542,
+     "px": [
+      120,
+      472,
+      832,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "element soft_milky_band"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.2111,
+     "y": 0.3292,
+     "w": 0.6407,
+     "h": 0.55,
+     "px": [
+      228,
+      632,
+      692,
+      1056
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "R016 + R017 xếp chéo"
+    },
+    {
+     "name": "Các bong bóng",
+     "x": 0.0,
+     "y": 0.35,
+     "w": 0.4,
+     "h": 0.4917,
+     "px": [
+      0,
+      672,
+      432,
+      944
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "bubbles_soft cụm (45%) + bubbles cặp phải (tràn khỏi mép trái 16% khung)",
+     "layer_note": "L4 đặt trên: products (L2)"
+    },
+    {
+     "name": "logo",
+     "x": 0.6296,
+     "y": 0.7375,
+     "w": 0.3333,
+     "h": 0.1958,
+     "px": [
+      680,
+      1416,
+      360,
+      376
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "lettering milky_soap_logo",
+     "layer_note": "L4 đặt trên: products (L2)"
+    }
+   ],
+   "rules": [
+    "Nền tile_wall",
+    "Logo luôn góc dưới phải"
+   ],
+   "target_format": "3x4",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    978,
+    1600
+   ]
+  },
+  {
+   "id": "hero_pill_model",
+   "name": "Câu dẫn + jelly pill + model",
+   "format": "9x16",
+   "ref": "refs/rgt_25ss_milky_soap__ref__hero_refreshing_pill_model.webp",
+   "zones": [
+    {
+     "name": "tiêu đề phụ",
+     "x": 0.1111,
+     "y": 0.1167,
+     "w": 0.7852,
+     "h": 0.0667,
+     "px": [
+      120,
+      224,
+      848,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "subtitle 2 dòng #2A2A2A"
+    },
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.0741,
+     "y": 0.2125,
+     "w": 0.8519,
+     "h": 0.0667,
+     "px": [
+      80,
+      408,
+      920,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "thành phần jelly_pill + #Refreshing Glow Tint"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.0,
+     "y": 0.2917,
+     "w": 1.0,
+     "h": 0.7083,
+     "px": [
+      0,
+      560,
+      1080,
+      1360
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "model nữ thoa son, nền hồng nhạt"
+    }
+   ],
+   "rules": [
+    "Nền #FED3DA → hồng nhạt",
+    "Pill căn giữa"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    800,
+    1600
+   ]
+  },
+  {
+   "id": "shade_page",
+   "name": "Trang sắc màu (Raw Berry / Raw Peach)",
+   "format": "9x16",
+   "ref": "refs/rgt_25ss_milky_soap__ref__raw_berry_title_model.webp",
+   "zones": [
+    {
+     "name": "Nhãn tông màu dạng viên",
+     "x": 0.2963,
+     "y": 0.1,
+     "w": 0.4037,
+     "h": 0.0333,
+     "px": [
+      320,
+      192,
+      436,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "jelly_pill nhỏ + Dành cho tông da lạnh/ấm"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1481,
+     "y": 0.1583,
+     "w": 0.6741,
+     "h": 0.0833,
+     "px": [
+      160,
+      304,
+      728,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering shade_title_jelly"
+    },
+    {
+     "name": "dòng mô tả",
+     "x": 0.2667,
+     "y": 0.2333,
+     "w": 0.4556,
+     "h": 0.0208,
+     "px": [
+      288,
+      448,
+      492,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "subtitle mô tả shade",
+     "layer_note": "Đặt lớp L4 chồng có chủ đích trên 'title' (L3)"
+    },
+    {
+     "name": "nhãn",
+     "x": 0.1704,
+     "y": 0.3292,
+     "w": 0.237,
+     "h": 0.0333,
+     "px": [
+      184,
+      632,
+      256,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "RAW GLOW GEL TINT / 16 RAW BERRY",
+     "layer_note": "L3 đặt trên: product+model (L0)"
+    },
+    {
+     "name": "Sản phẩm + người mẫu",
+     "x": 0.0,
+     "y": 0.3,
+     "w": 1.0,
+     "h": 0.7,
+     "px": [
+      0,
+      576,
+      1080,
+      1344
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "tuýp + vệt son bên trái, model bên phải"
+    }
+   ],
+   "rules": [
+    "Raw Peach đổi nền kem #FCF1D5 và toàn bộ màu sang #E88471"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    877,
+    1600
+   ]
+  },
+  {
+   "id": "popup_launch",
+   "name": "Khối pop-up Seongsu",
+   "format": "4x5",
+   "ref": "refs/rgt_25ss_milky_soap__ref__popup_launch_blue_polaroids.webp",
+   "zones": [
+    {
+     "name": "chú thích",
+     "x": 0.2,
+     "y": 0.0948,
+     "w": 0.6,
+     "h": 0.0356,
+     "px": [
+      216,
+      128,
+      648,
+      48
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chú thích xanh #7AA1DE"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.0444,
+     "y": 0.1363,
+     "w": 0.9111,
+     "h": 0.0889,
+     "px": [
+      48,
+      184,
+      984,
+      120
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tiêu đề chính pop-up #2A2A2A"
+    },
+    {
+     "name": "dải màu (band)",
+     "x": 0.1222,
+     "y": 0.2607,
+     "w": 0.7556,
+     "h": 0.0948,
+     "px": [
+      132,
+      352,
+      816,
+      128
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "element launch_band"
+    },
+    {
+     "name": "Cụm ảnh Polaroid",
+     "x": 0.0,
+     "y": 0.3674,
+     "w": 0.9556,
+     "h": 0.6044,
+     "px": [
+      0,
+      496,
+      1032,
+      816
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "element polaroid ×3 (tràn khỏi mép trái 4% khung)"
+    }
+   ],
+   "rules": [
+    "Nền gradient popup_blue — khối duy nhất dùng xanh"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1306,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Tuýp trắng sữa (đục) với băng nhãn chéo màu shade (hồng R016, cam R017), nắp mở với đầu cọ dính son; thường 2 tuýp xếp chéo hoặc đứng cạnh bánh xà phòng vàng kem.",
+  "model": "Model nữ Hàn Quốc, làn da trong trẻo ửng hồng tự nhiên như vừa tắm xong, tóc buộc gọn để lọn tóc con, makeup kiểu milky-girl, ánh nhìn dịu nhẹ.",
+  "background": "Hồng pastel / tường gạch men hồng, kem #FCF1D5 cho Raw Peach, xanh sữa cho khối pop-up.",
+  "light": "Sáng, mềm, high-key, bóng nhẹ; bong bóng có ánh cầu vồng.",
+  "props": "Bong bóng xà phòng, bánh xà phòng hồng dập hince, bánh xà phòng vàng kem, gạch men phòng tắm."
+ },
+ "copy_voice": "Nhẹ, trong, cảm giác sạch — hình ảnh 'vừa tắm xong', 'sữa', 'trong trẻo'. Giữ tiếng Anh: Milky Soap, Soft Milky, Raw Berry, Raw Peach, #Refreshing Glow Tint. Mô tả shade 5–7 chữ ('Sắc berry sữa tươi tắn, mọng ngọt'). Được dùng claim có trong thiết kế HQ gốc (dịch sang tiếng Việt theo catalog TSV); không tự thêm claim ngoài nguồn HQ.",
+ "do": [
+  "Nền sáng hồng/kem; tường gạch men cho cover",
+  "Logo milky Soap góc dưới phải",
+  "Tên shade bằng PNG thạch Constantia Italic",
+  "Pill thạch cho hashtag và nhãn tông da",
+  "Mọi chữ Constantia có số: font-variant-numeric: lining-nums",
+  "Khổ 9:16: nội dung trong content box, nền/texture phủ kín khung"
+ ],
+ "dont": [
+  "Không dùng nền tối",
+  "Không dùng bong bóng mờ (cụm/đơn) trên nền tối",
+  "Không trộn yếu tố mocha/cà phê của Rose Presso",
+  "Không dùng R026/R027 trong layout Milky Soap — chúng có unit rgt_rose_presso riêng",
+  "Không đưa '17 Màu', 'Thuần chay', '% ' vào template khi chưa xác nhận"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/rgt_25ss_milky_soap__ref__hero_refreshing_pill_model.webp",
+   "shows": "Câu dẫn + jelly pill #Refreshing Glow Tint + model"
+  },
+  {
+   "file": "refs/rgt_25ss_milky_soap__ref__popup_launch_blue_polaroids.webp",
+   "shows": "Khối pop-up Seongsu xanh + polaroid"
+  },
+  {
+   "file": "refs/rgt_25ss_milky_soap__ref__collection_title_logo_bubbles_tile_wall.webp",
+   "shows": "Milky Soap Collection + dải hồng + 2 tuýp + bong bóng + logo trên tường gạch men"
+  },
+  {
+   "file": "refs/rgt_25ss_milky_soap__ref__badge_17_mau_shade_grid.webp",
+   "shows": "Badge 17 Màu + lưới màu + thẻ NEW 16/17 (lưới là cấp line)"
+  },
+  {
+   "file": "refs/rgt_25ss_milky_soap__ref__raw_berry_title_model.webp",
+   "shows": "Trang Raw Berry: pill tông da, tiêu đề thạch, mô tả, nhãn, model"
+  },
+  {
+   "file": "refs/rgt_25ss_milky_soap__ref__raw_peach_title_model.webp",
+   "shows": "Trang Raw Peach nền kem"
+  },
+  {
+   "file": "refs/rgt_25ss_milky_soap__ref__products_soap_bar_still.webp",
+   "shows": "Tuýp trắng sữa + bánh xà phòng vàng kem"
+  },
+  {
+   "file": "refs/rgt_25ss_milky_soap__ref__new_shade_cards_small_logo.webp",
+   "shows": "Thẻ shade 16/17 với logo nhỏ góc trên phải"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "texture tile_wall",
+    "lettering collection_title_white",
+    "element soft_milky_band",
+    "element bubbles",
+    "element bubbles_soft",
+    "lettering milky_soap_logo",
+    "element soap_bar",
+    "product R016",
+    "product R017"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "element jelly_pill (CSS)",
+    "lettering shade_title_jelly",
+    "texture R016 smear",
+    "product R016",
+    "element bubbles",
+    "lettering milky_soap_logo",
+    "texture tile_wall",
+    "element soap_bar"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Catalog (facts.json) xếp R026 Rose Presso và R027 Allure Rose vào 25' S/S Milky Soap Collection, nhưng file thiết kế tách 'hince Rose Presso Collection' (nhóm layer 'FW' riêng trong Rose_Espresso_3) với hệ thiết kế khác hẳn → đã tách unit rgt_rose_presso. Cần chủ xác nhận cách gọi trong catalog.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "R017 Raw Peach: catalog ghi undertone 'Cool' nhưng thiết kế ghi 'Dành cho tông da ấm' + 'WARM BEST'. Cái nào đúng?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Không có PNG Nukki riêng cho R016; đã xuất từ Nukki_2.psd (layer 16 로베리 + đầu cọ + bóng).",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font logo 'milky Soap' chưa xác định (vector smart object).",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_LAYOUT",
+   "question": "Góc xoay polaroid và vị trí bong bóng là ước lượng mắt.",
+   "decision": "Phương án mặc định: Áp dụng hệ design grid 8 px chuẩn và số đo x/y/w/h đã đo lại trên ảnh tham chiếu trong bản v4 (mục C); chèn logo đúng vị trí theo BRAND.md.",
+   "source": "FORMATS.json v4 + BRAND.md"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Badge '17 Màu' phản ánh số màu thời điểm 2025 — số hiện tại?",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Texture R016 đáy mờ trắng → chỉ nền sáng; cần bản trong suốt sạch nếu dùng nền khác.",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Template chưa có logo hince (thuộc brand master).",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (25' S/S Milky Soap Collection): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Logo 'milky Soap': chữ serif trắng thanh 2 dòng (milky / Soap) trên ô vuông bo mờ như bánh xà phòng — hồng #EE.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #EB5E7A hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (25' S/S Milky Soap Collection): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (25' S/S Milky Soap Collection): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (25' S/S Milky Soap Collection): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

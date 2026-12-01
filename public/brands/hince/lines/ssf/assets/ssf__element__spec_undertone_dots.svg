@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="72" fill="#FFFFFF" fill-opacity="0.92" stroke="#AD7475" stroke-opacity="0.72" stroke-width="1.1"/>
+    <circle cx="96" cy="96" r="64" fill="none" stroke="#AD7475" stroke-opacity="0.28" stroke-width="0.8"/>
+    <g transform="translate(83, 46) scale(0.70)"><path d="M17.00 14.38 L2.00 7.61 L20.25 2.00 L35.25 8.77 L17.00 14.38 Z" fill="#AD7475"/></g>
+    <text x="96" y="105" text-anchor="middle" font-family="'Constantia', Georgia, serif" font-size="20" fill="#AD7475" letter-spacing="4.5" style="font-variant-numeric:lining-nums">01</text>
+    <line x1="68" y1="120" x2="124" y2="120" stroke="#AD7475" stroke-opacity="0.38" stroke-width="0.9"/>
+    </svg>

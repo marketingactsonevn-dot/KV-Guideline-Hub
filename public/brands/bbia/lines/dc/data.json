@@ -1,0 +1,941 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "dc",
+ "name": "BBIA Ready To Wear Downy Cheek",
+ "product_type": "cream blush (compact)",
+ "catalog": "BBIA/bbia_ready_to_wear_downy_cheek",
+ "use_when": "Thiết kế ảnh/video cho BBIA Ready To Wear Downy Cheek (phấn má kem compact trong) màu core 01–05 hoặc hệ thống chung của dòng; màu 06–14 thuộc edition thì đọc thêm collection tương ứng (Classy, Hearting, Taro, Choco, Watercolor, Apple).",
+ "aliases": [
+  "BBIA Ready To Wear Downy Cheek",
+  "Ready To Wear Downy Cheek",
+  "Ready to Wear Downy Cheek",
+  "RTW Downy Cheek",
+  "rtw downy cheek",
+  "Downy Cheek",
+  "downy cheek",
+  "DownyCheek",
+  "Downey Cheek",
+  "má kem BBIA",
+  "phấn má kem BBIA",
+  "phấn má kem Downy Cheek",
+  "má hồng kem Ready To Wear",
+  "RTW다우니치크",
+  "다우니 치크",
+  "다우니치크",
+  "DC",
+  "01 Downy Pink",
+  "02 Downy Peach",
+  "03 Downy Apricot",
+  "04 Downy Lavender",
+  "05 Downy Coral",
+  "Downy Pink",
+  "Downy Peach",
+  "Downy Apricot",
+  "Downy Lavender",
+  "Downy Coral",
+  "#01 DOWNY PINK",
+  "#05 DOWNY CORAL",
+  "Hồng phấn",
+  "Đào tươi",
+  "Mơ chín",
+  "Oải hương",
+  "San hô",
+  "Hồng sữa",
+  "Hồng đào",
+  "Cam sữa",
+  "Tím lavender",
+  "Cam san hô sữa",
+  "다우니핑크",
+  "다우니피치",
+  "다우니애프리콧",
+  "다우니라벤더",
+  "다우니코랄"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Downy Pink",
+   "hex": "#FFB4B2",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json shades[01] (catalog)",
+   "tone": "Cool",
+   "vn_chart": "Hồng phấn"
+  },
+  {
+   "code": "02",
+   "name": "Downy Peach",
+   "hex": "#FFAF9E",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json shades[02] (catalog)",
+   "tone": "Warm",
+   "vn_chart": "Đào tươi"
+  },
+  {
+   "code": "03",
+   "name": "Downy Apricot",
+   "hex": "#FCB58F",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json shades[03] (catalog)",
+   "tone": "Warm",
+   "vn_chart": "Mơ chín"
+  },
+  {
+   "code": "04",
+   "name": "Downy Lavender",
+   "hex": "#F8C8F0",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json shades[04] (catalog)",
+   "tone": "Cool",
+   "vn_chart": "Oải hương"
+  },
+  {
+   "code": "05",
+   "name": "Downy Coral",
+   "hex": "#FF9C84",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json shades[05] (catalog)",
+   "tone": "Warm",
+   "vn_chart": "San hô"
+  }
+ ],
+ "story": "Phấn má kem mềm mại, dễ dùng hằng ngày. Kết cấu cashmere tan dưới hơi ấm đầu ngón tay, tán mờ nhẹ như lụa và có thể chồng lớp để màu rõ dần. Compact acrylic trong suốt khoe nguyên khối kem pastel bên trong.",
+ "mood_keywords": [
+  "Mịn mượt như cashmere",
+  "kem mềm mờ",
+  "pastel sữa",
+  "trong suốt acrylic",
+  "Studio nền trắng tinh gọn",
+  "má ửng tự nhiên",
+  "Chồng lớp linh hoạt"
+ ],
+ "signature": [
+  "Compact acrylic trong suốt chữ nhật dẹt (1,61:1) khoe khối kem pastel, logo BBIA giãn chữ trên nắp; luôn đặt thẳng mặt hoặc nghiêng nhẹ, kèm vệt kem miết cùng màu có đuôi tơi.",
+  "Nền trắng #FFFFFF xen xám rất nhạt #F6F6F6 theo section; không hoa văn, không đạo cụ ở bản core.",
+  "Tên dòng và heading viết hoa bằng Univers Extended (SVN-Univers Extended Bold); lockup danh mục 'READY TO WEAR DOWNY CHEEK' đen một dòng giữa eyebrow hồng mauve nhạt #B2809F và dòng phụ xám #838383.",
+  "Bảng màu = ảnh crop má ngang 1,61:1 viền hairline 1 px đen + hàng 'Downy Pink ........ #01' và mô tả VN xám bên dưới, 2 cột.",
+  "Pill 'ĐIỂM 01' mauve #AD90A2 viền kép bóng kim loại, chữ trắng extended; headline POINT viết hoa mauve #916A82.",
+  "Vệt kem ngang xếp chồng (smear stack) có nhãn '#01 / DOWNY PINK' extended bên trái; bản đồ tông chấm blur trên trục chữ thập LIGHT/DEEP × WARM/COOL."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/Ready_To_Wear_Downy_Cheek_Description_VIE_Taro_VN_TARO_RTW_Downy_Cheek_05fa13",
+   "what": "Trang Taro Edition 1000×27352 (do agent khác trích): phần chung của dòng từ y≈12690 (lockup danh mục, BẢNG MÀU, bản đồ tông, ĐIỂM 01/02, smear stack, LƯU Ý) — nguồn chính cho core vì không có trang core riêng"
+  },
+  {
+   "file": "research/_psd/BBIA/owny_Cheek_Watercolor_Edition_Description_VIE_Watercolor_DownyCheek_VN_6c330b",
+   "what": "đối chiếu: cùng font Univers Extended + Pretendard, accent đổi theo edition (xám ấm #393435, olive)"
+  },
+  {
+   "file": "research/BBIA/bbia_ready_to_wear_downy_cheek/dossier.md",
+   "what": "đo bao bì (logo nắp #F5E4DB, hộp #FCFCFC mép #F2B3C5 chữ #470A04), quy tắc nhãn shade, hairline, NEW tag, section order"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Nukki/",
+   "what": "cut-out compact + hộp + texture 01–05 → assets dc__product__*"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/SKU/",
+   "what": "SINGLE_SKU 800² (lockup BBIA | OFFICIAL STORE, compact + vệt kem sau góc trên trái), WEB_KOREA_SWATCH 1080² (model tay chạm má, compact nhỏ, '#01 DOWNY PINK')"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Concept Shot/BBIA_Ready_To_Wear_Downy_Cheek_Concept_Product_01.jpg",
+   "what": "concept core: 5 compact xếp dải chéo trên nền trắng xám, không đạo cụ"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "…05fa13 / preview.jpg (20,13000), 06_컬러차트",
+   "use": "nền chính, bảng màu, smear stack"
+  },
+  {
+   "role": "nền",
+   "hex": "#F6F6F6",
+   "from": "…05fa13 / preview.jpg (20,17700), 07_포인트 / 01; 08_노티스",
+   "use": "nền section xen kẽ (POINT, LƯU Ý)"
+  },
+  {
+   "role": "chữ",
+   "hex": "#303030",
+   "from": "…05fa13 / 07_포인트 / 01 sub; 06_컬러차트 / 컬러차트 'BẢNG MÀU'",
+   "use": "heading BẢNG MÀU, body, nhãn smear"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#000000",
+   "from": "…05fa13 / 06_컬러차트 'READY TO WEAR DOWNY CHEEK'; 08_노티스 'Lưu ý'",
+   "use": "lockup tên dòng, tên shade trong bảng màu, LƯU Ý"
+  },
+  {
+   "role": "chữ",
+   "hex": "#838383",
+   "from": "…05fa13 / 06_컬러차트 '9 màu / 3.5g'",
+   "use": "dòng phụ dưới lockup"
+  },
+  {
+   "role": "chữ",
+   "hex": "#7E7E7E",
+   "from": "…05fa13 / 06_컬러차트 / 컬러차트 / 1-2 / 02 'Hồng phấn'",
+   "use": "mô tả VN dưới tên shade"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B2809F",
+   "from": "…05fa13 / 06_컬러차트 eyebrow 'Phấn má kem mang đến…' và '#Base #Point #Buildable Cream Cheek'",
+   "use": "eyebrow trên lockup / headline"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#916A82",
+   "from": "…05fa13 / 07_포인트 / 01 'kết cấu cashmere'; 07_포인트 'downy cheek'",
+   "use": "headline POINT viết hoa, chữ DOWNY CHEEK trên smear stack"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#AD90A2",
+   "from": "…05fa13 / 07_포인트 / 01 / point 01 / 사각형 602 (export 107, trung bình pixel)",
+   "use": "pill ĐIỂM 0n (dossier đo #B093A5)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#202020",
+   "from": "dossier.md §6 Tag NEW (core); …05fa13 / 06_컬러차트 / 누끼 / new",
+   "use": "hộp NEW chữ trắng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EFDFE9",
+   "from": "dossier.md §5.4 (dải highlight dưới dòng sub POINT core)",
+   "use": "gạch nền highlight dưới cụm từ khóa"
+  },
+  {
+   "role": "nền",
+   "hex": "#E6E8E5",
+   "from": "…05fa13 / preview.jpg (20,21500), 07_포인트 / 02 arm swatch",
+   "use": "nền ảnh swatch cánh tay"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F5E4DB",
+   "from": "dossier.md §2 logo nắp compact",
+   "use": "màu logo BBIA ép nhũ trên nắp (chỉ để tham chiếu, không vẽ lại)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#470A04",
+   "from": "dossier.md §2 hộp giấy; Nukki box 01",
+   "use": "chữ nhũ đồng trên hộp giấy"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#FFB6B3",
+   "from": "…05fa13 / 06_컬러차트 / 차트 / 그룹 8 / 01 (export 094 avg)",
+   "use": "chấm tông 01 Pink"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#FFAB9D",
+   "from": "…05fa13 / 차트 / 그룹 8 / 02 (export 095)",
+   "use": "chấm tông 02 Peach"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#FCB48D",
+   "from": "…05fa13 / 차트 / 그룹 8 / 03 (export 096)",
+   "use": "chấm tông 03 Apricot"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F7C6F0",
+   "from": "…05fa13 / 차트 / 그룹 8 / 04 (export 097)",
+   "use": "chấm tông 04 Lavender"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#FF9D85",
+   "from": "…05fa13 / 차트 / 그룹 8 / 05 (export 098)",
+   "use": "chấm tông 05 Coral"
+  }
+ ],
+ "gradients": [],
+ "typography": [
+  {
+   "role": "Cụm chữ dòng sản phẩm (catalog)",
+   "font_original": "Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -10,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none; một dòng, rộng ≈76% canvas",
+   "sample": "READY TO WEAR DOWNY CHEEK",
+   "from": "…05fa13 / 06_컬러차트 [71,12725,931,12908] (50 px @1000)"
+  },
+  {
+   "role": "Tiêu đề dòng sản phẩm (hero, 2 dòng)",
+   "font_original": "UniversLTStd-BlackEx / UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 69,
+   "tracking": -30,
+   "leading": 1.25,
+   "case": "upper",
+   "color": "#393435",
+   "effects": "none",
+   "sample": "READY TO WEAR / DOWNY CHEEK",
+   "from": "…6129a6 Apple / 애플에디션_RTW다우니치크1 / 문안 (UniversLTStd-BoldEx 64 px, #393435); Taro 01_인트로 'rtw Downy / CHEEK' BlackEx 100 px trắng"
+  },
+  {
+   "role": "Dòng dẫn cụm chữ lockup (eyebrow)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 41,
+   "tracking": -30,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#B2809F",
+   "effects": "none",
+   "sample": "Phấn má kem mang đến ánh sáng trong trẻo và rạng rỡ",
+   "from": "…05fa13 / 06_컬러차트 (38 px @1000)"
+  },
+  {
+   "role": "Dòng thông số lockup",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#838383",
+   "effects": "none",
+   "sample": "9 màu / 3.5g",
+   "from": "…05fa13 / 06_컬러차트 (30 px @1000)"
+  },
+  {
+   "role": "Tiêu đề chính điểm nhấn (VN)",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 76,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#916A82",
+   "effects": "none",
+   "sample": "KẾT CẤU CASHMERE",
+   "from": "…05fa13 / 07_포인트 / 01 (70 px @1000); 07_포인트 / 02 'Màu sắc chồng lớp' 66 px"
+  },
+  {
+   "role": "Chữ trong nhãn viên thuốc điểm nhấn",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29,
+   "tracking": -10,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "inside element point_pill",
+   "sample": "ĐIỂM 01",
+   "from": "…05fa13 / 07_포인트 / 01 / point 01 (27 px @1000)"
+  },
+  {
+   "role": "Phụ đề / nội dung điểm nhấn",
+   "font_original": "Pretendard-Light + Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Light + Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -30,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#303030",
+   "effects": "từ khóa Medium; dải #EFDFE9 cao ~22 px dưới nửa sau dòng 2",
+   "sample": "Tạo làn da mịn màng, mờ nhẹ và đều màu với kết cấu kem mềm mại",
+   "from": "…05fa13 / 07_포인트 / 01 [118,18026,883,18125] (40 px @1000, ld 60)"
+  },
+  {
+   "role": "Tiêu đề chính của mục (tiếng Việt)",
+   "font_original": "Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -30,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#3C3C3C",
+   "effects": "eyebrow hashtag #B2809F 43 px phía trên",
+   "sample": "Dải màu đa dạng cho nhiều phong cách khác nhau",
+   "from": "…05fa13 / 06_컬러차트 [122,16271,869,16474] (60 px @1000)"
+  },
+  {
+   "role": "section title (BẢNG MÀU / LƯU Ý)",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 53,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "none; 'Lưu ý' 65 px #000000",
+   "sample": "BẢNG MÀU",
+   "from": "…05fa13 / 06_컬러차트 / 컬러차트 (49.5 px @1000); 08_노티스 'Lưu ý' 60 px"
+  },
+  {
+   "role": "Tên màu (bảng phân tích màu)",
+   "font_original": "UniversLTStd (Roman)",
+   "font_kit": "SVN-Univers Regular",
+   "font_kit_file": "fonts/SVN-Univers Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 0,
+   "leading": 1.29,
+   "case": "title",
+   "color": "#000000",
+   "effects": "code '#01' 27 px cùng font canh phải, nối bằng chấm leader xám",
+   "sample": "Downy Pink",
+   "from": "…05fa13 / 06_컬러차트 / 컬러차트 / 1-2 / 01 / txt (29.8 px + 25 px @1000)"
+  },
+  {
+   "role": "Mô tả màu tiếng Việt (bảng màu)",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -10,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#7E7E7E",
+   "effects": "none",
+   "sample": "Hồng phấn",
+   "from": "…05fa13 / 06_컬러차트 / 컬러차트 / 1-2 / 02 (25 px @1000)"
+  },
+  {
+   "role": "Nhãn vệt swatch (mã + tên màu)",
+   "font_original": "UniversLTStd-BoldEx + UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Bold + Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": 45,
+   "leading": 1.37,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "dòng 1 '#01' Bold tracking 45; dòng 2 tên Regular tracking 25, viết hoa",
+   "sample": "#01 / DOWNY PINK",
+   "from": "…05fa13 / 07_포인트 / 전체제형 / txt [116,22600,313,22653] (25 px @1000)"
+  },
+  {
+   "role": "Câu claim tiếng Anh (2 dòng)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -30,
+   "leading": 1.29,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "canh trái; mô tả VN Light 32 px bên phải",
+   "sample": "SOFT CREAM / TEXTURE",
+   "from": "…05fa13 / 07_포인트 / 01 / txt [147,18745,425,18816] (35 px @1000)"
+  },
+  {
+   "role": "Nhãn trục + chấm trên bản đồ tông màu",
+   "font_original": "UniversLTStd-BoldEx; Pretendard-SemiBold",
+   "font_kit": "SVN-Univers Extended Bold; Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "nhãn chấm '01 Pink' cùng màu chấm (vd #F7AAA7), số Regular 17 px + tên SemiBold 22 px",
+   "sample": "LIGHT",
+   "from": "…05fa13 / 06_컬러차트 / 차트 / 차트 / 그룹 8 (20 px @1000)"
+  },
+  {
+   "role": "Nhãn NEW",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trong hộp #202020",
+   "sample": "NEW",
+   "from": "…05fa13 / 06_컬러차트 / 누끼 / new (20 px @1000)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "downy_cheek_mauve",
+   "text": "DOWNY CHEEK",
+   "desc": "Không có logotype vẽ riêng: tên dòng luôn được gõ bằng Univers Extended Bold viết hoa. PNG này là chữ 'DOWNY CHEEK' mauve #916A82 (70 px @1000) cắt từ đầu khu smear stack, dùng làm mẫu đối chiếu.",
+   "asset": "assets/dc__lettering__downy_cheek_mauve.webp",
+   "variants": [],
+   "font_original": "UniversLTStd-BoldEx 70 px, tracking -10",
+   "recipe": "Gõ bằng SVN-Univers Extended Bold, viết hoa, 76 px @1080, tracking -10, #916A82 (hoặc #000000 / #393435 cho lockup); 'READY TO WEAR' có thể đặt trên cùng font Regular 0.5×.",
+   "ai_prompt": "Clean wide extended grotesque sans-serif uppercase wordmark 'DOWNY CHEEK' in muted mauve (#916A82), flat, no effects, generous letter width, transparent background.",
+   "when": "đầu smear stack, tiêu đề phụ của dòng",
+   "dont": [
+    "không dùng font condensed",
+    "không thêm hiệu ứng bóng/viền",
+    "không viết thường"
+   ],
+   "svg": "assets/dc__lettering__downy_cheek_mauve.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#916A82), 7 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "color_chart_card",
+   "name": "Ô bảng màu (crop má + nhãn)",
+   "type": "card",
+   "asset": "assets/dc__element__photo_cheek_01_downy_pink.webp",
+   "desc": "Ảnh crop má ngang (cánh mũi ló mép trái, quầng blush lệch phải), viền hairline 1 px đen; dưới ảnh: tên shade canh trái, chấm leader xám, mã '#01' canh phải; dòng 2 mô tả VN xám.",
+   "spec": "@1080: ảnh 440×272, border 1px #000000; tên SVN-Univers Regular 32 #000000 ở y+290; mã 27 px canh phải mép ảnh; mô tả Be Vietnam Pro Light 27 #7E7E7E ở y+334; 2 cột x 84 và 552, bước hàng 423 px. Có ảnh crop cho 01–05.",
+   "when": "BẢNG MÀU, giới thiệu shade",
+   "placement": "lưới 2 cột canh giữa dưới tiêu đề BẢNG MÀU",
+   "from": "…05fa13 / 06_컬러차트 / 컬러차트 / 1-2 / 01 / 사각형 42 [78,14070,488,14326] + txt; hairline đo preview (80,14200) #0B0000",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "point_pill",
+   "name": "Pill ĐIỂM 0n",
+   "type": "pill",
+   "asset": "assets/dc__element__pill_point_mauve.webp",
+   "desc": "Stadium mauve bóng với viền kép sáng-tối như kim loại, chữ trắng extended viết hoa.",
+   "spec": "@1080: 313×82 (PNG 288×74 không chữ, phóng 1.08×); chữ SVN-Univers Extended Regular 29 #FFFFFF căn giữa, tracking -10",
+   "when": "đầu mỗi POINT",
+   "placement": "căn giữa, cách headline POINT 70–80 px phía trên",
+   "from": "…05fa13 / 07_포인트 / 01 / point 01 / 사각형 602 [358,17764,648,17840]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tone_dot",
+   "name": "Chấm tông blur",
+   "type": "shape",
+   "asset": "assets/dc__element__dot_tone_01_downy_pink.webp",
+   "desc": "Chấm tròn mép gaussian blur màu shade, nhãn '01 Pink' cùng màu bên dưới; có PNG 01–05.",
+   "spec": "@1080: Ø ~93 (PNG 86×86); trục chữ thập nét đứt #A9A9A9 (dossier), nhãn trục LIGHT/DEEP/WARM/COOL SVN-Univers Extended Bold 22 #000000",
+   "when": "POINT bản đồ tông",
+   "placement": "theo tọa độ tông: Light trên, Deep dưới, Warm trái, Cool phải",
+   "from": "…05fa13 / 06_컬러차트 / 차트 / 차트 / 그룹 8 / 01–05 (exports 094–098)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "smear_stack",
+   "name": "Danh sách vệt kem",
+   "type": "texture",
+   "asset": "assets/dc__texture__smear_01_downy_pink.webp",
+   "desc": "Vệt kem ngang miết mép tơi, mỗi shade một vệt, xếp chồng dọc chạm nhau; nhãn '#01 / DOWNY PINK' bên trái; có PNG 01–05.",
+   "spec": "@1080: vệt ~684×370 (01), x 346–1029 (tràn mép phải), bước dọc ~194 px; nhãn x 125",
+   "when": "trang tổng hợp màu, story nền",
+   "placement": "bên phải trang, nhãn trái; có thể tràn mép phải",
+   "from": "…05fa13 / 07_포인트 / 전체제형 / 그룹 15 / 다우니핑크… (exports 122–126)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "new_tag",
+   "name": "Nhãn NEW",
+   "type": "badge",
+   "asset": "assets/dc__element__spec_new_tag.webp",
+   "desc": "Hộp chữ nhật đen chữ trắng, dính góc dưới phải ảnh crop/compact của shade mới.",
+   "spec": "@1080: chữ SVN-Univers Extended Bold 22 #FFFFFF, hộp #202020 ôm chữ padding 7×4 px, góc vuông",
+   "when": "chỉ cho shade mới của đợt phát hành",
+   "placement": "góc dưới phải ảnh",
+   "from": "…05fa13 / 06_컬러차트 / 누끼 / new [712,13673,771,13688]; dossier §6",
+   "svg": "assets/dc__element__spec_new_tag.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "compact_grid",
+   "name": "Lưới compact",
+   "type": "card",
+   "asset": "assets/dc__element__spec_compact_grid.webp",
+   "desc": "Compact nhỏ chụp thẳng xếp lưới 3 cột trên nền trắng, mỗi ô có khung xám rất mảnh.",
+   "spec": "@1080: compact 251×156, 3 cột bắt đầu x 156, bước ngang ~272, bước dọc ~200",
+   "when": "dưới lockup danh mục",
+   "placement": "căn giữa dưới 'READY TO WEAR DOWNY CHEEK'",
+   "from": "…05fa13 / 06_컬러차트 / 1-3 / RTW다우니치크_01다우니핑크 [144,13103,376,13247]",
+   "svg": "assets/dc__element__spec_compact_grid.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "packaging_box",
+   "name": "Hộp giấy",
+   "type": "card",
+   "asset": "assets/dc__product__01_downy_pink_box.webp",
+   "desc": "Hộp trắng #FCFCFC mép trên hồng #F2B3C5, chữ nhũ đồng #470A04 'READY TO WEAR / DOWNY / CHEEK / BBIA'.",
+   "spec": "dùng PNG; tỉ lệ 1,53:1",
+   "when": "unboxing, combo hộp + compact",
+   "placement": "sau hoặc cạnh compact, thấp hơn",
+   "from": "Nukki box 01; dossier §2",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_glass_slider",
+   "name": "Thanh trượt kính mờ độ mịn (READY TO WEAR DO)",
+   "type": "shape",
+   "asset": "assets/dc__element__kit_glass_slider.webp",
+   "svg": "assets/dc__element__kit_glass_slider.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh trượt kính mờ chuẩn Hàn mô tả độ tán êm mịn tự nhiên.",
+   "spec": "Nét mảnh 1–1.2 px, bám sát bảng màu thật của unit.",
+   "when": "Chứa ảnh cận má / thông số chất phấn trên Feed 4:5",
+   "placement": "Chính giữa hoặc dưới mô tả ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (READY TO WEAR DO)",
+   "type": "bar",
+   "asset": "assets/dc__element__kit_shade_index_bar.webp",
+   "svg": "assets/dc__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45°.",
+   "spec": "Góc vuông 0 px, dễ đọc ở cỡ nhỏ.",
+   "when": "Chú thích màu má hồng trên bài swatch và sàn TMĐT",
+   "placement": "Chân khung bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_line_sections",
+   "name": "Phần chung của dòng trong trang Description (Taro 1000×27352)",
+   "format": "detail_1000w",
+   "ref": "refs/dc__ref__color_chart.webp",
+   "zones": [
+    {
+     "name": "BẢNG MÀU",
+     "x": 0.2963,
+     "y": 0.0292,
+     "w": 0.4037,
+     "h": 0.0417,
+     "px": [
+      320,
+      56,
+      436,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề section BẢNG MÀU"
+    },
+    {
+     "name": "Lưới màu",
+     "x": 0.0815,
+     "y": 0.1083,
+     "w": 0.837,
+     "h": 0.8625,
+     "px": [
+      88,
+      208,
+      904,
+      1656
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Lưới 2x4 ảnh má mẫu và tên 8 màu #01–#08"
+    }
+   ],
+   "rules": [
+    "đổi nền trắng ↔ #F6F6F6 giữa section, không dùng đường kẻ",
+    "mọi thứ canh giữa, lề 8%",
+    "y < 0.46 của trang này là phần riêng Taro — không dùng cho core"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    920,
+    1600
+   ]
+  },
+  {
+   "id": "sku_single",
+   "name": "Ảnh SKU vuông (e-com)",
+   "format": "1x1",
+   "ref": "refs/dc__ref__sku_single_01.webp",
+   "zones": [
+    {
+     "name": "Cụm lockup \"BBIA | OFFICIAL STORE\"",
+     "x": 0.2556,
+     "y": 0.037,
+     "w": 0.4889,
+     "h": 0.0667,
+     "px": [
+      276,
+      40,
+      528,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Cụm nhận diện Official Store màu đen",
+     "layer_note": "L4 đặt trên: smear (L1)"
+    },
+    {
+     "name": "vệt chất (smear)",
+     "x": 0.1778,
+     "y": 0.0815,
+     "w": 0.6222,
+     "h": 0.3556,
+     "px": [
+      192,
+      88,
+      672,
+      384
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "vệt kem shade chéo lên trên phải, sau compact"
+    },
+    {
+     "name": "gọn gàng",
+     "x": 0.1778,
+     "y": 0.4222,
+     "w": 0.6444,
+     "h": 0.4148,
+     "px": [
+      192,
+      456,
+      696,
+      448
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "compact thẳng mặt",
+     "layer_note": "L2 đặt trên: smear (L1)"
+    }
+   ],
+   "rules": [
+    "nền trắng tuyệt đối",
+    "vệt kem luôn sau-trên compact, mép tơi về bên trái"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "compact acrylic trong chữ nhật, khay kem chiếm ~80% rộng; chụp thẳng hoặc nghiêng nhẹ; vệt kem miết ngang/chéo cùng màu, mép tơi; vân tay trên mặt kem ở cảnh texture",
+  "model": "nữ trẻ châu Á, trang điểm trong, ngón tay chạm/vỗ lên gò má; ảnh crop má sát (không thấy mắt/môi) cho bảng màu",
+  "background": "trắng #FFFFFF / xám rất nhạt #F6F6F6; ảnh tay nền #E6E8E5",
+  "light": "studio mềm, đều; không bóng gắt",
+  "props": "không đạo cụ ở core; không cọ, không bông phấn"
+ },
+ "copy_voice": "VN ngắn, mô tả cảm giác kem ('mịn mượt', 'mờ nhẹ', 'tan dưới đầu ngón tay'); giữ từ EN extended cho claim kết cấu (SOFT CREAM TEXTURE); tên shade luôn có tiền tố Downy và mã hai chữ số. Không số liệu kiểm nghiệm.",
+ "do": [
+  "Dùng compact thẳng mặt + vệt kem cùng mã",
+  "Giữ nền trắng/#F6F6F6 và chữ #303030/#000000",
+  "Viết tên dòng/heading bằng Univers Extended viết hoa",
+  "Viền hairline 1 px đen cho ảnh crop má",
+  "Ghi mã dạng #01 + tên Downy …"
+ ],
+ "dont": [
+  "Không dùng màu tím khoai môn/chrome Taro, hồng tim Hearting, olive Watercolor, đỏ Apple cho core",
+  "Không thêm đạo cụ, cọ, bông phấn",
+  "Không dùng lại cụm kiểm nghiệm da liễu (claim)",
+  "Không đổi tên shade ngoài catalog",
+  "Không nghiêng compact quá 15°"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/dc__ref__lockup_grid.webp",
+   "shows": "lockup danh mục + lưới compact"
+  },
+  {
+   "file": "refs/dc__ref__color_chart.webp",
+   "shows": "BẢNG MÀU: crop má hairline + nhãn"
+  },
+  {
+   "file": "refs/dc__ref__tone_map.webp",
+   "shows": "bản đồ tông chấm blur"
+  },
+  {
+   "file": "refs/dc__ref__point01_cashmere.webp",
+   "shows": "ĐIỂM 01: pill, headline mauve, macro ngón tay, ảnh model"
+  },
+  {
+   "file": "refs/dc__ref__smear_list.webp",
+   "shows": "Cụm vệt chất kem xếp chồng + chữ DOWNY CHEEK"
+  },
+  {
+   "file": "refs/dc__ref__product_points.webp",
+   "shows": "compact xếp tầng + 2 điểm (nền mauve là phần Taro)"
+  },
+  {
+   "file": "refs/dc__ref__sku_single_01.webp",
+   "shows": "SKU vuông core 01"
+  },
+  {
+   "file": "refs/dc__ref__korea_swatch_01.webp",
+   "shows": "Korea swatch: model + compact nhỏ + '#01 DOWNY PINK'"
+  },
+  {
+   "file": "refs/dc__ref__concept_lineup_01_05.webp",
+   "shows": "concept core: 5 compact dải chéo"
+  },
+  {
+   "file": "refs/dc__ref__real_product_01.webp",
+   "shows": "ảnh sản phẩm thật"
+  },
+  {
+   "file": "refs/dc__ref__model_swatch_01.webp",
+   "shows": "model đánh 01"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "typography line title + lockup eyebrow",
+    "product 01 + texture",
+    "element point_pill",
+    "typography point headline VN",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "typography lockup",
+    "product 02 + texture",
+    "element color_chart_card 01/02",
+    "element smear_stack 01–05 (nền dưới)",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Không có trang Description riêng cho core: hệ thống lấy từ phần chung của trang Taro — mauve #916A82/#AD90A2 là màu chung của dòng hay của Taro?",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Tên VN trong bảng màu (Hồng phấn, Đào tươi, Mơ chín, Oải hương, San hô) khác TSV (Hồng sữa, Hồng đào, Cam sữa, Tím lavender, Cam san hô sữa) — dùng bộ nào?",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Pretendard (body) và Univers LT Std không có trong kit: đang thay bằng Be Vietnam Pro và SVN-Univers (Extended) — cần duyệt.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Số màu ở lockup thay theo đợt (9 → 14): template chỉ ghi '3.5g'.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Ready To Wear Downy Cheek): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Compact acrylic trong suốt chữ nhật dẹt (1,61:1) khoe khối kem pastel, logo BBIA giãn chữ trên nắp; luôn đặt t.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #470A04 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Ready To Wear Downy Cheek): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Ready To Wear Downy Cheek): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Ready To Wear Downy Cheek): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

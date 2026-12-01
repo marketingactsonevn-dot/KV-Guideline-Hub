@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>BBIA Over Glaze — feed 4x5</title>
+<style>
+@font-face{font-family:"Menata";src:url("../../../fonts/DFVN Menata.otf")}
+@font-face{font-family:"BVP";font-weight:400;src:url("../../../fonts/BeVietnamPro-Regular.ttf")}
+@font-face{font-family:"BVP";font-weight:500;src:url("../../../fonts/BeVietnamPro-Medium.ttf")}
+html,body{margin:0;padding:0}
+body{width:1080px;height:1350px;overflow:hidden;background:#FFCFDD;position:relative;font-family:"BVP",sans-serif}
+/* glass ring window — og glass_ring_frame: centre (540,1015) r875, rim 22px white */
+.ring{position:absolute;left:-335px;top:140px;width:1750px;height:1750px;border-radius:50%;
+  box-sizing:border-box;border:22px solid rgba(255,255,255,.96);
+  background:radial-gradient(circle at 50% 30%,#F8E6EE 0%,#F4DDE7 45%,#F7D2DE 100%);
+  box-shadow:0 0 16px rgba(7,0,2,.30),inset 0 0 0 2px rgba(255,255,255,.6),inset 0 18px 30px rgba(255,255,255,.55)}
+.floor{position:absolute;left:0;right:0;bottom:0;height:260px;background:linear-gradient(180deg,rgba(240,174,188,0) 0%,rgba(240,174,188,.55) 100%)}
+.logo{position:absolute;left:484px;top:58px;width:111px}
+.smear{position:absolute;left:520px;top:226px;width:356px;transform:rotate(8deg);transform-origin:30% 80%}
+.bottle{position:absolute;left:429px;top:262px;width:222px}
+.shade{position:absolute;left:742px;top:800px;font-family:"Menata";font-size:30px;line-height:1.2;color:#303030;text-align:left}
+.title{position:absolute;left:144px;top:924px;width:793px}
+/* subtitle: white only works on the darker source photo; on the pale ring panel use the source rose #E9657D */
+.sub{position:absolute;left:0;right:0;top:1086px;text-align:center;font-family:"Menata";font-size:49px;letter-spacing:.02em;color:#E9657D}
+/* tape hugs the text: PNG stretched to text width + 30px padding each side */
+.tape{position:absolute;left:58px;top:1196px;height:69px;padding:0 30px;background:url("../assets/og__element__label_hashtag_tape_pink.webp") center/100% 100% no-repeat;
+  line-height:69px;font-size:38px;word-spacing:.25em;color:#fff;text-transform:uppercase;white-space:nowrap}
+.pill{position:absolute;left:880px;top:1208px;width:130px;height:46px;border-radius:23px;background:#F98B74;color:#FEFEFE;
+  font-weight:500;font-size:24px;line-height:46px;text-align:center}
+
+html{overflow:hidden;background:#FFCFDD;}
+</style>
+</head>
+<body>
+<div class="ring"></div>
+<div class="floor"></div>
+<img class="logo" src="../../../brand/assets/bbia__logo__white.webp" alt="BBIA">
+<img class="smear" src="../assets/og__product__01_peach_syrup_texture.webp" alt="">
+<img class="bottle" src="../assets/og__product__01_peach_syrup.webp" alt="Over Glaze 01 Peach Syrup">
+<div class="shade">01<br>Peach Syrup</div>
+<img class="title" src="../assets/og__lettering__over_glaze_pink_glossy.webp" alt="Over Glaze">
+<div class="sub">Một lớp siro ngọt ngào</div>
+<div class="tape">#GLAZEcăng mọng</div>
+<div class="pill">Tông ấm</div>
+</body>
+</html>

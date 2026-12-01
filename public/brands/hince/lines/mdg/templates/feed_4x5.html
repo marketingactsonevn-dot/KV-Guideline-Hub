@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mirror Dew Gloss feed 4x5</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* Mirror Dew Gloss — hero 01 Nu Dew, 1080x1350 (layout hero_chrome + one tone band from color_chart).
+     Ground = light_prism_reflection scaled to the frame height, anchored left (BX guide: crop mainly the left side). */
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constan.ttf"); font-weight: 400; }
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Medium.ttf"); font-weight: 500; }
+  @font-face { font-family: "Noto Sans"; src: url("../../../fonts/NotoSans-Bold.ttf"); font-weight: 700; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #E4E5E8; }
+  .abs { position: absolute; }
+  .bg { left: 0; top: 0; width: 1955px; height: 1350px; }
+  .floor { left: 0; top: 980px; width: 1080px; height: 370px;
+           background: radial-gradient(ellipse 520px 120px at 540px 120px, rgba(255,255,255,.85) 0%, rgba(255,255,255,0) 100%); }
+  .hince { left: 480px; top: 45px; width: 121px; }
+  .kicker { left: 0; width: 1080px; top: 112px; text-align: center; color: #656665; font: 400 30px/1.2 "Constantia"; }
+  .lettering { left: 190px; top: 150px; width: 700px; }
+  .prod { left: 282px; top: 478px; height: 600px; }
+  .name { left: 390px; top: 1100px; width: 300px; height: 54px; background: #EB8B89; color: #FFFFFF;
+          text-align: center; font: 700 27px/54px "Noto Sans"; text-transform: uppercase; }
+  .band { left: 54px; top: 1196px; width: 972px; height: 57px; background: linear-gradient(90deg, #FDCEC6 0%, #FFEFED 100%); }
+  .band .l { position: absolute; left: 40px; top: 0; color: #E07E7F; font: 700 34.5px/57px "Noto Sans"; }
+  .band .r { position: absolute; right: 40px; top: 0; color: #E07E7F; font: 500 27px/57px "Noto Sans"; }
+
+html{overflow:hidden;background:#E4E5E8;}
+</style>
+</head>
+<body>
+<div class="c">
+  <img class="abs bg" src="../assets/mdg__element__light_prism_reflection.webp" alt="">
+  <div class="abs floor"></div>
+  <img class="abs hince" src="../../../brand/assets/brand__logo__logotype_color.webp" alt="hince">
+  <div class="abs kicker">Bóng gương trong veo, căng mọng</div>
+  <img class="abs lettering" src="../assets/mdg__lettering__mirror_dew_gloss_chrome.webp" alt="mirror dew gloss">
+  <img class="abs prod" src="../assets/mdg__product__01_nu_dew.webp" alt="01 Nu Dew">
+  <div class="abs name">01 Nu Dew</div>
+  <div class="abs band"><span class="l">LIGHT TONE</span><span class="r">Tông màu sáng dịu nhẹ, thanh thoát</span></div>
+</div>
+</body>
+</html>

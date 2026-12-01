@@ -1,0 +1,1300 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "cb",
+ "name": "BBIA Chaltteok Blush",
+ "product_type": "jelly-powder blush (compact + silicone puff)",
+ "catalog": "BBIA/bbia_chaltteok_blush",
+ "use_when": "Thiết kế ảnh/video cho BBIA Chaltteok Blush (má hồng phấn dẻo kiểu bánh nếp mochi, compact tròn trong có bông mút silicone, 8 màu 01 Milk → 08 Red Bean Chaltteok); nội dung ra mắt/coming soon đọc thêm collection cb_chaltteok.",
+ "aliases": [
+  "BBIA Chaltteok Blush",
+  "Chaltteok Blush",
+  "chaltteok blush",
+  "ChaltteokBlush",
+  "Chalttoek Blush",
+  "Chaltteok",
+  "chaltteok",
+  "Mochi Cheek",
+  "má Mochi",
+  "Má Mochi Rạng Rỡ",
+  "Má Hồng Bánh Nếp",
+  "má hồng bánh nếp",
+  "phấn má Chaltteok",
+  "Phấn má Chaltteok MỚI",
+  "má hồng phấn dẻo",
+  "phấn má dẻo BBIA",
+  "Mochi Makeup LOOK",
+  "CB",
+  "찰떡블러쉬",
+  "찰떡",
+  "01 Milk Chaltteok",
+  "02 Tangerine Chaltteok",
+  "03 Strawberry Chaltteok",
+  "04 Peach Chaltteok",
+  "05 Chestnut Chaltteok",
+  "06 Fig Chaltteok",
+  "07 Meoru Chaltteok",
+  "08 Red Bean Chaltteok",
+  "Milk Chaltteok",
+  "Tangerine Chaltteok",
+  "Strawberry Chaltteok",
+  "Peach Chaltteok",
+  "Chestnut Chaltteok",
+  "Fig Chaltteok",
+  "Meoru Chaltteok",
+  "Red Bean Chaltteok",
+  "Soft Chaltteok",
+  "Baked Chaltteok"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Milk Chaltteok",
+   "hex": "#F9FAF7",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[01] (catalog)",
+   "tone": "Neutral",
+   "chart_name_hex": "#4D4E56",
+   "vn_chart": "Trắng sữa, phủ một lớp sương mờ trong trẻo lên da."
+  },
+  {
+   "code": "02",
+   "name": "Tangerine Chaltteok",
+   "hex": "#FF9D74",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[02] (catalog); panel chart = #FF9D74",
+   "tone": "Warm",
+   "chart_name_hex": "#F7A08D",
+   "vn_chart": "Cam san hô tươi tắn, rạng ngời trong ánh nắng mai."
+  },
+  {
+   "code": "03",
+   "name": "Strawberry Chaltteok",
+   "hex": "#E69EB9",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[03] (catalog)",
+   "tone": "Cool",
+   "chart_name_hex": "#FFB2E0",
+   "vn_chart": "Hồng dâu ngọt ngào, tươi sáng như vị dâu chín đầu mùa."
+  },
+  {
+   "code": "04",
+   "name": "Peach Chaltteok",
+   "hex": "#FFABB1",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[04] (catalog)",
+   "tone": "Warm",
+   "chart_name_hex": "#FFB1BD",
+   "vn_chart": "Hồng đào mềm mại, căng mọng rạng rỡ."
+  },
+  {
+   "code": "05",
+   "name": "Chestnut Chaltteok",
+   "hex": "#D29C88",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[05] (catalog)",
+   "tone": "Warm",
+   "chart_name_hex": "#D39A8D",
+   "vn_chart": "Be nâu hạt dẻ, ấm áp tự nhiên."
+  },
+  {
+   "code": "06",
+   "name": "Fig Chaltteok",
+   "hex": "#CD888A",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[06] (catalog)",
+   "tone": "Warm",
+   "chart_name_hex": "#C5808A",
+   "vn_chart": "Hồng be trầm của quả sung dịu dàng ươm nắng."
+  },
+  {
+   "code": "07",
+   "name": "Meoru Chaltteok",
+   "hex": "#BA7F95",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[07] (catalog)",
+   "tone": "Cool",
+   "chart_name_hex": "#BF8BA4",
+   "vn_chart": "Tím nho rừng êm dịu, trong trẻo e ấp."
+  },
+  {
+   "code": "08",
+   "name": "Red Bean Chaltteok",
+   "hex": "#976556",
+   "hex_from": "research/BBIA/bbia_chaltteok_blush/facts.json shades[08] (catalog)",
+   "tone": "Warm",
+   "chart_name_hex": "#B7817A",
+   "vn_chart": "Nâu đậu đỏ trầm ấm, lắng đọng ngọt ngào."
+  }
+ ],
+ "story": "Má hồng phấn dẻo lấy cảm hứng từ bánh nếp chaltteok: kết cấu lai thạch và phấn, mềm mịn đàn hồi như mochi, cho lớp má mờ mịn có thể chồng màu. 8 gam màu từ trắng sữa đến nâu đậu đỏ, phát triển cùng Hội đồng Nghiên cứu Người tiêu dùng; compact tròn trong có bông mút silicone tích hợp dưới ngăn phấn.",
+ "mood_keywords": [
+  "Mềm dẻo như mochi",
+  "bánh nếp",
+  "dẻo mịn",
+  "ngọt ngào",
+  "pastel sữa",
+  "giao diện máy tính dễ thương",
+  "phồng bóng 3D"
+ ],
+ "signature": [
+  "Lettering 'Chaltteok Blush' chữ tròn béo hồng #FFB0BC viền trắng dày, phồng nhẹ như mochi + bong bóng 'NEW' trong suốt hồng; dòng mở đầu Univers Extended với từ khóa hồng #F3AEBB.",
+  "Motif giao diện máy tính: cửa sổ bo góc thanh tiêu đề hồng #FFCED6 có 3 chấm (#FC9FAA/#D5998B/#B98073) và '»', menu Copy/Edit/Pin/Copy Blush hồng, icon thư mục hồng + tên file '04 Peach Chaltteok.jpg', thanh tìm kiếm/hashtag pill hồng #FFB0BC viền trắng chữ trắng extended.",
+  "Toàn bộ chữ VN là SVN-Univers Extended (Regular/Bold, tracking -40…-50), đen #161616; tên shade trong bảng màu tô đúng màu riêng (#F7A08D, #FFB2E0 …).",
+  "Bảng màu = thẻ bo góc: ảnh crop má (trái 60%) + panel đúng màu shade có vệt phấn cùng màu (phải 40%); tiêu đề 'Point' + vòng tròn số hồng phồng; nền trắng xen hồng phấn #FFF1F1 / #FBE6ED và xám lilac #E0E1E6.",
+  "Đạo cụ: bông mút silicone trắng tròn như bánh nếp, chân đế bạc, khung phim/polaroid; sticker bong bóng thoại hồng 'Kick!' + 'Key Point'."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Chaltteok_Blush_Chaltteok_Blush_Description_VIE_a746f3",
+   "what": "PSB Description VIE 1000×30536 (126 text run, 160 export): intro, lookbook cửa sổ, co-dev + review, POINT 01–03, bảng màu 8 thẻ, HOW TO USE, Lưu ý, kiểm nghiệm (claim, bỏ), outro"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Chaltteok Blush/Nukki/",
+   "what": "cut-out compact + texture 01–08 5464×8192 → assets cb__product__*"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Chaltteok Blush/Description/…_VIE_font_SquarePeg_Regular.ttf + _Ttangseu_Budae_JjigaeOTF_*.otf",
+   "what": "font gốc có trong thư mục nguồn nhưng không có trong font_catalog → không copy vào kit"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Chaltteok Blush/SKU/ + Description/…SHORT_01–05.jpg",
+   "what": "SKU vuông, ô SNS 1000²"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "…a746f3 / preview.jpg (20,9600), (20,13000)",
+   "use": "nền POINT/bảng màu"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFF1F1",
+   "from": "…a746f3 / preview.jpg (980,60), (20,3600)",
+   "use": "nền hồng phấn intro/lookbook"
+  },
+  {
+   "role": "nền",
+   "hex": "#FBE6ED",
+   "from": "…a746f3 / preview.jpg (20,1500)",
+   "use": "nền hồng đậm hơn (gradient intro)"
+  },
+  {
+   "role": "nền",
+   "hex": "#E0E1E6",
+   "from": "…a746f3 / preview.jpg (20,19200), (20,27500)",
+   "use": "nền xám lilac HOW TO USE / Lưu ý"
+  },
+  {
+   "role": "chữ",
+   "hex": "#161616",
+   "from": "…a746f3 / 인트로, POINT 01 '8 gam màu hài hoà' SVN-UniversExtended",
+   "use": "chữ chính"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F3AEBB",
+   "from": "…a746f3 / 인트로 [89,113,910,247] Bold 30 'chaltteok'",
+   "use": "từ khóa trong dòng mở đầu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#FEA5B3",
+   "from": "…a746f3 / 룩북 [133,3622,865,3735] '#Mochi Makeup LOOK'",
+   "use": "Hashtag trong tiêu đề chính"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFB0BC",
+   "from": "…a746f3 / exports 013 Rectangle 12 copy; 'Point' TTTtangsbudaejjigaeB #FFB0BC",
+   "use": "hashtag pill, chữ Point, lettering"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFB0BD",
+   "from": "…a746f3 / exports 004 Rectangle 12 copy (thanh tìm kiếm)",
+   "use": "thanh tìm kiếm"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFCED6",
+   "from": "…a746f3 / exports 026 Rectangle 14 copy",
+   "use": "thanh tiêu đề cửa sổ"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFF2F3",
+   "from": "…a746f3 / exports 028 Rectangle 15",
+   "use": "ô caption dưới cửa sổ"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#FC9FAA",
+   "from": "…a746f3 / preview.jpg (114,3838) chấm 1",
+   "use": "chấm cửa sổ 1"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D5998B",
+   "from": "…a746f3 / preview.jpg (137,3838) chấm 2",
+   "use": "chấm cửa sổ 2"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B98073",
+   "from": "…a746f3 / preview.jpg (160,3838) chấm 3",
+   "use": "chấm cửa sổ 3"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFAFBB",
+   "from": "…a746f3 / exports 030 Rectangle 16 (menu)",
+   "use": "nền menu Copy/Edit/Pin"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#7D7E83",
+   "from": "…a746f3 / preview.jpg (425,19287) pill 'Cách 01'",
+   "use": "pill Cách 0n (nền xám)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFC6CF",
+   "from": "…a746f3 / preview.jpg (425,24971) pill 'Bước 1'; (660,20676) 'After'",
+   "use": "pill Bước / After"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#B4B3B8",
+   "from": "…a746f3 / preview.jpg (236,20676) pill 'Before'",
+   "use": "pill Before"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#111111",
+   "from": "…a746f3 / Notice 'Lưu ý' Bold 50",
+   "use": "tiêu đề Lưu ý"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F7A08D",
+   "from": "…a746f3 / 컬러차트 / 02 tên shade Bold 35",
+   "use": "tên 02 trong bảng màu"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#4D4E56",
+   "from": "…a746f3 / 컬러차트 / 01 tên shade; HOW TO USE '01 Milk Chaltteok' 60 px",
+   "use": "tên 01 (trắng sữa không đọc được nên dùng xám đậm)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Hồng mochi",
+   "stops": [
+    [
+     "#FFF1F1",
+     0
+    ],
+    [
+     "#FBE6ED",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "…a746f3 / preview.jpg (980,60) → (20,1500)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Dòng giới thiệu (phối nhiều kiểu)",
+   "font_original": "SVN-UniversExtended-Regular + SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Regular + Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf; fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -50,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "từ khóa Bold #F3AEBB; dòng 3 Regular 43 px #161616",
+   "sample": "Má xinh chuẩn \"chaltteok\"!",
+   "from": "…a746f3 / 인트로 [89,113,910,247] 30 px + 40 px @1000"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -40,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#161616",
+   "effects": "hashtag trong headline #FEA5B3",
+   "sample": "8 gam màu hài hoà",
+   "from": "…a746f3 / POINT 01 [234,9892,764,9938] 50 px @1000; 룩북 [133,3622,865,3735]"
+  },
+  {
+   "role": "Nội dung tiếng Việt",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -40,
+   "leading": 1.17,
+   "case": "sentence",
+   "color": "#161616",
+   "effects": "căn giữa",
+   "sample": "Từ trong trẻo đến tone trầm ấm thời thượng,",
+   "from": "…a746f3 / POINT 01 [59,9981,939,10046] 30 px ld35 @1000"
+  },
+  {
+   "role": "Tên màu (bảng màu)",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -40,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#F7A08D",
+   "effects": "màu = chart_name_hex của từng shade",
+   "sample": "02 Tangerine Chaltteok",
+   "from": "…a746f3 / 컬러차트 / 02 [95,13125,545,13158] 35 px @1000"
+  },
+  {
+   "role": "Mô tả màu (bảng màu)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -25,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#161616",
+   "effects": "ngay dưới tên shade",
+   "sample": "Cam san hô tươi tắn, rạng ngời trong ánh nắng mai.",
+   "from": "…a746f3 / 컬러차트 / 02 [97,13168,797,13194] 25 px @1000"
+  },
+  {
+   "role": "Chữ trong nhãn pill hashtag",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29,
+   "tracking": -50,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "trong pill #FFB0BC viền trắng; thanh tìm kiếm nhỏ 18 px",
+   "sample": "#Má Mochi Rạng Rỡ",
+   "from": "…a746f3 / 인트로 / 해시태그 [209,2315,510,2340] 27 px; 해시태그창 17 px"
+  },
+  {
+   "role": "Nhãn Point + số thứ tự",
+   "font_original": "TTTtangsbudaejjigaeB",
+   "font_kit": "Nunito ExtraBold",
+   "font_kit_file": "fonts/Nunito-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFB0BC",
+   "effects": "số '01' 32 px trắng trong vòng tròn hồng phồng; ưu tiên PNG point_circle_01",
+   "sample": "Point",
+   "from": "…a746f3 / POINT 01 / point01_txt [447,9729,553,9761] 35 px; '01' 30 px #FFFFFF"
+  },
+  {
+   "role": "Nhãn sticker Key Point",
+   "font_original": "TTTtangsbudaejjigaeB + SDOdongtongTTFBling",
+   "font_kit": "Nunito ExtraBold",
+   "font_kit_file": "fonts/Nunito-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "chữ trắng viền/đổ bóng hồng phồng; 'Kick!' 32 px trên bong bóng thoại",
+   "sample": "Key Point",
+   "from": "…a746f3 / HOW TO USE / 키포인트 [392,17166,609,17211] 40 px; Kick 30 px"
+  },
+  {
+   "role": "Tiêu đề màu chủ đạo",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -40,
+   "leading": 0.91,
+   "case": "title",
+   "color": "#4D4E56",
+   "effects": "dưới sticker Key Point",
+   "sample": "01 Milk Chaltteok",
+   "from": "…a746f3 / HOW TO USE / txt [203,17273,796,17318] 60.1 px"
+  },
+  {
+   "role": "Thẻ pill bước / cách dùng",
+   "font_original": "SVN-UniversExtended-Regular / Bold",
+   "font_kit": "SVN-Univers Extended Regular + Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf; fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35,
+   "tracking": -40,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "'BƯỚC 1' Regular trong pill #FFC6CF; 'Cách 01' Bold 32 px trong pill #7D7E83",
+   "sample": "Bước 1",
+   "from": "…a746f3 / POINT 03 / STEP1 [434,24956,563,24986] 32 px; HOW TO USE / 하우투 'Cách 01' 30 px"
+  },
+  {
+   "role": "Menu giao diện UI + tên tệp",
+   "font_original": "Pretendard-Regular / Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Regular + Light",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 19,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#161616",
+   "effects": "menu chữ trắng 19 px; tên file dưới icon thư mục Light 17 px #161616",
+   "sample": "04 Peach Chaltteok.jpg",
+   "from": "…a746f3 / 룩북 / 폴더 [807,4366,959,4382] Pretendard-Light 16; 소스 'Copy' Pretendard-Regular 18 #FFFFFF"
+  },
+  {
+   "role": "Chữ nhấn kiểu viết tay (script)",
+   "font_original": "SquarePeg-Regular",
+   "font_kit": "DFVN Pecita",
+   "font_kit_file": "fonts/DFVN Pecita.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "chữ viết tay nhỏ trên ảnh",
+   "sample": "Chaltteok Blush",
+   "from": "…a746f3 / POINT 02 [784,22147,886,22167] SquarePeg 25 px"
+  },
+  {
+   "role": "Lockup phần kết",
+   "font_original": "OTTtangsbudaejjigaeB",
+   "font_kit": "Nunito ExtraBold",
+   "font_kit_file": "fonts/Nunito-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -10,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "2 dòng, viền/bóng hồng như lettering",
+   "sample": "CHALTTEOK / BLUSH",
+   "from": "…a746f3 / 아웃트로 / txt [70,29774,394,29878] 50 px"
+  },
+  {
+   "role": "Tiêu đề lưu ý",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#111111",
+   "effects": "nền #E0E1E6",
+   "sample": "Lưu ý",
+   "from": "…a746f3 / Notice [422,27592,581,27637] 50 px"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "chaltteok_blush_puffy",
+   "text": "Chaltteok Blush",
+   "desc": "Logotype 2 dòng chữ tròn béo hồng, viền trắng dày + bóng phồng như mochi, có nét cười dưới 'Chaltteok'. Export vector smart object từ PSB.",
+   "asset": "assets/cb__lettering__chaltteok_blush_puffy.webp",
+   "variants": [],
+   "font_original": "vector (dựa trên Ttangseu Budae Jjigae B)",
+   "recipe": "Không gõ lại; khi cần cỡ lớn hơn 1,3× dùng file vector gốc. Tạm thời: Nunito ExtraBold #FFB0BC + stroke trắng 8 px + bóng hồng nhạt.",
+   "ai_prompt": "Cute chubby rounded bold wordmark 'Chaltteok Blush' in soft pink (#FFB0BC) with thick white outline and soft puffy 3D mochi highlight, two lines, transparent background.",
+   "when": "Hero, mở đầu, outro, thumbnail.",
+   "dont": [
+    "không đổi màu sang đỏ/cam",
+    "không bỏ viền trắng",
+    "không đặt trên nền hồng đậm"
+   ],
+   "svg": "assets/cb__lettering__chaltteok_blush_puffy.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 5 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "key_point_sticker",
+   "text": "Key Point / Kick!",
+   "desc": "Chữ 'Key Point' phồng hồng + bong bóng thoại hồng bóng 'Kick!'; trong nguồn là chữ có layer style, không export được chữ — chỉ có PNG bong bóng.",
+   "asset": "assets/cb__element__sticker_speech_bubble.webp",
+   "variants": [],
+   "font_original": "TTTtangsbudaejjigaeB + SDOdongtongTTFBling",
+   "recipe": "Bong bóng PNG + chữ 'Kick!' Nunito ExtraBold 32 #FFFFFF xoay -10°; 'Key Point' Nunito ExtraBold 43 #FFFFFF với text-shadow hồng #FFB0BC.",
+   "ai_prompt": "Glossy pink speech bubble sticker with white bold rounded text 'Kick!', 3D jelly look, transparent background.",
+   "when": "đánh dấu shade nổi bật / mẹo",
+   "dont": [
+    "không dùng cho claim"
+   ],
+   "svg": "assets/cb__element__sticker_speech_bubble.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFC1D5), 2 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "window_frame",
+   "name": "Cửa sổ máy tính",
+   "type": "frame",
+   "asset": "assets/cb__element__spec_window_frame.webp",
+   "desc": "Khung cửa sổ bo góc lớn: thanh tiêu đề hồng #FFCED6 với 3 chấm tròn (#FC9FAA, #D5998B, #B98073) bên trái và '»' trắng bên phải; thân là ảnh model/sản phẩm; ô caption #FFF2F3 bên dưới chứa hashtag hồng + câu đen.",
+   "spec": "@1080: rộng 757 (701 @1000), thanh tiêu đề cao 72, radius 22; chấm Ø18 cách 25; caption 827×124 lệch xuống-phải, chữ SVN-Univers Extended Bold 38",
+   "when": "lookbook, khoe look/ảnh model",
+   "placement": "lệch trái hoặc phải, các element UI dính mép",
+   "from": "…a746f3 / 룩북 / #뽀용찰떡룩 exports 023 [68,3806,769,4688], 026, 028 [173,4714,941,4832]",
+   "svg": "assets/cb__element__spec_window_frame.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "context_menu",
+   "name": "Menu Copy / Edit / Pin / Copy Blush",
+   "type": "card",
+   "asset": "assets/cb__element__menu_copy_edit_pin.webp",
+   "desc": "Menu chuột phải hồng #FFAFBB, 4 dòng chữ trắng + icon, dòng cuối 'Copy Blush' có icon compact.",
+   "spec": "PNG 205×203 (@1000) → 221×219 @1080; đặt chồng mép phải cửa sổ",
+   "when": "cùng window_frame",
+   "placement": "chồng mép cửa sổ, nửa trong nửa ngoài",
+   "from": "…a746f3 / 룩북 export 029 [714,4430,922,4636]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "folder_icon",
+   "name": "Icon thư mục hồng + tên file",
+   "type": "icon",
+   "asset": "assets/cb__element__icon_folder_pink.webp",
+   "desc": "Icon thư mục hồng phẳng, dưới là tên file kiểu '04 Peach Chaltteok.jpg'.",
+   "spec": "@1080: icon 132×106; tên Be Vietnam Pro Light 17 #161616 căn giữa dưới icon",
+   "when": "cạnh cửa sổ, outro",
+   "placement": "góc cửa sổ hoặc cạnh model",
+   "from": "…a746f3 / 룩북 export 031/032 [807,4261,959,4382]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "hashtag_pill",
+   "name": "Hashtag pill / thanh tìm kiếm",
+   "type": "pill",
+   "asset": "assets/cb__element__spec_hashtag_pill.webp",
+   "desc": "Pill hồng #FFB0BC viền trắng 4–8 px, chữ trắng extended Bold; biến thể thanh tìm kiếm mảnh #FFB0BD.",
+   "spec": "@1080: pill 412×75 (viền trắng 8 px), chữ 29 px #FFFFFF; thanh tìm kiếm 313×49 radius 25 chữ 18 px",
+   "when": "dưới headline, intro",
+   "placement": "hàng ngang căn giữa, cách nhau 16 px",
+   "from": "…a746f3 / 인트로 / 해시태그 exports 012–018 [165,2289,835,2360]; 004/005 [655,622,947,669]",
+   "svg": "assets/cb__element__spec_hashtag_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "new_bubble",
+   "name": "Bong bóng NEW",
+   "type": "badge",
+   "asset": "assets/cb__element__badge_new_bubble.webp",
+   "desc": "Bong bóng trong suốt hồng nhạt chứa chữ NEW trắng phồng.",
+   "spec": "PNG 171×150 → 185×162 @1080; đặt chồng góc trên trái lettering",
+   "when": "sản phẩm mới",
+   "placement": "góc trên trái logotype",
+   "from": "…a746f3 / 인트로 export 008 [65,282,236,432]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "point_circle",
+   "name": "Point + vòng số",
+   "type": "badge",
+   "asset": "assets/cb__element__point_circle_01.webp",
+   "desc": "Chữ 'Point' hồng tròn + vòng tròn hồng phồng có số '01' trắng. Chỉ export được bản 01.",
+   "spec": "PNG 106×116 → 114×125 @1080 (tối đa 1,4×); 02/03 gõ theo typography 'Point label + number'",
+   "when": "đầu mỗi POINT",
+   "placement": "căn giữa trên headline",
+   "from": "…a746f3 / POINT 01 export 087 [447,9729,553,9845]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "chart_card",
+   "name": "Thẻ bảng màu",
+   "type": "card",
+   "asset": "assets/cb__element__photo_cheek_02_tangerine_chaltteok.webp",
+   "desc": "Trên: tên shade Bold màu riêng + mô tả VN. Dưới: thẻ bo góc = ảnh crop má (60%) + panel đúng hex shade có vệt phấn cùng màu (40%). Có ảnh crop má 01–08.",
+   "spec": "@1080: thẻ 911×393 (844×364 @1000), ảnh 545, panel 366, radius ~14; tên y-110, mô tả y-63",
+   "when": "bảng màu, giới thiệu shade",
+   "placement": "xếp dọc, bước ~580 px",
+   "from": "…a746f3 / 컬러차트 / 01–08 groups (094…136), Rectangle 534 / copy",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tone_map",
+   "name": "Bản đồ tông",
+   "type": "chart",
+   "asset": "assets/cb__element__spec_tone_map.webp",
+   "desc": "Trục chữ thập mảnh Sáng/Tối/Ấm/Lạnh, mỗi shade một chấm phồng nhỏ + nhãn '#03 / Strawberry / Chaltteok' 3 dòng cùng màu shade.",
+   "spec": "@1080: khung 873×827; nhãn trục SVN-Univers Extended Regular 22 #161616; nhãn chấm Nunito ExtraBold 19 màu shade",
+   "when": "tổng hợp 8 màu",
+   "placement": "căn giữa section bảng màu",
+   "from": "…a746f3 / 컬러차트 / 차트 export 093 [96,11683,904,12449]",
+   "svg": "assets/cb__element__spec_tone_map.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "film_strip",
+   "name": "Khung phim giấy",
+   "type": "frame",
+   "asset": "assets/cb__element__frame_film_strip.webp",
+   "desc": "Mảnh phim giấy trắng sần có lỗ phim hai bên, nghiêng nhẹ; dùng làm khung ảnh tay/swatch.",
+   "spec": "PNG 740×419 → 799×453 @1080; ảnh đặt bên trong vùng trắng",
+   "when": "co-dev, ảnh swatch thật",
+   "placement": "nghiêng -5…5°",
+   "from": "…a746f3 / 소비자개발 export 059 [134,6812,877,7234]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_step",
+   "name": "Pill Bước / Cách / Before–After",
+   "type": "pill",
+   "asset": "assets/cb__element__spec_pill_step.webp",
+   "desc": "Pill bo tròn: 'BƯỚC 1' hồng #FFC6CF chữ trắng; 'Cách 01' xám #7D7E83 chữ trắng; Before #B4B3B8 / After #FFC6CF.",
+   "spec": "@1080: 'BƯỚC 1' ~151×41, chữ 35 px; 'Cách 01' ~151×35 chữ 32 px; quầng sáng trắng nhẹ",
+   "when": "hướng dẫn dùng, before/after",
+   "placement": "căn giữa trên đoạn mô tả",
+   "from": "…a746f3 / preview.jpg (425,24971), (425,19287), (236,20676), (660,20676)",
+   "svg": "assets/cb__element__spec_pill_step.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "keypoint_stand",
+   "name": "Ảnh 01 trên chân đế bạc",
+   "type": "photo",
+   "asset": "assets/cb__element__photo_keypoint_01_stand.webp",
+   "desc": "Compact 01 Milk + 2 bông mút trắng tròn trên chân đế bạc, nền xanh xám, viền mờ tự nhiên của ảnh.",
+   "spec": "PNG 720×900; dùng làm ảnh hero phần Key Point",
+   "when": "Điểm nhấn 01 Milk",
+   "placement": "dưới tiêu đề, giữa",
+   "from": "…a746f3 / HOW TO USE export 156",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "compact_round",
+   "name": "Compact tròn trong",
+   "type": "card",
+   "asset": "assets/cb__product__02_tangerine_chaltteok.webp",
+   "desc": "Compact tròn bo mềm, vỏ trong cùng màu shade, mặt phấn dập logo BBIA; có PNG 01–08 + vệt phấn (_texture).",
+   "spec": "dùng PNG; vệt phấn chéo đặt sau/dưới",
+   "when": "hero, sản phẩm",
+   "placement": "giữa hoặc trong cửa sổ",
+   "from": "Nukki 01–08",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_minimal_window",
+   "name": "Khung cửa sổ pastel mảnh 1 px (CHALTTEOK BLUSH)",
+   "type": "frame",
+   "asset": "assets/cb__element__kit_minimal_window.webp",
+   "svg": "assets/cb__element__kit_minimal_window.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Khung cửa sổ pastel nét 1.2 px sạch thoáng đúng ngôn ngữ UI của dòng.",
+   "spec": "Nét mảnh 1–1.2 px, bám sát bảng màu thật của unit.",
+   "when": "Chứa ảnh cận má / thông số chất phấn trên Feed 4:5",
+   "placement": "Chính giữa hoặc dưới mô tả ở lớp L2/L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (CHALTTEOK BLUSH)",
+   "type": "bar",
+   "asset": "assets/cb__element__kit_shade_index_bar.webp",
+   "svg": "assets/cb__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45°.",
+   "spec": "Góc vuông 0 px, dễ đọc ở cỡ nhỏ.",
+   "when": "Chú thích màu má hồng trên bài swatch và sàn TMĐT",
+   "placement": "Chân khung bố cục ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Trang Description (1000×30536)",
+   "format": "detail_1000w",
+   "ref": "refs/cb__ref__intro_hero.webp",
+   "zones": [
+    {
+     "name": "phần mở đầu (intro)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.115,
+     "px": [
+      0,
+      0,
+      1000,
+      184
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "dòng mở đầu + lettering + NEW + thanh tìm kiếm + model + hashtag pill"
+    },
+    {
+     "name": "lookbook",
+     "x": 0.0,
+     "y": 0.115,
+     "w": 1.0,
+     "h": 0.085,
+     "px": [
+      0,
+      184,
+      1000,
+      136
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "2 cửa sổ model + menu + thư mục + caption"
+    },
+    {
+     "name": "Đồng phát triển + Đánh giá",
+     "x": 0.0,
+     "y": 0.205,
+     "w": 1.0,
+     "h": 0.11,
+     "px": [
+      0,
+      328,
+      1000,
+      176
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "khung phim, review dạng chat"
+    },
+    {
+     "name": "POINT 01 + Bản đồ tông màu",
+     "x": 0.0,
+     "y": 0.32,
+     "w": 1.0,
+     "h": 0.065,
+     "px": [
+      0,
+      512,
+      1000,
+      104
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Point 01, 8 gam màu, lineup compact, bản đồ tông"
+    },
+    {
+     "name": "bảng màu",
+     "x": 0.0,
+     "y": 0.41,
+     "w": 1.0,
+     "h": 0.145,
+     "px": [
+      0,
+      656,
+      1000,
+      232
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "chart_card 01–08"
+    },
+    {
+     "name": "HOW TO USE",
+     "x": 0.0,
+     "y": 0.555,
+     "w": 1.0,
+     "h": 0.15,
+     "px": [
+      0,
+      888,
+      1000,
+      240
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Key Point 01 Milk, Cách 01/02, before/after, swatch 02–08"
+    },
+    {
+     "name": "POINT 02–03",
+     "x": 0.0,
+     "y": 0.71,
+     "w": 1.0,
+     "h": 0.17,
+     "px": [
+      0,
+      1136,
+      1000,
+      272
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "kết cấu mochi; bông mút silicone + Bước 1–3"
+    },
+    {
+     "name": "Lưu ý",
+     "x": 0.0,
+     "y": 0.9,
+     "w": 1.0,
+     "h": 0.035,
+     "px": [
+      0,
+      1440,
+      1000,
+      56
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "nền #E0E1E6"
+    },
+    {
+     "name": "phần kết (outro)",
+     "x": 0.0,
+     "y": 0.97,
+     "w": 1.0,
+     "h": 0.03,
+     "px": [
+      0,
+      1552,
+      1000,
+      48
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "CHALTTEOK BLUSH + thư mục + model"
+    }
+   ],
+   "rules": [
+    "y 0.934–0.965 là phần kiểm nghiệm (claim) — không dùng",
+    "mọi chữ căn giữa, lề 6–9%"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1600
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1560
+    ]
+   },
+   "ref_size": [
+    1000,
+    1600
+   ]
+  },
+  {
+   "id": "lookbook_window",
+   "name": "Lookbook cửa sổ",
+   "format": "detail_1000w",
+   "ref": "refs/cb__ref__lookbook_window.webp",
+   "zones": [
+    {
+     "name": "tiêu đề chính",
+     "x": 0.118,
+     "y": 0.0,
+     "w": 0.764,
+     "h": 0.08,
+     "px": [
+      118,
+      0,
+      764,
+      128
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Khẳng định chất riêng cùng #Mochi Makeup LOOK"
+    },
+    {
+     "name": "cửa sổ",
+     "x": 0.072,
+     "y": 0.13,
+     "w": 0.696,
+     "h": 0.55,
+     "px": [
+      72,
+      208,
+      696,
+      880
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "window_frame + ảnh model"
+    },
+    {
+     "name": "UI phụ",
+     "x": 0.726,
+     "y": 0.4,
+     "w": 0.234,
+     "h": 0.25,
+     "px": [
+      726,
+      640,
+      234,
+      400
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "folder_icon + context_menu chồng mép",
+     "layer_note": "L3 đặt trên: cửa sổ (L0)"
+    },
+    {
+     "name": "chú thích",
+     "x": 0.18,
+     "y": 0.7,
+     "w": 0.78,
+     "h": 0.07,
+     "px": [
+      180,
+      1120,
+      780,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ô caption #FFF2F3"
+    }
+   ],
+   "rules": [
+    "cửa sổ lần lượt lệch trái/phải",
+    "UI dính mép, không trôi tự do"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1600
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1560
+    ]
+   },
+   "ref_size": [
+    1000,
+    1600
+   ]
+  },
+  {
+   "id": "color_chart",
+   "name": "Bảng màu",
+   "format": "detail_1000w",
+   "ref": "refs/cb__ref__color_chart_01_03.webp",
+   "zones": [
+    {
+     "name": "thẻ 01",
+     "x": 0.08,
+     "y": 0.0,
+     "w": 0.84,
+     "h": 0.2974,
+     "px": [
+      80,
+      0,
+      840,
+      464
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "tên + mô tả + chart_card"
+    },
+    {
+     "name": "thẻ 02",
+     "x": 0.08,
+     "y": 0.3487,
+     "w": 0.84,
+     "h": 0.3026,
+     "px": [
+      80,
+      544,
+      840,
+      472
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "tên + mô tả + chart_card"
+    },
+    {
+     "name": "thẻ 03",
+     "x": 0.08,
+     "y": 0.6923,
+     "w": 0.84,
+     "h": 0.2974,
+     "px": [
+      80,
+      1080,
+      840,
+      464
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "tên + mô tả + chart_card"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "tên shade đúng màu chart_name_hex"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1560
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1520
+    ]
+   },
+   "ref_size": [
+    1000,
+    1560
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "compact tròn trong cùng màu shade, mặt phấn dập BBIA; vệt phấn dẻo mép vụn; bông mút silicone trắng tròn; chân đế bạc",
+  "model": "nữ trẻ châu Á tóc mái thưa đen, má hồng rõ, môi bóng, tay chạm má/cầm compact",
+  "background": "hồng phấn #FFF1F1→#FBE6ED, trắng, xám lilac #E0E1E6",
+  "light": "sáng mềm, da căng bóng",
+  "props": "bóng mochi hồng lớn, khung phim, giao diện máy tính"
+ },
+ "copy_voice": "Vui, ngọt, dùng ẩn dụ bánh nếp/mochi ('dẻo mịn, êm ái như chiếc bánh nếp mới'), hashtag kiểu #Má Mochi Rạng Rỡ; tên shade đủ 'NN X Chaltteok'. Không dùng câu kiểm nghiệm/không kích ứng.",
+ "do": [
+  "Dùng PNG lettering Chaltteok Blush + NEW cho hero",
+  "Dùng motif giao diện (cửa sổ, menu, thư mục, thanh tìm kiếm) với màu đã đo",
+  "Viết mọi chữ VN bằng SVN-Univers Extended",
+  "Tên shade tô đúng chart_name_hex",
+  "Giữ nền hồng phấn/trắng"
+ ],
+ "dont": [
+  "Không dùng phần 'ĐÃ HOÀN THÀNH KIỂM NGHIỆM' / 'không gây kích ứng' (claim)",
+  "Không tự vẽ lại logotype bằng font khác khi có PNG",
+  "Không dùng nền hồng đậm dưới lettering (viền trắng mất tác dụng)",
+  "Không đổi tên shade (luôn có 'Chaltteok')"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/cb__ref__intro_hero.webp",
+   "shows": "intro: dòng mở đầu, lettering, NEW, thanh tìm kiếm, model"
+  },
+  {
+   "file": "refs/cb__ref__lookbook_window.webp",
+   "shows": "cửa sổ + menu + thư mục + caption"
+  },
+  {
+   "file": "refs/cb__ref__codev_reviews.webp",
+   "shows": "review dạng chat"
+  },
+  {
+   "file": "refs/cb__ref__point01_lineup.webp",
+   "shows": "Point 01 kèm bộ 8 hộp phấn"
+  },
+  {
+   "file": "refs/cb__ref__tone_map.webp",
+   "shows": "bản đồ tông"
+  },
+  {
+   "file": "refs/cb__ref__color_chart_01_03.webp",
+   "shows": "thẻ bảng màu 01–03"
+  },
+  {
+   "file": "refs/cb__ref__keypoint_milk.webp",
+   "shows": "Key Point 01 Milk + chân đế bạc"
+  },
+  {
+   "file": "refs/cb__ref__howto_before_after.webp",
+   "shows": "Cách 01/02 + before/after"
+  },
+  {
+   "file": "refs/cb__ref__point02_texture.webp",
+   "shows": "Point 02 kết cấu mochi"
+  },
+  {
+   "file": "refs/cb__ref__point03_puff_steps.webp",
+   "shows": "Point 03 bông mút + Bước"
+  },
+  {
+   "file": "refs/cb__ref__outro.webp",
+   "shows": "Phần kết: CHALTTEOK BLUSH"
+  },
+  {
+   "file": "refs/cb__ref__sku_single_01.webp",
+   "shows": "SKU vuông 01"
+  },
+  {
+   "file": "refs/cb__ref__sns_short_01.webp",
+   "shows": "ô SNS Short 01"
+  },
+  {
+   "file": "refs/cb__ref__concept_product_01.webp",
+   "shows": "concept sản phẩm"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gradient mochi pink",
+    "lettering chaltteok_blush_puffy + new_bubble",
+    "typography intro line",
+    "element window_frame + context_menu + folder_icon",
+    "product 04 + texture",
+    "element hashtag_pill",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "element point_circle",
+    "typography headline VN",
+    "product 02 + texture (hero 320 px)",
+    "typography shade name + description (chart)",
+    "element chart_card 02",
+    "texture 03/06/08 + sticker (decor dưới)",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Font Ttangseu Budae Jjigae và SquarePeg có trong thư mục nguồn nhưng không có trong font_catalog nên không copy vào kit: đang thay Nunito ExtraBold / DFVN Pecita — có được thêm font gốc vào kit không?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "Chữ 'Key Point', 'CHALTTEOK BLUSH' outro và 'Point 02/03' là text có layer style, không export được PNG; chỉ có point_circle_01 và bong bóng 'Kick!' trống.",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Ảnh model intro/lookbook là smart object bị clip nên export rỗng — chưa có cut-out model/bóng mochi hồng.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "BLOCKER_Q12",
+   "question": "Nguồn ghi lẫn 'Chalttoek' (Soft Chalttoek.jpg, Chalttoek Blush) và 'Chaltteok' — xác nhận dùng 'Chaltteok' ở mọi nơi.",
+   "decision": "Gom vào câu chặn việc [Q12] trình chủ duyệt (mặc định: sửa lỗi chính tả rõ ràng từ bản gốc; thống nhất nhãn mô tả tiếng Việt, giữ tên dòng/shade/POINT theo catalog).",
+   "source": "BLOCKER Q12"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "'Soft Chaltteok' / 'Baked Chaltteok' (tên file outro) và '#Makeup Má Mochi Nướng' là tên look hay tên nhóm màu?",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Chaltteok Blush): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Lettering 'Chaltteok Blush' chữ tròn béo hồng #FFB0BC viền trắng dày, phồng nhẹ như mochi + bong bóng 'NEW' tr.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #B98073 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Chaltteok Blush): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Chaltteok Blush): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Chaltteok Blush): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

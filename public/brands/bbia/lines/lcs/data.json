@@ -1,0 +1,922 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "lcs",
+ "name": "BBIA Last Contour Stick",
+ "catalog": "BBIA/bbia_last_contour_stick",
+ "product_type": "contour & highlight dual stick",
+ "use_when": "Thiết kế ảnh/video cho BBIA Last Contour Stick 1.2g (bút tạo khối và bắt sáng 2 đầu), màu 01 Warm Detail / 02 Cool Detail. Cả 2 màu trong catalog thuộc AI Edition: phần riêng của edition (copy 'AI filter', huy hiệu) xem collection AI Edition của nhóm BC2.",
+ "aliases": [
+  "BBIA Last Contour Stick",
+  "Last Contour Stick",
+  "last contour stick",
+  "lastcontour",
+  "contour stick BBIA",
+  "bút tạo khối BBIA",
+  "bút tạo khối và bắt sáng",
+  "bút tạo khối 2 đầu",
+  "tạo khối bắt sáng BBIA",
+  "shading highlighter stick",
+  "AI Dual Stick",
+  "dual stick",
+  "Last Contour",
+  "BBIA AI Edition contour",
+  "AI Edition",
+  "01",
+  "01 Warm Detail",
+  "Warm Detail",
+  "#01 Warm Detail",
+  "02",
+  "02 Cool Detail",
+  "Cool Detail",
+  "#02 Cool Detail",
+  "lcs"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Warm Detail",
+   "hex": "#9F7F71",
+   "undertone": "Warm",
+   "hex_from": "research/BBIA/bbia_last_contour_stick/facts.json (màu đầu tạo khối)"
+  },
+  {
+   "code": "02",
+   "name": "Cool Detail",
+   "hex": "#E2CCCC",
+   "undertone": "Cool",
+   "hex_from": "research/BBIA/bbia_last_contour_stick/facts.json (hex nhạt — có vẻ là đầu bắt sáng, xem open)"
+  }
+ ],
+ "story": "Last Contour Stick là bút 2 đầu: một đầu tạo khối, một đầu bắt sáng, để khuôn mặt có chiều sâu tự nhiên 'như vốn là của mình'. Trang chi tiết dùng nền xám lavender lạnh, headline chàm #42426E, tiêu đề in hoa extended (KEY POINT, COLOR LINE UP, POINT 01) và vệt phấn vụn của từng đầu bút; hai màu Warm Detail / Cool Detail cho tông da ấm và lạnh.",
+ "mood_keywords": [
+  "xám lavender lạnh",
+  "chàm dịu",
+  "Chữ in hoa kéo ngang",
+  "phấn vụn",
+  "3D khuôn mặt",
+  "kỹ thuật, gọn",
+  "ấm / lạnh"
+ ],
+ "signature": [
+  "Headline Pretendard SemiBold màu chàm #42426E trên nền xám lavender #E3E4E8 / trắng ngà #F1F1EF — chàm là màu chữ nhận diện của dòng.",
+  "Tiêu đề in hoa extended than #303030: 'KEY POINT (DUAL)', 'COLOR LINE UP', 'POINT 01' trong pill viền mảnh; hero dùng 'LAST / CONTOUR STICK' in hoa trắng trên ảnh.",
+  "Khung KEY POINT: nền xám nhạt, tiêu đề trái + '(DUAL)' phải, 3 dòng đánh số 01–03 ngăn bằng đường kẻ mảnh.",
+  "Tab TRƯỚC / SAU: hai tab ngang, TRƯỚC trắng chữ than, SAU lavender #E3E3EF chữ chàm đậm, mũi tên '->' giữa.",
+  "Thân bút trắng lốm đốm, hai đầu màu (nâu tạo khối + hồng/champagne bắt sáng); vệt phấn vụn của từng đầu đặt dưới bút.",
+  "Nhãn màu '#01 / Warm Detail' extended chàm + chip màu bo góc; chú thích viết tay 'cool tone / warm tone' xám hồng."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677",
+   "what": "Description PSD 1000×18517, 72 chữ sống, 119 export: hero, headline chàm, KEY POINT, COLOR LINE UP, B&A tab, POINT 01–03, swatch, kiểm nghiệm, cách sử dụng, ending."
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Contour_Stick_AI_Edition_SKU_SKU_Offical_Page_f4dd9d",
+   "what": "SKU 1080²: 4 bút (01/02 × 2 góc) + logo."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Contour Stick/Nukki/",
+   "what": "8 cut-out: 2 bút + 2 vệt phấn (tạo khối, bắt sáng) cho mỗi màu."
+  },
+  {
+   "file": "research/BBIA/bbia_last_contour_stick/facts.json",
+   "what": "Tên dòng, 2 màu + undertone + hex, collection AI Edition, 1.2g."
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#42426E",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 01 소개 / 컬러",
+   "use": "headline, nhãn màu, tab SAU"
+  },
+  {
+   "role": "chữ",
+   "hex": "#303030",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 02 컬러 (color line up)",
+   "use": "tiêu đề in hoa, viền pill POINT"
+  },
+  {
+   "role": "chữ",
+   "hex": "#444444",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / 01 소개 / box 복사 (list Key Point)",
+   "use": "Chữ nội dung, danh sách"
+  },
+  {
+   "role": "nền",
+   "hex": "#E3E4E8",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / preview y9900, y17100–18000",
+   "use": "nền xám lavender chính"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1F1EF",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / preview y10800–12600",
+   "use": "nền trắng ngà cho POINT"
+  },
+  {
+   "role": "nền",
+   "hex": "#BDC1CA",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / preview y7200",
+   "use": "đáy gradient lavender"
+  },
+  {
+   "role": "nền",
+   "hex": "#E5E6E8",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / preview (100–800, 3260–3290) khung KEY POINT",
+   "use": "nền khung KEY POINT"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#E3E3EF",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / preview (560–660, 6230–6246) tab SAU",
+   "use": "Tab 'SAU'"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFFFFF",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / preview (90–180, 6230–6246) tab TRƯỚC",
+   "use": "tab TRƯỚC"
+  },
+  {
+   "role": "chú thích",
+   "hex": "#B8B9BE",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 03 포인트 2 (spec)",
+   "use": "spec nhỏ"
+  },
+  {
+   "role": "chú thích",
+   "hex": "#B5A5A5",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 03 포인트 2 (cool tone)",
+   "use": "chữ viết tay"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#B4B5BB",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 이미지 / txt",
+   "use": "tên dòng ở ending (xám trên xám)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#9F7F71",
+   "from": "research/BBIA/bbia_last_contour_stick/facts.json / 01 Warm Detail",
+   "use": "chip 01"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E2CCCC",
+   "from": "research/BBIA/bbia_last_contour_stick/facts.json / 02 Cool Detail",
+   "use": "chip 02"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "xám lavender",
+   "stops": [
+    [
+     "#E3E4E8",
+     0
+    ],
+    [
+     "#CDD0D6",
+     50
+    ],
+    [
+     "#BDC1CA",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / preview y5400–7200"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề hero in hoa",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 86.2,
+   "tracking": 0,
+   "leading": 1.13,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "2 dòng căn giữa trên ảnh; có PNG lcs__lettering__last_contour_stick_white",
+   "sample": "Last / Contour Stick",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / export 002 type layer 'Last Contour Stick'"
+  },
+  {
+   "role": "Tagline hero tiếng Anh",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23.8,
+   "tracking": -20,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "copy của AI Edition — kiểm với BC2 trước khi dùng",
+   "sample": "It feels like it’s originally mine, / as if it’s corrected with an AI filter.",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 00 인트로 / txt"
+  },
+  {
+   "role": "tiêu đề chính",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#42426E",
+   "effects": "căn giữa; nguồn viết sai 'Highlighter' — dùng 'Highlighter'",
+   "sample": "Tạo khối kép Shading & Highlighter",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 01 소개 / 컬러"
+  },
+  {
+   "role": "tiêu đề phụ",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#42426E",
+   "effects": "dấu | cách 2 khoảng trắng",
+   "sample": "Last Contour Stick  |  2 màu",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 01 소개 / 컬러"
+  },
+  {
+   "role": "Tiêu đề hộp (in hoa)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "căn trái; '(DUAL)' 32.4px căn phải cùng hàng",
+   "sample": "Key Point",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 01 소개 / box 복사"
+  },
+  {
+   "role": "Danh sách điểm nổi bật",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#444444",
+   "effects": "số 01–03 SVN-Univers Extended Bold 23.8px phía trái",
+   "sample": "Tạo khối & bắt sáng đường viền kép",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 01 소개 / box 복사"
+  },
+  {
+   "role": "Tiêu đề phân mục (chữ in hoa)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": 0,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "căn giữa",
+   "sample": "color line up",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 02 컬러"
+  },
+  {
+   "role": "Nhãn pill điểm nhấn",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -25,
+   "leading": 1.25,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "trong pill viền lcs__element__pill_point_outline",
+   "sample": "Point 01",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 03 포인트 1"
+  },
+  {
+   "role": "nhãn màu (shade)",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -25,
+   "leading": 1.67,
+   "case": "title",
+   "color": "#42426E",
+   "effects": "2 dòng: '#01' / 'Warm Detail'",
+   "sample": "#01 / Warm Detail",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 03 포인트 1 / 01 txt"
+  },
+  {
+   "role": "Thẻ tab Before",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "trên tab trắng",
+   "sample": "TRƯỚC",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 모델 / 이미지 01 / B&A 이미지"
+  },
+  {
+   "role": "Thẻ tab After",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#42426E",
+   "effects": "trên tab #E3E3EF",
+   "sample": "SAU",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 모델 / 이미지 01 / B&A 이미지"
+  },
+  {
+   "role": "Nhãn vùng / khu vực",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -30,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#42426E",
+   "effects": "căn trái trên ảnh cận",
+   "sample": "01 MŨI",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 모델 / 이미지 01"
+  },
+  {
+   "role": "Ghi chú viết tay",
+   "font_original": "KCCAhnchangho",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#B5A5A5",
+   "effects": "thay thế tạm: KCCAhnchangho (chữ tay Hàn) không có trong kit; chữ xoay dọc trong nguồn",
+   "sample": "cool tone",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 03 포인트 2"
+  },
+  {
+   "role": "Tiêu đề hướng dẫn sử dụng",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "căn giữa",
+   "sample": "cách sử dụng",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / notice / txt"
+  },
+  {
+   "role": "Chú thích thông số",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23.8,
+   "tracking": -20,
+   "leading": 1.3,
+   "case": "title",
+   "color": "#B8B9BE",
+   "effects": "căn giữa dưới ảnh bút",
+   "sample": "Last Contour Stick / 2 màu / 1.2g*mỗi bút",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 03 포인트 2"
+  },
+  {
+   "role": "Tiêu đề kết (in hoa)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 53.9,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#B4B5BB",
+   "effects": "xám trên nền xám lavender (tương phản thấp, chỉ trang trí)",
+   "sample": "Last Contour Stick",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / Last_Contour_Stick_2025 / 이미지 / txt"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "last_contour_stick_caps_white",
+   "text": "LAST / CONTOUR STICK",
+   "desc": "Tên dòng 2 dòng in hoa extended đậm trắng (text layer UniversLTStd-BoldEx 79.8px, tracking 0, leading 89.8px), căn giữa ở đáy ảnh hero; xuất PNG để giữ đúng font gốc.",
+   "asset": "assets/lcs__lettering__last_contour_stick_white.webp",
+   "variants": [],
+   "font_original": "UniversLTStd-BoldEx (lớp chữ)",
+   "recipe": "SVN-Univers Extended Bold 86px @1080, #FFFFFF, in hoa, leading 1.13, căn giữa, rộng ≈ 0.81 khung.",
+   "ai_prompt": "Bold extended sans-serif caps 'LAST / CONTOUR STICK' in white, centered two lines, over a warm-toned beauty portrait",
+   "when": "Hero trên ảnh model / ảnh tối.",
+   "dont": [
+    "không đặt trên nền xám lavender sáng (tương phản kém)",
+    "không dùng serif họ Eau cho dòng này"
+   ],
+   "svg": "assets/lcs__lettering__last_contour_stick_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 11 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "pill_point",
+   "name": "Pill POINT viền mảnh",
+   "type": "pill",
+   "asset": "assets/lcs__element__pill_point_outline.webp",
+   "desc": "Pill viền than mảnh, trong suốt, chữ 'POINT 0N' extended in hoa.",
+   "spec": "330×76px @1080 (305×70 @1000), radius 38px, viền ~1.5px #303030, không fill; chữ 43.2px.",
+   "when": "Mở mỗi điểm 01–03.",
+   "placement": "Căn giữa trên headline chàm.",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / 03 포인트 1 / 823 (export 072, 083, 089)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "key_point_box",
+   "name": "Khung KEY POINT",
+   "type": "card",
+   "asset": "assets/lcs__element__spec_key_point_box.webp",
+   "desc": "Khung nền xám #E5E6E8, 'KEY POINT' trái + '(DUAL)' phải, 3 dòng số + chữ ngăn bằng gạch mảnh.",
+   "spec": "Rộng 0.86 khung (860 @1000 → 929 @1080), cao ~0.36 rộng; padding 24px; gạch 1px #303030 dưới tiêu đề và giữa các dòng; số 23.8px, chữ 43.2px #444444.",
+   "when": "Tóm 3 điểm chính.",
+   "placement": "Dưới headline, trên ảnh bút.",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / 01 소개 / box 복사 (export 008)",
+   "svg": "assets/lcs__element__spec_key_point_box.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "ba_tabs",
+   "name": "Tab TRƯỚC / SAU",
+   "type": "tab",
+   "asset": "assets/lcs__element__spec_ba_tabs.webp",
+   "desc": "Hai tab ngang dưới cặp ảnh so sánh: TRƯỚC nền trắng chữ than, SAU nền lavender chữ chàm đậm; '->' ở giữa phía trên.",
+   "spec": "Mỗi tab 480×80px @1080 (444×74 @1000), radius 40px; TRƯỚC #FFFFFF / #303030; SAU #E3E3EF / #42426E; khoảng cách giữa 2 tab 24px.",
+   "when": "Mọi cặp ảnh trước/sau.",
+   "placement": "Ngay dưới cặp ảnh.",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / 모델 / 이미지 01 / B&A 이미지 / 6, 6_2",
+   "svg": "assets/lcs__element__spec_ba_tabs.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "shade_chip",
+   "name": "Chip màu",
+   "type": "badge",
+   "asset": "assets/lcs__element__spec_shade_chip.webp",
+   "desc": "Chip chữ nhật bo góc màu đầu bút dưới nhãn '#01 / Warm Detail'.",
+   "spec": "133×54px @1080 (123×50 @1000), radius 8px; fill = hex catalog của màu (01 #9F7F71, 02 #E2CCCC).",
+   "when": "Cạnh nhãn màu.",
+   "placement": "Dưới nhãn, căn trái.",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / 03 포인트 1 / 525 (export 063, 065)",
+   "svg": "assets/lcs__element__spec_shade_chip.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "stick_label_rotated",
+   "name": "Nhãn bút xoay",
+   "type": "sticker",
+   "asset": "assets/lcs__element__spec_stick_label_rotated.webp",
+   "desc": "'01 / WARM DETAIL' extended in hoa trắng xoay theo thân bút trên ảnh.",
+   "spec": "SVN-Univers Extended Regular 21.6px, tracking -50, #FFFFFF, in hoa, 2 dòng; xoay theo bút (≈ -15°).",
+   "when": "Trên ảnh tay cầm bút / bút nằm chéo.",
+   "placement": "Cạnh đầu bút.",
+   "from": "BBIA_Last_Contour_Stick_AI_Edition_Description_VIE_Update_12_2025_VN_a78677 / 03 포인트 2 (export 078–081)",
+   "svg": "assets/lcs__element__spec_stick_label_rotated.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_liner_taper",
+   "name": "Thước mô phỏng độ mảnh nét (LAST CONTOUR STI)",
+   "type": "shape",
+   "asset": "assets/lcs__element__kit_liner_taper.webp",
+   "svg": "assets/lcs__element__kit_liner_taper.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đồ họa 2 đường vuốt nhọn sạch gọn minh hoạ độ mảnh đầu bút/chì.",
+   "spec": "Nền trắng 1 px, tương phản cao.",
+   "when": "Giải thích kích cỡ đầu nét trên ảnh thông số kỹ thuật",
+   "placement": "Vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (LAST CONTOUR STI)",
+   "type": "bar",
+   "asset": "assets/lcs__element__kit_shade_index_bar.webp",
+   "svg": "assets/lcs__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu chuẩn BBIA kèm viên swatch giúp phân biệt rõ từng sắc độ.",
+   "spec": "Khung mảnh 1.2 px góc vuông 0 px.",
+   "when": "Chú thích mã màu trên ảnh swatch tay / mắt",
+   "placement": "Chân ảnh swatch ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "color_line_up",
+   "name": "Headline chàm + COLOR LINE UP",
+   "format": "4x5",
+   "ref": "refs/lcs__ref__key_point_color_line_up.webp",
+   "zones": [
+    {
+     "name": "khung bảng (panel)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.4611,
+     "px": [
+      0,
+      0,
+      1000,
+      712
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Mảng nền xám phía trên gồm đầu thỏi và nền mặt bàn"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.072,
+     "y": 0.1347,
+     "w": 0.81,
+     "h": 0.2383,
+     "px": [
+      72,
+      208,
+      810,
+      368
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "KEY POINT (DUAL) kèm các dòng thông số 01–03",
+     "layer_note": "L3 đặt trên: panel (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.196,
+     "y": 0.5803,
+     "w": 0.608,
+     "h": 0.0466,
+     "px": [
+      196,
+      896,
+      608,
+      72
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề 'COLOR LINE UP' in đậm"
+    },
+    {
+     "name": "các thỏi (stick)",
+     "x": 0.102,
+     "y": 0.6839,
+     "w": 0.796,
+     "h": 0.3161,
+     "px": [
+      102,
+      1056,
+      796,
+      488
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "2 cặp thanh tạo khối 2 đầu đặt trên vệt swatch"
+    }
+   ],
+   "rules": [
+    "nền xám lavender → trắng ngà",
+    "chữ chàm/than, không chữ trắng trên nền sáng"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1544
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1504
+    ]
+   },
+   "ref_size": [
+    1000,
+    1544
+   ]
+  },
+  {
+   "id": "key_point_story",
+   "name": "KEY POINT + POINT pill + bút nằm",
+   "format": "9x16",
+   "ref": "refs/lcs__ref__point_pill_swatch.webp",
+   "zones": [
+    {
+     "name": "Hàng thẻ trên",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.1292,
+     "px": [
+      0,
+      0,
+      1080,
+      248
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải xám phía trên kèm tab TRƯỚC / SAU"
+    },
+    {
+     "name": "Nhãn pill điểm nhấn",
+     "x": 0.3556,
+     "y": 0.2333,
+     "w": 0.2815,
+     "h": 0.0458,
+     "px": [
+      384,
+      448,
+      304,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pill bo tròn 'POINT 01'"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.0741,
+     "y": 0.2958,
+     "w": 0.8519,
+     "h": 0.1208,
+     "px": [
+      80,
+      568,
+      920,
+      232
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề chính 2 dòng + dòng phụ"
+    },
+    {
+     "name": "các thỏi (stick)",
+     "x": 0.0,
+     "y": 0.4958,
+     "w": 0.5778,
+     "h": 0.5042,
+     "px": [
+      0,
+      952,
+      624,
+      968
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thỏi sản phẩm đặt ngang trên vệt swatch tán bên trái"
+    },
+    {
+     "name": "Chi tiết màu",
+     "x": 0.5778,
+     "y": 0.5333,
+     "w": 0.3704,
+     "h": 0.4667,
+     "px": [
+      624,
+      1024,
+      400,
+      896
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#01 WARM DETAIL and #02 COOL DETAIL specs on right"
+    }
+   ],
+   "rules": [
+    "nội dung trong x120–888 y288–1248",
+    "dưới hộp: vệt phấn vụn 4 đầu"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    1000,
+    1544
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Bút thân trắng lốm đốm, chữ BBIA dọc, đầu nâu (tạo khối) và đầu hồng/champagne (bắt sáng); vệt phấn vụn nâu, hồng, champagne.",
+  "model": "Model nữ châu Á tóc mái, ánh ấm, cận mũi/má/cằm với vòng tròn chỉ vùng.",
+  "background": "Xám lavender lạnh, trắng ngà, ảnh ấm ở hero.",
+  "light": "Mềm, hơi lạnh ở trang sản phẩm; ấm ở hero.",
+  "props": "Không."
+ },
+ "copy_voice": "VN kỹ thuật nhưng gọn: 'Tạo khối kép', 'Bút 2 đầu đa dụng', vùng mặt in hoa (01 MŨI). Giữ EN 'Shading & Highlighter', 'Warm Detail', 'Cool Detail', 'KEY POINT', 'COLOR LINE UP'.",
+ "do": [
+  "chàm #42426E cho headline và nhãn màu",
+  "tiêu đề in hoa extended than",
+  "đúng tên 01 Warm Detail / 02 Cool Detail",
+  "đặt vệt phấn đúng đầu bút"
+ ],
+ "dont": [
+  "không dùng serif/look họ Eau",
+  "không dùng huy hiệu kiểm nghiệm, V-Label VEGAN, 'hoàn thành kiểm nghiệm' trong template",
+  "không tự dùng câu 'AI filter' khi chưa thống nhất với AI Edition (BC2)"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lcs__ref__hero.webp",
+   "shows": "Hero: model + bút, LAST CONTOUR STICK trắng, tagline AI filter"
+  },
+  {
+   "file": "refs/lcs__ref__key_point_color_line_up.webp",
+   "shows": "Khung KEY POINT (DUAL) + COLOR LINE UP + bút"
+  },
+  {
+   "file": "refs/lcs__ref__before_after_tabs.webp",
+   "shows": "Headline chàm + 01 MŨI + ảnh so sánh"
+  },
+  {
+   "file": "refs/lcs__ref__point_pill_swatch.webp",
+   "shows": "Tab TRƯỚC/SAU, POINT 01, vệt phấn + nhãn #01 Warm Detail"
+  },
+  {
+   "file": "refs/lcs__ref__shade_swatch_labels.webp",
+   "shows": "Vệt trên da Tạo khối / Bắt sáng, POINT 02"
+  },
+  {
+   "file": "refs/lcs__ref__ending.webp",
+   "shows": "Ending: bút + vệt + tên xám, LICENSED BY BBIA"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "type headline",
+    "type subtitle",
+    "type section title caps",
+    "product 4 sticks",
+    "product textures",
+    "type shade label",
+    "element shade_chip"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "element key_point_box",
+    "element pill_point",
+    "type headline",
+    "product sticks lying",
+    "product textures"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Cả 2 màu trong catalog thuộc AI Edition và trang chi tiết duy nhất là bản AI Edition: look 'core' của dòng = look AI Edition? Cần thống nhất với BC2 phần nào là của edition (câu 'AI filter', 'AI Dual Stick').",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Hex catalog 02 Cool Detail #E2CCCC rất nhạt (giống đầu bắt sáng) trong khi 01 #9F7F71 là đầu tạo khối — mỗi màu cần 2 hex (tạo khối + bắt sáng)?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "KCCAhnchangho (chữ tay 'cool tone / warm tone') không có trong kit — tạm DFVN Indulge Script; cần PNG hoặc font khác?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "BLOCKER_Q12",
+   "question": "Nguồn viết 'Highliger' — xác nhận dùng 'Highlighter'.",
+   "decision": "Gom vào câu chặn việc [Q12] trình chủ duyệt (mặc định: sửa lỗi chính tả rõ ràng từ bản gốc; thống nhất nhãn mô tả tiếng Việt, giữ tên dòng/shade/POINT theo catalog).",
+   "source": "BLOCKER Q12"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Nhãn 2 cut-out mỗi màu: 'both_tips' và 'contour_tip' là em đặt theo hình (một bút thấy 2 đầu, một bút đậy nắp đầu bắt sáng) — đúng không?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Last Contour Stick): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Headline Pretendard SemiBold màu chàm #42426E trên nền xám lavender #E3E4E8 / trắng ngà #F1F1EF — chàm là màu .",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #9F7F71 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Last Contour Stick): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Last Contour Stick): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Last Contour Stick): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

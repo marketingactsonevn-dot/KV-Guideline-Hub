@@ -1,0 +1,1522 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "nb",
+ "name": "hince Nu Blur Tint",
+ "product_type": "lip tint (matte blur tint, 3.8g)",
+ "catalog": "hince/hince_nu_blur_tint",
+ "use_when": "Thiết kế ảnh/video cho hince Nu Blur Tint bản thường 3.8g (10 màu core 01 Near – 10 Leather): hero NU BLUR, Um-Pah, WHY NU?, bảng 10 màu; bản Mini 1.6g thì đọc lines/nbm (kế thừa unit này).",
+ "aliases": [
+  "hince Nu Blur Tint",
+  "Nu Blur Tint",
+  "Nu Blur",
+  "NU BLUR",
+  "NU BLUR TINT",
+  "nublur",
+  "nu-blur",
+  "nu blur tint hince",
+  "son Nu Blur",
+  "son kem lì hince Nu Blur",
+  "son tint lì hince Nu Blur",
+  "son blur hince",
+  "누 블러 틴트",
+  "누블러틴트",
+  "누블러",
+  "Um-Pah",
+  "Um-pah",
+  "um pah",
+  "Not the Velvet",
+  "It's NU BLUR",
+  "WHY NU",
+  "Nu Blur Milky Changer",
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "Near",
+  "Dear",
+  "Nu Allure",
+  "Figray",
+  "Hug",
+  "Nu Rose",
+  "Heart",
+  "Wild",
+  "Cold",
+  "Leather",
+  "01 Near",
+  "02 Dear",
+  "03 Nu Allure",
+  "04 Figray",
+  "05 Hug",
+  "06 Nu Rose",
+  "07 Heart",
+  "08 Wild",
+  "09 Cold",
+  "10 Leather",
+  "nu allure",
+  "nuallure",
+  "nu rose",
+  "nurose",
+  "fig ray",
+  "니어",
+  "디어",
+  "누얼루어",
+  "휘그레이",
+  "허그",
+  "누로즈",
+  "하트",
+  "와일드",
+  "콜드",
+  "레더"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Near",
+   "hex": "#E19888",
+   "hex_from": "research/hince/hince_nu_blur_tint/facts.json (catalog)",
+   "body_hex": "#C97E6E",
+   "body_from": "assets/nb__product__01_near.png (median of tint body)"
+  },
+  {
+   "code": "02",
+   "name": "Dear",
+   "hex": "#F08989",
+   "hex_from": "research/hince/hince_nu_blur_tint/facts.json (catalog)",
+   "body_hex": "#CC7578",
+   "body_from": "assets/nb__product__02_dear.png (median of tint body)"
+  },
+  {
+   "code": "03",
+   "name": "Nu Allure",
+   "hex": "#DB7E76",
+   "hex_from": "research/hince/hince_nu_blur_tint/facts.json (catalog)",
+   "body_hex": "#A35153",
+   "body_from": "assets/nb__product__03_nu_allure.png (median of tint body)"
+  },
+  {
+   "code": "04",
+   "name": "Figray",
+   "hex": "#D77C74",
+   "hex_from": "research/hince/hince_nu_blur_tint/facts.json (catalog)",
+   "body_hex": "#A95E58",
+   "body_from": "assets/nb__product__04_figray.png (median of tint body)"
+  },
+  {
+   "code": "05",
+   "name": "Hug",
+   "hex": "#DA7768",
+   "hex_from": "research/hince/hince_nu_blur_tint/facts.json (catalog)",
+   "body_hex": "#BF6558",
+   "body_from": "assets/nb__product__05_hug.png (median of tint body)"
+  },
+  {
+   "code": "06",
+   "name": "Nu Rose",
+   "hex": "#C1615C",
+   "hex_from": "research/hince/hince_nu_blur_tint/facts.json (catalog)",
+   "body_hex": "#C46360",
+   "body_from": "assets/nb__product__06_nu_rose.png (median of tint body)"
+  },
+  {
+   "code": "07",
+   "name": "Heart",
+   "hex": "#D86B65",
+   "hex_from": "research/hince/hince_nu_blur_tint/facts.json (catalog)",
+   "body_hex": "#AC4D4F",
+   "body_from": "assets/nb__product__07_heart.png (median of tint body)"
+  },
+  {
+   "code": "08",
+   "name": "Wild",
+   "hex": "#BC5261",
+   "hex_from": "research/hince/hince_nu_blur_tint/facts.json (catalog)",
+   "body_hex": "#8D3048",
+   "body_from": "assets/nb__product__08_wild.png (median of tint body)"
+  },
+  {
+   "code": "09",
+   "name": "Cold",
+   "hex": "#AA5357",
+   "hex_from": "research/hince/hince_nu_blur_tint/facts.json (catalog)",
+   "body_hex": "#7F3542",
+   "body_from": "assets/nb__product__09_cold.png (median of tint body)"
+  },
+  {
+   "code": "10",
+   "name": "Leather",
+   "hex": "#A35F54",
+   "hex_from": "research/hince/hince_nu_blur_tint/facts.json (catalog)",
+   "body_hex": "#91564A",
+   "body_from": "assets/nb__product__10_leather.png (median of tint body)"
+  }
+ ],
+ "shades_note": "Catalog keeps all 10 under collection 'core'. Concept board (Extra/26_Nu_Blur_Concept_Board_EN_01.pptx slide 6-8, 31): COOL BEST = 03 Nu Allure, WARM BEST = 06 Nu Rose (hero shades); 'BEST' tags on the color chart sit on 06 and 03. GWP 'Nu Blur Milky Changer' (milky white changer, mini size) is not in the catalog TSV.",
+ "story": "Nu Blur Tint là son tint lì kiểu mới: chỉ một lần bặm môi \"Um-Pah\" là môi mờ lì, mịn liền mạch – \"Not the Velvet. It's NU BLUR\". NU vừa là NUDE (tiếng Pháp) vừa là NEW; vỏ son lấy dáng khoảnh khắc hai môi chạm rồi tách nhẹ. Dải 10 màu từ nude sáng đến trầm (Bare to Bold), chia theo warm/cool và tông cá nhân.",
+ "mood_keywords": [
+  "Hiệu ứng làm mờ",
+  "tông nude",
+  "lì mịn (soft matte)",
+  "Hồng khói",
+  "Ánh sáng nhòe chuyển động",
+  "sương hồng mờ",
+  "um-pah",
+  "K-beauty tinh giản",
+  "thoáng nhẹ"
+ ],
+ "signature": [
+  "Artwork key copy NU BLUR: chữ sans in hoa nét dày màu TRẮNG kèm hiệu ứng nhòe chuyển động ngang, phát sáng ngoài trắng dịu và một vệt sáng ngang mảnh chạy xuyên giữa chữ — luôn dùng file PNG gốc (nb__lettering__nu_blur_glow_white) phủ hết chiều ngang canvas, tuyệt đối không gõ lại",
+  "Dải sương hồng (nền chữ đặt chế độ hòa trộn Multiply lên nền) nằm phía sau cụm chữ NU BLUR trắng để viền chữ ánh lên quầng hồng đỏ.",
+  "Bảng màu hồng đất / nude: tiêu đề hồng #CD4D68, màu nhấn #D33F5E, nền từ hồng phấn #F8E8EA đến hồng đậm #AB6067; chỉ dùng chữ trắng trên nền hồng đậm và nền ảnh.",
+  "Cặp tagline tiếng Anh dùng font sans hình học: 'Um-Pah! Not the Velvet.' (trắng) + 'It's NU BLUR' (hồng rose, nghiêng).",
+  "Pill hình elip màu hồng rose (#CD4D68, số trắng bên trong) đặt trên mỗi mục POINT cùng tiêu đề hashtag #OneTouchBlur #SheerBlur #UltraFitBlur bằng font Noto Sans màu hồng rose",
+  "Trình bày màu: ô swatch vuông làm mờ viền mềm kèm dải tối hơn và chữ 'NN name' in hoa trắng; sản phẩm hiển thị theo cặp đóng + mở.",
+  "Tiêu đề phụ vẽ tay 'WHY NU?' và 'UM-PAH!' màu trắng cùng hiệu ứng vệt sáng/hào quang đồng bộ"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80",
+   "what": "Description VN page 1 (1000x15886): hero key visual, NU BLUR artwork + tt_bg haze, points, Um-Pah section, 10 colors chips, WHY NU? section, point cards, closing image cut; all type roles; exports 017, 073-075, 080, 083, 137-146"
+  },
+  {
+   "file": "research/_psd/hince/hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_2_6c2389",
+   "what": "Description VN page 2 (1000x15697): COLOR CHART triangle, shade rows, #NU-DE COLOR layering, how to use"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint/Description/hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1.psb",
+   "what": "smart objects pulled at full resolution: '누 블러 키카피 아트웍_white' (8574x3508 PNG), 'Why NU?.psb', 'Rectangle 797.psb' (light streak); hidden 'snow flower' vector + '키카피_PANTONE 2052U' key copy found inside the hero group (leftover, not NU BLUR)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint/Description/hince_Nu_Blur_Tint_Description.png",
+   "what": "official pink (on-light) version of the NU BLUR artwork, 1000x257 transparent; *_white.png = white version"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint/Nukki",
+   "what": "product pairs (closed + open) per shade 2976x3720 and 1002x1002 soft square swatch textures per shade"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint/SKU",
+   "what": "800x800 SKU squares: lip macro photo + bottom shade band '01 NEAR' + small hince top"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint/Extra/hince_Nu_Blur_Tint_Extra_26_Nu_Blur_Concept_Board_EN_01.pptx",
+   "what": "HQ concept board (text read): NU = NUDE/NEW, package = lips meeting and parting, key copy 'Not the Velvet. It's NU BLUR' / 'One um-pah, Instantly blurred', hero shades 03/06, hashtags, GWP Milky Changer"
+  },
+  {
+   "file": "research/hince/hince_nu_blur_tint/facts.json",
+   "what": "line, shade codes/names/hex, volume 3.8g, approved claims and DO NOT SAY"
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#CD4D68",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 02_point / 'NU BLUR TINT' (ProximaNovaHangeul-Bold) + 03_Whynu point pills '타원 1 copy' (pixel median export 083)",
+   "use": "Hồng rose đặc trưng: tiêu đề section, hashtag, thẻ pill đánh số"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D33F5E",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 01_main / title&logo / 'It’s NU BLUR'",
+   "use": "Tagline 'It's NU BLUR', chữ tag thành phần"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#C35C72",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 04_10 color / 'new' pill (pixel median)",
+   "use": "Nhãn pill 'new' phía trên '10 colors'"
+  },
+  {
+   "role": "chữ",
+   "hex": "#433C3C",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 04_10 color / '10 colors'",
+   "use": "Tiêu đề tối màu trên nền hồng phấn"
+  },
+  {
+   "role": "chữ",
+   "hex": "#333333",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 02_point / body texts",
+   "use": "Nội dung tiếng Việt"
+  },
+  {
+   "role": "chữ",
+   "hex": "#685D5D",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 02_point / 'Hiệu ứng blur ảo diệu…'",
+   "use": "Tiêu đề phụ dưới tiêu đề section"
+  },
+  {
+   "role": "chữ",
+   "hex": "#D6C4C8",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 01_main / 'Mới l Nu Blur Tint l 10 Màu' (op 204)",
+   "use": "Dòng thông số trên phần hero dưới tối"
+  },
+  {
+   "role": "nền",
+   "hex": "#EEC2B6",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 01_main / '사각형 1213' (pixel median)",
+   "use": "Nền hero phần trên (nude đào)"
+  },
+  {
+   "role": "nền",
+   "hex": "#BD5455",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 01_main / '사각형 1213 복사 2' (pixel median)",
+   "use": "Nền hero phần dưới (hồng trầm deep rose)"
+  },
+  {
+   "role": "nền",
+   "hex": "#AB6067",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 03_um pah / 'Rectangle 916' (pixel median)",
+   "use": "Nền mục Um-Pah (cho phép dùng chữ trắng)"
+  },
+  {
+   "role": "nền",
+   "hex": "#DA8E87",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 03_um pah / 'Rectangle 916 copy' (pixel median)",
+   "use": "Thẻ ảnh bo góc trong section Um-Pah"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8E8EA",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 04_10 color / bg (pixel median)",
+   "use": "Nền hồng phấn cho lưới 10 màu và các trang nền sáng"
+  },
+  {
+   "role": "nền",
+   "hex": "#EBCCCE",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 04_이미지컷 / bg (pixel median)",
+   "use": "Nền ảnh cắt trang kết"
+  },
+  {
+   "role": "thẻ (card)",
+   "hex": "#FFC8C8",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 03_Whynu / point / 'Rectangle 8 copy' (pixel median of export 077)",
+   "use": "thẻ point ánh hồng phía sau POINT 01-03"
+  },
+  {
+   "role": "hiệu ứng bóng nhẹ (glow)",
+   "hex": "#DD798E",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 03_um pah / tt / 'Um-Pah!' OuterGlow (multiply, 66%)",
+   "use": "quầng sáng hồng dưới chữ display trắng"
+  },
+  {
+   "role": "hiệu ứng bóng nhẹ (glow)",
+   "hex": "#CC5E75",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 03_Whynu / tt / tt OuterGlow (multiply, 53%)",
+   "use": "Ánh sáng dưới chữ WHY NU?"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#AD6B5F",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 04_10 color / 'Rectangle 585 copy 6' (chip label band of 01, pixel median)",
+   "use": "Dải nhãn chip = sắc độ đậm hơn của từng shade (minh họa 01)"
+  }
+ ],
+ "gradients": [],
+ "typography": [
+  {
+   "role": "Tiêu đề mục (tiếng Anh in hoa)",
+   "font_original": "ProximaNovaHangeul-Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 108,
+   "tracking": -15,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#CD4D68",
+   "effects": "none",
+   "sample": "NU BLUR TINT",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 02_point / NU BLUR TINT (100 px @1000; COLOR CHART in full_2 same role, trk -20)"
+  },
+  {
+   "role": "Tiêu đề mục nền tối (tiếng Anh)",
+   "font_original": "ProximaNovaHangeul-Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 97.3,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#433C3C",
+   "effects": "none",
+   "sample": "10 colors",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 04_10 color / 10 colors (90.1 px)"
+  },
+  {
+   "role": "Tên sản phẩm hero",
+   "font_original": "NotoSansCJKkr-Bold",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 73.4,
+   "tracking": -35,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "outer glow (soft, pink) as on the artwork",
+   "sample": "NU BLUR TINT",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 01_main / NU BLUR TINT (68 px, under the artwork)"
+  },
+  {
+   "role": "Dòng thông số hero",
+   "font_original": "NotoSans-Regular",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44.3,
+   "tracking": 10,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#D6C4C8",
+   "effects": "opacity 80%; separators are a lowercase 'l' with two spaces each side",
+   "sample": "Mới  l  Nu Blur Tint  l  10 Màu",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 01_main / 'Mới l Nu Blur Tint l 10 Màu' (41 px)"
+  },
+  {
+   "role": "Tagline tiếng Anh",
+   "font_original": "ProximaNovaHangeul-Semibold",
+   "font_kit": "SVN-Gilroy SemiBold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 50.8,
+   "tracking": -10,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "outer glow multiply #C4ABA4 32%",
+   "sample": "Um-Pah! Not the Velvet.",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 01_main / title&logo / text (47 px)"
+  },
+  {
+   "role": "Chữ nhấn tagline tiếng Anh",
+   "font_original": "ProximaNovaHangeul-Semibold (italic)",
+   "font_kit": "SVN-Gilroy SemiBold Italic",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy SemiBold Italic.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 59.4,
+   "tracking": -15,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#D33F5E",
+   "effects": "none",
+   "sample": "It’s NU BLUR",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 01_main / title&logo / 'It’s NU BLUR' (55 px; 40 px #CD4D68 in 03_Whynu)"
+  },
+  {
+   "role": "Tiêu đề phụ (tiếng Việt)",
+   "font_original": "NotoSans-SemiBold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -30,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#685D5D",
+   "effects": "none",
+   "sample": "Hiệu ứng blur ảo diệu, chưa từng thấy trước đây",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 02_point (40 px)"
+  },
+  {
+   "role": "Số thứ tự điểm nhấn (trong nhãn viên thuốc)",
+   "font_original": "ProximaNovaHangeul-Medium",
+   "font_kit": "SVN-Gilroy Medium",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Medium.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 33.5,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "centred in the #CD4D68 ellipse",
+   "sample": "01",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 02_point / 01 (31 px; 40 px in 03_Whynu pills)"
+  },
+  {
+   "role": "Nội dung tiếng Việt",
+   "font_original": "NotoSans-Regular",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": -25,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#333333",
+   "effects": "none",
+   "sample": "Hiệu ứng blur ảo diệu, tán mịn liền mạch",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 02_point / text (36 px; 34 px second line)"
+  },
+  {
+   "role": "Hashtag",
+   "font_original": "NotoSans-SemiBold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": -25,
+   "leading": 1.3,
+   "case": "title",
+   "color": "#CD4D68",
+   "effects": "none",
+   "sample": "#OneTouchBlur",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 02_point / text (36 px)"
+  },
+  {
+   "role": "Hashtag tiêu đề điểm nhấn (cỡ lớn)",
+   "font_original": "NotoSans-SemiBold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 86.4,
+   "tracking": -30,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#CD4D68",
+   "effects": "none",
+   "sample": "#UnrealTexture",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 03_Whynu / point01 / tt / #UnrealTexture (80 px)"
+  },
+  {
+   "role": "Chữ 'new' trong nhãn viên thuốc",
+   "font_original": "ProximaNovaHangeul-Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 41.3,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#FFFFFF",
+   "effects": "inside #C35C72 ellipse 132x55",
+   "sample": "new",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 04_10 color / new (38.2 px)"
+  },
+  {
+   "role": "Nhãn chip màu",
+   "font_original": "ProximaNovaHangeul-Regular (code) + ProximaNovaHangeul-Semibold (name)",
+   "font_kit": "SVN-Gilroy Medium; SVN-Gilroy SemiBold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Medium.otf; fonts/DFVN SVN-Gilroy SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "lower via CSS text-transform:lowercase (source style, e.g. '06 nu rose'); HTML text keeps the catalog case '06 Nu Rose'",
+   "color": "#FFFFFF",
+   "effects": "centred in the chip band",
+   "sample": "01 Near",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 04_10 color / '01 near'… (24.1 px)"
+  },
+  {
+   "role": "Nhãn chấm trên bảng màu",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.1,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "outer glow; two lines 'code' over 'NAME'",
+   "sample": "01\nNEAR",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_2_6c2389 / COLOR CHART dots (26 px)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (chữ in hoa)",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 47.5,
+   "tracking": -15,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#CD4D68",
+   "effects": "none",
+   "sample": "TAM GIÁC MÀU HOÀN HẢO",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_2_6c2389 / TAM GIÁC MÀU HOÀN HẢO (44 px; CÁCH SỬ DỤNG is SemiBold 100 px)"
+  },
+  {
+   "role": "Tên màu theo hàng (trên ảnh)",
+   "font_original": "NotoSans-SemiBold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 29.2,
+   "tracking": -30,
+   "leading": 1.3,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "descriptor line under it 39.6 px",
+   "sample": "01 NEAR",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_2_6c2389 / 06_colors '01 NEAR / Be nude tông ấm' (27 + 36.7 px)"
+  },
+  {
+   "role": "Chú thích đè lên ảnh",
+   "font_original": "NotoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -20,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "soft glow",
+   "sample": "Chỉ một lần Um-pah cho đôi môi blur mịn liền mạch, hoàn hảo",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 03_um pah / tt (30 px)"
+  },
+  {
+   "role": "Nhãn cỡ siêu nhỏ",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24.8,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title (chữ hince luôn viết thường)",
+   "color": "#FFFFFF",
+   "effects": "right-aligned in the photo card corner",
+   "sample": "hince NU BLUR TINT",
+   "from": "hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1_731d80 / 03_um pah / hince NU BLUR TINT (23 px)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "nu_blur_glow_white",
+   "text": "NU BLUR",
+   "desc": "Artwork key copy chính: chữ hoa sans hình học nét dày NU BLUR màu trắng tinh, hiệu ứng nhòe chuyển động ngang (mép kéo mờ dịu hai bên trái/phải), tỏa sáng ngoài màu trắng và một vệt sáng ngang mảnh cắt qua khoảng 45% chiều cao chữ, vươn quá hai đầu. Không viền. Tỉ lệ 4.1:1.",
+   "asset": "assets/nb__lettering__nu_blur_glow_white.webp",
+   "variants": [
+    "assets/nb__lettering__nu_blur_glow_pink.webp"
+   ],
+   "font_original": "Artwork raster thiết kế riêng (PNG Smart Object, kích thước gốc 8574×3508)",
+   "recipe": "Nếu không dùng được PNG: dùng SVN-Gilroy Black viết hoa chữ 'NU BLUR', tracking 0, màu trắng; nhân bản 2 lớp với motion blur ngang lần lượt 40 px (opacity 60%) và 12 px (opacity 100%); outer glow trắng 35% kích thước 30 px; thêm đường kẻ ngang màu trắng cao 6 px, dài 1.15x chiều rộng chữ, gaussian blur 4 px, đặt tại 45% chiều cao chữ hoa. Đặt đè lên dải khói hồng (chế độ Multiply).",
+   "ai_prompt": "The words NU BLUR in heavy bold geometric sans-serif capitals, pure white, with a strong horizontal motion blur smearing the letter edges sideways, soft white glow, one thin horizontal light streak crossing through the middle of the word, on a dusty rose pink background with a soft red haze behind the letters, minimal, no other text",
+   "when": "Hero / key visual / bìa của mọi thiết kế Nu Blur; hết chiều ngang canvas (0.9–1.0 W), đặt ở phần ba dưới-giữa trên nền ảnh hoặc nền hồng rose",
+   "dont": [
+    "Không gõ lại 'NU BLUR' bằng font chữ thường.",
+    "không đặt bản màu trắng lên nền trắng hoặc hồng phấn (#F8E8EA) — hãy dùng bản màu hồng",
+    "Không cắt xén vệt sáng",
+    "Không thêm viền (outline) hoặc đổ bóng (drop shadow)"
+   ],
+   "svg": "assets/nb__lettering__nu_blur_glow_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 12 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/nb__lettering__nu_blur_glow_pink.svg"
+   ],
+   "ink_tone": "light"
+  },
+  {
+   "id": "why_nu_streak_white",
+   "text": "WHY NU?",
+   "desc": "Artwork tiêu đề mục: chữ hoa sans-serif nét dày 'WHY NU?' màu trắng, có vệt sáng ngang mảnh chạy qua giữa và hiệu ứng phát sáng Multiply dịu (#CC5E75, 53%).",
+   "asset": "assets/nb__lettering__why_nu_streak_white.webp",
+   "variants": [],
+   "font_original": "Vector Smart Object (chữ hoa đậm giống Proxima Nova) + Smart Object hiệu ứng vệt sáng",
+   "recipe": "SVN-Gilroy Bold viết hoa 'WHY NU?', trắng, tracking -15; CSS filter drop-shadow(0 0 18px #CC5E75AA); đặt nb__element__light_streak.png ngang qua chính giữa.",
+   "ai_prompt": "WHY NU? in bold geometric sans capitals, white, soft pink glow, a thin horizontal light streak through the middle, on a dusty rose photo background",
+   "when": "Tiêu đề mở mục ưu điểm / so sánh sản phẩm; đặt ở phần dưới ảnh model.",
+   "dont": [
+    "Tuyệt đối không đặt trên nền sáng.",
+    "Không đặt biểu đồ chứng nhận/kiểm nghiệm bên dưới (biểu đồ gốc có chứa số liệu thử nghiệm)."
+   ],
+   "svg": "assets/nb__lettering__why_nu_streak_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 15 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "um_pah_white",
+   "text": "UM-PAH!",
+   "desc": "Chữ display 'Um-Pah!' gõ bằng ProximaNovaHangeul-Bold 157.7 px viết hoa, màu trắng kèm quầng sáng ngoài hồng multiply #DD798E 66% — xuất PNG vì bộ kit không có font Proxima Nova.",
+   "asset": "assets/nb__lettering__um_pah_white.webp",
+   "variants": [],
+   "font_original": "ProximaNovaHangeul-Bold + Outer Glow",
+   "recipe": "SVN-Gilroy Bold 170 px viết hoa 'UM-PAH!', tracking -20, trắng, hiệu ứng filter drop-shadow(0 0 20px rgba(221,121,142,.66)).",
+   "ai_prompt": "UM-PAH! in bold geometric sans capitals, white with a soft pink glow, centred over a close-up of soft matte rosy lips",
+   "when": "Ảnh texture / khoảnh khắc one-swipe, đặt trên nền #AB6067 hoặc ảnh môi.",
+   "dont": [
+    "Không dùng trên nền trắng",
+    "Giữ nguyên dấu gạch nối và dấu chấm than"
+   ],
+   "svg": "assets/nb__lettering__um_pah_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 6 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "light_haze_band",
+   "name": "Dải hồng khói (tt_bg)",
+   "type": "light",
+   "asset": "assets/nb__element__light_haze_band.webp",
+   "desc": "Lớp sương hồng nằm ngang dịu nhẹ, đậm nhất theo dáng thấu kính ở mức chiều cao 60%, làm mềm toàn bộ viền (chế độ LINEAR_BURN trong PSD).",
+   "spec": "PNG 1006×868; đặt tràn toàn chiều rộng phía sau chữ NU BLUR sao cho phần chữ nằm trên vùng đậm; CSS mix-blend-mode: multiply, opacity 0.7–1. File gốc đặt ở độ mờ nhóm 26% trên ảnh hero.",
+   "when": "Luôn đặt phía sau chữ NU BLUR màu trắng",
+   "placement": "Căn giữa trên dòng chữ, tràn ra trên và dưới 0.3 H",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "light_streak",
+   "name": "Vệt sáng ngang",
+   "type": "light",
+   "asset": "assets/nb__element__light_streak.webp",
+   "desc": "Vệt sáng trắng/hồng mảnh chạy ngang qua dòng WHY NU? (Rectangle 797).",
+   "spec": "1007×38 ở khổ 1000 → ~1090×41 ở khổ 1080; chế độ hòa trộn Screen hoặc Normal",
+   "when": "Dùng cùng WHY NU? hoặc làm đường phân cách dưới tiêu đề",
+   "placement": "chạy ngang giữa tiêu đề, hết chiều ngang",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_point_number",
+   "name": "Khung elip số Point",
+   "type": "pill",
+   "asset": "assets/nb__element__pill_point_number.webp",
+   "desc": "Hình elip màu hồng đặc chứa số màu trắng (01/02/03).",
+   "spec": "Hình elip 135 × 54 px ở khung 1080 (125 × 50 px ở khung 1000), nền #CD4D68, không viền; chữ 'NN' font SVN-Gilroy Medium 33.5 px màu trắng căn giữa. Kích thước 143 × 57 px ở khung 1000 trong các thẻ điểm WHY NU.",
+   "when": "Phía trên từng điểm trong 3 điểm nổi bật",
+   "placement": "Căn giữa phía trên mỗi cột point, cách phần chữ 20–30 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_new",
+   "name": "Hình elip 'new'",
+   "type": "pill",
+   "asset": "assets/nb__element__spec_pill_new.webp",
+   "desc": "Hình elip màu hồng hoa hồng với chữ 'new' viết thường.",
+   "spec": "Hình elip 132 × 55 px ở khung 1080 (122 × 51 px ở khung 1000), nền #C35C72; chữ 'new' font SVN-Gilroy Bold 41 px màu trắng.",
+   "when": "Phía trên tiêu đề '10 colors'",
+   "placement": "Căn giữa, phía trên tiêu đề 30 px",
+   "svg": "assets/nb__element__spec_pill_new.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tag_ingredient_white",
+   "name": "Thẻ thành phần",
+   "type": "tag",
+   "asset": "assets/nb__element__tag_ingredient_white.webp",
+   "desc": "Viên nang trắng với chữ '+ INGREDIENT' in hoa màu hồng rose.",
+   "spec": "213×46 px ở 1080 (197×43 @1000), bo góc = h/2, nền #FFFFFF; chữ Noto Sans Medium 30 px IN HOA #CD4D68 hoặc #D33F5E, thêm dấu '+' trước tên.",
+   "when": "Nhãn trên ảnh kết cấu/thành phần (jojoba, cacao)",
+   "placement": "Chạm vào vệt chất liệu, tuyệt đối không đè lên sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "card_point",
+   "name": "Thẻ Point",
+   "type": "card",
+   "asset": "assets/nb__element__spec_card_point.webp",
+   "desc": "Thẻ bo góc dáng cao chứa trọn một khối POINT (nhãn pill + hashtag + ảnh + nội dung).",
+   "spec": "Rộng 974 px @1080 (902 @1000), bo góc ~40 px, nền trắng ánh hồng (màu trung gian #FFC8C8 chuyển dần sang trắng), không viền",
+   "when": "Các trang công dụng sản phẩm",
+   "placement": "Căn giữa, lề hai bên 54 px",
+   "svg": "assets/nb__element__spec_card_point.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "chip_shade_swatch",
+   "name": "Chip swatch mờ + dải màu",
+   "type": "card",
+   "asset": "assets/nb__texture__06_nu_rose.webp",
+   "desc": "Mỗi màu hiển thị dạng ô vuông nhòe viền mềm theo sắc tint (PNG texture từng shade), kèm dải tối bên dưới chứa chữ 'NN name' màu trắng.",
+   "spec": "Ô chip 193 × 251 px ở khung 1080 (179 × 232 px ở khung 1000); dải băng 193 × 45 px (179 × 42 px) dùng tông đậm hơn một bậc của shade (01: #AD6B5F); nhãn SVN-Gilroy Medium/SemiBold 26 px chữ thường màu trắng; 5 ô mỗi hàng, gồm 2 hàng.",
+   "when": "Trang lineup / bảng 10 màu",
+   "placement": "Lưới có rãnh khoảng 1/50 W",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_pair",
+   "name": "Cặp sản phẩm",
+   "type": "shape",
+   "asset": "assets/nb__product__06_nu_rose.webp",
+   "desc": "Thỏi son đóng nắp + thỏi mở kèm đầu cọ doe-foot, đổ bóng tự nhiên dịu nhẹ (Nukki).",
+   "spec": "Dùng đúng file theo màu nb__product__NN_slug.png; chiều cao 0.40–0.55 H trên bài feed",
+   "when": "Mọi bố cục lấy sản phẩm làm trọng tâm",
+   "placement": "Căn giữa dưới dòng chữ hoặc bên phải đoạn copy",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_bm_note_bar",
+   "name": "Dải tiêu đề chuyển sắc (NU BLUR TINT)",
+   "type": "header",
+   "asset": "assets/nb__element__kit_bm_note_bar.webp",
+   "svg": "assets/nb__element__kit_bm_note_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Dải tiêu đề chuyển sắc mảnh theo phong cách BM NOTE hince HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (NU BLUR TINT)",
+   "type": "pill",
+   "asset": "assets/nb__element__kit_shade_pill.webp",
+   "svg": "assets/nb__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_key_visual",
+   "name": "Hero key visual (ảnh mẫu + NU BLUR)",
+   "format": "9x16",
+   "ref": "refs/nb__ref__hero_key_visual.webp",
+   "zones": [
+    {
+     "name": "ảnh người mẫu",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Cận mặt người mẫu K-beauty dưới ánh sáng hồng dịu, môi thoa màu son"
+    },
+    {
+     "name": "biểu tượng H",
+     "x": 0.8741,
+     "y": 0.025,
+     "w": 0.0815,
+     "h": 0.0375,
+     "px": [
+      944,
+      48,
+      88,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "biểu tượng chữ H của hince màu trắng độ mờ 70% (tài nguyên thương hiệu)",
+     "layer_note": "L3 đặt trên: model photo (L0)"
+    },
+    {
+     "name": "tagline",
+     "x": 0.1111,
+     "y": 0.375,
+     "w": 0.8074,
+     "h": 0.0208,
+     "px": [
+      120,
+      720,
+      872,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "'Um-Pah! Not the Velvet.' màu trắng + 'It’s NU BLUR' màu #D33F5E",
+     "layer_note": "L4 đặt trên: model photo (L0)"
+    },
+    {
+     "name": "Dải sương mờ",
+     "x": 0.0,
+     "y": 0.4292,
+     "w": 1.0,
+     "h": 0.4958,
+     "px": [
+      0,
+      824,
+      1080,
+      952
+     ],
+     "grid_cols": "full bleed",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "light_haze_band, multiply",
+     "layer_note": "L4 đặt trên: model photo (L0), lettering (L3), product name (L2)"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.0,
+     "y": 0.6375,
+     "w": 1.0,
+     "h": 0.1375,
+     "px": [
+      0,
+      1224,
+      1080,
+      264
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering nu_blur_glow_white",
+     "layer_note": "L3 đặt trên: model photo (L0), product name (L2)"
+    },
+    {
+     "name": "tên sản phẩm",
+     "x": 0.2889,
+     "y": 0.7708,
+     "w": 0.4333,
+     "h": 0.0292,
+     "px": [
+      312,
+      1480,
+      468,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Chữ 'NU BLUR TINT' màu trắng font Noto CJK Bold",
+     "layer_note": "L2 đặt trên: model photo (L0)"
+    },
+    {
+     "name": "Đường kẻ thông số",
+     "x": 0.2333,
+     "y": 0.8958,
+     "w": 0.5519,
+     "h": 0.0167,
+     "px": [
+      252,
+      1720,
+      596,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mới  l  Nu Blur Tint  l  10 Màu",
+     "layer_note": "L3 đặt trên: model photo (L0)"
+    }
+   ],
+   "rules": [
+    "Các vùng được đo trên bản full_1 01_main (crop 1000x1900)",
+    "Lettering luôn đặt dưới khuôn mặt, tuyệt đối không đè lên mắt/môi"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    842,
+    1600
+   ]
+  },
+  {
+   "id": "point_trio",
+   "name": "Tiêu đề + dàn sản phẩm + 3 điểm nổi bật",
+   "format": "1x1",
+   "ref": "refs/nb__ref__point_hashtags.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.1852,
+     "y": 0.0542,
+     "w": 0.637,
+     "h": 0.0417,
+     "px": [
+      200,
+      104,
+      688,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "NU BLUR TINT màu #CD4D68"
+    },
+    {
+     "name": "tiêu đề phụ (sub-headline)",
+     "x": 0.0519,
+     "y": 0.1292,
+     "w": 0.8963,
+     "h": 0.0292,
+     "px": [
+      56,
+      248,
+      968,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề phụ tiếng Việt màu #685D5D"
+    },
+    {
+     "name": "Ảnh toàn bộ dòng sản phẩm",
+     "x": 0.0,
+     "y": 0.1833,
+     "w": 1.0,
+     "h": 0.4958,
+     "px": [
+      0,
+      352,
+      1080,
+      952
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Toàn bộ thỏi son xếp nghiêng trên nền hồng phấn"
+    },
+    {
+     "name": "các nhãn pill",
+     "x": 0.163,
+     "y": 0.7167,
+     "w": 0.6593,
+     "h": 0.0333,
+     "px": [
+      176,
+      1376,
+      712,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "3 x pill_point_number at x centres 0.222 / 0.515 / 0.790"
+    },
+    {
+     "name": "Nội dung điểm nhấn",
+     "x": 0.0889,
+     "y": 0.7625,
+     "w": 0.8444,
+     "h": 0.2083,
+     "px": [
+      96,
+      1464,
+      912,
+      400
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "dòng hashtag + nội dung tiếng Việt căn giữa theo từng cột"
+    }
+   ],
+   "rules": [
+    "Tỷ lệ tính theo mục full_1 02_point, y 2100–3720 (1000×1620)",
+    "Giữ nguyên chính xác các hashtag #OneTouchBlur / #SheerBlur / #UltraFitBlur"
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    988,
+    1600
+   ]
+  },
+  {
+   "id": "ten_colors_grid",
+   "name": "Lưới 10 ô màu",
+   "format": "1x1",
+   "ref": "refs/nb__ref__ten_colors.webp",
+   "zones": [
+    {
+     "name": "Nhãn pill NEW",
+     "x": 0.4275,
+     "y": 0.05,
+     "w": 0.145,
+     "h": 0.0625,
+     "px": [
+      684,
+      64,
+      232,
+      80
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "pill_new"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.2675,
+     "y": 0.15,
+     "w": 0.465,
+     "h": 0.075,
+     "px": [
+      428,
+      192,
+      744,
+      96
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "10 colors #433C3C"
+    },
+    {
+     "name": "lưới ô màu (chip)",
+     "x": 0.045,
+     "y": 0.3125,
+     "w": 0.91,
+     "h": 0.5813,
+     "px": [
+      72,
+      400,
+      1456,
+      744
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "2 hàng × 5 chip_shade_swatch, mã màu 01–10 theo thứ tự"
+    }
+   ],
+   "rules": [
+    "Tỷ lệ tính theo mục full_1 04_10 color, y 5100–5900",
+    "ground #F8E8EA",
+    "Luôn xếp theo thứ tự từ 01 Near … đến 10 Leather"
+   ],
+   "target_format": "1x1",
+   "grid": {
+    "id": "detail_wide",
+    "canvas": [
+     1600,
+     1280
+    ],
+    "columns": 12,
+    "col_width": 104,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 44,
+     "bottom": 48,
+     "left": 44
+    },
+    "baseline": 8,
+    "safe_zone": [
+     44,
+     48,
+     1556,
+     1232
+    ]
+   },
+   "ref_size": [
+    1000,
+    800
+   ]
+  },
+  {
+   "id": "why_nu_photo",
+   "name": "Chữ WHY NU? trên ảnh mẫu",
+   "format": "4x5",
+   "ref": "refs/nb__ref__why_nu_section.webp",
+   "zones": [
+    {
+     "name": "ảnh người mẫu",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Người mẫu thoa tint dưới ánh sáng tông hồng rose"
+    },
+    {
+     "name": "tagline",
+     "x": 0.0667,
+     "y": 0.4,
+     "w": 0.3556,
+     "h": 0.0458,
+     "px": [
+      72,
+      768,
+      384,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Um-Pah! Not the Velvet / It’s NU BLUR (bên trái)",
+     "layer_note": "L4 đặt trên: model photo (L0)"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.0519,
+     "y": 0.6458,
+     "w": 0.8889,
+     "h": 0.0958,
+     "px": [
+      56,
+      1240,
+      960,
+      184
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering why_nu_streak_white",
+     "layer_note": "L3 đặt trên: model photo (L0)"
+    }
+   ],
+   "rules": [
+    "fractions of full_1 03_Whynu y 5900–7700"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    889,
+    1600
+   ]
+  },
+  {
+   "id": "sku_square",
+   "name": "SKU vuông 1:1",
+   "format": "1x1",
+   "ref": "refs/nb__ref__sku_square_01_near.webp",
+   "zones": [
+    {
+     "name": "ảnh cận môi (macro)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.8593,
+     "px": [
+      0,
+      0,
+      1080,
+      928
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Môi thoa màu shade"
+    },
+    {
+     "name": "Logo hince",
+     "x": 0.4333,
+     "y": 0.037,
+     "w": 0.1333,
+     "h": 0.0296,
+     "px": [
+      468,
+      40,
+      144,
+      32
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logotype màu trắng (tài nguyên thương hiệu)",
+     "layer_note": "L4 đặt trên: lip macro photo (L0)"
+    },
+    {
+     "name": "dải màu (shade band)",
+     "x": 0.0,
+     "y": 0.8593,
+     "w": 1.0,
+     "h": 0.1407,
+     "px": [
+      0,
+      928,
+      1080,
+      152
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Dải băng theo màu shade"
+    },
+    {
+     "name": "nhãn màu (shade)",
+     "x": 0.0444,
+     "y": 0.9111,
+     "w": 0.2889,
+     "h": 0.0519,
+     "px": [
+      48,
+      984,
+      312,
+      56
+     ],
+     "grid_cols": "col 1–4",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ hoa trắng '01 NEAR'",
+     "layer_note": "L3 đặt trên: shade band (L0)"
+    }
+   ],
+   "rules": [
+    "Thông số đo trên ảnh SKU/hince_Nu_Blur_Tint_01_Near_SKU_Nu_Blur.png (800x800)",
+    "Vị trí cặp sản phẩm: xem theo ảnh tham chiếu (chưa đo tọa độ)"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Cặp Nukki (đóng nắp + mở đầu cọ doe-foot) kèm bóng đổ nhẹ; ảnh dàn hàng các tuýp tựa vào nhau",
+  "model": "Cận cảnh gương mặt K-beauty, môi hồng lì mịn, da căng ẩm, thần thái lạnh trung tính; tay chạm nhẹ môi",
+  "background": "Chuyển sắc từ hồng đào nude đến hồng đất (#EEC2B6 → #BD5455), nền phấn #F8E8EA cho trang sáng; sắc sương hồng dịu",
+  "light": "Ánh sáng tán dịu, tông hồng ấm, hơi nhòe chuyển động nhẹ; hiệu ứng phát sáng trắng trên tiêu đề.",
+  "props": "Swatch vuông làm mờ, vệt kem (jojoba/cacao), khăn giấy và vải tông hồng"
+ },
+ "copy_voice": "VN ngắn, mềm, nói về cảm giác blur/mờ lì/mịn liền mạch; giữ nguyên EN: NU BLUR, Um-Pah, Not the Velvet, It's NU BLUR, WHY NU?, 10 colors, hashtag #OneTouchBlur #SheerBlur #UltraFitBlur, tên shade. Câu kết hay có dấu chấm than nhẹ. Claim chỉ lấy từ APPROVED CLAIMS của facts.json; số liệu test để placeholder 00.00%.",
+ "do": [
+  "Dùng PNG NU BLUR gốc trên nền hoa hồng/ảnh, và dùng bản màu hồng trên nền sáng",
+  "Luôn đặt dải sương mờ (haze band) phía sau chữ trắng.",
+  "Ưu tiên mở đầu bằng hai shade chủ lực 06 Nu Rose (warm) và 03 Nu Allure (cool) khi chỉ hiển thị một hoặc hai màu.",
+  "Giữ đúng thứ tự shade 01→10 trong các bố cục lưới.",
+  "Chỉ dùng chữ trắng trên nền #AB6067 / #BD5455 / nền ảnh"
+ ],
+ "dont": [
+  "Không gõ lại chữ NU BLUR",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không dùng lại artwork 'snow flower' bị ẩn trong nhóm layer hero full_1",
+  "Không dùng từ ngữ 'velvet' hay 'bóng mướt' mâu thuẫn với thông điệp 'Not the Velvet'",
+  "Không dùng các ảnh so sánh tạo bằng ChatGPT trong file gốc làm tài liệu đối chiếu sản phẩm thật",
+  "Không để chữ tiếng Hàn"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/nb__ref__hero_key_visual.webp",
+   "shows": "Hero: ảnh mẫu, tagline, hiệu ứng sương mờ, chữ trắng 'NU BLUR', 'NU BLUR TINT', dòng thông số, biểu tượng H"
+  },
+  {
+   "file": "refs/nb__ref__point_hashtags.webp",
+   "shows": "Tiêu đề NU BLUR TINT, line-up sản phẩm, 3 pill màu hồng rose + hashtag"
+  },
+  {
+   "file": "refs/nb__ref__um_pah_section.webp",
+   "shows": "Phần Um-Pah: nền #AB6067, thẻ ảnh bo góc #DA8E87, chữ UM-PAH! trắng phát sáng hồng"
+  },
+  {
+   "file": "refs/nb__ref__why_nu_section.webp",
+   "shows": "Cụm WHY NU? kèm vệt sáng trên ảnh mẫu, tagline bên trái"
+  },
+  {
+   "file": "refs/nb__ref__point_card.webp",
+   "shows": "Thẻ điểm nhấn: nhãn pill hồng rose, #UnrealTexture và thẻ thành phần màu trắng"
+  },
+  {
+   "file": "refs/nb__ref__ten_colors.webp",
+   "shows": "pill 'new', tiêu đề 10 colors, lưới 2x5 ô swatch làm mờ có dải băng"
+  },
+  {
+   "file": "refs/nb__ref__color_chart.webp",
+   "shows": "Tam giác COLOR CHART (warm/cool/light/deep) gắn tag BEST cho màu 06 và 03"
+  },
+  {
+   "file": "refs/nb__ref__image_cut_closing.webp",
+   "shows": "Ảnh kết trang với các chữ NU BLUR lặp lại làm mờ dần"
+  },
+  {
+   "file": "refs/nb__ref__sku_square_01_near.webp",
+   "shows": "SKU vuông: ảnh cận môi + dải màu"
+  },
+  {
+   "file": "refs/nb__ref__overview_full_1.webp",
+   "shows": "nhịp bố cục toàn bộ trang Description 1 (4 cột, từ trên xuống dưới)"
+  },
+  {
+   "file": "refs/nb__ref__overview_full_2.webp",
+   "shows": "nhịp bố cục toàn bộ trang Description 2"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering nu_blur_glow_white",
+    "element light_haze_band",
+    "element product_pair (06 Nu Rose)",
+    "type EN tagline + accent",
+    "type hero product name",
+    "type hero spec line",
+    "element pill_point_number"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering nu_blur_glow_white",
+    "element light_haze_band",
+    "element product_pair (03 Nu Allure)",
+    "element chip_shade_swatch x10 (2 columns of 5)",
+    "type EN tagline + accent",
+    "type shade chip label"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Proxima Nova Hangeul (EN titles, tagline, chip labels) is not in the font catalog – SVN-Gilroy is the stand-in; confirm or provide the font",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "DesirePro (quote marks) and Akkurat (chip/dot labels, no Vietnamese) not in kit – Be Vietnam Pro used",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Is there an official product shot of the GWP 'Nu Blur Milky Changer' to add as a shade? (SYNDICATION/GWP/hince Nu Blur Tint Milky Changer has product + texture, not in the catalog TSV)",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "The hero model photo / line-up photos are not shipped as assets (templates use cut-outs on gradients) – OK?",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "WARM BEST / COOL BEST tag artwork from the SKU images was not extracted (raster only)",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Nu Blur Tint): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Artwork key copy NU BLUR: chữ sans đậm viết HOA màu TRẮNG (WHITE) kèm hiệu ứng nhòe chuyển động ngang, một...",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #D33F5E hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Nu Blur Tint): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Nu Blur Tint): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Nu Blur Tint): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

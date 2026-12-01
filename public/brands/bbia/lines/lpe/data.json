@@ -1,0 +1,727 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "lpe",
+ "name": "BBIA Last Pen Eyeliner",
+ "product_type": "liquid pen eyeliner",
+ "catalog": "BBIA/bbia_last_pen_eyeliner",
+ "use_when": "Thiết kế ảnh/video cho BBIA Last Pen Eyeliner (kẻ mắt nước dạng bút, 0.6g; 01 Sharpen Black, 02 Sharpen Brown, 03 Choco Brown) — hệ trắng/đen tối giản: thanh đen chữ trắng, số mảnh to, nét kẻ swoosh.",
+ "aliases": [
+  "BBIA Last Pen Eyeliner",
+  "Last Pen Eyeliner",
+  "Pen Eyeliner BBIA",
+  "kẻ mắt nước BBIA",
+  "bút kẻ mắt BBIA",
+  "kẻ mắt dạng bút BBIA",
+  "LPE",
+  "last pen liner",
+  "BBIA pen liner",
+  "라스트 펜 아이라이너",
+  "01 Sharpen Black",
+  "02 Sharpen Brown",
+  "03 Choco Brown",
+  "sharpen black",
+  "sharpen brown",
+  "choco brown",
+  "Sharpen",
+  "COLOR CHART",
+  "BBIA EYELINER LINE"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Sharpen Black",
+   "hex": "#1E1A19",
+   "hex_from": "research/BBIA/bbia_last_pen_eyeliner/facts.json shades[01] (catalog)"
+  },
+  {
+   "code": "02",
+   "name": "Sharpen Brown",
+   "hex": "#342A22",
+   "hex_from": "research/BBIA/bbia_last_pen_eyeliner/facts.json shades[02] (catalog)"
+  },
+  {
+   "code": "03",
+   "name": "Choco Brown",
+   "hex": "#403126",
+   "hex_from": "research/BBIA/bbia_last_pen_eyeliner/facts.json shades[03] (catalog)",
+   "note": "colour chart prints 03 in brown #5E2B02"
+  }
+ ],
+ "story": "Last Pen Eyeliner là bút kẻ mắt nước thân mảnh màu theo shade (đen / nâu đen / nâu chocolate), chữ BBIA trắng dọc thân, hộp đứng cùng màu. Nguồn chỉ có bộ trang VN vuông 1000 px (Short ver 01–06) + PDF: nền trắng, tiêu đề chữ đậm đen, điểm bán hàng đánh số trong thanh đen chữ trắng, COLOR CHART số mảnh to + ảnh mắt, bảng so sánh BBIA EYELINER LINE có sao vàng, HOW TO USE. Không có ảnh concept, SKU hay swatch riêng.",
+ "mood_keywords": [
+  "tối giản",
+  "Đen & trắng",
+  "sắc nét",
+  "đồ họa sắc nét",
+  "chuẩn xác, sắc sảo",
+  "sạch sẽ, tinh gọn"
+ ],
+ "signature": [
+  "Nền trắng, tiêu đề 'LAST PEN EYELINER' đen đậm canh trái + '0.6g' xám #606060 nhỏ",
+  "Điểm bán hàng: số mảnh '01'–'04' + thanh đen chữ trắng SemiBold",
+  "COLOR CHART: số rất mảnh cỡ lớn + tên shade in hoa 2 dòng, 03 Choco Brown đổi sang nâu #5E2B02",
+  "Bút đặt nghiêng, đầu cọ chạm một nét kẻ swoosh đen (vòng lượn + zigzag)",
+  "Cột ảnh mắt có nhãn shade nhỏ; lockup 'BBIA | OFFICIAL STORE' trên trang e-com",
+  "So sánh BBIA EYELINER LINE: 3 cột nền xám nhạt, thang đậm-nhạt, sao vàng #FDD835"
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Pen Eyeliner/Description/BBIA_Last_Pen_Eyeliner_Description_VIE_Short_ver_01–06.png",
+   "what": "6 VN square pages 1000 px (lockup + eye stack, points, colour chart, benefit grid, eyeliner line compare, how to use): colours and sizes measured from pixel rows"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Pen_Eyeliner_Description_VIE_068d9e",
+   "what": "PDF page previews 1400 px (same 7 pages incl. EN Short_ver_01)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Pen Eyeliner/Nukki",
+   "what": "per shade: uncapped pen, capped (01 = capped + uncapped pair), box (9 files)"
+  },
+  {
+   "file": "research/BBIA/bbia_last_pen_eyeliner/facts.json",
+   "what": "3 shades, Kẻ mắt nước, 0.6g"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "Short_ver_02.png (980,20)",
+   "use": "nền trang"
+  },
+  {
+   "role": "nền",
+   "hex": "#F2F2F2",
+   "from": "Short_ver_01.png lower area behind the swoosh (90th percentile of crop 212–533 × 782–930 = 244)",
+   "use": "Nền xám dịu của trang lockup"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#000000",
+   "from": "Short_ver_02.png title rows y90–130; black bars rows y280–320",
+   "use": "Tiêu đề, thanh point, chữ số"
+  },
+  {
+   "role": "chữ",
+   "hex": "#606060",
+   "from": "Short_ver_02.png '5 color / 0.6g' rows y147–179",
+   "use": "Thông số / chữ phụ"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#5E2B02",
+   "from": "Short_ver_03.png '03 CHOCO BROWN' colour chart text",
+   "use": "Số và tên 03 Choco Brown"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#AC186B",
+   "from": "Short_ver_04_4.png benefit headings rows y106–119",
+   "use": "Chỉ dùng cho tiêu đề lưới công dụng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#FDD835",
+   "from": "Short_ver_05.png rating stars",
+   "use": "Icon sao so sánh"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#1E1A19",
+   "from": "facts.json 01 Sharpen Black",
+   "use": "01"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#342A22",
+   "from": "facts.json 02 Sharpen Brown",
+   "use": "02"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#403126",
+   "from": "facts.json 03 Choco Brown",
+   "use": "03"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Trang xám dịu (soft grey)",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#F2F2F2",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Short_ver_01.png (white top → light grey bottom)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên sản phẩm",
+   "font_original": "unknown heavy grotesque (PDF outlined)",
+   "font_kit": "PNG lettering last_pen_eyeliner_black; typed Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 60,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "left-aligned; spec line under it",
+   "sample": "LAST PEN EYELINER",
+   "from": "Short_ver_02.png rows y90–130 (cap 40 px @1000)"
+  },
+  {
+   "role": "thông số",
+   "font_original": "unknown light sans",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#606060",
+   "effects": "none",
+   "sample": "3 màu / 0.6g",
+   "from": "Short_ver_02.png rows y147–179 (source prints '5 color', see open)"
+  },
+  {
+   "role": "Số thứ tự điểm nhấn",
+   "font_original": "unknown thin sans",
+   "font_kit": "Be Vietnam Pro ExtraLight",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraLight.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "left of the black bar",
+   "sample": "01",
+   "from": "Short_ver_02.png '01' rows y275–319 (44 px)"
+  },
+  {
+   "role": "Thanh điểm nhấn (Point)",
+   "font_original": "unknown sans semibold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "black bar ≈43 px tall @1080, padding 14 px; story uses the same bar at 56 px as headline",
+   "sample": "Thiết kế cho đường kẻ chuyên nghiệp",
+   "from": "Short_ver_02.png bars rows y280–320, width 500 @1000"
+  },
+  {
+   "role": "Số thứ tự trên bảng màu",
+   "font_original": "unknown thin sans",
+   "font_kit": "Be Vietnam Pro ExtraLight",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraLight.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 88,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "03 in #5E2B02",
+   "sample": "01",
+   "from": "Short_ver_03.png numbers (≈74 px tall @1000 incl. name gap)"
+  },
+  {
+   "role": "Tên màu (shade)",
+   "font_original": "unknown sans",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "2 lines (SHARPEN / BLACK) under or beside the number; VN colour word 24 px #606060",
+   "sample": "SHARPEN BLACK",
+   "from": "Short_ver_03.png name rows y190–259"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "unknown light wide sans",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 39,
+   "tracking": 40,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "top-left; product name small at top-right",
+   "sample": "COLOR CHART",
+   "from": "Short_ver_03.png top row (≈26 px cap @1000)"
+  },
+  {
+   "role": "Tiêu đề nhóm ưu điểm",
+   "font_original": "unknown sans bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#AC186B",
+   "effects": "under each photo of the 5-cell grid",
+   "sample": "02. Màu sắc rõ ràng",
+   "from": "Short_ver_04_4.png rows y106–119"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "last_pen_eyeliner_black",
+   "text": "LAST PEN EYELINER",
+   "desc": "Tiêu đề chữ hoa đen nét dày, một dòng (tách nền từ trang trắng).",
+   "asset": "assets/lpe__lettering__last_pen_eyeliner_black.webp",
+   "variants": [],
+   "font_original": "Font grotesk nét rất đậm chưa xác định",
+   "recipe": "PNG 659×42. Gõ chữ: Be Vietnam Pro Bold 60 px viết hoa, #000000, căn trái.",
+   "ai_prompt": "Bold black sans caps 'LAST PEN EYELINER' on white, minimal cosmetics catalogue.",
+   "when": "Tiêu đề trên nền trắng",
+   "dont": [
+    "Không đặt trên nền tối hoặc trên ảnh chụp."
+   ],
+   "svg": "assets/lpe__lettering__last_pen_eyeliner_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#141414), 9 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "liner_swoosh",
+   "name": "Nét lướt eyeliner",
+   "type": "shape",
+   "asset": "assets/lpe__element__liner_swoosh_black.webp",
+   "desc": "Nét kẻ mắt đen mảnh gồm đường cong dài, vòng xoắn nhỏ, nét ziczac và đường thẳng kết thúc tại đầu bút.",
+   "spec": "PNG 313×118 (tách từ Short_ver_01); phóng tối đa ≤ 1.5×, lật bằng scaleX(-1) để đặt phần đuôi dưới đầu cọ; kích thước lớn hơn: vẽ lại bằng SVG path nét 3 px",
+   "when": "Với bút đặt nghiêng",
+   "placement": "Dưới các đầu bút",
+   "from": "Short_ver_01.png lower area",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "point_bar",
+   "name": "Thanh point đen",
+   "type": "paper-label",
+   "asset": "assets/lpe__element__spec_point_bar.webp",
+   "desc": "Thanh đen đặc với chữ SemiBold trắng, phía bên trái là chữ số nét mảnh.",
+   "spec": "@1080: cao 46 (feed) / 76 (tiêu đề story), padding 14–22 px, nền #000000, chữ #FFFFFF",
+   "when": "Điểm nổi bật sản phẩm, tiêu đề Story",
+   "placement": "Cột trái, xếp chồng cách nhau 28 px",
+   "from": "Short_ver_02.png",
+   "svg": "assets/lpe__element__spec_point_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "eye_label",
+   "name": "Nhãn ảnh mắt",
+   "type": "pill",
+   "asset": "assets/lpe__element__spec_eye_label.webp",
+   "desc": "Nhãn nhỏ màu tối với tên shade in hoa màu trắng ở góc dưới bên trái mỗi ảnh crop mắt.",
+   "spec": "@1080: nhãn ≈54×17 px trên cụm ảnh crop mắt 54×54 px (tỷ lệ theo kích thước ảnh), tô mã HEX của shade, chữ trắng viết hoa toàn bộ 10–12 px — phóng to chữ lên ≥18 px khi dùng cho feed/story",
+   "when": "Cụm ảnh mắt xếp chồng cạnh cây bút kẻ mắt",
+   "placement": "Mép dưới mỗi ảnh mắt",
+   "from": "Short_ver_01.png eye stack",
+   "svg": "assets/lpe__element__spec_eye_label.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "compare_panel",
+   "name": "Bảng so sánh nét kẻ mắt",
+   "type": "card",
+   "asset": "assets/lpe__element__spec_compare_panel.webp",
+   "desc": "Ba cột xám nhạt (Last Pen Eyeliner Slim / Last Pen Eyeliner / Never Die Brush Eyeliner) gồm ảnh sản phẩm, thang đo độ đậm nét và 3 hàng sao vàng.",
+   "spec": "@1080: cột 300×560, nền #F2F2F2, sao #FDD835 22 px; tên Be Vietnam Pro SemiBold 28 px",
+   "when": "So sánh các dòng sản phẩm",
+   "placement": "Dưới tiêu đề 'BBIA EYELINER LINE'",
+   "from": "Short_ver_05.png",
+   "svg": "assets/lpe__element__spec_compare_panel.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_liner_taper",
+   "name": "Thước mô phỏng độ mảnh nét (LAST PEN EYELINE)",
+   "type": "shape",
+   "asset": "assets/lpe__element__kit_liner_taper.webp",
+   "svg": "assets/lpe__element__kit_liner_taper.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đồ họa 2 đường vuốt nhọn sạch gọn minh hoạ độ mảnh đầu bút/chì.",
+   "spec": "Nền trắng 1 px, tương phản cao.",
+   "when": "Giải thích kích cỡ đầu nét trên ảnh thông số kỹ thuật",
+   "placement": "Vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (LAST PEN EYELINE)",
+   "type": "bar",
+   "asset": "assets/lpe__element__kit_shade_index_bar.webp",
+   "svg": "assets/lpe__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu chuẩn BBIA kèm viên swatch giúp phân biệt rõ từng sắc độ.",
+   "spec": "Khung mảnh 1.2 px góc vuông 0 px.",
+   "when": "Chú thích mã màu trên ảnh swatch tay / mắt",
+   "placement": "Chân ảnh swatch ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "points_page",
+   "name": "Tiêu đề + các điểm đánh số + sản phẩm dạng bút",
+   "format": "1x1",
+   "ref": "refs/lpe__ref__points_black_bars.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.0444,
+     "y": 0.0815,
+     "w": 0.6593,
+     "h": 0.0963,
+     "px": [
+      48,
+      88,
+      712,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering last_pen_eyeliner_black và spec",
+     "layer_note": "L3 đặt trên: pens (L2)"
+    },
+    {
+     "name": "các điểm nổi bật",
+     "x": 0.0444,
+     "y": 0.2519,
+     "w": 0.6,
+     "h": 0.6815,
+     "px": [
+      48,
+      272,
+      648,
+      736
+     ],
+     "grid_cols": "col 1–8",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "4× số thứ tự + thành phần point_bar + nội dung",
+     "layer_note": "L3 đặt trên: pens (L2)"
+    },
+    {
+     "name": "Bộ bút",
+     "x": 0.6222,
+     "y": 0.1037,
+     "w": 0.3778,
+     "h": 0.8444,
+     "px": [
+      672,
+      112,
+      408,
+      912
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3 cây bút đặt nghiêng, nét vẩy ở góc trên-phải"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "Chữ bên trái, sản phẩm bên phải"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "color_chart",
+   "name": "COLOR CHART",
+   "format": "1x1",
+   "ref": "refs/lpe__ref__color_chart.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.0444,
+     "y": 0.037,
+     "w": 0.3889,
+     "h": 0.0444,
+     "px": [
+      48,
+      40,
+      420,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ tiêu đề mục"
+    },
+    {
+     "name": "các tên",
+     "x": 0.0444,
+     "y": 0.1185,
+     "w": 0.2333,
+     "h": 0.8,
+     "px": [
+      48,
+      128,
+      252,
+      864
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "3× số thứ tự + tên màu + dòng mô tả tiếng Việt"
+    },
+    {
+     "name": "Mắt",
+     "x": 0.2963,
+     "y": 0.1185,
+     "w": 0.6037,
+     "h": 0.8,
+     "px": [
+      320,
+      128,
+      652,
+      864
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh cận mắt macro theo từng màu"
+    },
+    {
+     "name": "swatch màu",
+     "x": 0.9,
+     "y": 0.1185,
+     "w": 0.1,
+     "h": 0.8,
+     "px": [
+      972,
+      128,
+      108,
+      864
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Đầu bút + nét vẽ thử theo từng màu"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "03 in brown #5E2B02"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki: bút kẻ mắt vỏ lì mảnh trùng màu mực với chữ BBIA trắng chạy dọc, đầu cọ dạ; đóng nắp; hộp đứng in chữ trắng 'LAST PEN EYELINER BBIA' chạy dọc",
+  "model": "Chỉ dùng ảnh cận mắt (kẻ mắt đuôi cánh)",
+  "background": "trắng / xám rất nhạt",
+  "light": "Phẳng, sạch",
+  "props": "Vệt quét eyeliner đen"
+ },
+ "copy_voice": "VN ngắn, chức năng ('Thiết kế cho đường kẻ chuyên nghiệp', 'Tẩy trang dễ dàng'); giữ EN cho tên line, COLOR CHART, HOW TO USE và tên shade.",
+ "do": [
+  "Tên shade đúng catalog: 01 Sharpen Black, 02 Sharpen Brown, 03 Choco Brown",
+  "Ghi '3 màu' theo catalog",
+  "Chỉ đen/trắng + nâu #5E2B02 cho 03"
+ ],
+ "dont": [
+  "Không ghi '5 color' như trang gốc",
+  "Không dùng 'Bền màu – Không lem trôi', 'chống nước', 'chứng nhận' làm claim",
+  "Không dùng chữ tiếng Hàn"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lpe__ref__lockup_eye_stack_pens.webp",
+   "shows": "Cụm logo cửa hàng chính hãng, cụm swatch mắt kèm nhãn màu, bút đặt chéo chữ X + nét quét swoosh"
+  },
+  {
+   "file": "refs/lpe__ref__points_black_bars.webp",
+   "shows": "tiêu đề, 5 color / 0.6g, các điểm đánh số thanh đen, ảnh bút"
+  },
+  {
+   "file": "refs/lpe__ref__color_chart.webp",
+   "shows": "COLOR CHART: số mảnh cỡ lớn, tên màu, ảnh macro mắt và mẹo sử dụng"
+  },
+  {
+   "file": "refs/lpe__ref__benefit_grid.webp",
+   "shows": "Lưới 5 ô công dụng với tiêu đề màu magenta"
+  },
+  {
+   "file": "refs/lpe__ref__eyeliner_line_compare.webp",
+   "shows": "Bảng so sánh BBIA EYELINER LINE kèm đánh giá sao vàng"
+  },
+  {
+   "file": "refs/lpe__ref__how_to_use.webp",
+   "shows": "HOW TO USE: các bước lắc sản phẩm và mở nắp"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout points_page",
+    "lettering last_pen_eyeliner_black",
+    "type spec",
+    "element point_bar",
+    "type colour chart number + shade name",
+    "element liner_swoosh",
+    "products 01/02/03 uncapped",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering last_pen_eyeliner_black",
+    "type spec",
+    "element point_bar as 56 px headline",
+    "products 01/02/03 uncapped parallel (group ≈635 px)",
+    "element liner_swoosh",
+    "layout color_chart (3 columns)",
+    "lower area: boxes on grey band",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Trang gốc in '5 color / 0.6g' nhưng catalog có 3 màu — sửa thành 3 màu được không?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_LAYOUT",
+   "question": "Short_ver_01: ảnh mắt thứ 3 ghi '02 SHARPEN BROWN' (lặp) — đúng phải là 03 Choco Brown?",
+   "decision": "Phương án mặc định: Áp dụng hệ design grid 8 px chuẩn và số đo x/y/w/h đã đo lại trên ảnh tham chiếu trong bản v4 (mục C); chèn logo đúng vị trí theo BRAND.md.",
+   "source": "FORMATS.json v4 + BRAND.md"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Không có ảnh concept/SKU/swatch riêng; nét swoosh chỉ có bản nhỏ 313×118 — cần file vector?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Font gốc chưa rõ (PDF outline); kit dùng Be Vietnam Pro",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Bảng so sánh có Never Die Brush Eyeliner thân xanh #3244A9 — khác màu navy của ndbe, dùng màu nào?",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Last Pen Eyeliner): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Nền trắng, tiêu đề 'LAST PEN EYELINER' đen đậm canh trái + '0.6g' xám #606060 nhỏ.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #5E2B02 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Last Pen Eyeliner): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Last Pen Eyeliner): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Last Pen Eyeliner): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

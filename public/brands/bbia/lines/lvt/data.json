@@ -1,0 +1,1511 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "lvt",
+ "name": "BBIA Last Velvet Tint",
+ "catalog": "BBIA/bbia_last_velvet_tint",
+ "product_type": "lip tint (velvet, square glass bottle with silver cap)",
+ "use_when": "Thiết kế ảnh/video cho BBIA Last Velvet Tint (lọ vuông nắp bạc, bản 2025) màu core V01–V54 không thuộc edition; MLBB Edition (V47–V51) sang ed_mlbb, Cafe;in (V55–V56) sang og_cafe_in, tuýp đen Last Velvet Lip Tint sang lvlt.",
+ "aliases": [
+  "BBIA Last Velvet Tint",
+  "Last Velvet Tint",
+  "LAST VELVET TINT",
+  "last velvet",
+  "lastvelvet",
+  "LVT",
+  "Velvet Tint",
+  "The New Velvet",
+  "The Most Iconic Velvet Tint",
+  "son BBIA Last Velvet Tint",
+  "son kem BBIA Last Velvet",
+  "son tint nhung BBIA",
+  "son kem nhung BBIA",
+  "son kem lì BBIA",
+  "son BBIA lọ vuông",
+  "BBIA velvet tint 2025",
+  "Last Velvet Tint 2025",
+  "Moist Velvet",
+  "Soft Velvet",
+  "son nhung dưỡng ẩm",
+  "son nhung lì nhẹ",
+  "Hoàn thiện - Làm mới",
+  "BBIA Last Velvet",
+  "BBIA Last Velet Tint",
+  "BBIA Lastvelvet Tint",
+  "Last Velvet Tin",
+  "V01",
+  "V02",
+  "V03",
+  "V04",
+  "V05",
+  "V11",
+  "V12",
+  "V13",
+  "V14",
+  "V16",
+  "V17",
+  "V18",
+  "V21",
+  "V23",
+  "V24",
+  "V25",
+  "V36",
+  "V39",
+  "V40",
+  "V41",
+  "V42",
+  "V43",
+  "V52",
+  "V53",
+  "V54",
+  "V01 Extra Pure",
+  "V02 Extra Bounce",
+  "V03 Extra Red",
+  "V04 Extra Mood",
+  "V05 Extra Force",
+  "V11 Calm Boss",
+  "V12 Sweet Boss",
+  "V13 Serious Boss",
+  "V14 Chill Boss",
+  "V16 More Graceful",
+  "V17 More Pleasant",
+  "V18 More Cheerful",
+  "V21 Real Note",
+  "V23 Romantic Note",
+  "V24 Trendy Note",
+  "V25 Final Note",
+  "V36 Feign Cool",
+  "V39 Feign Longing",
+  "V40 Summer Rose",
+  "V41 Summer Berry",
+  "V42 So Good Fig",
+  "V43 So Good Plum",
+  "V52 Choco Life",
+  "V53 Summer Mellow",
+  "V54 Summer Blush",
+  "Extra Pure",
+  "Extra Bounce",
+  "Extra Red",
+  "Extra Mood",
+  "Extra Force",
+  "Extra Cute",
+  "Calm Boss",
+  "Sweet Boss",
+  "Serious Boss",
+  "Chill Boss",
+  "More Graceful",
+  "More Pleasant",
+  "More Cheerful",
+  "Real Note",
+  "Romantic Note",
+  "Trendy Note",
+  "Final Note",
+  "Feign Cool",
+  "Feign Longing",
+  "Summer Rose",
+  "Summer Berry",
+  "So Good Fig",
+  "So Good Plum",
+  "Choco Life",
+  "Summer Mellow",
+  "Summer Blush"
+ ],
+ "shades": [
+  {
+   "code": "V01",
+   "name": "Extra Pure",
+   "hex": "#ED6872",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Hồng san hô nhẹ nhàng, nữ tính"
+  },
+  {
+   "code": "V02",
+   "name": "Extra Bounce",
+   "hex": "#E23C33",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Đỏ cam tươi tắn, rạng rỡ"
+  },
+  {
+   "code": "V03",
+   "name": "Extra Red",
+   "hex": "#AD2140",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Đỏ thuần cổ điển, quyến rũ"
+  },
+  {
+   "code": "V04",
+   "name": "Extra Mood",
+   "hex": "#D44D40",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Cam nâu thời thượng, trendy"
+  },
+  {
+   "code": "V05",
+   "name": "Extra Force",
+   "hex": "#DB4C72",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Hồng đào tươi tắn",
+   "note": "the 2025 page colour chart and grid label it 'EXTRA CUTE'; facts/TSV say Extra Force — use Extra Force"
+  },
+  {
+   "code": "V11",
+   "name": "Calm Boss",
+   "hex": "#DA6A74",
+   "texture_group": "Soft Velvet",
+   "desc_vn": "Hồng đất trầm ấm"
+  },
+  {
+   "code": "V12",
+   "name": "Sweet Boss",
+   "hex": "#B24832",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Cam nâu ấm áp"
+  },
+  {
+   "code": "V13",
+   "name": "Serious Boss",
+   "hex": "#C07172",
+   "texture_group": "Soft Velvet",
+   "desc_vn": "Hồng đất trung tính"
+  },
+  {
+   "code": "V14",
+   "name": "Chill Boss",
+   "hex": "#A9383B",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Cam nâu lạnh thanh lịch"
+  },
+  {
+   "code": "V16",
+   "name": "More Graceful",
+   "hex": "#F09090",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Hồng sữa thanh thuần"
+  },
+  {
+   "code": "V17",
+   "name": "More Pleasant",
+   "hex": "#E86B6B",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Cam san hô dịu ngọt"
+  },
+  {
+   "code": "V18",
+   "name": "More Cheerful",
+   "hex": "#F04F73",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Hồng cánh sen ngọt ngào, đáng yêu"
+  },
+  {
+   "code": "V21",
+   "name": "Real Note",
+   "hex": "#BB7A81",
+   "texture_group": "Soft Velvet",
+   "desc_vn": "Cánh hoa hồng khô"
+  },
+  {
+   "code": "V23",
+   "name": "Romantic Note",
+   "hex": "#BD6B62",
+   "texture_group": "Soft Velvet",
+   "desc_vn": "Cam đất ánh đỏ lãng mạn"
+  },
+  {
+   "code": "V24",
+   "name": "Trendy Note",
+   "hex": "#AF5455",
+   "texture_group": "Soft Velvet",
+   "desc_vn": "Đỏ gạch thời thượng"
+  },
+  {
+   "code": "V25",
+   "name": "Final Note",
+   "hex": "#8F493D",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Đỏ nâu cổ điển"
+  },
+  {
+   "code": "V36",
+   "name": "Feign Cool",
+   "hex": "#A45956",
+   "texture_group": "Soft Velvet",
+   "desc_vn": "Cam nâu lạnh tự nhiên"
+  },
+  {
+   "code": "V39",
+   "name": "Feign Longing",
+   "hex": "#863B34",
+   "texture_group": "Moist Velvet",
+   "desc_vn": "Đỏ nâu trầm ấm"
+  },
+  {
+   "code": "V40",
+   "name": "Summer Rose",
+   "hex": "#E28994",
+   "texture_group": "Soft Velvet",
+   "desc_vn": "Màu hoa hồng MLBB cho da tone lạnh"
+  },
+  {
+   "code": "V41",
+   "name": "Summer Berry",
+   "hex": "#D2728B",
+   "texture_group": "Soft Velvet",
+   "desc_vn": "Hồng berry lạnh cho da sáng"
+  },
+  {
+   "code": "V42",
+   "name": "So Good Fig",
+   "hex": "#B47679",
+   "texture_group": "Soft Velvet",
+   "desc_vn": "Màu hồng nâu quả sung"
+  },
+  {
+   "code": "V43",
+   "name": "So Good Plum",
+   "hex": "#B16C77",
+   "texture_group": "Soft Velvet",
+   "desc_vn": "Màu hồng mận quyến rũ"
+  },
+  {
+   "code": "V52",
+   "name": "Choco Life",
+   "hex": "#BE7978",
+   "texture_group": "Soft Velvet",
+   "desc_vn": "Nâu chocolate quyến rũ"
+  },
+  {
+   "code": "V53",
+   "name": "Summer Mellow",
+   "hex": "#F09090",
+   "texture_group": "Soft Velvet",
+   "desc_vn": null
+  },
+  {
+   "code": "V54",
+   "name": "Summer Blush",
+   "hex": "#D06B75",
+   "texture_group": "Soft Velvet",
+   "desc_vn": null
+  }
+ ],
+ "shades_note": "Codes, names, hex: research/BBIA/bbia_last_velvet_tint/facts.json (core). texture_group from Short_Ver_04 (MOIST VELVET 12 màu / SOFT VELVET 20 màu) and the 2025 page swatch section; desc_vn from the 2025 page shade grid (V53/V54 not on that page).",
+ "story": "Bản 2025 'The New Velvet' của Last Velvet Tint: lọ thủy tinh vuông trong, nắp bạc trụ, logo BBIA trắng dưới đáy. Trang thiết kế kiểu editorial trắng: tiêu đề Univers Extended đen #111111 in hoa, chữ phụ Latin mảnh, ba ô vuông màu son góc phải, chữ dọc nhỏ '2025 S/S', ảnh người mẫu tóc mái đen. Bảng màu chia hai chất: Moist Velvet (nhung ẩm, 12 màu) và Soft Velvet (nhung lì nhẹ, 20 màu kể cả edition). Mỗi màu có ô môi macro + nhãn 'V01 EXTRA PURE' + mô tả tiếng Việt; panel màu trơn theo màu son với chữ trắng; thẻ phối mùa 'Tông màu MÙA XUÂN' với mã màu tô theo màu son.",
+ "mood_keywords": [
+  "Trắng tối giản phong cách tạp chí",
+  "Chữ in hoa Univers Extended",
+  "môi lì mịn hiệu ứng mờ (velvet blur)",
+  "Chai vuông trong suốt",
+  "Nắp bạc",
+  "mảng nền theo màu shade",
+  "tông màu theo mùa"
+ ],
+ "signature": [
+  "Nền trắng #FFFFFF (khối phụ #F5F5F5), chữ đen #111111 Univers Extended Bold in hoa tracking -20 — không có màu nhận diện riêng, màu đến từ son",
+  "Ba ô vuông 28 px màu son (#BE646D, #C6898E) xếp ngang ở góc phải trên, ngang hàng tiêu đề",
+  "Chữ dọc vi mô '2025 S/S' (Univers Ex 22 px) xoay 90° sát mép trái ảnh",
+  "Ô môi macro mờ viền (velvet blur) + nhãn 'V01 EXTRA PURE': mã Univers Extended Bold + tên Pretendard SemiBold in hoa, mô tả tiếng Việt Univers Ext Regular bên dưới",
+  "Panel màu trơn theo màu son (texture vệt son góc phải dưới), chữ trắng: mã + tên 2 dòng, đường kẻ trắng mảnh, mô tả '[Tông …]'",
+  "Thẻ phối mùa: 2 môi cạnh nhau, 'Tông màu' nhỏ + 'MÙA XUÂN' Bold in hoa, hai ô vuông màu, mã 'V16.' tô theo màu son + tên Univers Ex",
+  "Chia chất son: MOIST VELVET / SOFT VELVET — ô môi có tab góc phải dưới tô màu son với mã trắng"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Last_Velvet_Tint_Description_VIE_WORKING_FILE_2025_VN_9a2be6",
+   "what": "Trang mô tả 2025 (1000×31383): type, exports, preview — nguồn chính"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Velvet Tint/Description/BBIA_Last_Velvet_Tint_Description_VIE_Short_Ver_04_Velvet_Tint.png",
+   "what": "1:1 MOIST VELVET 12 / SOFT VELVET 20 lips grid, terracotta glitter ground"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Velvet Tint/Description/BBIA_Last_Velvet_Tint_Description_Short_Ver_05_Velvet_Tint.png",
+   "what": "1:1 COLOR CHART 32 colors (scatter warm/cool × light/dark)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Velvet Tint/Description/BBIA_Last_Velvet_Tint_Description_VIE_01_51_LAUNCHING_VELVET_TINT_TONE_fixed.png",
+   "what": "1:1 three model panels 'TÔNG MÀU …' with heart checkboxes"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Velvet Tint/Nukki",
+   "what": "Product + texture cut-outs per shade (no-collection)"
+  },
+  {
+   "file": "research/BBIA/bbia_last_velvet_tint/facts.json",
+   "what": "Shade codes, names, hex, catalog (5g)"
+  },
+  {
+   "file": "research/BBIA/bbia_last_velvet_tint/dossier.md",
+   "what": "v1 type notes (Black / Cafe;in variants)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "2025 page preview (y 40, 6200, 12750)",
+   "use": "nền chính"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5F5F5",
+   "from": "2025 page preview (renewal section y 3700, box y 5500)",
+   "use": "khối phụ, hộp 'Điểm nổi bật phiên bản mới'"
+  },
+  {
+   "role": "nền",
+   "hex": "#F7F7F7",
+   "from": "2025 page preview (Lưu ý y 29750)",
+   "use": "khối lưu ý"
+  },
+  {
+   "role": "chữ",
+   "hex": "#111111",
+   "from": "2025 PSD / The New Velvet, LAST VELVET TINT, body",
+   "use": "mọi chữ chính"
+  },
+  {
+   "role": "chữ",
+   "hex": "#000000",
+   "from": "2025 PSD / 03 룩북 'Loại màu', 'Màu trung tính'; season cards",
+   "use": "nhãn lookbook"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5E5B5A",
+   "from": "2025 PSD / 05 톤 차트 / LINE (Sáng/Tối/ẤM/LẠNH)",
+   "use": "trục color chart"
+  },
+  {
+   "role": "chữ",
+   "hex": "#696969",
+   "from": "2025 PSD / 05 톤 차트 vertical caption",
+   "use": "chữ dọc vi mô"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#BE646D",
+   "from": "2025 preview, accent squares x 837–865 y 68–95",
+   "use": "ô vuông nhấn 1"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C6898E",
+   "from": "2025 preview, accent squares x 880–950",
+   "use": "ô vuông nhấn 2–3"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E47471",
+   "from": "2025 PSD / 04 MIX 'V16.'",
+   "use": "mã màu tô theo son (ví dụ V16)"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D96457",
+   "from": "2025 PSD / 04 MIX 'V17.'",
+   "use": "ví dụ V17"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#EC7C82",
+   "from": "2025 PSD / 04 MIX 'V40.'",
+   "use": "ví dụ V40"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#DD6A86",
+   "from": "2025 PSD / 04 MIX 'V41.'",
+   "use": "ví dụ V41"
+  },
+  {
+   "role": "nền",
+   "hex": "#B47666",
+   "from": "Short_Ver_04 PNG (x 5–30 y 500)",
+   "use": "nền glitter đất nung của bản 1:1 grid"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#804C3B",
+   "from": "Short_Ver_04 PNG ('MOIST VELVET')",
+   "use": "tiêu đề nhóm chất trên thẻ trắng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#BD7C6C",
+   "from": "Short_Ver_04 PNG ('Nhung ẩm mịn')",
+   "use": "mô tả nhóm chất"
+  }
+ ],
+ "gradients": [],
+ "typography": [
+  {
+   "role": "Tiêu đề hero (chữ Latin)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold (or lettering the_new_velvet_black)",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "none; top-left, 46 px from the left edge",
+   "sample": "The New Velvet",
+   "from": "2025 PSD / 01 인트로 / 'The New Velvet' (60 px @1000)"
+  },
+  {
+   "role": "Dòng phụ hero",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#111111",
+   "effects": "directly under the hero title",
+   "sample": "The Most Iconic Velvet Tint",
+   "from": "2025 PSD / 01 인트로 (30 px @1000)"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#111111",
+   "effects": "' | ' divider with spaces; ~70 px under the subline",
+   "sample": "Moist Velvet | Soft Velvet | 5g",
+   "from": "2025 PSD / 01 인트로 '28 màu sắc | 5g' (30 px @1000)"
+  },
+  {
+   "role": "Thẻ tag siêu nhỏ xoay dọc",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "rotated -90°, at the left image edge",
+   "sample": "2025 S/S",
+   "from": "2025 PSD / 01 인트로 '2025 S/S' (20 px @1000)"
+  },
+  {
+   "role": "Tên dòng sản phẩm",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold (or lettering last_velvet_tint_black)",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "centred",
+   "sample": "LAST VELVET TINT",
+   "from": "2025 PSD / 01 인트로 'LAST VELVET TINT' (60 px @1000)"
+  },
+  {
+   "role": "Tiêu đề chính của mục (tiếng Việt)",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#111111",
+   "effects": "centred; 2 lines allowed",
+   "sample": "Mix & Match\nSắc Màu Cá Tính",
+   "from": "2025 PSD / 03 룩북, 04 MIX (60 px @1000)"
+  },
+  {
+   "role": "nhãn điểm nổi bật",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "centred above the point headline",
+   "sample": "Điểm nổi bật 01",
+   "from": "2025 PSD / 05 톤 차트, 07 포인트 (50 px @1000)"
+  },
+  {
+   "role": "Tiêu đề điểm nổi bật",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -25,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "centred, 2–3 lines",
+   "sample": "Kết cấu velvet cải tiến\nnhẹ tênh",
+   "from": "2025 PSD / 05 톤 차트 (60 px @1000, leading 80)"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Regular / Medium",
+   "font_kit": "Be Vietnam Pro Regular / Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -25,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#111111",
+   "effects": "Medium 49 px for section intros; Regular 43 px under point headlines",
+   "sample": "Lớp son mịn như nhung, cảm giác nhẹ môi",
+   "from": "2025 PSD (Regular 40 / Medium 45 px @1000)"
+  },
+  {
+   "role": "Nhãn lookbook",
+   "font_original": "SVN-UniversExtended-Regular + Bold",
+   "font_kit": "SVN-Univers Extended Regular / Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf; fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "'Loại màu:' Regular 22 px above, value Bold 38 px caps",
+   "sample": "Loại màu:\nMÀU TRUNG TÍNH",
+   "from": "2025 PSD / 03 룩북 / warm (20 / 35 px @1000)"
+  },
+  {
+   "role": "Ô chọn tông màu",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": -10,
+   "leading": 2.6,
+   "case": "sentence",
+   "color": "#111111",
+   "effects": "3×3 grid; 12 px square before each word, filled #111111 when active, 1 px outline when not",
+   "sample": "Lạnh  Trung tính  Ấm",
+   "from": "2025 PSD / 03 룩북 / 차트 (18.7 px @1000)"
+  },
+  {
+   "role": "Bảng thông tin màu (trên nền màu)",
+   "font_original": "UniversLTStd-BoldEx + Pretendard-Medium",
+   "font_kit": "SVN-Univers Extended Bold / Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": -20,
+   "leading": 1.25,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "code 38 px + name 43 px, then a 1 px white rule, then '[Tông …]' 38 px Medium",
+   "sample": "V40\nSummer Rose",
+   "from": "2025 PSD / 03 룩북 panels (35 / 40 / 35 px @1000)"
+  },
+  {
+   "role": "Thẻ mùa / tông màu theo mùa",
+   "font_original": "UniversLTStd-BoldEx / UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Bold / Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": -20,
+   "leading": 1.48,
+   "case": "title",
+   "color": "#000000",
+   "effects": "'Tông màu' 19 px + 'MÙA XUÂN' Bold 38 px caps; code 'V16.' Bold 26 px in the shade colour, name Regular 26 px black",
+   "sample": "V16. More Graceful",
+   "from": "2025 PSD / 04 MIX / tt (18 / 35 / 24 px @1000)"
+  },
+  {
+   "role": "Tiêu đề COLOR CHART",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "count in an outlined box under it (Univers Ex 32 px, 1 px #111111 border 250×55)",
+   "sample": "COLOR CHART",
+   "from": "2025 PSD / 05 톤 차트 (60 / 30 px @1000)"
+  },
+  {
+   "role": "Nhãn chấm trên biểu đồ",
+   "font_original": "UniversLTStd-BoldEx + Pretendard-Light",
+   "font_kit": "SVN-Univers Extended Bold / Be Vietnam Pro Light",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 19,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "code Bold 17 px, name Light 19 px stacked, beside a shade dot",
+   "sample": "V01\nEXTRA\nPURE",
+   "from": "2025 PSD / 05 톤 차트 / COLOR (16 / 18 px @1000)"
+  },
+  {
+   "role": "Nhãn lưới màu",
+   "font_original": "UniversLTStd-BoldEx + Pretendard-SemiBold",
+   "font_kit": "SVN-Univers Extended Bold / Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -25,
+   "leading": 1.05,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "description below in SVN-Univers Extended Regular 24 px sentence case",
+   "sample": "V01 EXTRA PURE",
+   "from": "2025 PSD / 06 컬러 차트 (35 / 35 / 22 px @1000)"
+  },
+  {
+   "role": "Mã màu (trực tiếp trên swatch)",
+   "font_original": "UniversLTStd-BoldEx + Pretendard-Regular",
+   "font_kit": "SVN-Univers Extended Bold / Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": -25,
+   "leading": 1.45,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "white on the arm swatch / tab",
+   "sample": "V01\nExtra Pure",
+   "from": "2025 PSD / 07 포인트 / 03 (22 px @1000)"
+  },
+  {
+   "role": "Tiêu đề nhóm chất sản phẩm (1:1)",
+   "font_original": "unknown (flattened PNG; Univers Extended Bold-like)",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#804C3B",
+   "effects": "'(12 MÀU)' 16 px after it; right side 'Nhung ẩm mịn' Bold 15 px #BD7C6C + one line description",
+   "sample": "MOIST VELVET",
+   "from": "Short_Ver_04 PNG (measured, cap ≈ 22 px @1000)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "the_new_velvet_black",
+   "text": "The New Velvet",
+   "desc": "Tiêu đề chính của bản làm mới 2025, chữ hoa grotesque giãn rộng, màu đen.",
+   "asset": "assets/lvt__lettering__the_new_velvet_black.webp",
+   "variants": [],
+   "font_original": "UniversLTStd-BoldEx 60 px, tracking -20",
+   "recipe": "SVN-Univers Extended Bold 65 px viết hoa, tracking -20, #111111 (file PNG chỉ rộng 622 px — cần dựng lại bằng font trên 700 px).",
+   "ai_prompt": "Wide extended grotesque all-caps 'THE NEW VELVET', solid black, tight tracking, transparent background",
+   "when": "Hero / trang mở đầu của dòng sản phẩm",
+   "dont": [
+    "Không đổ màu nền bên trong.",
+    "Không xếp chồng thành nhiều dòng"
+   ],
+   "svg": "assets/lvt__lettering__the_new_velvet_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#111111), 6 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  },
+  {
+   "id": "last_velvet_tint_black",
+   "text": "LAST VELVET TINT",
+   "desc": "Tên dòng sản phẩm bằng chữ hoa giãn rộng, màu đen.",
+   "asset": "assets/lvt__lettering__last_velvet_tint_black.webp",
+   "variants": [],
+   "font_original": "UniversLTStd-BoldEx 60 px, tracking -20",
+   "recipe": "SVN-Univers Extended Bold 65 px viết hoa, tracking -20, #111111.",
+   "ai_prompt": "Extended grotesque all caps 'LAST VELVET TINT', black, transparent background",
+   "when": "Mục sản phẩm / ảnh packshot.",
+   "dont": [
+    "Không dùng tiêu đề lvlt bản tuýp đen tại đây"
+   ],
+   "svg": "assets/lvt__lettering__last_velvet_tint_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#111111), 6 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  },
+  {
+   "id": "mix_match_sac_mau_ca_tinh_black",
+   "text": "Mix & Match Sắc Màu Cá Tính",
+   "desc": "Tiêu đề section 2 dòng kiểu extended bold, viết hoa chữ cái đầu mỗi từ, màu đen.",
+   "asset": "assets/lvt__lettering__mix_match_sac_mau_ca_tinh_black.webp",
+   "variants": [],
+   "font_original": "SVN-UniversExtended-Bold 60 px",
+   "recipe": "SVN-Univers Extended Bold 65 px, tracking -20, căn giữa, 2 dòng.",
+   "ai_prompt": "Two-line extended bold headline 'Mix & Match / Sắc Màu Cá Tính', black, centred",
+   "when": "Trang gợi ý phối màu theo mùa / tone da.",
+   "dont": [],
+   "svg": "assets/lvt__lettering__mix_match_sac_mau_ca_tinh_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#111111), 19 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "accent_squares",
+   "name": "Ba ô vuông nhấn",
+   "type": "badge",
+   "asset": "assets/lvt__element__spec_accent_squares.webp",
+   "desc": "Hàng ba ô vuông đặc nhỏ mang màu son ở góc trên-phải, căn thẳng hàng với tiêu đề chính.",
+   "spec": "@1080: mỗi ô 30×30 px, cách nhau 16 px; màu nền #BE646D, #C6898E, #C6898E (hoặc 3 mã màu hiển thị); tọa độ y ngang đỉnh chữ in hoa của tiêu đề chính",
+   "when": "Ảnh hero / ảnh bìa",
+   "placement": "cách lề phải 56 px",
+   "from": "2025 preview x 837–950 y 68–95 @1000",
+   "svg": "assets/lvt__element__spec_accent_squares.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "vertical_tag",
+   "name": "Thẻ micro dọc",
+   "type": "label",
+   "asset": "assets/lvt__element__spec_vertical_tag.webp",
+   "desc": "Dòng chữ nhỏ Univers Ex xoay 90° dọc mép ảnh ('2025 S/S', 'LAST VELVET TINT / 5g').",
+   "spec": "@1080: 22 px, màu #111111 trên nền trắng hoặc #696969 trên ảnh; xoay -90°, cách mép trái 54 px",
+   "when": "Ảnh bìa editorial",
+   "placement": "Mép trái, giữa theo chiều cao",
+   "from": "2025 PSD / 01 인트로 '2025 S/S'; 05 톤 차트 caption",
+   "svg": "assets/lvt__element__spec_vertical_tag.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "card_lips",
+   "name": "Thẻ ảnh môi kèm nhãn",
+   "type": "card",
+   "asset": "assets/lvt__element__card_lips_v01_extra_pure.webp",
+   "desc": "Ảnh cận môi nhung (440×300 @1000) có nhãn 'V01 EXTRA PURE' gắn sẵn bên dưới. Danh sách file card_lips_<code>_<slug>: v01, v02, v03, v04, v11, v12, v13, v14, v16, v17, v18 (bỏ v05 vì nhãn gốc ghi 'EXTRA CUTE').",
+   "spec": "@1080: mỗi thẻ 475×384 px, xếp 2 cột cách nhau 17 px; thêm phần mô tả tiếng Việt (desc_vn) bên dưới bằng font SVN-Univers Extended Regular 24 px",
+   "when": "Lưới màu, bài đăng swatch",
+   "placement": "Lưới 2 cột",
+   "from": "2025 PSD / 06 컬러 차트 groups 107–156",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "panel_tone",
+   "name": "Bảng màu sắc shade",
+   "type": "panel",
+   "asset": "assets/lvt__element__panel_tone_v40_summer_rose.webp",
+   "desc": "Bảng phẳng cùng màu shade có vệt son ở góc; mã + tên màu trắng, đường kẻ trắng mảnh, mô tả '[Tông …]'. File: panel_tone_v40_summer_rose, panel_tone_v41_summer_berry, panel_tone_wide_v03_extra_red (900×360).",
+   "spec": "@1080: 487×508 px (nửa chiều ngang) hoặc 972×389 (bản rộng); chữ lùi vào 47 px; đường kẻ ngang tại 55% chiều cao, 1 px rgba(255,255,255,.6)",
+   "when": "Trang lookbook đặt cạnh ảnh người mẫu",
+   "placement": "Dưới ảnh người mẫu, hai khung đặt cạnh nhau có nút tròn '+' đen ở giữa",
+   "from": "2025 PSD / 03 룩북 groups 033, 037, 045",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "plus_disc",
+   "name": "Hình tròn dấu '+' nối",
+   "type": "badge",
+   "asset": "assets/lvt__element__spec_plus_disc.webp",
+   "desc": "Đĩa tròn đen nhỏ có dấu '+' trắng, dùng để nối hai ô màu hoặc cặp màu phối.",
+   "spec": "@1080: hình tròn 24 px màu #111111, dấu '+' Be Vietnam Pro Regular 22 px màu trắng",
+   "when": "Giữa các khung ghép đôi",
+   "placement": "trên đường nối, mép trên",
+   "from": "2025 PSD / 03 룩북 '+ 복사' (Pretendard 40 px white)",
+   "svg": "assets/lvt__element__spec_plus_disc.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "card_season",
+   "name": "Thẻ phối màu theo mùa",
+   "type": "card",
+   "asset": "assets/lvt__element__card_season_spring_v16_v17.webp",
+   "desc": "Ảnh môi hai màu + chữ 'Tông màu / MÙA XUÂN' + hai ô vuông màu nhấn + hai mã màu kèm tên đồng màu. File: card_season_spring_v16_v17, card_season_summer_v40_v41 (các thẻ thu/đông dùng tông MLBB → ed_mlbb).",
+   "spec": "@1080: 475×608 px; mã màu dùng đúng màu của từng sắc độ (vd: #E47471, #D96457)",
+   "when": "Gợi ý mix & match / chọn tông màu",
+   "placement": "2×2 grid",
+   "from": "2025 PSD / 04 MIX groups 052, 056",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "tone_checkbox_grid",
+   "name": "Lưới ô chọn tông",
+   "type": "chart",
+   "asset": "assets/lvt__element__spec_tone_checkbox_grid.webp",
+   "desc": "Lưới 3×3 ô vuông nhỏ kèm nhãn: Lạnh / Trung tính / Ấm, Nhạt / Trung tính / Đậm, Nhẹ nhàng / Êm dịu / Rực rỡ; các giá trị của màu được tô đen.",
+   "spec": "@1080: 375×128 px; các cột tại mốc 0 / 135 / 278 px; chiều cao hàng 52 px; ô vuông 12 px; đường kẻ phân cách 1 px #111111 dưới hàng 1–2",
+   "when": "Tiêu đề khung lookbook",
+   "placement": "Góc trên bên phải khối lookbook, đối diện 'Loại màu:'",
+   "from": "2025 PSD / 03 룩북 / 차트 (export 019)",
+   "svg": "assets/lvt__element__spec_tone_checkbox_grid.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "lips_tile_corner_tab",
+   "name": "Ô ảnh môi kèm tab mã màu",
+   "type": "card",
+   "asset": "assets/lvt__element__spec_lips_tile_corner_tab.webp",
+   "desc": "Ô ảnh môi nhỏ đặt trên thẻ trắng; góc dưới bên phải có tab góc vuông theo màu shade hiển thị mã màu trắng.",
+   "spec": "@1080: ô màu 136×92 px, khoảng cách 6 px; thẻ tab 40×20 px, mã màu SVN-Univers Extended Bold 13 px màu trắng; thẻ nền trắng đệm 40 px đặt trên nền nhũ #B47666",
+   "when": "Lưới toàn bộ bảng màu (MOIST / SOFT)",
+   "placement": "6 mục mỗi hàng",
+   "from": "Short_Ver_04 PNG (measured)",
+   "svg": "assets/lvt__element__spec_lips_tile_corner_tab.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "color_chart_scatter",
+   "name": "Biểu đồ warm/cool × light/dark",
+   "type": "chart",
+   "asset": "assets/lvt__element__spec_color_chart_scatter.webp",
+   "desc": "Trục chữ thập (Sáng / Tối, ẤM / LẠNH) kèm chấm màu shade và nhãn mã + tên xếp chồng 2 dòng.",
+   "spec": "@1080: 950×1006 px; trục 1 px #5E5B5A, nhãn Pretendard 20 px; chấm 26 px theo mã hex của màu; vị trí theo mẫu color_chart_scatter (gồm cả màu edition — bỏ V47–V51, V55–V56 cho bản core)",
+   "when": "Trang COLOR CHART",
+   "placement": "Toàn chiều rộng dưới 'COLOR CHART'",
+   "from": "2025 PSD / 05 톤 차트 / LINE + COLOR (exports 074–104)",
+   "svg": "assets/lvt__element__spec_color_chart_scatter.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "texture_smear",
+   "name": "Vệt tán kết cấu",
+   "type": "texture",
+   "asset": "assets/lvt__product__v03_extra_red_texture.webp",
+   "desc": "Ảnh tách nền (Nukki) vệt chất liệu theo từng shade (lvt__product__<code>_<slug>_texture.png) cho 18 shade; không có cho V01, V02, V12, V14, V23, V24, V25.",
+   "spec": "@1080: rộng 300–420 px, xoay ±10°, đặt phía sau hoặc bên cạnh thân sản phẩm",
+   "when": "Ảnh sản phẩm, hàng swatch",
+   "placement": "Phía sau chai, góc dưới-phải",
+   "from": "SSD Nukki *_texture_*.png",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_color_chart",
+   "name": "Bản đồ sắc độ 4 góc (LAST VELVET TINT)",
+   "type": "chart",
+   "asset": "assets/lvt__element__kit_color_chart.webp",
+   "svg": "assets/lvt__element__kit_color_chart.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục 0.8 px SÁNG/TỐI/ẤM/LẠNH kèm viên màu 45° kế thừa trực tiếp từ Color Chart BBIA HQ.",
+   "spec": "Nền trắng sạch thoáng, không thừa đường kẻ.",
+   "when": "Trang so sánh màu sắc giúp khách chọn đúng sắc độ phù hợp tông da",
+   "placement": "Chính giữa ảnh 4:5 hoặc 1:1 ở lớp L2"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (LAST VELVET TINT)",
+   "type": "bar",
+   "asset": "assets/lvt__element__kit_shade_index_bar.webp",
+   "svg": "assets/lvt__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45° chuẩn BBIA.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chú thích mã màu trên bài swatch môi hoặc ảnh SKU",
+   "placement": "Dưới chân ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_editorial",
+   "name": "Cover editorial",
+   "format": "4x5",
+   "ref": "refs/lvt__ref__hero_new_velvet.webp",
+   "zones": [
+    {
+     "name": "Tiêu đề hero",
+     "x": 0.0444,
+     "y": 0.0375,
+     "w": 0.6222,
+     "h": 0.025,
+     "px": [
+      48,
+      72,
+      672,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "THE NEW VELVET"
+    },
+    {
+     "name": "Dòng phụ + thông số",
+     "x": 0.0444,
+     "y": 0.0792,
+     "w": 0.4333,
+     "h": 0.0708,
+     "px": [
+      48,
+      152,
+      468,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "The Most Iconic Velvet Tint / dòng thông số"
+    },
+    {
+     "name": "Ô vuông nhấn",
+     "x": 0.8222,
+     "y": 0.0375,
+     "w": 0.1259,
+     "h": 0.0167,
+     "px": [
+      888,
+      72,
+      136,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "3 squares"
+    },
+    {
+     "name": "Nhãn dọc",
+     "x": 0.0444,
+     "y": 0.3917,
+     "w": 0.0296,
+     "h": 0.0583,
+     "px": [
+      48,
+      752,
+      32,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "2025 S/S",
+     "layer_note": "L4 đặt trên: model / product (L0)"
+    },
+    {
+     "name": "Người mẫu / Sản phẩm",
+     "x": 0.0,
+     "y": 0.1583,
+     "w": 1.0,
+     "h": 0.8417,
+     "px": [
+      0,
+      304,
+      1080,
+      1616
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh người mẫu hoặc lọ sản phẩm kèm chất kem"
+    }
+   ],
+   "rules": [
+    "Tỷ lệ tính theo phần hero 1000×1745",
+    "Chữ luôn ở góc trên-trái trên nền trắng; ảnh lấp đầy phần còn lại"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    917,
+    1600
+   ]
+  },
+  {
+   "id": "shade_grid_2col",
+   "name": "Lưới bảng màu",
+   "format": "custom",
+   "ref": "refs/lvt__ref__shade_grid.webp",
+   "zones": [
+    {
+     "name": "thẻ trái",
+     "x": 0.0444,
+     "y": 0.0111,
+     "w": 0.4444,
+     "h": 0.9667,
+     "px": [
+      48,
+      16,
+      480,
+      1392
+     ],
+     "grid_cols": "col 1–6",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cột trái gồm 3 thẻ màu (V01, V03, V05)"
+    },
+    {
+     "name": "thẻ phải",
+     "x": 0.5111,
+     "y": 0.0111,
+     "w": 0.4444,
+     "h": 0.9667,
+     "px": [
+      552,
+      16,
+      480,
+      1392
+     ],
+     "grid_cols": "col 7–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cột bên phải gồm 3 thẻ màu (V02, V04, V11)"
+    }
+   ],
+   "rules": [
+    "Các hàng lặp lại mỗi 455 px (theo khổ chuẩn 1000 px)",
+    "Mã màu sắp xếp theo thứ tự tăng dần"
+   ],
+   "target_format": "custom",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1345
+   ]
+  },
+  {
+   "id": "lookbook_tone",
+   "name": "Lookbook kèm các khung sắc độ",
+   "format": "custom",
+   "ref": "refs/lvt__ref__lookbook_tone_panel.webp",
+   "zones": [
+    {
+     "name": "nhãn",
+     "x": 0.102,
+     "y": 0.0282,
+     "w": 0.39,
+     "h": 0.0605,
+     "px": [
+      102,
+      56,
+      390,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Loại màu: / MÀU …",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "Ô đánh dấu (Checkbox)",
+     "x": 0.57,
+     "y": 0.0282,
+     "w": 0.328,
+     "h": 0.0605,
+     "px": [
+      570,
+      56,
+      328,
+      120
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tone_checkbox_grid",
+     "layer_note": "L3 đặt trên: photo (L0)"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.04,
+     "y": 0.0,
+     "w": 0.92,
+     "h": 0.7581,
+     "px": [
+      40,
+      0,
+      920,
+      1504
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh người mẫu kèm ảnh phụ cận môi"
+    },
+    {
+     "name": "các khung bảng (panel)",
+     "x": 0.04,
+     "y": 0.7581,
+     "w": 0.92,
+     "h": 0.2419,
+     "px": [
+      40,
+      1504,
+      920,
+      480
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "2 × panel_tone + plus_disc"
+    }
+   ],
+   "rules": [
+    "Mỗi tông màu (warm / cool / deep) xếp thành một khối riêng"
+   ],
+   "target_format": "custom",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1984
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1944
+    ]
+   },
+   "ref_size": [
+    808,
+    1600
+   ]
+  },
+  {
+   "id": "grid_moist_soft_1x1",
+   "name": "Lưới vuông MOIST / SOFT",
+   "format": "1x1",
+   "ref": "refs/lvt__ref__grid_moist_soft_1x1.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.0444,
+     "y": 0.0519,
+     "w": 0.1333,
+     "h": 0.0519,
+     "px": [
+      48,
+      56,
+      144,
+      56
+     ],
+     "grid_cols": "col 1–2",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA hình bầu dục màu trắng"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.2778,
+     "y": 0.0444,
+     "w": 0.6778,
+     "h": 0.1111,
+     "px": [
+      300,
+      48,
+      732,
+      120
+     ],
+     "grid_cols": "col 4–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'LAST VELVET TINT' + '32 SẮC SON TÔN MỌI TÔNG DA'"
+    },
+    {
+     "name": "Thẻ cấp ẩm",
+     "x": 0.0667,
+     "y": 0.1852,
+     "w": 0.8889,
+     "h": 0.2815,
+     "px": [
+      72,
+      200,
+      960,
+      304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Thẻ trắng chứa lưới 6x2 swatch môi MOIST VELVET"
+    },
+    {
+     "name": "Thẻ bo mềm",
+     "x": 0.0667,
+     "y": 0.5037,
+     "w": 0.8889,
+     "h": 0.4519,
+     "px": [
+      72,
+      544,
+      960,
+      488
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Thẻ trắng chứa lưới 6x4 swatch môi SOFT VELVET"
+    }
+   ],
+   "rules": [
+    "Thẻ trắng bo góc (radius 6) đặt trên nền nhũ #B47666"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai thủy tinh vuông trong suốt, nắp trụ bạc, logo BBIA trắng ở đáy; đặt đứng 1–5 chai, thường kèm vệt chất kem/son",
+  "model": "Mẫu Hàn tóc bob đen mái bằng, nền da sạch, môi nhung lì; ánh sáng studio hoặc tự nhiên dịu (chưa trích xuất được ảnh — smart object xuất ra bị trống; xem ảnh tham chiếu).",
+  "background": "trắng / #F5F5F5; hoặc nhũ terracotta cho lưới 1:1",
+  "light": "Ánh sáng studio dịu đều, không dùng gel màu",
+  "props": "Không có (đạo cụ Cafe;in thuộc về og_cafe_in)"
+ },
+ "copy_voice": "Ngắn, mô tả chất son và tông màu ('Chất son nhung mịn, nhẹ môi', 'Hồng sữa thanh thuần'); tiêu đề Latin tiếng Anh, thân bài tiếng Việt; tránh claim 'số 1', 'bán chạy nhất', 'phù hợp mọi tone da'.",
+ "do": [
+  "Giữ nền trắng và chữ đen, để màu son tự tạo màu",
+  "Ghi mã + tên đúng facts (V05 = Extra Force)",
+  "Gắn nhãn chất son (Moist / Soft) khi trình bày cả bảng màu",
+  "Dùng ô môi macro mờ viền và texture smear đúng màu"
+ ],
+ "dont": [
+  "Không dùng các câu claim của trang gốc: 'dòng son tint số 1', 'bán chạy nhất với hơn 10 triệu…', 'phù hợp mọi tone da'",
+  "Không trộn màu MLBB (V47–V51) hay Cafe;in (V55–V56) vào bộ core",
+  "Không dùng tuýp đen Last Velvet Lip Tint (line lvlt) cho line này",
+  "Không đổi màu chữ chính sang màu brand đỏ"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lvt__ref__hero_new_velvet.webp",
+   "shows": "Trang bìa 2025: THE NEW VELVET, dòng phụ, thông số, ô vuông nhấn, 2025 S/S, người mẫu"
+  },
+  {
+   "file": "refs/lvt__ref__title_product_model.webp",
+   "shows": "Mục LAST VELVET TINT: ảnh cận thân son + người mẫu"
+  },
+  {
+   "file": "refs/lvt__ref__renewal_highlights.webp",
+   "shows": "'Hoàn thiện - Làm mới' bottle line-up + '(2025)' highlights box"
+  },
+  {
+   "file": "refs/lvt__ref__lookbook_tone_panel.webp",
+   "shows": "lookbook block: Loại màu + checkbox grid + model + V40/V41 panels"
+  },
+  {
+   "file": "refs/lvt__ref__mix_match_seasons.webp",
+   "shows": "Thẻ phối màu Mix & Match theo mùa dạng lưới 2×2"
+  },
+  {
+   "file": "refs/lvt__ref__color_chart_scatter.webp",
+   "shows": "Điểm nổi bật 01 + COLOR CHART scatter"
+  },
+  {
+   "file": "refs/lvt__ref__shade_grid.webp",
+   "shows": "Lưới ảnh môi V01–V11 kèm nhãn màu và mô tả tiếng Việt"
+  },
+  {
+   "file": "refs/lvt__ref__texture_swatch_moist_soft.webp",
+   "shows": "Swatch trên tay: Son nhung dưỡng ẩm (12) / Son nhung lì nhẹ (16) kèm mã màu trắng"
+  },
+  {
+   "file": "refs/lvt__ref__notice_footer.webp",
+   "shows": "Khối Lưu Ý + footer BBIA nền đen kèm ảnh người mẫu"
+  },
+  {
+   "file": "refs/lvt__ref__grid_moist_soft_1x1.webp",
+   "shows": "Lưới MOIST / SOFT VELVET 1:1 trên nền nhũ đất nung"
+  },
+  {
+   "file": "refs/lvt__ref__tone_models_1x1.webp",
+   "shows": "Ảnh 1:1 gồm 3 bảng tông màu kèm ô tick trái tim (MLBB + các màu chủ lực)"
+  },
+  {
+   "file": "refs/lvt__ref__color_chart_1x1.webp",
+   "shows": "COLOR CHART 1:1 gồm 32 màu (logo BBIA hình bầu dục góc trên trái)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "typography hero title",
+    "hero subline",
+    "spec line",
+    "element accent_squares",
+    "element vertical_tag",
+    "products V03, V40, V18 + texture smears",
+    "lettering last_velvet_tint_black",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "line title",
+    "Moist Velvet sub",
+    "products V01, V02, V04 (group 690 px)",
+    "shade label + desc_vn",
+    "texture smears band",
+    "element accent_squares",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "V05: facts 'Extra Force' nhưng color chart và lưới màu 2025 ghi 'EXTRA CUTE' — tên nào đúng?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Trang 2025 ghi '28 màu', Short_Ver_04 '32 sắc' (12 Moist + 20 Soft), facts core 25 — dùng con số nào trên thiết kế mới?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "V53 Summer Mellow / V54 Summer Blush không có trên trang 2025 (chưa có mô tả VN, ô môi, panel) — cần ảnh nguồn",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Chưa có texture Nukki cho V01, V02, V12, V14, V23, V24, V25",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Ảnh người mẫu chỉ có trong smart object (export rỗng) — có được dùng ảnh model 2025 cho KV mới không?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Tên tiếng Hàn của line không có trong nguồn đã đọc",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Last Velvet Tint): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Nền trắng #FFFFFF (khối phụ #F5F5F5), chữ đen #111111 Univers Extended Bold in hoa tracking -20 — không có màu.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #D96457 với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Last Velvet Tint): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Last Velvet Tint): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Last Velvet Tint): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

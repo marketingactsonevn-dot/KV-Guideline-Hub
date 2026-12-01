@@ -1,0 +1,1490 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "cmpc",
+ "name": "hince Cover Master Pink Cushion",
+ "catalog": "hince/hince_cover_master_pink_cushion",
+ "product_type": "cushion foundation",
+ "use_when": "Thiết kế ảnh/video cho hince Cover Master Pink Cushion bản core (vỏ hồng trơn, 5 màu 15–23); bản 26' Chill Voyage (vỏ hồng watery + sticker vỏ sò) và Odd Spring (vỏ hoa chấm bi) không dùng unit này.",
+ "aliases": [
+  "Cover Master Pink Cushion",
+  "hince Cover Master Pink Cushion",
+  "Cover Master",
+  "COVER MASTER",
+  "Pink Cushion",
+  "pink cushion hince",
+  "cushion hồng hince",
+  "phấn nước hince hồng",
+  "phấn nước Cover Master",
+  "cushion Cover Master",
+  "cover master cushion",
+  "covermaster",
+  "cover-master",
+  "커버 마스터 핑크 쿠션",
+  "핑크쿠션",
+  "cmpc",
+  "15",
+  "15 Fair",
+  "Fair",
+  "17",
+  "17 Light",
+  "Light",
+  "21",
+  "21 Pure Ivory",
+  "Pure Ivory",
+  "21 Ivory",
+  "22",
+  "22 Natural",
+  "Natural",
+  "23",
+  "23 Beige",
+  "Beige",
+  "#UltimateCoverage",
+  "#HybridCushion",
+  "#StayPutCover",
+  "#TapTapCover",
+  "#SilkyLightColor",
+  "#PetalPuff",
+  "Cushion lai"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "15",
+   "name": "Fair",
+   "hex": "#EED4BD",
+   "hex_from": "research/hince/hince_cover_master_pink_cushion/facts.json (catalog)"
+  },
+  {
+   "code": "17",
+   "name": "Light",
+   "hex": "#F1D0B1",
+   "hex_from": "research/hince/hince_cover_master_pink_cushion/facts.json (catalog)"
+  },
+  {
+   "code": "21",
+   "name": "Pure Ivory",
+   "hex": "#ECC6A1",
+   "hex_from": "research/hince/hince_cover_master_pink_cushion/facts.json (catalog)"
+  },
+  {
+   "code": "22",
+   "name": "Natural",
+   "hex": "#E8C4A0",
+   "hex_from": "research/hince/hince_cover_master_pink_cushion/facts.json (catalog)"
+  },
+  {
+   "code": "23",
+   "name": "Beige",
+   "hex": "#D6B290",
+   "hex_from": "research/hince/hince_cover_master_pink_cushion/facts.json (catalog)"
+  }
+ ],
+ "shades_note": "The core Description (Artboard 6 'Bảng màu', 15 FAIR → 23 BEIGE) and HINCE_PRODUCT_INFO.tsv list all 5 shades as core; facts.json tags 17/21/22/23 as 26' Chill Voyage because the same 4 shades were re-released in the Chill Voyage pack. Core packaging is identical for every shade (shade printed only on the base label), so product cut-outs are '00' (all shades). Shade code is written '15' + name ('15 FAIR' list, '17 / Light' on SKU).",
+ "story": "Cover Master Pink Cushion là cushion che phủ cao của hince với hiệu ứng Silky Glow: tập trung vào yếu tố cốt lõi của cushion là độ che phủ, nhưng lớp nền vẫn căng mịn như lụa. Ngôn ngữ thiết kế là chữ COVER MASTER serif hẹp màu hồng đậm, nền hồng phấn mượt như lụa, vỏ cushion hồng trơn chụp xếp chồng nghiêng, số thứ tự 01–04 italic mảnh và hashtag tiếng Anh (#UltimateCoverage, #HybridCushion…).",
+ "mood_keywords": [
+  "hồng mượt như lụa",
+  "hồng phấn mờ",
+  "Hoàn hảo không tì vết",
+  "chỉn chu, tinh tế",
+  "Ánh sáng studio dịu nhẹ",
+  "bố cục hộp phấn xếp chồng",
+  "serif tạp chí"
+ ],
+ "signature": [
+  "Chữ nghệ thuật COVER MASTER (PNG gốc): serif cổ điển bản hẹp in hoa với mép mực hơi nhám, xếp 2 dòng hoặc 1 dòng, tùy chọn thêm 'Pink Cushion' nghiêng bên dưới; dùng màu hồng #E06474 trên nền hồng nhạt, màu trắng trên nền hồng trung tính hoặc ảnh.",
+  "Nền hồng phấn mượt: #EAC0C4 ở phía trên chuyển mờ xuống #FAF6F5 (hero trang Description) hoặc ảnh gradient lụa chải (teaser IG); toàn trang giữ tông hồng/trắng dịu, không bão hòa.",
+  "Hộp phấn nén hồng lì trơn (logo hince dập nổi/chìm trên nắp, chữ 'H' dập trên bông phấn) chụp bay lơ lửng, đặt nghiêng và xếp chồng 2–4 hộp.",
+  "Tiêu đề điểm nhấn: số nghiêng mảnh 01–04 (PNG gốc) + dòng chữ nhỏ NotoSans + '#Hashtag' in đậm cỡ lớn, đặt trên khung #EDDFDE bo tròn lớn một góc trên bên phải cùng đường kẻ dưới 3 px #DE5D6A",
+  "Accent words in Constantia Italic #DF5E6D (labels above body, inside thin oval outline pills like 'Bảng màu'), all other copy Noto Sans #363636",
+  "Thanh pill bo tròn màu hồng phấn #F9CDD1 nhấn đậm 1–2 cụm từ khóa, kèm tab 'MỚI' đặc màu #E76776.",
+  "Vệt kem nền: năm vệt kem nền xòe chéo hình quạt với tên shade viết bằng font Constantia trắng trên từng vệt ('15 Fair' … '23 Beige')."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3",
+   "what": "Long Description VN, 7 artboards 1000 wide (Korean pages flattened as JPG smart objects + VN text layers): all VN type roles (fonts, sizes, colours, tracking), page rhythm; crops for numerals, pills, smears from the matching Artboard PNGs"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Cover Master Pink Cushion/Description/hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_Artboard_1.png … _7.png",
+   "what": "full-resolution pages used for crops, colour samples and layout zones"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Cover Master Pink Cushion/Concept Shot/hince_Cover_Master_Pink_Cushion_Concept_Product_Typo_*.png",
+   "what": "official COVER MASTER lettering PNGs: H/V, with or without 'Pink Cushion', pink (P) and white (W)"
+  },
+  {
+   "file": "research/_psd/hince/hince_Cover_Master_Pink_Cushion_SKU_800x800_aed96f",
+   "what": "SKU shade image system (groups 15페어…23베이지): shade code Constantia 32 px + name Constantia-Bold 32 px white over the left product panel"
+  },
+  {
+   "file": "research/_psd/hince/Eri_A_nh_Chi_nh_Video_250720_IG_feed_Eri_A_nh_Chi_nh_Video_A_nh_Chi_nh_7c6783",
+   "what": "VN IG feed 9:16 + 4:5 (250720): vertical COVER MASTER smart object '아트웍 94' at x 71, y 358–674 on 1080×1920, stacked compact photo on pink"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Cover Master Pink Cushion/Extra/hince_Cover_Master_Pink_Cushion_Extra_250709_IG_feed_Curmaping_Teasing_Grid_250709_IG_feed_1.jpg / _2.jpg",
+   "what": "IG teaser 4:5: silk pink gradient alone, and the same with centred pink COVER MASTER"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Cover Master Pink Cushion/Nukki/*no-collection*",
+   "what": "core packaging cut-outs (14 files, all 'shade-unconfirmed', identical pink compact)"
+  },
+  {
+   "file": "research/hince/hince_cover_master_pink_cushion/desc__core__v2_1.jpg",
+   "what": "Short-version Description overview (#ChePhủTốiĐa, Cushion 'lai', Colors list)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#EAC0C4",
+   "from": "Description Artboard_1.png pixel (500,20) – hero top",
+   "use": "Đỉnh gradient hero, phía sau chữ COVER MASTER trắng"
+  },
+  {
+   "role": "nền",
+   "hex": "#FAF6F5",
+   "from": "Description Artboard_1.png pixel (500,2400)",
+   "use": "Đáy chuyển sắc hero, nền trang sáng"
+  },
+  {
+   "role": "nền",
+   "hex": "#FAFAFA",
+   "from": "Description Artboard_6.png pixel (30,30)",
+   "use": "các trang trắng (bảng màu, vegan, bông phấn)"
+  },
+  {
+   "role": "nền",
+   "hex": "#EDDFDE",
+   "from": "Description Artboard_3.png pixel (500,400) – section header panel",
+   "use": "Khung tiêu đề Point bo tròn lớn góc trên bên phải"
+  },
+  {
+   "role": "nền",
+   "hex": "#E8B9BF",
+   "from": "Description Artboard_4.png pixel (500,250) – header panel 03",
+   "use": "Biến thể bảng header hồng đậm hơn (03, 04)"
+  },
+  {
+   "role": "nền",
+   "hex": "#E8B0B1",
+   "from": "Description Artboard_7.png pixel (100,1300) – CÁCH SỬ DỤNG band",
+   "use": "Dải cách dùng phía sau tiêu đề Constantia trắng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DE5D6A",
+   "from": "Description Artboard_3.png pixel (500,428) – rule under header",
+   "use": "Đường kẻ 3 px dưới mỗi tiêu đề point"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DF5E6D",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 1 / 'Cover Master' (Constantia-Italic run)",
+   "use": "italic accent labels, oval pill outline, hashtags (#DF5E6C), 'Đánh giá thực tế'"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#E76776",
+   "from": "Description Artboard_3.png pixel (500,2000) – MỚI tab; same hex in VN runs 'Khóa nền tiệp da tức thì!' (Artboard 4)",
+   "use": "solid tabs MỚI / BƯỚC 1, pink headlines"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F9CDD1",
+   "from": "Description Artboard_3.png pixels y 1711 / 1826 inside the two capsules",
+   "use": "Thẻ pill bo tròn mềm chứa cụm từ khóa"
+  },
+  {
+   "role": "chữ",
+   "hex": "#363636",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / all NotoSans headline + body runs",
+   "use": "Toàn bộ tiêu đề và văn bản nội dung"
+  },
+  {
+   "role": "chữ",
+   "hex": "#6E6E6E",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 2 / 01 / '*Hiệu quả có thể khác nhau…'",
+   "use": "Chú thích chân trang và ghi chú kiểm nghiệm"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#E06474",
+   "from": "Concept Shot Typo_*_P.png – opaque pixel median",
+   "use": "Chữ COVER MASTER màu hồng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D80200",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 2 / 'ĐÃ HOÀN TẤT KIỂM NGHIỆM' (Constantia-Bold)",
+   "use": "Chỉ dùng cho dấu mộc đỏ, đặt cạnh nội dung thử nghiệm thực tế"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#EED4BD",
+   "from": "facts.json 15 Fair",
+   "use": "Chấm màu / swatch mã 15"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D6B290",
+   "from": "facts.json 23 Beige",
+   "use": "Chấm màu / swatch mã 23 (tối nhất)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Hero hồng phấn (powder pink)",
+   "stops": [
+    [
+     "#EAC0C4",
+     0
+    ],
+    [
+     "#F1E7E5",
+     88
+    ],
+    [
+     "#FAF6F5",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Description Artboard_1.png column x 30–950 sampled y 0–2400 (pink behind lettering and model, fading to near-white under the product)"
+  },
+  {
+   "name": "Hồng lụa (ảnh)",
+   "stops": [
+    [
+     "#F6DADD",
+     0
+    ],
+    [
+     "#EFC3C8",
+     100
+    ]
+   ],
+   "angle": 160,
+   "from": "Extra 250709_IG_feed_Curmaping_Teasing_Grid_1.jpg – it is a photo of brushed pink silk, use the texture asset rather than CSS when possible"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên dòng sản phẩm",
+   "font_original": "custom lettering (Concept Shot Typo PNG)",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 664,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#E06474",
+   "effects": "none; size = lettering width (0.615 W in the Description hero)",
+   "sample": "COVER MASTER",
+   "from": "Concept Shot Typo_V_COVER_MASTER_P.png; placement Description Artboard 1 x 188–803"
+  },
+  {
+   "role": "Dòng dẫn hero",
+   "font_original": "NotoSans-SemiBold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#363636",
+   "effects": "none",
+   "sample": "Tập trung vào yếu tố cốt lõi của cushion:",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 1 / text bbox 124,485"
+  },
+  {
+   "role": "Tiêu đề chính hero tiếng Việt",
+   "font_original": "NotoSans-SemiBold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 97.2,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#363636",
+   "effects": "none",
+   "sample": "ĐỘ CHE PHỦ",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 1 / ' ĐỘ CHE PHỦ'"
+  },
+  {
+   "role": "Tiêu đề chính của mục tiếng Việt (2 dòng)",
+   "font_original": "NotoSans-SemiBold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 75.6,
+   "tracking": -20,
+   "leading": 1.12,
+   "case": "sentence",
+   "color": "#363636",
+   "effects": "none",
+   "sample": "Lớp nền căng mịn như lụa, / hoàn thiện không tì vết",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 1 / bbox 64,5380"
+  },
+  {
+   "role": "Dòng dẫn điểm nổi bật",
+   "font_original": "NotoSans-SemiBold",
+   "font_kit": "Noto Sans SemiBold",
+   "font_kit_file": "fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 40,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#363636",
+   "effects": "none; sits above the hashtag, left-aligned to it, right of the numeral",
+   "sample": "Rạng rỡ, mịn màng không tì vết",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 3 / 'Rạng rỡ, mịn màng…' (37 px run)"
+  },
+  {
+   "role": "Hashtag điểm nổi bật",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 75.6,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#363636",
+   "effects": "none",
+   "sample": "#HybridCushion",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 3 / '#HybridCushion' (70 px run)"
+  },
+  {
+   "role": "Số đếm điểm nhấn",
+   "font_original": "raster italic numerals in the Korean page (looks like a light condensed italic serif)",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 172,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#363636",
+   "effects": "none; numeral height 0.157 W",
+   "sample": "01 02 03 04",
+   "from": "Description Artboard_2.png (01), _3 (02), _4 (03), _5 (04) crops; fallback Constantia Italic"
+  },
+  {
+   "role": "Nhãn nhấn (in nghiêng)",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#DF5E6D",
+   "effects": "none",
+   "sample": "Độ bám cao",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 1 / 'Độ bám cao'"
+  },
+  {
+   "role": "Nhãn viên thuốc oval",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48.6,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#DF5E6C",
+   "effects": "inside oval outline 1.5 px #DF5E6D",
+   "sample": "Bảng màu",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 6 / 'Bảng màu'"
+  },
+  {
+   "role": "Tiêu đề chính + phụ (2 độ đậm)",
+   "font_original": "NotoSans-Bold + NotoSans-Medium",
+   "font_kit": "Noto Sans Bold / Medium",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf; fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#363636",
+   "effects": "line 1 Bold 54 px, following lines Medium 43.2 px, line pitch 64.8 px",
+   "sample": "Che phủ chỉ trong một lần lướt: / sắc da không đều, quầng thâm, khuyết điểm và lỗ chân lông",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 2 / bbox 1192,3763 (50/40 px, leading 60)"
+  },
+  {
+   "role": "Tiêu đề chính màu hồng",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#E76776",
+   "effects": "none",
+   "sample": "Mướt mịn suốt ngày dài!",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 4 / 'Mướt mịn suốt ngày dài!'"
+  },
+  {
+   "role": "Hashtag hồng (display)",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 75.6,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#DF5E6C",
+   "effects": "none",
+   "sample": "#SilkyLightColor",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 6 / '#SilkyLightColor'"
+  },
+  {
+   "role": "Chữ trên nhãn pill",
+   "font_original": "NotoSans-Bold + NotoSans-Regular",
+   "font_kit": "Noto Sans Bold / Regular",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf; fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#363636",
+   "effects": "key words Bold, connectors Regular",
+   "sample": "che phủ hoàn hảo & mịn lì bền đẹp",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 3 / bbox 2369,1691"
+  },
+  {
+   "role": "Chữ trên thẻ tab",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on #E76776 tab; 'BƯỚC 1' uses 32.4 px",
+   "sample": "MỚI",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 3 / 'MỚI'"
+  },
+  {
+   "role": "Tiêu đề phân mục (font serif)",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 73.4,
+   "tracking": -20,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "white on #E8B0B1 band; pink #DF5E6D version on white ('Đánh giá thực tế', sentence case)",
+   "sample": "CÁCH SỬ DỤNG",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 7 / 'CÁCH SỬ DỤNG'"
+  },
+  {
+   "role": "Danh sách màu (mã màu + tên màu)",
+   "font_original": "NotoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#363636",
+   "effects": "description line below: Noto Sans Medium 21.6 px #5B5B5B; 40 px shade dot on the left",
+   "sample": "15 FAIR / Beige trung tính sáng, trong trẻo và rạng rỡ",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 6 / '15 FAIR…'"
+  },
+  {
+   "role": "Mã màu + tên màu SKU",
+   "font_original": "Constantia + Constantia-Bold",
+   "font_kit": "Constantia Regular / Bold",
+   "font_kit_file": "fonts/constan.ttf; fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "code line Regular, name line Bold, same size, top-left of the left product panel",
+   "sample": "17 / Light",
+   "from": "hince_Cover_Master_Pink_Cushion_SKU_800x800_aed96f / 17라이트 / '17 Light'"
+  },
+  {
+   "role": "Chú thích cuối trang",
+   "font_original": "NotoSans-Medium",
+   "font_kit": "Noto Sans Medium",
+   "font_kit_file": "fonts/NotoSans-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27,
+   "tracking": -20,
+   "leading": 1.6,
+   "case": "sentence",
+   "color": "#6E6E6E",
+   "effects": "none",
+   "sample": "*Hiệu quả có thể khác nhau tùy theo từng làn da",
+   "from": "hince_Cover_Master_Pink_Cushion_Description_VIE_Vie_Full_VIE_5cd3a3 / Artboard 2 / 01"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "cover_master_stack",
+   "text": "COVER MASTER",
+   "desc": "Logotype dòng sản phẩm xếp 2 tầng (COVER trên MASTER, MASTER rộng hơn nhẹ). Chữ hoa serif cổ điển thân hẹp với chân serif nối góc sắc, tương phản nét cao và mép hơi thô như mực in; tô phẳng, không viền, không bóng. Tỉ lệ 2.08:1.",
+   "asset": "assets/cmpc__lettering__cover_master_v_pink.webp",
+   "variants": [
+    "assets/cmpc__lettering__cover_master_pink_cushion_v_pink.webp",
+    "assets/cmpc__lettering__cover_master_pink_cushion_v_white.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Concept Shot Typo PNG, gần với dáng serif display hẹp kiểu Garamond)",
+   "recipe": "Nếu không dùng được PNG: Constantia Bold viết hoa, co ngang 82 %, tracking -10, 2 dòng leading 0.92, tô màu #E06474; thêm dòng 'Pink Cushion' bằng Constantia Italic cỡ 0.30 chiều cao chữ hoa bên dưới, căn giữa.",
+   "ai_prompt": "The words COVER MASTER stacked on two lines in a narrow elegant old-style serif typeface, flat coral-pink ink (#E06474) with slightly rough printed edges, on a transparent background, cosmetics logotype, no effects",
+   "when": "Hero / tiêu đề của mọi thiết kế Cover Master (trang hero, teaser, bìa product book): dùng bản trắng trên nền hồng vừa #EAC0C4 hoặc ảnh, bản hồng trên nền hồng nhạt/trắng",
+   "dont": [
+    "Không bao giờ gõ lại bằng font chữ.",
+    "không đổi sang màu bão hòa cao hoặc màu tối",
+    "không thêm bóng, viền hoặc gradient",
+    "Không tách rời COVER và MASTER"
+   ],
+   "svg": "assets/cmpc__lettering__cover_master_v_pink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#DF5E6E), 34 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/cmpc__lettering__cover_master_pink_cushion_v_pink.svg",
+    "assets/cmpc__lettering__cover_master_pink_cushion_v_white.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "cover_master_one_line",
+   "text": "COVER MASTER",
+   "desc": "Cùng nét vẽ xếp trên một dòng, tỉ lệ khung 9.1:1 (khi kèm 'Pink Cushion' bên dưới là 4.7:1).",
+   "asset": "assets/cmpc__lettering__cover_master_h_pink.webp",
+   "variants": [
+    "assets/cmpc__lettering__cover_master_h_white.webp",
+    "assets/cmpc__lettering__cover_master_pink_cushion_h_pink.webp",
+    "assets/cmpc__lettering__cover_master_pink_cushion_h_white.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Concept Shot Typo PNG)",
+   "recipe": "Giống cover_master_stack nhưng xếp trên 1 dòng.",
+   "ai_prompt": "The words COVER MASTER on one line in a narrow elegant old-style serif, flat coral-pink ink, slightly rough edges, transparent background",
+   "when": "Khổ rộng (16:9, banner, lower-third video), header hẹp.",
+   "dont": [
+    "Không bao giờ gõ lại bằng font chữ."
+   ],
+   "svg": "assets/cmpc__lettering__cover_master_h_pink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#DF5E6E), 20 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/cmpc__lettering__cover_master_h_white.svg",
+    "assets/cmpc__lettering__cover_master_pink_cushion_h_pink.svg",
+    "assets/cmpc__lettering__cover_master_pink_cushion_h_white.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "cover_master_vertical",
+   "text": "COVER MASTER",
+   "desc": "Chữ một dòng xoay ngược chiều kim đồng hồ 90° (đọc từ dưới lên trên), kích thước nhỏ, màu trắng, đặt sát mép trái ảnh sản phẩm — tương tự feed IG VN 250720.",
+   "asset": "assets/cmpc__lettering__cover_master_vertical_white.webp",
+   "variants": [
+    "assets/cmpc__lettering__cover_master_vertical_pink.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (xoay từ file Typo_H_COVER_MASTER_W.png; file IG dùng Smart Object 'Artwork 94.ai')",
+   "recipe": "Xoay cover_master_one_line ngược chiều kim đồng hồ 90°; chiều cao 0.165 H trên khung 9:16 (316 px), chiều rộng 35 px.",
+   "ai_prompt": "n/a - rotate the official PNG",
+   "when": "Bài ảnh sản phẩm tràn khung.",
+   "dont": [
+    "Không xoay theo chiều kim đồng hồ.",
+    "Không dùng kích thước lớn hơn 0.2 H — đây là nhãn phụ tinh tế, tiết chế."
+   ],
+   "svg": "assets/cmpc__lettering__cover_master_vertical_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 21 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/cmpc__lettering__cover_master_vertical_pink.svg"
+   ],
+   "ink_tone": "light"
+  },
+  {
+   "id": "numerals_italic",
+   "text": "01 02 03 04",
+   "desc": "Số thứ tự Point: chữ số serif hẹp mảnh nghiêng, nét hairline mảnh với phần thân nét phình mềm mại, màu xám đậm #363636, không hiệu ứng. Mỗi PNG là một chữ số tách từ nền trang gốc.",
+   "asset": "assets/cmpc__lettering__numeral_01_italic.webp",
+   "variants": [
+    "assets/cmpc__lettering__numeral_02_italic.webp",
+    "assets/cmpc__lettering__numeral_03_italic.webp",
+    "assets/cmpc__lettering__numeral_04_italic.webp"
+   ],
+   "font_original": "Dạng raster trong các trang tiếng Hàn (font serif nghiêng chưa xác định, gần với Kepler Light Italic)",
+   "recipe": "Chữ số Constantia Italic 172 px, màu #363636, co ngang 85 % (mảnh hơn bản gốc).",
+   "ai_prompt": "The number 02 in a light condensed italic serif, thin hairlines, dark grey, transparent background",
+   "when": "Bên trái mỗi tiêu đề key point (01 coverage, 02 hybrid, 03 stay, 04 easy tap).",
+   "dont": [
+    "Chỉ đặt trên nền sáng (lấy chuẩn từ các mã #EDDFDE / #E8B9BF / #F8F2F2).",
+    "Không ghi số cho các nội dung không phải các điểm (point) đánh số"
+   ],
+   "svg": "assets/cmpc__lettering__numeral_01_italic.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer color, 2 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/cmpc__lettering__numeral_02_italic.svg",
+    "assets/cmpc__lettering__numeral_03_italic.svg",
+    "assets/cmpc__lettering__numeral_04_italic.svg"
+   ],
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "point_header_panel",
+   "name": "Panel tiêu đề Point bo tròn góc lớn",
+   "type": "shape",
+   "asset": "assets/cmpc__element__spec_point_header_panel.webp",
+   "desc": "Bảng phẳng màu hồng phấn nhạt chứa số + tiêu đề phụ + hashtag, bo tròn góc phải trên bán kính rất lớn, khép dưới bằng đường kẻ đỏ mảnh.",
+   "spec": "Toàn chiều rộng, cao 0.43 W (465 px @1080), nền #EDDFDE (biến thể 03/04 dùng #E8B9BF), border-top-right-radius 184 px (170 @1000), các góc còn lại vuông; đường kẻ 3.2 px #DE5D6A dọc mép dưới; PNG số thứ tự tại x 0.06 W, kicker + hashtag bắt đầu tại x 0.215 W, căn giữa theo chiều dọc.",
+   "when": "Mở đầu mỗi khối lợi ích / mỗi thẻ feed một lợi ích",
+   "placement": "Phía trên thẻ; ảnh hoặc sản phẩm bắt đầu ngay dưới đường kẻ",
+   "svg": "assets/cmpc__element__spec_point_header_panel.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pill_soft_capsule",
+   "name": "Thẻ pill bo tròn hồng nhạt",
+   "type": "pill",
+   "asset": "assets/cmpc__element__spec_pill_soft_capsule.webp",
+   "desc": "Nhãn viên nang bo tròn màu hồng nhạt đặt đè lên ảnh sản phẩm, chứa một cụm từ ngắn có in đậm từ khóa.",
+   "spec": "Chiều cao 97 px ở khổ 1080, padding 0 34 px, bo góc = nửa chiều cao, nền đặc #F9CDD1 (lấy mẫu trực tiếp trên trang), không viền, không đổ bóng; chữ Noto Sans 43.2 px #363636, từ khóa Bold, phần còn lại Regular; xếp dọc 2 pill cách nhau 26 px, pill thứ hai lệch phải khoảng 0.03 W.",
+   "when": "Tóm tắt 2 ưu điểm bên dưới visual sản phẩm",
+   "placement": "1/3 dưới vùng sản phẩm, căn trái tại x 0.06 W",
+   "svg": "assets/cmpc__element__spec_pill_soft_capsule.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tab_moi",
+   "name": "MỚI tab",
+   "type": "tab",
+   "asset": "assets/cmpc__element__pill_moi.webp",
+   "desc": "Tab bo góc màu hồng đặc nhỏ với chữ 'MỚI' in đậm màu trắng.",
+   "spec": "160×74 px ở 1080 (148×69 ở 1000), bo góc 12 px (không bo tròn hết dạng viên thuốc), nền #E76776, chữ Noto Sans Bold 43.2 px trắng. Áp dụng cùng kiểu cho 'BƯỚC 1 / BƯỚC 2' (chữ 32.4 px).",
+   "when": "Phía trên tiêu đề concept mới hoặc tiêu đề bước hướng dẫn",
+   "placement": "Căn giữa phía trên tiêu đề, khoảng cách 20 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_oval_outline",
+   "name": "Nhãn viền oval",
+   "type": "pill",
+   "asset": "assets/cmpc__element__pill_oval_outline_bang_mau.webp",
+   "desc": "Đường viền hình bầu dục hồng mảnh (elip, không phải capsule) bao quanh một từ font Constantia Italic.",
+   "spec": "Ellipse ~296×120 px at 1080 for 'Bảng màu' (width = text + 70 px), stroke 1.5 px #DF5E6D, no fill; text Constantia Italic 48.6 px #DF5E6C centred.",
+   "when": "Section kickers: Bảng màu, Thuần chay & dịu nhẹ, Bông phấn signature",
+   "placement": "Căn giữa, cách phía trên tiêu đề mục 30–40 px",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_smears",
+   "name": "Quạt vệt màu swatch",
+   "type": "texture",
+   "asset": "assets/cmpc__texture__shade_smears_15_to_23.webp",
+   "desc": "Năm vệt kem nền (15 Fair → 23 Beige, sáng đến tối) xòe chéo từ mép trái, tên mỗi màu bằng chữ trắng kiểu Constantia nghiêng dọc theo vệt; tách nền từ #FAFAFA, giữ bóng mềm.",
+   "spec": "Asset 770×1073 px; đặt sao cho mép trái chạm sát mép canvas (các nét cắt gọn ở mép trang), rộng 0.70–0.78 W; chỉ dùng trên nền sáng #FAFAFA–#FFFFFF (nền tối sẽ lộ quầng bóng xám).",
+   "when": "Các trang bảng màu/màu son, bài đăng dải màu",
+   "placement": "Nửa bên trái, bên dưới danh sách shade; phần danh sách (chấm màu + tên) nằm bên phải",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "shade_dot_list",
+   "name": "Danh sách chấm tròn màu shade",
+   "type": "icon",
+   "asset": "assets/cmpc__element__spec_shade_dot_list.webp",
+   "desc": "Danh sách dọc gồm 5 shade: chấm tròn màu shade, mã + tên viết hoa và mô tả 1 dòng.",
+   "spec": "Chấm tròn đường kính 40 px, tô bằng mã màu shade, cách chữ 22 px; khoảng cách mỗi hàng 104 px; mã + tên màu Noto Sans Medium 32.4 px #363636 in hoa, mô tả Noto Sans Medium 21.6 px #5B5B5B.",
+   "when": "Dải màu",
+   "placement": "Nửa phải (x 0.52–0.95 W) cạnh vệt chất sản phẩm",
+   "svg": "assets/cmpc__element__spec_shade_dot_list.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "rubber_stamp",
+   "name": "Red 'ĐÃ HOÀN TẤT KIỂM NGHIỆM' stamp",
+   "type": "stamp",
+   "asset": "assets/cmpc__element__spec_rubber_stamp.webp",
+   "desc": "Con dấu cao su chữ nhật viền đỏ đôi với cạnh sờn cổ điển, đặt nghiêng, gồm hai dòng chữ in hoa font Constantia Bold.",
+   "spec": "~300×140 px @1080, xoay -12°, viền ngoài 3 px + viền trong 1 px #D80200, chữ Constantia Bold 38–44 px #D80200, hiệu ứng xước nhẹ; xem refs/cmpc__ref__section_header_03_stamp.jpg.",
+   "when": "Chỉ đặt cạnh kết quả kiểm nghiệm thực tế đã được thương hiệu duyệt",
+   "placement": "Chồng lên góc trên bên phải của thẻ kết quả",
+   "svg": "assets/cmpc__element__spec_rubber_stamp.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "product_stack",
+   "name": "Cụm hộp phấn xếp chồng lơ lửng",
+   "type": "card",
+   "asset": "assets/cmpc__product__00_closed_side.webp",
+   "desc": "Bộ ảnh tách nền bao bì chủ đạo: hộp đóng (mặt bên, chính diện), mở kèm bông mút, cặp mở soi gương, bông mút bên trong (nhìn từ trên). Bố cục 2–4 hộp nghiêng 10–25°, xếp chồng nhẹ như trên IG feed và Description 02.",
+   "spec": "Đặt ảnh tách nền kích thước 0.55–0.80 W; bóng tiếp xúc mềm đã có sẵn trong PNG cho góc chính diện/mở nắp; tuyệt đối không đổi màu vỏ hồng (dải #E9C6C4).",
+   "when": "Mọi hình ảnh sản phẩm",
+   "placement": "Ở giữa hoặc bên phải, có thể tràn khỏi một mép",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_skin_ruler",
+   "name": "Thước 4 tông da tối giản (COVER MASTER PIN)",
+   "type": "chart",
+   "asset": "assets/cmpc__element__kit_skin_ruler.webp",
+   "svg": "assets/cmpc__element__kit_skin_ruler.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thước đối chiếu 4 sắc độ da gọn sạch chuẩn Constantia lining-nums giúp khách chọn tông nền nhanh.",
+   "spec": "Nền trắng 96%, viền mảnh 1 px, không thừa đường kẻ.",
+   "when": "Hướng dẫn chọn tông da trên Feed, Story hoặc ảnh phụ sàn TMĐT",
+   "placement": "Nửa dưới bố cục ở lớp L3"
+  },
+  {
+   "id": "kit_frosted_3point",
+   "name": "Thẻ 3 chỉ số kính mờ (COVER MASTER PIN)",
+   "type": "card",
+   "asset": "assets/cmpc__element__kit_frosted_3point.webp",
+   "svg": "assets/cmpc__element__kit_frosted_3point.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thẻ nền trắng kính mờ 01 · 02 · 03 học theo chuẩn detail page hince Hàn — trình bày độ che phủ, độ ẩm, độ bám.",
+   "spec": "Bo 18 px, số Constantia mảnh, vạch ngăn 0.9 px.",
+   "when": "Chân ảnh người mẫu hoặc ảnh cận lớp nền trên da",
+   "placement": "Chân bố cục 4:5 hoặc 1:1 ở lớp L2/L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_lettering_4x5",
+   "name": "Hero: lettering + chữ dẫn + tiêu đề + ảnh mẫu/sản phẩm",
+   "format": "4x5",
+   "ref": "refs/cmpc__ref__hero_title_page.webp",
+   "zones": [
+    {
+     "name": "hình ảnh chủ đạo (visual)",
+     "x": 0.0,
+     "y": 0.2788,
+     "w": 1.0,
+     "h": 0.4904,
+     "px": [
+      0,
+      696,
+      1000,
+      1224
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Người mẫu cầm Cover Master Pink Cushion và bông phấn chuyển mờ sang nền trắng"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.196,
+     "y": 0.0513,
+     "w": 0.608,
+     "h": 0.1346,
+     "px": [
+      196,
+      128,
+      608,
+      336
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ tiêu đề serif 'COVER MASTER' màu trắng"
+    },
+    {
+     "name": "kicker (dòng dẫn trên)",
+     "x": 0.102,
+     "y": 0.1891,
+     "w": 0.78,
+     "h": 0.0288,
+     "px": [
+      102,
+      472,
+      780,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tập trung vào yếu tố cốt lõi của cushion:"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.224,
+     "y": 0.2244,
+     "w": 0.56,
+     "h": 0.0513,
+     "px": [
+      224,
+      560,
+      560,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ĐỘ CHE PHỦ"
+    },
+    {
+     "name": "Danh sách kiểm tra",
+     "x": 0.064,
+     "y": 0.7853,
+     "w": 0.872,
+     "h": 0.1058,
+     "px": [
+      64,
+      1960,
+      872,
+      264
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "3 hàng claim dấu tích (Singles Pick, 100% hài lòng, 100% mua lại)"
+    },
+    {
+     "name": "Chú thích cuối trang",
+     "x": 0.064,
+     "y": 0.9038,
+     "w": 0.584,
+     "h": 0.0417,
+     "px": [
+      64,
+      2256,
+      584,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Ghi chú phát triển công thức 2 dòng"
+    },
+    {
+     "name": "huy hiệu (badge)",
+     "x": 0.648,
+     "y": 0.7115,
+     "w": 0.234,
+     "h": 0.109,
+     "px": [
+      648,
+      1776,
+      234,
+      272
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Huy hiệu đỏ Singles Pick 2025",
+     "layer_note": "L4 đặt trên: visual (L0), checklist (L3)"
+    }
+   ],
+   "rules": [
+    "Các vùng đo trên Artboard 1 của trang mô tả, y 0–1250 (1000×1250 = 4:5)",
+    "Nền: chuyển sắc hồng phấn chủ đạo (powder pink).",
+    "Căn giữa tất cả thành phần theo trục dọc."
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2496
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2456
+    ]
+   },
+   "ref_size": [
+    640,
+    1600
+   ]
+  },
+  {
+   "id": "point_card",
+   "name": "Thẻ Point (khung tiêu đề + sản phẩm + nhãn pill)",
+   "format": "9x16",
+   "ref": "refs/cmpc__ref__section_header_02_pills.webp",
+   "zones": [
+    {
+     "name": "Khối đầu trang",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.2404,
+     "px": [
+      0,
+      0,
+      1000,
+      552
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "#EDDFDE panel, radius top-right, 3 px #DE5D6A rule at the bottom"
+    },
+    {
+     "name": "Chữ số",
+     "x": 0.04,
+     "y": 0.1045,
+     "w": 0.218,
+     "h": 0.1045,
+     "px": [
+      40,
+      240,
+      218,
+      240
+     ],
+     "grid_cols": "col 1–3",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "numerals_italic PNG",
+     "layer_note": "L3 đặt trên: header panel (L0)"
+    },
+    {
+     "name": "Dòng dẫn + Hashtag",
+     "x": 0.196,
+     "y": 0.1254,
+     "w": 0.764,
+     "h": 0.0836,
+     "px": [
+      196,
+      288,
+      764,
+      192
+     ],
+     "grid_cols": "col 3–12",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Dòng dẫn point 40 px + hashtag point 75.6 px",
+     "layer_note": "L4 đặt trên: header panel (L0), numeral (L3)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.04,
+     "y": 0.2509,
+     "w": 0.92,
+     "h": 0.6794,
+     "px": [
+      40,
+      576,
+      920,
+      1560
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Các hộp phấn xếp chồng trên nền chuyển sắc #EDDFDE→trắng"
+    },
+    {
+     "name": "các nhãn pill",
+     "x": 0.04,
+     "y": 0.9338,
+     "w": 0.92,
+     "h": 0.0662,
+     "px": [
+      40,
+      2144,
+      920,
+      152
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "2 nhãn pill bo tròn mềm"
+    }
+   ],
+   "rules": [
+    "Đo trên Description Artboard 3, vùng y 0–1778 (1000×1778 = 9:16).",
+    "Mỗi thẻ một điểm nhấn; số thứ tự khớp với thứ tự công dụng: 01 coverage · 02 hybrid · 03 giữ màu 72 giờ (claim giữ chỗ) · 04 easy tap"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2296
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2256
+    ]
+   },
+   "ref_size": [
+    696,
+    1600
+   ]
+  },
+  {
+   "id": "shade_palette",
+   "name": "Trang dải màu",
+   "format": "9x16",
+   "ref": "refs/cmpc__ref__shade_palette_page.webp",
+   "zones": [
+    {
+     "name": "Nhãn bầu dục",
+     "x": 0.352,
+     "y": 0.0215,
+     "w": 0.296,
+     "h": 0.0646,
+     "px": [
+      352,
+      56,
+      296,
+      168
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "pill_oval_outline 'Bảng màu'"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.102,
+     "y": 0.1077,
+     "w": 0.796,
+     "h": 0.0646,
+     "px": [
+      102,
+      280,
+      796,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Font Noto Sans SemiBold cỡ 54 px, 2 dòng"
+    },
+    {
+     "name": "Hashtag",
+     "x": 0.224,
+     "y": 0.1877,
+     "w": 0.56,
+     "h": 0.04,
+     "px": [
+      224,
+      488,
+      560,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "#SilkyLightColor 75.6 px #DF5E6C"
+    },
+    {
+     "name": "Danh sách màu",
+     "x": 0.508,
+     "y": 0.3508,
+     "w": 0.452,
+     "h": 0.2585,
+     "px": [
+      508,
+      912,
+      452,
+      672
+     ],
+     "grid_cols": "col 7–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "shade_dot_list",
+     "layer_note": "L3 đặt trên: smears (L1)"
+    },
+    {
+     "name": "các vệt chất (smear)",
+     "x": 0.0,
+     "y": 0.44,
+     "w": 0.784,
+     "h": 0.56,
+     "px": [
+      0,
+      1144,
+      784,
+      1456
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Kết cấu vệt màu shade_smears kéo từ mép trái"
+    }
+   ],
+   "rules": [
+    "Đo trên Artboard 6, vùng y 100–1878.",
+    "Nền trắng #FAFAFA"
+   ],
+   "target_format": "9x16",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2600
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2560
+    ]
+   },
+   "ref_size": [
+    615,
+    1600
+   ]
+  },
+  {
+   "id": "ig_story_stack",
+   "name": "IG story: chồng hộp phấn tràn viền + lettering dọc",
+   "format": "9x16",
+   "ref": "refs/cmpc__ref__ig_story_9x16_stack.webp",
+   "zones": [
+    {
+     "name": "Chữ trang trí dọc",
+     "x": 0.0667,
+     "y": 0.1875,
+     "w": 0.0444,
+     "h": 0.1625,
+     "px": [
+      72,
+      360,
+      48,
+      312
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "cover_master_vertical white",
+     "layer_note": "L3 đặt trên: product stack (L2)"
+    },
+    {
+     "name": "Cụm sản phẩm xếp chồng",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full bleed",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3–4 hộp phấn bay lơ lửng theo đường chéo, cắt mép khung hình"
+    }
+   ],
+   "rules": [
+    "Bản gốc IG Việt Nam không có chữ nào khác; với TikTok, đưa toàn bộ chữ thêm mới vào trong vùng x 120–888, y 288–1248.",
+    "Nền lụa hồng"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    900,
+    1600
+   ]
+  },
+  {
+   "id": "ig_teaser_4x5",
+   "name": "IG teaser: lettering đơn trên nền lụa",
+   "format": "4x5",
+   "ref": "refs/cmpc__ref__ig_teaser_4x5_lettering_center.webp",
+   "zones": [
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.2778,
+     "y": 0.403,
+     "w": 0.4444,
+     "h": 0.1778,
+     "px": [
+      300,
+      544,
+      480,
+      240
+     ],
+     "grid_cols": "col 4–9",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ 'COVER MASTER' xếp tầng màu hồng #E06474"
+    }
+   ],
+   "rules": [
+    "Chỉ dùng nền lụa hồng tràn viền, không thêm chi tiết khác",
+    "Dùng làm bộ teaser lưới 3 bài đăng cùng bài đăng nền lụa trơn"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1080,
+    1350
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Hộp phấn lì hồng nhạt (dải #E9C6C4) dập nổi logo hince xám tử đinh hương ở phần bán nguyệt dưới nắp; bông phấn dáng 'petal' dây ruy-băng satin hồng; chụp bay lơ lửng, đặt nghiêng hoặc xếp chồng.",
+  "model": "Gương mặt K-beauty mộc sạch mịn, lớp nền satin, môi hồng, áo trắng hoặc hồng; tay cầm bông phấn chạm nhẹ lên má",
+  "background": "Chuyển sắc hồng phấn sang trắng, lụa hồng chải mờ, sofa nhung hồng (bản Short); không dùng tông tối",
+  "light": "Ánh sáng studio chiếu thẳng dịu nhẹ, điểm bắt sáng nhẹ ở phần nắp trên, bóng tiếp xúc xám nhạt",
+  "props": "Sổ tay/bút hồng (chủ đề học tập), vải lụa; không dùng đạo cụ ở trang hero"
+ },
+ "copy_voice": "VN chính, câu ngắn, giọng chắc chắn về độ che phủ nhưng mềm (căng mịn như lụa, không tì vết, rạng rỡ); hashtag EN viết liền kiểu #UltimateCoverage #HybridCushion; nhãn phụ Constantia Italic 2–3 từ ('Độ bám cao', 'Bảng màu'). Số giờ/%/test chỉ dùng khi brand cấp: dùng placeholder 00 giờ / 00.00%.",
+ "do": [
+  "Dùng PNG COVER MASTER chính thức (màu hồng trên nền hồng nhạt, màu trắng trên nền hồng vừa/ảnh)",
+  "Giữ nền chuyển sắc powder pink → trắng; dùng texture lụa cho ấn phẩm social.",
+  "Mở đầu mỗi phần công dụng bằng số thứ tự + dòng dẫn (kicker) + #Hashtag trên khung bo góc.",
+  "Dùng Noto Sans cho toàn bộ copy tiếng Việt; chỉ dùng Constantia Italic cho nhãn nhấn ngắn",
+  "Thể hiện hộp phấn dạng lơ lửng/xếp chồng, không chụp phẳng (flat-lay)."
+ ],
+ "dont": [
+  "Không gõ lại chữ COVER MASTER bằng font Constantia hay bất kỳ font nào khác",
+  "Dùng nền tối, bão hòa cao hoặc tông lạnh (đây là vùng màu của Second Skin Mesh Matte)",
+  "Dùng sticker vỏ sò Chill Voyage hoặc nắp hoa Odd Spring trong thiết kế dòng core",
+  "Write 72 giờ, 100 %, 47 lần, Singles Pick or test results without brand approval",
+  "Không đóng dấu kiểm nghiệm màu đỏ lên nội dung không phải kết quả kiểm nghiệm"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/cmpc__ref__hero_title_page.webp",
+   "shows": "Hero trang chi tiết: chữ COVER MASTER trắng trên nền #EAC0C4, dòng dẫn + ĐỘ CHE PHỦ, người mẫu cầm hộp phấn"
+  },
+  {
+   "file": "refs/cmpc__ref__point_index_01_04.webp",
+   "shows": "Mục lục 4 điểm: số thứ tự chữ nghiêng, nhãn hồng font Constantia Italic, Noto Sans + #hashtags"
+  },
+  {
+   "file": "refs/cmpc__ref__section_header_02_pills.webp",
+   "shows": "Khung tiêu đề điểm nhấn (bo tròn góc trên phải + đường kẻ đỏ), các hộp phấn xếp chồng, 2 nhãn pill dịu nhẹ và tab MỚI"
+  },
+  {
+   "file": "refs/cmpc__ref__section_header_03_stamp.webp",
+   "shows": "deep-pink header 03, 72 giờ dial, red test stamp, BƯỚC tabs"
+  },
+  {
+   "file": "refs/cmpc__ref__shade_palette_page.webp",
+   "shows": "Bảng màu oval, #SilkyLightColor, shade dot list, shade smears, arm swatches"
+  },
+  {
+   "file": "refs/cmpc__ref__compare_table_how_to_use.webp",
+   "shows": "3-cushion comparison table (pink dots), CÁCH SỬ DỤNG band"
+  },
+  {
+   "file": "refs/cmpc__ref__short_ver_overview.webp",
+   "shows": "Bản rút gọn: COVER MASTER + Pink Cushion trên ảnh sofa hồng, Cushion 'lai', danh sách màu"
+  },
+  {
+   "file": "refs/cmpc__ref__sku_shade_square_21.webp",
+   "shows": "SKU 1:1: khung sản phẩm kèm mã/tên màu bên trái, người mẫu bên phải"
+  },
+  {
+   "file": "refs/cmpc__ref__ig_story_9x16_stack.webp",
+   "shows": "IG Việt Nam 9:16: hộp phấn xếp chồng, chữ COVER MASTER trắng đặt dọc"
+  },
+  {
+   "file": "refs/cmpc__ref__ig_feed_4x5_stack.webp",
+   "shows": "Phiên bản IG Việt Nam 4:5 của bài đăng xếp chồng sản phẩm"
+  },
+  {
+   "file": "refs/cmpc__ref__ig_teaser_4x5_lettering_center.webp",
+   "shows": "Teaser IG: chữ COVER MASTER màu hồng căn giữa trên nền lụa xước"
+  },
+  {
+   "file": "refs/cmpc__ref__ig_feed_4x5_ooh_grid.webp",
+   "shows": "Bài đăng lưới IG Việt Nam chủ đề OOH (ghép ảnh lifestyle)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout point_card (adapted to 4:5)",
+    "element point_header_panel",
+    "lettering numerals_italic 02",
+    "element product_stack",
+    "element pill_soft_capsule",
+    "type point kicker / point hashtag / pill text",
+    "brand logo color top centre"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout hero_lettering_4x5 (adapted to 9:16)",
+    "texture silk_pink_gradient",
+    "lettering cover_master_one_line (Pink Cushion h pink variant)",
+    "element tab_moi",
+    "element product_stack (key product 376 px wide in the content box + 2 cropped compacts as lower-third decor)",
+    "type hero kicker / hero headline VN",
+    "brand logo color (on the near-white top of the gradient)"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "facts.json puts 17/21/22/23 under 26' Chill Voyage only, while the core Description and the TSV list all 5 shades as core: confirm the core shade range (15–23) for the catalog.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "COVER MASTER lettering: is there a vector/AI master and an official name of the typeface? Only the 7 Concept Shot PNGs exist on the SSD.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Numerals 01–04 are raster in the Korean pages; is there an original font (looks like Kepler Light Italic)?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Can the Description claims (72 giờ, 100 % satisfaction, 47 lần cải tiến, 2025 Singles Pick) be used in social posts, and with which footnote?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Logo colour on the powder-pink ground #EAC0C4: Color logo contrast is low; brand master to confirm white vs colour.",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Nukki files are all 'shade-unconfirmed' (packaging is the same for every shade): is there a per-shade label/back view for shade-specific designs?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Cover Master Pink Cushion): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: COVER MASTER lettering (real PNG): narrow old-style serif caps with slightly rough ink edges, stacked 2 lines .",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #D80200 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Cover Master Pink Cushion): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Cover Master Pink Cushion): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Cover Master Pink Cushion): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

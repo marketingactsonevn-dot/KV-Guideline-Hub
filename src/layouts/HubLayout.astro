@@ -1,0 +1,75 @@
+---
+import '../styles/app.css';
+import { BRANDS, withBase } from '../lib/brands';
+import type { BrandSlug } from '../lib/types';
+
+interface Props {
+  title: string;
+  description: string;
+  brandSlug: BrandSlug | 'hub';
+  jsonLd?: Record<string, unknown>;
+  unitJson?: unknown;
+}
+
+const { title, description, brandSlug, jsonLd, unitJson } = Astro.props;
+const brand = brandSlug === 'hub' ? null : BRANDS[brandSlug];
+const favicon = brand?.faviconSvg ||
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23231815'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='15' fill='%23FFFFFF'%3EKV%3C/text%3E%3C/svg%3E";
+
+const hf = (f: string) => withBase(`brands/hince/fonts/${encodeURIComponent(f)}`);
+const bf = (f: string) => withBase(`brands/bbia/fonts/${encodeURIComponent(f)}`);
+
+const fontCss = `
+@font-face { font-family: 'Constantia'; src: url('${hf('constan.ttf')}') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Constantia'; src: url('${hf('constanb.ttf')}') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Constantia'; src: url('${hf('constani.ttf')}') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Constantia'; src: url('${hf('constanz.ttf')}') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Noto Sans'; src: url('${hf('NotoSans-Regular.ttf')}') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Noto Sans'; src: url('${hf('NotoSans-Medium.ttf')}') format('truetype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Noto Sans'; src: url('${hf('NotoSans-SemiBold.ttf')}') format('truetype'); font-weight: 600 700; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-Regular.ttf')}') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-SemiBold.ttf')}') format('truetype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-Bold.ttf')}') format('truetype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-ExtraBold.ttf')}') format('truetype'); font-weight: 800; font-display: swap; }
+@font-face { font-family: 'SVN-Univers'; src: url('${bf('SVN-Univers Regular.ttf')}') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'SVN-Univers'; src: url('${bf('SVN-Univers Bold.ttf')}') format('truetype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'SVN-Univers Extended'; src: url('${bf('SVN-Univers Extended Regular.ttf')}') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'SVN-Univers Extended'; src: url('${bf('SVN-Univers Extended Bold.ttf')}') format('truetype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'SVN-Univers Extended'; src: url('${bf('SVN-Univers Extended Black.ttf')}') format('truetype'); font-weight: 900; font-display: swap; }
+@font-face { font-family: 'FC-DK-Cool-Crayon'; src: url('${bf('FC-DK-Cool-Crayon.otf')}') format('opentype'); font-weight: 400; font-display: swap; }
+`;
+
+function safeJson(obj: unknown): string {
+  return JSON.stringify(obj).replace(/</g, '\\u003c');
+}
+---
+<!doctype html>
+<html lang="vi" data-brand={brandSlug}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href={favicon} />
+    <link rel="alternate" type="text/plain" title="Hub LLMs Index" href={withBase('llms.txt')} />
+    <link rel="alternate" type="application/json" title="Hub Brand Registry" href={withBase('brands.json')} />
+    {brand && (
+      <>
+        <link rel="alternate" type="text/plain" title={`${brand.name} LLMs Index`} href={withBase(`brands/${brand.slug}/llms.txt`)} />
+        <link rel="alternate" type="application/json" title={`${brand.name} AI Agent Manifest`} href={withBase(`brands/${brand.slug}/agents.json`)} />
+      </>
+    )}
+    <style set:html={fontCss}></style>
+    <script is:inline>
+      try {
+        var t = localStorage.getItem('kv_archive_theme');
+        if (t === 'dark') document.documentElement.dataset.theme = 'dark';
+      } catch (e) {}
+    </script>
+    {jsonLd && <script type="application/ld+json" set:html={safeJson(jsonLd)}></script>}
+    {unitJson && <script type="application/json" id="unit-data-json" set:html={safeJson(unitJson)}></script>}
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

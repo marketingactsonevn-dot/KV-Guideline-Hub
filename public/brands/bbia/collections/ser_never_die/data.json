@@ -1,0 +1,726 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "ser_never_die",
+ "name": "Never Die Series",
+ "product_type": "eye makeup series (brush eyeliner, mascara, mascara slim)",
+ "catalog": "BBIA/bbia_never_die_brush_eyeliner; BBIA/bbia_never_die_mascara; BBIA/bbia_never_die_mascara_slim",
+ "use_when": "Thiết kế đồng thời cho cả dòng BBIA Never Die (Brush Eyeliner + Mascara + Mascara Slim): trang giới thiệu đội hình sản phẩm, combo và so sánh 'Pick your Never Die'. Với từng sản phẩm riêng lẻ → dùng hệ dòng ndbe / ndm / ndms.",
+ "aliases": [
+  "Never Die Series",
+  "BBIA Never Die",
+  "Never Die",
+  "dòng Never Die",
+  "bộ Never Die",
+  "Never Die line-up",
+  "I WILL NEVER DIE",
+  "Pick your Never Die",
+  "combo Never Die",
+  "never die mascara + eyeliner",
+  "Never Die Brush Eyeliner",
+  "Never Die Mascara",
+  "Never Die Mascara Slim",
+  "series Never Die",
+  "ser_never_die"
+ ],
+ "applies_to_lines": [
+  "ndbe",
+  "ndm",
+  "ndms"
+ ],
+ "shades": [
+  {
+   "line": "ndbe",
+   "code": "01",
+   "name": "Matte Black",
+   "hex": "#2A2122",
+   "hex_from": "lines/ndbe shades[01] (catalog facts)"
+  },
+  {
+   "line": "ndbe",
+   "code": "02",
+   "name": "Matte Brown",
+   "hex": "#524024",
+   "hex_from": "lines/ndbe shades[02] (catalog facts)"
+  },
+  {
+   "line": "ndm",
+   "code": "01",
+   "name": "Power Black",
+   "hex": "#272226",
+   "hex_from": "lines/ndm shades[01] (catalog facts)"
+  },
+  {
+   "line": "ndm",
+   "code": "02",
+   "name": "Power Brown",
+   "hex": "#413130",
+   "hex_from": "lines/ndm shades[02] (catalog facts)"
+  },
+  {
+   "line": "ndms",
+   "code": "01",
+   "name": "Black Fit",
+   "hex": "#474747",
+   "hex_from": "research/BBIA/bbia_never_die_mascara_slim/facts.json shades[01] (catalog)"
+  },
+  {
+   "line": "ndms",
+   "code": "02",
+   "name": "Brown Fit",
+   "hex": "#9B7E6F",
+   "hex_from": "research/BBIA/bbia_never_die_mascara_slim/facts.json shades[02] (catalog)"
+  },
+  {
+   "line": "ndms",
+   "code": "03",
+   "name": "Rose Fit",
+   "hex": "#944D4E",
+   "hex_from": "Nukki texture 03-rose-fit (no catalog hex; same as lines/ndms)"
+  }
+ ],
+ "story": "Never Die Series không có bộ nhận diện chủ đạo riêng: cả 7 màu thuộc ba dòng sản phẩm đều được xếp chung vào series trong catalog. Điểm thống nhất là hệ màu xanh navy kết hợp chữ Univers Extended và khẩu hiệu 'I WILL NEVER DIE'. Trang tổng hợp series duy nhất là bố cục dàn sản phẩm trên nền navy có vệt sáng chéo, dòng 'I WILL ——' đặt trên chữ 'NEVER DIE' trắng, các sản phẩm bay nghiêng và hàng tên dòng ngăn cách bằng gạch dọc. Trang 'PICK YOUR NEVER DIE' so sánh Mascara với Mascara Slim. Phiên bản làm mới của Mascara Slim đổi thân sang xanh xám nhạt (#8FA8BE) và bổ sung màu 03 Rose Fit (NEW).",
+ "mood_keywords": [
+  "xanh navy",
+  "táo bạo, đậm nét",
+  "tự tin",
+  "Bền màu lâu trôi",
+  "đồ họa sắc nét",
+  "sạch sẽ, tinh gọn"
+ ],
+ "signature": [
+  "Không có look riêng: dùng look của line (ndbe/ndm navy, ndms xanh xám nhạt); series chỉ thêm trang line-up chung",
+  "Line-up: nền xanh navy chuyển sắc #222E76 → #142269 + vệt sáng chéo tím lavender mờ; chữ 'I WILL' Univers Extended nét mảnh + đường kẻ ngang #8C98D2 dày 2 px kéo sát lề phải; chữ 'NEVER DIE' Univers Extended Black trắng cỡ lớn.",
+  "Sản phẩm bay nghiêng nhẹ, xếp theo line; dưới cùng hàng tên 'MASCARA SLIM | MASCARA | BRUSH EYELINER' Univers Extended Regular trắng, gạch dọc mảnh",
+  "So sánh 'PICK YOUR NEVER DIE': nền trắng, tiêu đề đen #2C2C2C 2 dòng, thanh tên navy #253079 chữ trắng, thang sao navy #262F77",
+  "Mascara Slim renewal: thân xanh xám nhạt đứng cạnh thân navy — giữ nguyên màu thân từng line, không tô lại"
+ ],
+ "sources": [
+  {
+   "file": "lines/ndbe/refs/ndbe__ref__series_lineup.jpg (from Never Die Brush Eyeliner Description VN)",
+   "what": "series line-up page 1000×1560: colours sampled, text rows measured"
+  },
+  {
+   "file": "lines/ndm/refs/ndm__ref__pick_your_never_die.jpg (from Never Die Mascara Description VN)",
+   "what": "Mascara vs Mascara Slim compare 806×1600"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Never_Die_Mascara_Slim_Never_Die_Series_Description_VIE_6c838f/page_02.jpg",
+   "what": "Mascara Slim line-up with NEW tags; 03 Rose Fit pair cut from it (NEW bubble removed, tube corner rebuilt from the row below)"
+  },
+  {
+   "file": "lines/ndbe, lines/ndm, lines/ndms assets",
+   "what": "product cut-outs and lettering copied with series names"
+  },
+  {
+   "file": "research/BBIA/bbia_never_die_*/facts.json",
+   "what": "collection 'Never Die Series' = all 7 shades"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#222E76",
+   "from": "series_lineup (50,100)",
+   "use": "đỉnh nền xanh navy"
+  },
+  {
+   "role": "nền",
+   "hex": "#142269",
+   "from": "series_lineup (900,1500)",
+   "use": "đáy nền xanh navy"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#5A64AB",
+   "from": "series_lineup light streak (60,760)",
+   "use": "Vệt sáng chéo (≈30% tím lavender trên nền xanh navy)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#8C98D2",
+   "from": "series_lineup rule row y201–202",
+   "use": "Đường kẻ sau chữ 'I WILL'"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#FFFFFF",
+   "from": "series_lineup NEVER DIE",
+   "use": "Chữ trên nền xanh navy"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#2C2C2C",
+   "from": "pick_your_never_die title rows y259–403",
+   "use": "Tiêu đề trên nền trắng"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#253079",
+   "from": "pick_your_never_die name bar",
+   "use": "thanh tên dòng sản phẩm, ngôi sao #262F77"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#8FA8BE",
+   "from": "lines/ndms palette",
+   "use": "Thân sản phẩm Mascara Slim (chỉ dùng cho màu sản phẩm)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#253282",
+   "from": "lines/ndbe palette",
+   "use": "Thân màu xanh cobalt của Brush Eyeliner (chỉ dùng cho màu sản phẩm)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Dải navy dòng sản phẩm",
+   "stops": [
+    [
+     "#222E76",
+     0
+    ],
+    [
+     "#1D2971",
+     55
+    ],
+    [
+     "#142269",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "series_lineup samples top/middle/bottom"
+  },
+  {
+   "name": "Vệt sáng (light streak)",
+   "stops": [
+    [
+     "#8C98D2",
+     0
+    ],
+    [
+     "#8C98D2",
+     100
+    ]
+   ],
+   "angle": 202,
+   "from": "series_lineup band from left y≈700 to right y≈1100; use as a 15% wide band at 30% opacity"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tagline cỡ nhỏ",
+   "font_original": "Univers Extended (raster)",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 51,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "followed by a 2 px #8C98D2 rule to the right margin",
+   "sample": "I WILL",
+   "from": "series_lineup cap rows y189–222 (34 px @1000)"
+  },
+  {
+   "role": "Tagline cỡ lớn",
+   "font_original": "Univers Extended Black (raster)",
+   "font_kit": "SVN-Univers Extended Black",
+   "font_kit_file": "fonts/SVN-Univers Extended Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 124,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "left-aligned under 'I WILL', width ≈ 78% of canvas",
+   "sample": "NEVER DIE",
+   "from": "series_lineup cap rows y268–350 (83 px @1000)"
+  },
+  {
+   "role": "Nhãn dòng sản phẩm",
+   "font_original": "Univers Extended (raster)",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "one row, thin vertical separators rgba(255,255,255,.6); templates use 26 px to fit 3 names in 768 px",
+   "sample": "MASCARA SLIM | MASCARA | BRUSH EYELINER",
+   "from": "series_lineup rows y1401–1420 (20 px cap @1000)"
+  },
+  {
+   "role": "Tiêu đề so sánh",
+   "font_original": "Univers Extended Black (raster)",
+   "font_kit": "SVN-Univers Extended Black",
+   "font_kit_file": "fonts/SVN-Univers Extended Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 106,
+   "tracking": 0,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#2C2C2C",
+   "effects": "2 lines centred",
+   "sample": "PICK YOUR NEVER DIE",
+   "from": "pick_your_never_die cap rows y259–315 (57 px @806)"
+  },
+  {
+   "role": "Dòng dẫn (bộ kit)",
+   "font_original": "none (kit addition)",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "under the tagline",
+   "sample": "Dòng trang điểm mắt Never Die",
+   "from": "not in source; same family as the line units' VN body"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "i_will_never_die",
+   "text": "I WILL NEVER DIE",
+   "desc": "Chữ 'I WILL' cỡ nhỏ đặt trên 'NEVER DIE' cỡ lớn, cùng dùng font Univers Extended màu trắng, căn trái (đường kẻ ngang vẽ riêng).",
+   "asset": "assets/ser_never_die__lettering__i_will_never_die_white.webp",
+   "variants": [
+    "assets/ser_never_die__lettering__i_will_never_die_navy.webp"
+   ],
+   "font_original": "Univers Extended",
+   "recipe": "File PNG trắng 787×163: đường kẻ ngang 2 px #8C98D2 từ x 180/787 tới mép phải tại y 12/163 của PNG. Bản màu xanh navy là dạng 1 dòng 'I WILL____NEVER DIE' dùng cho trang nền trắng.",
+   "ai_prompt": "",
+   "when": "Line-up dòng sản phẩm trên trang navy (chữ trắng) hoặc trang trắng (chữ navy một dòng)",
+   "dont": [
+    "Không dùng màu nào khác.",
+    "Không thêm viền hoặc đổ bóng."
+   ],
+   "svg": "assets/ser_never_die__lettering__i_will_never_die_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/ser_never_die__lettering__i_will_never_die_navy.svg"
+   ],
+   "ink_tone": "light",
+   "light_stage_asset": "assets/ser_never_die__lettering__i_will_never_die_navy.webp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "tagline_rule",
+   "name": "Đường kẻ sau cụm I WILL",
+   "type": "line",
+   "asset": "assets/ser_never_die__element__spec_tagline_rule.webp",
+   "desc": "Đường kẻ tím oải hương mảnh nối từ sau chữ 'I WILL' tới sát lề phải.",
+   "spec": "@1080: 2 px, #8C98D2, cách sau phần chữ khoảng 14 px",
+   "when": "Đi kèm chữ kiểu i_will_never_die",
+   "placement": "Căn giữa theo chiều dọc của 'I WILL'",
+   "from": "series_lineup y201–202, x302–904",
+   "svg": "assets/ser_never_die__element__spec_tagline_rule.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "light_streak",
+   "name": "Vệt sáng chéo",
+   "type": "shape",
+   "asset": "assets/ser_never_die__element__spec_light_streak.webp",
+   "desc": "Một dải lavender dịu chạy chéo từ góc trên trái xuống góc dưới phải trên nền xanh navy.",
+   "spec": "Áp dụng CSS linear-gradient(202deg, transparent 42%, rgba(140,152,210,.32) 49%, transparent 57%) phủ lên lớp chuyển sắc xanh navy.",
+   "when": "Các trang thuộc dòng xanh navy",
+   "placement": "Phía sau sản phẩm",
+   "from": "series_lineup",
+   "svg": "assets/ser_never_die__element__spec_light_streak.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "line_label_row",
+   "name": "Hàng tên dòng sản phẩm",
+   "type": "label",
+   "asset": "assets/ser_never_die__element__spec_line_label_row.webp",
+   "desc": "Tên các dòng sản phẩm xếp trên một hàng, ngăn cách bằng vạch dọc mảnh theo đúng thứ tự sản phẩm phía trên.",
+   "spec": "Chữ Univers Extended Regular 26–30 px màu trắng, padding 12–22 px, đường ngăn cách 1.5 px rgba(255,255,255,.6).",
+   "when": "Dưới hàng sản phẩm",
+   "placement": "Phía dưới vùng sản phẩm, căn giữa",
+   "from": "series_lineup y1401–1420",
+   "svg": "assets/ser_never_die__element__spec_line_label_row.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "name_bar_stars",
+   "name": "Thanh tên xanh navy + họa tiết sao",
+   "type": "label",
+   "asset": "assets/ser_never_die__element__spec_name_bar_stars.webp",
+   "desc": "Thanh xanh navy chứa tên dòng màu trắng, câu mô tả ngắn tiếng Việt và 4 hàng sao đánh giá màu navy (Độ bền / Độ dày / Độ cong / Độ tinh tế).",
+   "spec": "@1080: thanh cao 47 px #253079, chữ trắng ≈37 px; sao #262F77 ≈28 px",
+   "when": "Trang so sánh",
+   "placement": "Dưới mỗi cột sản phẩm",
+   "from": "pick_your_never_die",
+   "svg": "assets/ser_never_die__element__spec_name_bar_stars.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_navy_shard_panel",
+   "name": "Khung nền Navy cắt vệt sáng chéo (Never Die HQ)",
+   "type": "frame",
+   "asset": "assets/ser_never_die__element__kit_navy_shard_panel.webp",
+   "svg": "assets/ser_never_die__element__kit_navy_shard_panel.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Khung chữ nhật góc 0 px nền xanh đặc trưng bị cắt bởi vệt sáng trắng chéo mảnh — bám sát KV gốc Never Die Series HQ.",
+   "spec": "Không bo góc, độ tương phản cực cao, sẵn khoảng trống đặt packshot hoặc tiêu đề.",
+   "when": "Banner mở đầu, Story hoặc khối tiêu đề tính năng dòng Never Die",
+   "placement": "Lớp L1/L2 theo lưới cột chuẩn"
+  },
+  {
+   "id": "kit_rule_bar",
+   "name": "Thanh tiêu đề sắc cạnh 0 px (Rule Strip HQ)",
+   "type": "bar",
+   "asset": "assets/ser_never_die__element__kit_rule_bar.webp",
+   "svg": "assets/ser_never_die__element__kit_rule_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh ngang góc vuông 0 px chữ trắng sắc gọn — bám đúng thanh phụ đề trang RULE OF NEVER DIE HQ.",
+   "spec": "Góc vuông tuyệt đối 0 px, đặt ngay dưới tiêu đề extended đen đậm trên nền trắng.",
+   "when": "Nhấn dòng phụ đề công dụng trên trang trắng tối giản của Never Die",
+   "placement": "Ngay dưới headline chính, căn giữa ở lớp L3"
+  },
+  {
+   "id": "kit_waterproof_seal",
+   "name": "Con dấu kỹ thuật WATERPROOF nét mảnh",
+   "type": "badge",
+   "asset": "assets/ser_never_die__element__kit_waterproof_seal.webp",
+   "svg": "assets/ser_never_die__element__kit_waterproof_seal.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Vòng tròn nét mảnh 1.2 px hiện đại kèm biểu tượng giọt nước gạch chéo sắc sảo.",
+   "spec": "Đường kính 116–136 px @1080, màu xanh navy tương phản cao.",
+   "when": "Gắn khi nhấn công dụng chống nước / chống lem trôi",
+   "placement": "Góc trên phải khung thông số ở lớp L4"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "series_lineup",
+   "name": "Line-up I WILL NEVER DIE",
+   "format": "custom",
+   "ref": "refs/ser_never_die__ref__series_lineup_navy.webp",
+   "zones": [
+    {
+     "name": "tagline",
+     "x": 0.118,
+     "y": 0.1179,
+     "w": 0.78,
+     "h": 0.1128,
+     "px": [
+      118,
+      184,
+      780,
+      176
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Lettering i_will_never_die và thành phần tagline_rule"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.102,
+     "y": 0.3282,
+     "w": 0.796,
+     "h": 0.5026,
+     "px": [
+      102,
+      512,
+      796,
+      784
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "sản phẩm bay của từng dòng, có vệt sáng phía sau"
+    },
+    {
+     "name": "các nhãn",
+     "x": 0.072,
+     "y": 0.8923,
+     "w": 0.856,
+     "h": 0.0154,
+     "px": [
+      72,
+      1392,
+      856,
+      24
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element line_label_row"
+    }
+   ],
+   "rules": [
+    "Chỉ sử dụng nền màu navy",
+    "Thứ tự nhãn = thứ tự sắp xếp sản phẩm"
+   ],
+   "target_format": "custom",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1560
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1520
+    ]
+   },
+   "ref_size": [
+    1000,
+    1560
+   ]
+  },
+  {
+   "id": "pick_your_never_die",
+   "name": "So sánh hai dòng sản phẩm",
+   "format": "custom",
+   "ref": "refs/ser_never_die__ref__pick_your_never_die.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.196,
+     "y": 0.1613,
+     "w": 0.608,
+     "h": 0.0887,
+     "px": [
+      196,
+      320,
+      608,
+      176
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "PICK YOUR NEVER DIE"
+    },
+    {
+     "name": "Cột A",
+     "x": 0.102,
+     "y": 0.4113,
+     "w": 0.328,
+     "h": 0.4879,
+     "px": [
+      102,
+      816,
+      328,
+      968
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Cột A: Never Die Mascara + 4 tiêu chí đánh giá sao"
+    },
+    {
+     "name": "Cột B",
+     "x": 0.508,
+     "y": 0.3992,
+     "w": 0.39,
+     "h": 0.5,
+     "px": [
+      508,
+      792,
+      390,
+      992
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Cột B: Never Die Mascara Slim + 4 tiêu chí đánh giá sao"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "Đường kẻ mảnh màu xám ngăn cách giữa các cột"
+   ],
+   "target_format": "custom",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     1984
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     1944
+    ]
+   },
+   "ref_size": [
+    806,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki tách nền từng dòng: bút xanh coban ndbe, tuýp xanh navy + cọ ndm, tuýp xám xanh nhạt + cọ ndms (cặp 03 Rose Fit kích thước nhỏ, cao 589 px)",
+  "model": "Không sử dụng trên các trang series",
+  "background": "Gradient xanh navy hoặc trắng",
+  "light": "Ánh sáng studio kèm một vệt sáng chéo",
+  "props": "none"
+ },
+ "copy_voice": "Giữ tagline tiếng Anh 'I WILL NEVER DIE' và tên line tiếng Anh in hoa; câu VN ngắn trung tính.",
+ "do": [
+  "Shade đúng catalog cho từng line (ndbe Matte, ndm Power, ndms Fit)",
+  "Giữ màu thân sản phẩm theo line",
+  "Thứ tự tên trong hàng nhãn = thứ tự sản phẩm"
+ ],
+ "dont": [
+  "Không đưa Never Die Cushion hay Mascara Extreme vào line-up (không có trong catalog/plan)",
+  "Không tô Mascara Slim sang navy",
+  "Không dùng chữ tiếng Hàn",
+  "Không thêm claim độ bền không có nguồn"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/ser_never_die__ref__series_lineup_navy.webp",
+   "shows": "Line-up I WILL NEVER DIE: nền xanh navy, dải vệt xước, sản phẩm, hàng nhãn (gồm cushion)"
+  },
+  {
+   "file": "refs/ser_never_die__ref__pick_your_never_die.webp",
+   "shows": "PICK YOUR NEVER DIE: so sánh Mascara và Mascara Slim kèm thang điểm sao"
+  },
+  {
+   "file": "refs/ser_never_die__ref__mascara_slim_lineup_new.webp",
+   "shows": "Mascara Slim phiên bản mới 01–03, gắn nhãn NEW ở 02/03"
+  },
+  {
+   "file": "refs/ser_never_die__ref__rule_of_never_die.webp",
+   "shows": "Trang quy tắc Never Die dùng chung giữa các dòng sản phẩm"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout series_lineup",
+    "lettering i_will_never_die",
+    "element tagline_rule",
+    "element light_streak",
+    "element line_label_row",
+    "products ndm 01 + wand, ndbe 01, ndms 03 pair + 01 wand",
+    "brand logo white"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout series_lineup",
+    "lettering i_will_never_die",
+    "element tagline_rule",
+    "element light_streak",
+    "element line_label_row (26 px)",
+    "5 products group ≈762 px wide",
+    "lower area: ndm 02 + ndms tube lying (decoration)",
+    "brand logo white"
+   ]
+  }
+ ],
+ "campaign_lettering_rule": "Tên dòng, tên series và tên màu luôn viết đúng theo catalog TSV (BBIA_PRODUCT_INFO.tsv); lettering chiến dịch chỉ dùng cho bài thuộc chiến dịch đó (quyết định B8).",
+ "resolved_decisions": [
+  {
+   "topic": "B8_NAMING",
+   "question": "Series không có KV riêng — xác nhận dùng trang line-up 'I WILL NEVER DIE' làm look series?",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Line-up gốc có Cushion và trang so sánh có Mascara Extreme (đỏ) — bỏ khỏi thiết kế mới đúng không?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Line-up 2023 vẽ Mascara Slim thân navy, bản renewal thân xanh xám nhạt — dùng bản nào khi đặt cạnh nhau?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "03 Rose Fit chỉ có cắt từ trang mô tả (133×589); cần Nukki gốc độ phân giải cao",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B8_NAMING",
+   "question": "Cụm 'Dòng trang điểm mắt Never Die' là câu của kit, không có trong nguồn — duyệt câu VN cho series",
+   "decision": "Đóng theo quyết định chủ B8: Lettering chiến dịch (RISE·SHINE·OPEN, MELTING MATTE…) chỉ dùng cho bài thuộc chiến dịch đó; tên dòng, series và tên màu viết đúng theo catalog TSV (giữ nguyên EN theo TSV, không tự dịch).",
+   "source": "OPEN_ANSWERS_lead.md §B8 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Never Die Series): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Không có look riêng: dùng look của line (ndbe/ndm navy, ndms xanh xám nhạt); series chỉ thêm trang line-up chu.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #1C2B70 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Never Die Series): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Never Die Series): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Never Die Series): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

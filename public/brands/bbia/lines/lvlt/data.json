@@ -1,0 +1,1390 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "lvlt",
+ "name": "BBIA Last Velvet Lip Tint",
+ "catalog": "BBIA/bbia_last_velvet_lip_tint",
+ "product_type": "lip tint (velvet matte, tube with doe-foot wand)",
+ "use_when": "Thiết kế ảnh/video cho BBIA Last Velvet Lip Tint (son kem lì dạng tuýp đen, 10 màu 01–39, mã BA-LVTR-xx-R); toàn bộ màu trong catalog đều thuộc Black Edition nên dùng unit này làm hệ thiết kế chuẩn, kết hợp thêm collection lvlt_black khi thực hiện KV ra mắt hoặc khuyến mãi Black Edition.",
+ "aliases": [
+  "BBIA Last Velvet Lip Tint",
+  "Last Velvet Lip Tint",
+  "last velvet lip tint",
+  "LastVelvetLipTint",
+  "LVLT",
+  "lvlt",
+  "BBIA LVLT",
+  "son kem lì BBIA",
+  "son kem lì BBIA Last Velvet Lip Tint",
+  "son BBIA Last Velvet Lip Tint",
+  "son tint lì BBIA vỏ đen",
+  "son BBIA tuýp đen",
+  "son BBIA vỏ đen",
+  "BBIA Black Edition",
+  "Last Velvet Black Edition",
+  "LVLT Black",
+  "Black Edition",
+  "Last Velvet Lip Tint Reborn",
+  "Last Velvet Lip Tint bao bì mới",
+  "Last Velvet Lip Tint renewal",
+  "2026 NEW Velvet Tint",
+  "삐아 라스트 벨벳 립 틴트",
+  "라스트 벨벳 립 틴트",
+  "last velvet lip",
+  "las velvet lip tint",
+  "last vevlet lip tint",
+  "lastvelvet lip tint",
+  "velvet lip tint",
+  "BA-LVTR",
+  "BA-LVTR-01-R",
+  "BA-LVTR-02-R",
+  "BA-LVTR-04-R",
+  "BA-LVTR-12-R",
+  "BA-LVTR-14-R",
+  "BA-LVTR-15-R",
+  "BA-LVTR-23-R",
+  "BA-LVTR-24-R",
+  "BA-LVTR-25-R",
+  "BA-LVTR-39-R",
+  "01",
+  "02",
+  "04",
+  "12",
+  "14",
+  "15",
+  "23",
+  "24",
+  "25",
+  "39",
+  "01 Extra Pure",
+  "Extra Pure",
+  "02 Extra Bounce",
+  "Extra Bounce",
+  "04 Extra Mood",
+  "Extra Mood",
+  "12 Sweet Boss",
+  "Sweet Boss",
+  "14 Chill Boss",
+  "Chill Boss",
+  "15 Edge Boss",
+  "Edge Boss",
+  "23 Romantic Note",
+  "Romantic Note",
+  "24 Trendy Note",
+  "Trendy Note",
+  "25 Final Note",
+  "Final Note",
+  "39 Feign Longing",
+  "Feign Longing",
+  "여리갑",
+  "생기갑",
+  "무드갑",
+  "다정보스",
+  "매정보스",
+  "예민보스",
+  "로코의정석",
+  "흥행의정석",
+  "막장의정석",
+  "그리운척",
+  "hồng san hô",
+  "đỏ cam",
+  "cam hồng",
+  "cam cháy",
+  "đỏ hồng",
+  "đỏ mận",
+  "san hô ánh nâu",
+  "đỏ hồng đất",
+  "đỏ nâu đất",
+  "đỏ ớt"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Extra Pure",
+   "hex": "#ED6872",
+   "hex_from": "research/BBIA/bbia_last_velvet_lip_tint/facts.json (v1 research hex); page chip number #F0707B (Reborn 64fcf0 / 컬러칩 / 01 / txt)"
+  },
+  {
+   "code": "02",
+   "name": "Extra Bounce",
+   "hex": "#E23C33",
+   "hex_from": "facts.json; chip number #C53724"
+  },
+  {
+   "code": "04",
+   "name": "Extra Mood",
+   "hex": "#D44D40",
+   "hex_from": "facts.json; chip number #C14739"
+  },
+  {
+   "code": "12",
+   "name": "Sweet Boss",
+   "hex": "#B24832",
+   "hex_from": "facts.json; chip number #B74B34"
+  },
+  {
+   "code": "14",
+   "name": "Chill Boss",
+   "hex": "#A9383B",
+   "hex_from": "facts.json; chip number #A93437"
+  },
+  {
+   "code": "15",
+   "name": "Edge Boss",
+   "hex": "#87242A",
+   "hex_from": "facts.json; chip number #87242A"
+  },
+  {
+   "code": "23",
+   "name": "Romantic Note",
+   "hex": "#BD6B62",
+   "hex_from": "facts.json; chip number #B86860"
+  },
+  {
+   "code": "24",
+   "name": "Trendy Note",
+   "hex": "#AF5455",
+   "hex_from": "facts.json; chip number #AF5454"
+  },
+  {
+   "code": "25",
+   "name": "Final Note",
+   "hex": "#8F493D",
+   "hex_from": "facts.json; chip number #8C4237"
+  },
+  {
+   "code": "39",
+   "name": "Feign Longing",
+   "hex": "#863B34",
+   "hex_from": "facts.json; chip number #7E352D"
+  }
+ ],
+ "story": "Last Velvet Lip Tint là bản tuýp của dòng velvet: thân tuýp đen nhám, đáy chuyển màu đỏ (ombre theo màu son), chữ LAST VELVET LIP TINT dọc thân, que đầu mút. Trang VN 'Reborn' giới thiệu bao bì mới (RENEWAL, 'Trở lại với bao bì mới') trên nền xám bạc studio, chữ Univers Extended đen than, điểm nhấn đỏ nhung #9F2929 và số màu serif. Giọng thiết kế: tối giản, sang, nhiều khoảng trắng xám, sản phẩm là nhân vật chính.",
+ "mood_keywords": [
+  "nhung mịn velvet",
+  "Mịn lì",
+  "Thỏi tuýp đen",
+  "Studio ánh bạc",
+  "Chữ Univers Extended màu than chì",
+  "Điểm nhấn đỏ nhung trầm",
+  "Tối giản chuẩn tạp chí",
+  "số mã màu font serif"
+ ],
+ "signature": [
+  "Nền xám bạc studio dọc: gradient #E8E8EA (trên) → #BFC0C4 → #A8A9AD (giữa), sàn phản chiếu nhẹ; không dùng nền hồng/kẹo",
+  "Tuýp đen nhám đứng/nghiêng thành bộ 3 + que son đầu mút, đáy tuýp ombre màu son; luôn là nhân vật chính ở giữa khung",
+  "Tiêu đề LAST VELVET / LIP TINT 2 dòng, Univers Extended Bold CAPS đen than #252322, căn giữa, tracking 0, leading 1.13 (PNG lettering)",
+  "Thanh đỏ nhung #9F2929 mờ hai đầu (feather ~20 px) chứa nhãn trắng CAPS 'RENEWAL' / 'POINT 01' Univers Extended Bold",
+  "Tiêu đề phụ CAPS Univers Extended (đen #303030–#444444), dòng nhấn bằng đỏ #9F2929 ('CÙNG 11 MÀU TUYỂN CHỌN')",
+  "Số màu serif (Times New Roman → SFU Baskerville) tô đúng màu shade; tên shade CAPS Univers Extended nhỏ + mô tả VN xám #7D7D7D trên thẻ trắng dưới ô texture",
+  "'| COLOR CHART |' serif đỏ #9F2929 có hai vạch đứng, bên dưới 'LAST VELVET LIP TINT' CAPS xám #999999; từng màu = thẻ texture + môi 830×446"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/lvet_Tint_Black_Edition_Model_VIE_Last_Velvet_Lip_Tint_Reborn_no_model_64fcf0",
+   "what": "Trang VN 'Last Velvet Lip Tint Reborn' (no model) 2 artboard 1000 px: hero bộ 3 tuýp, RENEWAL bao bì cũ/mới, color line up (chip), Key Point, Point 01–03, COLOR CHART 11 thẻ, Notice, footer licence — toàn bộ type roles, màu, element"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Velvet Tint/Nukki/bbia__bbia-last-velvet-tint__<code>-<name>__bbia-black-edition__no-pack__product|texture__*.png",
+   "what": "Nukki tuýp 526×3329 cho 10 màu, texture 1500² cho 8 màu (thiếu 04, 39), que son 02 (3840×5760)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Velvet Tint/Nukki/bbia__bbia-last-velvet-tint__shade-unconfirmed__bbia-black-edition__no-pack__product__d5379*.png",
+   "what": "Hộp giấy đen (bao bì ngoài) Black Edition"
+  },
+  {
+   "file": "research/BBIA/bbia_last_velvet_lip_tint/facts.json",
+   "what": "Tên, mã, collection, undertone, mô tả màu VN, SKU từ BBIA_PRODUCT_INFO.tsv (viết trong rollout này); hex từ research v1"
+  },
+  {
+   "file": "research/BBIA/bbia_last_velvet_tint/dossier.md",
+   "what": "Bối cảnh v1 (Black Edition = vỏ tuýp đen của dòng velvet)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#E8E8EA",
+   "from": "Reborn 64fcf0 / P1 / 00 인트로 / 그룹 1 / 사각형 1 (export 001, top)",
+   "use": "điểm trên của gradient nền bạc"
+  },
+  {
+   "role": "nền",
+   "hex": "#BFC0C4",
+   "from": "Reborn 64fcf0 / 사각형 1 (export 001, 20% chiều cao)",
+   "use": "giữa gradient"
+  },
+  {
+   "role": "nền",
+   "hex": "#A8A9AD",
+   "from": "Reborn 64fcf0 / 사각형 1 (export 001, 40–50%)",
+   "use": "điểm tối nhất của gradient, sau sản phẩm"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCDBD9",
+   "from": "Reborn 64fcf0 / P2 / 03 포인트 2 / 사각형 1150 (export 103)",
+   "use": "nền xám ấm trang Point 02 (sản phẩm + que + vệt son)"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5F5F5",
+   "from": "Reborn 64fcf0 / P2 / notice / 사각형 821",
+   "use": "khối Notice"
+  },
+  {
+   "role": "nền",
+   "hex": "#111111",
+   "from": "Reborn 64fcf0 / P2 / B라이센스 / 사각형 680",
+   "use": "thanh footer licence (chữ trắng)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#252322",
+   "from": "Reborn 64fcf0 / P1 / 00 인트로 / txt / LAST VELVET LIP TINT",
+   "use": "tiêu đề hero + sub"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#303030",
+   "from": "Reborn 64fcf0 / P1 / 02 컬러 / color line up; 01 소개 / LAST VELVET LIP TINT",
+   "use": "tiêu đề section, tên shade trên chip"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#373737",
+   "from": "Reborn 64fcf0 / 02 컬러 / 리뉴얼 / 2026 NEW Velvet Tint",
+   "use": "Tiêu đề RENEWAL"
+  },
+  {
+   "role": "chữ",
+   "hex": "#444444",
+   "from": "Reborn 64fcf0 / 03 포인트 1 / 그룹 71 (headline); 01 소개 / box 복사 (Key Point list)",
+   "use": "Tiêu đề Point + danh sách"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#9F2929",
+   "from": "Reborn 64fcf0 / 03 포인트 1 / point / 사각형 826 복사 (export 089); |  COLOR CHART  |; Notice; dòng 'cùng 11 màu tuyển chọn'",
+   "use": "thanh Point/RENEWAL, COLOR CHART, chữ nhấn, khung NEW"
+  },
+  {
+   "role": "chữ",
+   "hex": "#81848A",
+   "from": "Reborn 64fcf0 / 02 컬러 / 리뉴얼 / 상단 ('( 11 Màu )' / 'new velvet.')",
+   "use": "dòng nhãn nhỏ trên đường kẻ"
+  },
+  {
+   "role": "chữ",
+   "hex": "#7D7D7D",
+   "from": "Reborn 64fcf0 / 컬러칩 / txt (mô tả VN)",
+   "use": "mô tả màu VN dưới tên shade"
+  },
+  {
+   "role": "chữ",
+   "hex": "#999999",
+   "from": "Reborn 64fcf0 / 03 포인트 1 / 'last velvet lip tint'",
+   "use": "dòng phụ dưới COLOR CHART"
+  },
+  {
+   "role": "chữ",
+   "hex": "#878787",
+   "from": "Reborn 64fcf0 / 02 컬러 / txt / '(BAO BÌ MỚI)'",
+   "use": "chú thích trong ngoặc"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFFFFF",
+   "from": "Reborn 64fcf0 / 컬러칩 / 사각형 829 (thẻ trắng 188×151)",
+   "use": "thẻ tên shade dưới ô texture"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Studio bạc (hero)",
+   "stops": [
+    [
+     "#E8E8EA",
+     0
+    ],
+    [
+     "#D6D7D9",
+     10
+    ],
+    [
+     "#BFC0C4",
+     20
+    ],
+    [
+     "#B3B4B8",
+     30
+    ],
+    [
+     "#A8A9AD",
+     45
+    ]
+   ],
+   "angle": 180,
+   "from": "Reborn 64fcf0 / P1 / 00 인트로 / 그룹 1 / 사각형 1 (export 001, sampled top→bottom at x centre)"
+  },
+  {
+   "name": "Dải đỏ velvet làm mềm viền",
+   "stops": [
+    [
+     "#9F2929",
+     0
+    ],
+    [
+     "#9F2929",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "Reborn 64fcf0 / point / 사각형 826 복사 (export 089: solid #9F2929, alpha fades to ~8% over the last ~20 px each side)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề dòng sản phẩm (hero)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "PNG lettering last_velvet_lip_tint_charcoal; fallback SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 86,
+   "tracking": 0,
+   "leading": 1.13,
+   "case": "upper",
+   "color": "#252322",
+   "effects": "none",
+   "sample": "LAST VELVET\nLIP TINT",
+   "from": "Reborn 64fcf0 / P1 / 00 인트로 / txt / LAST VELVET LIP TINT (79.8 px @1000)"
+  },
+  {
+   "role": "Tiêu đề phụ hero",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -25,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#252322",
+   "effects": "none",
+   "sample": "Chất son velvet mịn lì ấn tượng\nLên màu rõ chỉ sau một lần chạm",
+   "from": "Reborn 64fcf0 / P1 / 00 인트로 / txt (30 px @1000)"
+  },
+  {
+   "role": "Nhãn dải băng (RENEWAL / POINT 0N)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on element strip_point_red / strip_renewal_red (#9F2929)",
+   "sample": "POINT 01",
+   "from": "Reborn 64fcf0 / P2 / 03 포인트 1 / 그룹 71 / point (35 px @1000); RENEWAL 35 px tracking 0"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": -30,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "none",
+   "sample": "Last Velvet Lip Tint",
+   "from": "Reborn 64fcf0 / P1 / 02 컬러 / txt / Last Velvet Lip Tint (60 px @1000); '2026 NEW Velvet Tint' same style #373737"
+  },
+  {
+   "role": "Tiêu đề mục tiếng Anh (line-up)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "PNG lettering color_line_up_charcoal; fallback SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 76,
+   "tracking": -20,
+   "leading": 1.14,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "none",
+   "sample": "color line up",
+   "from": "Reborn 64fcf0 / P1 / 02 컬러 / color line up (70 px @1000)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (Point / RENEWAL)",
+   "font_original": "SVN-UniversExtended-Bold + SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Bold / Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 49,
+   "tracking": -30,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#444444",
+   "effects": "Bold for the key words, Regular for the rest; RENEWAL headline 43 px #373737 with the last line in #9F2929",
+   "sample": "Chỉ một lần chạm\nđã đủ nổi bật",
+   "from": "Reborn 64fcf0 / P2 / 03 포인트 1 / 그룹 71 (45 px @1000, leading 60); 02 컬러 / 리뉴얼 (40 px, leading 55)"
+  },
+  {
+   "role": "Nhãn chữ hoa nhỏ (Small caps)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#81848A",
+   "effects": "sits on a 1 px #81848A rule (left label + right label)",
+   "sample": "( 11 Màu )   new velvet.",
+   "from": "Reborn 64fcf0 / P1 / 02 컬러 / 리뉴얼 / 상단 (23.9 px @1000)"
+  },
+  {
+   "role": "Số thứ tự màu (chip màu)",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU Baskerville Book Regular (substitute — Times New Roman is not in the kit)",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 44,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#F0707B",
+   "effects": "colour = the shade (01 #F0707B, 02 #C53724, 04 #C14739, 12 #B74B34, 14 #A93437, 15 #87242A, 23 #B86860, 24 #AF5454, 25 #8C4237, 39 #7E352D)",
+   "sample": "01",
+   "from": "Reborn 64fcf0 / P1 / 02 컬러 / 컬러칩 / 01 / 01 / txt (41.1 px @1000)"
+  },
+  {
+   "role": "Tên màu + mô tả sắc độ tiếng Việt (chip màu)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": -30,
+   "leading": 1.35,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "line 2 (VN colour) #7D7D7D",
+   "sample": "EXTRA PURE\nHồng san hô",
+   "from": "Reborn 64fcf0 / 컬러칩 / 01 / 01 / txt (18.5 px @1000)"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#303030",
+   "effects": "in round brackets",
+   "sample": "( 11 màu | 5g )",
+   "from": "Reborn 64fcf0 / P1 / 01 소개 (24 px @1000)"
+  },
+  {
+   "role": "Tiêu đề khung Key Point",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#303030",
+   "effects": "right-aligned '(VELVET)' 32 px same font; 2 px rule under",
+   "sample": "Key Point",
+   "from": "Reborn 64fcf0 / P1 / 01 소개 / box 복사 / Key Point (50 px @1000)"
+  },
+  {
+   "role": "Mục danh sách (Key Point)",
+   "font_original": "SVN-UniversExtended-Regular + UniversLTStd-BoldEx (numbers)",
+   "font_kit": "SVN-Univers Extended Regular / Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf; fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -50,
+   "leading": 2.62,
+   "case": "sentence",
+   "color": "#444444",
+   "effects": "number '01' 24 px bold before text; 1 px #9A9A9A rule between rows",
+   "sample": "11 sắc màu được tuyển chọn",
+   "from": "Reborn 64fcf0 / P1 / 01 소개 / box 복사 (35 px @1000, leading 91.8)"
+  },
+  {
+   "role": "Tiêu đề COLOR CHART",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "PNG lettering color_chart_serif_red; fallback SFU Baskerville Book Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 76,
+   "tracking": -25,
+   "leading": 0.71,
+   "case": "upper",
+   "color": "#9F2929",
+   "effects": "thin vertical bars '|' left and right, 2 spaces padding",
+   "sample": "|  COLOR CHART  |",
+   "from": "Reborn 64fcf0 / P2 / 03 포인트 1 / |  COLOR CHART  | (70 px @1000)"
+  },
+  {
+   "role": "Dòng phụ COLOR CHART",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#999999",
+   "effects": "none",
+   "sample": "last velvet lip tint",
+   "from": "Reborn 64fcf0 / P2 / 03 포인트 1 (30 px @1000)"
+  },
+  {
+   "role": "Tiêu đề lưu ý",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#9F2929",
+   "effects": "none",
+   "sample": "Notice",
+   "from": "Reborn 64fcf0 / P2 / notice / txt / Notice (50 px @1000)"
+  },
+  {
+   "role": "Nội dung lưu ý",
+   "font_original": "SVN-UniversExtended-Bold / Regular",
+   "font_kit": "SVN-Univers Extended Bold / Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf; fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": -30,
+   "leading": 1.18,
+   "case": "sentence",
+   "color": "#111111",
+   "effects": "first sentence Bold; disclaimer line 16 px #939393",
+   "sample": "Do đặc tính công thức, bề mặt son có thể…",
+   "from": "Reborn 64fcf0 / P2 / notice (22 px @1000)"
+  },
+  {
+   "role": "Chân trang bản quyền",
+   "font_original": "UniversLTStd-Ex + Pretendard-Regular",
+   "font_kit": "SVN-Univers Extended Regular + Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 18,
+   "tracking": -25,
+   "leading": 1.67,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "'LICENSED BY' + white BBIA logo left, legal text 13 px Be Vietnam Pro right, on #111111 bar 195 px high",
+   "sample": "LICENSED BY",
+   "from": "Reborn 64fcf0 / P2 / B라이센스 / TT (17 px / 12 px @1000)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "last_velvet_lip_tint_charcoal",
+   "text": "LAST VELVET LIP TINT",
+   "desc": "Wordmark 2 dòng 'LAST VELVET / LIP TINT' dùng font Univers Extended Bold in hoa, màu than #252322, căn giữa, dòng 2 ngắn hơn; chữ bản rộng, giãn dòng khít 1.13. Là chữ gõ chứ không phải vẽ tay, nhưng bộ kit không có Univers LT Std nên dùng file PNG làm tham chiếu.",
+   "asset": "assets/lvlt__lettering__last_velvet_lip_tint_charcoal.webp",
+   "variants": [],
+   "font_original": "UniversLTStd-BoldEx 79.8 px @1000, tracking 0, leading 89.8",
+   "recipe": "Dùng file PNG (642×149 @1000 → rộng 693 px @1080). Dựng lại: SVN-Univers Extended Bold 86 px, tracking 0, line-height 1.13, màu #252322, căn giữa, 2 dòng 'LAST VELVET' / 'LIP TINT'.",
+   "ai_prompt": "Two-line centred wordmark 'LAST VELVET' over 'LIP TINT', wide extended grotesque sans (Univers Extended Bold), all caps, charcoal #252322, no effects, transparent background",
+   "when": "Hero/cover của mọi thiết kế LVLT, đặt dưới sản phẩm hoặc làm tiêu đề dòng trên trang line-up (bản #303030 = cùng PNG đổi màu).",
+   "dont": [
+    "Không trình bày bằng font serif hoặc font chữ hẹp (condensed).",
+    "Không thêm viền, không đổ bóng, không tô chuyển sắc (gradient).",
+    "không đặt trên dải màu đỏ"
+   ],
+   "svg": "assets/lvlt__lettering__last_velvet_lip_tint_charcoal.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#252322), 8 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  },
+  {
+   "id": "color_chart_serif_red",
+   "text": "|  COLOR CHART  |",
+   "desc": "Chữ hoa serif 'COLOR CHART' màu đỏ nhung #9F2929 được kẹp giữa hai vạch dọc mảnh; là tiêu đề serif duy nhất trên trang.",
+   "asset": "assets/lvlt__lettering__color_chart_serif_red.webp",
+   "variants": [],
+   "font_original": "TimesNewRomanPSMT 70 px @1000, tracking -25",
+   "recipe": "SFU Baskerville Book Regular 76 px, viết hoa, tracking -25, #9F2929, gạch đứng '|' cùng font kèm hai khoảng trắng mỗi bên; dòng phụ 'LAST VELVET LIP TINT' dùng SVN-Univers Extended Regular 32 px #999999, căn giữa cách bên dưới 22 px.",
+   "ai_prompt": "Serif all-caps title 'COLOR CHART' between two thin vertical bars, deep velvet red #9F2929, classic Times-like serif, centred, transparent background",
+   "when": "Phía trên danh sách màu / thẻ bảng màu",
+   "dont": [
+    "Không đổi màu theo từng shade",
+    "Không dùng cho các tiêu đề khác"
+   ],
+   "svg": "assets/lvlt__lettering__color_chart_serif_red.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#9F2929), 9 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  },
+  {
+   "id": "color_line_up_charcoal",
+   "text": "COLOR LINE UP",
+   "desc": "Tiêu đề mục một dòng dùng chữ hoa Univers Extended Bold, màu #303030.",
+   "asset": "assets/lvlt__lettering__color_line_up_charcoal.webp",
+   "variants": [],
+   "font_original": "UniversLTStd-BoldEx 70 px @1000, tracking -20",
+   "recipe": "SVN-Univers Extended Bold 76 px, tracking -20, #303030, viết hoa, căn giữa.",
+   "ai_prompt": "Single line all caps 'COLOR LINE UP', extended bold grotesque, charcoal #303030, transparent background",
+   "when": "Phía trên lưới ô màu",
+   "dont": [
+    "Không đổ màu nền bên trong."
+   ],
+   "svg": "assets/lvlt__lettering__color_line_up_charcoal.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#303030), 6 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "strip_point_red",
+   "name": "Dải nhãn đỏ velvet (POINT)",
+   "type": "tab",
+   "asset": "assets/lvlt__element__strip_point_red.webp",
+   "desc": "Thanh màu đặc #9F2929 làm mờ mềm hai đầu trái/phải như dải ruy-băng cọ mềm; nhãn căn giữa bằng chữ in hoa trắng font Univers Extended Bold.",
+   "spec": "@1080: 403×63 px, nền #9F2929, độ mờ giảm dần xuống ~8% ở khoảng ~22 px hai bên mép, không bo góc; chữ 'POINT 01' SVN-Univers Extended Bold 38 px màu trắng, tracking -25, căn giữa",
+   "when": "Nhãn eyebrow phía trên mỗi tiêu đề Point",
+   "placement": "Căn giữa, phía trên headline 40 px",
+   "from": "Reborn 64fcf0 / P2 / 03 포인트 1 / 그룹 71 / point / 사각형 826 복사 (export 089, 373×58 @1000)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "strip_renewal_red",
+   "name": "Dải băng RENEWAL",
+   "type": "tab",
+   "asset": "assets/lvlt__element__strip_renewal_red.webp",
+   "desc": "Cùng thanh đỏ nhung viền mờ đó nhưng bản rộng hơn, mang chữ 'RENEWAL'.",
+   "spec": "@1080: 474×63 px màu #9F2929 làm mềm hai đầu; 'RENEWAL' font SVN-Univers Extended Bold 38 px màu trắng tracking 0",
+   "when": "Thông điệp đổi mới bao bì (bao bì cũ và mới)",
+   "placement": "Căn giữa phía trên tiêu đề section 'LAST VELVET LIP TINT'",
+   "from": "Reborn 64fcf0 / P1 / 02 컬러 / txt / 사각형 826 (export 008, 439×58 @1000)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "card_colorchart",
+   "name": "Thẻ bảng màu (kết cấu + môi)",
+   "type": "card",
+   "asset": "assets/lvlt__element__card_colorchart_01_extra_pure.webp",
+   "desc": "Mỗi shade gồm: ô vuông bên trái là swatch chất liệu kèm nét quẹt cọ, bên phải là ảnh macro môi; bên dưới trên nền trắng là số + tên shade font serif theo màu shade, tag mùa in HOA xám nhạt, mô tả màu tiếng Việt in HOA màu đen. File: lvlt__element__card_colorchart_<code>_<slug>.png cho đủ 10 shade catalog (tên đã gắn cứng đúng như trang gốc).",
+   "spec": "@1080: 896×482 (830×446 @1000); texture chiếm 0–40% chiều rộng, ảnh môi 40–100%; dải nhãn trắng cao 25%; xếp dọc cách bước 81 px (519.6 @1000) trên nền trắng",
+   "when": "Bảng màu / chi tiết từng màu; mỗi màu một thẻ",
+   "placement": "x 92 px, toàn chiều rộng nội dung, dưới tiêu đề COLOR CHART",
+   "from": "Reborn 64fcf0 / P2 / 03 포인트 1 / 발색 / 01…39 (exports 091–101; 31 Dating Scandal excluded — not in catalog)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "chip_tile",
+   "name": "Chip màu (ô chất liệu + thẻ trắng)",
+   "type": "card",
+   "asset": "assets/lvlt__element__spec_chip_tile.webp",
+   "desc": "Ô chất son gần vuông có vệt cọ quét chéo, phía dưới là thẻ trắng hiển thị số shade kiểu serif theo màu shade, tên shade in hoa và tên màu tiếng Việt.",
+   "spec": "@1080: rộng 203 px; phần chất son 203×214 (object-fit cover từ file lvlt__product__<code>_<slug>_texture.png), thẻ trắng 203×163; số màu SFU Baskerville 44 px theo mã màu, tên SVN-Univers Extended Regular 20 px #303030, tên tiếng Việt 20 px #7D7D7D; lưới 4 ô mỗi hàng, rãnh 16 px, bước hàng 427 px, bắt đầu x 110",
+   "when": "Lưới line-up màu",
+   "placement": "Dưới tiêu đề COLOR LINE UP, chia 4 cột",
+   "from": "Reborn 64fcf0 / P1 / 02 컬러 / 컬러칩 (사각형 829 188×151 + 사각형 829 복사 188×198 @1000)",
+   "svg": "assets/lvlt__element__spec_chip_tile.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "packaging_box_black",
+   "name": "Hộp giấy đen",
+   "type": "shape",
+   "asset": "assets/lvlt__element__packaging_box_black_page.webp",
+   "desc": "Vỏ hộp ngoài đen lì có hoa văn chữ serif cỡ lớn chìm đồng màu (tone-on-tone), chữ in hoa trắng nhỏ 'LAST VELVET LIP TINT' ở trên và logo BBIA ở dưới.",
+   "spec": "Giữ nguyên tỷ lệ đặt cạnh thân tuýp; chiều cao ≈ chiều cao tuýp × 1.05",
+   "when": "Thông điệp đổi mới / mở hộp / quà tặng",
+   "placement": "Bên trái hoặc phía sau tuýp sản phẩm",
+   "from": "Reborn 64fcf0 / 02 컬러 / 리뉴얼 / 누끼 / new / 라스트벨벳틴트_동남아_단상자 (export 017)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "new_frame_red",
+   "name": "Khung NEW (so sánh cũ và mới)",
+   "type": "frame",
+   "asset": "assets/lvlt__element__spec_new_frame_red.webp",
+   "desc": "Thẻ trắng viền đỏ nhung 4 px chứa bao bì mới, thanh đỏ dưới đáy có chữ 'NEW' in hoa trắng; bao bì cũ đặt trên thẻ trắng trơn bên trái.",
+   "spec": "@1080: thẻ 481×717, viền 4 px #9F2929, thanh đáy 481×64 #9F2929, 'NEW' SVN-Univers Extended Regular 32 px trắng tracking -30; thẻ bao bì cũ 421×627 #FFFFFF viền 1 px #F0F0F0",
+   "when": "Chỉ dùng khi so sánh bao bì trước và sau đổi mới",
+   "placement": "Hai thẻ đặt cạnh nhau, thẻ mới bên phải, căn thẳng đáy",
+   "from": "Reborn 64fcf0 / 02 컬러 / 리뉴얼 / 누끼 / new / 사각형 827 복사 + 복사 3 (exports 015, 016)",
+   "svg": "assets/lvlt__element__spec_new_frame_red.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "topline_labels",
+   "name": "Đường kẻ mảnh kèm nhãn chữ hoa nhỏ",
+   "type": "divider",
+   "asset": "assets/lvlt__element__spec_topline_labels.webp",
+   "desc": "Đường kẻ xám 1 px toàn chiều rộng với nhãn nhỏ trong ngoặc bên trái và thẻ ngắn bên phải.",
+   "spec": "@1080: đường kẻ 1 px #81848A độ mờ 60%, từ x 53 đến 1028; nhãn SVN-Univers Extended Regular 26 px #81848A viết hoa toàn bộ, tracking -30, đặt phía trên đường kẻ 8 px",
+   "when": "Đầu một mục (làm mới / line-up)",
+   "placement": "y ≈ 40 px tính từ đỉnh phần",
+   "from": "Reborn 64fcf0 / 02 컬러 / 리뉴얼 / 상단 (export 011)",
+   "svg": "assets/lvlt__element__spec_topline_labels.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "key_point_box",
+   "name": "Hộp danh sách Key Point",
+   "type": "card",
+   "asset": "assets/lvlt__element__spec_key_point_box.webp",
+   "desc": "Danh sách căn trái: chữ in hoa đậm 'KEY POINT' + '(VELVET)' bên phải, đường kẻ 2 px, ba dòng đánh số đậm nhỏ ngăn cách bằng gạch mảnh.",
+   "spec": "@1080: rộng 931 px; tiêu đề 54 px SVN-Univers Extended Bold #303030; đường kẻ 2 px #303030; hàng cao 99 px, số thứ tự 24 px Bold, chữ 38 px Regular #444444, đường kẻ 1 px #9A9A9A",
+   "when": "Tóm tắt công dụng bên dưới ảnh dàn line-up",
+   "placement": "x 73, đáy phần intro trên nền chuyển sắc bạc",
+   "from": "Reborn 64fcf0 / P1 / 01 소개 / box 복사 (export 084)",
+   "svg": "assets/lvlt__element__spec_key_point_box.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "licence_bar",
+   "name": "Thanh chân trang bản quyền",
+   "type": "shape",
+   "asset": "assets/lvlt__element__spec_licence_bar.webp",
+   "desc": "Thanh chân trang màu gần đen đặc ở mép dưới cùng, bên trái gồm chữ 'LICENSED BY' + logo BBIA trắng, bên phải là dòng thông tin pháp lý.",
+   "spec": "@1080: toàn chiều rộng × 195 px, #111111; logo trắng rộng 118 px tại x 70; chữ 13–18 px trắng",
+   "when": "Cuối trang chi tiết / end card",
+   "placement": "Mép dưới",
+   "from": "Reborn 64fcf0 / P2 / B라이센스 / 사각형 680 (export 123)",
+   "svg": "assets/lvlt__element__spec_licence_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_color_chart",
+   "name": "Bản đồ sắc độ 4 góc (LAST VELVET LIP )",
+   "type": "chart",
+   "asset": "assets/lvlt__element__kit_color_chart.webp",
+   "svg": "assets/lvlt__element__kit_color_chart.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục 0.8 px SÁNG/TỐI/ẤM/LẠNH kèm viên màu 45° kế thừa trực tiếp từ Color Chart BBIA HQ.",
+   "spec": "Nền trắng sạch thoáng, không thừa đường kẻ.",
+   "when": "Trang so sánh màu sắc giúp khách chọn đúng sắc độ phù hợp tông da",
+   "placement": "Chính giữa ảnh 4:5 hoặc 1:1 ở lớp L2"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (LAST VELVET LIP )",
+   "type": "bar",
+   "asset": "assets/lvlt__element__kit_shade_index_bar.webp",
+   "svg": "assets/lvlt__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45° chuẩn BBIA.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chú thích mã màu trên bài swatch môi hoặc ảnh SKU",
+   "placement": "Dưới chân ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_trio",
+   "name": "Hero — bộ ba tuýp trên nền bạc",
+   "format": "detail_1000w (crop to 4x5/9x16)",
+   "ref": "refs/lvlt__ref__hero_trio.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4148,
+     "y": 0.0417,
+     "w": 0.163,
+     "h": 0.025,
+     "px": [
+      448,
+      80,
+      176,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA đen (asset thương hiệu) căn giữa trên"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.0815,
+     "y": 0.1,
+     "w": 0.837,
+     "h": 0.5792,
+     "px": [
+      88,
+      192,
+      904,
+      1112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "3 thỏi son (một nghiêng trái, một dựng thẳng phía sau, một nghiêng phải) + đầu cọ mở ở giữa, bóng phản chiếu nhẹ trên nền"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1778,
+     "y": 0.7375,
+     "w": 0.6444,
+     "h": 0.0792,
+     "px": [
+      192,
+      1416,
+      696,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering last_velvet_lip_tint_charcoal"
+    },
+    {
+     "name": "tiêu đề phụ",
+     "x": 0.2333,
+     "y": 0.8458,
+     "w": 0.5444,
+     "h": 0.0375,
+     "px": [
+      252,
+      1624,
+      588,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "tiêu đề phụ hero 2 dòng"
+    }
+   ],
+   "rules": [
+    "Nền chuyển sắc sáng ở phía trên, xám đậm nhất phía sau sản phẩm rồi nhạt dần trở lại dưới phần tiêu đề",
+    "Không dùng người mẫu, không dùng đạo cụ",
+    "Toàn bộ chữ dùng màu #252322 trên nền bạc sáng"
+   ],
+   "target_format": "detail_1000w (crop to 4x5/9x16)",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    876,
+    1600
+   ]
+  },
+  {
+   "id": "color_chart_list",
+   "name": "Point + cụm thẻ COLOR CHART xếp chồng",
+   "format": "detail_1000w",
+   "ref": "refs/lvlt__ref__colorchart_page.webp",
+   "zones": [
+    {
+     "name": "Dải điểm nhấn",
+     "x": 0.312,
+     "y": 0.0339,
+     "w": 0.376,
+     "h": 0.0218,
+     "px": [
+      312,
+      112,
+      376,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Dải chuyển sắc đỏ 'POINT 01'"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.102,
+     "y": 0.0654,
+     "w": 0.78,
+     "h": 0.0484,
+     "px": [
+      102,
+      216,
+      780,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề chính 3 dòng về lựa chọn màu sắc"
+    },
+    {
+     "name": "COLOR CHART",
+     "x": 0.196,
+     "y": 0.1356,
+     "w": 0.608,
+     "h": 0.0387,
+     "px": [
+      196,
+      448,
+      608,
+      128
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'| COLOR CHART |' + 'LAST VELVET LIP TINT'"
+    },
+    {
+     "name": "các thẻ (card)",
+     "x": 0.102,
+     "y": 0.2155,
+     "w": 0.796,
+     "h": 0.7651,
+     "px": [
+      102,
+      712,
+      796,
+      2528
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "5 thẻ màu xếp dọc (vệt son + ảnh môi + nhãn tên màu)"
+    }
+   ],
+   "rules": [
+    "nền trắng",
+    "Mỗi màu một thẻ, xếp theo đúng thứ tự catalog 01→39",
+    "Tỷ lệ tính theo artboard P2 cao 10742 px"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     3304
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     3264
+    ]
+   },
+   "ref_size": [
+    476,
+    1571
+   ]
+  },
+  {
+   "id": "chip_grid",
+   "name": "Lưới chip màu line-up",
+   "format": "detail_1000w",
+   "ref": "refs/lvlt__ref__chip_grid.webp",
+   "zones": [
+    {
+     "name": "hàng 1",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.3056,
+     "px": [
+      0,
+      0,
+      1080,
+      440
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "4 chips"
+    },
+    {
+     "name": "hàng 2",
+     "x": 0.0,
+     "y": 0.3444,
+     "w": 1.0,
+     "h": 0.3056,
+     "px": [
+      0,
+      496,
+      1080,
+      440
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "4 chips"
+    },
+    {
+     "name": "hàng 3",
+     "x": 0.0,
+     "y": 0.6944,
+     "w": 0.7444,
+     "h": 0.3056,
+     "px": [
+      0,
+      1000,
+      804,
+      440
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Các chip màu còn lại, căn trái"
+    }
+   ],
+   "rules": [
+    "Tỷ lệ tính theo khối lưới (796×1135 ở khổ 1000 px)",
+    "Chip gồm ô texture + thẻ trắng (thành phần chip_tile)",
+    "Thứ tự sắp xếp = đúng thứ tự catalog"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    794,
+    1133
+   ]
+  },
+  {
+   "id": "point_wand_smear",
+   "name": "Trang Point — thân son, đầu cọ mở và vệt swatch",
+   "format": "detail_1000w (crop to 4x5)",
+   "ref": "refs/lvlt__ref__point02_wand_smear.webp",
+   "zones": [
+    {
+     "name": "Dải băng",
+     "x": 0.2963,
+     "y": 0.0833,
+     "w": 0.4037,
+     "h": 0.025,
+     "px": [
+      320,
+      160,
+      436,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Dải chuyển sắc đỏ 'POINT 02'"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.1926,
+     "y": 0.1417,
+     "w": 0.6296,
+     "h": 0.1,
+     "px": [
+      208,
+      272,
+      680,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề chính in đậm 3 dòng nhấn mạnh độ lên màu"
+    },
+    {
+     "name": "vệt chất (smear)",
+     "x": 0.3926,
+     "y": 0.7583,
+     "w": 0.4296,
+     "h": 0.1333,
+     "px": [
+      424,
+      1456,
+      464,
+      256
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Vệt son tint nhung đỏ ở cạnh dưới"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.1111,
+     "y": 0.2917,
+     "w": 0.7556,
+     "h": 0.55,
+     "px": [
+      120,
+      560,
+      816,
+      1056
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Thỏi son tint và đầu cọ mở",
+     "layer_note": "L2 đặt trên: smear (L1)"
+    }
+   ],
+   "rules": [
+    "Nền #DCDBD9 với phần trên sáng hơn",
+    "Vệt chất sử dụng ảnh Nukki kết cấu sản phẩm"
+   ],
+   "target_format": "detail_1000w (crop to 4x5)",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    965,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki thỏi son (thân đen lì, phần đáy chuyển sắc đỏ theo màu son, chữ BBIA trắng ở đáy, chữ 'LAST VELVET LIP TINT' chạy dọc); hiển thị 1 thỏi dựng đứng hoặc bộ ba, kèm đầu cọ mở nắp khi mô tả chất son; đặt vệt chất son Nukki cạnh đầu cọ",
+  "model": "Không dùng trên trang không có người mẫu (có phiên bản người mẫu nhưng chưa trích xuất); ảnh môi chỉ đặt trong thẻ bảng màu",
+  "background": "Studio bạc chuyển sắc #E8E8EA→#A8A9AD, xám nhạt ấm #DCDBD9, nền trắng cho bảng màu",
+  "light": "Ánh sáng từ trên xuống dịu nhẹ, vệt sáng bóng dọc thân thỏi son, sàn phản chiếu như gương",
+  "props": "Không; sử dụng hộp giấy đen cho ảnh unboxing/renewal"
+ },
+ "copy_voice": "VN ngắn, chắc, kiểu tạp chí: headline CAPS Univers Extended, một dòng nhấn đỏ; giữ EN cho tên line, tên shade ('01 EXTRA PURE'), 'RENEWAL', 'POINT 01', 'COLOR CHART', 'KEY POINT'. Không dùng emoji, không hashtag trên trang mô tả.",
+ "do": [
+  "Dùng gradient bạc full khung, sản phẩm ở giữa, chữ đen than",
+  "Một điểm nhấn đỏ #9F2929 mỗi khung (strip hoặc dòng chữ)",
+  "Tên shade đúng facts.json, số màu serif tô màu shade",
+  "Logo đen trên nền bạc/trắng, trắng chỉ trên thanh footer đen"
+ ],
+ "dont": [
+  "Không dùng nền hồng/kẹo hay gradient màu của Over Glaze/Glow Tint",
+  "Không dùng chữ serif cho headline (serif chỉ cho số màu và COLOR CHART)",
+  "Không đưa 31 Dating Scandal hay số '11 màu' vào thiết kế khi chưa được duyệt (catalog có 10 màu)",
+  "Không ghi claim độ bền/không trôi ('Bền màu lâu trôi', 'giữ sắc lâu hơn') nếu chưa có duyệt",
+  "Không làm bokeh bằng ảnh sản phẩm mờ"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/lvlt__ref__hero_trio.webp",
+   "shows": "Hero: logo BBIA, bộ 3 thỏi son kèm đầu cọ trên nền gradient bạc, tiêu đề 'LAST VELVET LIP TINT' và dòng phụ"
+  },
+  {
+   "file": "refs/lvlt__ref__renewal_old_new.webp",
+   "shows": "hairline labels, RENEWAL strip, section title + (BAO BÌ MỚI), old vs NEW frame, renewal headline with red line, COLOR LINE UP"
+  },
+  {
+   "file": "refs/lvlt__ref__chip_grid.webp",
+   "shows": "Lưới chip màu gồm ô chất son, thẻ trắng và số serif cùng màu son (gồm mã 31 — chưa có trong catalog)"
+  },
+  {
+   "file": "refs/lvlt__ref__lineup_keypoint.webp",
+   "shows": "Line-up 11 thỏi trên nền bạc, dòng thông số, khung danh sách KEY POINT"
+  },
+  {
+   "file": "refs/lvlt__ref__colorchart_page.webp",
+   "shows": "Dải POINT 01, tiêu đề chính, mục | COLOR CHART | và các thẻ bảng màu xếp chồng"
+  },
+  {
+   "file": "refs/lvlt__ref__point02_wand_smear.webp",
+   "shows": "Point 02: tuýp sản phẩm, đầu cọ và vệt màu đỏ trên nền xám ấm"
+  },
+  {
+   "file": "refs/lvlt__ref__point03_arm_swatch.webp",
+   "shows": "Dải Point 03, tiêu đề chính và hàng swatch lên tay"
+  },
+  {
+   "file": "refs/lvlt__ref__notice.webp",
+   "shows": "Khối lưu ý (nền #F5F5F5, tiêu đề đỏ, ảnh tuýp trong khung viền 1 px)"
+  },
+  {
+   "file": "refs/lvlt__ref__footer_emboss.webp",
+   "shows": "Cuối trang: mục lưu ý, chữ LAST VELVET LIP TINT dập nổi trên nền đỏ có vân và thanh bản quyền đen"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gradient silver studio",
+    "product 01, 14, 25 + wand 02",
+    "lettering last_velvet_lip_tint_charcoal",
+    "element strip_renewal_red",
+    "element topline_labels",
+    "brand logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gradient silver studio",
+    "element strip_point_red",
+    "colour line-up: products 01, 02, 04, 15, 14, 23, 25 (group 674 px)",
+    "lettering last_velvet_lip_tint_charcoal",
+    "textures as swatch band below the content box",
+    "element licence_bar (no text)",
+    "brand logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Trang nguồn ghi '11 màu' và có 31 Dating Scandal ('Coming soon'); catalog TSV chỉ có 10 màu Black Edition — 31 có bán không, và câu '11 sắc màu tuyển chọn' có được dùng?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Nhãn mùa trên thẻ colour chart (vd 14 Chill Boss 'BRIGHT SPRING', 12 'DARK AUTUMN') không có trong TSV — có dùng làm thông tin chính thức không?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Hex shade lấy từ research v1, TSV không có hex — cần xác nhận hoặc lấy từ thẻ số màu trên trang (đã ghi kèm)",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Univers LT Std (BoldEx/Ex) và Times New Roman không có trong kit; đang thay bằng SVN-Univers Extended và SFU Baskerville — xin duyệt",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Texture Nukki thiếu 04 Extra Mood và 39 Feign Longing (thẻ colour chart vẫn có)",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Trang có bản có người mẫu (Reborn có model) — chưa trích xuất; ảnh Point 02/03 là ảnh dựng, có ảnh 'ChatGPT Image' trong footer — ảnh AI có được dùng lại không?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Key Point 03 'Màu son bền đẹp, giữ sắc lâu hơn' và Point 03 'MÀU SON BỀN ĐẸP ẤN TƯỢNG' là claim độ bền — có nằm trong claim được duyệt không (TSV: 'có thể dặm lại sau ăn uống')?",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Last Velvet Lip Tint): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Nền xám bạc studio dọc: gradient #E8E8EA (trên) → #BFC0C4 → #A8A9AD (giữa), sàn phản chiếu nhẹ; không dùng nền.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #9F2929 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Last Velvet Lip Tint): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Last Velvet Lip Tint): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Last Velvet Lip Tint): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

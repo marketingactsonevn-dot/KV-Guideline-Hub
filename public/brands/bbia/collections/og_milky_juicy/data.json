@@ -1,0 +1,436 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "og_milky_juicy",
+ "name": "Milky Juicy",
+ "product_type": "lip gloss",
+ "use_when": "Thiết kế cho BBIA Over Glaze Milky Juicy (Plop) (09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop). Unit rút gọn được dựng từ 3 ảnh SKU_ECOM và hệ nền tảng Over Glaze theo quyết định [Q07] (26/11/2026); đọc LINE.md của dòng og trước trong lúc chờ bổ sung bộ KV và trang mô tả từ HQ.",
+ "aliases": [
+  "milky juicy",
+  "Over Glaze Plop",
+  "Plop",
+  "퐁당",
+  "2025 S/S Over Glaze",
+  "09 Apricot Plop",
+  "10 Strawberry Plop",
+  "11 Cherry Plop",
+  "살구 퐁당",
+  "딸기 퐁당",
+  "앵두 퐁당"
+ ],
+ "applies_to_lines": [
+  "og"
+ ],
+ "shades": [
+  {
+   "code": "09",
+   "name": "Apricot Plop",
+   "hex": "#E67A71",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[09] (catalog)"
+  },
+  {
+   "code": "10",
+   "name": "Strawberry Plop",
+   "hex": "#E47A90",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[10] (catalog)"
+  },
+  {
+   "code": "11",
+   "name": "Cherry Plop",
+   "hex": "#DD6D71",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[11] (catalog)"
+  }
+ ],
+ "story": "Bộ 3 màu Xuân–Hè 2025 của Over Glaze mang chủ đề trái cây tươi rơi vào sữa ngọt ('Plop' / Milky Juicy): 09 Apricot Plop (cam mơ sữa), 10 Strawberry Plop (hồng dâu sữa) và 11 Cherry Plop (đỏ anh đào sữa). Hiện sử dụng bản rút gọn từ 3 ảnh SKU_ECOM và hệ thống core Over Glaze (đang chờ bổ sung KV và mô tả chính thức từ HQ).",
+ "mood_keywords": [
+  "Sắc sữa dịu nhẹ",
+  "căng mọng",
+  "giọt căng mọng",
+  "bóng pastel",
+  "Sữa trái cây",
+  "Ảnh SKU nền trắng tinh gọn"
+ ],
+ "signature": [
+  "Unit rút gọn [Q07]: kế thừa toàn bộ hệ thống cốt lõi của Over Glaze (lettering Over Glaze, font SVN-Univers Extended + Be Vietnam Pro, ảnh môi bóng ướt).",
+  "Bảng màu sữa trái cây sáng: 09 Apricot Plop (#F07C7B), 10 Strawberry Plop (#EA819F), 11 Cherry Plop (#F26F7F) trên nền trắng sạch #FFFFFF",
+  "Bố cục SKU TMĐT 1:1: lockup BBIA | OFFICIAL STORE đen giữa trên, chai son đứng trái trên vệt gel bóng, thanh màu ngang + ảnh cận môi bên phải",
+  "Trạng thái nguồn: chưa có KV/Description/Nukki riêng trên SSD — tuyệt đối không tự bịa lettering hay đồ hoạ mới cho tới khi nhận bộ KV HQ"
+ ],
+ "sources": [
+  {
+   "file": "research/_web/bbia_official.md",
+   "what": "Edition table: 'Milky Juicy' name not found (UNVERIFIED); closest = 2025 S/S Over Glaze 3 colours (09 살구 퐁당 / 10 딸기 퐁당 / 11 앵두 퐁당), Zigzag 2025-04-07, official mall 2025-04-21 (dailian.co.kr/news/view/1481572); text theme only, no motif/lettering described"
+  },
+  {
+   "file": "research/_ig/instagram_notes.md",
+   "what": "bbia.official 06–11/2026 scan: no Milky Juicy / Plop post observed"
+  },
+  {
+   "file": "research/BBIA/bbia_over_glaze/facts.json",
+   "what": "catalog: collection 'Milky Juicy' = 09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/SKU/BBIA_Over_Glaze_09..11_*_Plop_SKU_ECOM.jpg",
+   "what": "3 ảnh SKU TMĐT chính thức dùng dựng unit rút gọn theo quyết định chủ [Q07] (26/11/2026)"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "BBIA_Over_Glaze_09_Apricot_Plop_SKU_ECOM.jpg",
+   "use": "nền trắng tinh cho ảnh SKU và trang sạch"
+  },
+  {
+   "role": "chữ",
+   "hex": "#231815",
+   "from": "BBIA Brand Identity Guidebook (B6)",
+   "use": "logo BBIA | OFFICIAL STORE và chữ chính"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F07C7B",
+   "from": "BBIA_Over_Glaze_09_Apricot_Plop_SKU_ECOM.jpg (label bar)",
+   "use": "thanh nhãn và điểm nhấn màu 09 Apricot Plop"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#EA819F",
+   "from": "BBIA_Over_Glaze_10_Strawberry_Plop_SKU_ECOM.jpg (label bar)",
+   "use": "thanh nhãn và điểm nhấn màu 10 Strawberry Plop"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F26F7F",
+   "from": "BBIA_Over_Glaze_11_Cherry_Plop_SKU_ECOM.jpg (label bar)",
+   "use": "thanh nhãn và điểm nhấn màu 11 Cherry Plop"
+  }
+ ],
+ "gradients": [],
+ "typography": [
+  {
+   "role": "Nhãn thanh màu (SKU 1:1)",
+   "font_original": "Univers LT Std 75 Black / Condensed Bold",
+   "font_kit": "SVN-Univers Bold",
+   "font_kit_file": "fonts/SVN-Univers Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "09 APRICOT PLOP",
+   "from": "BBIA_Over_Glaze_09_Apricot_Plop_SKU_ECOM.jpg (kế thừa hệ font core Over Glaze)"
+  },
+  {
+   "role": "body / mô tả VN (kế thừa og)",
+   "font_original": "Pretendard / Noto Sans",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": -10,
+   "leading": 1.35,
+   "case": "sentence",
+   "color": "#231815",
+   "effects": "none",
+   "sample": "Lớp bóng siro sữa trái cây trong trẻo",
+   "from": "BBIA/lines/og/data.json (kế thừa core)"
+  }
+ ],
+ "lettering": [],
+ "elements": [
+  {
+   "id": "kit_shade_bar_09",
+   "name": "Thanh tên màu 09 APRICOT PLOP (Chuẩn SKU 1:1 HQ)",
+   "type": "bar",
+   "asset": "assets/og_milky_juicy__element__kit_shade_bar_09.webp",
+   "svg": "assets/og_milky_juicy__element__kit_shade_bar_09.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh chữ nhật 0 px màu cam đào #F07C7B chữ trắng đậm — tái dựng chính xác 1:1 thanh nhãn trên ảnh SKU gốc Milky Juicy.",
+   "spec": "Góc vuông 0 px, đặt ngang đúng bằng chiều rộng ảnh môi swatch ngay bên dưới.",
+   "when": "Ảnh SKU 1:1 Shopee/Lazada và bài giới thiệu màu 09 Apricot Plop",
+   "placement": "Phía trên ảnh môi swatch bên phải sản phẩm ở lớp L3"
+  },
+  {
+   "id": "kit_shade_bar_10",
+   "name": "Thanh tên màu 10 STRAWBERRY PLOP (Chuẩn SKU 1:1 HQ)",
+   "type": "bar",
+   "asset": "assets/og_milky_juicy__element__kit_shade_bar_10.webp",
+   "svg": "assets/og_milky_juicy__element__kit_shade_bar_10.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh chữ nhật 0 px màu hồng dâu sữa #EA819F chữ trắng đậm khớp ảnh SKU gốc Milky Juicy.",
+   "spec": "Góc vuông 0 px, căn thẳng cạnh trái/phải với ảnh môi swatch.",
+   "when": "Ảnh SKU 1:1 và bài giới thiệu màu 10 Strawberry Plop",
+   "placement": "Phía trên ảnh môi swatch ở lớp L3"
+  },
+  {
+   "id": "kit_shade_bar_11",
+   "name": "Thanh tên màu 11 CHERRY PLOP (Chuẩn SKU 1:1 HQ)",
+   "type": "bar",
+   "asset": "assets/og_milky_juicy__element__kit_shade_bar_11.webp",
+   "svg": "assets/og_milky_juicy__element__kit_shade_bar_11.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh chữ nhật 0 px màu đỏ cherry sữa #DF5874 chữ trắng đậm khớp bộ 3 Milky Juicy.",
+   "spec": "Góc vuông 0 px, đồng bộ tuyệt đối với 09 và 10.",
+   "when": "Ảnh SKU 1:1 và bài giới thiệu màu 11 Cherry Plop",
+   "placement": "Phía trên ảnh môi swatch ở lớp L3"
+  },
+  {
+   "id": "kit_color_chart",
+   "name": "Bản đồ 3 sắc độ Milky Juicy (Color Chart HQ)",
+   "type": "chart",
+   "asset": "assets/og_milky_juicy__element__kit_color_chart.webp",
+   "svg": "assets/og_milky_juicy__element__kit_color_chart.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục 0.8 px SÁNG/TỐI/ẤM/LẠNH kèm các viên màu bóng chéo 45° kế thừa trực tiếp từ Color Chart Over Glaze HQ.",
+   "spec": "Nền trắng sạch, trục mảnh tinh tế, dễ so sánh 3 màu sữa trái cây.",
+   "when": "Ảnh phụ sàn TMĐT / Feed so sánh 09–10–11",
+   "placement": "Chính giữa bố cục 4:5 hoặc 1:1 ở lớp L2"
+  },
+  {
+   "id": "kit_glass_slider",
+   "name": "Thanh trượt kính mờ Milky → Juicy Glow",
+   "type": "shape",
+   "asset": "assets/og_milky_juicy__element__kit_glass_slider.webp",
+   "svg": "assets/og_milky_juicy__element__kit_glass_slider.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh trượt kính mờ bán trong suốt chuẩn hiện đại của BBIA Hàn mô tả chất son sữa căng bóng.",
+   "spec": "Viền mảnh 1 px, chấm sáng trắng rõ nét.",
+   "when": "Mô tả đặc tính lớp bóng mọng trên ảnh phụ sàn / Story",
+   "placement": "Dưới cụm mô tả ngắn ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "sku_ecom_1x1",
+   "name": "SKU TMĐT 1:1 (Milky Juicy rút gọn)",
+   "format": "1x1",
+   "ref": "refs/og_milky_juicy__ref__sku_09_apricot_plop.webp",
+   "zones": [
+    {
+     "name": "cụm lockup cửa hàng",
+     "x": 0.2556,
+     "y": 0.037,
+     "w": 0.4889,
+     "h": 0.0741,
+     "px": [
+      276,
+      40,
+      528,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "BBIA | OFFICIAL STORE CHÍNH HÃNG TỪ HÀN QUỐC (giữa trên theo Q04)"
+    },
+    {
+     "name": "vệt chất (smear)",
+     "x": 0.0667,
+     "y": 0.237,
+     "w": 0.4444,
+     "h": 0.3556,
+     "px": [
+      72,
+      256,
+      480,
+      384
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Vệt gel bóng màu shade uốn phía sau chai"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.1778,
+     "y": 0.1926,
+     "w": 0.2333,
+     "h": 0.637,
+     "px": [
+      192,
+      208,
+      252,
+      688
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Chai Over Glaze nắp bạc đứng thẳng bên trái",
+     "layer_note": "L2 đặt trên: smear (L1)"
+    },
+    {
+     "name": "Thanh màu",
+     "x": 0.5667,
+     "y": 0.3185,
+     "w": 0.3111,
+     "h": 0.0519,
+     "px": [
+      612,
+      344,
+      336,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Thanh màu shade + chữ trắng IN HOA (09 APRICOT PLOP / 10 STRAWBERRY PLOP / 11 CHERRY PLOP)"
+    },
+    {
+     "name": "ảnh môi",
+     "x": 0.5667,
+     "y": 0.3926,
+     "w": 0.3111,
+     "h": 0.2444,
+     "px": [
+      612,
+      424,
+      336,
+      264
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh cận môi bóng ướt đặt dưới thanh tên màu"
+    }
+   ],
+   "rules": [
+    "Dựng theo đúng cấu trúc 3 ảnh SKU_ECOM trên SSD; nền trắng tuyệt đối #FFFFFF",
+    "Đặt tên màu và tên bộ sưu tập theo catalog TSV: Milky Juicy / 09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop",
+    "Chờ bổ sung bộ KV/Description HQ cho các khổ 4:5 và 9:16; tạm dùng hệ core lines/og nếu cần dựng social"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Dùng trực tiếp 3 ảnh SKU_ECOM (09–11 Plop) hoặc ảnh chụp BCPP / AI giữ đúng thân chai trong nắp bạc của Over Glaze (B5 + Q07)",
+  "model": "Ảnh môi bóng ướt sạch sáng hoặc ảnh mẫu HQ/AI/BCPP theo hệ core Over Glaze (B5)",
+  "background": "Trắng tinh #FFFFFF cho SKU TMĐT; nền pastel sáng nhẹ cho social (kế thừa core og)",
+  "light": "Ánh sáng studio trong, nổi bật độ bóng siro và ánh sữa nhẹ",
+  "props": "Giữ sạch tối giản (không tự bịa đạo cụ chủ đề riêng khi chưa có KV HQ)"
+ },
+ "copy_voice": "Kế thừa giọng văn tươi ngọt của Over Glaze; đặt tên màu đúng catalog TSV (09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop; collection Milky Juicy). Ghi chú chờ bổ sung KV HQ.",
+ "do": [
+  "Đọc lines/og/LINE.md trước, kết hợp 3 ảnh SKU_ECOM và bảng màu 09–11 Plop của unit rút gọn này (theo quyết định Q07)",
+  "Ghi chú rõ trong bàn giao rằng unit đang dùng bản rút gọn chờ bổ sung KV/Description HQ",
+  "Dùng đúng tên catalog TSV: Milky Juicy, 09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop"
+ ],
+ "dont": [
+  "Không tự bịa lettering hoặc nhận diện đồ hoạ Milky Juicy riêng khi chưa có file KV HQ",
+  "Không sai lệch màu sắc so với 3 ảnh SKU_ECOM và catalog TSV"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/og_milky_juicy__ref__sku_09_apricot_plop.webp",
+   "shows": "09 Apricot Plop — ảnh SKU TMĐT 1:1 (chai + vệt gel bóng + thanh tên màu + ảnh môi)"
+  },
+  {
+   "file": "refs/og_milky_juicy__ref__sku_10_strawberry_plop.webp",
+   "shows": "10 Strawberry Plop — ảnh SKU TMĐT 1:1"
+  },
+  {
+   "file": "refs/og_milky_juicy__ref__sku_11_cherry_plop.webp",
+   "shows": "11 Cherry Plop — ảnh SKU TMĐT 1:1"
+  }
+ ],
+ "templates": [],
+ "resolved_decisions": [
+  {
+   "topic": "BLOCKER_Q07",
+   "question": "No Milky Juicy design files (Description PSD/JPG, Extra banners, Nukki) exist on the SSD; per instruction no other source was used. Please provide the KV / Description / SNS files.",
+   "decision": "Đã chốt (26/11/2026): Giữ unit rút gọn og_milky_juicy dựng từ 3 ảnh SKU_ECOM (09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop) + hệ core Over Glaze, ghi chú chờ bổ sung KV/Description HQ.",
+   "source": "Chủ duyệt 26/11/2026 (Q07)"
+  },
+  {
+   "topic": "BLOCKER_Q07",
+   "question": "Name 'Milky Juicy' is not found in any official source; web notes suggest it is the 2025 S/S 'Plop' (퐁당) colours — confirm the official collection name in VN.",
+   "decision": "Đã chốt (26/11/2026): Giữ unit rút gọn og_milky_juicy dựng từ 3 ảnh SKU_ECOM (09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop) + hệ core Over Glaze, ghi chú chờ bổ sung KV/Description HQ.",
+   "source": "Chủ duyệt 26/11/2026 (Q07)"
+  },
+  {
+   "topic": "BLOCKER_Q07",
+   "question": "SKU folder holds '09_Apricot_Plop_SKU_ECOM.jpg', '10_Strawberry_Plop_SKU_ECOM.jpg', '11_Cherry_Plop_SKU_ECOM.jpg' (+ variants under Apple / Caramel / Cafe;in SKU names); not used per instruction — may they be used as the source for this collection?",
+   "decision": "Đã chốt (26/11/2026): Giữ unit rút gọn og_milky_juicy dựng từ 3 ảnh SKU_ECOM (09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop) + hệ core Over Glaze, ghi chú chờ bổ sung KV/Description HQ.",
+   "source": "Chủ duyệt 26/11/2026 (Q07)"
+  },
+  {
+   "topic": "BLOCKER_Q07",
+   "question": "No Nukki product/texture cut-outs for 09–11 — needed for any template.",
+   "decision": "Đã chốt (26/11/2026): Giữ unit rút gọn og_milky_juicy dựng từ 3 ảnh SKU_ECOM (09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop) + hệ core Over Glaze, ghi chú chờ bổ sung KV/Description HQ.",
+   "source": "Chủ duyệt 26/11/2026 (Q07)"
+  },
+  {
+   "topic": "BLOCKER_Q07",
+   "question": "Templates not written: there is no source look to rebuild.",
+   "decision": "Đã chốt (26/11/2026): Giữ unit rút gọn og_milky_juicy dựng từ 3 ảnh SKU_ECOM (09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop) + hệ core Over Glaze, ghi chú chờ bổ sung KV/Description HQ.",
+   "source": "Chủ duyệt 26/11/2026 (Q07)"
+  },
+  {
+   "topic": "APPROVED_Q07",
+   "question": "[Q07] BBIA Over Glaze — Milky Juicy (09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop): SSD không có Description/Nukki riêng (chỉ có 3 ảnh SKU_ECOM trong thư mục SKU) — cho phép dựng unit rút gọn từ 3 ảnh SKU + hệ core Over Glaze (đặt tên Plop / Milky Juicy theo TSV), hay tạm ẩn unit cho tới khi có file KV HQ? (Đề xuất mặc định: Giữ unit rút gọn theo 3 ảnh SKU + hệ core, ghi chú chờ bổ sung KV HQ.)",
+   "decision": "Đã chốt (26/11/2026): Giữ unit rút gọn og_milky_juicy dựng từ 3 ảnh SKU_ECOM (09 Apricot Plop, 10 Strawberry Plop, 11 Cherry Plop) + hệ core Over Glaze, ghi chú chờ bổ sung KV/Description HQ.",
+   "source": "Chủ duyệt 26/11/2026 (Q07)"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Milky Juicy): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Unit rút gọn [Q07]: kế thừa toàn bộ hệ thống cốt lõi của Over Glaze (lettering Over Glaze, font SVN-Univers Extended).",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #F07C7B với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Milky Juicy): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Milky Juicy): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Milky Juicy): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

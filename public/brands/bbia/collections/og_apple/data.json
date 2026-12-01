@@ -1,0 +1,3598 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "collection",
+ "id": "og_apple",
+ "name": "Apple Edition",
+ "aliases": [
+  "Apple Edition",
+  "APPLE EDITIÓN",
+  "Apple EDITION",
+  "2026 S/S Apple Edition",
+  "OG Apple",
+  "Over Glaze Apple",
+  "애플 에디션",
+  "16 Pink Apple Syrup",
+  "17 Red Apple Syrup",
+  "Pink Apple Syrup",
+  "Red Apple Syrup",
+  "#16",
+  "#17",
+  "Apple Pink Look",
+  "Apple Red Look",
+  "Táo hồng",
+  "Táo đỏ",
+  "BBIA Ready To Wear Eye Palette Apple",
+  "RTW Eye Palette 11",
+  "Ready To Wear Eye Palette 11 Apple Blush",
+  "11 Apple Blush",
+  "Apple Blush",
+  "bảng phấn mắt 6 ô BBIA Apple",
+  "Bảng Phấn Mắt 6 ô Apple Blush",
+  "bảng màu quả táo",
+  "Bảng màu \"Quả táo\"",
+  "Apple Flesh",
+  "Pink Apple",
+  "Red Apple",
+  "Apple Tree",
+  "Apple Flower",
+  "Apple Seeds",
+  "Apple Make-up Look",
+  "Apple Pink Look",
+  "Apple Red Look",
+  "BBIA Nudy Slim Eyeliner Apple",
+  "Nudy Slim Eyeliner 07",
+  "07 Nu Fig",
+  "Nu Fig",
+  "Nudy Slim",
+  "kẻ mắt Nudy Slim",
+  "Kẻ mắt gel nude shading",
+  "Hồng trung tính mềm",
+  "BBIA Ready To Wear Downy Cheek Apple",
+  "RTW Downy Cheek",
+  "Downy Cheek Apple",
+  "má hồng kem BBIA Apple",
+  "Má hồng kem Downy Cheek",
+  "13 Downy Pink Apple",
+  "14 Downy Red Apple",
+  "Downy Pink Apple",
+  "Downy Red Apple",
+  "#13",
+  "#14",
+  "#11",
+  "#07",
+  "Màu hồng quả vả mềm mại",
+  "Màu đỏ táo rực rỡ",
+  "Hồng fig mềm",
+  "Đỏ táo tươi",
+  "apple palette",
+  "apple cheek",
+  "downy cheek apple edition"
+ ],
+ "applies_to_lines": [
+  "og",
+  "rtwep",
+  "nse",
+  "dc"
+ ],
+ "shades": [
+  {
+   "line": "og",
+   "code": "16",
+   "name": "Pink Apple Syrup",
+   "hex": "#EA9DA0",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[16]"
+  },
+  {
+   "line": "og",
+   "code": "17",
+   "name": "Red Apple Syrup",
+   "hex": "#E76472",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[17]"
+  },
+  {
+   "line": "rtwep",
+   "code": "11",
+   "name": "Apple Blush",
+   "hex": "#F9B7AD",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json shades[11]",
+   "desc_vi": "Bảng màu \"Quả táo\": gói trọn nét tươi tắn của sắc hồng & nguồn năng lượng rạng ngời của sắc đỏ",
+   "desc_from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 11_컬러차트 / 상단_txt / Gói trọn nét tươi tắn của sắc hồng & nguồn năng lượng rạng ngời @bbox[184, 2595, 817, 2667]",
+   "pans": [
+    "#01 Apple Flesh",
+    "#02 Pink Apple",
+    "#03 Red Apple",
+    "#04 Apple Tree",
+    "#05 Apple Flower",
+    "#06 Apple Seeds"
+   ],
+   "pans_from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 11_컬러차트 / COLOR CHART / all / #01 / txt / #01 Apple Flesh @bbox[547, 2997, 772, 3021] … #06 @y4504"
+  },
+  {
+   "line": "nse",
+   "code": "07",
+   "name": "Nu Fig",
+   "hex": "#D8AAAA",
+   "hex_from": "research/BBIA/bbia_nudy_slim_eyeliner/facts.json shades[07]",
+   "desc_vi": "Hồng trung tính mềm",
+   "desc_from": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/SKU/BBIA_Nudy_Slim_Eyeliner_07_Nu_Fig_Apple_Edition_SKU_Nudy_Slim.png band text (raster) @[50,951,293,971]"
+  },
+  {
+   "line": "dc",
+   "code": "13",
+   "name": "Downy Pink Apple",
+   "hex": "#F3B1B3",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json shades[13]",
+   "desc_vi": "Màu hồng quả vả mềm mại",
+   "desc_from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 /  텍스트 / 햇_박스 / Màu hồng quả vả mềm mại @bbox[622, 4589, 912, 4610]"
+  },
+  {
+   "line": "dc",
+   "code": "14",
+   "name": "Downy Red Apple",
+   "hex": "#BD4056",
+   "hex_from": "research/BBIA/bbia_ready_to_wear_downy_cheek/facts.json shades[14]",
+   "desc_vi": "Màu đỏ táo rực rỡ",
+   "desc_from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 /  텍스트 / #14햇사과 / 풋_박스 / Màu đỏ táo rực rỡ @bbox[175, 5193, 364, 5213]"
+  }
+ ],
+ "story": "Apple Edition (2026 S/S) mang hai sắc táo cho Over Glaze: Táo hồng tươi mới và Táo đỏ ngọt ngào. Thiết kế tươi, trong như nước ép táo — nền kem chuyển hồng, chữ Apple EDITIÓN chuyển màu hồng → xanh lá với dấu sắc hình lá táo, táo đỏ/xanh thật, và hai 'look' Pink Look / Red Look. Edition mở rộng sang Ready To Wear Eye Palette 11 Apple Blush (6 ô: Apple Flesh → Apple Seeds, hai look Pink / Red), Nudy Slim Eyeliner 07 Nu Fig (chỉ có SKU, chưa có trang mô tả riêng) và Ready To Wear Downy Cheek 13 Downy Pink Apple / 14 Downy Red Apple — cùng nền hồng phấn, đỏ táo #B73623, lettering 'Apple EDITIÓN' và icon quả táo.",
+ "mood_keywords": [
+  "Táo mọng nước",
+  "chuyển sắc từ hồng sang xanh lá",
+  "Xuân/Hè tươi mới",
+  "POP!",
+  "Táo đỏ lấp lánh",
+  "đối lập táo đỏ và táo xanh",
+  "Siro bóng mọng",
+  "Layout trang điểm tông táo",
+  "makeup tông hồng / makeup tông đỏ",
+  "Má hồng kem mịn nhẹ"
+ ],
+ "signature": [
+  "'Apple EDITIÓN' drawn lettering: italic serif 'Apple' in a pink gradient + extended sans caps 'EDITIÓN' fading pink → leaf green, the accent on Ó drawn as an apple leaf",
+  "Phối hồng + xanh lá: tiêu đề và pill NEW đỏ #B73623, xanh sage #7F925A cho Best of Best / pill MỞ BÁN / tem ưu đãi, hashtag hồng #EF9494 + xanh lá #6FA65F",
+  "Nền chuyển sắc dọc kem → hồng (#F9F6ED → #FFE6E9; banner #FFFEEE → #FFDFE6) kết hợp táo đỏ, táo xanh thật và bục trưng bày màu hồng.",
+  "Dùng icon quả táo để đánh số (1/2/3 quả táo cho POINT 01–03) kèm hình vẽ nét mảnh quả táo.",
+  "Hai look: sticker hình bầu dục xoay nghiêng 'Apple PINK LOOK' / 'Apple RED LOOK'; tiêu đề xám '2026 S/S APPLE EDITION · LOOK 0n'.",
+  "Launch banner kit: green MỞ BÁN CHÍNH THỨC pill, pinned gift card with paperclip, red CHỐT ĐƠN NGAY pill",
+  "Bảng mắt: hình bầu dục đỏ 'MÀU MỚI' phía trên tiêu đề '#11 Apple Blush' (sans mở rộng, đỏ), dòng chữ HOA 'BẢNG MÀU \"QUẢ TÁO\"' và dòng serif nghiêng 'Ready To Wear Eye Palette'; khung 'Apple MAKE-UP LOOK' có tab đỏ gồm 2 layout (tiêu đề hồng #E59C9C / đỏ #B31B1B kèm sticker bầu dục Apple PINK LOOK / RED LOOK); 6 ô màu từ Apple Flesh đến Apple Seeds xếp lưới 2×3.",
+  "Downy Cheek: hai hộp phấn trong suốt đặt nghiêng đổ trên táo thật nền hồng nhạt, chữ 'Apple EDITIÓN' phía trên, khung nhãn trắng viền mảnh (hồng cho #13, đỏ đậm cho #14) kèm hình oval đỏ NEW ở góc.",
+  "Nudy Slim Eyeliner 07: chỉ dùng thẻ SKU — ảnh cận mắt, dải trắng chứa số '07' nét mảnh + chữ xếp tầng 'Nu / Fig' màu san hô #D38275, nét vẽ thử uốn lượn + cây chì dựng thẳng, dải màu san hô ghi 'Hồng trung tính mềm'."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041",
+   "what": "Description 1000×17398: hero, SẮC MÀU MỚI, lineup with label boxes, palette, POINT 01–03, before/after, notice, outro"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1",
+   "what": "Intro 1000×9661 (flattened Background + VN text layers): 2026 NEW S/S hero, Táo hồng vs Táo đỏ, Pink Look / Red Look pages"
+  },
+  {
+   "file": "research/_psd/BBIA/e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48",
+   "what": "Launch banner PSD shared with Lucky Shine Tint (same file as Over Glaze/Extra/..._BN_LAUCHING_AUG.psd, first 2 MB identical); Over Glaze panel x0–1200: lettering, pills, gift card, CTA"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/",
+   "what": "COMING SOON BN/PC, LAUNCHING BN/SKU/APP/PC PNGs (refs)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/",
+   "what": "bottles and smears 16/17"
+  },
+  {
+   "file": "research/BBIA/bbia_over_glaze/facts.json",
+   "what": "names, hexes"
+  },
+  {
+   "file": "research/BBIA/bbia_over_glaze/dossier.md",
+   "what": "v1 notes: LOOK header grey, hashtag colours, Apple/EDITIÓN gradient stops"
+  },
+  {
+   "file": "research/_psd/BBIA/pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356",
+   "what": "Ready To Wear Eye Palette 11 Apple Blush Description 1000×27681: MÀU MỚI #11 Apple Blush, pan list #01–#06, POINT 01–03 (Apple MAKE-UP LOOK, MÀU LÌ / MÀU NHŨ), colour chart, 2×3 pan grid"
+  },
+  {
+   "file": "research/_psd/BBIA/owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6",
+   "what": "Ready To Wear Downy Cheek Apple Edition Description 1000×20937: hero, MÀU MỚI, label boxes #13/#14, Soft Cream / Inversion Texture, colour map, shade tiles"
+  },
+  {
+   "file": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/SKU/BBIA_Nudy_Slim_Eyeliner_07_Nu_Fig_Apple_Edition_SKU_Nudy_Slim.png",
+   "what": "Nudy Slim Eyeliner 07 Nu Fig SKU card 1000×1000 (raster; no Apple Description PSD exists for this line)"
+  },
+  {
+   "file": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Extra/ · BBIA Ready To Wear Eye Palette/Extra/ · BBIA Ready To Wear Downy Cheek/Extra/ (…_LAUNCHING_SIS_EVENT_06_0808_SKU_LAUNCHING_APPLE_EDITION*.png)",
+   "what": "launch SKU cards (reference only: they carry offers/badges)"
+  },
+  {
+   "file": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/ · BBIA Nudy Slim Eyeliner/Nukki/ · BBIA Ready To Wear Downy Cheek/Nukki/",
+   "what": "cut-outs of 11 Apple Blush (+6 pan swatches), 07 Nu Fig (capped/open + squiggle), 13/14 compacts + cream smears"
+  },
+  {
+   "file": "research/BBIA/bbia_ready_to_wear_eye_palette/facts.json · bbia_nudy_slim_eyeliner/facts.json · bbia_ready_to_wear_downy_cheek/facts.json",
+   "what": "shade codes, names, hexes"
+  },
+  {
+   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "what": "VN product types (Bảng Phấn Mắt 6 ô, Kẻ mắt gel nude shading, Má hồng kem) and Apple Edition story"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F9F6ED",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / preview.jpg pixel sample hero top y≈0–300",
+   "use": "đỉnh gradient trang"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFE6E9",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / preview.jpg pixel sample hero bottom y≈1700–2000",
+   "use": "đáy gradient trang"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFE2E7",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / preview.jpg pixel sample lineup section y≈4000–5600",
+   "use": "section màu hồng"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCF8F7",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / preview.jpg pixel sample palette section y≈5600–10000",
+   "use": "phần nền gần trắng"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5F5F5",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / preview.jpg pixel sample (Background raster) hero x30,y30",
+   "use": "vùng mở đầu chủ đạo (intro hero)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFEEE",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 y10–400",
+   "use": "Phần trên banner"
+  },
+  {
+   "role": "nền",
+   "hex": "#F7E6DC",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 y800",
+   "use": "Phần giữa banner"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFDFE6",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 y1190",
+   "use": "Phần dưới banner"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#B73623",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 모델컷 / 슬라이드1 / tt_NEWCOLOR / SẮC MÀU MỚI @bbox[241, 1860, 757, 1925]",
+   "use": "Tiêu đề, nhãn POINT, chữ BEST, pill NEW"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2B2B2B",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 제품컷 / OVER GLAZE @bbox[237, 344, 764, 396]",
+   "use": "Chữ OVER GLAZE, văn bản nội dung"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#7F925A",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / preview.jpg pixel sample inside BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 베오베 @bbox[371, 157, 620, 272]",
+   "use": "Huy hiệu Best of Best"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#789058",
+   "from": "pixel sample inside e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / TOP @bbox[423, 48, 776, 101]",
+   "use": "MỞ BÁN CHÍNH THỨC pill"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#7E9359",
+   "from": "pixel sample inside e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / 3 DAY  @bbox[873, 72, 1099, 210]",
+   "use": "Tem ưu đãi"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#B03020",
+   "from": "pixel sample inside e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / MUA NGAY @bbox[259, 1082, 612, 1150]",
+   "use": "Nút CTA dạng pill (viền sáng hơn #C66355)"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#B63624",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / preview.jpg pixel sample inside BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 제품떼샷 /  텍스트 / NEW @bbox[193, 4500, 291, 4559]",
+   "use": "nhãn pill NEW"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F39393",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample gift label x850–1120 y585–620",
+   "use": "Nhãn thẻ quà tặng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F5A8A4",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / New Collection @bbox[516, 197, 716, 238]",
+   "use": "Chữ New Collection serif in nghiêng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#565F4C",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / Over Glaze | Nudy Slim Eyeliner Ready To Wear Downy Cheek | Rea @bbox[173, 1022, 698, 1064]",
+   "use": "chữ nhỏ màu ô liu, hàng sản phẩm, tagline intro"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E89395",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 모델컷 / 슬라이드1 / Fresh Cool Red Glaze @bbox[52, 3716, 230, 3734]",
+   "use": "Chú thích chữ viết tay trên ảnh"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EF9494",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / preview.jpg pixel sample (Background raster) hashtag #APPLE SPARKLING y3790–3810",
+   "use": "hashtag màu hồng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#6FA65F",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / preview.jpg pixel sample (Background raster) hashtag #JUICY POP MAKEUP y3790–3810",
+   "use": "Hashtag xanh lá"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E67578",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / Tươi tắn POP! Ngọt ngào POP! Ngập tràn trong sự tươi mọng của t @bbox[196, 3604, 794, 3733]",
+   "use": "điểm nhấn hồng (POP!)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#6FAB5F",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / Tươi tắn POP! Ngọt ngào POP! Ngập tràn trong sự tươi mọng của t @bbox[196, 3604, 794, 3733]",
+   "use": "Màu nhấn xanh lá"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E59A9D",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / Táo hồng tươi mới @bbox[77, 2597, 337, 2693]",
+   "use": "Táo hồng label"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C43636",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / Táo đỏ ngọt ngào @bbox[624, 2776, 911, 2879]",
+   "use": "Táo đỏ label"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DE8887",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / Tươi mát dịu nhẹ, Apple Pink Look căng tràn sức sống như một qu @bbox[88, 5658, 895, 5816]",
+   "use": "Nhấn Apple Pink Look"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D20000",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / Ngọt ngào mọng mướt, Apple Red Look lôi cuốn rạng ngời như một  @bbox[130, 8507, 900, 8665]",
+   "use": "Nhấn Apple Red Look"
+  },
+  {
+   "role": "chữ",
+   "hex": "#939393",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / preview.jpg pixel sample (Background raster) LOOK header y4030–4054",
+   "use": "Tiêu đề 2026 S/S APPLE EDITION · LOOK 0n"
+  },
+  {
+   "role": "chữ",
+   "hex": "#A5A5A5",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / preview.jpg pixel sample (Background raster) hero '2026 NEW S/S' y188–220",
+   "use": "Dòng mùa (season) trên hero mở đầu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F6D7DC",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / preview.jpg pixel sample inside BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 제품떼샷 /  텍스트 / 화살표 @bbox[361, 4485, 410, 4598]",
+   "use": "Mũi tên vẽ tay"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#EA9DA0",
+   "from": "facts.json 16 Pink Apple Syrup",
+   "use": "Chip màu shade"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E76472",
+   "from": "facts.json 17 Red Apple Syrup",
+   "use": "Chip màu shade"
+  },
+  {
+   "role": "Đầu hero trang bảng màu",
+   "hex": "#FEDCDD",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / preview.jpg pixel sample x30 y60",
+   "use": "Phần trên của ảnh feed bảng mắt / kẻ mắt"
+  },
+  {
+   "role": "nền trang bảng màu",
+   "hex": "#FFF0F3",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / preview.jpg pixel sample x30 y4800",
+   "use": "nền trơn của nội dung bảng màu"
+  },
+  {
+   "role": "Tab hộp look",
+   "hex": "#BF4E3C",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / preview.jpg pixel sample x320 y7176 (layer 풋_박스 is #B73623 at reduced opacity)",
+   "use": "Tab đỏ của khung Apple MAKE-UP LOOK"
+  },
+  {
+   "role": "Tiêu đề Pink Look",
+   "hex": "#E59C9C",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 포인트 / POINT02 / look 01 / txt / Ửng hồng tự nhiên ..... @bbox[474, 7283, 770, 7312]",
+   "use": "Tiêu đề của look hồng"
+  },
+  {
+   "role": "Tiêu đề Red Look",
+   "hex": "#B31B1B",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 포인트 / POINT02 / look 01 / txt / Rạng ngời đón nắng ... @bbox[475, 7627, 776, 7653]",
+   "use": "Tiêu đề của look đỏ"
+  },
+  {
+   "role": "phần trên ảnh chính má hồng",
+   "hex": "#FBF3E6",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / preview.jpg pixel sample x30 y60",
+   "use": "đỉnh màu kem ấm của các feed má hồng"
+  },
+  {
+   "role": "phần dưới ảnh chính má hồng",
+   "hex": "#FAD5DC",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / preview.jpg pixel sample x30 y1700",
+   "use": "phần đáy màu hồng của hero má hồng"
+  },
+  {
+   "role": "nền khối má hồng Apple",
+   "hex": "#FDEEF3",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / preview.jpg pixel sample x30 y4100",
+   "use": "nền hồng nhạt phía sau hộp phấn"
+  },
+  {
+   "role": "viền nhãn má hồng #13",
+   "hex": "#EEA6A7",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 /  텍스트 / 햇_박스 / 061 @bbox[601, 4536, 928, 4629] (stroke)",
+   "use": "Viền mảnh của khung nhãn #13"
+  },
+  {
+   "role": "màu chữ nội dung phần má hồng",
+   "hex": "#393435",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 / 문안 / Ready to Wear Downy Cheek @bbox[181, 244, 824, 372]",
+   "use": "Tiêu đề má hồng và mô tả kết cấu"
+  },
+  {
+   "role": "San hô NSE",
+   "hex": "#D38275",
+   "from": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/SKU/BBIA_Nudy_Slim_Eyeliner_07_Nu_Fig_Apple_Edition_SKU_Nudy_Slim.png pixel sample x20 y960 (band) = '07' glyph fill [49,788,146,860]",
+   "use": "Số mã màu, tên shade và dải đáy của Nudy Slim 07"
+  },
+  {
+   "role": "Dải NSE",
+   "hex": "#FFFFFF",
+   "from": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/SKU/BBIA_Nudy_Slim_Eyeliner_07_Nu_Fig_Apple_Edition_SKU_Nudy_Slim.png pixel sample x20 y800",
+   "use": "dải trắng sau mã màu + nét nguệch ngoạc"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "apple_word",
+   "stops": [
+    [
+     "#F29293",
+     0
+    ],
+    [
+     "#E47377",
+     100
+    ]
+   ],
+   "angle": null,
+   "from": "GradientOverlay on e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / 애플에디션_그린핑크 @bbox[165, 155, 707, 341] (stops via dossier v1)"
+  },
+  {
+   "name": "edition_word",
+   "stops": [
+    [
+     "#D87572",
+     0
+    ],
+    [
+     "#8DC27E",
+     100
+    ]
+   ],
+   "angle": null,
+   "from": "GradientOverlay on e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / 애플에디션_그린핑크 @bbox[165, 155, 707, 341] (stops via dossier v1)"
+  },
+  {
+   "name": "before_after_bar",
+   "stops": [
+    [
+     "#F0A399",
+     0
+    ],
+    [
+     "#B83926",
+     100
+    ]
+   ],
+   "angle": null,
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / POINT 03 / Group 13 / Group 14 @bbox[68, 14732, 932, 14785]"
+  },
+  {
+   "name": "page_cream_pink",
+   "stops": [
+    [
+     "#F9F6ED",
+     0
+    ],
+    [
+     "#FFE6E9",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / preview.jpg pixel sample hero top vs bottom"
+  },
+  {
+   "name": "banner_cream_pink",
+   "stops": [
+    [
+     "#FFFEEE",
+     0
+    ],
+    [
+     "#F7E6DC",
+     66
+    ],
+    [
+     "#FFDFE6",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 at y10 / 800 / 1190"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập (chữ nghệ thuật)",
+   "font_original": "drawn lettering (vector smart object)",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 167.4,
+   "tracking": null,
+   "leading": null,
+   "case": "title",
+   "color": "#F29293",
+   "effects": "two gradients (see gradients); size = lettering height",
+   "sample": "Apple EDITIÓN",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / 애플에디션_그린핑크 @bbox[165, 155, 707, 341]"
+  },
+  {
+   "role": "Nhãn lettering",
+   "font_original": "SFUTimesTenItalic",
+   "font_kit": "SFU BaskervilleBook Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": 0,
+   "leading": 0.88,
+   "case": "title",
+   "color": "#F5A8A4",
+   "effects": "none",
+   "sample": "New Collection",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / New Collection @bbox[516, 197, 716, 238]"
+  },
+  {
+   "role": "Tên sản phẩm",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 75.6,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#2B2B2B",
+   "effects": "none",
+   "sample": "OVER GLAZE",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 제품컷 / OVER GLAZE @bbox[237, 344, 764, 396]"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34.6,
+   "tracking": 10,
+   "leading": 2.19,
+   "case": "sentence",
+   "color": "#2B2B2B",
+   "effects": "none",
+   "sample": "17 màu / 4.5g",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 제품컷 / 17 màu / 4.5g @bbox[373, 430, 630, 460]"
+  },
+  {
+   "role": "Tiêu đề chính màu đỏ",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -30,
+   "leading": 1.17,
+   "case": "upper",
+   "color": "#B73623",
+   "effects": "same spec for BẢNG MÀU",
+   "sample": "SẮC MÀU MỚI",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 모델컷 / 슬라이드1 / tt_NEWCOLOR / SẮC MÀU MỚI @bbox[241, 1860, 757, 1925]"
+  },
+  {
+   "role": "Nội dung (chữ in hoa)",
+   "font_original": "SVN-UniversExtended-Regular + Bold",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -30,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#2B2B2B",
+   "effects": "key words in Bold",
+   "sample": "Sắc đỏ LẠNH trong trẻo, / ẩm mượt…",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 모델컷 / 슬라이드1 / tt_NEWCOLOR / Sắc đỏ LẠNH trong trẻo, ẩm mượt căng mọng như những giọt nước é @bbox[147, 1968, 853, 2140]"
+  },
+  {
+   "role": "Huy hiệu Best of Best",
+   "font_original": "MillerDisplay-SemiBoldItalic",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 49.7,
+   "tracking": -15,
+   "leading": 1.31,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "white on green oval with stroke; kit stand-in SFU BaskervilleBook MediumItalic; secondary line(s) of the same role at 24.8 px (at 1080)",
+   "sample": "Best of Best",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 베오베 /  Best @bbox[399, 197, 482, 229]"
+  },
+  {
+   "role": "Chú thích kiểu viết tay (script)",
+   "font_original": "Birthstone-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -10,
+   "leading": 1.67,
+   "case": "title",
+   "color": "#E89395",
+   "effects": "none",
+   "sample": "Fresh Cool Red Glaze",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 모델컷 / 슬라이드1 / Fresh Cool Red Glaze @bbox[52, 3716, 230, 3734]"
+  },
+  {
+   "role": "Chú thích swatch chữ viết tay",
+   "font_original": "Birthstone-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 31.3,
+   "tracking": 10,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#B73623",
+   "effects": "none",
+   "sample": "#16 Pink Apple Syrup",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / 포인트01 / 제형 / Group 16 / #16 Pink Apple Syrup @bbox[302, 10793, 487, 10836]"
+  },
+  {
+   "role": "Nhãn trên ảnh",
+   "font_original": "Paperlogy-6SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23.8,
+   "tracking": -10,
+   "leading": 1.55,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "#17 RED Apple Syrup / #11 CHERRY…",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 모델컷 / 슬라이드1 / #17 RED Apple Syrup #11 CHERRY PLOP  @bbox[628, 3702, 887, 3755]"
+  },
+  {
+   "role": "Khung nhãn màu",
+   "font_original": "SVN-UniversExtended-Bold + Regular",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -50,
+   "leading": 1.25,
+   "case": "title",
+   "color": "#2B2B2B",
+   "effects": "none",
+   "sample": "#17 Red Apple Syrup / Sắc đỏ lạnh mọng nước, ngọt ngào",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 제품떼샷 /  텍스트 / #17 Red Apple Syrup @bbox[150, 4374, 383, 4393]"
+  },
+  {
+   "role": "Nhãn viên thuốc 'NEW' (dòng sản phẩm)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.0,
+   "tracking": -30,
+   "leading": 1.44,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "NEW",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 제품떼샷 /  텍스트 / NEW / NEW  @bbox[215, 4521, 271, 4540]"
+  },
+  {
+   "role": "Nhãn viên thuốc 'NEW' (bảng màu)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": 0,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "NEW",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / 컬러차트 / 발색_all / #16 / new_엠블럼 / NEW @bbox[110, 5902, 169, 5917]"
+  },
+  {
+   "role": "Nhãn pill BEST",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.7,
+   "tracking": 0,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#B73623",
+   "effects": "none",
+   "sample": "BEST",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / 컬러차트 / 발색_all / #02 / best / BEST @bbox[528, 6368, 590, 6383]"
+  },
+  {
+   "role": "Tên màu bảng palette",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": -25,
+   "leading": 1.25,
+   "case": "title",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "#16 Pink Apple Syrup",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / 컬러차트 / 발색_all / #16 / txt / #16 Pink Apple Syrup @bbox[86, 6184, 382, 6207]"
+  },
+  {
+   "role": "Từ mô tả sắc độ bảng màu",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": -30,
+   "leading": 1.38,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "secondary line(s) of the same role at 18.4 px (at 1080)",
+   "sample": "Hồng nude syrup",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / 컬러차트 / 발색_all / #01 / txt / Hồng nude syrup @bbox[86, 6224, 311, 6249]"
+  },
+  {
+   "role": "Nhãn POINT",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -30,
+   "leading": 2.0,
+   "case": "upper",
+   "color": "#B73623",
+   "effects": "none",
+   "sample": "POINT 01",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / 포인트01 / POINT 01 @bbox[409, 10282, 591, 10308]"
+  },
+  {
+   "role": "Tiêu đề chính POINT",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54.0,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Bùng nổ hiệu ứng / căng bóng Over-glaze",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / 포인트01 / Bùng nổ hiệu ứng căng bóng Over-glaze @bbox[109, 10353, 890, 10466]"
+  },
+  {
+   "role": "Dòng phụ POINT",
+   "font_original": "SVN-UniversExtended-Regular + Bold",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -30,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Sắc màu si rô trong trẻo, …",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / 포인트01 / Sắc màu si rô trong trẻo, càng chồng nhiều lớp càng trong mướt  @bbox[170, 10504, 829, 10610]"
+  },
+  {
+   "role": "Nhãn siêu nhỏ trên ảnh",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -25,
+   "leading": 1.5,
+   "case": "lower",
+   "color": "#FFFFFF",
+   "effects": "16 px #B73623 variant for shade labels; secondary line(s) of the same role at 17.3 px (at 1080)",
+   "sample": "1coat",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / 포인트01 / 이미지 / 1coat @bbox[522, 11902, 573, 11948]"
+  },
+  {
+   "role": "Nhãn Before / After",
+   "font_original": "Pretendard-Regular / SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22.7,
+   "tracking": -15,
+   "leading": 2.86,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Before / After",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / POINT 03 / Group 13 / Group 14 / Before @bbox[93, 14751, 167, 14768]"
+  },
+  {
+   "role": "Tiêu đề lưu ý",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54.0,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#B73623",
+   "effects": "none",
+   "sample": "lưu ý",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈_푸터 / Notice / lưu ý @bbox[71, 15067, 247, 15114]"
+  },
+  {
+   "role": "Tagline mở đầu (serif)",
+   "font_original": "TimesNewRomanPSMT",
+   "font_kit": "SFU BaskervilleBook Regular",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 23.8,
+   "tracking": 20,
+   "leading": 1.27,
+   "case": "sentence",
+   "color": "#565F4C",
+   "effects": "none",
+   "sample": "Hoà quyện trong sự ngọt ngào của táo chín đỏ mọng…",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / Hoà quyện trong sự ngọt ngào của táo chín đỏ mọng và sự thanh m @bbox[265, 502, 749, 551]"
+  },
+  {
+   "role": "Nhãn so sánh VS phần mở đầu",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54.0,
+   "tracking": -30,
+   "leading": 1.1,
+   "case": "sentence",
+   "color": "#E59A9D",
+   "effects": "first line colour (#E59A9D pink, #C43636 red), second line white",
+   "sample": "Táo hồng / tươi mới  ·  Táo đỏ / ngọt ngào",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / Táo hồng tươi mới @bbox[77, 2597, 337, 2693]"
+  },
+  {
+   "role": "Câu hỏi dẫn nhập",
+   "font_original": "TimesNewRomanPS-ItalicMT",
+   "font_kit": "SFU BaskervilleBook Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -30,
+   "leading": 0.92,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Bạn chọn phong cách nào?",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / Bạn chọn phong cách nào? @bbox[195, 3436, 810, 3491]"
+  },
+  {
+   "role": "Nội dung mở đầu có từ nhấn màu",
+   "font_original": "SVN-UniversExtended-Regular + Bold",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -30,
+   "leading": 1.43,
+   "case": "sentence",
+   "color": "#2B2B2B",
+   "effects": "Bold runs #E67578 / #6FAB5F",
+   "sample": "Tươi tắn POP! Ngọt ngào POP! …",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / Tươi tắn POP! Ngọt ngào POP! Ngập tràn trong sự tươi mọng của t @bbox[196, 3604, 794, 3733]"
+  },
+  {
+   "role": "Dòng mô tả look makeup",
+   "font_original": "SVN-UniversExtended-Regular + Bold",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -30,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#686868",
+   "effects": "look name Bold #DE8887 (pink) / #D20000 (red, text #000000)",
+   "sample": "Tươi mát dịu nhẹ, / Apple Pink Look căng tràn sức sống…",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_intro_46dfb1 / Tươi mát dịu nhẹ, Apple Pink Look căng tràn sức sống như một qu @bbox[88, 5658, 895, 5816]"
+  },
+  {
+   "role": "Nhãn pill trên banner",
+   "font_original": "PretendardVariable-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22.5,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "MỞ BÁN CHÍNH THỨC",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / TOP / MỞ BÁN CHÍNH THỨC @bbox[470, 59, 730, 85]"
+  },
+  {
+   "role": "Nút kêu gọi hành động (CTA) trên banner",
+   "font_original": "PretendardVariable-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31.5,
+   "tracking": 0,
+   "leading": 0.8,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "CHỐT ĐƠN Ngay",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / MUA NGAY / CHỐT ĐƠN Ngay @bbox[293, 1098, 579, 1133]"
+  },
+  {
+   "role": "Hàng sản phẩm trên banner",
+   "font_original": "SVN-Univers-Regular",
+   "font_kit": "SVN-Univers Regular",
+   "font_kit_file": "fonts/SVN-Univers Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 18.0,
+   "tracking": 0,
+   "leading": 1.4,
+   "case": "title",
+   "color": "#565F4C",
+   "effects": "10 px separators; secondary line(s) of the same role at 9.0 px (at 1080)",
+   "sample": "Over Glaze | Nudy Slim Eyeliner | …",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / Over Glaze | Nudy Slim Eyeliner Ready To Wear Downy Cheek | Rea @bbox[173, 1022, 698, 1064]"
+  },
+  {
+   "role": "Chữ chú thích nhỏ quà tặng trên banner",
+   "font_original": "PretendardVariable-SemiBold + Medium",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 14.4,
+   "tracking": 0,
+   "leading": 1.12,
+   "case": "sentence",
+   "color": "#222222",
+   "effects": "promo wording — placeholder only",
+   "sample": "*Số lượng có hạn / …",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / *Số lượng có hạn Quà hiển thị trong giỏ hàng Mỗi đơn hàng chỉ n @bbox[870, 1063, 1147, 1154]"
+  },
+  {
+   "role": "Chữ 'NEW' trong khung oval bảng màu",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.3,
+   "tracking": -50,
+   "leading": 1.19,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "white on element pill_mau_moi_blank (#B73623 oval)",
+   "sample": "MÀU MỚI",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 11_컬러차트 / 상단_txt / new_엠블럼 / MÀU MỚI @bbox[417, 2327, 584, 2355]"
+  },
+  {
+   "role": "Tiêu đề màu bảng palette",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70.2,
+   "tracking": -25,
+   "leading": 0.92,
+   "case": "as is",
+   "color": "#B73623",
+   "effects": "'#' at 55 px (59.4 at 1080), tracking −125",
+   "sample": "#11 Apple Blush",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 11_컬러차트 / 상단_txt / #11 Apple Blush @bbox[218, 2402, 781, 2461]"
+  },
+  {
+   "role": "Tiêu đề chính bảng màu (in hoa)",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -50,
+   "leading": 1.38,
+   "case": "upper",
+   "color": "#2B2B2B",
+   "effects": "none",
+   "sample": "Bảng màu \"Quả táo\"",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 11_컬러차트 / 상단_txt / Bảng màu \"Quả táo\" @bbox[229, 2529, 768, 2570]"
+  },
+  {
+   "role": "Nội dung bảng màu",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -50,
+   "leading": 1.33,
+   "case": "as is",
+   "color": "#2B2B2B",
+   "effects": "none",
+   "sample": "Gói trọn nét tươi tắn của sắc hồng & / nguồn năng lượng rạng ngời của sắc đỏ",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 11_컬러차트 / 상단_txt / Gói trọn nét tươi tắn của sắc hồng & nguồn năng lượng rạng ngời @bbox[184, 2595, 817, 2667]"
+  },
+  {
+   "role": "Dòng serif bảng màu",
+   "font_original": "MillerDisplay-Italic",
+   "font_kit": "SFU BaskervilleBook Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -25,
+   "leading": 2.0,
+   "case": "as is",
+   "color": "#B73623",
+   "effects": "Miller Display not in kit",
+   "sample": "Ready To Wear Eye Palette",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 11_컬러차트 / COLOR CHART / all / txt / Ready To Wear Eye Palette @bbox[68, 2761, 398, 2790]"
+  },
+  {
+   "role": "Tên ô màu (danh sách)",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 27.0,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "as is",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "#01 Apple Flesh",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 11_컬러차트 / COLOR CHART / all / #01 / txt / #01 Apple Flesh @bbox[547, 2997, 772, 3021]"
+  },
+  {
+   "role": "Tab look (chữ viết tay)",
+   "font_original": "MillerDisplay-Italic",
+   "font_kit": "SFU BaskervilleBook Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -20,
+   "leading": 0.75,
+   "case": "as is",
+   "color": "#FFFFFF",
+   "effects": "followed by 'MAKE-UP LOOK' (role look tab caps) on the #BF4E3C tab",
+   "sample": "Apple",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 포인트 / POINT02 / 풋_박스 / Apple @bbox[342, 7156, 442, 7195]"
+  },
+  {
+   "role": "Tab look (in hoa)",
+   "font_original": "Paperlogy-4Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.1,
+   "tracking": -20,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "Paperlogy not in kit",
+   "sample": "Make-up Look",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 포인트 / POINT02 / 풋_박스 / Make-up Look @bbox[453, 7166, 659, 7188]"
+  },
+  {
+   "role": "Tiêu đề look makeup",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": -30,
+   "leading": 2.5,
+   "case": "as is",
+   "color": "#E59C9C",
+   "effects": "red look uses #B31B1B (pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 포인트 / POINT02 / look 01 / txt / Rạng ngời đón nắng ... @bbox[475, 7627, 776, 7653])",
+   "sample": "Ửng hồng tự nhiên .....",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 포인트 / POINT02 / look 01 / txt / Ửng hồng tự nhiên ..... @bbox[474, 7283, 770, 7312]"
+  },
+  {
+   "role": "Nhãn chất liệu",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.9,
+   "tracking": -50,
+   "leading": 1.62,
+   "case": "upper",
+   "color": "#B73623",
+   "effects": "inside element material_chip_oval",
+   "sample": "MÀU LÌ / MÀU NHŨ",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 포인트 / POINT03 / 포인트03 / MATTE / 미니 / MÀU LÌ @bbox[123, 9143, 221, 9166]"
+  },
+  {
+   "role": "Nhãn ô màu dạng tile",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -25,
+   "leading": 1.32,
+   "case": "as is",
+   "color": "#FFFFFF",
+   "effects": "white on every Apple pan tile; secondary line(s) of the same role at 29.8 px (at 1080)",
+   "sample": "Apple Flesh / Màu be sáng",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 컬러차트 / 발색_all / 11 애플블러쉬 / 라떼 / Apple Flesh Màu be sáng @bbox[96, 11833, 288, 11900]"
+  },
+  {
+   "role": "Tên sản phẩm má hồng",
+   "font_original": "UniversLTStd-BoldEx",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 69.1,
+   "tracking": -30,
+   "leading": 1.25,
+   "case": "upper",
+   "color": "#393435",
+   "effects": "none",
+   "sample": "Ready to Wear / Downy Cheek",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 / 문안 / Ready to Wear Downy Cheek @bbox[181, 244, 824, 372]"
+  },
+  {
+   "role": "Tiêu đề màu mới dòng má hồng",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 64.8,
+   "tracking": -30,
+   "leading": 1.17,
+   "case": "upper",
+   "color": "#B73623",
+   "effects": "none",
+   "sample": "MÀU MỚI",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 / 모델컷 / 슬라이드2 / tt_NEWCOLOR / MÀU MỚI @bbox[330, 1936, 671, 1993]"
+  },
+  {
+   "role": "Tiêu đề chính dòng má hồng (in hoa)",
+   "font_original": "SVN-UniversExtended-Bold + Regular",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": -30,
+   "leading": 1.5,
+   "case": "upper",
+   "color": "#2B2B2B",
+   "effects": "second line in Regular",
+   "sample": "Sắc hồng mềm mại nhuộm nên / đôi má “táo” tươi mát giòn tan",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 / 모델컷 / 슬라이드2 / tt_NEWCOLOR / Sắc hồng mềm mại nhuộm nên đôi má “táo” tươi mát giòn tan @bbox[88, 2066, 911, 2171]"
+  },
+  {
+   "role": "Chú thích màu trên ảnh",
+   "font_original": "Paperlogy-6SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23.8,
+   "tracking": -10,
+   "leading": 1.55,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "white on model photos only",
+   "sample": "#13 DOWNY PINK APPLE",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 / 모델컷 / 슬라이드2 / #13 DOWNY PINK APPLE #06 DOWNY FIG @bbox[44, 3677, 328, 3730]"
+  },
+  {
+   "role": "Chữ nhấn nét script dòng má hồng",
+   "font_original": "Birthstone-Regular",
+   "font_kit": "DFVN Indulge Script",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.2,
+   "tracking": 30,
+   "leading": 1.5,
+   "case": "as is",
+   "color": "#E89395",
+   "effects": "source spells 'Cheeck' — write 'Cheek'",
+   "sample": "Soft Pink Cheek",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 / 모델컷 / 슬라이드2 / Soft Pink Cheeck @bbox[794, 3716, 940, 3743]"
+  },
+  {
+   "role": "Hộp nhãn NEW",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 28.0,
+   "tracking": -30,
+   "leading": 1.44,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "white on a red oval at the box corner",
+   "sample": "NEW",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 /  텍스트 / 햇_박스 / NEW / NEW  @bbox[618, 4508, 674, 4527]"
+  },
+  {
+   "role": "Tên trong hộp nhãn",
+   "font_original": "SVN-UniversExtended-Bold + Regular",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21.6,
+   "tracking": -50,
+   "leading": 1.25,
+   "case": "as is",
+   "color": "#2B2B2B",
+   "effects": "descriptor line in SVN-Univers Extended Regular (owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 /  텍스트 / 햇_박스 / Màu hồng quả vả mềm mại @bbox[622, 4589, 912, 4610]); secondary line(s) of the same role at 21.6 px (at 1080)",
+   "sample": "#13 Downy Pink Apple / Màu hồng quả vả mềm mại",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 /  텍스트 / 햇_박스 / #13 Downy Pink Apple @bbox[621, 4563, 871, 4582]"
+  },
+  {
+   "role": "Tên chất sản phẩm",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38.9,
+   "tracking": 20,
+   "leading": 1.17,
+   "case": "as is",
+   "color": "#B73623",
+   "effects": "none",
+   "sample": "Soft Cream / Texture",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크2 / 포인트01 / 포인트1 / 크림텍스쳐 / Soft Cream Texture @bbox[126, 7667, 379, 7736]"
+  },
+  {
+   "role": "Mô tả kết cấu (texture)",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30.2,
+   "tracking": -30,
+   "leading": 1.21,
+   "case": "as is",
+   "color": "#393435",
+   "effects": "none",
+   "sample": "Kết cấu kem tan mềm bởi nhiệt độ ngón tay…",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크2 / 포인트01 / 포인트1 / 크림텍스쳐 / Kết cấu kem tan mềm bởi nhiệt độ ngón tay và bám chặt một cách  @bbox[435, 7674, 897, 7770]"
+  },
+  {
+   "role": "Tiêu đề phụ POINT dòng má hồng",
+   "font_original": "SVN-UniversExtended-Regular + Bold",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.29,
+   "case": "as is",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "Má hồng dạng kem / kết cấu cashmere mịn mờ",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크2 / 포인트01 / P1_tt / Má hồng dạng kem kết cấu cashmere mịn mờ @bbox[239, 6924, 761, 7003]"
+  },
+  {
+   "role": "Trục bản đồ màu",
+   "font_original": "SVN-UniversExtended-Regular",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22.7,
+   "tracking": 0,
+   "leading": 2.67,
+   "case": "as is",
+   "color": "#999999",
+   "effects": "none",
+   "sample": "Sáng · Tối · Ấm · Lạnh",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크2 / 포인트02 / 그래프 / 그래프 / Sáng @bbox[460, 9213, 519, 9233]"
+  },
+  {
+   "role": "Nhãn shade trên bản đồ màu",
+   "font_original": "SVN-UniversExtended-Bold",
+   "font_kit": "SVN-Univers Extended Bold",
+   "font_kit_file": "fonts/SVN-Univers Extended Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 17.3,
+   "tracking": 0,
+   "leading": 2.81,
+   "case": "as is",
+   "color": "#F4BDC2",
+   "effects": "14 Red Apple in #BD4057 (owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크2 / 포인트02 / 그래프 / 컬러명 / 14 Red Apple @bbox[733, 9799, 858, 9814])",
+   "sample": "13 Pink Apple",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크2 / 포인트02 / 그래프 / 컬러명 / 13 Pink Apple @bbox[207, 9381, 336, 9396]"
+  },
+  {
+   "role": "Chữ số mã SKU",
+   "font_original": "unknown (raster SKU; light neo-grotesque)",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 109.1,
+   "tracking": 0,
+   "leading": null,
+   "case": "as is",
+   "color": "#D38275",
+   "effects": "font not identified; Be Vietnam Pro Light stands in",
+   "sample": "07",
+   "from": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/SKU/BBIA_Nudy_Slim_Eyeliner_07_Nu_Fig_Apple_Edition_SKU_Nudy_Slim.png glyph bbox [49,788,146,860] (size from 72 px cap height)"
+  },
+  {
+   "role": "Tên màu SKU xếp tầng",
+   "font_original": "unknown (raster SKU)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "as is",
+   "color": "#D38275",
+   "effects": "two lines, left-aligned next to the digits",
+   "sample": "Nu / Fig",
+   "from": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/SKU/BBIA_Nudy_Slim_Eyeliner_07_Nu_Fig_Apple_Edition_SKU_Nudy_Slim.png glyph bbox [174,789,232,868]"
+  },
+  {
+   "role": "Mô tả dải SKU",
+   "font_original": "unknown (raster SKU)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23.8,
+   "tracking": 0,
+   "leading": null,
+   "case": "as is",
+   "color": "#FFFFFF",
+   "effects": "white on the #D38275 band",
+   "sample": "Hồng trung tính mềm",
+   "from": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/SKU/BBIA_Nudy_Slim_Eyeliner_07_Nu_Fig_Apple_Edition_SKU_Nudy_Slim.png glyph bbox [50,951,293,971]"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "apple_edition",
+   "text": "Apple EDITIÓN",
+   "desc": "Logotype vẽ gồm hai phần: 'Apple' theo kiểu serif nghiêng độ tương phản cao (giống Didone), chuyển sắc hồng #F29293 → #E47377; 'EDITIÓN' chữ hoa extended sans bản rộng đặt phía dưới bên phải 'Apple', chuyển sắc từ hồng san hô #D87572 sang xanh lá #8DC27E; dấu sắc trên chữ Ó là hình chiếc lá táo xanh nhỏ. Không viền, không đổ bóng.",
+   "asset": "assets/og_apple__lettering__apple_edition.webp",
+   "variants": [
+    "assets/og_apple__lettering__apple_edition_new_collection.webp"
+   ],
+   "font_original": "Lettering thiết kế riêng (Vector Smart Object áp dụng Gradient Overlay, vùng [165, 155, 707, 341]); dùng ở độ mờ 40% trong phần lineup trang mô tả và 30% ở phần outro",
+   "recipe": "'Apple': serif Didone nghiêng (thay thế trong kit: SFU BaskervilleBook Italic), chiều cao chữ hoa ≈ 0.45 chiều cao lockup, gradient #F29293→#E47377. 'EDITIÓN': SVN-Univers Extended Regular viết hoa, cỡ ≈ 0.55 chữ 'Apple', lệch phải và xuống dưới, gradient #D87572→#8DC27E; thay dấu sắc trên chữ Ó bằng hình chiếc lá màu #8DC27E. Nhãn phụ tùy chọn 'New Collection': SFU BaskervilleBook Italic #F5A8A4 ở góc trên bên phải.",
+   "ai_prompt": "Logotype 'Apple EDITIÓN': the word 'Apple' in an elegant italic Didone serif with soft pink gradient (#F29293 to #E47377), below-right the word 'EDITIÓN' in wide extended sans-serif capitals with a pink-to-leaf-green gradient (#D87572 to #8DC27E), the accent on the Ó drawn as a tiny green apple leaf, flat, no outline, no shadow, transparent background.",
+   "when": "Mọi cover / banner Apple Edition; góc trên trái trên banner, giữa trên cùng trên trang mô tả.",
+   "dont": [
+    "Không gõ lại chỉ bằng một font duy nhất.",
+    "Giữ nguyên chi tiết nhấn hình chiếc lá",
+    "Không làm phẳng thành một màu đơn sắc",
+    "Không đổ bóng (drop shadow)."
+   ],
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / 애플에디션_그린핑크 @bbox[165, 155, 707, 341]",
+   "svg": "assets/og_apple__lettering__apple_edition.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#DA927E), 10 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/og_apple__lettering__apple_edition_new_collection.svg"
+   ],
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "pill_mo_ban_chinh_thuc",
+   "name": "'MỞ BÁN CHÍNH THỨC' green pill",
+   "type": "pill",
+   "asset": "assets/og_apple__element__pill_mo_ban_chinh_thuc.webp",
+   "desc": "Thẻ pill xanh xô thơm, chữ in hoa trắng.",
+   "spec": "353×53 ở 1200 (318×48 ở 1080); #789058; chữ Pretendard Bold 25 trắng.",
+   "when": "Banner ra mắt sản phẩm",
+   "placement": "Giữa cạnh trên",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / TOP @bbox[423, 48, 776, 101]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "stamp_deal_3_ngay",
+   "name": "'Deal chỉ 3 Ngày' oval stamp",
+   "type": "stamp",
+   "asset": "assets/og_apple__element__stamp_deal_3_ngay.webp",
+   "desc": "Con dấu hình bầu dục màu xanh lá với chữ viết tay '3 Ngày' và ngày tháng",
+   "spec": "226×138 ở 1200; #7E9359; chứa thời gian 6.8–8.8 (tùy theo sự kiện).",
+   "when": "Chỉ dùng cho ưu đãi thực tế đã chốt ngày",
+   "placement": "Góc trên bên phải, nghiêng nhẹ",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / 3 DAY  @bbox[873, 72, 1099, 210]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gift_tag_card_pinned",
+   "name": "Thẻ quà tặng ghim (để trống)",
+   "type": "paper-label",
+   "asset": "assets/og_apple__element__gift_tag_card_pinned.webp",
+   "desc": "Thẻ giấy trắng có mép dưới lượn sóng nhẹ, được kẹp bằng kẹp giấy hồng.",
+   "spec": "352×413 ở 1200 (317×372 ở 1080); nhãn bên trong màu #F39393 kèm chữ trắng IN HOA.",
+   "when": "Ưu đãi quà tặng / combo",
+   "placement": "cột phải, xếp chồng ×2",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / +GIFT 2 @bbox[820, 227, 1150, 620] + BN LAUCHING_APPLE EDITION / Group 5 / +GIFT 2 / Vector Smart Object @bbox[820, 290, 1150, 620] + BN LAUCHING_APPLE EDITION / Group 5 / +GIFT 2 / pin @bbox[841, 227, 1129, 312]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gift_tag_card_example",
+   "name": "Thẻ quà tặng ghim (mẫu đã điền)",
+   "type": "paper-label",
+   "asset": "assets/og_apple__element__gift_tag_card_example.webp",
+   "desc": "Thẻ gốc có chữ 'MUA 1 TẶNG 1', ảnh quà tặng và điều kiện áp dụng.",
+   "spec": "352×413 at 1200",
+   "when": "Chỉ mang tính tham khảo (chứa nội dung khuyến mãi thực tế)",
+   "placement": "—",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / +GIFT 2 @bbox[820, 227, 1150, 620]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gift_tag_card_blank",
+   "name": "Thẻ quà tặng ghim kèm nhãn trống",
+   "type": "paper-label",
+   "asset": "assets/og_apple__element__gift_tag_card_blank.webp",
+   "desc": "Cùng thẻ giấy và kẹp giấy, nhãn hồng được tô phẳng (đã xóa chữ ưu đãi) để điền nội dung giữ chỗ hoặc ưu đãi theo brief.",
+   "spec": "352×413 ở 1200; nhãn ở khoảng x40–327, y20–86 trong PNG, nghiêng −2.8°, nền ≈ #F39393; chữ nhãn Be Vietnam Pro Bold IN HOA trắng.",
+   "when": "Template (nội dung ưu đãi theo brief đã duyệt)",
+   "placement": "cột phải, chữ nhãn căn giữa bên phải chiếc kẹp",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / +GIFT 2 @bbox[820, 227, 1150, 620] + BN LAUCHING_APPLE EDITION / Group 5 / +GIFT 2 / Vector Smart Object @bbox[820, 290, 1150, 620] + BN LAUCHING_APPLE EDITION / Group 5 / +GIFT 2 / pin @bbox[841, 227, 1129, 312] — label text repainted flat (scratchpad blank.py)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "cta_pill_blank",
+   "name": "Nút CTA dạng viên màu đỏ để trống",
+   "type": "pill",
+   "asset": "assets/og_apple__element__cta_pill_blank.webp",
+   "desc": "Nút pill CTA đã tô phẳng xóa phần chữ.",
+   "spec": "353×68 ở 1200, bo góc ≈ 10 px, #B03020; chữ Be Vietnam Pro Bold 31 px IN HOA trắng, căn giữa.",
+   "when": "Template ([CTA] theo brief)",
+   "placement": "Giữa cạnh dưới",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / MUA NGAY @bbox[259, 1082, 612, 1150] — text repainted flat (scratchpad blank.py)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "cta_pill_chot_don",
+   "name": "'CHỐT ĐƠN NGAY' CTA pill",
+   "type": "pill",
+   "asset": "assets/og_apple__element__cta_pill_chot_don.webp",
+   "desc": "Thẻ pill đỏ kèm chữ in hoa trắng.",
+   "spec": "353×68 px @1200; chuyển sắc #B03020 → #C66355 ở viền; chữ Pretendard Bold 35 px in hoa màu trắng.",
+   "when": "Banner bán hàng / khuyến mãi",
+   "placement": "Giữa cạnh dưới",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / MUA NGAY @bbox[259, 1082, 612, 1150]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "apple_outline_icon",
+   "name": "Hình vẽ nét viền quả táo",
+   "type": "icon",
+   "asset": "assets/og_apple__element__apple_outline_icon.webp",
+   "desc": "Hình quả táo viền nét mảnh màu hồng.",
+   "spec": "52×61 at 1200",
+   "when": "Điểm nhấn cạnh phần chữ",
+   "placement": "Bên trái / phía dưới chữ",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5 / PRO / Aplple @bbox[108, 319, 160, 380]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_best_of_best",
+   "name": "Huy hiệu oval xanh 'Best of Best'",
+   "type": "badge",
+   "asset": "assets/og_apple__element__badge_best_of_best.webp",
+   "desc": "Hình bầu dục màu xanh lá, chữ serif nghiêng màu trắng 'Best of Best'",
+   "spec": "249×115 ở 1000; #7F925A; chữ Miller Display SemiBold Italic 46/23.",
+   "when": "Chỉ dùng khi claim đã được duyệt (xem mục đang mở)",
+   "placement": "Phía trên chữ OVER GLAZE trên ảnh hero",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 베오베 @bbox[371, 157, 620, 272]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "apple_icon",
+   "name": "Icon quả táo",
+   "type": "icon",
+   "asset": "assets/og_apple__element__apple_icon.webp",
+   "desc": "Hình quả táo đỏ phẳng cỡ nhỏ.",
+   "spec": "46×48 at 1000; #B73623",
+   "when": "above SẮC MÀU MỚI; POINT 01 marker",
+   "placement": "Căn giữa phía trên tiêu đề",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 모델컷 / 슬라이드1 / tt_NEWCOLOR / 사과아이콘 @bbox[477, 1800, 523, 1848]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "apple_icons_3",
+   "name": "Ba quả táo",
+   "type": "icon",
+   "asset": "assets/og_apple__element__apple_icons_3.webp",
+   "desc": "Ba quả táo nhỏ (POINT 03).",
+   "spec": "134×39 ở khổ 1000; độ mờ file gốc 50% (xuất PNG ở mức 100%)",
+   "when": "Đánh số POINT",
+   "placement": "Căn giữa phía trên nhãn POINT",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / POINT 03 / 사과아이콘 @bbox[433, 13631, 567, 13670] (opacity forced 100 %)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "new_pill",
+   "name": "nhãn pill NEW",
+   "type": "pill",
+   "asset": "assets/og_apple__element__new_pill.webp",
+   "desc": "Thẻ pill đỏ, chữ NEW trắng.",
+   "spec": "98×59 @1000; #B63624; Pretendard SemiBold 25.9",
+   "when": "16/17 in lineups",
+   "placement": "góc trên trái của nắp chai",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 제품떼샷 /  텍스트 / NEW @bbox[193, 4500, 291, 4559]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "label_box_shade",
+   "name": "Khung nhãn màu bán trong suốt",
+   "type": "frame",
+   "asset": "assets/og_apple__element__label_box_shade.webp",
+   "desc": "Khung chữ nhật trắng bán trong suốt viền đỏ mảnh; tên màu nét Bold + mô tả nét Regular.",
+   "spec": "310×128 ở 1000; chữ Univers Extended Bold/Regular 20, #2B2B2B.",
+   "when": "Đội hình sản phẩm — tên màu đặt cạnh từng lọ",
+   "placement": "Cạnh chai kèm mũi tên vẽ tay",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 제품떼샷 /  텍스트 @bbox[128, 4345, 563, 5301] + 애플에디션_오버글레이즈1 / 제품떼샷 /  텍스트 / 햇_박스 @bbox[128, 4345, 435, 4470] + 애플에디션_오버글레이즈1 / 제품떼샷 /  텍스트 / #17 Red Apple Syrup @bbox[150, 4374, 383, 4393] + 애플에디션_오버글레이즈1 / 제품떼샷 /  텍스트 / Sắc đỏ lạnh mọng nước, ngọt ngào @bbox[149, 4399, 408, 4446]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_apple_red_look",
+   "name": "Sticker oval 'Apple RED LOOK'",
+   "type": "sticker",
+   "asset": "assets/og_apple__element__sticker_apple_red_look.webp",
+   "desc": "Sticker bầu dục đỏ xoay nghiêng có chấm bi, chữ viết tay 'Apple' + chữ in hoa 'RED LOOK'.",
+   "spec": "158×88 ở khổ 1000; màu #B63623; phiên bản Pink Look màu #E49D9C chỉ có trong ảnh intro đã gộp lớp (không tách cắt riêng)",
+   "when": "Trang look, ảnh model",
+   "placement": "Gần khuôn mặt/má, nghiêng +8°",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 모델컷 / 슬라이드1 / 레드 스티커 @bbox[8, 3473, 166, 3561]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "arrow_hand",
+   "name": "Mũi tên vẽ tay",
+   "type": "icon",
+   "asset": "assets/og_apple__element__arrow_hand.webp",
+   "desc": "Mũi tên nét bút màu hồng nhạt",
+   "spec": "49×113 at 1000; #F6D7DC",
+   "when": "Hộp nhãn → thân lọ",
+   "placement": "Giữa nhãn và sản phẩm",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈1 / 제품떼샷 /  텍스트 / 화살표 @bbox[361, 4485, 410, 4598]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "before_after_bar",
+   "name": "Thanh chuyển sắc Before/After",
+   "type": "shape",
+   "asset": "assets/og_apple__element__before_after_bar.webp",
+   "desc": "Thanh ngang chuyển sắc đào → đỏ, nút kéo hình quả táo ở giữa, nhãn Before/After",
+   "spec": "864×55 @1000; #F0A399 → #B83926; nhãn chữ Pretendard 21 viết hoa màu trắng",
+   "when": "Dưới ảnh môi trước/sau dạng chia đôi",
+   "placement": "Toàn chiều rộng nội dung bên dưới ảnh",
+   "from": "BBIA_Over_Glaze_Apple_Edition_Description_VIE_APPLE_EDITION_2d1041 / 애플에디션_오버글레이즈2 / POINT 03 / Group 13 @bbox[68, 14142, 932, 14785] + 애플에디션_오버글레이즈2 / POINT 03 / Group 13 / Group 14 @bbox[68, 14732, 932, 14785] + 애플에디션_오버글레이즈2 / POINT 03 / Group 13 / Group 15 / 사과아이콘 copy 4 @bbox[450, 14737, 490, 14776]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_16",
+   "name": "Thân chai màu 16",
+   "type": "shape",
+   "asset": "assets/og_apple__product__16_pink_apple_syrup.webp",
+   "desc": "Ảnh cắt nền (Nukki) chai sản phẩm (202×558)",
+   "spec": "use ≤ 1.2×",
+   "when": "Mọi bố cục",
+   "placement": "Cặp đôi, #17 đặt cao hơn một chút",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_16",
+   "name": "Vệt son bóng số 16",
+   "type": "texture",
+   "asset": "assets/og_apple__texture__16_pink_apple_syrup.webp",
+   "desc": "Vệt son bóng mọng tách nền Nukki (324×493)",
+   "spec": "Nghiêng −8° đến −12°, cho phép lật đối xứng",
+   "when": "Cạnh thân sản phẩm",
+   "placement": "Phía sau hoặc bên cạnh chai tương ứng, kèm chú thích chữ viết tay",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_17",
+   "name": "Thân chai màu 17",
+   "type": "shape",
+   "asset": "assets/og_apple__product__17_red_apple_syrup.webp",
+   "desc": "Ảnh cắt nền (Nukki) chai sản phẩm (202×558)",
+   "spec": "use ≤ 1.2×",
+   "when": "Mọi bố cục",
+   "placement": "Cặp đôi, #17 đặt cao hơn một chút",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_17",
+   "name": "Vệt son bóng số 17",
+   "type": "texture",
+   "asset": "assets/og_apple__texture__17_red_apple_syrup.webp",
+   "desc": "Vệt son bóng mọng tách nền Nukki (324×493)",
+   "spec": "Nghiêng −8° đến −12°, cho phép lật đối xứng",
+   "when": "Cạnh thân sản phẩm",
+   "placement": "Phía sau hoặc bên cạnh chai tương ứng, kèm chú thích chữ viết tay",
+   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_rtwep_11",
+   "name": "Bảng phấn mắt Eye Palette 11 Apple Blush (đóng nắp)",
+   "type": "shape",
+   "asset": "assets/og_apple__product__rtwep_11_apple_blush.webp",
+   "desc": "Bảng phấn 6 ô góc nhìn từ trên xuống qua nắp trong suốt (1400×1003).",
+   "spec": "Xoay −6° đến −12° cho bố cục hero",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Nửa trái của feed, chiếm 52–56% chiều rộng",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__11-apple-blush__bbia-apple-edition__no-pack__product__8bfe28da6c7aa8dcc9f3.png (cropped to alpha bbox [196, 506, 4722, 3748], resized to 1400×1003)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "mini_palette_11",
+   "name": "Icon bảng mắt mini số 11 (tông hồng)",
+   "type": "shape",
+   "asset": "assets/og_apple__element__rtwep_mini_palette_11.webp",
+   "desc": "Bảng màu nhỏ đóng nắp có dấu táo trên các ô màu tông hồng (171×123 trên khung 1000).",
+   "spec": "width 150–185 at 1080",
+   "when": "Chỉ dùng ở hàng pink look (red look có dấu riêng, không xuất file)",
+   "placement": "Dưới tiêu đề look",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 포인트 / POINT02 / look 01 / 11애플블러쉬_본품_닫힘 @bbox[474, 7415, 645, 7538]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "sticker_apple_pink_look",
+   "name": "Sticker oval Apple PINK LOOK",
+   "type": "sticker",
+   "asset": "assets/og_apple__element__sticker_apple_pink_look.webp",
+   "desc": "Hình bầu dục hồng, chữ serif trắng 'Apple' + chữ in hoa 'PINK LOOK' (149×76 trên khung 1000).",
+   "spec": "Chiều rộng 140–165 px @1080; bản đỏ tương ứng = thành phần sticker_apple_red_look",
+   "when": "các hàng look",
+   "placement": "cuối bên phải tiêu đề look",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 포인트 / POINT02 / look 01 / txt / 핑크 스티커 @bbox[779, 7259, 928, 7335]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "material_chip_oval",
+   "name": "Thẻ oval chất liệu",
+   "type": "badge",
+   "asset": "assets/og_apple__element__material_chip_oval.webp",
+   "desc": "Hình bầu dục trắng viền đỏ mảnh (169×73 trên khung 1000).",
+   "spec": "text MÀU LÌ / MÀU NHŨ per type role 'material label'",
+   "when": "So sánh kết cấu",
+   "placement": "Dưới ảnh swatch, bên trái",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 포인트 / POINT03 / 포인트03 / MATTE / 미니 / Ellipse 1 @bbox[88, 9116, 259, 9192]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "pill_mau_moi_blank",
+   "name": "MÀU MỚI oval (blank)",
+   "type": "badge",
+   "asset": "assets/og_apple__element__pill_mau_moi_blank.webp",
+   "desc": "Hình bầu dục đặc màu đỏ #B73623 (283×63 trên khung 1000), chữ đặt dạng live text.",
+   "spec": "Chữ áp dụng theo quy chuẩn 'palette NEW oval text'",
+   "when": "Tiêu đề màu mới",
+   "placement": "Căn giữa phía trên tên màu",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 11_컬러차트 / 상단_txt / new_엠블럼 / Ellipse 885 @bbox[359, 2311, 645, 2377]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "cheek_dot_13",
+   "name": "Chấm bản đồ màu số 13",
+   "type": "shape",
+   "asset": "assets/og_apple__element__cheek_dot_13.webp",
+   "desc": "Hình tròn hồng dịu (94×94 trên khung 1000).",
+   "spec": "40–100 px",
+   "when": "Bản đồ màu / ô màu",
+   "placement": "Bên cạnh nhãn 13",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크2 / 포인트02 / 그래프 / 컬러 / 12 copy @bbox[225, 9281, 319, 9375]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "cheek_dot_14",
+   "name": "Chấm bản đồ màu số 14",
+   "type": "shape",
+   "asset": "assets/og_apple__element__cheek_dot_14.webp",
+   "desc": "Hình tròn đỏ hồng (94×94 trên khung 1000).",
+   "spec": "40–100 px",
+   "when": "Bản đồ màu / ô màu",
+   "placement": "Bên cạnh nhãn 14",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크2 / 포인트02 / 그래프 / 컬러 / 12 copy 2 @bbox[747, 9699, 841, 9793]",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_nse_07",
+   "name": "Chì kẻ mắt Nudy Slim Eyeliner 07 (đóng nắp)",
+   "type": "shape",
+   "asset": "assets/og_apple__product__nse_07_nu_fig.webp",
+   "desc": "Chì mảnh thân màu san hô (102×1600).",
+   "spec": "Đặt thẳng đứng xuyên qua dải và băng (SKU) hoặc nghiêng chéo 20–30°",
+   "when": "Các bố cục nse",
+   "placement": "1/3 bên phải, cắt ngang dải đáy",
+   "from": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Nukki/bbia__bbia-nudy-slim-eyeliner__07-nu-fig__bbia-apple-edition__no-pack__product__5895e25123f7a3abdb83.png (cropped to alpha bbox [2602, 1574, 2914, 6470], resized to 102×1600)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_nse_07_open",
+   "name": "Chì kẻ mắt Nudy Slim Eyeliner 07 (mở nắp)",
+   "type": "shape",
+   "asset": "assets/og_apple__product__nse_07_nu_fig_open.webp",
+   "desc": "Cùng cây chì với đầu chì vặn lên (111×1600).",
+   "spec": "Ghép cặp với phiên bản có nắp",
+   "when": "Các bố cục nse",
+   "placement": "Đặt chéo / nằm ngang",
+   "from": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Nukki/bbia__bbia-nudy-slim-eyeliner__07-nu-fig__bbia-apple-edition__no-pack__product__59528caf4f5742891874.png (cropped to alpha bbox [2561, 1957, 2873, 6470], resized to 111×1600)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_nse_07",
+   "name": "Nét vẽ uốn lượn mã 07",
+   "type": "texture",
+   "asset": "assets/og_apple__texture__nse_07_nu_fig.webp",
+   "desc": "Nét kẻ mắt lượn sóng vẽ tay (1000×853)",
+   "spec": "width 300–420 at 1080",
+   "when": "Các bố cục nse",
+   "placement": "trên dải trắng cạnh bút chì (SKU)",
+   "from": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Nukki/bbia__bbia-nudy-slim-eyeliner__07-nu-fig__bbia-apple-edition__no-pack__texture__e8f876f897808ea0186b.png (cropped to alpha bbox [948, 2430, 4269, 5262], resized to 1000×853)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_dc_13",
+   "name": "Hộp phấn má Downy Cheek 13",
+   "type": "shape",
+   "asset": "assets/og_apple__product__dc_13_downy_pink_apple.webp",
+   "desc": "Hộp phấn vuông trong suốt, chất kem hồng, in logo BBIA (1200×748)",
+   "spec": "Xoay −20° đến +10° (hiệu ứng rơi tự do)",
+   "when": "Các bố cục má hồng",
+   "placement": "Góc trên bên trái, chồng lên mép hộp nhãn",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Nukki/bbia__bbia-ready-to-wear-downy-cheek__13-downy-pink-apple__bbia-apple-edition__no-pack__product__1c41f885230f64acbbef.png (cropped to alpha bbox [892, 647, 2156, 1435], resized to 1200×748)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_dc_13",
+   "name": "Vệt kem mã 13",
+   "type": "texture",
+   "asset": "assets/og_apple__texture__dc_13_downy_pink_apple.webp",
+   "desc": "Vệt kem mềm mịn (732×415).",
+   "spec": "width 300–400",
+   "when": "Các bố cục má hồng",
+   "placement": "Bên cạnh hộp phấn tương ứng",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Nukki/bbia__bbia-ready-to-wear-downy-cheek__13-downy-pink-apple__bbia-apple-edition__no-pack__texture__e8d1ec7663834ee6dfe7.png (cropped to alpha bbox [54, 118, 786, 533], resized to 732×415)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "product_dc_14",
+   "name": "Hộp phấn má Downy Cheek 14",
+   "type": "shape",
+   "asset": "assets/og_apple__product__dc_14_downy_red_apple.webp",
+   "desc": "Hộp phấn vuông trong suốt, chất kem đỏ (1200×748)",
+   "spec": "rotate −10° to +10°",
+   "when": "Các bố cục má hồng",
+   "placement": "Góc dưới phải",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Nukki/bbia__bbia-ready-to-wear-downy-cheek__14-downy-red-apple__bbia-apple-edition__no-pack__product__8f874444c9941c2928df.png (cropped to alpha bbox [892, 647, 2156, 1435], resized to 1200×748)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_dc_14",
+   "name": "Vệt kem mã 14",
+   "type": "texture",
+   "asset": "assets/og_apple__texture__dc_14_downy_red_apple.webp",
+   "desc": "Vệt kem đỏ (732×415).",
+   "spec": "width 300–400",
+   "when": "Các bố cục má hồng",
+   "placement": "Bên cạnh hộp phấn tương ứng",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Nukki/bbia__bbia-ready-to-wear-downy-cheek__14-downy-red-apple__bbia-apple-edition__no-pack__texture__9af07a12ec626202ead6.png (cropped to alpha bbox [54, 118, 786, 533], resized to 732×415)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "look_box",
+   "name": "Khung Apple MAKE-UP LOOK",
+   "type": "frame",
+   "desc": "Khung viền đỏ mảnh trên nền trắng ngà, tab đỏ ở giữa (#BF4E3C) có chữ serif nghiêng 'Apple' + chữ in hoa 'MAKE-UP LOOK'; bố cục 2 hàng: ảnh mắt bên trái, tên look + sticker, mô tả, bảng mắt mini + tên 3 ô màu.",
+   "spec": "Khung 906 × 772 px ở khung 1000; thẻ tab 409 × 62 px xếp chồng lên mép trên.",
+   "when": "Bảng phấn POINT 02",
+   "placement": "Toàn chiều rộng vùng nội dung",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 포인트 / POINT02 / 풋_박스 @bbox[296, 7145, 705, 7207] + look 01",
+   "asset": "assets/og_apple__element__spec_look_box.webp",
+   "svg": "assets/og_apple__element__spec_look_box.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pan_grid_apple",
+   "name": "Lưới ô phấn màu 2×3",
+   "type": "frame",
+   "desc": "6 ô ảnh texture ô phấn chia 2 cột (trái Apple Flesh / Pink Apple / Red Apple, phải Apple Tree / Apple Flower / Apple Seeds), mỗi ô có tên màu + mô tả chữ trắng.",
+   "spec": "Nhãn áp dụng theo quy chuẩn chữ 'pan tile label'",
+   "when": "Bảng màu palette",
+   "placement": "Toàn chiều rộng",
+   "from": "pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 / RTW아이팔레트_상세페이지 / 컬러차트 / 발색_all / 11 애플블러쉬 / 라떼 / Apple Flesh Màu be sáng @bbox[96, 11833, 288, 11900] … Apple Seeds @y12265",
+   "asset": "assets/og_apple__element__spec_pan_grid_apple.webp",
+   "svg": "assets/og_apple__element__spec_pan_grid_apple.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "cheek_label_box",
+   "name": "Khung nhãn phấn má",
+   "type": "frame",
+   "desc": "Hộp trắng viền 2 px (#EEA6A7 cho #13, đỏ đậm cho #14) chứa '#13 Downy Pink Apple' + mô tả tiếng Việt; hình bầu dục NEW màu đỏ ở góc trên bên phải.",
+   "spec": "Hộp 327 × 93 px ở khung 1000; chữ theo quy chuẩn 'label box name'; nhãn NEW theo quy chuẩn 'label box NEW'.",
+   "when": "Mục màu má mới",
+   "placement": "Bên cạnh hộp phấn, hướng về phía hộp phấn",
+   "from": "owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 / 애플에디션_RTW다우니치크1 /  텍스트 / 햇_박스 @bbox[601, 4536, 928, 4629]",
+   "asset": "assets/og_apple__element__spec_cheek_label_box.webp",
+   "svg": "assets/og_apple__element__spec_cheek_label_box.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "sku_shade_card",
+   "name": "Thẻ SKU Nudy Slim",
+   "type": "frame",
+   "desc": "Khối vuông: ảnh cận mắt (75% phía trên), dải trắng với số '07' nét mảnh + chữ xếp chồng 'Nu / Fig' màu san hô, nét vẽ eyeliner + cây chì dựng thẳng, dải màu san hô chứa mô tả.",
+   "spec": "Dải y750–919, băng y922–1000 @1000; chữ số cao ≈ 101 px",
+   "when": "Thẻ màu dòng NSE",
+   "placement": "Toàn khung hình",
+   "from": "SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/SKU/BBIA_Nudy_Slim_Eyeliner_07_Nu_Fig_Apple_Edition_SKU_Nudy_Slim.png",
+   "asset": "assets/og_apple__element__spec_sku_shade_card.webp",
+   "svg": "assets/og_apple__element__spec_sku_shade_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "texture_rtwep_11_pan_01",
+   "name": "Swatch ô phấn #01 Apple Flesh",
+   "type": "texture",
+   "asset": "assets/og_apple__texture__rtwep_11_pan_01_apple_flesh.webp",
+   "desc": "Swatch phấn vỡ của ô màu #01 Apple Flesh (≈430–500×800)",
+   "spec": "Đặt thẳng đứng; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__11-apple-blush__bbia-apple-edition__no-pack__texture__afe7183ade34c33dc29d.png (cropped to alpha bbox [68, 3, 2398, 3979], resized to 469×800); pan name matched by colour (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_rtwep_11_pan_02",
+   "name": "Swatch ô phấn #02 Pink Apple",
+   "type": "texture",
+   "asset": "assets/og_apple__texture__rtwep_11_pan_02_pink_apple.webp",
+   "desc": "Swatch phấn vỡ của ô màu #02 Pink Apple (≈430–500×800)",
+   "spec": "Đặt thẳng đứng; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__11-apple-blush__bbia-apple-edition__no-pack__texture__c20180fa86b92f0057a1.png (cropped to alpha bbox [183, 190, 2236, 4006], resized to 430×800); pan name matched by colour (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_rtwep_11_pan_03",
+   "name": "Swatch ô phấn #03 Red Apple",
+   "type": "texture",
+   "asset": "assets/og_apple__texture__rtwep_11_pan_03_red_apple.webp",
+   "desc": "Swatch phấn vỡ của ô màu #03 Red Apple (≈430–500×800)",
+   "spec": "Đặt thẳng đứng; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__11-apple-blush__bbia-apple-edition__no-pack__texture__ef1c9f9c0157da6e712a.png (cropped to alpha bbox [143, 281, 2444, 4307], resized to 457×800); pan name matched by colour (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_rtwep_11_pan_04",
+   "name": "Swatch ô phấn #04 Apple Tree",
+   "type": "texture",
+   "asset": "assets/og_apple__texture__rtwep_11_pan_04_apple_tree.webp",
+   "desc": "Swatch phấn vỡ của ô màu #04 Apple Tree (≈430–500×800)",
+   "spec": "Đặt thẳng đứng; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__11-apple-blush__bbia-apple-edition__no-pack__texture__37473bd87e0ff9114eb1.png (cropped to alpha bbox [101, 289, 2239, 3694], resized to 502×800); pan name matched by colour (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_rtwep_11_pan_05",
+   "name": "Swatch ô phấn #05 Apple Flower",
+   "type": "texture",
+   "asset": "assets/og_apple__texture__rtwep_11_pan_05_apple_flower.webp",
+   "desc": "Swatch phấn vỡ của ô màu #05 Apple Flower (≈430–500×800)",
+   "spec": "Đặt thẳng đứng; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__11-apple-blush__bbia-apple-edition__no-pack__texture__9be2ab43db004e841a30.png (cropped to alpha bbox [143, 282, 2351, 4302], resized to 439×800); pan name matched by colour (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_rtwep_11_pan_06",
+   "name": "Swatch ô phấn #06 Apple Seeds",
+   "type": "texture",
+   "asset": "assets/og_apple__texture__rtwep_11_pan_06_apple_seeds.webp",
+   "desc": "Swatch phấn vỡ của ô màu #06 Apple Seeds (≈430–500×800)",
+   "spec": "Đặt thẳng đứng; xếp 1 hàng 6 món cách đều nhau",
+   "when": "Các bố cục bảng phấn",
+   "placement": "Hàng dưới, tên đặt dưới từng ô",
+   "from": "SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__11-apple-blush__bbia-apple-edition__no-pack__texture__69ebdbf7eef114900b64.png (cropped to alpha bbox [95, 301, 2291, 3982], resized to 477×800); pan name matched by colour (see open)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu Việt hóa sẵn dùng (APPLE EDITION)",
+   "type": "bar",
+   "asset": "assets/og_apple__element__kit_shade_index_bar.webp",
+   "svg": "assets/og_apple__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh mã màu Swiss 1.2 px kèm viên swatch 45° (SVG sẵn dùng) bổ trợ kho element HQ khi cần xuất nhanh bài swatch tiếng Việt.",
+   "spec": "Góc vuông 0 px, đọc rõ trên màn hình di động.",
+   "when": "Gắn mã màu trên Feed swatch hoặc ảnh SKU mà không cần sửa chữ Hàn",
+   "placement": "Chân khung ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_hero",
+   "name": "Description hero: badge, OVER GLAZE, copy, bottles in apple juice, SẮC MÀU MỚI",
+   "format": "9x16",
+   "ref": "refs/og_apple__ref__hero.webp",
+   "zones": [
+    {
+     "name": "huy hiệu (badge)",
+     "x": 0.3556,
+     "y": 0.0792,
+     "w": 0.2444,
+     "h": 0.0583,
+     "px": [
+      384,
+      152,
+      264,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "'Best of Best' (claim sản phẩm, xem trạng thái mở)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.2333,
+     "y": 0.1708,
+     "w": 0.5148,
+     "h": 0.0375,
+     "px": [
+      252,
+      328,
+      556,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "OVER GLAZE + 17 màu / 4.5g"
+    },
+    {
+     "name": "nội dung chữ (copy)",
+     "x": 0.1111,
+     "y": 0.2917,
+     "w": 0.7926,
+     "h": 0.1,
+     "px": [
+      120,
+      560,
+      856,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nội dung (chữ in hoa)"
+    },
+    {
+     "name": "KV",
+     "x": 0.0519,
+     "y": 0.4,
+     "w": 0.8963,
+     "h": 0.45,
+     "px": [
+      56,
+      768,
+      968,
+      864
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Các chai sản phẩm cùng lát táo và giọt nước ép"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.2111,
+     "y": 0.9,
+     "w": 0.5889,
+     "h": 0.0583,
+     "px": [
+      228,
+      1728,
+      636,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "apple icon + SẮC MÀU MỚI"
+    }
+   ],
+   "rules": [
+    "page 1000×2000",
+    "Chỉ dùng hai màu nhấn đỏ và xanh lá"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    800,
+    1600
+   ]
+  },
+  {
+   "id": "intro_look",
+   "name": "Trang LOOK: header xám, mẫu cầm táo, sticker look, dòng look có màu",
+   "format": "9x16",
+   "ref": "refs/og_apple__ref__look_pink.webp",
+   "zones": [
+    {
+     "name": "phần đầu (header)",
+     "x": 0.0296,
+     "y": 0.0167,
+     "w": 0.9407,
+     "h": 0.0125,
+     "px": [
+      32,
+      32,
+      1016,
+      24
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "2026 S/S APPLE EDITION (trái) · LOOK 01 (phải), xám #939393"
+    },
+    {
+     "name": "ảnh",
+     "x": 0.0,
+     "y": 0.0292,
+     "w": 1.0,
+     "h": 0.8,
+     "px": [
+      0,
+      56,
+      1080,
+      1536
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Người mẫu cầm quả táo xanh/đỏ"
+    },
+    {
+     "name": "Sticker",
+     "x": 0.6,
+     "y": 0.2,
+     "w": 0.2889,
+     "h": 0.0792,
+     "px": [
+      648,
+      384,
+      312,
+      152
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Apple PINK/RED LOOK",
+     "layer_note": "L4 đặt trên: photo (L0)"
+    },
+    {
+     "name": "Dòng mô tả look makeup",
+     "x": 0.0889,
+     "y": 0.8583,
+     "w": 0.8148,
+     "h": 0.0833,
+     "px": [
+      96,
+      1648,
+      880,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đoạn mô tả look 3 dòng, tên look in đậm có màu"
+    }
+   ],
+   "rules": [
+    "page 1000×1900",
+    "Look hồng → táo xanh + nền bạc hà; look đỏ → táo đỏ + nền hồng"
+   ],
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    842,
+    1600
+   ]
+  },
+  {
+   "id": "launch_banner",
+   "name": "Banner ra mắt 1:1",
+   "format": "1x1",
+   "ref": "refs/og_apple__ref__launch_bn.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.0444,
+     "y": 0.0296,
+     "w": 0.0778,
+     "h": 0.0296,
+     "px": [
+      48,
+      32,
+      84,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "BBIA (brand kit)"
+    },
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.3556,
+     "y": 0.037,
+     "w": 0.2889,
+     "h": 0.0444,
+     "px": [
+      384,
+      40,
+      312,
+      48
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "MỞ BÁN CHÍNH THỨC"
+    },
+    {
+     "name": "Tem dấu",
+     "x": 0.7222,
+     "y": 0.0593,
+     "w": 0.1778,
+     "h": 0.1185,
+     "px": [
+      780,
+      64,
+      192,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Tem ưu đãi kèm ngày"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.1222,
+     "y": 0.1259,
+     "w": 0.4667,
+     "h": 0.163,
+     "px": [
+      132,
+      136,
+      504,
+      176
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Apple EDITIÓN + New Collection"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.0444,
+     "y": 0.2963,
+     "w": 0.6,
+     "h": 0.5259,
+     "px": [
+      48,
+      320,
+      648,
+      568
+     ],
+     "grid_cols": "col 1–8",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Over Glaze + bảng mắt + má hồng + kẻ mắt"
+    },
+    {
+     "name": "Thẻ quà tặng",
+     "x": 0.6667,
+     "y": 0.1926,
+     "w": 0.2889,
+     "h": 0.6593,
+     "px": [
+      720,
+      208,
+      312,
+      712
+     ],
+     "grid_cols": "col 9–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "2 thẻ quà tặng dạng ghim"
+    },
+    {
+     "name": "hàng sản phẩm",
+     "x": 0.1407,
+     "y": 0.8519,
+     "w": 0.4481,
+     "h": 0.037,
+     "px": [
+      152,
+      920,
+      484,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Tên sản phẩm màu xanh olive"
+    },
+    {
+     "name": "Nút kêu gọi hành động (CTA)",
+     "x": 0.2,
+     "y": 0.9037,
+     "w": 0.3111,
+     "h": 0.0519,
+     "px": [
+      216,
+      976,
+      336,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "CHỐT ĐƠN NGAY"
+    }
+   ],
+   "rules": [
+    "panel 1200×1200",
+    "Các panel Lucky Shine trong cùng file PSD thuộc dòng khác — chỉ sử dụng panel này.",
+    "Câu chữ ưu đãi (nhãn quà tặng, tên quà, điều kiện mua, CTA, lưu ý nhỏ, thời gian áp dụng) chỉ lấy từ brief đã duyệt; template chỉ hiển thị cụm giữ chỗ [ƯU ĐÃI RA MẮT] [QUÀ TẶNG] [CTA] [ĐIỀU KIỆN ƯU ĐÃI]"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "id": "coming_soon",
+   "name": "Coming soon 4:5",
+   "format": "4x5",
+   "ref": "refs/og_apple__ref__coming_soon_bn.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4111,
+     "y": 0.0593,
+     "w": 0.1778,
+     "h": 0.0296,
+     "px": [
+      444,
+      80,
+      192,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "BBIA"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1481,
+     "y": 0.1304,
+     "w": 0.7037,
+     "h": 0.1719,
+     "px": [
+      160,
+      176,
+      760,
+      232
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chữ 'COMING SOON' trắng trên nền bong bóng táo hồng bóng"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.3556,
+     "y": 0.403,
+     "w": 0.2889,
+     "h": 0.397,
+     "px": [
+      384,
+      544,
+      312,
+      536
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Bóng dáng thân chai trong làn sương hồng + chữ viết tay 'Sweet like Apple'"
+    },
+    {
+     "name": "Dòng ngày",
+     "x": 0.2556,
+     "y": 0.8593,
+     "w": 0.4889,
+     "h": 0.0593,
+     "px": [
+      276,
+      1160,
+      528,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng ngày/teaser chữ serif in nghiêng"
+    }
+   ],
+   "rules": [
+    "1200×1500, tông hồng đơn sắc"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1500
+   ]
+  },
+  {
+   "id": "feed_4x5_template",
+   "name": "Template feed 4:5 (ra mắt)",
+   "format": "4x5",
+   "ref": "refs/og_apple__ref__launch_bn.webp",
+   "zones": [
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.3556,
+     "y": 0.0296,
+     "w": 0.2889,
+     "h": 0.037,
+     "px": [
+      384,
+      32,
+      312,
+      40
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "MỞ BÁN"
+    },
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.1,
+     "y": 0.1111,
+     "w": 0.5074,
+     "h": 0.1259,
+     "px": [
+      108,
+      120,
+      548,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Apple EDITIÓN New Collection"
+    },
+    {
+     "name": "thẻ quà tặng (gift card)",
+     "x": 0.6667,
+     "y": 0.1481,
+     "w": 0.3111,
+     "h": 0.2815,
+     "px": [
+      720,
+      160,
+      336,
+      304
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Thẻ ghim + nội dung chữ mẫu"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.1,
+     "y": 0.3556,
+     "w": 0.5963,
+     "h": 0.4963,
+     "px": [
+      108,
+      384,
+      644,
+      536
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Vệt chất màu 17 + chai 17/16 + NEW + hộp nhãn",
+     "layer_note": "L2 đặt trên: gift card (L1)"
+    },
+    {
+     "name": "Nút kêu gọi hành động (CTA)",
+     "x": 0.3556,
+     "y": 0.9037,
+     "w": 0.2889,
+     "h": 0.0519,
+     "px": [
+      384,
+      976,
+      312,
+      56
+     ],
+     "grid_cols": "col 5–8",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "cta_pill_blank + [CTA]"
+    }
+   ],
+   "rules": [
+    "xem templates/feed_4x5.html",
+    "Nội dung ưu đãi (nhãn, quà tặng, điều kiện, CTA, lưu ý nhỏ) lấy từ brief đã duyệt; template chỉ đặt ký hiệu giữ chỗ trong ngoặc [ ]",
+    "story_9x16: chai và vệt chất chiếm khoảng 46% khung nội dung; dưới y1248 chỉ có nền chuyển sắc, vệt chất mờ dần và icon táo"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "id": "palette_apple_new_color",
+   "name": "Eye palette new colour: MÀU MỚI oval, #11 Apple Blush, caps headline, body, serif line, pan list",
+   "format": "detail page",
+   "ref": "refs/og_apple__ref__rtwep_new_color.webp",
+   "zones": [
+    {
+     "name": "tiêu đề chính",
+     "x": 0.118,
+     "y": 0.0294,
+     "w": 0.764,
+     "h": 0.1699,
+     "px": [
+      118,
+      72,
+      764,
+      416
+     ],
+     "grid_cols": "col 2–11",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "oval + #11 Apple Blush + BẢNG MÀU \"QUẢ TÁO\" + body"
+    },
+    {
+     "name": "Danh sách ô màu",
+     "x": 0.072,
+     "y": 0.2712,
+     "w": 0.856,
+     "h": 0.6993,
+     "px": [
+      72,
+      664,
+      856,
+      1712
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "các ô ảnh mắt bên trái, #01 Apple Flesh … #06 Apple Seeds bên phải"
+    }
+   ],
+   "rules": [
+    "ground #FFF0F3",
+    "Tên các ô màu giữ chính xác theo nguồn gốc"
+   ],
+   "target_format": "detail page",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2448
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2408
+    ]
+   },
+   "ref_size": [
+    653,
+    1600
+   ]
+  },
+  {
+   "id": "palette_apple_look_box",
+   "name": "Khung Apple MAKE-UP LOOK",
+   "format": "detail page",
+   "ref": "refs/og_apple__ref__rtwep_look_box.webp",
+   "zones": [
+    {
+     "name": "thẻ tab",
+     "x": 0.304,
+     "y": 0.0472,
+     "w": 0.422,
+     "h": 0.0755,
+     "px": [
+      304,
+      40,
+      422,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Apple MAKE-UP LOOK"
+    },
+    {
+     "name": "các hàng look",
+     "x": 0.102,
+     "y": 0.1792,
+     "w": 0.826,
+     "h": 0.7453,
+     "px": [
+      102,
+      152,
+      826,
+      632
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "2 look: ảnh + tiêu đề + sticker + ô phấn"
+    }
+   ],
+   "rules": [
+    "Look hồng dùng các ô 01/02/04, look đỏ dùng các ô 03/05/06 (theo ảnh tham chiếu, chữ dạng raster)"
+   ],
+   "target_format": "detail page",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     848
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     808
+    ]
+   },
+   "ref_size": [
+    1000,
+    850
+   ]
+  },
+  {
+   "id": "cheek_new_color",
+   "name": "Cheek new colour: Apple EDITIÓN lettering, tumbling compacts, label boxes",
+   "format": "detail page",
+   "ref": "refs/og_apple__ref__dc_label_boxes.webp",
+   "zones": [
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.2,
+     "y": 0.0611,
+     "w": 0.6,
+     "h": 0.15,
+     "px": [
+      216,
+      88,
+      648,
+      216
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Apple EDITIÓN"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.1,
+     "y": 0.2722,
+     "w": 0.7778,
+     "h": 0.6,
+     "px": [
+      108,
+      392,
+      840,
+      864
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "2 hộp phấn mỗi màu + quả táo"
+    },
+    {
+     "name": "các nhãn",
+     "x": 0.1481,
+     "y": 0.3778,
+     "w": 0.7852,
+     "h": 0.5,
+     "px": [
+      160,
+      544,
+      848,
+      720
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "hộp nhãn #13 (góc trên phải), #14 (góc dưới trái)",
+     "layer_note": "L3 đặt trên: products (L2)"
+    }
+   ],
+   "rules": [
+    "ground #FDEEF3",
+    "Táo thật là đạo cụ chụp ảnh — không tự vẽ thêm táo giả"
+   ],
+   "target_format": "detail page",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1450
+   ]
+  },
+  {
+   "id": "feed_4x5_palette_template",
+   "name": "Template feed 4:5 — bảng màu mắt 11",
+   "format": "4x5",
+   "ref": "refs/og_apple__ref__rtwep_new_color.webp",
+   "zones": [
+    {
+     "name": "thẻ bo tròn (pill)",
+     "x": 0.384,
+     "y": 0.0196,
+     "w": 0.24,
+     "h": 0.0294,
+     "px": [
+      384,
+      48,
+      240,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pill MÀU MỚI nâu đỏ"
+    },
+    {
+     "name": "tiêu đề chính",
+     "x": 0.072,
+     "y": 0.0588,
+     "w": 0.856,
+     "h": 0.1797,
+     "px": [
+      72,
+      144,
+      856,
+      440
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "#11 Apple Blush + BẢNG MÀU QUẢ TÁO + mô tả + subhead"
+    },
+    {
+     "name": "Khung Look",
+     "x": 0.102,
+     "y": 0.2614,
+     "w": 0.39,
+     "h": 0.719,
+     "px": [
+      102,
+      640,
+      390,
+      1760
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Cột 6 ảnh cận mắt (#01–#06)"
+    },
+    {
+     "name": "Hàng ô màu",
+     "x": 0.508,
+     "y": 0.3105,
+     "w": 0.42,
+     "h": 0.6503,
+     "px": [
+      508,
+      760,
+      420,
+      1592
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Cột 6 tên màu, mô tả và ô phấn tròn (#01–#06)"
+    }
+   ],
+   "rules": [
+    "Xem templates/feed_4x5_palette.html"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2448
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2408
+    ]
+   },
+   "ref_size": [
+    653,
+    1600
+   ]
+  },
+  {
+   "id": "feed_4x5_eyeliner_template",
+   "name": "Template feed 4:5 — Nudy Slim 07 (thẻ SKU kéo giãn sang 4:5)",
+   "format": "4x5",
+   "ref": "refs/og_apple__ref__nse_sku.webp",
+   "zones": [
+    {
+     "name": "Phần trên",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.7481,
+     "px": [
+      0,
+      0,
+      1080,
+      808
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh cận mắt đeo eyeliner 07 Nu Fig"
+    },
+    {
+     "name": "logo",
+     "x": 0.0444,
+     "y": 0.0519,
+     "w": 0.1333,
+     "h": 0.037,
+     "px": [
+      48,
+      56,
+      144,
+      40
+     ],
+     "grid_cols": "col 1–2",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA trắng góc trên trái",
+     "layer_note": "L4 đặt trên: top (L0)"
+    },
+    {
+     "name": "Dải băng",
+     "x": 0.0,
+     "y": 0.7481,
+     "w": 1.0,
+     "h": 0.163,
+     "px": [
+      0,
+      808,
+      1080,
+      176
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Dải trắng chứa nét vẽ swatch"
+    },
+    {
+     "name": "dải màu (band)",
+     "x": 0.0,
+     "y": 0.9111,
+     "w": 1.0,
+     "h": 0.0889,
+     "px": [
+      0,
+      984,
+      1080,
+      96
+     ],
+     "grid_cols": "full bleed",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Dải màu hồng đất đáy card"
+    },
+    {
+     "name": "Bút kẻ mắt mở nắp",
+     "x": 0.8,
+     "y": 0.7704,
+     "w": 0.0778,
+     "h": 0.2296,
+     "px": [
+      864,
+      832,
+      84,
+      248
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Đầu bút kẻ mắt dựng dọc bên phải",
+     "layer_note": "L2 đặt trên: strip (L1), band (L1)"
+    },
+    {
+     "name": "Tên màu (shade)",
+     "x": 0.0444,
+     "y": 0.7704,
+     "w": 0.2111,
+     "h": 0.0889,
+     "px": [
+      48,
+      832,
+      228,
+      96
+     ],
+     "grid_cols": "col 1–3",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "07 Nu Fig",
+     "layer_note": "L3 đặt trên: strip (L1)"
+    },
+    {
+     "name": "phụ (sub)",
+     "x": 0.0444,
+     "y": 0.9333,
+     "w": 0.3111,
+     "h": 0.0296,
+     "px": [
+      48,
+      1008,
+      336,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Hồng trung tính mềm",
+     "layer_note": "L3 đặt trên: band (L1)"
+    }
+   ],
+   "rules": [
+    "Xem templates/feed_4x5_eyeliner.html",
+    "Số thứ tự và tên màu dùng #D38275 trên nền trắng; chữ trên dải màu dùng màu trắng",
+    "Kích thước bằng 1.5× thẻ SKU"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "feed_4x5_cheek_template",
+   "name": "Template feed 4:5 — Downy Cheek 13/14",
+   "format": "4x5",
+   "ref": "refs/og_apple__ref__dc_label_boxes.webp",
+   "zones": [
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.2,
+     "y": 0.0889,
+     "w": 0.5444,
+     "h": 0.1422,
+     "px": [
+      216,
+      120,
+      588,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Apple EDITION"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.0,
+     "y": 0.2726,
+     "w": 0.9556,
+     "h": 0.5689,
+     "px": [
+      0,
+      368,
+      1032,
+      768
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "4 hộp má hồng Downy Cheek cùng táo xanh và táo đỏ"
+    },
+    {
+     "name": "13",
+     "x": 0.5889,
+     "y": 0.3793,
+     "w": 0.3111,
+     "h": 0.1007,
+     "px": [
+      636,
+      512,
+      336,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn pill NEW + khung #13 Downy Pink Apple",
+     "layer_note": "L4 đặt trên: products (L2)"
+    },
+    {
+     "name": "14",
+     "x": 0.1778,
+     "y": 0.7822,
+     "w": 0.3111,
+     "h": 0.0948,
+     "px": [
+      192,
+      1056,
+      336,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Nhãn pill NEW + khung #14 Downy Red Apple",
+     "layer_note": "L4 đặt trên: products (L2)"
+    }
+   ],
+   "rules": [
+    "Xem mẫu templates/feed_4x5_cheek.html",
+    "Khung nhãn lớn 1.2× tỷ lệ trang để dễ đọc trên feed"
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1000,
+    1450
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Chai Over Glaze trong suốt tông syrup hồng (#16) và đỏ (#17), kèm lát táo hoặc giọt nước ép bắn",
+  "model": "Làn da tươi tắn căng bóng ẩm mượt, tóc mái bằng hoặc búi cao; cầm táo xanh (Pink Look) hoặc táo đỏ (Red Look)",
+  "background": "Gradient kem chuyển hồng, màu mint cho Pink Look, bục hồng, thảm cỏ xanh (phần outro)",
+  "light": "Ánh sáng ban ngày dịu sáng, high-key, highlight căng mọng",
+  "props": "Táo đỏ và táo xanh, lát táo cắt, thùng gỗ đựng táo, bục hồng, hộp quà"
+ },
+ "copy_voice": "Tươi, vui, nhịp nhanh: 'POP!', so sánh Táo hồng vs Táo đỏ, câu 2–3 dòng. Tiêu đề caps Univers Extended; câu hỏi/tagline dùng serif italic. Giữ EN: Apple Edition, Pink Look, Red Look, Over Glaze.",
+ "do": [
+  "Kết hợp hồng/đỏ với xanh lá cây trong mọi bố cục.",
+  "Dùng táo thật làm đạo cụ chụp ảnh.",
+  "Giữ nguyên hiệu ứng chuyển sắc của lettering.",
+  "Đánh số thứ tự bằng biểu tượng quả táo.",
+  "Bảng mắt: ghi đúng tên từng ô màu (Apple Flesh, Pink Apple, Red Apple, Apple Tree, Apple Flower, Apple Seeds); look hồng = 01/02/04, look đỏ = 03/05/06.",
+  "Má hồng: mỗi shade dùng một khung nhãn kèm mô tả tiếng Việt; viền hồng cho #13, viền đỏ đậm cho #14"
+ ],
+ "dont": [
+  "no Café;in brown or Caramel rose",
+  "Không tái sử dụng khung hình, tên gọi hoặc sản phẩm của Lucky Shine Tint",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không gắn tem ưu đãi có ngày lên các bài đăng không gắn ngày",
+  "Không giữ huy hiệu VEGAN, chữ 'MUA 1 TẶNG 1' hay các khuyến mãi từ thẻ SKU ra mắt — ưu đãi chỉ đặt dưới dạng khung giữ chỗ [ƯU ĐÃI].",
+  "Không dùng các tuyên bố kiểm nghiệm da từ trang má hồng ('Độ kích ứng 0.00', 'không gây kích ứng').",
+  "Không đưa bảng màu hay sản phẩm Lucky Shine Tint vào thiết kế của cụm này (banner ra mắt chung chỉ ghi chú tham khảo)"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/og_apple__ref__hero.webp",
+   "shows": "Hero trang mô tả với Best of Best, OVER GLAZE, KV và cụm SẮC MÀU MỚI"
+  },
+  {
+   "file": "refs/og_apple__ref__lineup.webp",
+   "shows": "Apple EDITIÓN at 40 % + bottles + label boxes + arrows + NEW"
+  },
+  {
+   "file": "refs/og_apple__ref__point01.webp",
+   "shows": "POINT 01 với biểu tượng táo, vệt chất kem mọng nước và chú thích chữ viết tay"
+  },
+  {
+   "file": "refs/og_apple__ref__point02.webp",
+   "shows": "POINT 02 với hai quả táo"
+  },
+  {
+   "file": "refs/og_apple__ref__before_after.webp",
+   "shows": "POINT 03 và thanh chuyển sắc Trước/Sau"
+  },
+  {
+   "file": "refs/og_apple__ref__outro.webp",
+   "shows": "Phần kết: người mẫu trên cỏ, chữ ở mức 30 %, logo BBIA"
+  },
+  {
+   "file": "refs/og_apple__ref__intro_hero.webp",
+   "shows": "intro hero: 2026 NEW S/S + Apple EDITIÓN + model with apple"
+  },
+  {
+   "file": "refs/og_apple__ref__intro_vs.webp",
+   "shows": "Táo hồng vs Táo đỏ split, serif question, pink/green hashtags"
+  },
+  {
+   "file": "refs/og_apple__ref__look_pink.webp",
+   "shows": "Trang LOOK 01 Apple Pink Look"
+  },
+  {
+   "file": "refs/og_apple__ref__look_red.webp",
+   "shows": "Trang LOOK 02 Apple Red Look + bộ sản phẩm"
+  },
+  {
+   "file": "refs/og_apple__ref__launch_bn.webp",
+   "shows": "Banner ra mắt tỷ lệ 1:1 (panel Over Glaze)"
+  },
+  {
+   "file": "refs/og_apple__ref__coming_soon_bn.webp",
+   "shows": "Ảnh teaser Coming Soon khổ 4:5"
+  },
+  {
+   "file": "refs/og_apple__ref__sku_launch.webp",
+   "shows": "SKU ra mắt 1:1 kèm gift card và các ô màu môi"
+  },
+  {
+   "file": "refs/og_apple__ref__coming_soon_home_pc.webp",
+   "shows": "Banner web Coming Soon 1920×600"
+  },
+  {
+   "file": "refs/og_apple__ref__rtwep_new_color.webp",
+   "shows": "MÀU MỚI #11 Apple Blush + pan list (pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 y2250–4700)"
+  },
+  {
+   "file": "refs/og_apple__ref__rtwep_look_box.webp",
+   "shows": "Khung Apple MAKE-UP LOOK gồm hai layout Pink / Red (pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 y7100–7950)"
+  },
+  {
+   "file": "refs/og_apple__ref__rtwep_matte_glitter.webp",
+   "shows": "MÀU LÌ / MÀU NHŨ texture comparison (pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 y8650–9800)"
+  },
+  {
+   "file": "refs/og_apple__ref__rtwep_swatch_grid.webp",
+   "shows": "11 Apple Blush lưới 2×3 ô phấn (pple_Blush_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Eye_Palette_5f0356 y11500–12400)"
+  },
+  {
+   "file": "refs/og_apple__ref__dc_hero.webp",
+   "shows": "Downy Cheek hero: title, 14 màu / 3.5g, compacts (owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 y0–1800)"
+  },
+  {
+   "file": "refs/og_apple__ref__dc_label_boxes.webp",
+   "shows": "Apple EDITIÓN + tumbling compacts + label boxes #13/#14 (owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 y3950–5400)"
+  },
+  {
+   "file": "refs/og_apple__ref__dc_texture.webp",
+   "shows": "POINT 01 kết cấu Soft Cream / chuyển đổi chất kem (owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 y6650–8600)"
+  },
+  {
+   "file": "refs/og_apple__ref__dc_color_map.webp",
+   "shows": "POINT 02 colour map (Sáng/Tối/Ấm/Lạnh) (owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 y8780–10150)"
+  },
+  {
+   "file": "refs/og_apple__ref__dc_shade_tiles.webp",
+   "shows": "Các ô màu (owny_Cheek_Apple_Edition_Description_VIE_APPLE_EDITION_RTW_Downy_Cheek_6129a6 y10230–11200)"
+  },
+  {
+   "file": "refs/og_apple__ref__nse_sku.webp",
+   "shows": "Thẻ SKU Nudy Slim 07 Nu Fig (/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/SKU/BBIA_Nudy_Slim_Eyeliner_07_Nu_Fig_Apple_Edition_SKU_Nudy_Slim.png y0–1000)"
+  },
+  {
+   "file": "refs/og_apple__ref__nse_launch_sku.webp",
+   "shows": "SKU ra mắt Nudy Slim (chỉ tham khảo; hiển thị các màu khác) (/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Extra/BBIA_Nudy_Slim_Eyeliner_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_SKU_LAUNCHING_APPLE_EDITION.png y0–1000)"
+  },
+  {
+   "file": "refs/og_apple__ref__rtwep_launch_sku.webp",
+   "shows": "SKU ra mắt bảng mắt (chỉ tham khảo: có huy hiệu VEGAN và ưu đãi MUA 1 TẶNG 1) (/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Extra/BBIA_Ready_To_Wear_Eye_Palette_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_SKU_LAUNCHING_APPLE_EDITION_RTW_EYE_PALETTE.png y0–1000)"
+  },
+  {
+   "file": "refs/og_apple__ref__dc_launch_sku.webp",
+   "shows": "SKU ra mắt Downy Cheek (chỉ tham khảo) (/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Extra/BBIA_Ready_To_Wear_Downy_Cheek_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_SKU_LAUNCHING_APPLE_EDITION_RTW_DOWNY_CHEEK.png y0–1000)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering apple_edition_new_collection",
+    "element pill_mo_ban_chinh_thuc",
+    "element gift_tag_card_blank",
+    "element cta_pill_blank",
+    "element label_box_shade",
+    "element arrow_hand",
+    "element new_pill",
+    "element apple_outline_icon",
+    "element apple_icons_3",
+    "product 16/17",
+    "texture 16/17"
+   ],
+   "product_type": "lip gloss"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering apple_edition",
+    "element apple_icon",
+    "element new_pill",
+    "element sticker_apple_red_look",
+    "product 16/17",
+    "texture 16/17"
+   ],
+   "product_type": "lip gloss"
+  },
+  {
+   "id": "feed_4x5_palette",
+   "format": "4x5",
+   "html": "templates/feed_4x5_palette.html",
+   "product_type": "eye palette",
+   "uses": [
+    "brand logo black",
+    "element pill_mau_moi_blank",
+    "product rtwep 11",
+    "look_box (CSS)",
+    "sticker_apple_pink_look",
+    "sticker_apple_red_look",
+    "6 pan swatches 11",
+    "element apple_icons_3"
+   ]
+  },
+  {
+   "id": "feed_4x5_eyeliner",
+   "format": "4x5",
+   "html": "templates/feed_4x5_eyeliner.html",
+   "product_type": "slim gel eyeliner",
+   "uses": [
+    "brand logo black",
+    "lettering apple_edition",
+    "element pill_mau_moi_blank",
+    "product nse 07 + open",
+    "texture nse 07",
+    "sku_shade_card (CSS)"
+   ]
+  },
+  {
+   "id": "feed_4x5_cheek",
+   "format": "4x5",
+   "html": "templates/feed_4x5_cheek.html",
+   "product_type": "cream blush",
+   "uses": [
+    "brand logo black",
+    "lettering apple_edition",
+    "products dc 13/14",
+    "textures dc 13/14",
+    "cheek_label_box (CSS)",
+    "element new_pill",
+    "element apple_icons_3"
+   ]
+  }
+ ],
+ "catalog": null,
+ "product_type": "lip gloss / eye palette / slim gel eyeliner / cream blush",
+ "use_when": "Thiết kế cho Apple Edition (S/S, Green Apple × Red Apple) của BBIA: Over Glaze 16–17, Ready To Wear Eye Palette 11 Apple Blush, Nudy Slim Eyeliner 07 Nu Fig, Ready To Wear Downy Cheek 13–14, hoặc chiến dịch chung của edition; Lucky Shine Tint không thuộc unit này; đọc LINE.md của dòng sản phẩm trước.",
+ "resolved_decisions": [
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "The launch-banner PSD is shared with Lucky Shine Tint (identical file in both folders). Only its Over Glaze panel (x0–1200) is used — confirm the event look may be reused for new Over Glaze posts",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "'Best of Best' badge — treated as a claim and kept out of templates; confirm",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  },
+  {
+   "topic": "B6_HEX",
+   "question": "Gradient angles of the Apple / EDITIÓN overlays were not read (stops from dossier v1) — confirm direction",
+   "decision": "Đóng theo quyết định chủ B6: Ưu tiên mã màu từ HQ guidebook/deck trước (vd BBIA đen #231815, Salmon #EAA09C; hince pink #A36D6A, gray #CFC7C0), sau đó lấy từ file thiết kế HQ mới nhất; chữ trên nền sáng đảm bảo tương phản WCAG ≥ 4.5:1.",
+   "source": "OPEN_ANSWERS_lead.md §B6 + HQ Guidebook"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Leaf accent on Ó: is it part of the logotype for all uses?",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "'Apple PINK LOOK' badge and the '2026 NEW S/S' line exist only in the flattened intro Background — crop-only, no clean PNG",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "LOOK header '2026 S/S APPLE EDITION · LOOK 0n' is raster: font and size unknown (template uses SVN-Univers Extended Regular 20 px #939393 as an estimate)",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Birthstone / Miller / Times / SFU Times Ten have no VN in the kit — substitutes DFVN Indulge Script and SFU BaskervilleBook; approve?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Deal stamp '3 Ngày 6.8–8.8', 'MUA 1 TẶNG 1', gift texts and 'CHỐT ĐƠN NGAY' are event offers — the template uses [ ] placeholders on repainted blank card/pill; the green 'MỞ BÁN CHÍNH THỨC' pill PNG is kept — confirm it may stay",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Nukki bottles are only 202×558 px",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Nudy Slim Eyeliner 07 Nu Fig has no Apple Description PSD/page — only the SKU card and a launch SKU; its fonts are unidentified (raster). Is there a Description page?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Eye palette Apple pan swatches: Nukki texture files carry no pan name; names were matched by colour to the 2×3 grid — confirm",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Downy Cheek #14 label outline colour was not exported (only #13 #EEA6A7); the dark red in the template is read from the ref image",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Pink-look and red-look pan lists and descriptions in the look box are raster text (not editable layers) — wording read from the ref image",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Lucky Shine Tint shares the Apple launch banner (BN_LAUCHING_AUG) but is not in applies_to_lines and has no Apple shade in its facts.json — should it get an Apple shade/collection?",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (Apple Edition): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: 'Apple EDITIÓN' drawn lettering: italic serif 'Apple' in a pink gradient + extended sans caps 'EDITIÓN' fading.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #B73623 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (Apple Edition): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (Apple Edition): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (Apple Edition): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

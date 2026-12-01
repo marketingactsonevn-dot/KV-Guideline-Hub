@@ -1,0 +1,1281 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "nddc",
+ "name": "hince New Depth Dual Color Stick",
+ "catalog": "hince/hince_new_depth_dual_color_stick",
+ "product_type": "dual eye stick",
+ "use_when": "Thiết kế ảnh/video cho bút mắt 2 đầu hince New Depth Dual Color Stick (01 Warm Volume Liner, 02 Cool Volume Liner, 03 Warm Shade Liner, 04 Cool Shade Liner): bảng màu, trang POINT, trang màu từng cây.",
+ "aliases": [
+  "hince New Depth Dual Color Stick",
+  "New Depth Dual Color Stick",
+  "Dual Color Stick",
+  "dual color stick",
+  "dual stick",
+  "nddc",
+  "bút mắt 2 đầu hince",
+  "kẻ mắt 2 đầu",
+  "kẻ mắt 2 đầu đa năng",
+  "bút nhũ bọng mắt hince",
+  "bút kẻ bọng mắt",
+  "aegyosal stick",
+  "aegyo-sal liner",
+  "#DualStick",
+  "#TrendingItem",
+  "#Multi-Use",
+  "#ĐôiMắtSắcNét",
+  "#NhanhGọnDễDàng",
+  "#DefinedEyes",
+  "#QUICK&EASY",
+  "01",
+  "01 Warm Volume Liner",
+  "Warm Volume Liner",
+  "warm volume",
+  "02",
+  "02 Cool Volume Liner",
+  "Cool Volume Liner",
+  "cool volume",
+  "03",
+  "03 Warm Shade Liner",
+  "Warm Shade Liner",
+  "warm shade",
+  "04",
+  "04 Cool Shade Liner",
+  "Cool Shade Liner",
+  "cool shade",
+  "Volume Liner",
+  "Shade Liner",
+  "5mm Coloring Stick",
+  "3mm Defining Liner",
+  "Đầu kẻ 5mm",
+  "Đầu kẻ định hình 3mm"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Warm Volume Liner",
+   "hex": "#E7D3C2",
+   "hex_from": "facts.json"
+  },
+  {
+   "code": "02",
+   "name": "Cool Volume Liner",
+   "hex": "#8D7464",
+   "hex_from": "facts.json"
+  },
+  {
+   "code": "03",
+   "name": "Warm Shade Liner",
+   "hex": "#D5A696",
+   "hex_from": "facts.json"
+  },
+  {
+   "code": "04",
+   "name": "Cool Shade Liner",
+   "hex": "#A9827F",
+   "hex_from": "facts.json"
+  }
+ ],
+ "story": "Bút mắt 2 đầu: đầu tô màu 5mm (nhũ cho Volume Liner, màu tạo khối cho Shade Liner) và đầu kẻ định hình 3mm, màu phát triển từ các màu bán chạy của New Depth Single Eyeshadow; một cây cho bọng mắt, viền mắt, má và tạo khối.",
+ "mood_keywords": [
+  "hồng đào",
+  "san hô dịu nhẹ",
+  "chất liệu giấy sổ tay",
+  "Thông tin làm đẹp trình bày gọn gàng",
+  "Bọng mắt cười (aegyo-sal)",
+  "cặp phối tông ấm & lạnh"
+ ],
+ "signature": [
+  "Nền hồng đào nhạt chuyển trắng (#F7DCD3 → #FFFFFF) hoặc giấy kẻ dòng trắng ngà; chữ nhấn màu san hô #C27B5B / #CF846E.",
+  "Nhãn 'POINT 1/2/3' và 'NOTICE' chữ slab rộng Glodok màu san hô #D6917C / be #CFB09A (chỉ có PNG) trên tiêu đề sans đậm xám than #3D3A39.",
+  "Pill san hô #CF846E chữ trắng ('#DualStick', '#TrendingItem', '#Multi-Use'); pill trắng chữ nâu xám #8E836C ('#ĐôiMắtSắcNét', '#NhanhGọnDễDàng') trên ảnh.",
+  "Color Chart: tiêu đề Constantia san hô, lưới 2×2 ảnh mắt cận + cặp bút, mã + tên HOA Akkurat theo màu từng cây (#C27B5B 01/02, #AB715A 03, #A16259 04).",
+  "Thẻ màu từng cây 800×800: ảnh mắt cận trên nền da hồng, dải đáy màu của cây + '01' nhỏ + tên serif đậm trắng, vệt màu và cặp bút đặt góc phải."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince New Depth Dual Color Stick/Description/hince_New_Depth_Dual_Color_Stick_Description_VIE_Ảnh_Chính_800x800.psb",
+   "what": "8 artboard 800×800 bản EN (hero, #5SECONDS, Color Chart, POINT 1–3, Recommended Usage, NOTICE): text runs, fill, PNG POINT/NOTICE, vệt quẹt bút (5 / 싱글섀도우 / 01–04_Glitter_2, 02_shade liner_2)."
+  },
+  {
+   "file": "research/_psd/hince/hince_New_Depth_Dual_Color_Stick_Description_VIE_nh_Ch_nh_800x800_242261",
+   "what": "meta.json + exports của PSB trên."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince New Depth Dual Color Stick/Description/hince_New_Depth_Dual_Color_Stick_Description_VIE_Long_Ver_01_____VN.psd",
+   "what": "Long Ver 01 bản VN (995 px, fid bbc5ef): typography VN, pill, thanh san hô #CE836C."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince New Depth Dual Color Stick/Description/hince_New_Depth_Dual_Color_Stick_Description_VIE_Long_Ver_01.jpg … _07.jpg",
+   "what": "trang dài VN đã xuất (refs hero, ảnh model, trước/sau, POINT 1, khác biệt)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince New Depth Dual Color Stick/Description/hince_New_Depth_Dual_Color_Stick_0X_…_Liner_Description_VIE.jpg",
+   "what": "4 thẻ màu 800×800 (mẫu dải màu đáy)."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince New Depth Dual Color Stick/Nukki/ (…d3ad7d, …b70af4, …1f8414, …64d295)",
+   "what": "cut-out cặp bút 01–04"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F7DCD3",
+   "from": "242261 / artboard 4 POINT 1 (đỉnh gradient, lấy mẫu Ảnh_Chính_4)",
+   "use": "đầu gradient hồng đào trang POINT"
+  },
+  {
+   "role": "nền",
+   "hex": "#F1D6C5",
+   "from": "242261 / artboard 5 POINT 2 (đỉnh, lấy mẫu Ảnh_Chính_5)",
+   "use": "biến thể đào ấm"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCF9F6",
+   "from": "242261 / 3 / Rectangle 7",
+   "use": "nền Color Chart / giấy kẻ"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8F4F3",
+   "from": "242261 / artboard 8 NOTICE (lấy mẫu)",
+   "use": "nền trang lưu ý"
+  },
+  {
+   "role": "nền",
+   "hex": "#ECCAC1",
+   "from": "thẻ màu 01–04 (vùng da trên, lấy mẫu)",
+   "use": "nền da hồng thẻ màu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#CF846E",
+   "from": "242261 / 2 / 799 (pill #DualStick…)",
+   "use": "pill san hô, khung tiêu đề"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#CE836C",
+   "from": "bbc5ef / Rectangle 3",
+   "use": "thanh '#5GIÂY ĐỊNH HÌNH ĐÔI MẮT' trên ảnh"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C27B5B",
+   "from": "242261 / 807 (thanh #TrendingItem); Color Chart; mã 01/02",
+   "use": "chữ nhấn, thanh san hô đậm"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D6917C",
+   "from": "242261 / POINT 1, POINT 2 (Glodok)",
+   "use": "nhãn POINT"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#CFB09A",
+   "from": "242261 / POINT 3, NOTICE",
+   "use": "nhãn POINT 3 / NOTICE"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F0E3E0",
+   "from": "242261 / 4 / 804_9 (đầu thẻ 5mm/3mm)",
+   "use": "nền đầu thẻ đầu bút"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A69B89",
+   "from": "bbc5ef / Rectangle 2",
+   "use": "khối greige dưới hero"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DFAD8C",
+   "from": "thẻ màu 01 (dải đáy)",
+   "use": "dải màu 01"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E09B88",
+   "from": "thẻ màu 02 (dải đáy)",
+   "use": "dải màu 02"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DAA691",
+   "from": "thẻ màu 03 (dải đáy)",
+   "use": "dải màu 03"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D9A096",
+   "from": "thẻ màu 04 (dải đáy)",
+   "use": "dải màu 04"
+  },
+  {
+   "role": "chữ",
+   "hex": "#3D3A39",
+   "from": "242261 / DUAL-COLOR & SIZE",
+   "use": "tiêu đề"
+  },
+  {
+   "role": "chữ",
+   "hex": "#484848",
+   "from": "242261 / body",
+   "use": "body"
+  },
+  {
+   "role": "chữ",
+   "hex": "#CD7676",
+   "from": "242261 / 5mm Coloring Stick",
+   "use": "nhãn đầu 5mm"
+  },
+  {
+   "role": "chữ",
+   "hex": "#8A6C5C",
+   "from": "242261 / 3mm Defining Liner",
+   "use": "nhãn đầu 3mm"
+  },
+  {
+   "role": "chữ",
+   "hex": "#BD6C53",
+   "from": "bbc5ef / Điều gì làm nên sự khác biệt?",
+   "use": "tiêu đề serif VN"
+  },
+  {
+   "role": "chữ",
+   "hex": "#8E836C",
+   "from": "bbc5ef / #ĐôiMắtSắcNét",
+   "use": "chữ pill trắng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#AB715A",
+   "from": "242261 / 3 / 음영3",
+   "use": "mã + tên 03"
+  },
+  {
+   "role": "chữ",
+   "hex": "#A16259",
+   "from": "242261 / 3 / 음영4",
+   "use": "mã + tên 04"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "peach_to_white",
+   "stops": [
+    [
+     "#F7DCD3",
+     0
+    ],
+    [
+     "#FFFFFF",
+     45
+    ]
+   ],
+   "angle": 180,
+   "from": "242261 / artboard 4–5 (lấy mẫu Ảnh_Chính_4/5)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên dòng sản phẩm (hero)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 67.5,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper (hince thường)",
+   "color": "#FFFFFF",
+   "effects": "trên ảnh",
+   "sample": "hince NEW DEPTH DUAL COLOR STICK",
+   "from": "242261 / 1 / hince NEW DEPTH DUAL COLOR STICK"
+  },
+  {
+   "role": "Tiêu đề bảng màu / biểu đồ",
+   "font_original": "Constantia",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 67.5,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#C27B5B",
+   "effects": "none",
+   "sample": "Color Chart",
+   "from": "242261 / 3 / Color Chart"
+  },
+  {
+   "role": "Nhãn phân mục",
+   "font_original": "Glodok-Display",
+   "font_kit": "PNG only",
+   "font_kit_file": null,
+   "vi_ok": false,
+   "size_px_at_1080": 43.2,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#D6917C",
+   "effects": "chỉ dùng PNG lettering point_1/2/3, notice; không gõ lại",
+   "sample": "POINT 1",
+   "from": "242261 / 4 / T / POINT 1"
+  },
+  {
+   "role": "Tiêu đề mục",
+   "font_original": "Akkurat-Bold (VN: NotoSansCJKkr-Bold)",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 74.2,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence (EN: upper)",
+   "color": "#3D3A39",
+   "effects": "none",
+   "sample": "2 đầu màu sắc và kích thước",
+   "from": "242261 / 4 / DUAL-COLOR & SIZE; Long_Ver_03 VN"
+  },
+  {
+   "role": "body",
+   "font_original": "Akkurat (VN: NotoSansCJKkr-Regular 39.1)",
+   "font_kit": "Noto Sans Regular",
+   "font_kit_file": "fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -25,
+   "leading": 1.5,
+   "case": "sentence",
+   "color": "#484848",
+   "effects": "none",
+   "sample": "Hoàn hảo cho việc trang điểm mắt chi tiết.",
+   "from": "242261 body; bbc5ef body"
+  },
+  {
+   "role": "Nhãn mẹo (Tip)",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37.8,
+   "tracking": -20,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#CD7676",
+   "effects": "#8A6C5C cho đầu 3mm; trên nền #F0E3E0",
+   "sample": "Đầu kẻ 5mm",
+   "from": "242261 / 4 / 5mm Coloring Stick, 3mm Defining Liner"
+  },
+  {
+   "role": "Nhãn màu (biểu đồ)",
+   "font_original": "Akkurat 20 + Akkurat-Bold 24 @800",
+   "font_kit": "Noto Sans Regular / Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32.4,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#C27B5B",
+   "effects": "mã 27 Regular trên, tên 2 dòng Bold; 03 #AB715A, 04 #A16259",
+   "sample": "01 WARM VOLUME LINER",
+   "from": "242261 / 3 / 볼륨1, 볼륨2, 음영3, 음영4"
+  },
+  {
+   "role": "Chữ trên nhãn pill",
+   "font_original": "Akkurat-Bold (VN: NotoSansCJKkr-Bold 36.9)",
+   "font_kit": "Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 36.9,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "hashtag",
+   "color": "#8E836C",
+   "effects": "pill trắng; trắng trên pill san hô #CF846E",
+   "sample": "#ĐôiMắtSắcNét",
+   "from": "bbc5ef / #ĐôiMắtSắcNét"
+  },
+  {
+   "role": "Tiêu đề chính serif (tiếng Việt)",
+   "font_original": "Constantia + Constantia-Italic",
+   "font_kit": "Constantia Regular / Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 78.2,
+   "tracking": -25,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#BD6C53",
+   "effects": "cụm cuối in nghiêng",
+   "sample": "Điều gì làm nên sự khác biệt?",
+   "from": "bbc5ef / 001_type"
+  },
+  {
+   "role": "Chữ trên thanh ngang phủ ảnh",
+   "font_original": "KintoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65.1,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trên thanh #CE836C",
+   "sample": "#5GIÂY ĐỊNH HÌNH ĐÔI MẮT",
+   "from": "bbc5ef / 009_type"
+  },
+  {
+   "role": "Tên màu trên thẻ màu",
+   "font_original": "serif đậm (thẻ JPG đã gộp, không có lớp chữ)",
+   "font_kit": "Constantia Bold",
+   "font_kit_file": "fonts/constanb.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48.0,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "đo bằng mắt trên thẻ 800 px",
+   "sample": "Warm Volume Liner",
+   "from": "thẻ màu 0X_…_Liner_Description_VIE.jpg"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "point_label",
+   "text": "POINT 1 / POINT 2 / POINT 3",
+   "desc": "Nhãn slab rộng HOA (Glodok-Display) san hô #D6917C, căn giữa trên tiêu đề trang.",
+   "asset": "assets/nddc__lettering__point_1.webp",
+   "variants": [
+    "assets/nddc__lettering__point_2.webp",
+    "assets/nddc__lettering__point_3.webp"
+   ],
+   "font_original": "Glodok-Display (không có trong kit)",
+   "recipe": "Slab serif rất rộng, nét đậm, HOA, cao ≈ 0.03 khung; #D6917C (POINT 3 #CFB09A).",
+   "ai_prompt": "Wide heavy slab-serif capitals 'POINT 1' in soft coral #D6917C, centered, on a peach-to-white gradient beauty info page.",
+   "when": "Đầu mỗi trang POINT.",
+   "dont": [
+    "PNG chỉ 137–147 px rộng (từ artboard 800): không phóng quá 1.4× (≈ 200 px)",
+    "không gõ lại bằng font khác"
+   ],
+   "svg": "assets/nddc__lettering__point_1.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#D6917C), 2 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/nddc__lettering__point_2.svg",
+    "assets/nddc__lettering__point_3.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "notice",
+   "text": "NOTICE",
+   "desc": "Cùng kiểu slab rộng, be #CFB09A.",
+   "asset": "assets/nddc__lettering__notice.webp",
+   "variants": [],
+   "font_original": "Glodok-Display",
+   "recipe": "Như point_label, #CFB09A, cao ≈ 0.05 khung.",
+   "ai_prompt": "Wide heavy slab-serif capitals 'NOTICE' in muted beige #CFB09A on a pale #F8F4F3 page.",
+   "when": "Trang lưu ý sử dụng.",
+   "dont": [
+    "không phóng quá 1.4× (≈ 320 px)"
+   ],
+   "svg": "assets/nddc__lettering__notice.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#CFB09A), 4 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "swatch_stroke_01",
+   "name": "Vệt quẹt 01 (nhũ champagne)",
+   "type": "texture",
+   "asset": "assets/nddc__element__swatch_stroke_01.webp",
+   "desc": "Nét zigzag nhũ champagne của đầu 5mm (lớp '01_Glitter_2').",
+   "spec": "312×159 px @800; dùng ≤ 440 px rộng @1080.",
+   "when": "Color Chart, trang màu 01, trang đầu 5mm.",
+   "placement": "dưới cặp bút / tràn góc",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_stroke_02",
+   "name": "Vệt quẹt 02 (nhũ hồng bạc)",
+   "type": "texture",
+   "asset": "assets/nddc__element__swatch_stroke_02.webp",
+   "desc": "Nét zigzag nhũ hồng (lớp '02_Glitter_2').",
+   "spec": "271×208 px; ≤ 380 px.",
+   "when": "Color Chart, trang màu 02.",
+   "placement": "dưới cặp bút / tràn góc",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_stroke_03",
+   "name": "Vệt quẹt 03 (be cam)",
+   "type": "texture",
+   "asset": "assets/nddc__element__swatch_stroke_03.webp",
+   "desc": "Nét quẹt rộng be cam (lớp '03_Glitter_2').",
+   "spec": "279×149 px; ≤ 390 px.",
+   "when": "Color Chart, trang màu 03.",
+   "placement": "dưới cặp bút",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "swatch_stroke_04",
+   "name": "Vệt quẹt 04 (hồng nâu)",
+   "type": "texture",
+   "asset": "assets/nddc__element__swatch_stroke_04.webp",
+   "desc": "Nét zigzag hồng nâu (lớp '04_Glitter_2').",
+   "spec": "290×128 px; ≤ 400 px.",
+   "when": "Color Chart, trang màu 04.",
+   "placement": "dưới cặp bút",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "liner_stroke",
+   "name": "Nét kẻ đầu 3mm (nâu)",
+   "type": "texture",
+   "asset": "assets/nddc__element__liner_stroke_02.webp",
+   "desc": "Nét kẻ mảnh uốn lượn màu nâu (lớp '02_shade liner_2').",
+   "spec": "281×255 px; ≤ 390 px.",
+   "when": "Thẻ đầu 3mm, minh họa đầu kẻ.",
+   "placement": "giữa thẻ / cạnh bút",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "coral_pill",
+   "name": "Pill san hô",
+   "type": "badge",
+   "asset": "assets/nddc__element__spec_coral_pill.webp",
+   "desc": "Pill bo tròn hết cỡ, chữ trắng.",
+   "spec": "Cao 54 @1080 (40 @800), padding ngang 30, nền #CF846E, Noto Sans Bold 30–37.8 trắng tracking -20.",
+   "when": "Hashtag lợi ích (#DualStick, #TrendingItem, #Multi-Use) hoặc nhãn dòng.",
+   "placement": "giữa, trên body",
+   "svg": "assets/nddc__element__spec_coral_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "white_pill",
+   "name": "Pill trắng trên ảnh",
+   "type": "badge",
+   "asset": "assets/nddc__element__spec_white_pill.webp",
+   "desc": "Pill trắng chữ nâu xám.",
+   "spec": "Cao 67 @1080, nền #FFFFFF, NotoSansCJKkr-Bold 36.9 #8E836C tracking -25; hai pill cách 20 px.",
+   "when": "Hashtag trên ảnh hero.",
+   "placement": "trên cùng ảnh, căn giữa",
+   "svg": "assets/nddc__element__spec_white_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tip_card",
+   "name": "Thẻ đầu bút 5mm / 3mm",
+   "type": "card",
+   "asset": "assets/nddc__element__spec_tip_card.webp",
+   "desc": "Thẻ 2 cột: đầu thẻ hồng nhạt chứa nhãn, thân trắng có ảnh đầu bút + vòng tròn phóng to, chú thích dưới.",
+   "spec": "Mỗi thẻ 486×504 @1080 (360×373 @800), viền 1.35 px #F0E3E0, đầu thẻ cao 81 nền #F0E3E0, nhãn #CD7676 (5mm) / #8A6C5C (3mm) Noto Sans Bold 37.8, chú thích Noto 28.4 #484848.",
+   "when": "Trang POINT 1.",
+   "placement": "2 thẻ cạnh nhau, khe 13 px",
+   "svg": "assets/nddc__element__spec_tip_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_pan_grid",
+   "name": "Sơ đồ ô phấn mắt tối giản (NEW DEPTH DUAL C)",
+   "type": "frame",
+   "asset": "assets/nddc__element__kit_pan_grid.webp",
+   "svg": "assets/nddc__element__kit_pan_grid.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Sơ đồ ô phấn đánh số mảnh 01–08 giúp trình bày công thức tán màu mắt sạch đẹp chuẩn Hàn.",
+   "spec": "Viền mảnh 0.8 px, ô màu pha nhẹ theo bảng màu thật của unit.",
+   "when": "Bài hướng dẫn phối màu mắt (Eye Look) trên Feed 4:5",
+   "placement": "Đối diện ảnh cận mắt ở lớp L2/L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (NEW DEPTH DUAL C)",
+   "type": "label",
+   "asset": "assets/nddc__element__kit_callout_pointer.webp",
+   "svg": "assets/nddc__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng chia tiêu đề và mô tả ngắn.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng.",
+   "when": "Chú thích từng ô phấn hoặc chất phấn trên ảnh macro",
+   "placement": "Trỏ trực tiếp từ ô phấn sang mô tả ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "color_chart",
+   "name": "Bảng màu (Color Chart)",
+   "format": "1x1",
+   "ref": "refs/nddc__ref__color_chart_grid.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.2963,
+     "y": 0.037,
+     "w": 0.4,
+     "h": 0.0667,
+     "px": [
+      320,
+      40,
+      432,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Bảng màu (Color Chart)"
+    },
+    {
+     "name": "Ô 01",
+     "x": 0.0444,
+     "y": 0.1333,
+     "w": 0.4444,
+     "h": 0.4148,
+     "px": [
+      48,
+      144,
+      480,
+      448
+     ],
+     "grid_cols": "col 1–6",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ảnh mắt + cặp bút + 01 WARM VOLUME LINER"
+    },
+    {
+     "name": "Ô 02",
+     "x": 0.5111,
+     "y": 0.1333,
+     "w": 0.4444,
+     "h": 0.4148,
+     "px": [
+      552,
+      144,
+      480,
+      448
+     ],
+     "grid_cols": "col 7–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "02"
+    },
+    {
+     "name": "Ô 03",
+     "x": 0.0444,
+     "y": 0.563,
+     "w": 0.4444,
+     "h": 0.4148,
+     "px": [
+      48,
+      608,
+      480,
+      448
+     ],
+     "grid_cols": "col 1–6",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "03"
+    },
+    {
+     "name": "Ô 04",
+     "x": 0.5111,
+     "y": 0.563,
+     "w": 0.4444,
+     "h": 0.4148,
+     "px": [
+      552,
+      608,
+      480,
+      448
+     ],
+     "grid_cols": "col 7–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "04"
+    }
+   ],
+   "rules": [
+    "nền #FCF9F6",
+    "màu chữ theo từng cây"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "point_page",
+   "name": "Trang POINT",
+   "format": "1x1",
+   "ref": "refs/nddc__ref__point1_two_tips_vn.webp",
+   "zones": [
+    {
+     "name": "nhãn điểm nổi bật",
+     "x": 0.4111,
+     "y": 0.0593,
+     "w": 0.1778,
+     "h": 0.0296,
+     "px": [
+      444,
+      64,
+      192,
+      32
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Nhãn POINT 1 (file PNG)"
+    },
+    {
+     "name": "Tiêu đề mục",
+     "x": 0.1,
+     "y": 0.1111,
+     "w": 0.8,
+     "h": 0.0593,
+     "px": [
+      108,
+      120,
+      864,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "2 đầu màu sắc và kích thước"
+    },
+    {
+     "name": "body",
+     "x": 0.1,
+     "y": 0.1778,
+     "w": 0.8,
+     "h": 0.1037,
+     "px": [
+      108,
+      192,
+      864,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "2–3 dòng body"
+    },
+    {
+     "name": "các thẻ (card)",
+     "x": 0.0444,
+     "y": 0.3407,
+     "w": 0.9111,
+     "h": 0.4963,
+     "px": [
+      48,
+      368,
+      984,
+      536
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "thẻ đầu 5mm | thẻ đầu 3mm"
+    }
+   ],
+   "rules": [
+    "gradient #F7DCD3 → trắng",
+    "tiêu đề #3D3A39"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1455,
+    1600
+   ]
+  },
+  {
+   "id": "hero_sticks",
+   "name": "Hero cặp bút + hashtag",
+   "format": "4x5",
+   "ref": "refs/nddc__ref__hero_sticks_hashtags_vn.webp",
+   "zones": [
+    {
+     "name": "các nhãn pill",
+     "x": 0.1481,
+     "y": 0.0208,
+     "w": 0.7037,
+     "h": 0.0375,
+     "px": [
+      160,
+      40,
+      760,
+      72
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "2 pill trắng"
+    },
+    {
+     "name": "các thỏi (stick)",
+     "x": 0.0519,
+     "y": 0.0583,
+     "w": 0.8963,
+     "h": 0.75,
+     "px": [
+      56,
+      112,
+      968,
+      1440
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "4 cây xếp chéo"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1111,
+     "y": 0.8417,
+     "w": 0.7926,
+     "h": 0.1,
+     "px": [
+      120,
+      1616,
+      856,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "hince NEW DEPTH DUAL COLOR STICK trắng"
+    }
+   ],
+   "rules": [
+    "nền ảnh greige",
+    "chữ trắng chỉ trên nền đủ tối"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    936,
+    1600
+   ]
+  },
+  {
+   "id": "shade_card",
+   "name": "Thẻ màu từng cây",
+   "format": "1x1",
+   "ref": "refs/nddc__ref__shade_card_01_warm_volume_liner.webp",
+   "zones": [
+    {
+     "name": "ảnh mắt",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.7185,
+     "px": [
+      0,
+      0,
+      1080,
+      776
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh mắt cận"
+    },
+    {
+     "name": "dải màu (band)",
+     "x": 0.0,
+     "y": 0.7185,
+     "w": 1.0,
+     "h": 0.2815,
+     "px": [
+      0,
+      776,
+      1080,
+      304
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "dải màu của cây"
+    },
+    {
+     "name": "tên",
+     "x": 0.0444,
+     "y": 0.8,
+     "w": 0.6,
+     "h": 0.1185,
+     "px": [
+      48,
+      864,
+      648,
+      128
+     ],
+     "grid_cols": "col 1–8",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "01 + Warm Volume Liner",
+     "layer_note": "L3 đặt trên: band (L0)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.7444,
+     "y": 0.4222,
+     "w": 0.1556,
+     "h": 0.5481,
+     "px": [
+      804,
+      456,
+      168,
+      592
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "cặp bút + vệt màu",
+     "layer_note": "L2 đặt trên: eye photo (L0), band (L0)"
+    }
+   ],
+   "rules": [
+    "dải màu đúng từng cây",
+    "tên đúng facts.json"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    800,
+    800
+   ]
+  },
+  {
+   "id": "why_different",
+   "name": "Điều gì làm nên sự khác biệt?",
+   "format": "4x5",
+   "ref": "refs/nddc__ref__why_different_pills_vn.webp",
+   "zones": [
+    {
+     "name": "tiêu đề chính",
+     "x": 0.1111,
+     "y": 0.0,
+     "w": 0.7926,
+     "h": 0.0583,
+     "px": [
+      120,
+      0,
+      856,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "serif san hô + italic"
+    },
+    {
+     "name": "Nhãn pill + nội dung chính",
+     "x": 0.1111,
+     "y": 0.0792,
+     "w": 0.7926,
+     "h": 0.45,
+     "px": [
+      120,
+      152,
+      856,
+      864
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "3 pill san hô + body"
+    },
+    {
+     "name": "Ảnh hướng dẫn mẹo",
+     "x": 0.0,
+     "y": 0.55,
+     "w": 1.0,
+     "h": 0.45,
+     "px": [
+      0,
+      1056,
+      1080,
+      864
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "4 đầu bút"
+    }
+   ],
+   "rules": [
+    "pill #CF846E chữ trắng",
+    "body đậm từ khóa"
+   ],
+   "target_format": "4x5",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    983,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Cặp bút (đầu 5mm + đầu 3mm) dựng đứng hoặc 4 cây xếp chéo; đầu bút cận cảnh trong vòng tròn phóng to.",
+  "model": "Model châu Á da sáng, trang điểm hồng đào, bọng mắt nhũ; áo hồng/trắng; cầm bút kẻ sát mắt.",
+  "background": "Hồng đào nhạt → trắng, giấy kẻ dòng trắng ngà, greige ảnh studio.",
+  "light": "Sáng đều, mềm, tông ấm hồng.",
+  "props": "Vệt quẹt bút; compact New Depth Single Eyeshadow chỉ ở trang POINT 2."
+ },
+ "copy_voice": "Thân thiện, hướng dẫn rõ ràng ('Hoàn hảo cho việc trang điểm mắt chi tiết', 'Tạo hiệu ứng aegyosal tự nhiên'); hashtag liền chữ (#ĐôiMắtSắcNét); tên màu giữ tiếng Anh.",
+ "do": [
+  "Màu chữ mã/tên theo từng cây: 01/02 #C27B5B, 03 #AB715A, 04 #A16259.",
+  "POINT/NOTICE chỉ dùng PNG.",
+  "Ghép vệt quẹt đúng mã (01–04)."
+ ],
+ "dont": [
+  "Không đặt chữ trắng trên dải màu nhạt khi tương phản < 3 (thẻ gốc dùng trắng trên #DFAD8C — chỉ cho tên ≥ 48 px đậm).",
+  "Chỉ dùng claim có trong thiết kế HQ gốc / APPROVED CLAIMS catalog TSV (dịch sang tiếng Việt); không tự thêm claim ngoài nguồn HQ.",
+  "Không dùng compact Single Eyeshadow làm sản phẩm chính."
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/nddc__ref__hero_sticks_hashtags_vn.webp",
+   "shows": "Hero 4 cây + pill hashtag VN"
+  },
+  {
+   "file": "refs/nddc__ref__model_photo_coral_bar_vn.webp",
+   "shows": "Ảnh model + thanh san hô #5GIÂY"
+  },
+  {
+   "file": "refs/nddc__ref__before_after_eye_vn.webp",
+   "shows": "Ảnh mắt trước/sau + thanh TRƯỚC"
+  },
+  {
+   "file": "refs/nddc__ref__why_different_pills_vn.webp",
+   "shows": "Điều gì làm nên sự khác biệt? + pill + đầu bút"
+  },
+  {
+   "file": "refs/nddc__ref__point1_two_tips_vn.webp",
+   "shows": "POINT 1 VN + thẻ 5mm/3mm"
+  },
+  {
+   "file": "refs/nddc__ref__color_chart_grid.webp",
+   "shows": "Bảng màu Color Chart bố cục 2×2 (bản EN)"
+  },
+  {
+   "file": "refs/nddc__ref__shade_card_01_warm_volume_liner.webp",
+   "shows": "Thẻ màu 01"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout color_chart (4 cột)",
+    "products 01–04",
+    "swatch_stroke 01–04",
+    "coral_pill",
+    "logo black"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout point_page",
+    "lettering point_label",
+    "tip_card ×2",
+    "swatch_stroke 01–04 (trang trí, chỉ ngoài box)",
+    "liner_stroke",
+    "product 01 (cặp bút xoay ngang, rộng 768)",
+    "gradient peach_to_white",
+    "logo black"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Glodok-Display không có trong kit: POINT/NOTICE chỉ có PNG nhỏ từ artboard 800 px — xin file PSB/AI độ phân giải cao hoặc font.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "PSB Ảnh Chính là bản tiếng Anh; bản VN chỉ có Long Ver (PSD 01 + JPG 02–07) — xin PSB 800×800 bản VN nếu cần.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Vệt quẹt ghép mã theo tên lớp ('01_Glitter_2' …) trong trang POINT 2 — xác nhận đúng màu của bút.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Thẻ màu từng cây chỉ có JPG gộp (ảnh mắt không có bản sạch); font tên trên thẻ đo bằng mắt (serif đậm).",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Ảnh model / ảnh mắt trước-sau không có bản sạch → template chỉ dựng Color Chart và POINT 1.",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince New Depth Dual Color Stick): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Nền hồng đào nhạt chuyển trắng (#F7DCD3 → #FFFFFF) hoặc giấy kẻ dòng trắng ngà; chữ nhấn màu san hô #C27B5B / .",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #BD6C53 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince New Depth Dual Color Stick): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince New Depth Dual Color Stick): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince New Depth Dual Color Stick): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

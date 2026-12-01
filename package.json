@@ -1,0 +1,25 @@
+{
+  "name": "kv-guideline-hub",
+  "version": "5.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-brands.mjs",
+    "dev": "astro dev --host 127.0.0.1 --port 4321",
+    "check": "astro check",
+    "build": "astro build",
+    "build:pages": "KV_BASE_PATH=/KV-Guideline-Hub/ npm run sync && KV_BASE_PATH=/KV-Guideline-Hub/ npm run build",
+    "preview": "astro preview --host 127.0.0.1 --port 4321",
+    "verify": "node scripts/verify-hub.mjs"
+  },
+  "dependencies": {
+    "@astrojs/svelte": "latest",
+    "astro": "^7.4.0",
+    "svelte": "^5.50.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "latest",
+    "@types/node": "^26.6.11",
+    "typescript": "^5.8.0"
+  }
+}

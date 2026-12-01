@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>ed_choco · feed_4x5</title>
+<!-- 1080×1350. Concept-studio gradient (deep #996C6F top-right → #FBEEEF bottom-left, CSS radial, colours sampled
+     from the official concept shot). Logo black top-left [84,51,92,25.5] on the light corner.
+     Title 2 lines 118–330 → line 356–436 (dark text on the light side only) → family 470–1030 (palette back-left,
+     tint standing, cheek front-right) → three SKU-style label bars 1150–1206 + line names 1222–1250.
+     No official edition lettering exists: the name is set in type (see lettering choco_edition_type). -->
+<style>
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;src:url("../../../fonts/BeVietnamPro-Regular.ttf")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;src:url("../../../fonts/BeVietnamPro-SemiBold.ttf")}
+@font-face{font-family:"SFU Baskerville";font-style:normal;src:url("../../../fonts/SFUBaskervilleBookRegular.TTF")}
+@font-face{font-family:"SFU Baskerville";font-style:italic;src:url("../../../fonts/SFUBaskervilleBookItalic.TTF")}
+:root{--cocoa:#A17877;--bar:#B77C74;--ink:#2B2324}
+html,body{margin:0;padding:0;background:#FBEEEF}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(ellipse 60% 50% at 100% 0%,#996C6F 0%,#C9A2A2 30%,#D8BCBC 50%,#F0E0E3 76%,#FBEEEF 100%);font-family:"Be Vietnam Pro",sans-serif;color:var(--ink)}
+.a{position:absolute;display:block}
+.t{left:84px;top:118px;margin:0;font-family:"SFU Baskerville";font-size:110px;line-height:0.95;color:var(--cocoa);white-space:nowrap}
+.t i{font-style:italic}
+.s{left:84px;top:356px;margin:0;font-size:30px;line-height:1.35;letter-spacing:-0.02em;white-space:nowrap}
+.p{filter:drop-shadow(-3px 6px 8px rgba(90,50,50,.22))}
+.bar{top:1150px;width:292px;height:56px;line-height:56px;background:var(--bar);color:#fff;text-align:center;font-weight:600;font-size:21px;letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
+.ln{top:1220px;width:292px;text-align:center;font-size:20px;letter-spacing:-0.01em;white-space:nowrap}
+
+html{overflow:hidden;background:#FBEEEF;}
+</style>
+</head>
+<body>
+<div class="c">
+  <img class="a" src="../../../brand/assets/bbia__logo__black.webp" style="left:84px;top:51px;width:92px" alt="BBIA">
+  <p class="a t">Choco<br><i>Edition</i></p>
+  <p class="a s">Tựa như giọt chocolate tan chảy trong ánh mắt<br>Mắt – môi – má tông nâu hồng socola</p>
+
+  <img class="a" src="../assets/ed_choco__texture__gt19_choco.webp" style="left:560px;top:520px;width:380px;opacity:.85;transform:rotate(-14deg)" alt="">
+  <img class="a" src="../assets/ed_choco__texture__lep01_choco_village.webp" style="left:40px;top:940px;width:440px;opacity:.7;transform:rotate(-6deg)" alt="">
+  <img class="a p" src="../assets/ed_choco__product__lep01_choco_village.webp" style="left:70px;top:570px;width:560px;transform:rotate(-6deg)" alt="Last Eye Palette 01 Choco Village">
+  <img class="a p" src="../assets/ed_choco__product__gt19_choco.webp" style="left:620px;top:470px;width:170px" alt="Glow Tint 19 Choco">
+  <img class="a p" src="../assets/ed_choco__product__dc10_downy_choco.webp" style="left:640px;top:800px;width:360px" alt="Ready To Wear Downy Cheek 10 Downy Choco">
+
+  <div class="a bar" style="left:84px">01 Choco Village</div>
+  <div class="a bar" style="left:398px">19 Choco</div>
+  <div class="a bar" style="left:712px">10 Downy Choco</div>
+  <div class="a ln" style="left:84px">Last Eye Palette</div>
+  <div class="a ln" style="left:398px">Glow Tint</div>
+  <div class="a ln" style="left:712px">Ready To Wear Downy Cheek</div>
+</div>
+</body>
+</html>

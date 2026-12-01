@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Signature Collection feed 4x5</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* hince Signature Collection - duo_pairing inside black passe-partout, SIGNATURE ME label straddling the panel edge
+     (Cut_1200 VN 01_01, 06_01; ce3f5f / 컬러, 컬렉션1). */
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constan.ttf"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Akkurat Sub"; src: url("../../../fonts/BeVietnamPro-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Akkurat Sub"; src: url("../../../fonts/BeVietnamPro-Bold.ttf"); font-weight: 700; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #000000; }
+  .abs { position: absolute; }
+  .panel { left: 36px; top: 36px; width: 1008px; height: 1060px; overflow: hidden;
+           background: linear-gradient(160deg, #E9E3DA 0%, #DCD5CD 55%, #CFC6BB 100%); }
+  .shadow { left: -120px; top: -80px; width: 1300px; height: 1250px; filter: blur(22px);
+            background: linear-gradient(118deg, rgba(0,0,0,0) 0 34%, rgba(70,55,45,.17) 34% 47%, rgba(0,0,0,0) 47% 58%, rgba(70,55,45,.12) 58% 70%, rgba(0,0,0,0) 70% 100%); }
+  .logo { left: 479px; top: 45px; width: 121px; }
+  /* smear/stroke are white-ground crops: feathered PNG + multiply so no rectangle shows on the window-light panel */
+  .smear { left: 60px; top: 250px; width: 560px; transform: rotate(-12deg); mix-blend-mode: multiply; }
+  .stroke { left: 470px; top: 690px; width: 520px; transform: rotate(-6deg); mix-blend-mode: multiply; }
+  .g { left: 300px; top: 150px; height: 820px; transform: rotate(-9deg); }
+  .p { left: 560px; top: 170px; height: 800px; transform: rotate(9deg); }
+  .label { left: 220px; top: 1019px; width: 640px; }
+  .kicker { left: 0; right: 0; top: 1190px; text-align: center; color: #F2EEE7; font: 700 26px/1.2 "Akkurat Sub"; letter-spacing: 0.02em; }
+  .pair { left: 0; right: 0; top: 1230px; text-align: center; color: #FFFFFF; font: 400 36px/1.2 "Constantia"; }
+  .body { left: 0; right: 0; top: 1286px; text-align: center; color: #F2EEE7; font: 400 28px/1.3 "Akkurat Sub"; letter-spacing: -0.02em; }
+
+html{overflow:hidden;background:#000000;}
+</style>
+</head>
+<body>
+<div class="c">
+  <div class="abs panel"><div class="abs shadow"></div></div>
+  <img class="abs logo" src="../../../brand/assets/brand__logo__logotype_black.webp" alt="hince">
+  <img class="abs smear" src="../assets/c_signature__element__texture_gel_smear_spoolie.webp" alt="">
+  <img class="abs stroke" src="../assets/c_signature__element__texture_pencil_stroke_pencil.webp" alt="">
+  <img class="abs g" src="../assets/c_signature__product__G002_gray_brown.webp" alt="G002 Gray Brown">
+  <img class="abs p" src="../assets/c_signature__product__P002_gray_brown.webp" alt="P002 Gray brown">
+  <img class="abs label" src="../assets/c_signature__lettering__signature_me_label.webp" alt="SIGNATURE ME">
+  <div class="abs kicker">SIGNATURE COLLECTION</div>
+  <div class="abs pair">G002 Gray Brown × P002 Gray brown</div>
+  <div class="abs body">Dùng kết hợp để tạo nên đôi lông mày đặc trưng, rõ nét</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,587 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "egcm",
+ "name": "BBIA Eau Glow Cushion Mini",
+ "catalog": "BBIA/bbia_eau_glow_cushion_mini",
+ "product_type": "cushion foundation mini (4g)",
+ "extends": "egc",
+ "inherits": "egc",
+ "inherits_note": "Mọi thứ không ghi ở đây theo lines/egc (lettering Eau/Glow, pill ✓, Color Chart BRIGHT→DARK, khối ƯU ĐIỂM, palette trắng–bạc, type roles). File này chỉ ghi điểm khác của bản Mini 4g. Thư mục SSD Mini không có file thiết kế gốc (PSD/Nukki trống): chỉ có 6 thẻ Description JPG 1000² và ảnh SKU.",
+ "use_when": "Thiết kế cho BBIA Eau Glow Cushion Mini 4g (cushion mini bỏ túi, dùng thử/du lịch): đọc unit egc trước, unit này chỉ thêm nhãn MINI, MINI SIZE và so sánh 15g / 4g.",
+ "aliases": [
+  "BBIA Eau Glow Cushion Mini",
+  "Eau Glow Cushion Mini",
+  "Eau Glow Mini",
+  "eau glow mini",
+  "cushion mini BBIA",
+  "phấn nước mini BBIA",
+  "cushion mini",
+  "mini cushion 4g",
+  "Mini cushion 4g",
+  "4g",
+  "egc mini",
+  "egcm",
+  "MINI",
+  "MINI SIZE",
+  "17",
+  "17 Fair",
+  "Fair",
+  "21",
+  "21 Light",
+  "Light",
+  "23",
+  "23 Natural",
+  "Natural"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "17",
+   "name": "Fair",
+   "hex": "#F9E3D6",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_glow_cushion_mini/facts.json (catalog, giống egc)"
+  },
+  {
+   "code": "21",
+   "name": "Light",
+   "hex": "#F0D9C8",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_glow_cushion_mini/facts.json"
+  },
+  {
+   "code": "23",
+   "name": "Natural",
+   "hex": "#E7CEBE",
+   "undertone": "Neutral",
+   "hex_from": "research/BBIA/bbia_eau_glow_cushion_mini/facts.json"
+  }
+ ],
+ "story": "Eau Glow Cushion Mini là bản 4g của Eau Glow Cushion 15g: cùng lớp nền căng bóng trong veo, cùng vỏ bạc, nhỏ gọn để bỏ túi. Thẻ Mini mượn gần như nguyên hệ egc và chỉ thêm nhãn 'MINI' đen nghiêng, chữ 'MINI SIZE' và cảnh so sánh 'Cushion 15g / Mini cushion 4g'.",
+ "mood_keywords": [
+  "nhỏ gọn",
+  "bỏ túi",
+  "nhỏ gọn",
+  "trời xanh nhạt",
+  "bạc satin",
+  "trong veo như nước"
+ ],
+ "signature": [
+  "Tên 'Eau Glow Cushion' một dòng bằng serif than #313131, góc phải trên có pill đen 'MINI' chữ trắng in đậm, xoay khoảng -15°.",
+  "Nền ảnh gradient trời xanh nhạt (#B5C5D5 → #F5F8FD → sàn kem #ECE8E5) với chồng compact bạc mở/đóng xếp tầng.",
+  "Cảnh so sánh kích thước: compact 15g lớn bên trái, Mini bên phải trong vòng tròn nét đứt, nhãn 'MINI SIZE' in hoa đậm nghiêng theo vòng, chú thích 'Cushion 15g' / 'Mini cushion 4g'.",
+  "Tiêu đề 'DETAIL' in hoa đậm + câu 'Kích thước nhỏ gọn, dễ dàng bỏ túi!' trên nền xám rất nhạt #F8F8F8."
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Eau Glow Cushion Mini/Description/BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_01.jpg",
+   "what": "Thẻ hero 1000²: tên serif + pill MINI, tagline EN, pill lợi ích, chồng compact trên nền trời."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Eau Glow Cushion Mini/Description/BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_02.jpg",
+   "what": "Thẻ DETAIL so sánh 15g / 4g, nhãn MINI SIZE, vòng nét đứt."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Eau Glow Cushion Mini/Description/BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_Extra_CUSHION_MINI_EAU_EDITION____VN.jpg",
+   "what": "Banner Extra (1000×940) của bộ Eau Edition có Mini."
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Eau Glow Cushion Mini/Description/BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_02.jpg",
+   "what": "CUSHION_02–04 là thẻ của egc dùng lại (Color Chart, ưu điểm 1–4) — xem unit egc."
+  },
+  {
+   "file": "research/BBIA/bbia_eau_glow_cushion_mini/facts.json",
+   "what": "Tên dòng, 3 màu, 4g, PRODUCT TYPE 'Cushion mini'."
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#B5C5D5",
+   "from": "BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_01.jpg / pixel (20,20)",
+   "use": "đỉnh gradient trời của hero Mini"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5F8FD",
+   "from": "BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_01.jpg / pixel (20,500)",
+   "use": "giữa gradient (vùng sáng sau chữ)"
+  },
+  {
+   "role": "nền",
+   "hex": "#ECE8E5",
+   "from": "BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_01.jpg / pixel (500,980)",
+   "use": "sàn kem dưới compact"
+  },
+  {
+   "role": "nền",
+   "hex": "#F8F8F8",
+   "from": "BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_02.jpg / nền",
+   "use": "nền thẻ DETAIL"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#313131",
+   "from": "BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_01.jpg / pill MINI (median pixel tối)",
+   "use": "pill MINI, chữ MINI SIZE, tên serif"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "trời Mini",
+   "stops": [
+    [
+     "#B5C5D5",
+     0
+    ],
+    [
+     "#F5F8FD",
+     50
+    ],
+    [
+     "#ECE8E5",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_01.jpg / pixel (20,20),(20,500),(500,980)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Chữ huy hiệu MINI",
+   "font_original": "sans extended đậm (đã phẳng, đo bằng mắt)",
+   "font_kit": "SVN-Univers Extended Black",
+   "font_kit_file": "fonts/SVN-Univers Extended Black.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 0,
+   "leading": 1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "trong pill #313131 xoay -15°; ưu tiên PNG egcm__element__badge_mini_pill",
+   "sample": "MINI",
+   "from": "BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_01.jpg / góc phải trên (x789–898 y101–172)"
+  },
+  {
+   "role": "Tiêu đề chi tiết",
+   "font_original": "sans đậm in hoa (đã phẳng)",
+   "font_kit": "Be Vietnam Pro ExtraBold",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 52,
+   "tracking": -10,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#313131",
+   "effects": "cỡ đo từ JPG ±10%",
+   "sample": "DETAIL",
+   "from": "BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_02.jpg / y150–200"
+  },
+  {
+   "role": "Chú thích kích thước",
+   "font_original": "sans Light (đã phẳng)",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#444444",
+   "effects": "đặt dưới mỗi compact",
+   "sample": "Cushion 15g / Mini cushion 4g",
+   "from": "BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_02.jpg / y880–920"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "eau_glow_cushion_serif_mini",
+   "text": "Eau Glow Cushion",
+   "desc": "Tên dòng một hàng bằng serif tương phản vừa (khác chữ Eau/Glow mảnh của egc), than #313131; pill MINI đặt chồng góc phải trên chữ 'n'.",
+   "asset": "assets/egcm__lettering__eau_glow_cushion_serif_charcoal.webp",
+   "variants": [],
+   "font_original": "serif kiểu Analogist (đã phẳng trong JPG)",
+   "recipe": "DFVN Berfilem 72px @1080, #313131, tracking 0; thêm egcm__element__badge_mini_pill rộng 0.12 khung, xoay -15°, tâm ở góc phải trên chữ cuối.",
+   "ai_prompt": "Elegant serif wordmark 'Eau Glow Cushion' in charcoal #313131 on pale sky-blue gradient, with a small black rounded pill reading 'MINI' in white bold extended caps tilted -15 degrees at the top-right corner",
+   "when": "Hero và mọi thẻ chỉ nói về bản Mini.",
+   "dont": [
+    "không dùng một mình chữ Eau/Glow của egc cho Mini mà thiếu nhãn MINI",
+    "không để pill MINI nằm ngang"
+   ],
+   "svg": "assets/egcm__lettering__eau_glow_cushion_serif_charcoal.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#313131), 16 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "badge_mini_pill",
+   "name": "Pill MINI",
+   "type": "badge",
+   "asset": "assets/egcm__element__badge_mini_pill.webp",
+   "desc": "Pill đen #313131 bo tròn, chữ 'MINI' trắng đậm extended, xoay khoảng -15°; key từ JPG (độ phân giải nguồn nhỏ: 115×76 px).",
+   "spec": "Nếu cần lớn hơn: dựng CSS pill 150×62px @1080, radius 31px, #313131, chữ SVN-Univers Extended Black 30px #FFFFFF, rotate(-15deg).",
+   "when": "Luôn đi cùng tên dòng trên thiết kế Mini.",
+   "placement": "Góc phải trên của tên 'Eau Glow Cushion', chồng 20% lên chữ cuối.",
+   "from": "BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_01.jpg / x770–920 y80–190",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "label_mini_size",
+   "name": "Nhãn MINI SIZE + vòng nét đứt",
+   "type": "sticker",
+   "asset": "assets/egcm__element__label_mini_size.webp",
+   "desc": "Chữ 'MINI SIZE' in hoa đậm #303030 nghiêng theo cung tròn; vòng nét đứt xám quanh compact Mini.",
+   "spec": "Vòng nét đứt: Ø 1.25 × chiều rộng compact Mini, 2px dashed #B9BEC6 (đo bằng mắt), nhãn đặt trên cung phải-trên, xoay +12°.",
+   "when": "So sánh kích thước 15g / 4g.",
+   "placement": "Phía trên-phải compact Mini.",
+   "from": "BBIA_Eau_Glow_Cushion_Mini_Eau_Edition_Description_VIE_CUSHION_MINI_02.jpg / x700–890 y430–505",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_glass_slider",
+   "name": "Thanh trượt kính mờ Dark → Bright (Chuẩn Eau HQ)",
+   "type": "shape",
+   "asset": "assets/egcm__element__kit_glass_slider.webp",
+   "svg": "assets/egcm__element__kit_glass_slider.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Tái dựng trực tiếp thanh trượt kính mờ biểu tượng từ detail page BBIA Eau Glow Cushion HQ: viền 1 px, vạch tâm mảnh và chấm trắng.",
+   "spec": "Nền bán trong suốt đặt sạch đẹp trực tiếp lên ảnh da hoặc nền sáng/xám bạc.",
+   "when": "Minh hoạ độ sáng da, độ ẩm hoặc độ mỏng nhẹ của dòng Eau",
+   "placement": "Ngang chân ảnh người mẫu hoặc vùng thông số ở lớp L3"
+  },
+  {
+   "id": "kit_callout_pointer",
+   "name": "Đường chỉ dẫn nét chấm (Design Point HQ)",
+   "type": "label",
+   "asset": "assets/egcm__element__kit_callout_pointer.webp",
+   "svg": "assets/egcm__element__kit_callout_pointer.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Đường chấm mảnh 1.1 px kèm gạch đứng phân cách đúng trang Design Point của Eau Glow Cushion HQ.",
+   "spec": "Tinh giản tuyệt đối, không viền hộp nặng nề.",
+   "when": "Trỏ vào chi tiết vỏ hộp, gương bạc hoặc đầu tán spatula",
+   "placement": "Trỏ trực tiếp từ chi tiết sản phẩm sang chú thích ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "mini_size_compare",
+   "name": "DETAIL: 15g và Mini 4g",
+   "format": "1x1",
+   "ref": "refs/egcm__ref__mini_size_compare.webp",
+   "zones": [
+    {
+     "name": "logo",
+     "x": 0.4111,
+     "y": 0.0593,
+     "w": 0.1778,
+     "h": 0.0444,
+     "px": [
+      444,
+      64,
+      192,
+      48
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "BBIA"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1481,
+     "y": 0.1333,
+     "w": 0.7037,
+     "h": 0.1333,
+     "px": [
+      160,
+      144,
+      760,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "DETAIL + câu phụ"
+    },
+    {
+     "name": "Kích thước đầy đủ",
+     "x": 0.0444,
+     "y": 0.3333,
+     "w": 0.4444,
+     "h": 0.4741,
+     "px": [
+      48,
+      360,
+      480,
+      512
+     ],
+     "grid_cols": "col 1–6",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Hộp cushion 15g (egc) + 'Cushion 15g'"
+    },
+    {
+     "name": "nhỏ gọn",
+     "x": 0.5889,
+     "y": 0.4222,
+     "w": 0.3667,
+     "h": 0.4,
+     "px": [
+      636,
+      456,
+      396,
+      432
+     ],
+     "grid_cols": "col 8–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "compact Mini trong vòng nét đứt + MINI SIZE + 'Mini cushion 4g'"
+    }
+   ],
+   "rules": [
+    "Mini luôn bên phải, nhỏ hơn rõ rệt",
+    "nền #F8F8F8 phẳng"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "mini_hero",
+   "name": "Hero tên + MINI + chồng compact",
+   "format": "1x1",
+   "ref": "refs/egcm__ref__mini_hero_badge.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.1,
+     "y": 0.1333,
+     "w": 0.8,
+     "h": 0.0963,
+     "px": [
+      108,
+      144,
+      864,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering eau_glow_cushion_serif_mini và badge"
+    },
+    {
+     "name": "tagline",
+     "x": 0.2963,
+     "y": 0.237,
+     "w": 0.4,
+     "h": 0.0741,
+     "px": [
+      320,
+      256,
+      432,
+      80
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Pureness found in the water, / Natural glow cushion"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.0444,
+     "y": 0.3185,
+     "w": 0.6222,
+     "h": 0.6444,
+     "px": [
+      48,
+      344,
+      672,
+      696
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "chồng compact mở/đóng"
+    },
+    {
+     "name": "các điểm nổi bật",
+     "x": 0.6222,
+     "y": 0.3185,
+     "w": 0.3333,
+     "h": 0.363,
+     "px": [
+      672,
+      344,
+      360,
+      392
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "pill lợi ích (để placeholder, không số liệu)",
+     "layer_note": "L3 đặt trên: product (L2)"
+    }
+   ],
+   "rules": [
+    "gradient trời đầy khung",
+    "pill lợi ích trắng bo tròn, chữ đậm"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Compact bạc giống egc, nhỏ hơn; trong ảnh nguồn thấy rõ qua so sánh cạnh bản 15g. Không có cut-out Nukki riêng của Mini.",
+  "model": "Không có ảnh model riêng cho Mini.",
+  "background": "Gradient trời xanh nhạt → sàn kem; hoặc xám #F8F8F8 phẳng.",
+  "light": "Nắng mềm từ trên, bóng đổ dài trên sàn.",
+  "props": "Không."
+ },
+ "copy_voice": "Như egc, thêm nhấn 'nhỏ gọn, dễ dàng bỏ túi'. Giữ 'MINI', 'MINI SIZE', 'Mini cushion 4g' bằng tiếng Anh.",
+ "do": [
+  "luôn kèm pill MINI",
+  "nói rõ 4g khi so với 15g",
+  "dùng lại phần còn lại của egc"
+ ],
+ "dont": [
+  "không dùng cut-out compact egc mà gọi là Mini khi không có cảnh so sánh — Mini không có Nukki riêng",
+  "không đưa số liệu '65% tinh chất', '24H', 'chỉ số kích ứng 0.00' từ thẻ hero vào template"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/egcm__ref__mini_hero_badge.webp",
+   "shows": "Hero Mini: tên serif + pill MINI, chồng compact trên nền trời"
+  },
+  {
+   "file": "refs/egcm__ref__mini_size_compare.webp",
+   "shows": "DETAIL: Cushion 15g vs Mini cushion 4g, MINI SIZE, vòng nét đứt"
+  },
+  {
+   "file": "refs/egcm__ref__mini_extra_banner.webp",
+   "shows": "Banner Extra Eau Edition có Mini"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering eau_glow_cushion_serif_mini",
+    "element badge_mini_pill",
+    "element label_mini_size",
+    "egc product 21_light_compact_open / all_compact_closed"
+   ],
+   "note": "Story 9x16 dùng templates của egc (lines/egc/templates/story_9x16.html) và thêm pill MINI cạnh headline."
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B4_VECTOR",
+   "question": "Thư mục Mini không có PSD/AI/Nukki: cần file gốc thẻ MINI_01/02 hoặc cut-out compact Mini. Tạm thời template dùng egcm__product__all_compact_closed_parent.png (compact đóng của egc, Nukki 4eb86b, thu nhỏ) cho cả hai vị trí 15g và 4g vì hai vỏ cùng thiết kế — thay bằng cut-out Mini thật khi có.",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Hai cut-out 'shade-unconfirmed' trong Nukki của egc (4eb86b đóng, cd1965 mở kèm bông) có phải là Mini không?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Pill MINI chỉ có ở độ phân giải 115×76 px (key từ JPG) — có bản vector?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "DEFAULT_VISUAL_SCOPE",
+   "question": "Mini có dùng thang Color Chart 17/21/23 giống egc (thẻ CUSHION_02 dùng lại) — xác nhận không có tên màu riêng cho Mini.",
+   "decision": "Phương án mặc định: Giữ đúng phạm vi thiết kế nguồn HQ — lettering/lockup của edition được dùng chung cho mọi dòng thuộc edition đó; thành phần bao bì (BX) chỉ dùng bổ trợ khi có bản tương ứng; không đưa bình luận khách hàng giả hoặc chi tiết bị cắt thừa từ ảnh gốc.",
+   "source": "Nguồn HQ gốc + BRAND.md"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Eau Glow Cushion Mini): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Tên 'Eau Glow Cushion' một dòng bằng serif than #313131, góc phải trên có pill đen 'MINI' chữ trắng in đậm, xo.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng/hồng phấn: dùng mực #231815 hoặc màu nhấn #B5C5D5 với nét mảnh 1–1.2 px để đạt tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Eau Glow Cushion Mini): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Eau Glow Cushion Mini): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Eau Glow Cushion Mini): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

@@ -1,0 +1,1049 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "hmc",
+ "name": "hince Half-Moon Cheek",
+ "catalog": "hince/hince_half_moon_cheek",
+ "product_type": "cream-to-powder blush (má hồng kem hiệu ứng blur, hộp bán nguyệt 3g)",
+ "use_when": "Thiết kế ảnh/video cho hince Half-Moon Cheek màu core 01–07; màu 08 Dolce, 09 Bubble thuộc 26' Chill Voyage thì đọc collection Chill Voyage (rgt_26ss_chill_voyage).",
+ "aliases": [
+  "hince Half-Moon Cheek",
+  "Half-Moon Cheek",
+  "Half Moon Cheek",
+  "half moon cheek",
+  "halfmoon cheek",
+  "half-moon",
+  "má hồng half moon",
+  "má hồng bán nguyệt hince",
+  "má hồng kem hince",
+  "phấn má kem hince",
+  "má hồng kem hiệu ứng blur",
+  "HMC",
+  "Creamy Blur",
+  "All New Creamy Blur",
+  "01",
+  "Freckle",
+  "02",
+  "Sweets",
+  "03",
+  "Lilac Moon",
+  "Lilac moon",
+  "04",
+  "Ribbon",
+  "05",
+  "Rosy Moon",
+  "Rosy moon",
+  "06",
+  "Allure Moon",
+  "Allure moon",
+  "07",
+  "Trench",
+  "08",
+  "Dolce",
+  "09",
+  "Bubble",
+  "COOL BEST",
+  "WARM BEST",
+  "BM PICK"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Freckle",
+   "hex": "#E59889",
+   "hex_from": "facts.json"
+  },
+  {
+   "code": "02",
+   "name": "Sweets",
+   "hex": "#EE9793",
+   "hex_from": "facts.json"
+  },
+  {
+   "code": "03",
+   "name": "Lilac Moon",
+   "hex": "#E896A0",
+   "hex_from": "facts.json"
+  },
+  {
+   "code": "04",
+   "name": "Ribbon",
+   "hex": "#DD8187",
+   "hex_from": "facts.json"
+  },
+  {
+   "code": "05",
+   "name": "Rosy Moon",
+   "hex": "#D8888A",
+   "hex_from": "facts.json"
+  },
+  {
+   "code": "06",
+   "name": "Allure Moon",
+   "hex": "#CA8984",
+   "hex_from": "facts.json"
+  },
+  {
+   "code": "07",
+   "name": "Trench",
+   "hex": "#D08B7C",
+   "hex_from": "facts.json"
+  },
+  {
+   "code": "08",
+   "name": "Dolce",
+   "hex": "#DE9D91",
+   "hex_from": "Nukki texture 08-dolce __2e8139355a3cfb766704.png median (26' Chill Voyage — look in that collection)"
+  },
+  {
+   "code": "09",
+   "name": "Bubble",
+   "hex": "#E09EA6",
+   "hex_from": "Nukki texture 09-bubble __379f6f5b49efde59041a.png median (26' Chill Voyage — look in that collection)"
+  }
+ ],
+ "story": "Half-Moon Cheek là má hồng kem 'All New Creamy Blur' trong hộp hình bán nguyệt: kết cấu kem chuyển thành lớp mịn như phấn, tán mờ tự nhiên. Ngôn ngữ thiết kế xoay quanh mặt trăng: chữ 'half moon cheek' trắng ngà trên nền be có quầng sáng hình trăng, biểu tượng trăng khuyết đánh số POINT, và các tông hồng đất pha trộn.",
+ "mood_keywords": [
+  "Mặt trăng",
+  "Trăng lưỡi liềm",
+  "Làm mờ mịn nhẹ",
+  "Mịn kem",
+  "be hồng",
+  "hồng phấn",
+  "thoáng nhẹ",
+  "lãng mạn"
+ ],
+ "signature": [
+  "Lettering 'half / moon' serif tương phản cao chữ thường + 'cheek' viết tay nghiêng, màu trắng ngà #F4EFE9 có bóng mờ, trên nền be #E3D6C7 với quầng sáng trăng (vòng sáng lớn phía dưới)",
+  "Biểu tượng trăng khuyết hồng có hạt nhũ + 'POINT 1/2/3' serif caps hồng #D67377 ở góc trên-trái mỗi khối lợi ích",
+  "Trang nền hồng phấn #FAF4F5; headline VN caps sans đậm hoặc hashtag đậm màu hồng đất #D2696D căn phải",
+  "Thanh gradient bo tròn từ #E1ACAE sang #D56F75 với mũi tên trắng: CREAM → POWDER, 1 Coats → 3 Coats",
+  "Badge tròn nâu đậm #463737 chữ trắng caps (COOL BEST, WARM BEST, BM PICK) đè lên vệt màu tròn",
+  "Vệt màu tròn/kéo dài với nhãn mã + tên xoay nghiêng theo vệt (serif nhỏ), sản phẩm hộp bán nguyệt mở/đóng màu theo shade"
+ ],
+ "sources": [
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Half-Moon Cheek/Description/ (15 PNG 1000×1000: Short_Ver 01–10 VN, EN 01/03/06/07)",
+   "what": "toàn bộ look (flattened PNG, không có PSD — font chưa xác minh); hero, POINT 1–3, bản đồ màu, BM NOTE, LƯU Ý, lưới BM pick"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Half-Moon Cheek/Nukki/",
+   "what": "cut-out hộp (góc mở+đóng, bbox 456,695–2619,2380 @3072) và vệt màu tròn theo màu 01–07"
+  },
+  {
+   "file": "research/hince/hince_half_moon_cheek/facts.json",
+   "what": "mã/tên màu; 08/09 thuộc 26' Chill Voyage"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#E3D6C7",
+   "from": "Description Short_Ver 01 (VN hero) pixel (30,30)",
+   "use": "nền be hero, sau lettering"
+  },
+  {
+   "role": "nền",
+   "hex": "#E9E0D4",
+   "from": "Short_Ver 01 pixel (500,330) — quầng sáng trăng",
+   "use": "vòng sáng sau sản phẩm"
+  },
+  {
+   "role": "nền",
+   "hex": "#EFE9DE",
+   "from": "Short_Ver 01 pixel (900,900)",
+   "use": "đáy hero"
+  },
+  {
+   "role": "nền",
+   "hex": "#FAF4F5",
+   "from": "Short_Ver 04/07/09 pixel (20,20)",
+   "use": "nền trang lợi ích, bản đồ màu"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#F4EFE9",
+   "from": "Short_Ver 01 lettering (by eye on keyed crop)",
+   "use": "lettering má hồng bán nguyệt"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#D46E72",
+   "from": "Short_Ver 04 title 'TÌM RA GAM MÀU…' (darkest 6%)",
+   "use": "tiêu đề serif caps"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D2696D",
+   "from": "Short_Ver 07 headline 'KẾT CẤU HOÀN TOÀN MỚI' (darkest 4%)",
+   "use": "Tiêu đề sans in hoa, hashtag"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D67377",
+   "from": "Short_Ver 07 'POINT 1' (darkest 6%)",
+   "use": "chữ POINT"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#D66367",
+   "from": "Short_Ver 07 BM NOTE band",
+   "use": "thanh tiêu đề thẻ BM NOTE"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#463737",
+   "from": "Short_Ver 04 badge 'COOL BEST' pixel (645,258)",
+   "use": "badge tròn BEST/PICK"
+  },
+  {
+   "role": "chữ",
+   "hex": "#392C2C",
+   "from": "Short_Ver 02 title 'Half-Moon Cheek'",
+   "use": "tên sản phẩm sans đậm"
+  },
+  {
+   "role": "chữ",
+   "hex": "#3C2F2F",
+   "from": "Short_Ver 07 sub line",
+   "use": "dòng phụ, body"
+  },
+  {
+   "role": "chữ",
+   "hex": "#60483D",
+   "from": "Short_Ver 01 sub line 'NEW | half-moon cheek | 9 Colors'",
+   "use": "dòng phụ trên nền be"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E09496",
+   "from": "Short_Ver 02 script 'All New Creamy Blur'",
+   "use": "chữ script hồng"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Thanh chuyển kem→phấn",
+   "stops": [
+    [
+     "#E1ACAE",
+     0
+    ],
+    [
+     "#D56F75",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "Short_Ver 07 bar row y≈880 @1000: x 110 #E2B1B2 → x 890 #D56D72"
+  },
+  {
+   "name": "Nền hero ánh trăng (moon-glow)",
+   "stops": [
+    [
+     "#E3D6C7",
+     0
+    ],
+    [
+     "#E9E0D4",
+     45
+    ],
+    [
+     "#EFE9DE",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "Short_Ver 01 pixels (30,30) / (500,330) / (900,900)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Dòng phụ hero",
+   "font_original": "unverified (flattened PNG; by eye light grotesk)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#60483D",
+   "effects": "separators ' | ' between items",
+   "sample": "half-moon cheek | 05 Rosy Moon",
+   "from": "Short_Ver 01 (≈24 px @1000, by eye)"
+  },
+  {
+   "role": "Tên sản phẩm",
+   "font_original": "unverified (by eye bold grotesk)",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": -10,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#392C2C",
+   "effects": "none",
+   "sample": "Half-Moon Cheek",
+   "from": "Short_Ver 02 (≈42 px @1000, by eye)"
+  },
+  {
+   "role": "Chữ nhấn kiểu viết tay (script)",
+   "font_original": "unverified (by eye flourish italic serif)",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#E09496",
+   "effects": "2 lines, second line indented",
+   "sample": "All New Creamy Blur",
+   "from": "Short_Ver 02 (≈40 px @1000, by eye)"
+  },
+  {
+   "role": "Tiêu đề phân mục (serif, in hoa)",
+   "font_original": "unverified (by eye light high-contrast serif caps)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": 20,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#D46E72",
+   "effects": "none",
+   "sample": "TÌM RA GAM MÀU CỦA RIÊNG BẠN",
+   "from": "Short_Ver 04 (≈33 px @1000, by eye)"
+  },
+  {
+   "role": "Nhãn POINT",
+   "font_original": "unverified (by eye serif caps)",
+   "font_kit": "Constantia Regular",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 36,
+   "tracking": 0,
+   "leading": 1,
+   "case": "upper",
+   "color": "#D67377",
+   "effects": "right of crescent icon, baseline at icon centre",
+   "sample": "POINT 1",
+   "from": "Short_Ver 07 (≈32 px @1000, by eye)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt (chữ in hoa)",
+   "font_original": "unverified (by eye bold grotesk)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#D2696D",
+   "effects": "right-aligned under the sub line",
+   "sample": "KẾT CẤU HOÀN TOÀN MỚI",
+   "from": "Short_Ver 07 (≈34 px @1000, by eye)"
+  },
+  {
+   "role": "Tiêu đề chính dạng hashtag",
+   "font_original": "unverified (by eye bold grotesk)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37,
+   "tracking": -10,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#D1686C",
+   "effects": "none",
+   "sample": "#MáHồngKemMờẢo",
+   "from": "Short_Ver 08/09 (≈34 px @1000, by eye)"
+  },
+  {
+   "role": "Dòng phụ / nội dung chính",
+   "font_original": "unverified (by eye regular grotesk)",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 23,
+   "tracking": 0,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#3C2F2F",
+   "effects": "none",
+   "sample": "Vượt qua mọi giới hạn giữa dạng kem và dạng phấn",
+   "from": "Short_Ver 07 (≈21 px @1000, by eye)"
+  },
+  {
+   "role": "Chữ trong huy hiệu (badge)",
+   "font_original": "unverified (by eye bold grotesk caps)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": 0,
+   "leading": 1.05,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "2 lines centred in Ø≈80 px circle #463737",
+   "sample": "COOL BEST",
+   "from": "Short_Ver 04 (by eye)"
+  },
+  {
+   "role": "Nhãn màu trên vệt swatch",
+   "font_original": "unverified (by eye bold grotesk caps / serif on rotated labels)",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": 0,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "code line + name line centred on round swatch",
+   "sample": "05 ROSY MOON",
+   "from": "Short_Ver 04 (by eye)"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "half_moon_cheek",
+   "text": "half moon cheek",
+   "desc": "'half' (dòng 1) và 'moon' (dòng 2) chữ thường serif tương phản cao, chân loe (flared), màu trắng ngà #F4EFE9; 'cheek' viết tay nghiêng nhỏ hơn, đặt cuối dòng 2 thụt xuống; bóng mờ nhẹ màu be đậm phía dưới. PNG là crop kèm nền be #E3D6C7, mép trái/phải/dưới làm mờ dần (key không sạch vì chữ sáng trên quầng sáng).",
+   "asset": "assets/hmc__lettering__half_moon_cheek_on_beige.webp",
+   "variants": [],
+   "font_original": "Lettering thiết kế riêng (PNG đã gộp lớp)",
+   "recipe": "Trên nền #E3D6C7: 'half' và 'moon' Constantia Regular chữ thường cỡ 1 : 1, 'half' lệch phải 20%; 'cheek' Constantia Italic 45% cỡ, nghiêng thêm 8°, chồng lên cuối 'moon'; màu #F4EFE9; drop shadow 0 3px 8px rgba(150,120,100,.25).",
+   "ai_prompt": "Soft ivory lowercase lettering 'half' over 'moon' in an elegant high-contrast flared serif, with a small flowing handwritten script 'cheek' tucked at the end of the second line, subtle soft shadow, on a warm beige background with a large faint moon-glow arc; minimal Korean beauty brand style.",
+   "when": "Hero, bìa, ảnh giới thiệu sản phẩm; đặt trên nền be #E3D6C7 ở phần trên khung.",
+   "dont": [
+    "Không đặt PNG lên nền khác màu #E3D6C7 (crop giữ nền)",
+    "Không gõ lại bằng font",
+    "Không đổi sang màu hồng"
+   ],
+   "svg": "assets/hmc__lettering__half_moon_cheek_on_beige.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E3D6C7), 0 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  }
+ ],
+ "elements": [
+  {
+   "id": "crescent_point",
+   "name": "Biểu tượng trăng khuyết POINT",
+   "type": "icon",
+   "asset": "assets/hmc__element__icon_crescent_moon.webp",
+   "desc": "Trăng khuyết hồng phấn có hạt nhũ, mở sang phải; key từ nền #FAF4F5.",
+   "spec": "≈96×100 px @1000 (≈104×108 @1080); đặt trước chữ 'POINT N' Constantia 36 px #D67377, khoảng cách 6 px.",
+   "when": "Đầu mỗi khối lợi ích POINT 1/2/3.",
+   "placement": "góc trên-trái, lề 4% W",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gradient_bar_cream_powder",
+   "name": "Thanh chuyển sắc CREAM → POWDER",
+   "type": "shape",
+   "asset": "assets/hmc__element__shape_gradient_bar_cream_powder.webp",
+   "desc": "Thanh ngang gradient hồng nhạt → hồng đất, mũi tên trắng mảnh, chữ CREAM / POWDER serif caps trắng ở hai đầu (cắt từ trang).",
+   "spec": "850×62 @1000 (918×67 @1080); gradient #E1ACAE → #D56F75; mũi tên 2 px trắng; chữ Constantia caps 22 px #FFFFFF; biến thể '1 Coats → 3 Coats' cùng dạng.",
+   "when": "Giải thích kết cấu kem → phấn hoặc độ đậm theo lớp.",
+   "placement": "sát dưới ảnh/vệt màu, rộng bằng ảnh",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "badge_best",
+   "name": "Badge tròn BEST / PICK",
+   "type": "badge",
+   "asset": "assets/hmc__element__spec_badge_best.webp",
+   "desc": "Hình tròn nâu đậm chữ trắng caps 2 dòng (COOL / BEST, WARM / BEST, BM / PICK), đè lên mép vệt màu tròn.",
+   "spec": "Ø≈80 px @1000 (86 @1080); fill #463737; chữ Be Vietnam Pro Bold 20 px #FFFFFF leading 1.05; chồng 30% lên vệt màu, phía trên-trái.",
+   "when": "Bản đồ màu, lưới màu: 03 Lilac Moon = COOL BEST, 05 Rosy Moon = WARM BEST, 06 Allure Moon = BM PICK (theo Short_Ver 04/06).",
+   "placement": "góc trên-trái vệt màu",
+   "svg": "assets/hmc__element__spec_badge_best.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "bm_note_card",
+   "name": "Thẻ BM NOTE",
+   "type": "card",
+   "asset": "assets/hmc__element__spec_bm_note_card.webp",
+   "desc": "Thẻ trắng bo nhẹ, thanh tiêu đề hồng đất 'BM NOTE' serif caps trắng + 'half-moon cheek' script nhỏ bên phải; bên trong câu hỏi trích dẫn đậm hồng + body nâu + ảnh sản phẩm.",
+   "spec": "Rộng 0.94W; thanh tiêu đề cao 0.04W fill #D66367 → nhạt dần sang phải; nền thẻ #FFFFFF; câu trích Be Vietnam Pro Bold 30 px #D2696D; body 20 px #463737.",
+   "when": "Giải thích công nghệ/kết cấu.",
+   "placement": "dưới header POINT",
+   "svg": "assets/hmc__element__spec_bm_note_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "round_swatch",
+   "name": "Vệt màu tròn theo shade (Nukki)",
+   "type": "texture",
+   "asset": "assets/hmc__texture__05_rosy_moon_swatch.webp",
+   "desc": "Vệt kem tròn có vân miết, đúng màu từng shade 01–07 (trong assets).",
+   "spec": "895×900; dùng nguyên màu; Ø 260–400 px khi đặt cạnh sản phẩm.",
+   "when": "Mọi bố cục có tên màu.",
+   "placement": "sau/cạnh hộp, hoặc hàng ngang theo thứ tự 01→07",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "moon_glow",
+   "name": "Quầng sáng trăng",
+   "type": "light",
+   "asset": "assets/hmc__element__spec_moon_glow.webp",
+   "desc": "Vòng sáng lớn mờ phía dưới hero, như mặt trăng mọc sau sản phẩm.",
+   "spec": "CSS radial-gradient(ellipse 70% 45% at 50% 78%, #F3EDE4 0%, #E9E0D4 55%, rgba(233,224,212,0) 100%) trên nền #E3D6C7.",
+   "when": "Hero.",
+   "placement": "tâm dưới sản phẩm",
+   "svg": "assets/hmc__element__spec_moon_glow.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_gradient_transition",
+   "name": "Dải chuyển sắc hiệu ứng (HALF-MOON CHEEK)",
+   "type": "bar",
+   "asset": "assets/hmc__element__kit_gradient_transition.webp",
+   "svg": "assets/hmc__element__kit_gradient_transition.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Dải chuyển sắc mềm kèm mũi tên trắng tinh tế — chuẩn bố cục Half-Moon Cheek HQ của hince.",
+   "spec": "Gradient ngang mượt theo màu chủ đạo dòng, chữ serif trắng.",
+   "when": "Chân ảnh cận kết cấu má hồng / sáp bắt sáng trên da",
+   "placement": "Chân khối ảnh cận ở lớp L3"
+  },
+  {
+   "id": "kit_frosted_3point",
+   "name": "Thẻ 3 chỉ số kính mờ (HALF-MOON CHEEK)",
+   "type": "card",
+   "asset": "assets/hmc__element__kit_frosted_3point.webp",
+   "svg": "assets/hmc__element__kit_frosted_3point.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thẻ kính trắng 01 · 02 · 03 thanh lịch chuẩn detail page hince HQ.",
+   "spec": "Bo 18 px, số Constantia mảnh, vạch ngăn 0.9 px.",
+   "when": "Chân ảnh sản phẩm liệt kê 3 ưu điểm cốt lõi",
+   "placement": "Chân bố cục 4:5 hoặc 1:1 ở lớp L2/L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_moon_glow",
+   "name": "Hero quầng trăng",
+   "format": "1x1",
+   "ref": "refs/hmc__ref__hero_moon_glow.webp",
+   "zones": [
+    {
+     "name": "chữ đồ họa (lettering)",
+     "x": 0.1,
+     "y": 0.0,
+     "w": 0.7222,
+     "h": 0.3037,
+     "px": [
+      108,
+      0,
+      780,
+      328
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "lettering half_moon_cheek",
+     "layer_note": "Đặt lớp L4 chồng có chủ đích trên 'glow' (L3)"
+    },
+    {
+     "name": "Dòng phụ",
+     "x": 0.2,
+     "y": 0.3111,
+     "w": 0.6,
+     "h": 0.037,
+     "px": [
+      216,
+      336,
+      648,
+      40
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "half-moon cheek | màu",
+     "layer_note": "Đặt lớp L4 chồng có chủ đích trên 'lettering' (L3)"
+    },
+    {
+     "name": "sản phẩm",
+     "x": 0.0667,
+     "y": 0.363,
+     "w": 0.8667,
+     "h": 0.6,
+     "px": [
+      72,
+      392,
+      936,
+      648
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "hộp mở + đóng"
+    },
+    {
+     "name": "hiệu ứng bóng nhẹ (glow)",
+     "x": 0.0,
+     "y": 0.2963,
+     "w": 1.0,
+     "h": 0.7037,
+     "px": [
+      0,
+      320,
+      1080,
+      760
+     ],
+     "grid_cols": "full bleed",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "element moon_glow",
+     "layer_note": "L3 đặt trên: product (L2)"
+    }
+   ],
+   "rules": [
+    "Lettering luôn trên nền be phẳng",
+    "Sản phẩm nằm trên quầng sáng"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "point_section",
+   "name": "Khối POINT",
+   "format": "1x1",
+   "ref": "refs/hmc__ref__point_bm_note_gradient_bar.webp",
+   "zones": [
+    {
+     "name": "Tiêu đề điểm nhấn",
+     "x": 0.0444,
+     "y": 0.0222,
+     "w": 0.2333,
+     "h": 0.0963,
+     "px": [
+      48,
+      24,
+      252,
+      104
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "crescent_point + POINT N"
+    },
+    {
+     "name": "Tiêu đề phụ + tiêu đề chính",
+     "x": 0.4333,
+     "y": 0.0296,
+     "w": 0.5222,
+     "h": 0.1185,
+     "px": [
+      468,
+      32,
+      564,
+      128
+     ],
+     "grid_cols": "col 6–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "sub line + headline caps, căn phải"
+    },
+    {
+     "name": "thẻ (card)",
+     "x": 0.0444,
+     "y": 0.163,
+     "w": 0.9111,
+     "h": 0.4296,
+     "px": [
+      48,
+      176,
+      984,
+      464
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "bm_note_card"
+    },
+    {
+     "name": "các ảnh",
+     "x": 0.0444,
+     "y": 0.6222,
+     "w": 0.9111,
+     "h": 0.2444,
+     "px": [
+      48,
+      672,
+      984,
+      264
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "2 ảnh texture"
+    },
+    {
+     "name": "thanh (bar)",
+     "x": 0.0444,
+     "y": 0.8667,
+     "w": 0.9111,
+     "h": 0.0667,
+     "px": [
+      48,
+      936,
+      984,
+      72
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "gradient_bar_cream_powder"
+    }
+   ],
+   "rules": [
+    "Header POINT trái, headline phải",
+    "Nền #FAF4F5"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "color_map",
+   "name": "Bản đồ màu",
+   "format": "1x1",
+   "ref": "refs/hmc__ref__color_map_badges.webp",
+   "zones": [
+    {
+     "name": "tiêu đề",
+     "x": 0.0444,
+     "y": 0.0222,
+     "w": 0.9111,
+     "h": 0.0593,
+     "px": [
+      48,
+      24,
+      984,
+      64
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề phân mục (serif, in hoa)"
+    },
+    {
+     "name": "bản đồ (map)",
+     "x": 0.0444,
+     "y": 0.1037,
+     "w": 0.9111,
+     "h": 0.8741,
+     "px": [
+      48,
+      112,
+      984,
+      944
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "trục LIGHT/DULL × WARM/COOL, vệt tròn + badge"
+    }
+   ],
+   "rules": [
+    "Nhóm màu trong viên nang bo tròn nhạt #F3E3E4 với nhãn nghiêng LIGHT/SOFT/MUTE",
+    "Chỉ màu core 01–07 khi không thuộc Chill Voyage"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": "pick_grid_model",
+   "name": "Lưới màu trên da + model",
+   "format": "1x1",
+   "ref": "refs/hmc__ref__pick_grid_model.webp",
+   "zones": [
+    {
+     "name": "lưới (grid)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.4333,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      468,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "2 cột ô da swatch, mã màu tròn trắng góc dưới-phải"
+    },
+    {
+     "name": "người mẫu",
+     "x": 0.4333,
+     "y": 0.0,
+     "w": 0.5667,
+     "h": 1.0,
+     "px": [
+      468,
+      0,
+      612,
+      1080
+     ],
+     "grid_cols": "8px grid",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh model + lettering trắng"
+    }
+   ],
+   "rules": [
+    "Ô có nhãn BEST/PICK nhỏ góc trên-trái"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1000,
+    1000
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Hộp bán nguyệt màu hồng/đất theo shade, logo hince chữ nổi; Nukki góc mở + đóng",
+  "model": "Model Hàn da sáng, má hồng tán rộng mờ, áo pastel/xanh lá nhạt",
+  "background": "Be ấm #E3D6C7 với quầng trăng; hồng phấn #FAF4F5",
+  "light": "Mềm, khuếch tán, không bóng gắt",
+  "props": "Vải lụa, đá mờ; ít props"
+ },
+ "copy_voice": "VN mềm, mơ màng; hashtag đậm (#MáHồngKemMờẢo); headline caps ngắn; tên sản phẩm/lettering giữ chữ thường tiếng Anh.",
+ "do": [
+  "Dùng lettering PNG trên nền be cùng màu",
+  "Gắn trăng khuyết trước mỗi POINT",
+  "Dùng thanh gradient hồng cho chuyển đổi kem → phấn"
+ ],
+ "dont": [
+  "Không đưa 08 Dolce / 09 Bubble vào bố cục core (thuộc Chill Voyage)",
+  "Không dùng con dấu 'Bền màu suốt 24H', '88%', '1.5 năm nghiên cứu' — đều là claim",
+  "Không dùng chữ hồng đậm trên nền hồng đậm"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/hmc__ref__hero_moon_glow.webp",
+   "shows": "hero lettering half moon cheek + quầng trăng + hộp (Short_Ver 01 VN)"
+  },
+  {
+   "file": "refs/hmc__ref__creamy_blur_point_cards.webp",
+   "shows": "All New Creamy Blur script + tên sản phẩm + 3 thẻ POINT (Short_Ver 02)"
+  },
+  {
+   "file": "refs/hmc__ref__color_map_badges.webp",
+   "shows": "bản đồ màu LIGHT/DULL × WARM/COOL + badge COOL BEST/WARM BEST/BM PICK (Short_Ver 04; có 08/09)"
+  },
+  {
+   "file": "refs/hmc__ref__point_bm_note_gradient_bar.webp",
+   "shows": "POINT 1 trăng khuyết, thẻ BM NOTE, thanh CREAM → POWDER (Short_Ver 07)"
+  },
+  {
+   "file": "refs/hmc__ref__pick_grid_model.webp",
+   "shows": "lưới swatch trên da + model + lettering trắng (EN Short_Ver 06; có 08/09)"
+  },
+  {
+   "file": "refs/hmc__ref__swatch_smears_9_colors.webp",
+   "shows": "vệt màu kéo dài với nhãn xoay nghiêng + dải ô màu (Short_Ver 03; có 08/09 NEW)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout hero_moon_glow",
+    "lettering half_moon_cheek",
+    "element moon_glow",
+    "element round_swatch 05",
+    "product 05 Rosy Moon",
+    "type hero sub line / product title"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "layout point_section (dọc)",
+    "element crescent_point",
+    "element gradient_bar_cream_powder",
+    "element badge_best (COOL BEST)",
+    "element round_swatch 01–07 (decoration)",
+    "product 03 Lilac Moon",
+    "type POINT label / sub line / headline VN caps"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Mọi nguồn là PNG đã gộp lớp (không có PSD/AI) — font gốc của lettering, POINT, headline chưa xác minh; cần file thiết kế gốc",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_COPY_LATEST",
+   "question": "Trang mô tả VN hiện tại là bản 9 Colors (có 08/09 Chill Voyage); không có bản 7 màu core riêng — layout core suy từ bản này",
+   "decision": "Phương án mặc định: Ưu tiên phiên bản thiết kế/copy Việt Nam mới nhất trên SSD (vd. VIE_03 / 2025) kết hợp catalog TSV; loại bỏ nhãn riêng thị trường Hàn Quốc (vd. 'Only 삐아샵') khỏi ấn phẩm Việt Nam.",
+   "source": "B6 + B8 + Tài liệu HQ mới nhất"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Lettering chỉ có bản crop kèm nền be (không key sạch được vì chữ sáng trên quầng sáng) — cần bản trong suốt từ file gốc",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "B5_IMAGERY",
+   "question": "Không có ảnh model trong kit; template dùng Nukki + CSS",
+   "decision": "Đóng theo quyết định chủ B5: Được dùng cả ảnh người mẫu HQ, ảnh tạo bằng AI và ảnh BCPP chụp (giữ đúng ánh sáng, bảng màu và tinh thần của brand/unit).",
+   "source": "OPEN_ANSWERS_lead.md §B5"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Product type theo facts 'Má hồng kem hiệu ứng blur', 3g — không có trong TSV hince",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Half-Moon Cheek): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Lettering 'half / moon' serif tương phản cao chữ thường + 'cheek' viết tay nghiêng, màu trắng ngà #F4EFE9 có b.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #D66367 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Half-Moon Cheek): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Half-Moon Cheek): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Half-Moon Cheek): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

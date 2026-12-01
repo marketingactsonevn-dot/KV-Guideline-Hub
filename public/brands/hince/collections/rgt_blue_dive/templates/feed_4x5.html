@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Blue Dive feed 4x5</title>
+<style>
+  *{font-variant-numeric:lining-nums!important}
+  /* Blue Dive Collection — 3 màu mới, 1080x1350. Layout = feed_new_colours (data.json). */
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constanb.ttf"); font-weight: 700; }
+  @font-face { font-family: "Constantia"; src: url("../../../fonts/constan.ttf"); font-weight: 400; }
+  @font-face { font-family: "Kinto Sub"; src: url("../../../fonts/NotoSansCJKkr-Regular.latin-vi.otf"); font-weight: 400; }
+  @font-face { font-family: "Kinto Sub"; src: url("../../../fonts/NotoSansCJKkr-Medium.latin-vi.otf"); font-weight: 500; }
+  @font-face { font-family: "Kinto Sub"; src: url("../../../fonts/NotoSansCJKkr-Bold.otf"); font-weight: 700; }
+  html, body { margin: 0; padding: 0; }
+  .c { position: relative; width: 1080px; height: 1350px; overflow: hidden;
+       /* package_floor_periwinkle (fid03 Background) + sky_haze side clouds (fid07 Background) */
+       background:
+         radial-gradient(ellipse 460px 260px at 0px 330px, #E1F1FF 0%, rgba(225,241,255,0) 100%),
+         radial-gradient(ellipse 460px 260px at 1080px 380px, #E8F4FF 0%, rgba(232,244,255,0) 100%),
+         linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 12%, #FAF9FE 40%, #F4F2FD 56%, #C2D5FE 72%, #ABC9FF 80%, #D6E4FB 88%, #FFFFFF 96%); }
+  .abs { position: absolute; }
+  /* hince logo per brand master logo_placement 4x5 (centred, top 45, width 121); color logo on the light ground */
+  .hince { left: 50%; top: 45px; width: 121px; transform: translateX(-50%); }
+  .logo { left: 50%; top: 98px; width: 430px; transform: translateX(-50%); }
+  .moi { left: 50%; top: 306px; transform: translateX(-50%); width: 88px; height: 36px; background: #81A4DC;
+         color: #FFFFFF; font: 400 33px/36px "Kinto Sub"; text-align: center; text-transform: uppercase; }
+  .kicker { left: 0; right: 0; top: 358px; text-align: center; color: #3B3A39; font: 500 42px/1.0 "Kinto Sub";
+            text-transform: uppercase; letter-spacing: 0; }
+  .title { left: 0; right: 0; top: 416px; text-align: center; color: #5E83C3; font: 700 65px/0.9 "Constantia";
+           text-transform: uppercase; letter-spacing: 0; }
+  .p { bottom: 262px; }
+  .p > img:first-child { display: block; height: 100%; }
+  .p1 { left: 34px; height: 450px; }
+  .p2 { left: 50%; transform: translateX(-50%); height: 530px; bottom: 246px; z-index: 2; }
+  .p3 { right: 34px; height: 450px; }
+  /* NEW badge = sticker on the bottle cap's top-right corner: bottle spans 0–51% of the Nukki width, applicator starts 14.5% down */
+  .new { position: absolute; width: 72px; top: -24px; left: calc(51% - 22px); z-index: 3; }
+  .cols { left: 40px; right: 40px; top: 1132px; display: flex; justify-content: space-between; }
+  .col { position: relative; width: 320px; display: flex; flex-direction: column; align-items: center; }
+  .col .sn { height: 40px; }
+  .col .desc { margin-top: 16px; color: #3F3D3E; font: 500 23px/1.5 "Kinto Sub"; text-transform: uppercase; text-align: center; min-height: 66px; }
+  /* season pill: source fades 23.2% each side; kit font is wider, so fades are 12% to keep the white text on solid colour */
+  .season { margin-top: 14px; width: 320px; height: 56px; color: #FFFFFF; font: 500 18px/56px "Kinto Sub"; text-align: center; white-space: nowrap; }
+  .s8  { background: linear-gradient(90deg, rgba(240,144,148,0) 0%, #F09094 12%, #F28F94 88%, rgba(242,143,148,0) 100%); }
+  .s9  { background: linear-gradient(90deg, rgba(250,100,145,0) 0%, #FA6491 12%, #FF6692 88%, rgba(255,102,146,0) 100%); }
+  .s10 { background: linear-gradient(90deg, rgba(222,47,80,0) 0%, #DE2F50 12%, #D32546 88%, rgba(211,37,70,0) 100%); }
+
+html{overflow:hidden;background:#FFFFFF;}
+</style>
+</head>
+<body>
+<div class="c">
+  <img class="abs hince" src="../../../brand/assets/brand__logo__logotype_color.webp" alt="hince">
+  <img class="abs logo" src="../assets/rgt_blue_dive__lettering__bluedive_lockup_royal.webp" alt="Bluedive Raw Glow Gel Tint">
+  <div class="abs moi">mới</div>
+  <div class="abs kicker">Rung cảm mát mẻ với một giọt màu xanh</div>
+  <div class="abs title">Màu sắc mới</div>
+
+  <div class="abs p p1"><img src="../assets/rgt_blue_dive__product__R008_rare.webp" alt="R008 Rare"><img class="new" src="../assets/rgt_blue_dive__element__badge_new_round.webp" alt="NEW"></div>
+  <div class="abs p p2"><img src="../assets/rgt_blue_dive__product__R009_raw_lilac.webp" alt="R009 Raw Lilac"><img class="new" src="../assets/rgt_blue_dive__element__badge_new_round.webp" alt="NEW"></div>
+  <div class="abs p p3"><img src="../assets/rgt_blue_dive__product__R010_raw_cherry.webp" alt="R010 Raw Cherry"><img class="new" src="../assets/rgt_blue_dive__element__badge_new_round.webp" alt="NEW"></div>
+
+  <div class="abs cols">
+    <div class="col">
+      <img class="sn" src="../assets/rgt_blue_dive__lettering__shade_serif_r008_rare.webp" alt="08 RARE">
+      <div class="desc">Điềm tĩnh<br>Nền trung tính nhạt</div>
+      <div class="season s8">Tông màu mùa hè/mùa xuân</div>
+    </div>
+    <div class="col">
+      <img class="sn" src="../assets/rgt_blue_dive__lettering__shade_serif_r009_raw_lilac.webp" alt="09 RAW LILAC">
+      <div class="desc">Tử đinh hương thô<br>Mát mẻ, màu hồng hoa cà</div>
+      <div class="season s9">Tông màu mùa hè/mùa đông</div>
+    </div>
+    <div class="col">
+      <img class="sn" src="../assets/rgt_blue_dive__lettering__shade_serif_r010_raw_cherry.webp" alt="10 RAW CHERRY">
+      <div class="desc">Anh đào sống<br>Màu đỏ tía anh đào lạnh</div>
+      <div class="season s10">Tông mùa hè/mùa đông lạnh</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

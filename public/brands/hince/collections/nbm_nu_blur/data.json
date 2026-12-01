@@ -1,0 +1,768 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "collection",
+ "id": "nbm_nu_blur",
+ "name": "NU BLUR",
+ "product_type": "Son kem lì mini 1.6g (Nu Blur Tint Mini, 10 màu)",
+ "use_when": "Thiết kế ra mắt / bán hàng cho collection NU BLUR của Nu Blur Tint Mini (banner mở bán, home banner, SKU launch, quà tặng kèm). Look cơ bản (lockup Mini, haze, chữ) theo lines/nbm và lines/nb; file này thêm bộ launch kit.",
+ "aliases": [
+  "NU BLUR",
+  "Nu Blur",
+  "NU BLUR Mini launching",
+  "Nu Blur Mini launch",
+  "mở bán Nu Blur Mini",
+  "NU_BLUR_MINI_LAUNCHING",
+  "누블러 미니 런칭"
+ ],
+ "applies_to_lines": [
+  "nbm"
+ ],
+ "shades": [
+  {
+   "line": "nbm",
+   "code": "01",
+   "name": "Near",
+   "hex": "#E19888",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog, collection NU BLUR)"
+  },
+  {
+   "line": "nbm",
+   "code": "02",
+   "name": "Dear",
+   "hex": "#F08989",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog, collection NU BLUR)"
+  },
+  {
+   "line": "nbm",
+   "code": "03",
+   "name": "Nu Allure",
+   "hex": "#DB7E76",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog, collection NU BLUR)"
+  },
+  {
+   "line": "nbm",
+   "code": "04",
+   "name": "Figray",
+   "hex": "#D77C74",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog, collection NU BLUR)"
+  },
+  {
+   "line": "nbm",
+   "code": "05",
+   "name": "Hug",
+   "hex": "#DA7768",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog, collection NU BLUR)"
+  },
+  {
+   "line": "nbm",
+   "code": "06",
+   "name": "Nu Rose",
+   "hex": "#C1615C",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog, collection NU BLUR)"
+  },
+  {
+   "line": "nbm",
+   "code": "07",
+   "name": "Heart",
+   "hex": "#D86B65",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog, collection NU BLUR)"
+  },
+  {
+   "line": "nbm",
+   "code": "08",
+   "name": "Wild",
+   "hex": "#BC5261",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog, collection NU BLUR)"
+  },
+  {
+   "line": "nbm",
+   "code": "09",
+   "name": "Cold",
+   "hex": "#AA5357",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog, collection NU BLUR)"
+  },
+  {
+   "line": "nbm",
+   "code": "10",
+   "name": "Leather",
+   "hex": "#A35F54",
+   "hex_from": "research/hince/hince_nu_blur_tint_mini/facts.json (catalog, collection NU BLUR)"
+  }
+ ],
+ "story": "Catalog gom cả 10 màu Nu Blur Tint Mini vào collection 'NU BLUR'. File thiết kế của collection là bộ mở bán Mini (banner 1200x1500 'MỞ BÁN CHÍNH THỨC 14.09', home banner PC/APP, SKU launch): nền hồng phấn sáng, tab hồng đậm chữ trắng, tên gõ NU BLUR Mini hồng, câu phụ Constantia nghiêng, ảnh line-up son mini, sao lấp lánh, thẻ quà trắng (Mua tặng 1, Mini Ring Keyring) và nút MUA NGAY. Tên file SSD gắn chữ 'Chill Voyage' (đợt hè 2026).",
+ "mood_keywords": [
+  "Ra mắt sản phẩm",
+  "Hồng phớt",
+  "Lấp lánh",
+  "quà tặng",
+  "nhỏ gọn",
+  "lì mịn (soft matte)"
+ ],
+ "signature": [
+  "Không có look riêng: NU BLUR là tên catalog chung cho cả 10 màu Nu Blur Tint Mini, nên thiết kế áp dụng look của lines/nbm + lines/nb (cụm tiêu đề Mini, chữ NU BLUR trắng phát sáng, bảng màu hoa hồng, phân vai font Noto / Gilroy); bộ file collection chỉ bổ sung bộ 14.09 launch kit bên dưới.",
+  "Dùng chữ gõ 'NU BLUR Mini' màu #C54862 (chữ 'Mini' in nghiêng màu #DD4760) làm headline ra mắt (không dùng artwork phát sáng).",
+  "Dải băng hồng rose (#C44E66 ở giữa, mờ dần trong suốt hai đầu) kèm chữ HOA trắng 'MỞ BÁN CHÍNH THỨC dd.mm' ngay dưới logo",
+  "Dòng phụ dùng Constantia italic màu #333333, riêng chữ \"Um-pah\" đặt bold italic.",
+  "Nền hồng phấn chuyển sắc từ #EBDDDD sang #E9B5B9 kèm các điểm lấp lánh 4 cánh nhỏ (chế độ hòa trộn Screen).",
+  "Thẻ quà tặng nền trắng viền hồng: nhãn elip đỏ (Constantia italic trắng) + ảnh quà tặng; nút 'MUA NGAY' màu #C54862 kèm icon giỏ hàng bên phải."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561",
+   "what": "BN NU_BLUR_MINI_LAUNCHING1409 (1200x1500): tab, typed title, sub-line, sparkles, gift card, RING keyring, MUA NGAY, fine print; all type roles"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint Mini/Extra",
+   "what": "Home banners hincevn PC / APP (NU BLUR MINI LAUNCHING 14.09), raster"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint Mini/SKU",
+   "what": "SKU_CHILL_VOYAGE_LAUNCHING_NU_BLUR_MINI, raster"
+  },
+  {
+   "file": "research/hince/hince_nu_blur_tint_mini/facts.json",
+   "what": "catalog: collection NU BLUR = all 10 shades, 1.6g"
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề",
+   "hex": "#C54862",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / NU BLUR Mini + logo ColorOverlay #C54862",
+   "use": "Tiêu đề, logo phủ màu, nút CTA, nhãn quà tặng"
+  },
+  {
+   "role": "Tiêu đề chữ nghiêng",
+   "hex": "#DD4760",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / 'Mini' run",
+   "use": "Chữ 'Mini'"
+  },
+  {
+   "role": "thẻ tab",
+   "hex": "#C44E66",
+   "from": "refs/nbm_nu_blur__ref__launch_banner_1409.jpg tab centre (measured)",
+   "use": "Giữa dải tab"
+  },
+  {
+   "role": "huy hiệu (badge)",
+   "hex": "#D06076",
+   "from": "refs/nbm_nu_blur__ref__launch_banner_1409.jpg gift badge (measured)",
+   "use": "Hình elip phần quà"
+  },
+  {
+   "role": "chữ",
+   "hex": "#333333",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / sub-line + fine print",
+   "use": "Dòng phụ, chú thích chữ nhỏ"
+  },
+  {
+   "role": "nền phía trên",
+   "hex": "#EBDDDD",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / bg GradientOverlay #EBDFDE (measured #EBDDDD at top)",
+   "use": "nền phía trên"
+  },
+  {
+   "role": "nền phía dưới",
+   "hex": "#E9B5B9",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / bg GradientOverlay #E4B5B9 (measured #E9B5B9 at bottom)",
+   "use": "nền phía dưới"
+  },
+  {
+   "role": "viền thẻ",
+   "hex": "#E59AAB",
+   "from": "refs/nbm_nu_blur__ref__launch_banner_1409.jpg gift card edge (measured)",
+   "use": "Viền thẻ quà tặng"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nền ra mắt (launch)",
+   "stops": [
+    [
+     "#EBDDDD",
+     0
+    ],
+    [
+     "#E9B5B9",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / bg GradientOverlay (angle 90 in PS = top to bottom)"
+  },
+  {
+   "name": "Dải tab",
+   "stops": [
+    [
+     "#C44E66",
+     0
+    ],
+    [
+     "#C44E66",
+     50
+    ],
+    [
+     "#C44E66",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "launch banner tab; ends fade to transparent (opacity 0 -> 85% -> 100% -> 85% -> 0)"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Nhãn tab viết hoa",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 31.5,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on tab band",
+   "sample": "MỞ BÁN CHÍNH THỨC [DD.MM]",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / tab 35 px @1200"
+  },
+  {
+   "role": "Tiêu đề ra mắt",
+   "font_original": "ProximaNovaHangeul-Bold (PNG)",
+   "font_kit": "PNG only",
+   "font_kit_file": "",
+   "vi_ok": true,
+   "size_px_at_1080": 127,
+   "tracking": -15,
+   "leading": 1.0,
+   "case": "NU BLUR caps + Mini",
+   "color": "#C54862",
+   "effects": "Mini italic #DD4760",
+   "sample": "NU BLUR Mini",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / NU BLUR Mini [208,213,992,308]"
+  },
+  {
+   "role": "Dòng phụ",
+   "font_original": "Constantia-Italic + Constantia-BoldItalic",
+   "font_kit": "Constantia Italic; Constantia Bold Italic",
+   "font_kit_file": "fonts/constani.ttf; fonts/constanz.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 25.2,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#333333",
+   "effects": "\"Um-pah\" bold italic",
+   "sample": "Một lần \"Um-pah\" cho đôi môi mờ lì, mượt mà.",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / [253,345,943,373] 28 px"
+  },
+  {
+   "role": "Huy hiệu quà tặng",
+   "font_original": "Constantia-Italic",
+   "font_kit": "Constantia Italic",
+   "font_kit_file": "fonts/constani.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 63,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "small 27 px kicker above",
+   "sample": "[ƯU ĐÃI]",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / 'Tặng 1' 70 px + 'Mua' 30 px @1200"
+  },
+  {
+   "role": "Tên quà tặng",
+   "font_original": "Constantia",
+   "font_kit": "Constantia",
+   "font_kit_file": "fonts/constan.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 19.8,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#C54862",
+   "effects": "none",
+   "sample": "[TÊN QUÀ]",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / 'Mini Ring Keyring' 22 px"
+  },
+  {
+   "role": "Chú thích nhỏ",
+   "font_original": "Pretendard",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 15.3,
+   "tracking": 0,
+   "leading": 1.35,
+   "case": "sentence, first line caps",
+   "color": "#333333",
+   "effects": "none",
+   "sample": "[ĐIỀU KIỆN ƯU ĐÃI]",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / [807,1327,1101,1428] 17 px"
+  },
+  {
+   "role": "Nút kêu gọi hành động (CTA)",
+   "font_original": "raster button (bold sans)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on #C54862 button, 4 px darker bottom edge",
+   "sample": "[CTA]",
+   "from": "nce_Nu_Blur_Tint_Mini_Chill_Voyage_Extra_BN_NU_BLUR_MINI_LAUNCHING1409_1a7561 / MUA NGAY [797,1238,1102,1303]"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "nu_blur_mini_launch",
+   "text": "NU BLUR Mini",
+   "desc": "Tiêu đề chữ gõ phẳng cắt từ banner: chữ HOA 'NU BLUR' màu #C54862, 'Mini' nghiêng với chữ M màu #DD4760 — cùng bản vẽ với lines/nbm nu_blur_mini_typed.",
+   "asset": "assets/nbm_nu_blur__lettering__nu_blur_mini_launch.webp",
+   "variants": [],
+   "font_original": "ProximaNovaHangeul-Bold",
+   "recipe": "SVN-Gilroy Bold viết hoa 'NU BLUR' #C54862 + Bold Italic 'Mini' #DD4760, tracking -15.",
+   "ai_prompt": "",
+   "when": "Tiêu đề chính đợt mở bán / khuyến mãi.",
+   "dont": [
+    "Không thêm hiệu ứng phát sáng trắng; không đặt trên nền tối"
+   ],
+   "svg": "assets/nbm_nu_blur__lettering__nu_blur_mini_launch.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#C54862), 9 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "button_mua_ngay",
+   "name": "Nút MUA NGAY",
+   "type": "button",
+   "asset": "assets/nbm_nu_blur__element__button_mua_ngay.webp",
+   "desc": "#C54862 rounded button with white cart icon and 'MUA NGAY' (text baked in)",
+   "spec": "305x65 @1200 (275x59 @1080)",
+   "when": "Chỉ dùng khi CTA đúng nguyên văn 'MUA NGAY'; nếu khác, dựng lại bằng CSS với [CTA]",
+   "placement": "Góc dưới-phải, cạnh thiệp quà tặng",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gift_ring_keyring",
+   "name": "Ảnh quà tặng: Mini Ring Keyring",
+   "type": "product",
+   "asset": "assets/nbm_nu_blur__element__gift_ring_keyring.webp",
+   "desc": "Ảnh tách nền móc khóa vòng bạc + móc tròn màu trắng sữa hince.",
+   "spec": "276x183 @1200",
+   "when": "Chỉ dùng trong thời gian quà tặng này là chương trình khuyến mãi đã được duyệt",
+   "placement": "Bên trong thẻ quà tặng, bên phải huy hiệu",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "light_sparkle",
+   "name": "Ngôi sao lấp lánh bốn cánh",
+   "type": "light",
+   "asset": "assets/nbm_nu_blur__element__light_sparkle.webp",
+   "desc": "Ngôi sao 4 cánh trắng tâm hồng trên nền đen — chế độ hòa trộn Screen.",
+   "spec": "90×124; CSS mix-blend-mode:screen; rộng 30–80 px, đặt 4–6 chi tiết mỗi khung hình",
+   "when": "Visual ra mắt",
+   "placement": "rải quanh sản phẩm, không đè lên chữ",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "gift_card",
+   "name": "Thẻ quà tặng",
+   "type": "card",
+   "asset": "assets/nbm_nu_blur__element__spec_gift_card.webp",
+   "desc": "Thẻ trắng (opacity 95% trong PS) viền 2 px #E59AAB, bo góc ~22.",
+   "spec": "596x224 @1200 (536x200 @1080)",
+   "when": "Promotions",
+   "placement": "Góc dưới-trái",
+   "svg": "assets/nbm_nu_blur__element__spec_gift_card.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "gift_badge",
+   "name": "Huy hiệu quà tặng hình elip",
+   "type": "badge",
+   "asset": "assets/nbm_nu_blur__element__spec_gift_badge.webp",
+   "desc": "Hình elip màu hồng hoa hồng (#D06076 sáng hơn ở góc trên trái) kèm chữ ưu đãi font Constantia in nghiêng màu trắng.",
+   "spec": "about 233x102 @1200",
+   "when": "Tiêu đề ưu đãi",
+   "placement": "Phía bên trái trong thẻ quà tặng",
+   "svg": "assets/nbm_nu_blur__element__spec_gift_badge.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tab_band",
+   "name": "Dải tab ra mắt",
+   "type": "tab",
+   "asset": "assets/nbm_nu_blur__element__spec_tab_band.webp",
+   "desc": "Dải ngang màu #C44E66 mờ dần sang trong suốt ở cả hai đầu.",
+   "spec": "Khoảng 660 × 64 px ở khung 1200, căn giữa bên dưới logo.",
+   "when": "Dòng ngày ra mắt / khuyến mãi",
+   "placement": "Dưới logo",
+   "svg": "assets/nbm_nu_blur__element__spec_tab_band.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "product_mini_pair",
+   "name": "Cặp mini 06 Nu Rose",
+   "type": "product",
+   "asset": "assets/nbm_nu_blur__product__06_nu_rose.webp",
+   "desc": "Cùng ảnh tách nền với lines/nbm.",
+   "spec": "1262x1600",
+   "when": "Dùng thay thế tạm cho ảnh line-up",
+   "placement": "centre",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "kit_bm_note_bar",
+   "name": "Dải tiêu đề chuyển sắc (NU BLUR)",
+   "type": "header",
+   "asset": "assets/nbm_nu_blur__element__kit_bm_note_bar.webp",
+   "svg": "assets/nbm_nu_blur__element__kit_bm_note_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Dải tiêu đề chuyển sắc mảnh theo phong cách BM NOTE hince HQ.",
+   "spec": "Màu lấy trực tiếp từ bảng màu thật của unit.",
+   "when": "Nhãn nhấn đầu trang hoặc tiêu đề thẻ nội dung",
+   "placement": "Đỉnh khối ảnh hoặc đầu thẻ ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill",
+   "name": "Nhãn mã màu kính mảnh (NU BLUR)",
+   "type": "pill",
+   "asset": "assets/nbm_nu_blur__element__kit_shade_pill.webp",
+   "svg": "assets/nbm_nu_blur__element__kit_shade_pill.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Nhãn màu nền trắng kính mảnh kèm viên swatch 45° và mã số Constantia lining-nums.",
+   "spec": "Nền trắng 95%, viền mảnh 1.1 px.",
+   "when": "Chú thích mã màu trên Story, Feed swatch hoặc ảnh bán hàng",
+   "placement": "Góc dưới sản phẩm ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "launch_banner",
+   "name": "Banner ra mắt 4:5",
+   "format": "4x5",
+   "ref": "refs/nbm_nu_blur__ref__launch_banner_1409.webp",
+   "zones": [
+    {
+     "name": "Nền + Ảnh",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "nền ra mắt + ảnh đội hình sản phẩm"
+    },
+    {
+     "name": "logo",
+     "x": 0.4333,
+     "y": 0.0356,
+     "w": 0.1333,
+     "h": 0.0237,
+     "px": [
+      468,
+      48,
+      144,
+      32
+     ],
+     "grid_cols": "col 6–7",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logotype thương hiệu màu #C54862",
+     "layer_note": "L4 đặt trên: ground + photo (L0)"
+    },
+    {
+     "name": "thẻ tab",
+     "x": 0.2222,
+     "y": 0.077,
+     "w": 0.5556,
+     "h": 0.0415,
+     "px": [
+      240,
+      104,
+      600,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Dải tab + nhãn tab IN HOA",
+     "layer_note": "L4 đặt trên: ground + photo (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1778,
+     "y": 0.1422,
+     "w": 0.6444,
+     "h": 0.0652,
+     "px": [
+      192,
+      192,
+      696,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "lettering nu_blur_mini_launch",
+     "layer_note": "L3 đặt trên: ground + photo (L0)"
+    },
+    {
+     "name": "Dòng phụ",
+     "x": 0.2,
+     "y": 0.2311,
+     "w": 0.6,
+     "h": 0.0178,
+     "px": [
+      216,
+      312,
+      648,
+      24
+     ],
+     "grid_cols": "col 3–10",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Dòng phụ",
+     "layer_note": "L3 đặt trên: ground + photo (L0)"
+    },
+    {
+     "name": "các sản phẩm",
+     "x": 0.1,
+     "y": 0.2785,
+     "w": 0.8259,
+     "h": 0.4919,
+     "px": [
+      108,
+      376,
+      892,
+      664
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Dàn sản phẩm mini / product_mini_pair",
+     "layer_note": "L2 đặt trên: ground + photo (L0)"
+    },
+    {
+     "name": "thẻ quà tặng (gift card)",
+     "x": 0.1,
+     "y": 0.8178,
+     "w": 0.4889,
+     "h": 0.1481,
+     "px": [
+      108,
+      1104,
+      528,
+      200
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "gift_card + gift_badge + gift_ring_keyring",
+     "layer_note": "L1 đặt trên: ground + photo (L0)"
+    },
+    {
+     "name": "Nút kêu gọi hành động (CTA)",
+     "x": 0.6667,
+     "y": 0.8237,
+     "w": 0.2333,
+     "h": 0.0415,
+     "px": [
+      720,
+      1112,
+      252,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "button",
+     "layer_note": "L4 đặt trên: ground + photo (L0)"
+    },
+    {
+     "name": "Chú thích nhỏ",
+     "x": 0.6667,
+     "y": 0.883,
+     "w": 0.2333,
+     "h": 0.0711,
+     "px": [
+      720,
+      1192,
+      252,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Chú thích nhỏ",
+     "layer_note": "L3 đặt trên: ground + photo (L0)"
+    }
+   ],
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ]
+   },
+   "ref_size": [
+    1200,
+    1500
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Hàng 5–6 thỏi Nu Blur Mini xếp ngang, mở 1–2 thỏi để lộ đầu cọ doe-foot.",
+  "model": "none",
+  "background": "Phối cảnh hồng phấn sáng (high-key)",
+  "light": "Ánh sáng mềm, thêm hiệu ứng lấp lánh ở khâu hậu kỳ",
+  "props": "Móc khóa quà tặng"
+ },
+ "copy_voice": "Ngắn, bán hàng nhẹ: 'Mở bán chính thức', 'Mua ngay', quà tặng. Ngày, ưu đãi, tên quà và điều kiện chỉ dùng bản chủ duyệt; trong mẫu để [DD.MM], [ƯU ĐÃI], [TÊN QUÀ], [ĐIỀU KIỆN ƯU ĐÃI], [CTA].",
+ "do": [
+  "Dùng PNG chữ NU BLUR Mini làm headline ra mắt",
+  "Giữ dải tab, hiệu ứng lấp lánh (sparkles) và thẻ quà tặng trắng đi cùng nhau thành một bộ launch kit thống nhất.",
+  "Dùng #C54862 cho tiêu đề, nút và nhãn quà tặng"
+ ],
+ "dont": [
+  "Không dùng lại ngày 14.09, câu 'Mua tặng 1' hoặc quà tặng móc khóa sau khi chương trình kết thúc",
+  "Không đặt hiệu ứng lấp lánh đè lên chữ",
+  "Dùng artwork NU BLUR trắng phát sáng trên nền launch sáng này (bị chìm mất chữ)"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/nbm_nu_blur__ref__launch_banner_1409.webp",
+   "shows": "Banner ra mắt 1200x1500: tab, tiêu đề, dòng phụ, line-up sản phẩm, thẻ quà tặng, nút 'MUA NGAY'"
+  },
+  {
+   "file": "refs/nbm_nu_blur__ref__home_banner_pc.webp",
+   "shows": "Banner trang chủ PC"
+  },
+  {
+   "file": "refs/nbm_nu_blur__ref__home_banner_app.webp",
+   "shows": "Banner trang chủ APP"
+  },
+  {
+   "file": "refs/nbm_nu_blur__ref__sku_launch.webp",
+   "shows": "SKU ra mắt dạng vuông"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout launch_banner",
+    "lettering nu_blur_mini_launch",
+    "element tab_band",
+    "element light_sparkle",
+    "element product_mini_pair",
+    "element gift_card + gift_badge + gift_ring_keyring",
+    "CTA placeholder"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering nu_blur_mini_launch",
+    "element tab_band",
+    "element light_sparkle",
+    "element product_mini_pair",
+    "element gift_card",
+    "CTA placeholder"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Decided 25/11 (lead): TSV has no nb/nbm rows in 26' Chill Voyage, so nbm_nu_blur stays its own unit; note only: the 14.09 launch files on the SSD are named 'Chill Voyage' (BN / Home / SKU)",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "BLOCKER_Q11",
+   "question": "Is 'Mini Ring Keyring' (gift) in a GWP catalog? It is not in the TSV",
+   "decision": "Gom vào câu chặn việc [Q11] trình chủ duyệt (mặc định: bỏ tag MỚI/mùa cũ ở bài thường; luôn thay GWP/giá/ngày bằng thông tin đợt hiện tại).",
+   "source": "BLOCKER Q11"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Pretendard not in kit (Be Vietnam Pro used)",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Line-up photo not shipped; templates use the 06 Nu Rose cut-out only",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (NU BLUR): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Không có look riêng: NU BLUR là tên catalog cho toàn bộ 10 màu Nu Blur Tint Mini, nên thiết kế dùng các dòng/n...",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #DD4760 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (NU BLUR): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (NU BLUR): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (NU BLUR): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}

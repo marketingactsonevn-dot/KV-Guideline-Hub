@@ -1,0 +1,1586 @@
+{
+ "schema": "kv-v2",
+ "brand": "BBIA",
+ "kind": "line",
+ "id": "og",
+ "name": "BBIA Over Glaze",
+ "product_type": "lip gloss",
+ "catalog": "BBIA/bbia_over_glaze",
+ "use_when": "Thiết kế ảnh/video cho BBIA Over Glaze (son bóng): hệ thống chung của dòng và màu core 01–05, 12; màu thuộc edition thì đọc thêm COLLECTION.md mà find.py chỉ.",
+ "aliases": [
+  "Over Glaze",
+  "over glaze",
+  "OverGlaze",
+  "Over Glaze Lip Gloss",
+  "son bóng Over Glaze",
+  "오버 글레이즈",
+  "OG",
+  "01 Peach Syrup",
+  "02 Fig Syrup",
+  "03 Grape Syrup",
+  "04 Cherry Syrup",
+  "05 Grapefruit Syrup",
+  "12 Apple Syrup",
+  "피치당",
+  "피그당",
+  "포도당",
+  "체리당",
+  "자몽당",
+  "사과당",
+  "Syrup series"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Peach Syrup",
+   "hex": "#F796A0",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[01] (catalog)"
+  },
+  {
+   "code": "02",
+   "name": "Fig Syrup",
+   "hex": "#F6A0AD",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[02] (catalog)"
+  },
+  {
+   "code": "03",
+   "name": "Grape Syrup",
+   "hex": "#D58DAA",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[03] (catalog)"
+  },
+  {
+   "code": "04",
+   "name": "Cherry Syrup",
+   "hex": "#E87F9F",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[04] (catalog)"
+  },
+  {
+   "code": "05",
+   "name": "Grapefruit Syrup",
+   "hex": "#F29192",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[05] (catalog)"
+  },
+  {
+   "code": "12",
+   "name": "Apple Syrup",
+   "hex": "#DA2F2F",
+   "hex_from": "research/BBIA/bbia_over_glaze/facts.json shades[12] (catalog) — no design file, no Nukki on SSD"
+  }
+ ],
+ "story": "Over Glaze là son bóng 'phủ đường': một lớp siro ngọt ngào trong suốt phủ lên môi, căng bóng như kẹo đường. Mỗi màu mang tên một loại siro trái cây (Peach, Fig, Grape, Cherry, Grapefruit…), gắn với cách chơi chữ tiếng Hàn '~당' (đường). Đây là hệ thiết kế gốc cho cả dòng: chữ 'Over Glaze' serif với nét v uốn cong như chữ u, hệ nhãn số kèm tên siro, vệt son bóng đặt sau chai vuông trong suốt nắp bạc, cùng trang mô tả chi tiết (Description) khổ dọc 1000 px phân chia bố cục rõ ràng.",
+ "mood_keywords": [
+  "phủ đường ngọt ngào",
+  "bóng mướt như siro",
+  "Kẹo ngọt bóng mọng",
+  "hồng parfait ngọt mát",
+  "ngọt ngào",
+  "Chai vuông trong suốt",
+  "Nắp bạc",
+  "cận cảnh môi bóng ướt"
+ ],
+ "signature": [
+  "Logotype 'Over Glaze' = display serif Chaviera, chữ v vẽ như chữ u ('Ouer Glaze'), luôn cùng một hình chữ; đổi màu theo bối cảnh: hồng bóng #FF90AD có bevel + sparkle (hero 01–05), hồng rose phẳng #E9657D (section), trắng (trên ảnh/màu đậm)",
+  "Chai vuông trong suốt nắp bạc, chữ BBIA trắng ở đáy, luôn đi cùng vệt son bóng (Nukki texture) hình giọt nước có vệt highlight trắng cong",
+  "Hệ nhãn shade: 2 chữ số + tên siro tiếng Anh ('01 Peach Syrup' Title Case trên Description; '02 FIG SYRUP' CAPS trắng trên ảnh/thanh nhãn e-com), không bao giờ dịch tên shade",
+  "Thế giới màu hồng kẹo: nền #FFCFDD, dải #F29EB5, nền section #FFF6F7/#FEE3EA, chữ nhấn #E9657D; tone pill tròn theo undertone (Trung tính #FF6E80 / Tông ấm #F98B74 / Tông lạnh #FF75B0)",
+  "Nhãn section dạng băng dính hồng nghiêng (tape #EC829E) chứa hashtag CAPS trắng '#GLAZEcăng mọng'",
+  "Hero 01–05: khung kính tròn khổng lồ (vòng trắng bóng ~22 px) ôm ảnh, logo BBIA trắng giữa trên, tiêu đề hồng bóng ở 3/4 dưới vòng",
+  "Ảnh màu: môi macro ướt (602×361) đặt cạnh ô texture bóng (303×361) + tên shade SemiBold + pill undertone"
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Description_VIE_01_05_VN_3d4aa4",
+   "what": "Core 01–05 VN Description page 1000×27269: hero lettering, palette, all type roles, tape labels, colour chart unit, tone pills, section order"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_SKU_01_05_x_jaymee4u_59a92b",
+   "what": "E-com SKU PSD 1080²: official-store lockup + per-platform QR, Korea Swatch name block (Roboto), mini bottle position"
+  },
+  {
+   "file": "research/_psd/BBIA/BBIA_Over_Glaze_Description_VIE_06_08_VN_06_08_3f9c43",
+   "what": "Shared rules confirmed in the FW (06–08) page: shade-label CAPS on photos, colour chart unit geometry, Univers + Myriad fallback"
+  },
+  {
+   "file": "research/_psd/BBIA/e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48",
+   "what": "Shared BBIA event-banner pattern only (other line: Lucky Shine Tint / Apple Edition): 'MỞ BÁN CHÍNH THỨC' tab, gift note cards, CTA pill"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/SKU/",
+   "what": "Per-platform SKU JPGs (Shopee/Lazada/Tiki/TikTok/WEB single, group, Korea swatch, Not Logo, Sky007): e-commerce layout rules"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/",
+   "what": "Product + texture cut-outs 01–05 (202×558 / 324×493). No Nukki for 12 Apple Syrup"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/BBIA/Font/",
+   "what": "Official BBIA fonts: SFU Baskerville Book, Be Vietnam Pro, Questrial (all full Vietnamese)"
+  },
+  {
+   "file": "research/BBIA/bbia_over_glaze/facts.json",
+   "what": "Catalog names + shade hex"
+  },
+  {
+   "file": "research/_web/bbia_official.md",
+   "what": "Shade naming pattern ('~당' = Syrup, '~ 퐁당' = Plop), Title Case on EN listing"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFCFDD",
+   "from": "BBIA_Over_Glaze_Description_VIE_01_05_VN_3d4aa4 / preview.jpg (20,20), 대지 1 / 01 인트로",
+   "use": "Nền hero quanh vòng thủy tinh"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4DDE7",
+   "from": "…01_05_VN_3d4aa4 / preview.jpg (30,300), inside 사각형 1 ring",
+   "use": "panel bên trong vòng thủy tinh"
+  },
+  {
+   "role": "nền",
+   "hex": "#F29EB5",
+   "from": "…01_05_VN_3d4aa4 / preview.jpg (15,2000)-(15,2700), 대지 1 / 02 영상",
+   "use": "Dải tràn ngang sau chữ script trắng 'Lớp phủ đường' + chữ nội dung trắng"
+  },
+  {
+   "role": "nền",
+   "hex": "#FEE3EA",
+   "from": "…01_05_VN_3d4aa4 / preview.jpg (15,3300), 대지 1 / 03 제품",
+   "use": "section parfait/sản phẩm"
+  },
+  {
+   "role": "nền",
+   "hex": "#FBDDE5",
+   "from": "…01_05_VN_3d4aa4 / preview.jpg (15,6300), 대지 1 / 06 메이크업",
+   "use": "phần makeup look"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFF6F7",
+   "from": "…01_05_VN_3d4aa4 / preview.jpg (15,11300), 대지 1 / 09 포인트1",
+   "use": "Các section Point (trang ưu điểm)"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "…01_05_VN_3d4aa4 / preview.jpg (15,5000), 05 누끼 and 12 포인트4 / 컬러차트",
+   "use": "bảng dòng sản phẩm và bảng màu"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#FF90AD",
+   "from": "…01_05_VN_3d4aa4 / 대지 1 / 01 인트로 / txt / TITLE / OverGlaze",
+   "use": "Màu tô 'Over Glaze' ở hero (nhìn nhạt hơn trên trang do hiệu ứng vát cạnh bevel)"
+  },
+  {
+   "role": "tiêu đề",
+   "hex": "#E9657D",
+   "from": "…01_05_VN_3d4aa4 / 대지 1 / 03 제품 / 'Over Glaze' (export 009) and 'VƯỢT XA MỌI MONG ĐỢI' headline",
+   "use": "Tiêu đề section và headline tiếng Việt IN HOA trên nền sáng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EF99A9",
+   "from": "…01_05_VN_3d4aa4 / 06 메이크업 (category labels, 'a Pump of My Sweet syrup' lockup)",
+   "use": "Nhãn danh mục small caps, điểm đầu dải gradient"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EC829E",
+   "from": "…01_05_VN_3d4aa4 / 09 포인트1 tape label 사각형 700 (export 059 pixel) and 08 GIF '1 lớp / 2 lớp'",
+   "use": "Màu nền nhãn băng dính, nhãn số lớp phủ"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F17C9B",
+   "from": "…01_05_VN_3d4aa4 / 09 포인트1 / 수분 / 오일 ingredient names",
+   "use": "Tên thành phần / từ khóa (Bold)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EE90A2",
+   "from": "…01_05_VN_3d4aa4 / 06 메이크업 / 그룹 11 / 'Look 01'",
+   "use": "số thứ tự look"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D13F5D",
+   "from": "…01_05_VN_3d4aa4 / 06 메이크업 '#04 Cherry Syrup'",
+   "use": "Nhãn màu cạnh ảnh look trên nền sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#222222",
+   "from": "…01_05_VN_3d4aa4 / 03 제품 body",
+   "use": "Chữ nội dung trên nền sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#303030",
+   "from": "…01_05_VN_3d4aa4 / 12 포인트4 / 컬러차트 / 01호 / TXT",
+   "use": "Mô tả bảng màu"
+  },
+  {
+   "role": "chữ",
+   "hex": "#474747",
+   "from": "…01_05_VN_3d4aa4 / 06 메이크업 / makeup product list",
+   "use": "chữ danh sách"
+  },
+  {
+   "role": "chữ",
+   "hex": "#ADA4AE",
+   "from": "…01_05_VN_3d4aa4 / 12 포인트4 swatch-arm names",
+   "use": "Tên màu cạnh ảnh swatch trên tay"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FF6E80",
+   "from": "…01_05_VN_3d4aa4 / preview.jpg pill behind 'Trung tính' (608,20929), 컬러차트 / 01호 / TXT / 그룹 19",
+   "use": "undertone pill Trung tính"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F98B74",
+   "from": "…01_05_VN_3d4aa4 / preview.jpg pill behind 'Tông ấm' (708,20928)",
+   "use": "undertone pill Tông ấm"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FF75B0",
+   "from": "…01_05_VN_3d4aa4 / preview.jpg pill behind 'Tông lạnh' (808,20929)",
+   "use": "undertone pill Tông lạnh"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F2A2E9",
+   "from": "…01_05_VN_3d4aa4 / preview.jpg pill behind 'Tông lạnh mùa hè' (740,22046)",
+   "use": "undertone pill Tông lạnh mùa hè"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F4707D",
+   "from": "SSD SKU/BBIA_Over_Glaze_01_Peach_Syrup_SKU_05_Shopee_2_Single_SKU.jpg label bar y351–405",
+   "use": "Thanh nhãn thẻ son e-com cho màu 01; màu thanh theo từng shade (xem og_nuts_syrup cho 06/07)"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Dải màu make-up",
+   "stops": [
+    [
+     "#EF99A9",
+     0
+    ],
+    [
+     "#EF99A9",
+     25
+    ],
+    [
+     "#F3A9B7",
+     50
+    ],
+    [
+     "#FBCED8",
+     75
+    ],
+    [
+     "#FFECF4",
+     100
+    ]
+   ],
+   "angle": 90,
+   "from": "BBIA_Over_Glaze_Description_VIE_01_05_VN_3d4aa4 / 06 메이크업 / shape 727 (export 044, sampled left→right)"
+  },
+  {
+   "name": "Mặt sàn hero (bên dưới vòng nhẫn)",
+   "stops": [
+    [
+     "#F0AEBC",
+     0
+    ],
+    [
+     "#FFCFDD",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "…01_05_VN_3d4aa4 / preview.jpg x15 y1600→y1860"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tên bộ sưu tập (logotype Over Glaze)",
+   "font_original": "Chaviera-Regular (faux bold)",
+   "font_kit": "PNG only (lettering og__lettering__*); fallback DFVN Berfilem Regular",
+   "font_kit_file": "fonts/DFVN Berfilem.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 180,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FF90AD",
+   "effects": "drop shadow multiply #F689A5 30% d5 b6 / inner shadow multiply #F34E7D 31% d8 b9 / inner bevel smooth 3 px, highlight screen #FFFFFF 100%, shadow linear-dodge #393939 70%, angle 146 alt 74",
+   "sample": "OverGlaze",
+   "from": "BBIA_Over_Glaze_Description_VIE_01_05_VN_3d4aa4 / 대지 1 / 01 인트로 / txt / TITLE / OverGlaze (166.7 px @1000)"
+  },
+  {
+   "role": "Tiêu đề phân mục tiếng Anh",
+   "font_original": "Chaviera-Regular",
+   "font_kit": "DFVN Berfilem Regular",
+   "font_kit_file": "fonts/DFVN Berfilem.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 86,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "Glaze for everyone",
+   "from": "…01_05_VN_3d4aa4 / 06 메이크업 / 그룹 11 (80 px @1000); same font 120 px white for 'Over Glaze' 11 포인트3 (export 084)"
+  },
+  {
+   "role": "Phụ đề tiếng Việt (hero)",
+   "font_original": "DiamondBridgeDEMO (accented glyphs set in VLMichelia)",
+   "font_kit": "DFVN Menata Regular",
+   "font_kit_file": "fonts/DFVN Menata.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 49,
+   "tracking": 20,
+   "leading": 1.67,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "drop shadow multiply #C7788C 30% d3 b6 — white only over the darker hero photo; on pale pink panels set it #E9657D (source on-light title colour), no shadow",
+   "sample": "Một lớp siro ngọt ngào",
+   "from": "…01_05_VN_3d4aa4 / 01 인트로 / txt (45 px @1000; 2nd/3rd lines 24 px → 26 @1080)"
+  },
+  {
+   "role": "Tiêu đề chính chữ viết tay (tiếng Việt)",
+   "font_original": "1FTVChristmasElegant",
+   "font_kit": "PNG only (og__lettering__lop_phu_duong_script_white.png); fallback DFVN Indulge Script Regular",
+   "font_kit_file": "fonts/DFVN Indulge Script.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 127,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Lớp phủ đường",
+   "from": "…01_05_VN_3d4aa4 / 02 영상 (117.8 px @1000, export 006)"
+  },
+  {
+   "role": "Tiêu đề chính tiếng Việt",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 0,
+   "leading": 1.33,
+   "case": "upper",
+   "color": "#E9657D",
+   "effects": "none",
+   "sample": "VƯỢT XA MỌI MONG ĐỢI",
+   "from": "…01_05_VN_3d4aa4 / 12 포인트4 (60 px @1000, leading 80)"
+  },
+  {
+   "role": "Tiêu đề phụ (tiếng Việt)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": 0,
+   "leading": 1.33,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "với độ bóng mịn hoàn hảo",
+   "from": "…01_05_VN_3d4aa4 / 12 포인트4 (40 px @1000)"
+  },
+  {
+   "role": "body",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -30,
+   "leading": 1.43,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Độ bóng siro mới chưa từng có…",
+   "from": "…01_05_VN_3d4aa4 / 02 영상 (35 px, leading 50 @1000); #222222 on light sections"
+  },
+  {
+   "role": "Phần nhấn mạnh trong nội dung",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -30,
+   "leading": 1.43,
+   "case": "sentence",
+   "color": "#E9657D",
+   "effects": "none",
+   "sample": "lớp đường bóng",
+   "from": "…01_05_VN_3d4aa4 / 03 제품 (35 px @1000)"
+  },
+  {
+   "role": "Nhãn viên thuốc (nhãn băng dính phân mục)",
+   "font_original": "Pretendard-Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none (shadow sits on the tape shape)",
+   "sample": "#GLAZEcăng mọng",
+   "from": "…01_05_VN_3d4aa4 / 09 포인트1 (35 px @1000) on 사각형 700 복사"
+  },
+  {
+   "role": "Tên sản phẩm trong line-up",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "over glaze",
+   "from": "…01_05_VN_3d4aa4 / 05 누끼 [320,5180,678,5224] (60 px @1000, text typed lower case, CAPS on)"
+  },
+  {
+   "role": "Dòng thông số (số màu | trọng lượng)",
+   "font_original": "UniversLTStd-Ex",
+   "font_kit": "SVN-Univers Extended Regular",
+   "font_kit_file": "fonts/SVN-Univers Extended Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "5 màu / 4.5g",
+   "from": "…01_05_VN_3d4aa4 / 05 누끼 (24 px @1000)"
+  },
+  {
+   "role": "Mã màu + tên màu (line-up)",
+   "font_original": "ChavieraPro-Thin",
+   "font_kit": "DFVN Menata Regular",
+   "font_kit_file": "fonts/DFVN Menata.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "01\nPeach Syrup",
+   "from": "…01_05_VN_3d4aa4 / 05 누끼 [117,5927,228,5975] (22 px, leading 26.4 @1000), code on line 1, name on line 2, centred under each bottle"
+  },
+  {
+   "role": "Tên màu (bảng phân tích màu)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 51,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "01 Peach Syrup",
+   "from": "…01_05_VN_3d4aa4 / 12 포인트4 / 컬러차트 / 01호 / TXT (46.8 px @1000; FW page uses CAPS 38.7 px -30)"
+  },
+  {
+   "role": "Mô tả màu (shade)",
+   "font_original": "Pretendard-Light / SemiBold",
+   "font_kit": "Be Vietnam Pro Light / SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 37,
+   "tracking": 0,
+   "leading": 1.61,
+   "case": "sentence",
+   "color": "#303030",
+   "effects": "none",
+   "sample": "Hương đào ngọt ngào…",
+   "from": "…01_05_VN_3d4aa4 / 컬러차트 / 01호 / TXT (33.9 px, leading 54.5 @1000)"
+  },
+  {
+   "role": "Nhãn viên thuốc (tông da undertone)",
+   "font_original": "Pretendard-Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FEFEFE",
+   "effects": "none",
+   "sample": "Trung tính",
+   "from": "…01_05_VN_3d4aa4 / 컬러차트 / 01호 / TXT / 그룹 19 (21.8 px @1000)"
+  },
+  {
+   "role": "Chú thích trên ảnh (shade)",
+   "font_original": "UniversLTStd",
+   "font_kit": "SVN-Univers Regular",
+   "font_kit_file": "fonts/SVN-Univers Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": -30,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "02 FIG SYRUP",
+   "from": "…01_05_VN_3d4aa4 / 08 GIF / 그룹 18 (22 px @1000); also on BBIA_Over_Glaze_Description_VIE_06_08_VN_06_08_3f9c43"
+  },
+  {
+   "role": "Chú thích nhỏ tiếng Việt (Univers)",
+   "font_original": "UniversLTStd (VN glyphs auto-fallback to MyriadPro-Regular)",
+   "font_kit": "SVN-Univers Regular",
+   "font_kit_file": "fonts/SVN-Univers Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "Tỏa sáng vượt ngoài mong đợi,\nOver Glaze.",
+   "from": "…01_05_VN_3d4aa4 / 02 영상 [631,3056,945,3098] runs: UniversLTStd 'T' + MyriadPro-Regular 'ỏ' + UniversLTStd 'a sáng v' …"
+  },
+  {
+   "role": "Số thứ tự (look)",
+   "font_original": "Chaviera-Regular",
+   "font_kit": "DFVN Berfilem Regular",
+   "font_kit_file": "fonts/DFVN Berfilem.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 43,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#EE90A2",
+   "effects": "none",
+   "sample": "Look 01",
+   "from": "…01_05_VN_3d4aa4 / 06 메이크업 / 그룹 11 [814,6304,939,6334] (40 px, right aligned)"
+  },
+  {
+   "role": "Nhãn màu bên cạnh ảnh look",
+   "font_original": "UniversLTStd",
+   "font_kit": "SVN-Univers Regular",
+   "font_kit_file": "fonts/SVN-Univers Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#D13F5D",
+   "effects": "none",
+   "sample": "#04 Cherry Syrup",
+   "from": "…01_05_VN_3d4aa4 / 06 메이크업 (20 px @1000)"
+  },
+  {
+   "role": "Nhãn danh mục (hộp make-up)",
+   "font_original": "Pretendard-SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 21,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#EF99A9",
+   "effects": "none",
+   "sample": "LIP",
+   "from": "…01_05_VN_3d4aa4 / 06 메이크업 / makeup (19.4 px @1000)"
+  },
+  {
+   "role": "Danh sách (sản phẩm trang điểm)",
+   "font_original": "Pretendard-Light",
+   "font_kit": "Be Vietnam Pro Light",
+   "font_kit_file": "fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "title",
+   "color": "#474747",
+   "effects": "none",
+   "sample": "Over Glaze 01 Peach Syrup",
+   "from": "…01_05_VN_3d4aa4 / 06 메이크업 / makeup (24.3 px @1000)"
+  },
+  {
+   "role": "Từ khóa / tên thành phần",
+   "font_original": "Pretendard-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 0,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#F17C9B",
+   "effects": "none",
+   "sample": "Dầu quả tầm xuân",
+   "from": "…01_05_VN_3d4aa4 / 09 포인트1 / 수분 / 오일 / 그룹 16 (35 px; sub-line Pretendard-Light 24 px #F4B0C2)"
+  },
+  {
+   "role": "Nhãn số lớp (layer)",
+   "font_original": "VLMichelia",
+   "font_kit": "DFVN Menata Regular",
+   "font_kit_file": "fonts/DFVN Menata.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "lower",
+   "color": "#EC829E",
+   "effects": "none",
+   "sample": "1 lớp",
+   "from": "…01_05_VN_3d4aa4 / 08 GIF / 그룹 18 / 그룹 22 [607,10373,661,10402] (30 px)"
+  },
+  {
+   "role": "Số thứ tự swatch",
+   "font_original": "Chaviera-Regular",
+   "font_kit": "DFVN Berfilem Regular",
+   "font_kit_file": "fonts/DFVN Berfilem.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 64,
+   "tracking": 50,
+   "leading": 1.2,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "01\n02\n03\n04\n05",
+   "from": "…01_05_VN_3d4aa4 / 12 포인트4 [344,19392,886,20086] (59 px @1000)"
+  },
+  {
+   "role": "Tiêu đề lưu ý",
+   "font_original": "VLMichelia",
+   "font_kit": "DFVN Menata Regular",
+   "font_kit_file": "fonts/DFVN Menata.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 65,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "Lưu ý",
+   "from": "…01_05_VN_3d4aa4 / 13 노티스 [239,24726,759,24883] (60 px; text Pretendard-Light 28 px #282828 leading 30)"
+  },
+  {
+   "role": "Tên shade TMĐT (Korea Swatch)",
+   "font_original": "Roboto-Regular / Roboto-Bold",
+   "font_kit": "Roboto Regular / Bold",
+   "font_kit_file": "fonts/Roboto-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "#01 PEACH SYRUP / Cam Đào Trung Tính",
+   "from": "BBIA_Over_Glaze_SKU_01_05_x_jaymee4u_59a92b / 5. Korea Swatch / 01 PEACH SYRUP / # name color (37.8 px Regular CAPS; VN colour name Roboto-Bold 29.7 px; right-aligned at x932)"
+  },
+  {
+   "role": "Lockup gian hàng chính hãng TMĐT",
+   "font_original": "RobotoCondensed-Bold 40.5 caps / RobotoCondensed-Regular 23 tracking 20 caps",
+   "font_kit": "PNG only — brand/assets/bbia__logo__lockup_official_store_black.png",
+   "font_kit_file": "",
+   "vi_ok": true,
+   "size_px_at_1080": 40.5,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#000000",
+   "effects": "none",
+   "sample": "OFFICIAL STORE / CHÍNH HÃNG TỪ HÀN QUỐC",
+   "from": "BBIA_Over_Glaze_SKU_01_05_x_jaymee4u_59a92b / offficial store label / official store"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "over_glaze_pink_glossy",
+   "text": "Over Glaze",
+   "desc": "Logotype chính của dòng cốt lõi: serif Chaviera giả đậm, chữ v vẽ bo tròn như chữ u, màu hồng kẹo #FF90AD kèm bóng đổ hồng dịu, bóng trong hồng đậm hơn dọc mép trên, vát cạnh trong 3 px làm sáng mặt chữ thành hồng kẹo thủy tinh nhạt, cùng hai tia sáng bốn cánh soft-light ở góc trên-trái chữ O và trên chữ G.",
+   "asset": "assets/og__lettering__over_glaze_pink_glossy.webp",
+   "variants": [
+    "assets/og__lettering__over_glaze_pink_glossy_onbg.webp"
+   ],
+   "font_original": "Chaviera-Regular 166.7 px @1000 + hiệu ứng",
+   "recipe": "Dùng file PNG (734×132 @1000 → rộng 793 px @1080). Do xuất không có bevel/inner shadow (psd-tools không hỗ trợ) nên màu hồng trông đậm hơn trên trang; crop _onbg (800×200, cắt từ trang đã gộp kèm nền) thể hiện đúng sắc hồng nhạt bóng thực tế. Dựng lại: DFVN Berfilem 180 px, fill #FF90AD, inner shadow #F34E7D 31% dịch xuống 8 px, drop shadow #F689A5 30% dịch xuống 5 px blur 6, sao lấp lánh trắng ~40 px tại chữ O và G.",
+   "ai_prompt": "The words 'Over Glaze' in an elegant high-contrast display serif where the lowercase v looks like a rounded u, glossy candy-pink sugar-glass letters with a pale bevel highlight, soft pink drop shadow, two tiny white four-point sparkles, on a soft pastel pink background, K-beauty lip gloss key visual",
+   "when": "Hero của mọi visual Over Glaze cốt lõi (01–05), căn giữa, đặt dưới sản phẩm hoặc ở phần ba dưới của vòng thuỷ tinh",
+   "dont": [
+    "Không gõ lại bằng font serif nét thường (Regular).",
+    "Không viết HOA toàn bộ hoặc dùng chữ 'v' nét thẳng.",
+    "Không thêm viền (outline) hoặc hiệu ứng nổi 3D",
+    "Không dùng cho hình ảnh Nuts Syrup (dòng này sử dụng phiên bản hiệu ứng thủy tinh/glass)."
+   ],
+   "svg": "assets/og__lettering__over_glaze_pink_glossy.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FF90AD), 12 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/og__lettering__over_glaze_pink_glossy_onbg.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "over_glaze_flat_rose",
+   "text": "Over Glaze",
+   "desc": "Cùng logotype Chaviera, màu hồng rose phẳng #E9657D, không hiệu ứng; dùng làm tiêu đề mục trên các section nền hồng nhạt.",
+   "asset": "assets/og__lettering__over_glaze_flat_rose.webp",
+   "variants": [
+    "assets/og__lettering__over_glaze_white.webp"
+   ],
+   "font_original": "Chaviera-Regular ~123 px @1000, tracking 10",
+   "recipe": "DFVN Berfilem 133 px #E9657D tracking 10; bản trắng (export 084) 130 px #FFFFFF tracking -10 trên nền #F29EB5 hoặc ảnh chụp.",
+   "ai_prompt": "'Over Glaze' in a flat rose-pink high-contrast display serif with a u-shaped v, clean, no effects, on light blush background",
+   "when": "Tiêu đề mục (parfait/sản phẩm, point 3); dùng bản trắng trên dải hồng hoặc nền ảnh.",
+   "dont": [
+    "Không dùng chuyển sắc (gradient) hay đổ bóng trên phiên bản phẳng."
+   ],
+   "svg": "assets/og__lettering__over_glaze_flat_rose.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#E9657D), 9 KB) — kiểm lại nét trước khi in khổ lớn",
+   "svg_variants": [
+    "assets/og__lettering__over_glaze_white.svg"
+   ],
+   "ink_tone": "color"
+  },
+  {
+   "id": "lop_phu_duong_script",
+   "text": "Lớp phủ đường",
+   "desc": "Tiêu đề chữ viết tay tiếng Việt màu trắng (Christmas Elegant), nét đơn mảnh với nét khởi đầu kéo dài; đặt trên dải băng màu #F29EB5.",
+   "asset": "assets/og__lettering__lop_phu_duong_script_white.webp",
+   "variants": [],
+   "font_original": "1FTVChristmasElegant 117.8 px @1000",
+   "recipe": "DFVN Indulge Script 127 px #FFFFFF tracking -10, căn giữa trên nền #F29EB5.",
+   "ai_prompt": "Vietnamese words 'Lớp phủ đường' in a thin elegant white script on a flat pink #F29EB5 background",
+   "when": "Mở đầu mục texture / video.",
+   "dont": [
+    "Không dùng trên nền trắng (bị chìm mất)"
+   ],
+   "svg": "assets/og__lettering__lop_phu_duong_script_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 16 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "a_pump_of_my_sweet_syrup",
+   "text": "a Pump of My Sweet syrup",
+   "desc": "Cụm lockup serif xếp tầng kết hợp nét đứng và nghiêng: 'a Pump of / My Sweet / syrup', giật cấp sang phải, màu trắng.",
+   "asset": "assets/og__lettering__a_pump_of_my_sweet_syrup_white.webp",
+   "variants": [],
+   "font_original": "Chaviera 22 px @1000 #EF99A9 trong trang; bản lockup smart object (export 124) màu trắng.",
+   "recipe": "SFU Baskerville Book Italic cho 'Pump', 'Sweet', 'syrup' + Regular cho 'a', 'of', 'My', 3 dòng, mỗi dòng thụt dần sang phải.",
+   "ai_prompt": "stacked phrase 'a Pump of My Sweet syrup' in mixed upright and italic classic serif, white, staggered lines",
+   "when": "Điểm kết / cụm từ thương hiệu nhỏ đặt gần sản phẩm",
+   "dont": [
+    "Không dịch"
+   ],
+   "svg": "assets/og__lettering__a_pump_of_my_sweet_syrup_white.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFFFFF), 16 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "light"
+  },
+  {
+   "id": "glaze_for_everyone",
+   "text": "Glaze for everyone",
+   "desc": "Tiêu đề mục trang makeup look dùng font Chaviera Black, căn trái.",
+   "asset": "assets/og__lettering__glaze_for_everyone_black.webp",
+   "variants": [],
+   "font_original": "Chaviera-Regular 80 px @1000",
+   "recipe": "DFVN Berfilem 86 px #000000, căn trái.",
+   "ai_prompt": "'Glaze for everyone' in a black high-contrast display serif with u-shaped v",
+   "when": "Mục makeup look.",
+   "dont": [],
+   "svg": "assets/og__lettering__glaze_for_everyone_black.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#000000), 13 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "dark"
+  }
+ ],
+ "elements": [
+  {
+   "id": "glass_ring_frame",
+   "name": "Khung cửa sổ vòng kính",
+   "type": "frame",
+   "asset": "assets/og__element__spec_glass_ring_frame.webp",
+   "desc": "Cửa sổ hình tròn cỡ đại (rộng hơn trang) viền kính trắng bóng chứa ảnh hero; chỉ lộ phần vòng cung trên và hai bên.",
+   "spec": "@1080: tâm hình tròn (540, 1031), bán kính 875, viền vành 22 px trắng, lớp phủ đổ bóng vành #070002 30% blur 16, lớp phủ gradient vành 20%; mảng trong #F4DDE7 / ảnh; bên ngoài #FFCFDD",
+   "when": "Chỉ dùng cho ảnh hero chính",
+   "placement": "vòng cung trên cách mép trên ~140 px; logo BBIA trắng căn giữa phía trên vòng cung; chữ tiêu đề ở 1/3 dưới bên trong vòng tròn",
+   "from": "BBIA_Over_Glaze_Description_VIE_01_05_VN_3d4aa4 / 01 인트로 / 사각형 1 (rim y130–149 and y1765–1778 @1000)",
+   "svg": "assets/og__element__spec_glass_ring_frame.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "tape_label",
+   "name": "Nhãn hashtag băng keo washi hồng",
+   "type": "tab",
+   "asset": "assets/og__element__label_hashtag_tape_pink.webp",
+   "desc": "Dải băng dính hồng phẳng nghiêng ~-1.5°, chứa hashtag chữ kiểu IN HOA trắng font Pretendard.",
+   "spec": "@1080: cao 69 px, rộng = độ rộng chữ + đệm 30 px mỗi bên (nguồn gốc rộng 378 px cho phần chữ; kéo giãn PNG theo chiều ngang cho vừa), tô màu #EC829E, đổ bóng Multiply #000000 10% (khoảng cách 3, độ mờ 3); chữ Be Vietnam Pro Regular 38 px #FFFFFF viết hoa toàn bộ, giãn cách từ +0.25em để tách rõ hai từ; chữ không được tràn ra ngoài dải băng",
+   "when": "Phần mở đầu của mỗi mục ưu điểm",
+   "placement": "Căn trái tại x≈58, phía trên tiêu đề point",
+   "from": "…01_05_VN_3d4aa4 / 09 포인트1 / 사각형 700 복사 (exports 059/081/089)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "makeup_band",
+   "name": "Dải tiêu đề chuyển sắc",
+   "type": "shape",
+   "asset": "assets/og__element__band_gradient_pink.webp",
+   "desc": "Dải ngang chuyển sắc từ hồng sang trắng đặt sau tiêu đề 'Make Up' màu trắng.",
+   "spec": "@1080: 629×73, nền chuyển sắc #EF99A9→#FFECF4 từ trái sang phải; tiêu đề Berfilem 32 px #FFFFFF kèm đổ bóng",
+   "when": "Hộp công thức trang điểm",
+   "placement": "góc trên trái của thẻ công thức",
+   "from": "…01_05_VN_3d4aa4 / 06 메이크업 / shape 727 (export 044)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "undertone_pill",
+   "name": "Nhãn pill undertone",
+   "type": "pill",
+   "asset": "assets/og__element__spec_undertone_pill.webp",
+   "desc": "Nhãn pill bo tròn hoàn toàn kích thước nhỏ với chữ trắng ghi tông da (undertone).",
+   "spec": "@1080: 105×46, radius 23, fill Trung tính #FF6E80 / Tông ấm #F98B74 / Tông lạnh #FF75B0 / Tông lạnh mùa hè #F2A2E9 (wider, 160×46); text Be Vietnam Pro Medium 24 px #FEFEFE centred; gap 28 px",
+   "when": "Bên dưới mỗi tên màu trong bảng màu / shade card",
+   "placement": "bên phải hoặc bên dưới tên màu, xếp thành hàng",
+   "from": "…01_05_VN_3d4aa4 / 12 포인트4 / 컬러차트 / 01호 / TXT / 그룹 19 (+ preview.jpg samples)",
+   "svg": "assets/og__element__spec_undertone_pill.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "numbered_dot",
+   "name": "Chấm tròn hồng đánh số",
+   "type": "badge",
+   "asset": "assets/og__element__spec_numbered_dot.webp",
+   "desc": "Hình tròn hồng nhỏ chứa số bước màu trắng dùng cho công thức makeup.",
+   "spec": "@1080: Ø30 px, tô màu #EF99A9, chữ Be Vietnam Pro SemiBold 18 px #FFFEFE",
+   "when": "Danh sách các bước trang điểm",
+   "placement": "Bên trái mỗi dòng danh sách",
+   "from": "…01_05_VN_3d4aa4 / 06 메이크업 / makeup",
+   "svg": "assets/og__element__spec_numbered_dot.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "eve_vegan_badge",
+   "name": "Huy hiệu chứng nhận eve VEGAN",
+   "type": "badge",
+   "asset": "assets/og__element__badge_eve_vegan.webp",
+   "desc": "Dấu chứng nhận eve VEGAN màu xanh lá (logo bên thứ ba).",
+   "spec": "@1080: 235×72 (218×67 @1000)",
+   "when": "Chỉ đặt ở vị trí có trên trang gốc (ảnh nhóm SKU, trang thành phần) và chỉ dùng khi chủ dự án duyệt",
+   "placement": "góc trên phải của cụm SKU",
+   "from": "…01_05_VN_3d4aa4 / export 087 smartobject 01_EVE_VEGAN_ORIGINAL_REGISTRED",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "glossy_texture_panel",
+   "name": "Khung kết cấu bóng",
+   "type": "texture",
+   "asset": "assets/og__texture__glossy_panel_pink.webp",
+   "desc": "Ảnh cắt cận cảnh chất son bóng gần vuông có một vệt sáng cong màu trắng; đặt ghép bên phải ảnh môi.",
+   "spec": "@1080: ảnh môi 650×390 px tại x 53 + khung texture 327×390 px tại x 700, khít mép, bằng đỉnh (nguồn 602×361 tại x 49 + 303×361 tại x 648 @1000)",
+   "when": "Cụm bảng màu",
+   "placement": "bên phải ảnh môi, bằng mép trên/dưới",
+   "from": "…01_05_VN_3d4aa4 / 12 포인트4 / shape 708 (export 094)",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "ecom_label_bar",
+   "name": "Thanh nhãn màu trên thẻ môi",
+   "type": "paper-label",
+   "asset": "assets/og__element__spec_ecom_label_bar.webp",
+   "desc": "Thanh màu đặc theo màu shade chứa mã và tên shade in hoa trắng, đặt ở cạnh trên (Shopee/E-COM đơn) hoặc cạnh dưới (khung vuông/WEB) của thẻ ảnh môi bo góc.",
+   "spec": "@1080 bản Shopee đơn: thẻ x 594–932, y 351–688 (338×337, bo góc ~16); thanh 338×54, #F4707D cho màu 01 (màu thay đổi theo tông sản phẩm); chữ sans-serif đậm viết hoa màu trắng ~22 px căn giữa",
+   "when": "Ảnh SKU đơn trên sàn TMĐT và bài đăng vuông",
+   "placement": "cột phải, căn giữa theo chiều dọc với sản phẩm",
+   "from": "SSD SKU/BBIA_Over_Glaze_01_Peach_Syrup_SKU_05_Shopee_2_Single_SKU.jpg (measured); Description/…06_08_SHORT___06_08__01.png (bar at bottom)",
+   "svg": "assets/og__element__spec_ecom_label_bar.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "event_banner_kit",
+   "name": "Bộ banner sự kiện ra mắt BBIA (dùng chung dòng khác)",
+   "type": "card",
+   "asset": "assets/og__element__spec_event_banner_kit.webp",
+   "desc": "Bố cục sự kiện dùng chung của BBIA trên các banner ra mắt Apple Edition / Lucky Shine: tab bo tròn 'MỞ BÁN CHÍNH THỨC' ở giữa phía trên; huy hiệu oval ưu đãi; các thẻ ghi chú quà tặng màu trắng có kẹp giấy và băng dính hồng đặt nghiêng 'MUA 1 TẶNG 1'; dòng tên sản phẩm ngăn cách bằng dấu '|'; nút CTA dạng pill đỏ sẫm 'CHỐT ĐƠN NGAY' ở giữa phía dưới; khối lưu ý nhỏ ở góc dưới bên phải.",
+   "spec": "Artboard 1200×1200: chữ tab Pretendard Bold 25 px #FFFFFF; dòng sản phẩm SVN-Univers-Regular 20 px (dấu phân cách 10 px); CTA Pretendard Bold 35 px #FFFFFF; chú thích miễn trừ Pretendard SemiBold 16 px #222222; dòng 'New Collection' SFUTimesTenItalic 30 px",
+   "when": "Chỉ dùng cho banner sự kiện ra mắt / khuyến mãi — nội dung (quà tặng, ngày giờ) luôn lấy từ chủ dự án",
+   "placement": "xem refs/og__ref__event_launch_banner_shared.jpg",
+   "from": "e_Tint_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_AUG_b92b48 / BN LAUCHING_APPLE EDITION / Group 5",
+   "svg": "assets/og__element__spec_event_banner_kit.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_color_chart",
+   "name": "Bản đồ sắc độ 4 góc (OVER GLAZE)",
+   "type": "chart",
+   "asset": "assets/og__element__kit_color_chart.webp",
+   "svg": "assets/og__element__kit_color_chart.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Hệ trục 0.8 px SÁNG/TỐI/ẤM/LẠNH kèm viên màu 45° kế thừa trực tiếp từ Color Chart BBIA HQ.",
+   "spec": "Nền trắng sạch thoáng, không thừa đường kẻ.",
+   "when": "Trang so sánh màu sắc giúp khách chọn đúng sắc độ phù hợp tông da",
+   "placement": "Chính giữa ảnh 4:5 hoặc 1:1 ở lớp L2"
+  },
+  {
+   "id": "kit_shade_index_bar",
+   "name": "Thanh mã màu (OVER GLAZE)",
+   "type": "bar",
+   "asset": "assets/og__element__kit_shade_index_bar.webp",
+   "svg": "assets/og__element__kit_shade_index_bar.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thanh nhãn màu Swiss 1.2 px kèm viên swatch bóng 45° chuẩn BBIA.",
+   "spec": "Góc vuông 0 px, viền mực #231815 mảnh.",
+   "when": "Chú thích mã màu trên bài swatch môi hoặc ảnh SKU",
+   "placement": "Dưới chân ảnh ở lớp L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "desc_page",
+   "name": "Cấu trúc trang chi tiết (trang detail VN)",
+   "format": "detail_1000w",
+   "ref": "refs/og__ref__desc_0105_intro.webp",
+   "zones": [
+    {
+     "name": "01 vùng mở đầu chủ đạo (intro hero)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Hero portrait model trong khung tròn phát sáng nền hồng"
+    },
+    {
+     "name": "logo",
+     "x": 0.4556,
+     "y": 0.0208,
+     "w": 0.1222,
+     "h": 0.0292,
+     "px": [
+      492,
+      40,
+      132,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Logo BBIA trắng căn giữa trên",
+     "layer_note": "L4 đặt trên: 01 intro hero (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.1481,
+     "y": 0.7083,
+     "w": 0.7037,
+     "h": 0.0833,
+     "px": [
+      160,
+      1360,
+      760,
+      160
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Lettering Over Glaze hồng bóng 3D",
+     "layer_note": "L3 đặt trên: 01 intro hero (L0)"
+    },
+    {
+     "name": "body",
+     "x": 0.1926,
+     "y": 0.7958,
+     "w": 0.6296,
+     "h": 0.0708,
+     "px": [
+      208,
+      1528,
+      680,
+      136
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Subline Một lớp siro ngọt ngào, mô tả ngắn và 5 màu | 4.5g",
+     "layer_note": "L3 đặt trên: 01 intro hero (L0)"
+    }
+   ],
+   "rules": [
+    "Chiều rộng trang 1000 px (các file Shopee CUT JPG được cắt trực tiếp từ khung này)",
+    "Mỗi mục Point đều bắt đầu bằng nhãn băng dính",
+    "Bố cục căn giữa, lề hai bên 49–58 px ở khổ 1000 px",
+    "Các phân vùng được tính theo tỉ lệ chiều cao tổng trang 27269 px"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    855,
+    1600
+   ]
+  },
+  {
+   "id": "ecom_single_sku",
+   "name": "SKU đơn e-commerce",
+   "format": "1x1",
+   "ref": "refs/og__ref__sku_shopee_single_01.webp",
+   "zones": [
+    {
+     "name": "Cụm nhận diện cửa hàng chính hãng (+QR nền tảng bên trái)",
+     "x": 0.2,
+     "y": 0.0519,
+     "w": 0.5704,
+     "h": 0.0593,
+     "px": [
+      216,
+      56,
+      616,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "QR (Shopee/Lazada/Tiki swaps) + BBIA | OFFICIAL STORE / CHÍNH HÃNG TỪ HÀN QUỐC"
+    },
+    {
+     "name": "Sản phẩm + vệt kết cấu",
+     "x": 0.1,
+     "y": 0.1926,
+     "w": 0.3889,
+     "h": 0.6296,
+     "px": [
+      108,
+      208,
+      420,
+      680
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Thỏi son tách nền kèm vệt chất son phía sau góc trên trái"
+    },
+    {
+     "name": "Thẻ ảnh môi + Thanh nhãn",
+     "x": 0.5667,
+     "y": 0.3259,
+     "w": 0.3111,
+     "h": 0.3111,
+     "px": [
+      612,
+      352,
+      336,
+      336
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh cận cảnh môi bo góc, thanh màu theo shade kèm chữ 'NN NAME' màu trắng IN HOA"
+    }
+   ],
+   "rules": [
+    "Nền trắng hoặc rất sáng",
+    "Khối sản phẩm chiếm ≈ 42% chiều rộng / 63% chiều cao (tỷ lệ sản phẩm tối thiểu 0.7 của Shopee tính gộp chai + vệt son + thẻ)",
+    "Mã QR thay đổi theo từng nền tảng; biến thể 'Not Logo' bỏ cụm lockup; biến thể WEB chỉ hiển thị wordmark BBIA",
+    "Màu thanh nhãn = màu của từng shade"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1080,
+    1080
+   ]
+  },
+  {
+   "id": "ecom_korea_swatch",
+   "name": "Swatch Hàn Quốc (ảnh môi tràn viền)",
+   "format": "1x1",
+   "ref": "refs/og__ref__sku_korea_swatch_01.webp",
+   "zones": [
+    {
+     "name": "Ảnh macro môi",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "ảnh cận môi bóng ẩm tràn lề của một màu"
+    },
+    {
+     "name": "Khối tên màu",
+     "x": 0.5667,
+     "y": 0.8815,
+     "w": 0.3111,
+     "h": 0.0593,
+     "px": [
+      612,
+      952,
+      336,
+      64
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "'#01 PEACH SYRUP' Roboto Regular 38 + 'Cam Đào Trung Tính' Roboto Bold 30, right-aligned at x0.863",
+     "layer_note": "L3 đặt trên: macro lips (L0)"
+    },
+    {
+     "name": "Chai mini",
+     "x": 0.8778,
+     "y": 0.7778,
+     "w": 0.0778,
+     "h": 0.163,
+     "px": [
+      948,
+      840,
+      84,
+      176
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "Chai sản phẩm tách nền (Nukki) nhỏ bên phải tên",
+     "layer_note": "L2 đặt trên: macro lips (L0)"
+    }
+   ],
+   "rules": [
+    "Không đặt lockup trên thẻ này",
+    "Lề phải 6%"
+   ],
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ]
+   },
+   "ref_size": [
+    1080,
+    1080
+   ]
+  },
+  {
+   "id": "colour_chart_unit",
+   "name": "Cụm bảng màu",
+   "format": "detail_1000w",
+   "ref": "refs/og__ref__desc_0105_colour_chart.webp",
+   "zones": [
+    {
+     "name": "tên",
+     "x": 0.0667,
+     "y": 0.0611,
+     "w": 0.2889,
+     "h": 0.0389,
+     "px": [
+      72,
+      88,
+      312,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mã và tên màu (vd. 01 Peach Syrup)"
+    },
+    {
+     "name": "các nhãn pill",
+     "x": 0.5667,
+     "y": 0.0889,
+     "w": 0.2852,
+     "h": 0.0389,
+     "px": [
+      612,
+      128,
+      308,
+      56
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "Các pill tông màu (Trung tính / Tông ấm / Tông lạnh)",
+     "layer_note": "L4 đặt trên: description (L3)"
+    },
+    {
+     "name": "mô tả",
+     "x": 0.0667,
+     "y": 0.1056,
+     "w": 0.8111,
+     "h": 0.0667,
+     "px": [
+      72,
+      152,
+      876,
+      96
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Mô tả sắc độ và độ tôn da"
+    },
+    {
+     "name": "ảnh môi",
+     "x": 0.0444,
+     "y": 0.1778,
+     "w": 0.6,
+     "h": 0.2611,
+     "px": [
+      48,
+      256,
+      648,
+      376
+     ],
+     "grid_cols": "col 1–8",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Ảnh cận cảnh môi thoa son bóng"
+    },
+    {
+     "name": "Khung chất liệu",
+     "x": 0.6444,
+     "y": 0.1778,
+     "w": 0.2556,
+     "h": 0.2611,
+     "px": [
+      696,
+      256,
+      276,
+      376
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "Mảng vệt chất son bóng bên phải"
+    }
+   ],
+   "rules": [
+    "Mỗi cụm (unit) cao khoảng 555 px ở khổ 1000 px, lặp lại theo từng màu",
+    "Giá trị y và h được tính theo tỉ lệ phần của một cụm (unit)"
+   ],
+   "target_format": "detail_1000w",
+   "grid": {
+    "id": "3x4",
+    "canvas": [
+     1080,
+     1440
+    ],
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "baseline": 8,
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1392
+    ]
+   },
+   "ref_size": [
+    1000,
+    1300
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Nukki chỉ riêng thân chai (chai thủy tinh vuông trong suốt, nắp bạc, chữ BBIA trắng ở đáy), đặt thẳng đứng chính diện; ghép cùng vệt chất son Nukki tương ứng ở phía sau hoặc góc trên phải; tuyệt đối không đổi màu dung dịch",
+  "model": "Ảnh cận môi ẩm mượt, không dùng ảnh toàn mặt ở các trang chính; môi bóng lộ vệt sáng rõ nét",
+  "background": "Nền hồng kẹo phẳng (#FFCFDD, #F29EB5, #FEE3EA, #FFF6F7) hoặc nền trắng cho bảng biểu/e-commerce",
+  "light": "Ánh sáng studio đánh thẳng dịu nhẹ, một vệt sáng cong nổi bật trên lớp son bóng",
+  "props": "Không có ở các trang chính (parfait/syrup chỉ dùng chơi chữ trong nội dung text)"
+ },
+ "copy_voice": "VN ngắn, ngọt, ẩn dụ đường/siro ('Lớp phủ đường', 'Một lớp siro ngọt ngào'); giữ nguyên EN cho tên line và tên shade ('Over Glaze', '01 Peach Syrup'); hashtag trộn EN+VN không dấu cách ('#GLAZEcăng mọng'); headline lợi ích viết CAPS.",
+ "do": [
+  "Dùng các PNG lettering cho 'Over Glaze'",
+  "Viết tên shade theo đúng định dạng mã 2 chữ số + tên syrup tiếng Anh chuẩn catalog",
+  "Ghép mỗi lọ sản phẩm với vệt texture tương ứng của chính nó.",
+  "Mở đầu mỗi khối công dụng bằng nhãn băng dính màu hồng (pink tape).",
+  "Khổ 9:16: giữ chữ và chi tiết chính trong content box, nhưng để nền, vệt texture và bóng đổ phủ kín toàn khung (không để dải trống dưới box).",
+  "Dùng SVN-Univers (không dùng Univers LT Std) cho mọi chữ tiếng Việt dùng bộ Univers — tránh lỗi rơi về font Myriad như bản gốc"
+ ],
+ "dont": [
+  "Không bao giờ gõ chữ 'Over Glaze' bằng font Be Vietnam Pro hay bất kỳ font sans-serif nào",
+  "Không bao giờ dịch tên màu (shade)",
+  "Không tự bịa/thêm claim ngoài nguồn HQ (claim có sẵn trong thiết kế HQ gốc được phép dùng và dịch sang tiếng Việt theo quyết định B3).",
+  "Không dùng huy hiệu eve VEGAN hoặc huy hiệu BEST khi chưa được chủ dự án duyệt",
+  "Không hiển thị hình ảnh 12 Apple Syrup: không có file nguồn"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/og__ref__desc_0105_intro.webp",
+   "shows": "Hero chính: vòng thủy tinh, logo BBIA, tiêu đề hiệu ứng bóng và phụ đề"
+  },
+  {
+   "file": "refs/og__ref__desc_0105_parfait.webp",
+   "shows": "Mục tiêu đề nền hồng đất phẳng kèm hashtag"
+  },
+  {
+   "file": "refs/og__ref__desc_0105_lineup.webp",
+   "shows": "Line-up các chai sản phẩm kèm nhãn màu và dòng thông số"
+  },
+  {
+   "file": "refs/og__ref__desc_0105_makeup_look.webp",
+   "shows": "'Glaze for everyone', số thứ tự Look, nhãn màu cạnh ảnh"
+  },
+  {
+   "file": "refs/og__ref__desc_0105_makeup_box.webp",
+   "shows": "Khung công thức trang điểm có dải chuyển sắc và chấm đánh số"
+  },
+  {
+   "file": "refs/og__ref__desc_0105_point_label.webp",
+   "shows": "nhãn băng dính + headline công dụng"
+  },
+  {
+   "file": "refs/og__ref__desc_0105_swatch_arm.webp",
+   "shows": "Swatch trên tay kèm đánh số Chaviera"
+  },
+  {
+   "file": "refs/og__ref__desc_0105_colour_chart.webp",
+   "shows": "Cụm bảng màu kèm các pill phân loại undertone"
+  },
+  {
+   "file": "refs/og__ref__desc_0105_notice_ending.webp",
+   "shows": "Lưu ý, phần kết và chân trang bản quyền"
+  },
+  {
+   "file": "refs/og__ref__sku_shopee_single_01.webp",
+   "shows": "Bố cục SKU lẻ Shopee kèm thanh nhãn"
+  },
+  {
+   "file": "refs/og__ref__sku_lazada_single_01.webp",
+   "shows": "Biến thể Lazada (thay mã QR)"
+  },
+  {
+   "file": "refs/og__ref__sku_tiktok_single_01.webp",
+   "shows": "Biến thể TikTok"
+  },
+  {
+   "file": "refs/og__ref__sku_web_not_logo_01.webp",
+   "shows": "Biến thể không dùng logo"
+  },
+  {
+   "file": "refs/og__ref__sku_shopee_group.webp",
+   "shows": "Ảnh nhóm SKU: các chai xếp hàng ngang kèm dấu 'eve VEGAN'"
+  },
+  {
+   "file": "refs/og__ref__sku_korea_swatch_01.webp",
+   "shows": "Thẻ swatch bản Hàn"
+  },
+  {
+   "file": "refs/og__ref__event_launch_banner_shared.webp",
+   "shows": "Bộ banner sự kiện BBIA dùng chung (banner Apple Edition — bộ sưu tập của đầu mối khác)"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lettering over_glaze_pink_glossy",
+    "element glass_ring_frame",
+    "element tape_label",
+    "element undertone_pill",
+    "product 01 + texture",
+    "brand logo white"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering over_glaze_flat_rose",
+    "lettering lop_phu_duong_script",
+    "products 01–05",
+    "element tape_label"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "Univers check: the Over Glaze files use UniversLTStd / UniversLTStd-Ex (no Vietnamese); Photoshop fills ỏ ượ đợ ộ ầ with MyriadPro-Regular inside the same line. SVN-Univers appears only in the BBIA event banner (b92b48). Confirm SVN-Univers / SVN-Univers Extended as the official VN replacement.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Original fonts Chaviera, ChavieraPro, VLMichelia, DiamondBridgeDEMO, 1FTVChristmasElegant, Pretendard are not in the kit; substitutes chosen by shape (DFVN Berfilem, DFVN Menata, DFVN Indulge Script, Be Vietnam Pro) — owner to approve.",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_OTHER",
+   "question": "The pink glossy title PNG is rendered without the bevel/inner shadow (tool limit); the true look is the paler _onbg crop. A Photoshop export of layer TITLE would be the clean master.",
+   "decision": "Phương án mặc định: Áp dụng quy chuẩn chung trong BRAND.md, catalog TSV và file thiết kế HQ mới nhất của unit.",
+   "source": "BRAND.md + Catalog TSV"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "12 Apple Syrup is in the core catalog but has no Nukki, SKU or Description file on the SSD.",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Nukki cut-outs are low resolution (bottle 202×558, texture 324×493). Higher-res bottles exist only as PSD smart objects (exports 013–017) — may they be used as product assets?",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Nukki texture PNGs have a dark fringe at the tail on dark backgrounds; use on light backgrounds or ask for cleaner files.",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "BLOCKER_Q03",
+   "question": "Lazada image rules are still unknown (FORMATS.json).",
+   "decision": "Gom vào câu chặn việc [Q03] trình chủ duyệt (mặc định: áp dụng quy tắc ảnh chính 1:1 của Shopee cho Lazada).",
+   "source": "BLOCKER Q03"
+  },
+  {
+   "topic": "B4_VECTOR",
+   "question": "Tone-pill colours were sampled from the flattened preview (not read from shape fills).",
+   "decision": "Đóng theo quyết định chủ B4: Đã kiểm nguồn AI/PSD/PSB trên SSD SYNDICATION; bản có vector gốc xuất SVG trực tiếp, bản chỉ có pixel đã vector hoá sang SVG (ghi rõ 'vectorized_from_png') kèm WebP alpha trong kit v4.",
+   "source": "OPEN_ANSWERS_lead.md §B4"
+  }
+ ],
+ "graphic_system": {
+  "dna": "BBIA Modern Swiss-Korean (BBIA Over Glaze): ưu tiên kho element HQ gốc kết hợp hệ UI tối giản chuẩn detail page Hàn (dải Salmon + tab chéo 45°, thanh mã màu 0 px, thanh trượt kính mờ, đường chấm chỉ dẫn, Color Chart viên màu 45°). Dấu ấn KV thực tế: Logotype 'Over Glaze' dùng font display serif Chaviera, chữ v cách điệu như chữ u ('Ouer Glaze'), luôn giữ nguyên một hình chữ; đổi.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (ưu tiên element HQ gốc + 1 thanh mã màu/slider kính mờ L3); giữ chữ trong x 120–888, y 288–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ ràng; ưu tiên Color Chart 0.8 px, đường chỉ dẫn chấm hoặc thanh mã màu đọc rõ trên di động.",
+   "1x1": "Ảnh chính sàn Shopee/Lazada: chừa vùng đỉnh cho lockup OFFICIAL STORE (y 54–122); chỉ thêm thanh tên màu 0 px hoặc tối đa 1 tem góc gọn sắc.",
+   "16x9": "Thumbnail YouTube: tối đa 1 thanh nhấn Brave Red / thanh ngang sắc cạnh sau tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ảnh HQ gốc của đợt màu; nền navy/đen (Never Die/Slim) chỉ cắt vệt sáng chéo mảnh.",
+   "L2 (Khung/Sơ đồ): Color Chart trục 0.8 px kèm viên màu 45°, sơ đồ ô phấn 0.8 px, khung cửa sổ pastel 1.2 px (chỉ cho dòng UI) — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): thanh tên màu 0 px, thanh trượt kính mờ, đường chỉ dẫn chấm 1.1 px, tem NEW/BEST gọn sắc — cách chữ & sản phẩm ≥ 12–16 px."
+  ],
+  "surface_pairing": "Trên nền sáng hoặc hồng phấn: dùng mực #231815 hoặc màu nhấn #D13F5D với nét mảnh 1–1.2 px để đạt độ tương phản ≥ 4.5:1. Trên nền tối (Black/Respect/Never Die/Slim): đảo chữ, đường chỉ dẫn và vạch khung sang trắng #FFFFFF.",
+  "recommended_combos": [
+   "Story 9:16 (BBIA Over Glaze): ảnh chủ đạo + element HQ gốc + 1 thanh mã màu (hoặc slider kính mờ) ở L3.",
+   "Feed 4:5 (BBIA Over Glaze): Color Chart 4 góc (hoặc đường chỉ dẫn Design Point) sạch nét chuẩn detail page BBIA Hàn.",
+   "Ảnh sàn 1:1 (BBIA Over Glaze): Lockup OFFICIAL STORE ở đỉnh + sản phẩm + thanh tên màu 0 px (chỉ gắn BEST/VEGAN khi đúng catalog TSV)."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart thô (sticker răng cưa siêu thị, viền dày ≥ 3 px, giọt nước/nhỏ giọt hoạt hình) không có trong KV gốc.",
+   "KHÔNG trộn motif giữa các dòng sản phẩm khác nhau (vd. không gắn tim nét đứt Hearting lên Never Die, Eau hay Black Edition).",
+   "KHÔNG tự gắn badge BEST hoặc VEGAN nếu mã sản phẩm không được xác nhận trong catalog TSV / HQ.",
+   "KHÔNG để nhãn/element che mặt mẫu, đầu sản phẩm hoặc đè lên lockup OFFICIAL STORE."
+  ]
+ }
+}

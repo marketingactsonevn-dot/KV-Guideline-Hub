@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 88" width="640" height="88"><defs><linearGradient id="bmn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#AD7268"/><stop offset="100%" stop-color="#DBC1BD"/></linearGradient></defs>
+    <rect x="16" y="18" width="608" height="52" rx="0" fill="url(#bmn)"/>
+    <text x="42" y="51" font-family="'SVN-Univers Extended', 'Be Vietnam Pro', sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" letter-spacing="2.5">SHADE 01</text>
+    <text x="598" y="50" text-anchor="end" font-family="'Constantia', Georgia, serif" font-style="italic" font-size="15.5" fill="#FFFFFF" fill-opacity="0.90" letter-spacing="1">ed choco</text>
+    </svg>

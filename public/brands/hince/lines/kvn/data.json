@@ -1,0 +1,1037 @@
+{
+ "schema": "kv-v2",
+ "brand": "hince",
+ "kind": "line",
+ "id": "kvn",
+ "name": "hince Kingsberry Vita Night Cream",
+ "product_type": "Kem dưỡng đêm (50ml)",
+ "catalog": "hince/hince_kingsberry_vita_night_cream",
+ "use_when": "Thiết kế cho kem dưỡng đêm hince Kingsberry Vita Night Cream: feed, story, banner, trang mô tả. Cùng bộ Kingsberry với Vita Barrier Nourishing Lip Oil (vbo) và Gua Sha (trang 08 'BỘ SẢN PHẨM KINGSBERRY').",
+ "aliases": [
+  "Kingsberry Vita Night Cream",
+  "Kingsberry Vita",
+  "Kingsberry Night Cream",
+  "Kingsberry Cream",
+  "kvn",
+  "kem dưỡng đêm hince",
+  "kem đêm Kingsberry",
+  "킹스베리 비타 나이트 크림",
+  "Berry Glass Skin",
+  "#BerryGlassSkin"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "",
+   "name": "",
+   "hex": "#F8B4CD",
+   "hex_from": "research/hince/hince_kingsberry_vita_night_cream/facts.json (catalog, single SKU)"
+  }
+ ],
+ "shades_note": "Single SKU: catalog code and name are empty. The cream-beads texture PNG comes from the vbo Nukki folder on the SSD (misfiled there).",
+ "story": "Kingsberry Vita Night Cream là kem dưỡng đêm với Kingsberry Vita™ và hạt Vita Beads, hướng tới hiệu ứng Berry Glass Skin. Trang mô tả VN (PSB 8 artboard 2000 px) mở bằng chữ KINGSBERRY / VITA hồng #F3436E rất lớn trên nền trắng, hũ kem hồng có quả dâu cắt đôi đặt trên nắp, rồi tên 'KEM DƯỠNG BAN ĐÊM / KINGSBERRY VITA' caps hồng và dòng spec xám. Các phần sau: bong bóng câu hỏi trắng có bóng đổ, thanh hồng chữ trắng, #BerryGlassSkin, nhãn thành phần hồng / vàng, pill POINT hồng, trang 'Khác biệt ở đâu?', cách dùng và Q&A.",
+ "mood_keywords": [
+  "hồng dâu",
+  "dưỡng ban đêm",
+  "Làn da căng bóng tựa gương",
+  "Trắng tinh gọn",
+  "căng mọng",
+  "sans-serif đậm"
+ ],
+ "signature": [
+  "Chữ KINGSBERRY xếp trên chữ VITA cỡ lớn hơn nhiều, kiểu sans hình học nét dày phẳng màu #F3436E trên nền trắng — luôn dùng file PNG lettering.",
+  "Ảnh sản phẩm chủ lực là hũ hồng có nửa quả dâu tây đặt trên nắp",
+  "Tên sản phẩm viết hoa màu #F3436E (KEM DƯỠNG BAN ĐÊM / KINGSBERRY VITA) đặt trên dòng thông số xám đậm phân tách bằng ' | '",
+  "Bong bóng thoại trắng bo tròn đổ bóng nhẹ liệt kê các vấn đề da, nối tiếp bằng thanh ngang full-width #F3426E chữ trắng đậm.",
+  "Pill phẳng màu #F3436E ghi 'POINT n' cùng các thanh nhãn thành phần màu hồng và vàng #FFB525 chữ trắng.",
+  "Nền chuyển sắc từ trắng sang hồng nhạt (#FCF0F2 -> #FFD8E1) kết hợp hình ảnh dâu tây và kem hồng."
+ ],
+ "sources": [
+  {
+   "file": "research/_psd/hince/hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b",
+   "what": "Description VN PSB 19555x15080, artboards 01-08 (2000 wide): hero lockup, concern bubbles + bar, ingredients, difference, POINT 1-4, how to use, Q&A, lineup page 08; 196 texts, 160 exports"
+  },
+  {
+   "file": "research/_psd/hince/ht_Cream_Description_VIE_Short_VN_A_nh_Chi_nh_800x800_Kingsberry_Cream_75cc5c",
+   "what": "VN Short 01-08 (800x800): main-image set, key pink #F3436E, title 45 px, same bar and POINT pill system"
+  },
+  {
+   "file": "research/_psd/hince/hince_Kingsberry_Vita_Night_Cream_Description_VIE_06a2f8",
+   "what": "Description VIE PDF render (no text data)"
+  },
+  {
+   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Vita Barrier Nourishing Lip Oil/Nukki",
+   "what": "cream-beads texture PNG (misfiled under vbo)"
+  },
+  {
+   "file": "research/hince/hince_kingsberry_vita_night_cream/desc__core__v1_1.jpg",
+   "what": "overview of the long page"
+  }
+ ],
+ "palette": [
+  {
+   "role": "tiêu đề màu hồng",
+   "hex": "#F3436E",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / title, KINGSBERRY, Khác biệt ở đâu?, CÁCH SỬ DỤNG text colour",
+   "use": "Tiêu đề, lockup, hashtag, ký hiệu Q."
+  },
+  {
+   "role": "Hình khối hồng",
+   "hex": "#F3426E",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 사각형 525 / 543 / 508 fills",
+   "use": "Thanh ngang, nhãn viên thuốc POINT và nhãn thành phần"
+  },
+  {
+   "role": "Xám thông số",
+   "hex": "#313131",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / spec line 50ml | ...",
+   "use": "Đường kẻ thông số"
+  },
+  {
+   "role": "chữ",
+   "hex": "#323232",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / bubble text + lead question",
+   "use": "Chữ nội dung trên nền trắng / hồng nhạt"
+  },
+  {
+   "role": "chữ nội dung màu tối",
+   "hex": "#2D2D2D",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / Akkurat 170 body",
+   "use": "Chữ nội dung cỡ lớn"
+  },
+  {
+   "role": "Nhãn vàng",
+   "hex": "#FFB525",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 02 / Dẫn xuất Vita-C label",
+   "use": "Nhãn thành phần thứ hai"
+  },
+  {
+   "role": "Xanh lá tip",
+   "hex": "#52C300",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 07 / Gợi ý cho",
+   "use": "Chỉ dùng cho nhãn mở đầu (kicker) mẹo nhỏ"
+  },
+  {
+   "role": "Mẫu màu sản phẩm",
+   "hex": "#F8B4CD",
+   "from": "facts.json (catalog hex)",
+   "use": "Điểm nhấn màu kem"
+  },
+  {
+   "role": "Nền hồng nhạt",
+   "hex": "#FCF0F2",
+   "from": "refs/kvn__ref__concern_bubbles_bars.jpg pixel y 0",
+   "use": "Đỉnh nền section"
+  },
+  {
+   "role": "Nền hồng",
+   "hex": "#FFD8E1",
+   "from": "refs/kvn__ref__concern_bubbles_bars.jpg pixel y 1000 (left)",
+   "use": "Giữa nền section"
+  },
+  {
+   "role": "Nền chuyển mờ",
+   "hex": "#FDE8ED",
+   "from": "refs/kvn__ref__concern_bubbles_bars.jpg pixel y 1400",
+   "use": "Đáy nền section"
+  },
+  {
+   "role": "Vùng dưới hero",
+   "hex": "#F5F6FB",
+   "from": "refs/kvn__ref__hero_lockup.jpg pixel (8,1000)",
+   "use": "Nền trắng lạnh dưới hũ"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Hồng nhạt KVN",
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#FCF0F2",
+     30
+    ],
+    [
+     "#FFD8E1",
+     75
+    ],
+    [
+     "#FDE8ED",
+     100
+    ]
+   ],
+   "angle": 180,
+   "from": "refs/kvn__ref__hero_lockup.jpg (white top) + refs/kvn__ref__concern_bubbles_bars.jpg pixels y 0 / 1000 / 1400"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Cụm chữ lockup (PNG)",
+   "font_original": "vector smart object '킹스베리 볼드 핑크_191C'",
+   "font_kit": "PNG only",
+   "font_kit_file": "",
+   "vi_ok": true,
+   "size_px_at_1080": 300,
+   "tracking": 0,
+   "leading": 0.9,
+   "case": "upper",
+   "color": "#F3436E",
+   "effects": "none",
+   "sample": "KINGSBERRY / VITA",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 01 / 그룹 68 / 191C [178,359,1823,1107]"
+  },
+  {
+   "role": "Tên sản phẩm",
+   "font_original": "SVN-ProductSansBold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 86.4,
+   "tracking": 0,
+   "leading": 1.05,
+   "case": "upper",
+   "color": "#F3436E",
+   "effects": "none",
+   "sample": "KEM DƯỠNG BAN ĐÊM",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 01 title [153,3265,1847,3606] 160 px"
+  },
+  {
+   "role": "Đường kẻ thông số",
+   "font_original": "NotoSansCJKkr-DemiLight",
+   "font_kit": "Noto Sans CJK KR Regular latin-vi (+ Noto Sans Regular for ™)",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf; fonts/NotoSans-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 35.6,
+   "tracking": -35,
+   "leading": 1.2,
+   "case": "as is, ' | ' separators",
+   "color": "#313131",
+   "effects": "none",
+   "sample": "50ml  |  Kingsberry Vita™  |  Vita Beads",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 01 spec 66 px"
+  },
+  {
+   "role": "Câu hỏi mở đầu",
+   "font_original": "NotoSansCJKkr-Regular",
+   "font_kit": "Noto Sans CJK KR Regular latin-vi",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -25,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#323232",
+   "effects": "none",
+   "sample": "[CÂU HỎI MỞ ĐẦU]?",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 01 / 딱하나로 lead 100 px"
+  },
+  {
+   "role": "Chữ trong bong bóng thoại",
+   "font_original": "NotoSansCJKkr-DemiLight",
+   "font_kit": "Noto Sans CJK KR Regular latin-vi",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 45.4,
+   "tracking": -25,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#323232",
+   "effects": "centred in white bubble",
+   "sample": "[MỐI LO CỦA DA]",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 3말풍선 text 84 px"
+  },
+  {
+   "role": "Chữ trên thanh bar",
+   "font_original": "NotoSans-Bold",
+   "font_kit": "Noto Sans Bold",
+   "font_kit_file": "fonts/NotoSans-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 62,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#FFFFFF",
+   "effects": "on #F3426E bar",
+   "sample": "Hiệu ứng Berry Glass Skin",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 사각형 525 text 114.9 px"
+  },
+  {
+   "role": "Hashtag",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 108,
+   "tracking": -10,
+   "leading": 1.1,
+   "case": "camel",
+   "color": "#F3436E",
+   "effects": "none",
+   "sample": "#BerryGlassSkin",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 01 #BerryGlassSkin 200 px"
+  },
+  {
+   "role": "Văn bản thân bài cỡ lớn",
+   "font_original": "Akkurat",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 91.8,
+   "tracking": -20,
+   "leading": 1.35,
+   "case": "sentence",
+   "color": "#2D2D2D",
+   "effects": "none",
+   "sample": "bí quyết da căng bóng",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 01 body 170 px"
+  },
+  {
+   "role": "Nhãn thành phần",
+   "font_original": "Akkurat-Bold / NotoSans-SemiBold",
+   "font_kit": "Be Vietnam Pro Bold; Noto Sans SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/NotoSans-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "on #F3426E or #FFB525 bar 443x76",
+   "sample": "Kingsberry Water",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 02 / 사각형 508 labels 100 px"
+  },
+  {
+   "role": "Nhãn pill POINT",
+   "font_original": "MundialNarrow-Bold",
+   "font_kit": "SVN-Gilroy Bold (narrower look lost)",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 108,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "on #F3426E rect 405x95",
+   "sample": "POINT 1",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 04 / 사각형 543 + POINT 1 200 px"
+  },
+  {
+   "role": "Tiêu đề phân mục",
+   "font_original": "SVN-ProductSansBold / NotoSansCJKkr-Bold",
+   "font_kit": "SVN-Gilroy Bold; Noto Sans CJK KR Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf; fonts/NotoSansCJKkr-Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 100,
+   "tracking": 15,
+   "leading": 1.1,
+   "case": "upper or sentence",
+   "color": "#F3436E",
+   "effects": "none",
+   "sample": "CÁCH SỬ DỤNG",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 07 CÁCH SỬ DỤNG 170 px; 03 Khác biệt ở đâu? 185 px"
+  },
+  {
+   "role": "Ký hiệu Q",
+   "font_original": "Akkurat-Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 70,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#F3436E",
+   "effects": "none",
+   "sample": "Q.",
+   "from": "hince_Kingsberry_Vita_Night_Cream_Description_VIE_VN_05d07b / 07 Q&A"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "kingsberry_vita_pink",
+   "text": "KINGSBERRY / VITA",
+   "desc": "Chữ HOA geometric đậm màu #F3436E phẳng không hiệu ứng: 'KINGSBERRY' 1 dòng phía trên, 'VITA' bên dưới cao gấp khoảng 2.8 lần, hai dòng cùng bề ngang.",
+   "asset": "assets/kvn__lettering__kingsberry_vita_pink.webp",
+   "variants": [],
+   "font_original": "Vector Smart Object",
+   "recipe": "SVN-Gilroy Bold viết hoa #F3436E, KINGSBERRY 118 px tracking 40, VITA 330 px tracking 0, căn đều bằng chiều rộng, khoảng cách 0.1 em.",
+   "ai_prompt": "",
+   "when": "Mọi hero / key visual trên nền trắng hoặc hồng nhạt",
+   "dont": [
+    "Không đặt trên thanh màu hồng hoặc trên ảnh có cùng tông hồng"
+   ],
+   "svg": "assets/kvn__lettering__kingsberry_vita_pink.svg",
+   "svg_source": "vectorized_from_png",
+   "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#F3426E), 27 KB) — kiểm lại nét trước khi in khổ lớn",
+   "ink_tone": "color"
+  }
+ ],
+ "elements": [
+  {
+   "id": "product_jar",
+   "name": "Hũ kem dưỡng ban đêm",
+   "type": "product",
+   "asset": "assets/kvn__product__jar.webp",
+   "desc": "Hũ thủy tinh màu hồng có nhãn, đổ bóng xám mềm (bên trái).",
+   "spec": "1800x1386",
+   "when": "Tất cả thiết kế",
+   "placement": "Căn giữa dưới cụm lockup",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "texture_cream_beads",
+   "name": "Kem dưỡng chứa hạt Vita Beads",
+   "type": "texture",
+   "asset": "assets/kvn__texture__cream_vita_beads.webp",
+   "desc": "Giọt kem hồng nhạt có các hạt đỏ li ti.",
+   "spec": "1024x999 PNG",
+   "when": "Điểm nhấn kết cấu / thành phần, trang trí",
+   "placement": "Bên cạnh hoặc phía dưới hũ sản phẩm",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bubble_concern",
+   "name": "Bóng thoại băn khoăn",
+   "type": "bubble",
+   "asset": "assets/kvn__element__bubble_concern_white.webp",
+   "desc": "Bong bóng thoại bo tròn màu trắng có đuôi nhỏ ở góc dưới bên trái và bóng đổ mềm (shape 522).",
+   "spec": "1553×226 ở khổ 2000 (839×122 ở khổ 1080); chữ căn giữa, xếp chồng 3 thành phần cách nhau 27 px",
+   "when": "Câu hỏi về vấn đề da",
+   "placement": "Cột căn giữa",
+   "origin": "hq_psd"
+  },
+  {
+   "id": "bar_highlight",
+   "name": "Thanh highlight hồng",
+   "type": "bar",
+   "asset": "assets/kvn__element__spec_bar_highlight.webp",
+   "desc": "Hình chữ nhật ngang toàn chiều rộng #F3426E với chữ trắng font Noto Bold (shape 525).",
+   "spec": "1865×202 @2000 (1007×109 @1080) hoặc ôm sát vừa một dòng.",
+   "when": "Phần trả lời / điểm nổi bật chính sau các bong bóng hội thoại",
+   "placement": "centred",
+   "svg": "assets/kvn__element__spec_bar_highlight.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "pill_point",
+   "name": "Nhãn pill POINT",
+   "type": "pill",
+   "asset": "assets/kvn__element__spec_pill_point.webp",
+   "desc": "Hình chữ nhật phẳng #F3426E với chữ IN HOA trắng POINT n (shape 543).",
+   "spec": "753×179 @2000 (405×95 @1080), góc vuông",
+   "when": "Các trang Point",
+   "placement": "Giữa cạnh trên",
+   "svg": "assets/kvn__element__spec_pill_point.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "label_ingredient",
+   "name": "Thanh nhãn thành phần",
+   "type": "label",
+   "asset": "assets/kvn__element__spec_label_ingredient.webp",
+   "desc": "Thanh màu hồng #F3426E (Kingsberry Water) hoặc vàng #FFB525 (Vita-C) với chữ trắng (shape 508).",
+   "spec": "822x143 @2000 (443x77 @1080)",
+   "when": "Chú thích thành phần",
+   "placement": "Bên cạnh ảnh thành phần",
+   "svg": "assets/kvn__element__spec_label_ingredient.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "circle_stat",
+   "name": "Vòng tròn thông số màu hồng",
+   "type": "badge",
+   "asset": "assets/kvn__element__spec_circle_stat.webp",
+   "desc": "Các hình tròn nhỏ màu #F3436E chứa số liệu kiểm nghiệm (dấu đầu dòng danh sách và vòng tròn thông số shape 567).",
+   "spec": "88 px @2000; số chỉ dùng dạng giữ chỗ 00.00%",
+   "when": "Chỉ dùng khi có dữ liệu kiểm nghiệm đã được phê duyệt",
+   "placement": "Dấu đầu dòng danh sách / thông số",
+   "svg": "assets/kvn__element__spec_circle_stat.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "dots_connector",
+   "name": "Đường nối nét chấm",
+   "type": "line",
+   "asset": "assets/kvn__element__spec_dots_connector.webp",
+   "desc": "Hàng dọc các chấm nhỏ tối màu đặt giữa bong bóng thoại và phần trả lời.",
+   "spec": "Chấm tròn 8 px ở khung 2000, gồm 5 chấm.",
+   "when": "Hỏi -> đáp",
+   "placement": "centre",
+   "svg": "assets/kvn__element__spec_dots_connector.svg",
+   "svg_source": "bcpp_spec_vector",
+   "origin": "bcpp_spec_vector"
+  },
+  {
+   "id": "kit_skin_ruler",
+   "name": "Thước 4 tông da tối giản (KINGSBERRY VITA )",
+   "type": "chart",
+   "asset": "assets/kvn__element__kit_skin_ruler.webp",
+   "svg": "assets/kvn__element__kit_skin_ruler.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thước đối chiếu 4 sắc độ da gọn sạch chuẩn Constantia lining-nums giúp khách chọn tông nền nhanh.",
+   "spec": "Nền trắng 96%, viền mảnh 1 px, không thừa đường kẻ.",
+   "when": "Hướng dẫn chọn tông da trên Feed, Story hoặc ảnh phụ sàn TMĐT",
+   "placement": "Nửa dưới bố cục ở lớp L3"
+  },
+  {
+   "id": "kit_frosted_3point",
+   "name": "Thẻ 3 chỉ số kính mờ (KINGSBERRY VITA )",
+   "type": "card",
+   "asset": "assets/kvn__element__kit_frosted_3point.webp",
+   "svg": "assets/kvn__element__kit_frosted_3point.svg",
+   "svg_source": "bcpp_designed_kit",
+   "origin": "bcpp_designed_kit",
+   "desc": "Thẻ nền trắng kính mờ 01 · 02 · 03 học theo chuẩn detail page hince Hàn — trình bày độ che phủ, độ ẩm, độ bám.",
+   "spec": "Bo 18 px, số Constantia mảnh, vạch ngăn 0.9 px.",
+   "when": "Chân ảnh người mẫu hoặc ảnh cận lớp nền trên da",
+   "placement": "Chân bố cục 4:5 hoặc 1:1 ở lớp L2/L3"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "hero_lockup",
+   "name": "Hero (lockup + hũ sản phẩm + tiêu đề + thông số)",
+   "format": "page 2000x3900",
+   "ref": "refs/kvn__ref__hero_lockup.webp",
+   "zones": [
+    {
+     "name": "nền (ground)",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "white"
+    },
+    {
+     "name": "cụm lockup",
+     "x": 0.0889,
+     "y": 0.0917,
+     "w": 0.8222,
+     "h": 0.1917,
+     "px": [
+      96,
+      176,
+      888,
+      368
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "lettering kingsberry_vita_pink",
+     "layer_note": "L4 đặt trên: ground (L0)"
+    },
+    {
+     "name": "Hình quả dâu",
+     "x": 0.2111,
+     "y": 0.3125,
+     "w": 0.6407,
+     "h": 0.2042,
+     "px": [
+      228,
+      600,
+      692,
+      392
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "ảnh chụp nửa quả dâu tây đặt trên nắp",
+     "layer_note": "L3 đặt trên: ground (L0), jar (L2)"
+    },
+    {
+     "name": "Hũ sản phẩm",
+     "x": 0.1111,
+     "y": 0.4375,
+     "w": 0.8148,
+     "h": 0.375,
+     "px": [
+      120,
+      840,
+      880,
+      720
+     ],
+     "grid_cols": "8px grid",
+     "layer": 2,
+     "layer_role": "product",
+     "content": "product_jar",
+     "layer_note": "L2 đặt trên: ground (L0)"
+    },
+    {
+     "name": "tiêu đề",
+     "x": 0.0741,
+     "y": 0.8375,
+     "w": 0.8519,
+     "h": 0.0875,
+     "px": [
+      80,
+      1608,
+      920,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tên sản phẩm",
+     "layer_note": "L3 đặt trên: ground (L0)"
+    },
+    {
+     "name": "thông số",
+     "x": 0.0519,
+     "y": 0.9458,
+     "w": 0.8963,
+     "h": 0.0208,
+     "px": [
+      56,
+      1816,
+      968,
+      40
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Đường kẻ thông số",
+     "layer_note": "L3 đặt trên: ground (L0)"
+    }
+   ],
+   "target_format": "page 2000x3900",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "baseline": 8,
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ]
+   },
+   "ref_size": [
+    821,
+    1600
+   ]
+  },
+  {
+   "id": "concern_bubbles_bar",
+   "name": "Bong bóng vấn đề -> thanh màu hồng",
+   "format": "page section 2000x4200",
+   "ref": "refs/kvn__ref__concern_bubbles_bars.webp",
+   "zones": [
+    {
+     "name": "Câu hỏi mở đầu",
+     "x": 0.102,
+     "y": 0.0115,
+     "w": 0.796,
+     "h": 0.0687,
+     "px": [
+      102,
+      24,
+      796,
+      144
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Câu hỏi mở đầu"
+    },
+    {
+     "name": "Bong bóng thoại 1",
+     "x": 0.102,
+     "y": 0.1221,
+     "w": 0.78,
+     "h": 0.0534,
+     "px": [
+      102,
+      256,
+      780,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "bubble_concern"
+    },
+    {
+     "name": "Bong bóng thoại 2",
+     "x": 0.102,
+     "y": 0.187,
+     "w": 0.78,
+     "h": 0.0534,
+     "px": [
+      102,
+      392,
+      780,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "bubble_concern"
+    },
+    {
+     "name": "Bong bóng thoại 3",
+     "x": 0.102,
+     "y": 0.2557,
+     "w": 0.78,
+     "h": 0.0534,
+     "px": [
+      102,
+      536,
+      780,
+      112
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "bubble_concern"
+    },
+    {
+     "name": "các chấm tròn",
+     "x": 0.48,
+     "y": 0.3206,
+     "w": 0.032,
+     "h": 0.0611,
+     "px": [
+      480,
+      672,
+      32,
+      128
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "dots_connector"
+    },
+    {
+     "name": "thanh (bar)",
+     "x": 0.04,
+     "y": 0.5878,
+     "w": 0.92,
+     "h": 0.0458,
+     "px": [
+      40,
+      1232,
+      920,
+      96
+     ],
+     "grid_cols": "col 1–12",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "bar_highlight"
+    }
+   ],
+   "target_format": "page section 2000x4200",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2096
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2056
+    ]
+   },
+   "ref_size": [
+    762,
+    1600
+   ]
+  },
+  {
+   "id": "point_page",
+   "name": "Trang POINT (nhãn pill + đường kẻ + ảnh mẫu)",
+   "format": "page 2000x4300",
+   "ref": "refs/kvn__ref__point_page.webp",
+   "zones": [
+    {
+     "name": "Nhãn pill POINT",
+     "x": 0.312,
+     "y": 0.0297,
+     "w": 0.376,
+     "h": 0.0409,
+     "px": [
+      312,
+      64,
+      376,
+      88
+     ],
+     "grid_cols": "8px grid",
+     "layer": 4,
+     "layer_role": "overlay",
+     "content": "pill_point"
+    },
+    {
+     "name": "tiêu đề phụ",
+     "x": 0.102,
+     "y": 0.0706,
+     "w": 0.796,
+     "h": 0.0781,
+     "px": [
+      102,
+      152,
+      796,
+      168
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "câu dẫn dạng câu hỏi"
+    },
+    {
+     "name": "Đường kẻ hồng",
+     "x": 0.152,
+     "y": 0.1599,
+     "w": 0.696,
+     "h": 0.0892,
+     "px": [
+      152,
+      344,
+      696,
+      192
+     ],
+     "grid_cols": "8px grid",
+     "layer": 3,
+     "layer_role": "content",
+     "content": "Tiêu đề phân mục"
+    },
+    {
+     "name": "ảnh người mẫu",
+     "x": 0.0,
+     "y": 0.2602,
+     "w": 1.0,
+     "h": 0.7398,
+     "px": [
+      0,
+      560,
+      1000,
+      1592
+     ],
+     "grid_cols": "full bleed",
+     "layer": 0,
+     "layer_role": "background",
+     "content": "Ảnh cận cảnh model"
+    },
+    {
+     "name": "các thanh kết quả",
+     "x": 0.0,
+     "y": 0.6989,
+     "w": 0.352,
+     "h": 0.2528,
+     "px": [
+      0,
+      1504,
+      352,
+      544
+     ],
+     "grid_cols": "8px grid",
+     "layer": 1,
+     "layer_role": "visual",
+     "content": "circle_stat / thanh số liệu 00.00%",
+     "layer_note": "L1 đặt trên: model photo (L0)"
+    }
+   ],
+   "target_format": "page 2000x4300",
+   "grid": {
+    "id": "detail",
+    "canvas": [
+     1000,
+     2152
+    ],
+    "columns": 12,
+    "col_width": 62,
+    "gutter": 16,
+    "margin": {
+     "top": 40,
+     "right": 40,
+     "bottom": 40,
+     "left": 40
+    },
+    "baseline": 8,
+    "safe_zone": [
+     40,
+     40,
+     960,
+     2112
+    ]
+   },
+   "ref_size": [
+    744,
+    1600
+   ]
+  }
+ ],
+ "imagery": {
+  "product": "Hũ hồng, thường đặt nửa quả dâu tây trên nắp; hũ mở nắp lộ chất kem hồng",
+  "model": "Người mẫu châu Á, làn da căng bóng ngậm nước, tay đặt nhẹ lên má",
+  "background": "White to pale pink; big blurred strawberry on 'Khác biệt' page",
+  "light": "Sáng, trong trẻo, bóng mượt",
+  "props": "Dâu tây, lớp kem bông đính hạt đỏ, thanh lăn/miếng cạo Gua Sha (trang lineup)"
+ },
+ "copy_voice": "Câu hỏi về nỗi lo của da trong bong bóng, rồi trả lời bằng thanh hồng. Từ khoá: căng bóng sáng mịn, Berry Glass Skin, Kingsberry Vita™, Vita Beads. Claim chỉ từ APPROVED CLAIMS; số liệu kiểm nghiệm (72%, +23.98%...) để 00.00%; không ghi 'Không gây kích ứng', 'thuần chay', 'chăm sóc nếp nhăn' trong mẫu khi chưa được duyệt.",
+ "do": [
+  "Dùng cụm lockup PNG màu hồng trên nền trắng / hồng nhạt",
+  "Giữ toàn bộ điểm nhấn bằng màu #F3436E / #F3426E; chỉ dùng màu vàng #FFB525 cho nhãn thành phần thứ hai.",
+  "Bong bóng thoại đặt trước thanh bar: câu hỏi trước, câu trả lời sau.",
+  "Viết đúng Kingsberry Vita™ kèm ký hiệu ™"
+ ],
+ "dont": [
+  "Reuse source numbers (72%, 100%, +23.98%, -26.80%) or 'kiểm nghiệm' lines",
+  "Write 'Không gây kích ứng'",
+  "Không đặt cụm lockup lên thanh màu hồng",
+  "Dùng màu san hô #FD5C6C của vbo tại đây"
+ ],
+ "open": [],
+ "refs": [
+  {
+   "file": "refs/kvn__ref__hero_lockup.webp",
+   "shows": "Hero: cụm chữ 'KINGSBERRY VITA', hũ sản phẩm kèm dâu tây, tiêu đề và thông số"
+  },
+  {
+   "file": "refs/kvn__ref__concern_bubbles_bars.webp",
+   "shows": "Bong bóng nêu vấn đề da, chấm tròn, thanh hồng và hashtag #BerryGlassSkin"
+  },
+  {
+   "file": "refs/kvn__ref__texture_ingredients.webp",
+   "shows": "nhãn kết cấu và thành phần"
+  },
+  {
+   "file": "refs/kvn__ref__difference_points.webp",
+   "shows": "Khác biệt ở đâu? with POINT 1-4 cards"
+  },
+  {
+   "file": "refs/kvn__ref__point_page.webp",
+   "shows": "Trang POINT 1: nhãn viên nang, đường kẻ hồng, ảnh người mẫu và các thanh kết quả"
+  },
+  {
+   "file": "refs/kvn__ref__overview.webp",
+   "shows": "tổng quan toàn bộ trang dài"
+  }
+ ],
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "layout hero_lockup",
+    "lettering kingsberry_vita_pink",
+    "element product_jar",
+    "element texture_cream_beads",
+    "element bar_highlight",
+    "type product title",
+    "type spec line",
+    "gradient kvn pale pink"
+   ]
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lettering kingsberry_vita_pink",
+    "element product_jar",
+    "element bar_highlight",
+    "element texture_cream_beads",
+    "type spec line"
+   ]
+  }
+ ],
+ "resolved_decisions": [
+  {
+   "topic": "B1_FONT",
+   "question": "MundialNarrow (KINGSBERRY / POINT) and SVN-ProductSans not in kit - Gilroy Bold stand-in; can the fonts be provided?",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "B1_FONT",
+   "question": "Akkurat has no Vietnamese - Be Vietnam Pro used for hashtag and body",
+   "decision": "Đóng theo quyết định chủ B1: Duyệt bộ font thay thế tiếng Việt hiện có trong kit (Constantia v5.93, Noto Sans, Be Vietnam Pro, SVN-Univers, SVN-Gilroy, FC DK Cool Crayon, DFVN Pecita…); thiếu ký tự đặc biệt (₫, →) thì viết 'đ' hoặc vẽ hình.",
+   "source": "OPEN_ANSWERS_lead.md §B1"
+  },
+  {
+   "topic": "DEFAULT_ASSET",
+   "question": "Strawberry-on-lid hero photo is not shipped (jar cut-out only) - is there a cut-out of the jar with strawberry?",
+   "decision": "Phương án mặc định: Dùng asset chính thức hiện có của dòng/collection trong kit; với SKU hoặc góc chụp còn thiếu trên SSD, cho phép tạo bằng ảnh BCPP chụp hoặc AI theo quyết định B5 (giữ đúng màu shade trong bảng màu và tránh hình thương hiệu khác như EDIT.B).",
+   "source": "B5 + Tài liệu HQ hiện có"
+  },
+  {
+   "topic": "A_B7_CATALOG",
+   "question": "Decided 25/11 (lead): no Kingsberry collection in the TSV, so none is created; note only: kvn page 08 'BỘ SẢN PHẨM KINGSBERRY' groups the cream, Gua Sha and vbo lip oil",
+   "decision": "Đóng theo mục A & quyết định chủ B7: Lấy catalog TSV (HINCE_PRODUCT_INFO.tsv / BBIA_PRODUCT_INFO.tsv) làm chuẩn duy nhất — ẩn mọi màu không có trong TSV, dùng đúng tên dòng/màu/collection theo TSV; khi mã màu trùng giữa nhiều dòng luôn viết kèm tên dòng.",
+   "source": "OPEN_ANSWERS_lead.md §A & §B7 + Catalog TSV"
+  },
+  {
+   "topic": "B3_CLAIM",
+   "question": "Decided 25/11 (lead): 'Làm sáng & chăm sóc nếp nhăn' and 'Thuần chay và dịu nhẹ' in the source spec line are claims - kept out of templates",
+   "decision": "Đóng theo quyết định chủ B3: Được dùng các claim có trong thiết kế HQ gốc (BEST, Vegan, SPF, 48h, % test, hashtag…), dịch sát sang tiếng Việt và đối chiếu cột APPROVED CLAIMS / DO NOT SAY trong catalog TSV; không tự thêm claim ngoài nguồn HQ.",
+   "source": "OPEN_ANSWERS_lead.md §B3 + Catalog TSV"
+  }
+ ],
+ "graphic_system": {
+  "dna": "Seoul Minimal Mood-Narrative (hince Kingsberry Vita Night Cream): ưu tiên ảnh và chất liệu thật từ HQ; đồ họa bổ trợ chỉ dùng nét mảnh 1 px, thẻ kính mờ 01·02·03, pill bóng nhẹ/kính mảnh và hình thoi nghiêng HQ. Dấu ấn KV thực tế: Chữ KINGSBERRY đặt trên chữ VITA cỡ lớn hơn hẳn bằng font geometric đậm màu #F3436E dạng phẳng trên nền trắng — luôn dùng file PNG lettering.",
+  "density": {
+   "9x16": "Tối đa 1–2 element (ưu tiên element HQ gốc + tối đa 1 nhãn màu hoặc thẻ kính mờ L3); ảnh chiếm ≥ 60% khung.",
+   "4x5": "Tối đa 2 element (1 khung/thẻ kính mờ 01·02·03 + 1 nhãn màu/đường chỉ dẫn chấm); giữ tối thiểu 40% khoảng thở.",
+   "1x1": "Ảnh sàn TMĐT: tối đa 1 nhãn màu/con dấu mảnh + logo chuẩn; KHÔNG thêm sticker che sản phẩm.",
+   "16x9": "Thumbnail YouTube: chỉ dùng chữ sạch + nền ảnh gọn, tối đa 1 vầng sáng/thanh mảnh hỗ trợ tương phản chữ."
+  },
+  "layer_rules": [
+   "L1 (Nền/Chất liệu thật): ưu tiên texture/smear/ánh sáng HQ cắt gốc; nếu dùng quầng sáng vector luôn giữ opacity ≤ 35%.",
+   "L2 (Khung/Thẻ kính): thẻ kính mờ 01·02·03, khung polaroid nghiêng (Rose Presso), khung xếp lớp 1 px hoặc sơ đồ ô phấn 0.8 px — bám lưới cột 8 px.",
+   "L3/L4 (Nhãn/Chỉ dẫn): nhãn mã màu kính mảnh Constantia lining-nums, pill 3D bóng (Raw Glow/Rose Presso), đường chấm chỉ dẫn — cách chữ & sản phẩm ≥ 16 px."
+  ],
+  "surface_pairing": "Trên nền sáng: dùng nét mảnh 1 px màu nhấn #52C300 hoặc #A36D6A ở độ mờ 40–90%. Trên ảnh/nền tối: đảo chữ, hình thoi HQ và nét khung sang trắng #FFFFFF (opacity 80–95%) để đạt tương phản ≥ 4.5:1.",
+  "recommended_combos": [
+   "Story 9:16 (hince Kingsberry Vita Night Cream): ảnh chủ đạo + element HQ gốc của unit + tối đa 1 nhãn mã màu kính mảnh ở L3.",
+   "Feed 4:5 (hince Kingsberry Vita Night Cream): thẻ kính mờ 01·02·03 (hoặc đường chỉ dẫn chấm / sơ đồ ô phấn) bám lưới 12 cột.",
+   "Ảnh chính 1:1 (hince Kingsberry Vita Night Cream): sản phẩm cắt nền sắc nét + logo chuẩn + tối đa 1 nhãn màu mảnh trong safe zone."
+  ],
+  "forbidden": [
+   "KHÔNG tự vẽ minh họa clipart/vector thô (hoa lá nét cứng, giọt nước hoạt hình, sticker răng cưa) làm mất chất tinh tế kiểu Hàn của hince.",
+   "KHÔNG mượn element chiến dịch của collection khác (vd. tem thư/vỏ ốc Chill Voyage không gắn lên Blue Dive hay Raw Glow thường).",
+   "KHÔNG đặt quá 2 element trang trí trong cùng một khung làm mất khoảng thở đặc trưng của hince.",
+   "KHÔNG kéo méo tỉ lệ hình thoi nghiêng HQ hoặc đặt element đè lên chữ / khuôn mặt người mẫu."
+  ]
+ }
+}
