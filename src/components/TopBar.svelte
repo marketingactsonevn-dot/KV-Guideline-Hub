@@ -469,7 +469,18 @@
               <div class="cmd-group-lbl">// {BRANDS[brand].name} · {i18n.t('sr_also')}</div>
               {#each res.also_close as u, ui (u.id)}
                 <a class="cmd-item" class:is-sel={cmdSel === baseIdx + 1 + ui} href={unitUrl(brand, u.id)} onclick={closeCmd}>
-                  <span>{u.name}</span>
+                  <span style="display:inline-flex;align-items:center;gap:8px;min-width:0;">
+                    {#if u.kind === 'line'}
+                      <span class="sb-icon sb-icon-sm" aria-hidden="true">
+                        <img src={`${bp}icons/${brand}/${u.id}.webp`} alt="" loading="lazy" decoding="async" />
+                      </span>
+                    {:else if u.preview}
+                      <span class="sb-icon sb-icon-sm is-cover" aria-hidden="true">
+                        <img src={dataUrl(brand, u.preview)} alt="" loading="lazy" decoding="async" />
+                      </span>
+                    {/if}
+                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">{u.name}</span>
+                  </span>
                   <span class="badge">{u.kind === 'collection' ? i18n.t('kind_collection') : i18n.t('kind_line')}</span>
                 </a>
               {/each}

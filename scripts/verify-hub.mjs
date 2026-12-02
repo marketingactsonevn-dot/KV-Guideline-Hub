@@ -206,11 +206,19 @@ if (pageErrors.length) console.error('  Page errors:', pageErrors.slice(0, 8));
 if (httpErrors.length) console.error('  HTTP errors:', httpErrors.slice(0, 8));
 if (brokenImgs.length) console.error('  Broken imgs:', brokenImgs.slice(0, 8));
 
-// Exhaustive disk check of ALL lettering/element/layout asset paths in dist/brands/
+// Exhaustive disk check of ALL lettering/element/layout/mini-nukki icon asset paths in dist/
 let missingAssets = [];
+let nukkiIconCount = 0;
 for (const slug of ['hince', 'bbia']) {
   const bdir = path.join(DIST_DIR, 'brands', slug);
   const idx = JSON.parse(fs.readFileSync(path.join(bdir, 'index.json'), 'utf8'));
+  for (const u of idx.units) {
+    if (u.kind === 'line') {
+      const iconPath = path.join(DIST_DIR, 'icons', slug, `${u.id}.webp`);
+      if (!fs.existsSync(iconPath)) missingAssets.push(`icons/${slug}/${u.id}.webp`);
+      else nukkiIconCount++;
+    }
+  }
   const units = [{ id: 'brand', data: 'brand/data.json' }, ...idx.units];
   for (const u of units) {
     const dp = path.join(bdir, u.data);
@@ -239,7 +247,7 @@ for (const slug of ['hince', 'bbia']) {
     }
   }
 }
-check(missingAssets.length === 0, `All lettering/element/stage-variant assets exist on disk across 103 dossiers (missing=${missingAssets.length})`);
+check(missingAssets.length === 0 && nukkiIconCount === 58, `All lettering/element/stage-variant + ${nukkiIconCount}/58 mini-nukki icons exist on disk across 103 dossiers (missing=${missingAssets.length})`);
 if (missingAssets.length) console.error('  Missing assets:', missingAssets.slice(0, 12));
 
 /* ---------- 4. INTERACTIVE E2E & PARITY IN BROWSER ---------- */

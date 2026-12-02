@@ -49,6 +49,10 @@
     return `${bp}brands/${brandSlug}/${rel}`;
   }
 
+  function iconHref(unitId: string): string {
+    return `${bp}icons/${brandSlug}/${unitId}.webp`;
+  }
+
   function onSuiteClick(e: MouseEvent, app: StudioAppEntry) {
     if (app.planned) {
       e.preventDefault();
@@ -119,8 +123,10 @@
           <span>{items.length}</span>
         </div>
         {#each items as u (u.id)}
-          <a class="sb-item" class:is-active={activeId === u.id} href={pageHref(`${u.id}/`)} onclick={onClose}>
-            {#if activeId === u.id}<span class="sb-item-prefix">▸</span>{/if}
+          <a class="sb-item sb-item-thumb" class:is-active={activeId === u.id} href={pageHref(`${u.id}/`)} onclick={onClose}>
+            <span class="sb-icon" aria-hidden="true">
+              <img src={iconHref(u.id)} alt="" loading="lazy" decoding="async" draggable="false" />
+            </span>
             <span class="sb-item-name">{cleanName(u.name)}</span>
             {#if u.counts?.shades}
               <span class="sb-item-meta">{String(u.counts.shades).padStart(2, '0')}</span>
@@ -132,8 +138,12 @@
 
     <div class="sb-sec">02 // {i18n.t('toc_sec_3').replace(/^III\s*·\s*/, '')} [{cols.length}]</div>
     {#each cols as u (u.id)}
-      <a class="sb-item" class:is-active={activeId === u.id} href={pageHref(`${u.id}/`)} onclick={onClose}>
-        {#if activeId === u.id}<span class="sb-item-prefix">▸</span>{/if}
+      <a class="sb-item sb-item-thumb" class:is-active={activeId === u.id} href={pageHref(`${u.id}/`)} onclick={onClose}>
+        {#if u.preview}
+          <span class="sb-icon is-cover" aria-hidden="true">
+            <img src={dataHref(u.preview)} alt="" loading="lazy" decoding="async" draggable="false" />
+          </span>
+        {/if}
         <span class="sb-item-name">{cleanName(u.name)}</span>
         {#if u.counts?.shades}
           <span class="sb-item-meta">{String(u.counts.shades).padStart(2, '0')}</span>

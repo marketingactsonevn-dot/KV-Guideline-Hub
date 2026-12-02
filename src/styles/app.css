@@ -458,12 +458,61 @@ html[data-theme="dark"] .brand-switch a.bs-bbia.is-active {
   border-left: 2px solid transparent;
   transition: background-color .12s, color .12s;
 }
+.sb-item-thumb {
+  min-height: 36px;
+  padding: 4px 8px 4px 6px;
+}
+.sb-icon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 3px;
+  border-radius: 5px;
+  border: 1px solid var(--rule);
+  background: var(--paper-soft);
+  overflow: hidden;
+  transition: border-color .12s, background-color .12s;
+}
+[data-brand="bbia"] .sb-icon { border-radius: 2px; }
+.sb-icon-sm { width: 24px; height: 24px; padding: 2px; }
+.sb-icon img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+.sb-icon.is-cover { padding: 0; }
+.sb-icon.is-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+}
+html[data-theme="dark"] .sb-icon {
+  background: var(--paper-tint);
+  border-color: var(--rule-strong);
+}
+html[data-theme="dark"] .sb-icon:not(.is-cover) img {
+  filter: drop-shadow(0 0 1.4px rgba(255, 255, 255, 0.28));
+}
 .sb-item:hover { background: var(--paper-soft); color: var(--ink); }
+.sb-item:hover .sb-icon { border-color: var(--rule-strong); }
 .sb-item.is-active {
   background: var(--accent-soft);
   color: var(--accent-deep);
   font-weight: 600;
   border-left-color: var(--accent);
+}
+.sb-item.is-active .sb-icon {
+  border-color: var(--accent-line);
+  background: var(--paper);
 }
 .sb-item-prefix { font-family: var(--mono); font-size: 11px; color: var(--accent); margin-right: 4px; flex-shrink: 0; }
 .sb-item-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
