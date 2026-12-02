@@ -1,7 +1,7 @@
 # hince Raw Glow Gel Tint — hince
 
 `line` · id `rgt` · loại: lip tint
-**Dùng khi:** Thiết kế ảnh/video cho hince Raw Glow Gel Tint (son gel tint, ống thường): hệ thống chung của dòng; màu thuộc một collection thì đọc thêm COLLECTION.md mà find.py chỉ.
+**Dùng khi:** Thiết kế ảnh/video cho hince Raw Glow Gel Tint (son gel tint, ống thường): hệ thống chung của dòng; màu thuộc collection riêng (như R039–R041 thuộc c_26fw_spice_up hoặc R037–R038 thuộc rgt_26ss_chill_voyage) thì đọc thêm COLLECTION.md mà find.py chỉ.
 Tên gọi khác: Raw Glow Gel Tint, raw glow, rawglow, RAW GLOW GEL TINT, son gel tint hince, 로 글로우 젤 틴트, 로글로우, gel tint, R001, R002, R003, R004, R005, R006, R007, R008, R009, R010, R011, R012, R013, R014, R015, R016, R017, R026, R027, R031, R032, R033, R037, R038, Bare, Raw Rose, Rawpricot, Fever, Hibiscus, Raw Grape, Chill
 
 **Nhìn `BOARD.webp` trước** (lettering, element, màu, sản phẩm và template của unit trên một ảnh).

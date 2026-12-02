@@ -163,15 +163,15 @@
  ],
  "sources": [
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_03_Dry_Flower_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_03_Dry_Flower_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
    "what": "SKU 1000×1000 with FLOWER MARKET lettering (y130–163) and the shade label lockup (y774–874). File name says 'Apple_Edition' but it is the Flower Market SKU (whole SKU folder is misnamed)."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_04_Vintage_Flower_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_04_Vintage_Flower_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
    "what": "SKU 04 Vintage Flower, same lettering and label system, accent #DC8C8B"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Description/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_No_model_RTW_Eye_Palette_ColorChart__VN_02.jpg",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Description/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_No_model_RTW_Eye_Palette_ColorChart__VN_02.jpg",
    "what": "Description page 1000×7134: Dry Flower hero 149–1558, header 1733–2045, chips 2154–2904, swatch strip 2954–3354; Vintage Flower hero 3741–5138, header 5262–5592 (BEST pill), chips 5697–6447, swatch 6496–6896. Flat JPG: fonts identified by eye, sizes measured in pixels."
   },
   {
@@ -183,11 +183,11 @@
    "what": "RTWL 2025 Description PSD (1000×17239): colour line-up 3737–5196, model 5193–6568 (02 Wet Rose), colour chart 6709–9048; font names/sizes for the lipstick labels; shade smears exported as smart objects. Line-level design (all 5 shades), not Flower-Market specific."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Nukki/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Nukki/",
    "what": "cut-outs 01/02/03 (…__bbia-flower-market-edition__no-pack__product__74798b2b…, d5622aaf…, 73cbbf8d….png, 741×3035)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/",
    "what": "palette cut-outs 03/04 (…__product__1804c7eb…, c9367cd9….png, 4917×3748) and 6-pan crush textures BBIA_Ready_To_Wear_Eye_Palette_03_Dry_Flower_Texture.png / 04_Vintage_Flower_Texture.png (8192×5464 on white)"
   },
   {
@@ -195,7 +195,7 @@
    "what": "press release 2022-09-28 (concept, product list, KR names)"
   },
   {
-   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "file": "BCPP_WORKSPACE/BBIA_PRODUCT_INFO.tsv",
    "what": "VN shade descriptors; collection spelled 'Flower Market' (RTWL) and 'Flower Market Edition' (RTWEP)"
   }
  ],

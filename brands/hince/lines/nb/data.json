@@ -6,7 +6,7 @@
  "name": "hince Nu Blur Tint",
  "product_type": "lip tint (matte blur tint, 3.8g)",
  "catalog": "hince/hince_nu_blur_tint",
- "use_when": "Thiết kế ảnh/video cho hince Nu Blur Tint bản thường 3.8g (10 màu core 01 Near – 10 Leather): hero NU BLUR, Um-Pah, WHY NU?, bảng 10 màu; bản Mini 1.6g thì đọc lines/nbm (kế thừa unit này).",
+ "use_when": "Thiết kế ảnh/video cho hince Nu Blur Tint bản thường 3.8g (10 màu core 01 Near – 10 Leather): hero NU BLUR, Um-Pah, WHY NU?, bảng 10 màu; 3 màu mới 011 Blow, 012 Rose Pepper, 013 Spice thuộc 26' FW Spice Up Collection thì đọc thêm collection c_26fw_spice_up; bản Mini 1.6g đọc lines/nbm.",
  "aliases": [
   "hince Nu Blur Tint",
   "Nu Blur Tint",
@@ -159,7 +159,7 @@
    "body_from": "assets/nb__product__10_leather.png (median of tint body)"
   }
  ],
- "shades_note": "Catalog keeps all 10 under collection 'core'. Concept board (Extra/26_Nu_Blur_Concept_Board_EN_01.pptx slide 6-8, 31): COOL BEST = 03 Nu Allure, WARM BEST = 06 Nu Rose (hero shades); 'BEST' tags on the color chart sit on 06 and 03. GWP 'Nu Blur Milky Changer' (milky white changer, mini size) is not in the catalog TSV.",
+ "shades_note": "Catalog hiện có 13 màu: 10 màu core 01 Near – 10 Leather (unit này) và 3 màu Spice Up Collection (011 Blow, 012 Rose Pepper, 013 Spice → đọc thêm c_26fw_spice_up). Concept board (Extra/26_Nu_Blur_Concept_Board_EN_01.pptx): COOL BEST = 03 Nu Allure, WARM BEST = 06 Nu Rose.",
  "story": "Nu Blur Tint là son tint lì kiểu mới: chỉ một lần bặm môi \"Um-Pah\" là môi mờ lì, mịn liền mạch – \"Not the Velvet. It's NU BLUR\". NU vừa là NUDE (tiếng Pháp) vừa là NEW; vỏ son lấy dáng khoảnh khắc hai môi chạm rồi tách nhẹ. Dải 10 màu từ nude sáng đến trầm (Bare to Bold), chia theo warm/cool và tông cá nhân.",
  "mood_keywords": [
   "Hiệu ứng làm mờ",
@@ -191,23 +191,23 @@
    "what": "Description VN page 2 (1000x15697): COLOR CHART triangle, shade rows, #NU-DE COLOR layering, how to use"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint/Description/hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1.psb",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Nu Blur Tint/Description/hince_Nu_Blur_Tint_Description_VIE_VIE_Nu_Blur_full_1.psb",
    "what": "smart objects pulled at full resolution: '누 블러 키카피 아트웍_white' (8574x3508 PNG), 'Why NU?.psb', 'Rectangle 797.psb' (light streak); hidden 'snow flower' vector + '키카피_PANTONE 2052U' key copy found inside the hero group (leftover, not NU BLUR)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint/Description/hince_Nu_Blur_Tint_Description.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Nu Blur Tint/Description/hince_Nu_Blur_Tint_Description.png",
    "what": "official pink (on-light) version of the NU BLUR artwork, 1000x257 transparent; *_white.png = white version"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint/Nukki",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Nu Blur Tint/Nukki",
    "what": "product pairs (closed + open) per shade 2976x3720 and 1002x1002 soft square swatch textures per shade"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint/SKU",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Nu Blur Tint/SKU",
    "what": "800x800 SKU squares: lip macro photo + bottom shade band '01 NEAR' + small hince top"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Nu Blur Tint/Extra/hince_Nu_Blur_Tint_Extra_26_Nu_Blur_Concept_Board_EN_01.pptx",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Nu Blur Tint/Extra/hince_Nu_Blur_Tint_Extra_26_Nu_Blur_Concept_Board_EN_01.pptx",
    "what": "HQ concept board (text read): NU = NUDE/NEW, package = lips meeting and parting, key copy 'Not the Velvet. It's NU BLUR' / 'One um-pah, Instantly blurred', hero shades 03/06, hashtags, GWP Milky Changer"
   },
   {

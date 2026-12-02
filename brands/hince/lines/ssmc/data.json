@@ -131,11 +131,11 @@
    "what": "PSD Long ver mesh_24_6 (đối chiếu bố cục)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Mesh & Matte Cushion/Nukki",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Second Skin Mesh & Matte Cushion/Nukki",
    "what": "ảnh cắt hộp đóng/mở (nhóm 'no-collection', shade-unconfirmed), vệt kem 15/17/21/23 (no-collection)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Mesh & Matte Cushion/Concept Shot",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Second Skin Mesh & Matte Cushion/Concept Shot",
    "what": "ảnh concept hộp trên vải xanh, hộp trên nền xanh nhạt (Concept_Product)"
   },
   {
@@ -143,7 +143,7 @@
    "what": "tên line, 6 shade (4 dùng cho core), hex, undertone"
   },
   {
-   "file": "/Users/nguyenle/Documents/BCPP/HINCE_PRODUCT_INFO.tsv",
+   "file": "BCPP_WORKSPACE/HINCE_PRODUCT_INFO.tsv",
    "what": "Cushion 12g, 'lì kiềm dầu thuần chay', alias #BlueCushion, mô tả màu tiếng Việt, SKU HC-SSMMC-xx-R (TSV có số liệu doanh số/giải thưởng — không dùng)"
   }
  ],

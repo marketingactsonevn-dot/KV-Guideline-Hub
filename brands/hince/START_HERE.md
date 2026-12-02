@@ -1,6 +1,6 @@
 # START HERE — hince KV guideline v4
 
-Bộ quy chuẩn thiết kế v4 của **hince** cho AI agent (Claude, Codex, Antigravity, AI local) và đội thiết kế: brand master, 25 dòng sản phẩm, 17 collection / edition.
+Bộ quy chuẩn thiết kế v4 của **hince** cho AI agent (Claude, Codex, Antigravity, AI local) và đội thiết kế: brand master, 26 dòng sản phẩm, 18 collection / edition.
 File chính cho agent là Markdown + JSON + ảnh nén WebP (có alpha) + SVG vector trong thư mục này. Bản web tương tác dành cho người xem đặt cùng release/repo.
 
 ## Quy trình khi nhận yêu cầu thiết kế

@@ -145,15 +145,15 @@
    "what": "PSB Description VIE 1000×30536 (126 text run, 160 export): intro, lookbook cửa sổ, co-dev + review, POINT 01–03, bảng màu 8 thẻ, HOW TO USE, Lưu ý, kiểm nghiệm (claim, bỏ), outro"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Chaltteok Blush/Nukki/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Chaltteok Blush/Nukki/",
    "what": "cut-out compact + texture 01–08 5464×8192 → assets cb__product__*"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Chaltteok Blush/Description/…_VIE_font_SquarePeg_Regular.ttf + _Ttangseu_Budae_JjigaeOTF_*.otf",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Chaltteok Blush/Description/…_VIE_font_SquarePeg_Regular.ttf + _Ttangseu_Budae_JjigaeOTF_*.otf",
    "what": "font gốc có trong thư mục nguồn nhưng không có trong font_catalog → không copy vào kit"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Chaltteok Blush/SKU/ + Description/…SHORT_01–05.jpg",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Chaltteok Blush/SKU/ + Description/…SHORT_01–05.jpg",
    "what": "SKU vuông, ô SNS 1000²"
   }
  ],

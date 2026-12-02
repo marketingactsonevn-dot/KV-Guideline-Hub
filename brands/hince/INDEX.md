@@ -63,7 +63,13 @@ Không chạy được Python: tìm tên trong bảng dưới, rồi đọc `bra
 
 | Dòng | id | Dùng khi | Biến thể của | Collection | File |
 |---|---|---|---|---|---|
-| hince True Dimension Radiance Balm | tdrb | Thiết kế ảnh/video cho hince True Dimension Radiance Balm màu core LT003 Gleaming, TP006 Lil Mauve (look 'Shelly glow' nắp bạc); LT001/TP002/TP003 đọc collection tdrb_glow_up; TP001/TP005 đọc collection Chill Voyage. |  | rgt_26ss_chill_voyage, tdrb_glow_up | lines/tdrb/LINE.md |
+| hince True Dimension Radiance Balm | tdrb | Thiết kế ảnh/video cho hince True Dimension Radiance Balm màu core LT003 Gleaming, TP006 Lil Mauve (look 'Shelly glow' nắp bạc); LT001/TP002/TP003 đọc collection tdrb_glow_up; TP001/TP005 đọc collection rgt_26ss_chill_voyage; 3 màu mới LT004 Bitter Rose, LT005 Bronze, TP008 Harsh đọc collection c_26fw_spice_up. |  | c_26fw_spice_up, rgt_26ss_chill_voyage, tdrb_glow_up | lines/tdrb/LINE.md |
+
+## hyaluronic serum glow lip balm (son dưỡng môi dạng mứt tan bóng mượt, 10ml)
+
+| Dòng | id | Dùng khi | Biến thể của | Collection | File |
+|---|---|---|---|---|---|
+| hince Jam to Glide Lip Balm | jtglb | Thiết kế ảnh/video cho hince Jam to Glide Lip Balm (tuýp 10ml, 9 sắc màu 00 Clear – 08 Pumpkin Spice): hero sóng mứt mauve + lettering 'Jam to glide', công tắc đảo chất Jam ↔ Glide, bảng 9 màu & Scent Pairing 9 mùi hương. |  |  | lines/jtglb/LINE.md |
 
 ## lip gloss (son bóng dưỡng môi, 4ml)
 
@@ -75,14 +81,14 @@ Không chạy được Python: tìm tên trong bảng dưới, rồi đọc `bra
 
 | Dòng | id | Dùng khi | Biến thể của | Collection | File |
 |---|---|---|---|---|---|
-| hince Raw Glow Gel Tint | rgt | Thiết kế ảnh/video cho hince Raw Glow Gel Tint (son gel tint, ống thường): hệ thống chung của dòng; màu thuộc một collection thì đọc thêm COLLECTION.md mà find.py chỉ. |  | rgt_24ss_raw_glow, rgt_25ss_milky_soap, rgt_26ss_chill_voyage, rgt_blue_dive, rgt_on_mute, rgt_raw_crush, rgt_rose_presso | lines/rgt/LINE.md |
+| hince Raw Glow Gel Tint | rgt | Thiết kế ảnh/video cho hince Raw Glow Gel Tint (son gel tint, ống thường): hệ thống chung của dòng; màu thuộc collection riêng (như R039–R041 thuộc c_26fw_spice_up hoặc R037–R038 thuộc rgt_26ss_chill_voyage) thì đọc thêm COLLECTION.md mà find.py chỉ. |  | c_26fw_spice_up, rgt_24ss_raw_glow, rgt_25ss_milky_soap, rgt_26ss_chill_voyage, rgt_blue_dive, rgt_on_mute, rgt_raw_crush, rgt_rose_presso | lines/rgt/LINE.md |
 | hince Raw Glow Gel Tint Mini | rgt_mini | Thiết kế cho hince Raw Glow Gel Tint Mini (bản mini, set mini): đọc LINE.md của Raw Glow Gel Tint trước, file này chỉ ghi điểm khác. | rgt |  | lines/rgt_mini/LINE.md |
 
 ## lip tint (matte blur tint, 3.8g)
 
 | Dòng | id | Dùng khi | Biến thể của | Collection | File |
 |---|---|---|---|---|---|
-| hince Nu Blur Tint | nb | Thiết kế ảnh/video cho hince Nu Blur Tint bản thường 3.8g (10 màu core 01 Near – 10 Leather): hero NU BLUR, Um-Pah, WHY NU?, bảng 10 màu; bản Mini 1.6g thì đọc lines/nbm (kế thừa unit này). |  |  | lines/nb/LINE.md |
+| hince Nu Blur Tint | nb | Thiết kế ảnh/video cho hince Nu Blur Tint bản thường 3.8g (10 màu core 01 Near – 10 Leather): hero NU BLUR, Um-Pah, WHY NU?, bảng 10 màu; 3 màu mới 011 Blow, 012 Rose Pepper, 013 Spice thuộc 26' FW Spice Up Collection thì đọc thêm collection c_26fw_spice_up; bản Mini 1.6g đọc lines/nbm. |  | c_26fw_spice_up | lines/nb/LINE.md |
 
 ## lip tint (son tint bóng, glossy water tint, 4ml)
 
@@ -130,7 +136,7 @@ Không chạy được Python: tìm tên trong bảng dưới, rồi đọc `bra
 
 | Dòng | id | Dùng khi | Biến thể của | Collection | File |
 |---|---|---|---|---|---|
-| hince Single Eyeshadow | se | Thiết kế ảnh SKU / thẻ sản phẩm trung tính cho phấn mắt 1 ô hince Single Eyeshadow (Blue Voyage, Chill Wave, Sand Vibe); mọi bài mang không khí mùa hè biển/vỏ sò thì dùng collection rgt_26ss_chill_voyage. Không dùng cho hince New Depth Single Eyeshadow (dòng khác). |  | rgt_26ss_chill_voyage | lines/se/LINE.md |
+| hince Single Eyeshadow | se | Thiết kế ảnh SKU / thẻ sản phẩm trung tính cho phấn mắt 1 ô hince Single Eyeshadow (Blue Voyage, Chill Wave, Sand Vibe thuộc rgt_26ss_chill_voyage; Sweetner, Salty Cocoa thuộc c_26fw_spice_up); mọi bài mang mood theo mùa thì mở collection tương ứng. Không dùng cho hince New Depth Single Eyeshadow (dòng khác). |  | c_26fw_spice_up, rgt_26ss_chill_voyage | lines/se/LINE.md |
 
 ## tone-up base (primer + sunscreen)
 
@@ -143,6 +149,7 @@ Không chạy được Python: tìm tên trong bảng dưới, rồi đọc `bra
 | Collection | id | Dòng | Dùng khi | Màu | File |
 |---|---|---|---|---|---|
 | 24' F/W Collection | c_24fw | ssmm, arep | Thiết kế bài chiến dịch thu đông hince 24' F/W Collection ('Every Second 00:00'): son Slim Stick Melting Matte 01–05 và bảng mắt All-Round Eye Palette 01 September, 02 Late Autumn, 03 Fall In Rose, nhất là bài ghép son + phấn mắt; hệ chữ/khung riêng từng line đọc ssmm và arep. | 01 Deja Vu, 02 New Silhouette, 03 Fade Out, 04 Momentary, 05 Unrefined, 01 September, 02 Late Autumn, 03 Fall In Rose | collections/c_24fw/COLLECTION.md |
+| Spice Up Collection | c_26fw_spice_up | nb, rgt, se, tdrb | Thiết kế ảnh/video cho bộ sưu tập thu đông hince '26 FW Spice Up Collection (11 sắc màu mới trải trên 4 dòng: Nu Blur Tint 011–013, Raw Glow Gel Tint R039–R041, Single Eyeshadow Sweetner & Salty Cocoa, True Dimension Radiance Balm LT004/LT005/TP008): bìa caramel suede + lettering 'Spice up', cọ espresso chuyển cảnh nền giấy ấm, Look Book Cool/Warm; quy chuẩn lõi từng dòng đọc thêm nb, rgt, se, tdrb. | 011 Blow, 012 Rose Pepper, 013 Spice, R039 Roselle, R040 Vanilla Bean, R041 Cinnamon,  Sweetner,  Salty Cocoa, LT004 Bitter Rose, LT005 Bronze, TP008 Harsh | collections/c_26fw_spice_up/COLLECTION.md |
 | Signature Collection | c_signature | sbs, sbp | Thiết kế ảnh/video cho bộ Signature Collection của hince: Shaper + Pencil dùng cùng nhau, chiến dịch SIGNATURE ME, cặp màu G00x ↔ P00x; một dòng riêng lẻ thì đọc unit sbs hoặc sbp. | G001 Clear, G002 Gray Brown, G003 Dark Brown, G004 Natural Brown, G006 Light Brown, P001 Cool gray, P002 Gray brown, P003 Dark brown, P004 Natural Brown, P005 R | collections/c_signature/COLLECTION.md |
 | The Moment Collection | c_the_moment | ssf, sscc | Thiết kế ảnh/video mang tên hoặc tinh thần The Moment Collection: chữ OWN YOUR MOMENT, ảnh ngoài trời đồng cỏ/trời/biển, bộ đôi kem nền Second Skin Foundation (17 Porcelain, 21 Ivory, 22 Beige, 23 Sand) + kem che khuyết điểm Second Skin Cover Concealer (17 Fair, 21 Light, 22 Medium, 23 Natural); trang tab/bảng màu của từng sản phẩm thì dùng unit line ssf hoặc sscc. | 17 Porcelain, 21 Ivory, 22 Beige, 23 Sand, 17 Fair, 21 Light, 22 Medium, 23 Natural | collections/c_the_moment/COLLECTION.md |
 | Pink Reason | mewl_pink_reason | mewl | Thiết kế ảnh/video cho hince Water Liquid Glow bản Pink Reason (vỏ hồng be, 3 màu W0011 Blushed, W0012 Cherished, W0013 Addicted, lettering PINK REASONS, #Dayglow · Fresh · Fit · Free); màu vỏ trắng W001–W009 dùng mewl / mewl_the_beginning. | W0011 Blushed, W0012 Cherished, W0013 Addicted | collections/mewl_pink_reason/COLLECTION.md |

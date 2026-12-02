@@ -174,23 +174,23 @@
    "what": "SKU Mini 800×800: mã + tên Constantia 32 / Constantia-Bold 32 #A46C68, pill 'Mini'"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_Descriptions_03_New_Allure.jpg",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_Descriptions_03_New_Allure.jpg",
    "what": "trang shade W001: bố cục, góc bo ảnh (đo trên JPG 1000×2647)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg",
    "what": "huy hiệu thoi '01', tiêu đề section, dải texture 4 màu"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/SKU/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/SKU/",
    "what": "SKU 01–09 (panel gradient bóng + mã/tên trắng + lip macro), Ảnh Chính"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Nukki/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Nukki/",
    "what": "cut-out sản phẩm + texture từng màu (3000×3000)"
   },
   {
-   "file": "/Users/nguyenle/Documents/BCPP/HINCE_PRODUCT_INFO.tsv",
+   "file": "BCPP_WORKSPACE/HINCE_PRODUCT_INFO.tsv",
    "what": "mô tả màu VN, loại sản phẩm, dung tích"
   }
  ],
@@ -198,7 +198,7 @@
   {
    "role": "nền",
    "hex": "#FFFFFF",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg pixel (445,155)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg pixel (445,155)",
    "use": "nền trang, mọi section chữ"
   },
   {
@@ -222,7 +222,7 @@
   {
    "role": "màu nhấn",
    "hex": "#D47379",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg pixel (500,180) (vector diamond)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg pixel (500,180) (vector diamond)",
    "use": "huy hiệu thoi số thứ tự"
   },
   {

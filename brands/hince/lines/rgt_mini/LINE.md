@@ -58,7 +58,7 @@ Mood: nhỏ gọn · Bong bóng tươi vui · Hồng kẹo ngọt · vui tươi,
 | màu nhấn | #E0005A | Chỉ dùng cho 'Best 12' | hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / colors / colors / Best Colors / text (Best 12) |
 | màu nhấn | #E70067 | Chữ tag NEW trên biểu đồ | hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / 컬러차트 / colors / 9 / 09 / new / NEW |
 | màu nhấn | #D14A50 | Chữ trên tag MAIN / WARM BEST / COOL BEST | hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 02 / 컬러차트 / colors / 2 / 2 / tt / MAIN |
-| thẻ bo tròn (pill) | #FDFFCA | Màu nền tag MAIN (kem nhạt); các tag khác dùng màu trắng | /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Description/hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_SKU_Color_02.png (measured pixel median of the MAIN tag) |
+| thẻ bo tròn (pill) | #FDFFCA | Màu nền tag MAIN (kem nhạt); các tag khác dùng màu trắng | SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Description/hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_SKU_Color_02.png (measured pixel median of the MAIN tag) |
 | thẻ bo tròn (pill) | #D07E8C | Bóng đổ jelly pill (cùng công thức với rgt) | hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 1. 도비라 / Main txt / title / txet / 사각형 516 복사 4 (DropShadow) |
 | chữ | #2A2A2A | chữ chính (đậm hơn rgt #484848) | hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 1. 도비라 / Main txt / title / txt (hince Raw Glow Gel Tint) |
 | chữ | #4A4141 | chữ body tối ấm trên các trang ảnh | hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_01_VN_934220 / 01 / 3. 메인 / Main txt / Hiệu ứng căng bóng đ... |

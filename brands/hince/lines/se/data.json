@@ -6,7 +6,7 @@
  "name": "hince Single Eyeshadow",
  "catalog": "hince/hince_single_eyeshadow",
  "product_type": "single eyeshadow",
- "use_when": "Thiết kế ảnh SKU / thẻ sản phẩm trung tính cho phấn mắt 1 ô hince Single Eyeshadow (Blue Voyage, Chill Wave, Sand Vibe); mọi bài mang không khí mùa hè biển/vỏ sò thì dùng collection rgt_26ss_chill_voyage. Không dùng cho hince New Depth Single Eyeshadow (dòng khác).",
+ "use_when": "Thiết kế ảnh SKU / thẻ sản phẩm trung tính cho phấn mắt 1 ô hince Single Eyeshadow (Blue Voyage, Chill Wave, Sand Vibe thuộc rgt_26ss_chill_voyage; Sweetner, Salty Cocoa thuộc c_26fw_spice_up); mọi bài mang mood theo mùa thì mở collection tương ứng. Không dùng cho hince New Depth Single Eyeshadow (dòng khác).",
  "aliases": [
   "hince Single Eyeshadow",
   "Single Eyeshadow",
@@ -52,6 +52,22 @@
    "hex_from": "facts.json",
    "collection": "26' Chill Voyage",
    "unit": "rgt_26ss_chill_voyage"
+  },
+  {
+   "code": "",
+   "name": "Sweetner",
+   "hex": "#EBBBB7",
+   "hex_from": "Swatch PNG Spice Up + facts.json",
+   "collection": "Spice Up Collection",
+   "unit": "c_26fw_spice_up"
+  },
+  {
+   "code": "",
+   "name": "Salty Cocoa",
+   "hex": "#CAA3A8",
+   "hex_from": "Swatch PNG Spice Up + facts.json",
+   "collection": "Spice Up Collection",
+   "unit": "c_26fw_spice_up"
   }
  ],
  "story": "Phấn mắt 1 ô (1.7g) trong hộp acrylic trong vuông bo tròn, mặt phấn dập chữ hince. Cả 3 màu hiện có trong catalog đều là bản giới hạn 26' Chill Voyage (2-in-1: nửa trên màu nền, nửa dưới hình vỏ sò). Nguồn chỉ cho thấy phần bao bì và thẻ SKU; chưa có hệ thiết kế riêng của dòng ngoài Chill Voyage.",
@@ -70,15 +86,15 @@
  ],
  "sources": [
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Single Eyeshadow/SKU/hince_Single_Eyeshadow_Chill_Voyage_SKU_SKU_SINGLE_EYESHADOW_26_CHILL_VOYAGE_*.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Single Eyeshadow/SKU/hince_Single_Eyeshadow_Chill_Voyage_SKU_SKU_SINGLE_EYESHADOW_26_CHILL_VOYAGE_*.png",
    "what": "6 thẻ SKU 1000×1000 (3 màu × 2 kiểu): bố cục, màu chữ đo trên PNG."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Single Eyeshadow/Nukki/ (cut-out hộp: …blue-voyage…4129e3, …chill-wave…77925d, …sand-vibe…981a45; vệt quẹt: …cbe0da (Blue Voyage), …209c73 (Chill Wave), …45fc11 (Sand Vibe hồng), …8725fc (Sand Vibe nâu))",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Single Eyeshadow/Nukki/ (cut-out hộp: …blue-voyage…4129e3, …chill-wave…77925d, …sand-vibe…981a45; vệt quẹt: …cbe0da (Blue Voyage), …209c73 (Chill Wave), …45fc11 (Sand Vibe hồng), …8725fc (Sand Vibe nâu))",
    "what": "cut-out hộp chính diện + vệt quẹt của 3 màu (Sand Vibe có 2 vệt: nâu + hồng)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Single Eyeshadow/Nukki/ (…shade-unconfirmed__hince-odd-spring…)",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Single Eyeshadow/Nukki/ (…shade-unconfirmed__hince-odd-spring…)",
    "what": "8 cut-out ODD Spring (cùng hộp, mặt phấn 1 màu dập hince, sticker hoa) — chỉ dùng để xác nhận bao bì chung; không có trong facts.json"
   }
  ],

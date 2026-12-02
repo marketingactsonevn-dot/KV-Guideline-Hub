@@ -127,15 +127,15 @@
    "what": "SKU Island 800×800: ảnh người mẫu + hộp + logo hince OFFICIAL"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Glow Cushion/Nukki",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Second Skin Glow Cushion/Nukki",
    "what": "ảnh cắt hộp đóng/mở + puff (tên file 'shade-unconfirmed'), vệt kem 15/17/21/23 (texture)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Glow Cushion/Concept Shot",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Second Skin Glow Cushion/Concept Shot",
    "what": "ảnh concept phông hổ phách: hộp + vỏ sò + ngọc trai"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Glow Cushion/SKU",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Second Skin Glow Cushion/SKU",
    "what": "ảnh SKU Website từng màu (mảng màu + hộp + người mẫu)"
   },
   {
@@ -143,7 +143,7 @@
    "what": "tên line, 4 shade core, hex, undertone"
   },
   {
-   "file": "/Users/nguyenle/Documents/BCPP/HINCE_PRODUCT_INFO.tsv",
+   "file": "BCPP_WORKSPACE/HINCE_PRODUCT_INFO.tsv",
    "what": "Cushion 12g, định vị semi-glow, mô tả màu tiếng Việt, SKU HC-SSGC-xx-R"
   }
  ],

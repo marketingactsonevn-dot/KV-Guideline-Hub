@@ -145,6 +145,166 @@
   },
   {
    "kind": "collection",
+   "id": "c_26fw_spice_up",
+   "name": "Spice Up Collection",
+   "product_type": "26' F/W multi-line collection (Nu Blur Tint + Raw Glow Gel Tint + Single Eyeshadow + True Dimension Radiance Balm)",
+   "use_when": "Thiết kế ảnh/video cho bộ sưu tập thu đông hince '26 FW Spice Up Collection (11 sắc màu mới trải trên 4 dòng: Nu Blur Tint 011–013, Raw Glow Gel Tint R039–R041, Single Eyeshadow Sweetner & Salty Cocoa, True Dimension Radiance Balm LT004/LT005/TP008): bìa caramel suede + lettering 'Spice up', cọ espresso chuyển cảnh nền giấy ấm, Look Book Cool/Warm; quy chuẩn lõi từng dòng đọc thêm nb, rgt, se, tdrb.",
+   "extends": null,
+   "lines": [
+    "nb",
+    "rgt",
+    "se",
+    "tdrb"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "011",
+     "Blow",
+     "nb"
+    ],
+    [
+     "012",
+     "Rose Pepper",
+     "nb"
+    ],
+    [
+     "013",
+     "Spice",
+     "nb"
+    ],
+    [
+     "R039",
+     "Roselle",
+     "rgt"
+    ],
+    [
+     "R040",
+     "Vanilla Bean",
+     "rgt"
+    ],
+    [
+     "R041",
+     "Cinnamon",
+     "rgt"
+    ],
+    [
+     "",
+     "Sweetner",
+     "se"
+    ],
+    [
+     "",
+     "Salty Cocoa",
+     "se"
+    ],
+    [
+     "LT004",
+     "Bitter Rose",
+     "tdrb"
+    ],
+    [
+     "LT005",
+     "Bronze",
+     "tdrb"
+    ],
+    [
+     "TP008",
+     "Harsh",
+     "tdrb"
+    ]
+   ],
+   "keys": [
+    "Spice Up Collection",
+    "c_26fw_spice_up",
+    "Spice Up Collection",
+    "26' FW Spice Up Collection",
+    "26 FW Spice Up",
+    "2026 FW Spice Up",
+    "'26 SPICE UP Collection",
+    "Spice Up",
+    "spice up",
+    "SPICE UP",
+    "스파이스 업",
+    "스파이스업",
+    "BST thu đông 2026 hince",
+    "thu đông 2026 hince",
+    "c_26fw_spice_up",
+    "011 Blow",
+    "012 Rose Pepper",
+    "013 Spice",
+    "Blow",
+    "Rose Pepper",
+    "Spice",
+    "R039 Roselle",
+    "R040 Vanilla Bean",
+    "R041 Cinnamon",
+    "Roselle",
+    "Vanilla Bean",
+    "Cinnamon",
+    "Sweetner",
+    "Sweetener",
+    "Salty Cocoa",
+    "LT004 Bitter Rose",
+    "LT005 Bronze",
+    "TP008 Harsh",
+    "Bitter Rose",
+    "Bronze",
+    "Harsh",
+    "로즈페퍼",
+    "스파이스",
+    "로젤",
+    "바닐라빈",
+    "시나몬",
+    "솔티코코아",
+    "비터로즈",
+    "011",
+    "Blow",
+    "012",
+    "Rose Pepper",
+    "013",
+    "Spice",
+    "R039",
+    "Roselle",
+    "R040",
+    "Vanilla Bean",
+    "R041",
+    "Cinnamon",
+    "Sweetner",
+    "Salty Cocoa",
+    "LT004",
+    "Bitter Rose",
+    "LT005",
+    "Bronze",
+    "TP008",
+    "Harsh"
+   ],
+   "md": "collections/c_26fw_spice_up/COLLECTION.md",
+   "data": "collections/c_26fw_spice_up/data.json",
+   "board": "collections/c_26fw_spice_up/BOARD.webp",
+   "preview": "collections/c_26fw_spice_up/templates/feed_4x5.webp",
+   "palette_top": [
+    "#7A532B",
+    "#5E3E1F",
+    "#2B241D",
+    "#EDC38C",
+    "#FAF2E1"
+   ],
+   "counts": {
+    "shades": 11,
+    "layouts": 3,
+    "elements": 4,
+    "svg": 3,
+    "templates": 3
+   },
+   "templates": [
+    "collections/c_26fw_spice_up/templates/feed_4x5.html",
+    "collections/c_26fw_spice_up/templates/story_9x16.html",
+    "collections/c_26fw_spice_up/templates/look_card_4x5.html"
+   ]
+  },
+  {
+   "kind": "collection",
    "id": "c_signature",
    "name": "Signature Collection",
    "product_type": "brow duo (gel chải mày Signature Brow Shaper + chì kẻ mày Signature Brow Pencil)",
@@ -2375,6 +2535,149 @@
   },
   {
    "kind": "line",
+   "id": "jtglb",
+   "name": "hince Jam to Glide Lip Balm",
+   "product_type": "hyaluronic serum glow lip balm (son dưỡng môi dạng mứt tan bóng mượt, 10ml)",
+   "use_when": "Thiết kế ảnh/video cho hince Jam to Glide Lip Balm (tuýp 10ml, 9 sắc màu 00 Clear – 08 Pumpkin Spice): hero sóng mứt mauve + lettering 'Jam to glide', công tắc đảo chất Jam ↔ Glide, bảng 9 màu & Scent Pairing 9 mùi hương.",
+   "extends": null,
+   "lines": [],
+   "collections": [],
+   "shades": [
+    [
+     "00",
+     "Clear",
+     ""
+    ],
+    [
+     "01",
+     "Berry Chou",
+     ""
+    ],
+    [
+     "02",
+     "Raw Rose Jam",
+     ""
+    ],
+    [
+     "03",
+     "Fig Puree",
+     ""
+    ],
+    [
+     "04",
+     "Currant Jam",
+     ""
+    ],
+    [
+     "05",
+     "Grapy",
+     ""
+    ],
+    [
+     "06",
+     "Taro",
+     ""
+    ],
+    [
+     "07",
+     "Dark Cocoa",
+     ""
+    ],
+    [
+     "08",
+     "Pumpkin Spice",
+     ""
+    ]
+   ],
+   "keys": [
+    "hince Jam to Glide Lip Balm",
+    "jtglb",
+    "hince Jam to Glide Lip Balm",
+    "Jam to Glide Lip Balm",
+    "Jam to Glide",
+    "Jam to glide",
+    "jamtoglide",
+    "jam-to-glide",
+    "jtglb",
+    "son dưỡng mứt hince",
+    "son dưỡng môi Jam to Glide",
+    "son dưỡng tuýp hince",
+    "잼 투 글라이드 립밤",
+    "잼투글라이드립밤",
+    "잼투글라이드",
+    "Hyal Serum Glow Lip Balm",
+    "3D Hyal-Sphere",
+    "Scent Pairing",
+    "Blow Package",
+    "00 Clear",
+    "01 Berry Chou",
+    "02 Raw Rose Jam",
+    "03 Fig Puree",
+    "04 Currant Jam",
+    "05 Grapy",
+    "06 Taro",
+    "07 Dark Cocoa",
+    "08 Pumpkin Spice",
+    "Berry Chou",
+    "Raw Rose Jam",
+    "Fig Puree",
+    "Currant Jam",
+    "Grapy",
+    "Taro",
+    "Dark Cocoa",
+    "Pumpkin Spice",
+    "베리슈",
+    "로로즈잼",
+    "피그퓨레",
+    "커런트잼",
+    "그레이피",
+    "타로",
+    "다크코코아",
+    "펌킨스파이스",
+    "00",
+    "Clear",
+    "01",
+    "Berry Chou",
+    "02",
+    "Raw Rose Jam",
+    "03",
+    "Fig Puree",
+    "04",
+    "Currant Jam",
+    "05",
+    "Grapy",
+    "06",
+    "Taro",
+    "07",
+    "Dark Cocoa",
+    "08",
+    "Pumpkin Spice"
+   ],
+   "md": "lines/jtglb/LINE.md",
+   "data": "lines/jtglb/data.json",
+   "board": "lines/jtglb/BOARD.webp",
+   "preview": "lines/jtglb/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#F8F4F5",
+    "#CBB5BC",
+    "#704A52",
+    "#926B71"
+   ],
+   "counts": {
+    "shades": 9,
+    "layouts": 3,
+    "elements": 6,
+    "svg": 4,
+    "templates": 2
+   },
+   "templates": [
+    "lines/jtglb/templates/feed_4x5.html",
+    "lines/jtglb/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "line",
    "id": "kvn",
    "name": "hince Kingsberry Vita Night Cream",
    "product_type": "Kem dưỡng đêm (50ml)",
@@ -2742,10 +3045,12 @@
    "id": "nb",
    "name": "hince Nu Blur Tint",
    "product_type": "lip tint (matte blur tint, 3.8g)",
-   "use_when": "Thiết kế ảnh/video cho hince Nu Blur Tint bản thường 3.8g (10 màu core 01 Near – 10 Leather): hero NU BLUR, Um-Pah, WHY NU?, bảng 10 màu; bản Mini 1.6g thì đọc lines/nbm (kế thừa unit này).",
+   "use_when": "Thiết kế ảnh/video cho hince Nu Blur Tint bản thường 3.8g (10 màu core 01 Near – 10 Leather): hero NU BLUR, Um-Pah, WHY NU?, bảng 10 màu; 3 màu mới 011 Blow, 012 Rose Pepper, 013 Spice thuộc 26' FW Spice Up Collection thì đọc thêm collection c_26fw_spice_up; bản Mini 1.6g đọc lines/nbm.",
    "extends": null,
    "lines": [],
-   "collections": [],
+   "collections": [
+    "c_26fw_spice_up"
+   ],
    "shades": [
     [
      "01",
@@ -3346,10 +3651,11 @@
    "id": "rgt",
    "name": "hince Raw Glow Gel Tint",
    "product_type": "lip tint",
-   "use_when": "Thiết kế ảnh/video cho hince Raw Glow Gel Tint (son gel tint, ống thường): hệ thống chung của dòng; màu thuộc một collection thì đọc thêm COLLECTION.md mà find.py chỉ.",
+   "use_when": "Thiết kế ảnh/video cho hince Raw Glow Gel Tint (son gel tint, ống thường): hệ thống chung của dòng; màu thuộc collection riêng (như R039–R041 thuộc c_26fw_spice_up hoặc R037–R038 thuộc rgt_26ss_chill_voyage) thì đọc thêm COLLECTION.md mà find.py chỉ.",
    "extends": null,
    "lines": [],
    "collections": [
+    "c_26fw_spice_up",
     "rgt_24ss_raw_glow",
     "rgt_25ss_milky_soap",
     "rgt_26ss_chill_voyage",
@@ -3870,10 +4176,11 @@
    "id": "se",
    "name": "hince Single Eyeshadow",
    "product_type": "single eyeshadow",
-   "use_when": "Thiết kế ảnh SKU / thẻ sản phẩm trung tính cho phấn mắt 1 ô hince Single Eyeshadow (Blue Voyage, Chill Wave, Sand Vibe); mọi bài mang không khí mùa hè biển/vỏ sò thì dùng collection rgt_26ss_chill_voyage. Không dùng cho hince New Depth Single Eyeshadow (dòng khác).",
+   "use_when": "Thiết kế ảnh SKU / thẻ sản phẩm trung tính cho phấn mắt 1 ô hince Single Eyeshadow (Blue Voyage, Chill Wave, Sand Vibe thuộc rgt_26ss_chill_voyage; Sweetner, Salty Cocoa thuộc c_26fw_spice_up); mọi bài mang mood theo mùa thì mở collection tương ứng. Không dùng cho hince New Depth Single Eyeshadow (dòng khác).",
    "extends": null,
    "lines": [],
    "collections": [
+    "c_26fw_spice_up",
     "rgt_26ss_chill_voyage"
    ],
    "shades": [
@@ -3890,6 +4197,16 @@
     [
      "",
      "Sand Vibe",
+     ""
+    ],
+    [
+     "",
+     "Sweetner",
+     ""
+    ],
+    [
+     "",
+     "Salty Cocoa",
      ""
     ]
    ],
@@ -3916,7 +4233,9 @@
     "BLUE VOYAGE",
     "Blue Voyage",
     "Chill Wave",
-    "Sand Vibe"
+    "Sand Vibe",
+    "Sweetner",
+    "Salty Cocoa"
    ],
    "md": "lines/se/LINE.md",
    "data": "lines/se/data.json",
@@ -3930,7 +4249,7 @@
     "#C7CDD3"
    ],
    "counts": {
-    "shades": 3,
+    "shades": 5,
     "layouts": 2,
     "elements": 7,
     "svg": 3,
@@ -4685,10 +5004,11 @@
    "id": "tdrb",
    "name": "hince True Dimension Radiance Balm",
    "product_type": "highlighter / blush balm stick (sáp trang điểm bắt sáng dạng thỏi, 10g)",
-   "use_when": "Thiết kế ảnh/video cho hince True Dimension Radiance Balm màu core LT003 Gleaming, TP006 Lil Mauve (look 'Shelly glow' nắp bạc); LT001/TP002/TP003 đọc collection tdrb_glow_up; TP001/TP005 đọc collection Chill Voyage.",
+   "use_when": "Thiết kế ảnh/video cho hince True Dimension Radiance Balm màu core LT003 Gleaming, TP006 Lil Mauve (look 'Shelly glow' nắp bạc); LT001/TP002/TP003 đọc collection tdrb_glow_up; TP001/TP005 đọc collection rgt_26ss_chill_voyage; 3 màu mới LT004 Bitter Rose, LT005 Bronze, TP008 Harsh đọc collection c_26fw_spice_up.",
    "extends": null,
    "lines": [],
    "collections": [
+    "c_26fw_spice_up",
     "rgt_26ss_chill_voyage",
     "tdrb_glow_up"
    ],

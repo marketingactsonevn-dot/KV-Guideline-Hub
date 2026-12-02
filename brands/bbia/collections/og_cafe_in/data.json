@@ -196,15 +196,15 @@
    "what": "Only source of this edition (1000×23697 PSB): hero, #Shade card, swatches, color chart, lip tiles, POINT 01–03, Notice, outro. All fonts, sizes and layer paths below."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Description/BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN__FULL.psb",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Description/BBIA_Over_Glaze_Cafe_in_Edition_Description_VIE_VN_CAFEIN__FULL.psb",
    "what": "original PSB (read only); psd-tools exports of lettering and elements"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/",
    "what": "bottle cut-outs and gloss smear textures for 13/14/15"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Concept Shot/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Concept Shot/",
    "what": "cafein_01–06, Model_cafein_01/02 — props and light (not copied)"
   },
   {
@@ -236,7 +236,7 @@
    "what": "shade codes, names, hexes"
   },
   {
-   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "file": "BCPP_WORKSPACE/BBIA_PRODUCT_INFO.tsv",
    "what": "VN product types for aliases (Son kem nhung lì, Bảng Phấn Mắt 6 ô, Kẻ mắt dạng gel)"
   }
  ],
@@ -1432,7 +1432,7 @@
    "spec": "Dùng tỷ lệ ≤ 1.2× (ảnh gốc kích thước nhỏ)",
    "when": "Mọi bố cục",
    "placement": "Đặt đứng, bộ ba xếp hơi chồng nhẹ",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1444,7 +1444,7 @@
    "spec": "Xoay −6° đến −12°, xếp chồng theo đường chéo",
    "when": "Các bố cục POINT / swatch",
    "placement": "Bên cạnh hoặc phía sau chai, kèm chú thích chữ viết tay",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1456,7 +1456,7 @@
    "spec": "Dùng tỷ lệ ≤ 1.2× (ảnh gốc kích thước nhỏ)",
    "when": "Mọi bố cục",
    "placement": "Đặt đứng, bộ ba xếp hơi chồng nhẹ",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1468,7 +1468,7 @@
    "spec": "Xoay −6° đến −12°, xếp chồng theo đường chéo",
    "when": "Các bố cục POINT / swatch",
    "placement": "Bên cạnh hoặc phía sau chai, kèm chú thích chữ viết tay",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1480,7 +1480,7 @@
    "spec": "Dùng tỷ lệ ≤ 1.2× (ảnh gốc kích thước nhỏ)",
    "when": "Mọi bố cục",
    "placement": "Đặt đứng, bộ ba xếp hơi chồng nhẹ",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1492,7 +1492,7 @@
    "spec": "Xoay −6° đến −12°, xếp chồng theo đường chéo",
    "when": "Các bố cục POINT / swatch",
    "placement": "Bên cạnh hoặc phía sau chai, kèm chú thích chữ viết tay",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
    "origin": "hq_psd"
   },
   {

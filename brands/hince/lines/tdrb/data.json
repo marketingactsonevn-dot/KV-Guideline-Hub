@@ -6,7 +6,7 @@
  "name": "hince True Dimension Radiance Balm",
  "catalog": "hince/hince_true_dimension_radiance_balm",
  "product_type": "highlighter / blush balm stick (sáp trang điểm bắt sáng dạng thỏi, 10g)",
- "use_when": "Thiết kế ảnh/video cho hince True Dimension Radiance Balm màu core LT003 Gleaming, TP006 Lil Mauve (look 'Shelly glow' nắp bạc); LT001/TP002/TP003 đọc collection tdrb_glow_up; TP001/TP005 đọc collection Chill Voyage.",
+ "use_when": "Thiết kế ảnh/video cho hince True Dimension Radiance Balm màu core LT003 Gleaming, TP006 Lil Mauve (look 'Shelly glow' nắp bạc); LT001/TP002/TP003 đọc collection tdrb_glow_up; TP001/TP005 đọc collection rgt_26ss_chill_voyage; 3 màu mới LT004 Bitter Rose, LT005 Bronze, TP008 Harsh đọc collection c_26fw_spice_up.",
  "aliases": [
   "hince True Dimension Radiance Balm",
   "True Dimension Radiance Balm",
@@ -78,7 +78,7 @@
  ],
  "sources": [
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince True Dimension Radiance Balm/Description/ (34 JPG New_colors_Long_ver_Shopee_CUT_VIE___Shelly_Glow__01_01–07_04, 2000 px)",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince True Dimension Radiance Balm/Description/ (34 JPG New_colors_Long_ver_Shopee_CUT_VIE___Shelly_Glow__01_01–07_04, 2000 px)",
    "what": "toàn bộ look Shelly glow (flattened JPG — font chưa xác minh): bìa, tab 3 màu, POINT, dải màu, hướng dẫn chọn màu"
   },
   {
@@ -86,7 +86,7 @@
    "what": "PDF Long ver (raster, không có text layer)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince True Dimension Radiance Balm/Description/hince_True_Dimension_Radiance_Balm_Description_VIE_New_colors_Long_ver_new3__VN__Full.psb",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince True Dimension Radiance Balm/Description/hince_True_Dimension_Radiance_Balm_Description_VIE_New_colors_Long_ver_new3__VN__Full.psb",
    "what": "PSB 3.7 GB — vượt giới hạn trích xuất 2.5 GB, chưa đọc layer"
   },
   {
@@ -94,7 +94,7 @@
    "what": "SKU 800: Constantia 40 caps #FFF9FA (INNER GLOW / SLIM-FITTING TEXTURE / DELICATE & SHEER COLORS / MULTI-USAGE), Akkurat 20–21"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince True Dimension Radiance Balm/Nukki/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince True Dimension Radiance Balm/Nukki/",
    "what": "cut-out LT003, TP006 (nắp bạc) + vệt sáp"
   },
   {

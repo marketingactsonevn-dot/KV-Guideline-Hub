@@ -29,9 +29,9 @@
   "6. Start from `templates/*.html`, preserve `html{overflow:hidden;background:...}`, render and visually inspect before delivery."
  ],
  "counts": {
-  "units_total": 43,
-  "lines": 25,
-  "collections": 17
+  "units_total": 45,
+  "lines": 26,
+  "collections": 18
  },
  "shade_lookup": {
   "10": [
@@ -92,6 +92,7 @@
    "ndep_all_about_attitude",
    "arep",
    "hmc",
+   "jtglb",
    "mdg",
    "nb",
    "nbm",
@@ -110,6 +111,7 @@
    "ndep_all_about_attitude",
    "arep",
    "hmc",
+   "jtglb",
    "mdg",
    "nb",
    "nbm",
@@ -128,6 +130,7 @@
    "ndep_the_narrative",
    "arep",
    "hmc",
+   "jtglb",
    "mdg",
    "nb",
    "nbm",
@@ -146,6 +149,7 @@
    "rgt_blue_dive",
    "arep",
    "hmc",
+   "jtglb",
    "mdg",
    "nb",
    "nbm",
@@ -164,6 +168,7 @@
    "rgt_blue_dive",
    "arep",
    "hmc",
+   "jtglb",
    "mdg",
    "nb",
    "nbm",
@@ -186,6 +191,68 @@
    "c_24fw",
    "arep"
   ],
+  "011": [
+   "c_26fw_spice_up"
+  ],
+  "blow": [
+   "c_26fw_spice_up"
+  ],
+  "012": [
+   "c_26fw_spice_up"
+  ],
+  "rosepepper": [
+   "c_26fw_spice_up"
+  ],
+  "013": [
+   "c_26fw_spice_up"
+  ],
+  "spice": [
+   "c_26fw_spice_up"
+  ],
+  "r039": [
+   "c_26fw_spice_up"
+  ],
+  "roselle": [
+   "c_26fw_spice_up"
+  ],
+  "r040": [
+   "c_26fw_spice_up"
+  ],
+  "vanillabean": [
+   "c_26fw_spice_up"
+  ],
+  "r041": [
+   "c_26fw_spice_up"
+  ],
+  "cinnamon": [
+   "c_26fw_spice_up"
+  ],
+  "sweetner": [
+   "c_26fw_spice_up",
+   "se"
+  ],
+  "saltycocoa": [
+   "c_26fw_spice_up",
+   "se"
+  ],
+  "lt004": [
+   "c_26fw_spice_up"
+  ],
+  "bitterrose": [
+   "c_26fw_spice_up"
+  ],
+  "lt005": [
+   "c_26fw_spice_up"
+  ],
+  "bronze": [
+   "c_26fw_spice_up"
+  ],
+  "tp008": [
+   "c_26fw_spice_up"
+  ],
+  "harsh": [
+   "c_26fw_spice_up"
+  ],
   "g001": [
    "c_signature",
    "sbs"
@@ -193,6 +260,7 @@
   "clear": [
    "c_signature",
    "rgt_26ss_chill_voyage",
+   "jtglb",
    "sbs"
   ],
   "g002": [
@@ -411,6 +479,7 @@
    "mewl_the_beginning",
    "nbm_nu_blur",
    "hmc",
+   "jtglb",
    "mdg",
    "nb",
    "nbm",
@@ -453,6 +522,7 @@
   "07": [
    "nbm_nu_blur",
    "hmc",
+   "jtglb",
    "mdg",
    "nb",
    "nbm"
@@ -466,6 +536,7 @@
    "nbm_nu_blur",
    "rgt_26ss_chill_voyage",
    "hmc",
+   "jtglb",
    "mdg",
    "nb",
    "nbm"
@@ -796,6 +867,33 @@
   "trench": [
    "hmc"
   ],
+  "00": [
+   "jtglb"
+  ],
+  "berrychou": [
+   "jtglb"
+  ],
+  "rawrosejam": [
+   "jtglb"
+  ],
+  "figpuree": [
+   "jtglb"
+  ],
+  "currantjam": [
+   "jtglb"
+  ],
+  "grapy": [
+   "jtglb"
+  ],
+  "taro": [
+   "jtglb"
+  ],
+  "darkcocoa": [
+   "jtglb"
+  ],
+  "pumpkinspice": [
+   "jtglb"
+  ],
   "nudew": [
    "mdg"
   ],
@@ -1002,6 +1100,137 @@
    "c_24fw",
    "arep"
   ],
+  "spiceupcollection": [
+   "c_26fw_spice_up"
+  ],
+  "c26fwspiceup": [
+   "c_26fw_spice_up"
+  ],
+  "26fwspiceupcollection": [
+   "c_26fw_spice_up"
+  ],
+  "26fwspiceup": [
+   "c_26fw_spice_up"
+  ],
+  "2026fwspiceup": [
+   "c_26fw_spice_up"
+  ],
+  "26spiceupcollection": [
+   "c_26fw_spice_up"
+  ],
+  "spiceup": [
+   "c_26fw_spice_up"
+  ],
+  "스파이스업": [
+   "c_26fw_spice_up"
+  ],
+  "bstthudong2026hince": [
+   "c_26fw_spice_up"
+  ],
+  "thudong2026hince": [
+   "c_26fw_spice_up"
+  ],
+  "011blow": [
+   "c_26fw_spice_up"
+  ],
+  "012rosepepper": [
+   "c_26fw_spice_up"
+  ],
+  "013spice": [
+   "c_26fw_spice_up"
+  ],
+  "blow": [
+   "c_26fw_spice_up"
+  ],
+  "rosepepper": [
+   "c_26fw_spice_up"
+  ],
+  "spice": [
+   "c_26fw_spice_up"
+  ],
+  "r039roselle": [
+   "c_26fw_spice_up"
+  ],
+  "r040vanillabean": [
+   "c_26fw_spice_up"
+  ],
+  "r041cinnamon": [
+   "c_26fw_spice_up"
+  ],
+  "roselle": [
+   "c_26fw_spice_up"
+  ],
+  "vanillabean": [
+   "c_26fw_spice_up"
+  ],
+  "cinnamon": [
+   "c_26fw_spice_up"
+  ],
+  "sweetner": [
+   "c_26fw_spice_up",
+   "se"
+  ],
+  "sweetener": [
+   "c_26fw_spice_up"
+  ],
+  "saltycocoa": [
+   "c_26fw_spice_up",
+   "se"
+  ],
+  "lt004bitterrose": [
+   "c_26fw_spice_up"
+  ],
+  "lt005bronze": [
+   "c_26fw_spice_up"
+  ],
+  "tp008harsh": [
+   "c_26fw_spice_up"
+  ],
+  "bitterrose": [
+   "c_26fw_spice_up"
+  ],
+  "bronze": [
+   "c_26fw_spice_up"
+  ],
+  "harsh": [
+   "c_26fw_spice_up"
+  ],
+  "로즈페퍼": [
+   "c_26fw_spice_up"
+  ],
+  "스파이스": [
+   "c_26fw_spice_up"
+  ],
+  "바닐라빈": [
+   "c_26fw_spice_up"
+  ],
+  "시나몬": [
+   "c_26fw_spice_up"
+  ],
+  "솔티코코아": [
+   "c_26fw_spice_up"
+  ],
+  "비터로즈": [
+   "c_26fw_spice_up"
+  ],
+  "r039": [
+   "c_26fw_spice_up"
+  ],
+  "r040": [
+   "c_26fw_spice_up"
+  ],
+  "r041": [
+   "c_26fw_spice_up"
+  ],
+  "lt004": [
+   "c_26fw_spice_up"
+  ],
+  "lt005": [
+   "c_26fw_spice_up"
+  ],
+  "tp008": [
+   "c_26fw_spice_up"
+  ],
   "signaturecollection": [
    "c_signature",
    "sbp",
@@ -1061,6 +1290,7 @@
   "clear": [
    "c_signature",
    "rgt_26ss_chill_voyage",
+   "jtglb",
    "sbs",
    "tdrb"
   ],
@@ -2907,6 +3137,117 @@
   "bmpick": [
    "hmc"
   ],
+  "hincejamtoglidelipbalm": [
+   "jtglb"
+  ],
+  "jtglb": [
+   "jtglb"
+  ],
+  "jamtoglidelipbalm": [
+   "jtglb"
+  ],
+  "jamtoglide": [
+   "jtglb"
+  ],
+  "sonduongmuthince": [
+   "jtglb"
+  ],
+  "sonduongmoijamtoglide": [
+   "jtglb"
+  ],
+  "sonduongtuyphince": [
+   "jtglb"
+  ],
+  "잼투글라이드립밤": [
+   "jtglb"
+  ],
+  "잼투글라이드": [
+   "jtglb"
+  ],
+  "hyalserumglowlipbalm": [
+   "jtglb"
+  ],
+  "3dhyalsphere": [
+   "jtglb"
+  ],
+  "scentpairing": [
+   "jtglb"
+  ],
+  "blowpackage": [
+   "jtglb"
+  ],
+  "00clear": [
+   "jtglb"
+  ],
+  "01berrychou": [
+   "jtglb"
+  ],
+  "02rawrosejam": [
+   "jtglb"
+  ],
+  "03figpuree": [
+   "jtglb"
+  ],
+  "04currantjam": [
+   "jtglb"
+  ],
+  "05grapy": [
+   "jtglb"
+  ],
+  "06taro": [
+   "jtglb"
+  ],
+  "07darkcocoa": [
+   "jtglb"
+  ],
+  "08pumpkinspice": [
+   "jtglb"
+  ],
+  "berrychou": [
+   "jtglb"
+  ],
+  "rawrosejam": [
+   "jtglb"
+  ],
+  "figpuree": [
+   "jtglb"
+  ],
+  "currantjam": [
+   "jtglb"
+  ],
+  "grapy": [
+   "jtglb"
+  ],
+  "taro": [
+   "jtglb"
+  ],
+  "darkcocoa": [
+   "jtglb"
+  ],
+  "pumpkinspice": [
+   "jtglb"
+  ],
+  "베리슈": [
+   "jtglb"
+  ],
+  "로로즈잼": [
+   "jtglb"
+  ],
+  "피그퓨레": [
+   "jtglb"
+  ],
+  "커런트잼": [
+   "jtglb"
+  ],
+  "그레이피": [
+   "jtglb"
+  ],
+  "다크코코아": [
+   "jtglb"
+  ],
+  "펌킨스파이스": [
+   "jtglb"
+  ],
   "hincekingsberryvitanightcream": [
    "kvn"
   ],
@@ -4116,7 +4457,7 @@
  "hub_root": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/",
  "live_site": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/",
  "data_root": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/",
- "release_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261201/hince-KV-Guideline-Kit-v4.zip",
+ "release_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/hince-KV-Guideline-Kit-v4.zip",
  "search_url_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/?q={query}",
  "languages": [
   "vi",

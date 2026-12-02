@@ -103,11 +103,11 @@
  ],
  "sources": [
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_05_Apricot_Blush_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_05_Apricot_Blush_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
    "what": "SKU 1000×1000: 'Apricot Edition' lettering (y131–190, x323–671) and shade label (y774–874). Named 'Apple_Edition' by mistake — the whole SKU folder carries that name."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Description/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_No_model_RTW_Eye_Palette_ColorChart__VN_03.jpg",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Description/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_No_model_RTW_Eye_Palette_ColorChart__VN_03.jpg",
    "what": "Description page 1000×7386: Apricot Blush hero 189–1740, header 1863–2185, chips 2291–3041, swatch strip 3091–3491. Flat JPG, fonts by eye."
   },
   {
@@ -115,11 +115,11 @@
    "what": "RTWL 2025 Description PSD: line-up and colour chart row 04, label fonts, 04 smear smart object (line-level, not Apricot-specific)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Nukki/bbia__bbia-ready-to-wear-water-lipstick__04-wet-apricot__bbia-apricot-edition__no-pack__product__473b751e8c4268954ef2.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Nukki/bbia__bbia-ready-to-wear-water-lipstick__04-wet-apricot__bbia-apricot-edition__no-pack__product__473b751e8c4268954ef2.png",
    "what": "lipstick cut-out 741×3035"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__05-apricot-blush__bbia-apricot-edition__no-pack__product__6dbc8fc6a719f9b8f711.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__05-apricot-blush__bbia-apricot-edition__no-pack__product__6dbc8fc6a719f9b8f711.png",
    "what": "palette cut-out 4917×3748 (closed lid, front)"
   },
   {
@@ -127,7 +127,7 @@
    "what": "press release 2023-03-14 (concept, product list, scrunchie GWP, KR names)"
   },
   {
-   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "file": "BCPP_WORKSPACE/BBIA_PRODUCT_INFO.tsv",
    "what": "VN descriptors; collection 'Apricot Edition' for both lines"
   }
  ],

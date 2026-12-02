@@ -2,7 +2,7 @@
 Live Brand Portal: https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/
 Isolated Brand Data Root: https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/
 AI Agent Manifest: https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/agents.json
-Full Offline Kit ZIP: https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261201/BBIA-KV-Guideline-Kit-v4.zip
+Full Offline Kit ZIP: https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/BBIA-KV-Guideline-Kit-v4.zip
 ## Brand Master Rules
 - Story: BBIA là thương hiệu makeup Hàn Quốc ra đời ngày 17/03/2004, làm mới nhận diện (BI) năm 2022 với slogan BE BRAVE AS I AM: tự tin là chính mình. Thương hiệu sống bằng màu son: Brave Red là màu chữ ký, hai tông hồng Mood Pink và Salmon Pink làm nền dịu. Trang thiết kế của BBIA sáng, nhiều khoảng trắng, chữ Univers mở rộng đậm và ảnh cận mặt rạng rỡ.
 - Brand Palette: #E44B55 (màu nhấn), #D6C9CA (nền), #EAA09C (nền), #FFFFFF (nền), #231F20 (chữ), #2D2D2D (chữ), #8A8B93 (nền), #F4D7D8 (nền)
