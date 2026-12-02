@@ -98,15 +98,15 @@
    "what": "Extra BN: 3 artboards 1200×1201 (KV, COLOR CHART, VIDEO)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Description/BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION.psd",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Description/BBIA_Over_Glaze_Caramel_Edition_Description_VIE_CARAMEL_EDITION.psd",
    "what": "original (read only); psd-tools exports"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Extra/",
    "what": "BN_CARAMEL_EDITION.png, _COLOR_CHART.png, BN_VIDEO.png (refs)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/",
    "what": "bottle cut-outs and gloss smears 19–23"
   },
   {
@@ -1070,7 +1070,7 @@
    "spec": "use ≤ 1.2×",
    "when": "Mọi bố cục",
    "placement": "Cụm 5 chai, chai ở giữa cao nhất",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1082,7 +1082,7 @@
    "spec": "Phía sau chai, nghiêng nhẹ",
    "when": "Các trang màu",
    "placement": "Bên trái cụm ảnh ghép",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1094,7 +1094,7 @@
    "spec": "use ≤ 1.2×",
    "when": "Mọi bố cục",
    "placement": "Cụm 5 chai, chai ở giữa cao nhất",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1106,7 +1106,7 @@
    "spec": "Phía sau chai, nghiêng nhẹ",
    "when": "Các trang màu",
    "placement": "Bên trái cụm ảnh ghép",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1118,7 +1118,7 @@
    "spec": "use ≤ 1.2×",
    "when": "Mọi bố cục",
    "placement": "Cụm 5 chai, chai ở giữa cao nhất",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1130,7 +1130,7 @@
    "spec": "Phía sau chai, nghiêng nhẹ",
    "when": "Các trang màu",
    "placement": "Bên trái cụm ảnh ghép",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1142,7 +1142,7 @@
    "spec": "use ≤ 1.2×",
    "when": "Mọi bố cục",
    "placement": "Cụm 5 chai, chai ở giữa cao nhất",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1154,7 +1154,7 @@
    "spec": "Phía sau chai, nghiêng nhẹ",
    "when": "Các trang màu",
    "placement": "Bên trái cụm ảnh ghép",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1166,7 +1166,7 @@
    "spec": "use ≤ 1.2×",
    "when": "Mọi bố cục",
    "placement": "Cụm 5 chai, chai ở giữa cao nhất",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1178,7 +1178,7 @@
    "spec": "Phía sau chai, nghiêng nhẹ",
    "when": "Các trang màu",
    "placement": "Bên trái cụm ảnh ghép",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
    "origin": "hq_psd"
   },
   {

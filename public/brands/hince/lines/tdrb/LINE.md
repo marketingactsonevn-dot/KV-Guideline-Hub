@@ -1,7 +1,7 @@
 # hince True Dimension Radiance Balm — hince
 
 `line` · id `tdrb` · loại: highlighter / blush balm stick (sáp trang điểm bắt sáng dạng thỏi, 10g)
-**Dùng khi:** Thiết kế ảnh/video cho hince True Dimension Radiance Balm màu core LT003 Gleaming, TP006 Lil Mauve (look 'Shelly glow' nắp bạc); LT001/TP002/TP003 đọc collection tdrb_glow_up; TP001/TP005 đọc collection Chill Voyage.
+**Dùng khi:** Thiết kế ảnh/video cho hince True Dimension Radiance Balm màu core LT003 Gleaming, TP006 Lil Mauve (look 'Shelly glow' nắp bạc); LT001/TP002/TP003 đọc collection tdrb_glow_up; TP001/TP005 đọc collection rgt_26ss_chill_voyage; 3 màu mới LT004 Bitter Rose, LT005 Bronze, TP008 Harsh đọc collection c_26fw_spice_up.
 Tên gọi khác: hince True Dimension Radiance Balm, True Dimension Radiance Balm, Radiance Balm, radiance balm hince, TDRB, Volume Glow Stick, glow stick hince, thỏi bắt sáng hince, sáp bắt sáng hince, highlighter hince, má hồng thỏi hince, sáp trang điểm hince, Shelly glow, Shelly Glow, shellyglow, New colors, NEW 3 COLORS, LT003, Gleaming, TP006, Lil Mauve, Lil mauve, LT001, Light, TP002, Dawn Ray, TP003, Tender Room, TP001, Clear, TP005, Shelly Pink, Inner Glow
 
 **Nhìn `BOARD.webp` trước** (lettering, element, màu, sản phẩm và template của unit trên một ảnh).

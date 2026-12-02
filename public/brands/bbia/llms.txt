@@ -4,7 +4,7 @@
 > Live Brand Portal (Static HTML per dossier): https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/
 > Direct Search URL: https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/?q={query} (emits JSON to `<script id="kv-search-result">`)
 > Languages: VI (canonical for AI), EN & KO isolated in `https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/_i18n/{en,ko}/{unit_id}.json` (`?lang=en|ko`)
-> Full Offline AI Kit (ZIP): https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261201/BBIA-KV-Guideline-Kit-v4.zip
+> Full Offline AI Kit (ZIP): https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/BBIA-KV-Guideline-Kit-v4.zip
 
 ## AI Agent Quick-Start Protocol
 1. Resolve target unit via `https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/agents.json` (`shade_lookup` / `alias_lookup`), `https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/index.json`, or `https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/?q=<brief>`.

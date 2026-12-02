@@ -2,9 +2,9 @@
 /**
  * Comprehensive Verification Suite for KV.ARCHIVE Unified Multi-Brand Guideline Hub:
  * 1. Zero-JS HTTP & Static SSR Audit
- * 2. 42/42 Search Regression Parity (find.ts vs kit4/find.py) + Hangul
- * 3. Headless Chrome (CDP) 110/110 Route Audit (0 console errors, 0 404s, 0 broken images, 0 missing disk assets)
- * 4. Real-click E2E tests (Brand Switcher, 🌐 VI/EN/KR, ?q= redirect, ⌘K Enter, AIGuide clear, Console Drawer, 309/309 Briefs)
+ * 2. 46/46 Search Regression Parity (find.ts vs kit4/find.py) + Hangul
+ * 3. Headless Chrome (CDP) 112/112 Route Audit (0 console errors, 0 404s, 0 broken images, 0 missing disk assets, 0 local machine paths)
+ * 4. Real-click E2E tests (Brand Switcher, 🌐 VI/EN/KR, ?q= redirect, ⌘K Enter, AIGuide clear, Console Drawer, 315/315 Briefs)
  * 5. Desktop (1440px, 1200px) & Mobile (375px) overflow + QA screenshot capture
  */
 import { spawn, spawnSync } from 'node:child_process';
@@ -53,7 +53,7 @@ for (const ep of staticEndpoints) {
   check(r.ok && txt.length > 40, `HTTP ${r.status} ${ep} (${txt.length} B)`);
 }
 
-for (const route of ['/hince/vbo/', '/bbia/og_cafe_in/', '/hince/formats/', '/bbia/formats/']) {
+for (const route of ['/hince/vbo/', '/hince/jtglb/', '/hince/c_26fw_spice_up/', '/bbia/og_cafe_in/', '/hince/formats/', '/bbia/formats/']) {
   const r = await fetch(`${BASE}${route}`);
   const html = await r.text();
   const hasJson = html.includes('id="unit-data-json"');
@@ -61,9 +61,9 @@ for (const route of ['/hince/vbo/', '/bbia/og_cafe_in/', '/hince/formats/', '/bb
   check(r.ok && hasJson && hasH1, `Zero-JS SSR ${route} (h1=${hasH1}, unit-data-json=${hasJson})`);
 }
 
-/* ---------- 2. 42/42 PARITY CHECK VS kit4/find.py + HANGUL ---------- */
+/* ---------- 2. SEARCH PARITY CHECK VS kit4/find.py + HANGUL ---------- */
 console.log('\n=== 2. SEARCH PARITY (find.ts vs find.py) + HANGUL ===');
-// Collect all 110 static routes from dist/
+// Collect all 112 static routes from dist/
 function listHtmlRoutes(dir, prefix = '') {
   const out = [];
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -75,10 +75,10 @@ function listHtmlRoutes(dir, prefix = '') {
   return out.sort();
 }
 const allRoutes = listHtmlRoutes(DIST_DIR);
-check(allRoutes.length === 110, `Built static routes count = ${allRoutes.length} (expected 110)`);
+check(allRoutes.length === 112, `Built static routes count = ${allRoutes.length} (expected 112)`);
 
 /* ---------- 3. LAUNCH HEADLESS CHROME OVER CDP ---------- */
-console.log('\n=== 3. HEADLESS CHROME CDP AUDIT (110 ROUTES + INTERACTIONS) ===');
+console.log('\n=== 3. HEADLESS CHROME CDP AUDIT (112 ROUTES + INTERACTIONS) ===');
 const CDP_PORT = 9229;
 const userDataDir = `/tmp/kv-hub-verify-${Date.now()}`;
 const chromeProc = spawn(CHROME, [
@@ -198,10 +198,10 @@ for (const route of allRoutes) {
   if (!info?.title) emptyRoutes.push(route);
   for (const b of info?.broken || []) brokenImgs.push(`${route} -> ${b}`);
 }
-check(emptyRoutes.length === 0, `All 110 routes rendered h1 title (empty=${emptyRoutes.length})`);
-check(pageErrors.length === 0, `Zero JS runtime exceptions across 110 routes (found=${pageErrors.length})`);
-check(httpErrors.length === 0, `Zero HTTP >=400 errors across 110 routes (found=${httpErrors.length})`);
-check(brokenImgs.length === 0, `Zero broken images across 110 routes (found=${brokenImgs.length})`);
+check(emptyRoutes.length === 0, `All 112 routes rendered h1 title (empty=${emptyRoutes.length})`);
+check(pageErrors.length === 0, `Zero JS runtime exceptions across 112 routes (found=${pageErrors.length})`);
+check(httpErrors.length === 0, `Zero HTTP >=400 errors across 112 routes (found=${httpErrors.length})`);
+check(brokenImgs.length === 0, `Zero broken images across 112 routes (found=${brokenImgs.length})`);
 if (pageErrors.length) console.error('  Page errors:', pageErrors.slice(0, 8));
 if (httpErrors.length) console.error('  HTTP errors:', httpErrors.slice(0, 8));
 if (brokenImgs.length) console.error('  Broken imgs:', brokenImgs.slice(0, 8));
@@ -247,11 +247,29 @@ for (const slug of ['hince', 'bbia']) {
     }
   }
 }
-check(missingAssets.length === 0 && nukkiIconCount === 58, `All lettering/element/stage-variant + ${nukkiIconCount}/58 mini-nukki icons exist on disk across 103 dossiers (missing=${missingAssets.length})`);
+check(missingAssets.length === 0 && nukkiIconCount === 59, `All lettering/element/stage-variant + ${nukkiIconCount}/59 mini-nukki icons exist on disk across 105 dossiers (missing=${missingAssets.length})`);
 if (missingAssets.length) console.error('  Missing assets:', missingAssets.slice(0, 12));
 
+// Privacy check: zero local machine paths inside dist/brands/
+let leakedMachinePaths = [];
+function scanPrivacy(dir) {
+  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, ent.name);
+    if (ent.isDirectory()) scanPrivacy(p);
+    else if (/\.(json|md|txt|html)$/i.test(ent.name)) {
+      const txt = fs.readFileSync(p, 'utf8');
+      if (/\/Users\/nguyenle|\/Volumes\/Soi\.8607/.test(txt)) {
+        leakedMachinePaths.push(path.relative(DIST_DIR, p));
+      }
+    }
+  }
+}
+scanPrivacy(path.join(DIST_DIR, 'brands'));
+check(leakedMachinePaths.length === 0, `Zero local machine paths leaked into dist/brands/ (found=${leakedMachinePaths.length})`);
+if (leakedMachinePaths.length) console.error('  Leaked paths:', leakedMachinePaths.slice(0, 8));
+
 /* ---------- 4. INTERACTIVE E2E & PARITY IN BROWSER ---------- */
-console.log('\n=== 4. INTERACTIVE E2E (BRAND SWITCHER, 🌐 VI/EN/KR, ?q=, 42/42 PARITY, 309 BRIEFS) ===');
+console.log('\n=== 4. INTERACTIVE E2E (BRAND SWITCHER, 🌐 VI/EN/KR, ?q=, 46/46 PARITY, 315 BRIEFS) ===');
 
 // 4a. Brand Switcher preserving route (/hince/formats/ -> /bbia/formats/)
 await goto('/hince/formats/', 250);
@@ -310,6 +328,7 @@ const PARITY_QUERIES = {
     'second skin foundation', 'second skin glow cushion', 'second skin mesh matte cushion',
     'new depth eyeshadow palette', 'all round eye palette', 'signature brow shaper',
     'raw crush', 'on mute', 'pink reason',
+    'jam to glide 08 pumpkin spice', 'spice up 012 rose pepper', 'spice up R041 cinnamon', 'spice up sweetner',
   ],
   bbia: [
     'over glaze 14 maple syrup', 'over glaze stick', 'glow tint watercolor 21', 'milky juicy 09',
@@ -320,7 +339,7 @@ const PARITY_QUERIES = {
   ],
 };
 const HANGUL_QUERIES = {
-  hince: [['시그니처', 'c_signature'], ['누블러', 'nb']],
+  hince: [['시그니처', 'c_signature'], ['누블러', 'nb'], ['잼투글라이드', 'jtglb'], ['스파이스업', 'c_26fw_spice_up']],
   bbia: [['살구', 'ed_apricot'], ['다우니피그', 'dc']],
 };
 
@@ -366,7 +385,7 @@ for (const slug of ['hince', 'bbia']) {
   briefOk += res.ok;
   briefTotal += res.total;
 }
-check(briefOk === briefTotal && briefTotal === 309, `AI Brief generation across all units × 3 langs: ${briefOk}/${briefTotal}`);
+check(briefOk === briefTotal && briefTotal === 315, `AI Brief generation across all units × 3 langs: ${briefOk}/${briefTotal}`);
 
 /* ---------- 5. RESPONSIVE OVERFLOW & VISUAL QA SCREENSHOTS ---------- */
 console.log('\n=== 5. DESKTOP & MOBILE OVERFLOW CHECK + QA SCREENSHOTS ===');
@@ -390,6 +409,8 @@ await snap('/hince/catalog/', '08_hince_catalog_desktop.png', 1440, 960, false, 
 await snap('/hince/vbo/', '09_mobile_hince_375.png', 375, 812, true, false);
 await snap('/bbia/formats/', '10_mobile_bbia_375.png', 375, 812, true, false);
 await snap('/', '17_mobile_hub_375.png', 375, 812, true, false);
+await snap('/hince/jtglb/', '18_hince_jtglb_vi.png', 1440, 1200, false, false);
+await snap('/hince/c_26fw_spice_up/', '19_hince_spice_up_vi.png', 1440, 1200, false, false);
 
 // 5b. Extra QA proofs: STUDIO.DS v1.0 Shell Contract, Midnight Console, Interactive Console Drawer, Safe-Zone Overlay ON, Repaired Letterings
 await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 960, deviceScaleFactor: 1, mobile: false });

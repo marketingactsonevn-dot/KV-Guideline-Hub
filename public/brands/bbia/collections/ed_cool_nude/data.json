@@ -152,15 +152,15 @@
  ],
  "sources": [
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_06_Cool_Standard_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/SKU/BBIA_Ready_To_Wear_Eye_Palette_06_Cool_Standard_Apple_Edition_SKU_SKU_RTW_EYE_PALETTE.png",
    "what": "SKU 1000×1000: 'Coolnude Edition' gradient lettering (y120–163, x319–680) and shade label (y774–874). Named 'Apple_Edition' by mistake (whole SKU folder)."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Description/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_No_model_RTW_Eye_Palette_ColorChart__VN_03.jpg",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Description/BBIA_Ready_To_Wear_Eye_Palette_Description_VIE_01_08_No_model_RTW_Eye_Palette_ColorChart__VN_03.jpg",
    "what": "Description page: Cool Standard hero 3936–5435 (lilac, hard acrylic shadow), header 5537–5845, chips 5951–6701, swatch strip 6749–7149. Flat JPG."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Concept Shot/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Concept Shot/",
    "what": "BBIA_Ready_To_Wear_Eye_Palette_Concept_Product_09–13.jpg: the Cool Nude family shoot (flatlay 09, standing 10, two palettes 11, hard shadow 12, pans 13). The same photos are in Water Lipstick Concept_Product_01–04 and Last Auto Gel Eyeliner Concept_Product_11–14; file names do not say 'Cool Nude' — identified by the products."
   },
   {
@@ -168,23 +168,23 @@
    "what": "RTWL 2025 PSD: smart objects '삐아_먼지나방_에디션_레디_투_웨어_워터_립스틱_01/02' (Wet Plum on a pink podium, Wet Plum with smear) and '…쿨-누드-에디션_제형' (the 05 smear); label fonts and colours"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Description/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Description/",
    "what": "BBIA_Last_Auto_Gel_Eyeliner_Cool_Nude_Edition_Description_Cool_Nude_Auto_Gel_Eyeliner_{2,9,11,13}.gif (1000×350/469): hand swatch, aegyosal / eyeliner / lip-liner tutorials with numbered dots above pencils and scribbles"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/SKU/BBIA_Last_Auto_Gel_Eyeliner_16_COOL_BEIGE_SKU_Single_SKU.jpg",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/SKU/BBIA_Last_Auto_Gel_Eyeliner_16_COOL_BEIGE_SKU_Single_SKU.jpg",
    "what": "LAGE SKU 16 / 17: colour label rectangle (x544–863, y324–375) with white caps, pencil pair, eye swatch photo"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Nukki/",
    "what": "pencil cut-outs 16 (…product__616fac53…) / 17 (…product__91aa7087…) 397×6509 and scribble textures 16 (d63dfe0f…) / 17 (40a1553e…)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Nukki/bbia__bbia-ready-to-wear-water-lipstick__05-wet-plum__bbia-cool-nude-edition__no-pack__product__4a931983c227ae92298d.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Water Lipstick/Nukki/bbia__bbia-ready-to-wear-water-lipstick__05-wet-plum__bbia-cool-nude-edition__no-pack__product__4a931983c227ae92298d.png",
    "what": "lipstick cut-out 05"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__06-cool-standard__bbia-cool-nude-edition__no-pack__product__34ce2ec13ad33ad2e886.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Nukki/bbia__bbia-ready-to-wear-eye-palette__06-cool-standard__bbia-cool-nude-edition__no-pack__product__34ce2ec13ad33ad2e886.png",
    "what": "palette cut-out 06"
   },
   {
@@ -192,7 +192,7 @@
    "what": "press releases 2023-08-16 / 08-21 (먼지나방 co-development, product list, KR names)"
   },
   {
-   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "file": "BCPP_WORKSPACE/BBIA_PRODUCT_INFO.tsv",
    "what": "VN descriptors; collection 'Cool Nude Edition' for all three lines"
   }
  ],

@@ -1,7 +1,7 @@
 # hince Single Eyeshadow — hince
 
 `line` · id `se` · loại: single eyeshadow
-**Dùng khi:** Thiết kế ảnh SKU / thẻ sản phẩm trung tính cho phấn mắt 1 ô hince Single Eyeshadow (Blue Voyage, Chill Wave, Sand Vibe); mọi bài mang không khí mùa hè biển/vỏ sò thì dùng collection rgt_26ss_chill_voyage. Không dùng cho hince New Depth Single Eyeshadow (dòng khác).
+**Dùng khi:** Thiết kế ảnh SKU / thẻ sản phẩm trung tính cho phấn mắt 1 ô hince Single Eyeshadow (Blue Voyage, Chill Wave, Sand Vibe thuộc rgt_26ss_chill_voyage; Sweetner, Salty Cocoa thuộc c_26fw_spice_up); mọi bài mang mood theo mùa thì mở collection tương ứng. Không dùng cho hince New Depth Single Eyeshadow (dòng khác).
 Tên gọi khác: hince Single Eyeshadow, Single Eyeshadow, Single Eye Shadow, single eyeshadow hince, se, phấn mắt 1 ô hince, phấn mắt đơn hince, phấn mắt đơn 2-in-1, phấn mắt vỏ sò hince, Blue Voyage, blue voyage, Chill Wave, chill wave, Sand Vibe, sand vibe, SAND VIBE, CHILL WAVE, BLUE VOYAGE
 
 **Nhìn `BOARD.webp` trước** (lettering, element, màu, sản phẩm và template của unit trên một ảnh).
@@ -32,6 +32,8 @@ Mood: sạch sẽ, tinh gọn · white · Vỏ hộp trong suốt · chất ph�
 |  | Blue Voyage | #9CA7C9 | lấy mẫu nửa vỏ sò trên cut-out Nukki 4129e3 (facts.json không có hex) |
 |  | Chill Wave | #C7CDD3 | facts.json |
 |  | Sand Vibe | #DDA399 | facts.json |
+|  | Sweetner | #EBBBB7 | Swatch PNG Spice Up + facts.json |
+|  | Salty Cocoa | #CAA3A8 | Swatch PNG Spice Up + facts.json |
 
 ## Bảng màu
 | Vai trò | HEX | Dùng cho | Nguồn |

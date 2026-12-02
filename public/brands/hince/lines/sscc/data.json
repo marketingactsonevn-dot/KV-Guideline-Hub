@@ -127,11 +127,11 @@
    "what": "SKU Island 800: tuýp + cọ trên nền shade, chữ hince OFFICIAL"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Cover Concealer/Nukki",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Second Skin Cover Concealer/Nukki",
    "what": "ảnh cắt tuýp + cọ (17 Fair, bản không màu) và vệt kem 17/21/22/23"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Second Skin Cover Concealer/SKU",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Second Skin Cover Concealer/SKU",
    "what": "ảnh SKU từng màu + SKU Website (mảng màu + người mẫu), có cả 24 Deep"
   },
   {
@@ -139,7 +139,7 @@
    "what": "tên line, 4 shade + hex, collection The Moment Collection"
   },
   {
-   "file": "/Users/nguyenle/Documents/BCPP/HINCE_PRODUCT_INFO.tsv",
+   "file": "BCPP_WORKSPACE/HINCE_PRODUCT_INFO.tsv",
    "what": "Kem che khuyết điểm 6.5g, SKU HC-SSCC-xx-R, undertone"
   }
  ],

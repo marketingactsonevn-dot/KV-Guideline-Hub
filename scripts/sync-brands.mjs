@@ -21,10 +21,36 @@ const I18N_PACKS = path.join(BCPP_TASK, 'i18n', 'packs');
 
 const GH_OWNER = process.env.KV_GH_OWNER || 'marketingactsonevn-dot';
 const HUB_REPO = process.env.KV_HUB_REPO || 'KV-Guideline-Hub';
-const RELEASE_TAG = process.env.KV_RELEASE_TAG || 'v4-20261201';
+const RELEASE_TAG = process.env.KV_RELEASE_TAG || 'v4-20261202';
 const SITE_ORIGIN = (process.env.KV_SITE_URL || `https://${GH_OWNER}.github.io`).replace(/\/$/, '');
 const BASE_PATH = (process.env.KV_BASE_PATH || '/').replace(/\/?$/, '/');
 const HUB_BASE = `${SITE_ORIGIN}${BASE_PATH}`;
+
+const MACHINE_PATH_RULES = [
+  [/\/Volumes\/Soi\.8607\/Actsone\//g, 'SYNDICATION_ARCHIVE/'],
+  [/\/Users\/nguyenle\/Documents\/BCPP\//g, 'BCPP_WORKSPACE/'],
+  [/\/Users\/nguyenle\//g, 'LOCAL_HOME/'],
+];
+
+function sanitizePublicDir(dir) {
+  let cleaned = 0;
+  const walk = (d) => {
+    for (const ent of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, ent.name);
+      if (ent.isDirectory()) { walk(p); continue; }
+      if (!/\.(json|md|txt|html)$/i.test(ent.name)) continue;
+      const orig = fs.readFileSync(p, 'utf8');
+      let next = orig;
+      for (const [re, rep] of MACHINE_PATH_RULES) next = next.replace(re, rep);
+      if (next !== orig) {
+        fs.writeFileSync(p, next, 'utf8');
+        cleaned++;
+      }
+    }
+  };
+  walk(dir);
+  return cleaned;
+}
 
 const BRAND_DEFS = [
   {
@@ -225,6 +251,8 @@ function syncBrand(b) {
   fs.writeFileSync(path.join(outDir, 'llms.txt'), llms.join('\n') + '\n', 'utf8');
   fs.writeFileSync(path.join(outDir, 'llms-full.txt'), buildBrandLlmsFull(b, brandDataUrl, releaseUrl, outDir, idx), 'utf8');
 
+  const sanitizedFiles = sanitizePublicDir(outDir);
+
   let totalBytes = 0, fileCount = 0;
   const walk = dir => {
     for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -234,7 +262,7 @@ function syncBrand(b) {
     }
   };
   walk(outDir);
-  console.log(`[SYNC ${b.slug}] ${nLines} lines + ${nCols} collections | ${fileCount} files | ${(totalBytes / 1e6).toFixed(1)} MB -> public/brands/${b.slug}`);
+  console.log(`[SYNC ${b.slug}] ${nLines} lines + ${nCols} collections | ${fileCount} files | ${(totalBytes / 1e6).toFixed(1)} MB | sanitized=${sanitizedFiles} -> public/brands/${b.slug}`);
 
   return {
     slug: b.slug,

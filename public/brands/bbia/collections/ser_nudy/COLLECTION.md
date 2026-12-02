@@ -61,7 +61,7 @@ Mood: tông nude · Môi & mắt · hồng be dịu nhẹ · Nhãn viết tay ·
 | tông màu (shade) | #8F6E65 | chữ tên shade nse 03 | BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de / Artboard 3 / '03 NUDY NUTTY' |
 | tông màu (shade) | #B77E85 | chữ tên shade nse 06 | BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de / Artboard 5 / GROUP 2 / '06 Nudy Mauve' |
 | tông màu (shade) | #E6D1C0 | chữ tên shade nse 09 (chỉ trên nền tối/ảnh) | BBIA_Nudy_Slim_Eyeliner_Description_VIE_9300de / Artboard 5 / GROUP 2 / '09 Nudy Vanilla' |
-| màu nhấn | #AF8273 | chữ ký 'Slim' trong logotype kẻ mắt | /Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Description/BBIA_Nudy_Slim_Eyeliner_Description_Short_Ver_01.png (280–398, 75–175) median nét chữ 'Slim' |
+| màu nhấn | #AF8273 | chữ ký 'Slim' trong logotype kẻ mắt | SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Description/BBIA_Nudy_Slim_Eyeliner_Description_Short_Ver_01.png (280–398, 75–175) median nét chữ 'Slim' |
 
 ## Gradient
 | Tên | Stops | Góc | Nguồn |

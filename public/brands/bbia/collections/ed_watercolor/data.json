@@ -213,19 +213,19 @@
    "what": "GT page 'without Watercolor' (contains #19 Choco + core shades; checked only, not used for the edition look)."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Description/BBIA_Last_Auto_Gel_Eyeliner_Watercolor_Edition_Description_Watercolor_intro_liner_01.jpg",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Last Auto Gel Eyeliner/Description/BBIA_Last_Auto_Gel_Eyeliner_Watercolor_Edition_Description_Watercolor_intro_liner_01.jpg",
    "what": "Only LAGE Watercolor design file: intro model with paintbrush, white BBIA logo, watercolour ground."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/*/Nukki/*bbia-watercolor-edition*__product__*.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/*/Nukki/*bbia-watercolor-edition*__product__*.png",
    "what": "Product cut-outs for gt 20/21, lep 04/05, lage 21–24, dc 11/12 and swatch textures (trimmed, long side ≤1800)."
   },
   {
-   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "file": "BCPP_WORKSPACE/BBIA_PRODUCT_INFO.tsv",
    "what": "VN shade descriptions used in sample copy (Hồng đào, Hồng lạnh, Cam san hô đào nhẹ, Hồng nhạt lạnh, Nâu tro, Cam đào pastel, Hồng pastel, Hồng phớt)."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/GWP",
    "what": "Searched: no file named Watercolor / 수채화."
   }
  ],

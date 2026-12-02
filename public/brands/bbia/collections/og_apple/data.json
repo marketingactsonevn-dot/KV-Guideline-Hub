@@ -174,11 +174,11 @@
    "what": "Launch banner PSD shared with Lucky Shine Tint (same file as Over Glaze/Extra/..._BN_LAUCHING_AUG.psd, first 2 MB identical); Over Glaze panel x0–1200: lettering, pills, gift card, CTA"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Extra/",
    "what": "COMING SOON BN/PC, LAUNCHING BN/SKU/APP/PC PNGs (refs)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/",
    "what": "bottles and smears 16/17"
   },
   {
@@ -214,7 +214,7 @@
    "what": "shade codes, names, hexes"
   },
   {
-   "file": "/Users/nguyenle/Documents/BCPP/BBIA_PRODUCT_INFO.tsv",
+   "file": "BCPP_WORKSPACE/BBIA_PRODUCT_INFO.tsv",
    "what": "VN product types (Bảng Phấn Mắt 6 ô, Kẻ mắt gel nude shading, Má hồng kem) and Apple Edition story"
   }
  ],
@@ -252,19 +252,19 @@
   {
    "role": "nền",
    "hex": "#FFFEEE",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 y10–400",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 y10–400",
    "use": "Phần trên banner"
   },
   {
    "role": "nền",
    "hex": "#F7E6DC",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 y800",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 y800",
    "use": "Phần giữa banner"
   },
   {
    "role": "nền",
    "hex": "#FFDFE6",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 y1190",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 y1190",
    "use": "Phần dưới banner"
   },
   {
@@ -312,7 +312,7 @@
   {
    "role": "màu nhấn",
    "hex": "#F39393",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample gift label x850–1120 y585–620",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample gift label x850–1120 y585–620",
    "use": "Nhãn thẻ quà tặng"
   },
   {
@@ -562,7 +562,7 @@
     ]
    ],
    "angle": 180,
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 at y10 / 800 / 1190"
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Extra/BBIA_Over_Glaze_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_BN_LAUCHING_APPLE_EDITION.png pixel sample x20 at y10 / 800 / 1190"
   }
  ],
  "typography": [
@@ -1653,7 +1653,7 @@
    "spec": "use ≤ 1.2×",
    "when": "Mọi bố cục",
    "placement": "Cặp đôi, #17 đặt cao hơn một chút",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1665,7 +1665,7 @@
    "spec": "Nghiêng −8° đến −12°, cho phép lật đối xứng",
    "when": "Cạnh thân sản phẩm",
    "placement": "Phía sau hoặc bên cạnh chai tương ứng, kèm chú thích chữ viết tay",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1677,7 +1677,7 @@
    "spec": "use ≤ 1.2×",
    "when": "Mọi bố cục",
    "placement": "Cặp đôi, #17 đặt cao hơn một chút",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__product__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -1689,7 +1689,7 @@
    "spec": "Nghiêng −8° đến −12°, cho phép lật đối xứng",
    "when": "Cạnh thân sản phẩm",
    "placement": "Phía sau hoặc bên cạnh chai tương ứng, kèm chú thích chữ viết tay",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze/Nukki/ (bbia__bbia-over-glaze__<code>-<slug>__…__texture__<hash>.png)",
    "origin": "hq_psd"
   },
   {
@@ -3385,19 +3385,19 @@
   },
   {
    "file": "refs/og_apple__ref__nse_sku.webp",
-   "shows": "Thẻ SKU Nudy Slim 07 Nu Fig (/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/SKU/BBIA_Nudy_Slim_Eyeliner_07_Nu_Fig_Apple_Edition_SKU_Nudy_Slim.png y0–1000)"
+   "shows": "Thẻ SKU Nudy Slim 07 Nu Fig (SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/SKU/BBIA_Nudy_Slim_Eyeliner_07_Nu_Fig_Apple_Edition_SKU_Nudy_Slim.png y0–1000)"
   },
   {
    "file": "refs/og_apple__ref__nse_launch_sku.webp",
-   "shows": "SKU ra mắt Nudy Slim (chỉ tham khảo; hiển thị các màu khác) (/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Extra/BBIA_Nudy_Slim_Eyeliner_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_SKU_LAUNCHING_APPLE_EDITION.png y0–1000)"
+   "shows": "SKU ra mắt Nudy Slim (chỉ tham khảo; hiển thị các màu khác) (SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Nudy Slim Eyeliner/Extra/BBIA_Nudy_Slim_Eyeliner_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_SKU_LAUNCHING_APPLE_EDITION.png y0–1000)"
   },
   {
    "file": "refs/og_apple__ref__rtwep_launch_sku.webp",
-   "shows": "SKU ra mắt bảng mắt (chỉ tham khảo: có huy hiệu VEGAN và ưu đãi MUA 1 TẶNG 1) (/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Extra/BBIA_Ready_To_Wear_Eye_Palette_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_SKU_LAUNCHING_APPLE_EDITION_RTW_EYE_PALETTE.png y0–1000)"
+   "shows": "SKU ra mắt bảng mắt (chỉ tham khảo: có huy hiệu VEGAN và ưu đãi MUA 1 TẶNG 1) (SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Eye Palette/Extra/BBIA_Ready_To_Wear_Eye_Palette_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_SKU_LAUNCHING_APPLE_EDITION_RTW_EYE_PALETTE.png y0–1000)"
   },
   {
    "file": "refs/og_apple__ref__dc_launch_sku.webp",
-   "shows": "SKU ra mắt Downy Cheek (chỉ tham khảo) (/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Extra/BBIA_Ready_To_Wear_Downy_Cheek_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_SKU_LAUNCHING_APPLE_EDITION_RTW_DOWNY_CHEEK.png y0–1000)"
+   "shows": "SKU ra mắt Downy Cheek (chỉ tham khảo) (SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Extra/BBIA_Ready_To_Wear_Downy_Cheek_Apple_Edition_Extra_LAUNCHING_SIS_EVENT_06_0808_SKU_LAUNCHING_APPLE_EDITION_RTW_DOWNY_CHEEK.png y0–1000)"
   }
  ],
  "templates": [

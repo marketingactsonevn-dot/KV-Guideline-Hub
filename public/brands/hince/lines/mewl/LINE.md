@@ -50,11 +50,11 @@ Mood: trong veo · bóng nước · ấm áp · thanh lịch · bóng mượt ·
 ## Bảng màu
 | Vai trò | HEX | Dùng cho | Nguồn |
 |---|---|---|---|
-| nền | #FFFFFF | nền trang, mọi section chữ | /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg pixel (445,155) |
+| nền | #FFFFFF | nền trang, mọi section chữ | SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg pixel (445,155) |
 | chữ | #000000 | thân chữ và tiêu đề section, luôn ở opacity 80 % (hiển thị ≈ #333333) | ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 03뉴얼루어 / Màu be hồng sẽ thêm một cấp… (layer opacity 204 = 80 %) |
 | tiêu đề | #7B686B | tiêu đề section viết HOA (taupe hồng) | ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 13 / LÀM THẾ NÀO ĐỂ CẢI THIỆN TÂM TRẠNG CỦA BẠN |
 | tiêu đề | #86787A | tiêu đề COLORS của lưới màu | ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 14 / COLORS |
-| màu nhấn | #D47379 | huy hiệu thoi số thứ tự | /Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg pixel (500,180) (vector diamond) |
+| màu nhấn | #D47379 | huy hiệu thoi số thứ tự | SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Mood Enhancer Water Liquid Glow/Description/hince_Mood_Enhancer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_02_1.jpg pixel (500,180) (vector diamond) |
 | chữ | #865C5D | dòng tên line viết HOA, chân trang | ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 01 / MOOD ENHANCER WATER LIQUID GLOW |
 | thẻ bo tròn (pill) | #A46C68 | mã/tên trên SKU nền trắng và pill 'Mini' (cũng = logo color của brand) | hince_Mood_Enhancer_Water_Liquid_Glow_SKU_Mini_sku_Mini_29d429 / W001 New Allure + Rectangle 2 |
 | chữ | #ECECEB | tên màu trắng ngà trên ô gradient màu | ncer_Water_Liquid_Glow_Description_VIE_VIE_Descriptions_VN_new20230214_86b9f9 / 14 / New Allure (COLORS tile) |

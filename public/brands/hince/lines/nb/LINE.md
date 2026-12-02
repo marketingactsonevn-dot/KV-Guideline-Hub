@@ -1,7 +1,7 @@
 # hince Nu Blur Tint — hince
 
 `line` · id `nb` · loại: lip tint (matte blur tint, 3.8g)
-**Dùng khi:** Thiết kế ảnh/video cho hince Nu Blur Tint bản thường 3.8g (10 màu core 01 Near – 10 Leather): hero NU BLUR, Um-Pah, WHY NU?, bảng 10 màu; bản Mini 1.6g thì đọc lines/nbm (kế thừa unit này).
+**Dùng khi:** Thiết kế ảnh/video cho hince Nu Blur Tint bản thường 3.8g (10 màu core 01 Near – 10 Leather): hero NU BLUR, Um-Pah, WHY NU?, bảng 10 màu; 3 màu mới 011 Blow, 012 Rose Pepper, 013 Spice thuộc 26' FW Spice Up Collection thì đọc thêm collection c_26fw_spice_up; bản Mini 1.6g đọc lines/nbm.
 Tên gọi khác: hince Nu Blur Tint, Nu Blur Tint, Nu Blur, NU BLUR, NU BLUR TINT, nublur, nu-blur, nu blur tint hince, son Nu Blur, son kem lì hince Nu Blur, son tint lì hince Nu Blur, son blur hince, 누 블러 틴트, 누블러틴트, 누블러, Um-Pah, Um-pah, um pah, Not the Velvet, It's NU BLUR, WHY NU, Nu Blur Milky Changer, 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, Near, Dear, Nu Allure, Figray, Hug, Nu Rose, Heart, Wild, Cold, Leather, 01 Near, 02 Dear, 03 Nu Allure, 04 Figray, 05 Hug, 06 Nu Rose, 07 Heart, 08 Wild, 09 Cold, 10 Leather, nu allure, nuallure, nu rose, nurose, fig ray, 니어, 디어, 누얼루어, 휘그레이, 허그, 누로즈, 하트, 와일드, 콜드, 레더
 
 **Nhìn `BOARD.webp` trước** (lettering, element, màu, sản phẩm và template của unit trên một ảnh).

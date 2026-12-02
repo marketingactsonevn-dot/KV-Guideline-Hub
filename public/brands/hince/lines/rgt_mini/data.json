@@ -152,11 +152,11 @@
    "what": "PDF version of the Mini Description (pages 01-03), same content"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Nukki/hince_Raw_Glow_Gel_Tint_Mini_Product_Mini_Product.psd",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Nukki/hince_Raw_Glow_Gel_Tint_Mini_Product_Mini_Product.psd",
    "what": "Mini product cut-outs: groups '01'-'25' (closed + open layer each) + shared shadow layers '레이어 2'; group number = shade number, checked against the bottle colours in SKU_Color_xx.png"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Description/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Description/",
    "what": "SKU_Color_02...17.png (shade squares), Short_Ver_01-05.png, SKU_MAIN.png (flattened, no PSD)"
   },
   {
@@ -164,7 +164,7 @@
    "what": "catalog: 12 shades, 2ml"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Nukki/hince_Raw_Glow_Gel_Tint_Mini_R002_Raw_Rose_Texture_01_Lilac.png; ..._R013_Pink_Pepper_Texture_02_Dạng_Tròn.png; hince__hince-raw-glow-gel-tint-mini__<code>-<slug>__...__product__*.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Nukki/hince_Raw_Glow_Gel_Tint_Mini_R002_Raw_Rose_Texture_01_Lilac.png; ..._R013_Pink_Pepper_Texture_02_Dạng_Tròn.png; hince__hince-raw-glow-gel-tint-mini__<code>-<slug>__...__product__*.png",
    "what": "Mini textures (R009 smear, R013 sphere) and the 12 named Mini product PNGs (replace the PSD-group exports; body colour diff <= 2.6/255)"
   }
  ],
@@ -220,7 +220,7 @@
   {
    "role": "thẻ bo tròn (pill)",
    "hex": "#FDFFCA",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Description/hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_SKU_Color_02.png (measured pixel median of the MAIN tag)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Raw Glow Gel Tint Mini/Description/hince_Raw_Glow_Gel_Tint_Mini_Description_VIE_SKU_Color_02.png (measured pixel median of the MAIN tag)",
    "use": "Màu nền tag MAIN (kem nhạt); các tag khác dùng màu trắng"
   },
   {

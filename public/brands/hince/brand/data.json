@@ -36,19 +36,19 @@
  ],
  "sources": [
   {
-   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince - Brand Identity Guidebook.pdf",
+   "file": "SYNDICATION_ARCHIVE/Branding (Logo, Font)/HINCE/hince - Brand Identity Guidebook.pdf",
    "what": "logotype + clearspace (tr.6), symbol + element (tr.7), font roles (tr.9–11), màu brand (tr.13), VMD (tr.14)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/Document/hince Brand Deck_2025_Final.pdf",
+   "file": "SYNDICATION_ARCHIVE/Document/hince Brand Deck_2025_Final.pdf",
    "what": "29 trang 16:9: font, cỡ, màu chữ (PDF spans), màu nền + vị trí logo (đo JPG), pattern trang cho book_theme"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/",
+   "file": "SYNDICATION_ARCHIVE/Branding (Logo, Font)/HINCE/",
    "what": "13 PNG logo / symbol / element (copy byte), font Constantia HQ v1.0x (thiếu dấu Việt), Noto Sans Việt hoá"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/AI,PSD File/Hince Logo - Color Guide.ai",
+   "file": "SYNDICATION_ARCHIVE/Branding (Logo, Font)/HINCE/AI,PSD File/Hince Logo - Color Guide.ai",
    "what": "ghi Pantone 7524U / #A56C69 (khác guidebook)"
   },
   {
@@ -1493,7 +1493,7 @@
    "name": "logo file colour",
    "hex": "#A46C68",
    "use": "Màu pixel của 'hince logo - Color.png'",
-   "from": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - Color.png"
+   "from": "SYNDICATION_ARCHIVE/Branding (Logo, Font)/HINCE/hince logo - Color.png"
   },
   {
    "name": "Color Guide.ai",
@@ -1506,7 +1506,7 @@
    ],
    "hex": "#A56C69",
    "use": "File AI ghi khác guidebook → open",
-   "from": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/AI,PSD File/Hince Logo - Color Guide.ai"
+   "from": "SYNDICATION_ARCHIVE/Branding (Logo, Font)/HINCE/AI,PSD File/Hince Logo - Color Guide.ai"
   },
   {
    "name": "VMD main fixture",
@@ -1632,7 +1632,7 @@
     "file": "assets/brand__logo__logotype_color.webp",
     "colour": "#A46C68",
     "use": "Nền trắng / sáng trung tính: #FFFFFF (4.27), #FAF6F5 (3.97), #FCE7E6 (3.60), gray 70% #DDD8D3 (3.01). Tone-on-tone cỡ lớn trên hồng 30% #E3D3D2 (2.95).",
-    "source": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - Color.png",
+    "source": "SYNDICATION_ARCHIVE/Branding (Logo, Font)/HINCE/hince logo - Color.png",
     "px": [
      2436,
      729
@@ -1643,7 +1643,7 @@
     "file": "assets/brand__logo__logotype_white.webp",
     "colour": "#FFFFFF",
     "use": "Ảnh, footage, hince pink (4.24), rose deck #B36D75 (3.92), 7524C #9C5550 (5.48), wine #874044 (7.38), mực #2D211F, màu collection đậm (Nu Blur #C54862 4.69, Chill Voyage #679ABD 3.03).",
-    "source": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - White.png",
+    "source": "SYNDICATION_ARCHIVE/Branding (Logo, Font)/HINCE/hince logo - White.png",
     "px": [
      2436,
      729
@@ -1654,7 +1654,7 @@
     "file": "assets/brand__logo__logotype_black.webp",
     "colour": "#000000",
     "use": "Bản in một màu, tài liệu đen trắng (HQ). Không dùng làm mặc định trên nền màu.",
-    "source": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - Black.png",
+    "source": "SYNDICATION_ARCHIVE/Branding (Logo, Font)/HINCE/hince logo - Black.png",
     "px": [
      2436,
      729
@@ -1665,7 +1665,7 @@
     "file": "assets/brand__logo__logotype_blue.webp",
     "colour": "#D2E4EC",
     "use": "Chỉ trên nền đậm (mực 11.9, wine 5.64, 7524C 4.19). Nền gốc HQ chưa rõ (file 03/2024) → open.",
-    "source": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - Blue.png",
+    "source": "SYNDICATION_ARCHIVE/Branding (Logo, Font)/HINCE/hince logo - Blue.png",
     "px": [
      2436,
      729
@@ -1676,7 +1676,7 @@
     "file": "assets/brand__logo__logotype_redlight.webp",
     "colour": "#EBD6D9",
     "use": "Chỉ trên nền đậm (mực 11.2, wine 5.32, 7524C 3.96). Nền gốc HQ chưa rõ (file 09/2024) → open.",
-    "source": "/Volumes/Soi.8607/Actsone/Branding (Logo, Font)/HINCE/hince logo - Redlight.png",
+    "source": "SYNDICATION_ARCHIVE/Branding (Logo, Font)/HINCE/hince logo - Redlight.png",
     "px": [
      2436,
      729

@@ -6,7 +6,7 @@
  "name": "hince Raw Glow Gel Tint",
  "product_type": "lip tint",
  "catalog": "hince/hince_raw_glow_gel_tint",
- "use_when": "Thiết kế ảnh/video cho hince Raw Glow Gel Tint (son gel tint, ống thường): hệ thống chung của dòng; màu thuộc một collection thì đọc thêm COLLECTION.md mà find.py chỉ.",
+ "use_when": "Thiết kế ảnh/video cho hince Raw Glow Gel Tint (son gel tint, ống thường): hệ thống chung của dòng; màu thuộc collection riêng (như R039–R041 thuộc c_26fw_spice_up hoặc R037–R038 thuộc rgt_26ss_chill_voyage) thì đọc thêm COLLECTION.md mà find.py chỉ.",
  "aliases": [
   "Raw Glow Gel Tint",
   "raw glow",
@@ -93,7 +93,7 @@
    "hex_from": "research/hince/hince_raw_glow_gel_tint/facts.json (catalog)"
   }
  ],
- "shades_note": "The line has 25 shades in 6 collections (facts.json). Only the 24' S/S launch shades are listed here; each collection folder lists its own shades. Shade code is written two ways: 'R002' (SKU images, color chart tiles) and '02' (Description shade rows, look labels, Mini).",
+ "shades_note": "Dòng có 27 màu thuộc 7 bộ sưu tập trong facts.json (bao gồm 3 màu mới R039 Roselle, R040 Vanilla Bean, R041 Cinnamon thuộc Spice Up Collection → c_26fw_spice_up). Unit này liệt kê 7 màu ra mắt core 24' S/S (R001–R007); mỗi folder collection giữ bảng màu riêng của đợt đó.",
  "story": "Raw Glow Gel Tint là son gel tint của hince lấy cảm hứng từ vẻ lấp lánh của nguyên liệu thô: chất gel trong như thạch, tạo hiệu ứng môi căng bóng tự nhiên (Raw-Glow Finish) và lên màu rõ hơn qua từng lớp. Ngôn ngữ thiết kế của dòng là chữ RAW GLOW dạng thạch bóng (jelly) vẽ tay, nền hồng phấn nhạt, serif Constantia cho tiêu đề và ảnh macro môi bóng ướt.",
  "mood_keywords": [
   "Trong mọng kiểu thạch",
@@ -132,11 +132,11 @@
    "what": "R007 Chill SKU image: geometry of the shade SKU layout (photo 75% + shade band 25% + Constantia label + nukki pair)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_01_fixed.jpg ... _07.jpg",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Raw Glow Gel Tint/Description/hince_Raw_Glow_Gel_Tint_Description_VIE_1_Long_ver_01_fixed.jpg ... _07.jpg",
    "what": "flattened Long pages (1200 wide = 0.6 of artboard) used for refs and keyed pill crops"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki/",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/hince/hince Raw Glow Gel Tint/Nukki/",
    "what": "product cut-outs 3000x3000 (closed + open pair) and per-shade sphere / smear textures"
   },
   {

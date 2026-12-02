@@ -9,8 +9,8 @@
 ## Lệnh vận hành
 - `npm run sync` — đồng bộ dữ liệu `kit4` + `_i18n` mới nhất vào `public/brands/` và sinh `brands.json` / `llms.txt`.
 - `npm run check` — kiểm tra kiểu TypeScript & Astro/Svelte (`0 errors, 0 warnings, 0 hints`).
-- `npm run build` — build tĩnh toàn bộ 110 trang vào `dist/`.
-- `npm run verify` — chạy toàn bộ kiểm toán Zero-JS SSR, 110/110 route trên Chrome headless, kiểm tồn tại asset trên đĩa, 42/42 parity `find.ts` vs `find.py`, 309/309 AI Brief và responsive overflow.
+- `npm run build` — build tĩnh toàn bộ 112 trang vào `dist/`.
+- `npm run verify` — chạy toàn bộ kiểm toán Zero-JS SSR, 112/112 route trên Chrome headless, kiểm tồn tại asset trên đĩa, privacy scan, 46/46 parity `find.ts` vs `find.py`, 315/315 AI Brief và responsive overflow.
 
 ## Mở rộng thương hiệu mới
 1. Đặt gói dữ liệu vào `public/brands/<new_slug>/` (hoặc thêm vào `BRAND_DEFS` trong `scripts/sync-brands.mjs`).

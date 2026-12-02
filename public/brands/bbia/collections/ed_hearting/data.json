@@ -140,31 +140,31 @@
    "what": "Main source (1000×7764 PSB, eep Hearting Description VN): hero heart window, glass hearts section, copy block, line-cut card, 'hearting Edition' lockup, polaroid lookbook. All fonts, sizes, colours and layer paths of the edition."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Description/BBIA_Ready_To_Wear_Downy_Cheek_Hearting_Edition_Description_VIE_HEARTING_RTW_Downy_Cheek__VN_01.jpg … _15.jpg",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Description/BBIA_Ready_To_Wear_Downy_Cheek_Hearting_Edition_Description_VIE_HEARTING_RTW_Downy_Cheek__VN_01.jpg … _15.jpg",
    "what": "dc Hearting pages (JPG, no layers): cover, model + family, NEW Color, heart swatch, Check Point, shade cards with New ribbon, family outro on deep rose. Measured by pixel only."
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Essential Eye Palette/Extra/BBIA_Essential_Eye_Palette_Hearting_Edition_Extra_ETC_Title_Title_Hearting_Edition.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Essential Eye Palette/Extra/BBIA_Essential_Eye_Palette_Hearting_Edition_Extra_ETC_Title_Title_Hearting_Edition.png",
    "what": "'heart ing' title artwork, pink gradient version (plus _Title_Hearting_Ediitonn_W.png = white version)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP/BBIA Hearting Mirror/BBIA_Hearting_Mirror_GWP_Extra_GWP_KR_GWP.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/GWP/BBIA Hearting Mirror/BBIA_Hearting_Mirror_GWP_Extra_GWP_KR_GWP.png",
    "what": "GWP heart mirror cut-out; 0402_1.jpg = mirror photo"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP/BBIA Hearting Sticker/BBIA_Hearting_Sticker_GWP_Extra_GWP_KR_GWP_Hearting_Mirror.png",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/GWP/BBIA Hearting Sticker/BBIA_Hearting_Sticker_GWP_Extra_GWP_KR_GWP_Hearting_Mirror.png",
    "what": "sticker sheet: 7 stickers cut by component; _pack.png = pack photo"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Over Glaze Stick/Nukki/*__bbia-hearting-edition__*",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Over Glaze Stick/Nukki/*__bbia-hearting-edition__*",
    "what": "Nukki product + texture for 08 Berry Glaze and 09 Lychee Glaze"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Essential Eye Palette/Nukki/*__03-your-hearting__bbia-hearting-edition__*",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Essential Eye Palette/Nukki/*__03-your-hearting__bbia-hearting-edition__*",
    "what": "Nukki palette closed/open and 4 pan textures (heart, heart tin ing, BBIA, glitter)"
   },
   {
-   "file": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Nukki/*__bbia-hearting-edition__*",
+   "file": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Ready To Wear Downy Cheek/Nukki/*__bbia-hearting-edition__*",
    "what": "Nukki compact + texture for 07 Downy Angel and 08 Downy Rosy"
   },
   {
@@ -687,7 +687,7 @@
     "Không đổi màu phần chuyển sắc (gradient)",
     "Không tách rời tagline khỏi file PNG"
    ],
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/BBIA Essential Eye Palette/Extra/BBIA_Essential_Eye_Palette_Hearting_Edition_Extra_ETC_Title_Title_Hearting_Edition.png (+ _Title_Hearting_Ediitonn_W.png)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/BBIA Essential Eye Palette/Extra/BBIA_Essential_Eye_Palette_Hearting_Edition_Extra_ETC_Title_Title_Hearting_Edition.png (+ _Title_Hearting_Ediitonn_W.png)",
    "svg": "assets/ed_hearting__lettering__heart_ing_pink.svg",
    "svg_source": "vectorized_from_png",
    "svg_note": "Bản vector hoá tự động từ PNG gốc (vtracer binary(#FFF2F5), 35 KB) — kiểm lại nét trước khi in khổ lớn",
@@ -922,7 +922,7 @@
    "spec": "729×857 px tách nền.",
    "when": "Chỉ dùng cho bài đăng quà tặng (GWP) / khuyến mãi (kèm [ƯU ĐÃI])",
    "placement": "Bên cạnh bộ sản phẩm, kích thước không lớn hơn sản phẩm",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP/BBIA Hearting Mirror/BBIA_Hearting_Mirror_GWP_Extra_GWP_KR_GWP.png",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/GWP/BBIA Hearting Mirror/BBIA_Hearting_Mirror_GWP_Extra_GWP_KR_GWP.png",
    "origin": "hq_psd"
   },
   {
@@ -934,7 +934,7 @@
    "spec": "261×232; co giãn 150–300 px; có thể xoay ±15°.",
    "when": "Trang trí ở các góc và 1/3 dưới khung hình",
    "placement": "Ở các mép, không bao giờ đè lên sản phẩm hoặc chữ",
-   "from": "/Volumes/Soi.8607/Actsone/SYNDICATION/BBIA/GWP/BBIA Hearting Sticker/BBIA_Hearting_Sticker_GWP_Extra_GWP_KR_GWP_Hearting_Mirror.png crop (336,669,588,892)",
+   "from": "SYNDICATION_ARCHIVE/SYNDICATION/BBIA/GWP/BBIA Hearting Sticker/BBIA_Hearting_Sticker_GWP_Extra_GWP_KR_GWP_Hearting_Mirror.png crop (336,669,588,892)",
    "origin": "hq_psd"
   },
   {
