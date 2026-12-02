@@ -62,7 +62,7 @@
 
   <div class="spec-rail">
     <div class="spec-rail-left">
-      <span class="spec-kv">PATH: <b>~/{brandSlug}/catalog</b></span>
+      <span class="spec-kv">PATH: <b>~/kv/{brandSlug}/catalog</b></span>
       <span class="spec-kv hide-sm">LINES: <b>{lines.length}</b></span>
       <span class="spec-kv hide-sm">COLLECTIONS: <b>{cols.length}</b></span>
     </div>

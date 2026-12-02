@@ -263,8 +263,13 @@ await cdp.eval(`document.getElementById('lang-trigger').click()`);
 await new Promise(r => setTimeout(r, 120));
 await cdp.eval(`document.querySelector('[data-lang-opt="en"]').click()`);
 await new Promise(r => setTimeout(r, 400));
-const enState = await cdp.eval(`({ lang: document.documentElement.lang, tab: document.querySelector('.ch-tab')?.textContent?.trim(), toast: document.querySelector('.toast')?.textContent?.trim() })`);
-check(enState.lang === 'en' && /Overview/i.test(enState.tab || ''), `Real-click EN switcher worked (lang=${enState.lang}, tab="${enState.tab}")`);
+const enState = await cdp.eval(`({
+  lang: document.documentElement.lang,
+  studioLang: localStorage.getItem('actsone_studio_lang'),
+  tab: document.querySelector('.ch-tab')?.textContent?.trim(),
+  toast: document.querySelector('.toast')?.textContent?.trim()
+})`);
+check(enState.lang === 'en' && enState.studioLang === 'en' && /Overview/i.test(enState.tab || ''), `Real-click EN switcher synced actsone_studio_lang=${enState.studioLang} (tab="${enState.tab}")`);
 
 await cdp.eval(`document.getElementById('lang-trigger').click()`);
 await new Promise(r => setTimeout(r, 120));
@@ -360,7 +365,7 @@ console.log('\n=== 5. DESKTOP & MOBILE OVERFLOW CHECK + QA SCREENSHOTS ===');
 async function snap(route, filename, width = 1440, height = 900, mobile = false, fullPage = false) {
   await cdp.send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile });
   await goto(route, 400);
-  const ov = await cdp.eval(`document.documentElement.scrollWidth - window.innerWidth`);
+  const ov = await cdp.eval(`document.documentElement.scrollWidth - document.documentElement.clientWidth`);
   check(ov <= 0, `Overflow ${width}px on ${route}: ${ov} px`);
   const shot = await cdp.send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: fullPage });
   fs.writeFileSync(path.join(QA_DIR, filename), Buffer.from(shot.data, 'base64'));
@@ -376,18 +381,44 @@ await snap('/bbia/formats/#universal-cover', '07_bbia_formats_cover_giveaway.png
 await snap('/hince/catalog/', '08_hince_catalog_desktop.png', 1440, 960, false, false);
 await snap('/hince/vbo/', '09_mobile_hince_375.png', 375, 812, true, false);
 await snap('/bbia/formats/', '10_mobile_bbia_375.png', 375, 812, true, false);
+await snap('/', '17_mobile_hub_375.png', 375, 812, true, false);
 
-// 5b. Extra QA proofs: Midnight Console, Interactive Console Drawer, Safe-Zone Overlay ON, Repaired Letterings
+// 5b. Extra QA proofs: STUDIO.DS v1.0 Shell Contract, Midnight Console, Interactive Console Drawer, Safe-Zone Overlay ON, Repaired Letterings
 await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 960, deviceScaleFactor: 1, mobile: false });
 await goto('/', 300);
+
+const dsShell = await cdp.eval(`(() => {
+  const tb = document.querySelector('.topbar');
+  const sb = document.querySelector('.statusbar');
+  const sw = document.querySelector('[data-studio-switcher="kv"]');
+  const apps = sw ? Array.from(sw.querySelectorAll('.ds-app-btn')).map(a => a.textContent.trim()) : [];
+  const activeApp = sw?.querySelector('.ds-app-btn.is-active')?.getAttribute('data-app-id') || '';
+  return {
+    skin: document.documentElement.dataset.skin,
+    topbarH: tb ? Math.round(tb.getBoundingClientRect().height) : 0,
+    statusbarH: sb ? Math.round(sb.getBoundingClientRect().height) : 0,
+    apps,
+    activeApp,
+  };
+})()`);
+check(dsShell.skin === 'neutral', `Hub landing uses STUDIO.DS neutral skin (skin=${dsShell.skin})`);
+check(dsShell.topbarH === 56 && dsShell.statusbarH === 28, `STUDIO.DS shell geometry exact: topbar=${dsShell.topbarH}px (56), statusbar=${dsShell.statusbarH}px (28)`);
+check(dsShell.apps.join('|') === '~/|kv|bcpp|studio|sop' && dsShell.activeApp === 'kv', `Unified 5-app Switcher synced (${dsShell.apps.join(' | ')}, active=${dsShell.activeApp})`);
+
 await cdp.eval(`document.getElementById('theme-toggle').click()`);
 await new Promise(r => setTimeout(r, 250));
-const darkTheme = await cdp.eval(`document.documentElement.dataset.theme`);
-check(darkTheme === 'dark', `Midnight Studio Console toggle worked (theme=${darkTheme})`);
+const darkSync = await cdp.eval(`({
+  theme: document.documentElement.dataset.theme,
+  studioKey: localStorage.getItem('actsone_studio_theme'),
+  legacyKey: localStorage.getItem('kv_archive_theme')
+})`);
+check(darkSync.theme === 'dark' && darkSync.studioKey === 'dark' && darkSync.legacyKey === 'dark', `Midnight toggle syncs actsone_studio_theme=${darkSync.studioKey} + legacy=${darkSync.legacyKey}`);
 let shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
 fs.writeFileSync(path.join(QA_DIR, '11_hub_midnight_dark.png'), Buffer.from(shot.data, 'base64'));
 
 await goto('/hince/rgt/', 350);
+const hinceSkin = await cdp.eval(`document.documentElement.dataset.skin`);
+check(hinceSkin === 'hince', `Brand page applies STUDIO.DS skin (skin=${hinceSkin})`);
 await cdp.eval(`document.querySelector('.sb-btn').click()`);
 await new Promise(r => setTimeout(r, 150));
 await cdp.eval(`document.querySelector('.console-chip').click()`);
@@ -395,14 +426,19 @@ await new Promise(r => setTimeout(r, 200));
 shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
 fs.writeFileSync(path.join(QA_DIR, '12_hince_midnight_console.png'), Buffer.from(shot.data, 'base64'));
 
-// 1200px medium-desktop Midnight check on /hince/ (exact viewport of owner screenshot — check zero tab clipping!)
+// 1200px medium-desktop Midnight check on /hince/ (exact viewport of owner screenshot — check zero tab clipping & zero topbar overflow!)
 await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1200, height: 900, deviceScaleFactor: 1, mobile: false });
 await goto('/hince/', 300);
-const tabClip = await cdp.eval(`(() => {
+const med1200 = await cdp.eval(`(() => {
   const nav = document.querySelector('.ch-tabs');
-  return nav ? Math.max(0, nav.scrollWidth - nav.clientWidth) : -1;
+  const tb = document.querySelector('.topbar');
+  return {
+    tabClip: nav ? Math.max(0, nav.scrollWidth - nav.clientWidth) : -1,
+    tbOverflow: tb ? Math.max(0, tb.scrollWidth - tb.clientWidth) : -1,
+    pageOverflow: Math.max(0, document.documentElement.scrollWidth - document.documentElement.clientWidth),
+  };
 })()`);
-check(tabClip === 0, `Chapter tabs fit on 1 row with ZERO clipping at 1200px (clip=${tabClip}px)`);
+check(med1200.tabClip === 0 && med1200.tbOverflow === 0 && med1200.pageOverflow === 0, `1200px desktop fits cleanly (tabClip=${med1200.tabClip}px, topbarOv=${med1200.tbOverflow}px, pageOv=${med1200.pageOverflow}px)`);
 shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
 fs.writeFileSync(path.join(QA_DIR, '16_hince_master_1200_dark.png'), Buffer.from(shot.data, 'base64'));
 
@@ -450,8 +486,8 @@ const aiAfter = await cdp.eval(`document.querySelector('.ai-tester-input')?.valu
 check(aiCleared === '' && aiAfter === '', `AIGuide query tester input clears cleanly without snapping back (val="${aiAfter}")`);
 
 await goto('/', 250);
-const hubHasBcpp = await cdp.eval(`/\\bbcpp\\b/i.test(document.body.innerText)`);
-check(!hubHasBcpp, `Zero "BCPP" brand leakage in Hub Landing UI text`);
+const hubHasBcpp = await cdp.eval(`/\\bbcpp\\b/i.test(document.querySelector('main')?.innerText || '')`);
+check(!hubHasBcpp, `Zero "BCPP" brand leakage inside Hub Landing main content (shared suite switcher stays clean)`);
 await cdp.eval(`document.querySelector('.sb-btn').click()`);
 await new Promise(r => setTimeout(r, 120));
 const consoleOpened = await cdp.eval(`!!document.querySelector('.console-drawer')`);

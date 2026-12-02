@@ -1,9 +1,15 @@
 import type { BrandSlug, LangCode, UIDict } from './types';
+import {
+  getStudioLang,
+  getStudioTheme,
+  setStudioLang,
+  setStudioTheme,
+  subscribeStudioSync,
+  type StudioTheme,
+} from '../vendor/studio-ds/shell.js';
 
 const VALID_LANGS: LangCode[] = ['vi', 'en', 'ko'];
-const LANG_KEY = 'kv_archive_lang';
-const THEME_KEY = 'kv_archive_theme';
-export type StudioTheme = 'light' | 'dark';
+export type { StudioTheme };
 export const LANG_SHORT: Record<LangCode, string> = { vi: 'VI', en: 'EN', ko: 'KR' };
 export const LANG_TOAST: Record<LangCode, string> = {
   vi: 'Ngôn ngữ: Tiếng Việt',
@@ -14,17 +20,29 @@ export const LANG_TOAST: Record<LangCode, string> = {
 class StudioUIStore {
   theme = $state<StudioTheme>('light');
   consoleOpen = $state(false);
+  private syncBound = false;
 
   initTheme() {
     if (typeof window === 'undefined') {
       this.theme = 'light';
       return;
     }
-    let stored = '';
-    try { stored = localStorage.getItem(THEME_KEY) || ''; } catch {}
-    const resolved: StudioTheme = stored === 'dark' ? 'dark' : 'light';
+    const resolved = getStudioTheme();
     this.theme = resolved;
     document.documentElement.dataset.theme = resolved;
+    if (!this.syncBound) {
+      this.syncBound = true;
+      subscribeStudioSync({
+        onTheme: (next) => {
+          this.theme = next;
+        },
+        onLang: (next) => {
+          if (VALID_LANGS.includes(next as LangCode) && next !== i18n.lang) {
+            void i18n.setLang(next as LangCode, false);
+          }
+        },
+      });
+    }
   }
 
   toggleTheme() {
@@ -34,8 +52,7 @@ class StudioUIStore {
   setTheme(next: StudioTheme) {
     this.theme = next;
     if (typeof window !== 'undefined') {
-      document.documentElement.dataset.theme = next;
-      try { localStorage.setItem(THEME_KEY, next); } catch {}
+      setStudioTheme(next);
     }
   }
 
@@ -78,8 +95,7 @@ class I18nStore {
 
     const params = new URLSearchParams(location.search);
     const u = (params.get('lang') || '').toLowerCase() as LangCode;
-    let stored = '' as LangCode;
-    try { stored = (localStorage.getItem(LANG_KEY) || '') as LangCode; } catch {}
+    const stored = getStudioLang() as LangCode;
     const resolved: LangCode = VALID_LANGS.includes(u) ? u : (VALID_LANGS.includes(stored) ? stored : 'vi');
     this.lang = resolved;
     document.documentElement.lang = resolved;
@@ -165,8 +181,7 @@ class I18nStore {
     const clean: LangCode = VALID_LANGS.includes(newLang) ? newLang : 'vi';
     this.lang = clean;
     if (typeof window !== 'undefined') {
-      document.documentElement.lang = clean;
-      try { localStorage.setItem(LANG_KEY, clean); } catch {}
+      setStudioLang(clean);
       const params = new URLSearchParams(location.search);
       if (clean === 'vi') params.delete('lang'); else params.set('lang', clean);
       const qs = params.toString();
@@ -174,6 +189,12 @@ class I18nStore {
     }
     await this.loadPacks(clean);
     if (notify) this.showToast(LANG_TOAST[clean]);
+  }
+
+  cycleLang() {
+    const idx = VALID_LANGS.indexOf(this.lang);
+    const next = VALID_LANGS[(idx + 1) % VALID_LANGS.length];
+    return this.setLang(next, true);
   }
 
   t(key: string, vars?: Record<string, string | number>): string {
@@ -239,7 +260,6 @@ class I18nStore {
     };
     const hit = map[raw.trim()];
     if (hit) return hit[this.lang];
-    // Strip Vietnamese parenthetical glosses like "(bút kẻ bọng mắt)" when in EN/KO
     return raw.replace(/\s*\([^)]*[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđ][^)]*\)/gi, '').trim() || raw;
   }
 }

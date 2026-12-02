@@ -1,0 +1,322 @@
+/* STUDIO.DS v1.0.0 — Layer 2: Swappable App & Brand Skins
+ * Apply data-skin="<slug>" on <html> or any isolated subtree.
+ * Structural layout, grid, chrome and component contracts remain 100% unified;
+ * ONLY color, accent, display font and corner radius adapt per brand/app.
+ */
+
+/* ==========================================================================
+   SKIN 0: NEUTRAL — Explicit reset for isolated subtrees inside themed shells
+   ========================================================================== */
+[data-skin="neutral"] {
+  --ds-desk: #F2F1EE;
+  --ds-grid-dot: rgba(24, 24, 23, 0.09);
+  --ds-paper: #FDFDFB;
+  --ds-paper-soft: #F6F5F2;
+  --ds-paper-tint: #EBE9E4;
+  --ds-ink: #181817;
+  --ds-ink-2: #4A4945;
+  --ds-ink-3: #7D7B75;
+  --ds-rule: #E2E0DA;
+  --ds-rule-strong: #C5C2B9;
+  --ds-accent: #0F6B6B;
+  --ds-accent-deep: #0A4E4E;
+  --ds-accent-bright: #169494;
+  --ds-accent-highlight: #D9F2F0;
+  --ds-accent-soft: #E9F5F4;
+  --ds-accent-line: #A7D4D2;
+  --ds-accent-on: #FFFFFF;
+  --ds-action-bg: #181817;
+  --ds-action-hover: #0F6B6B;
+  --ds-action-fg: #FFFFFF;
+  --ds-topbar-bg: rgba(253, 253, 251, 0.92);
+  --ds-rail-bg: #171716;
+  --ds-rail-fg: #EFECE6;
+  --ds-rail-muted: #98948C;
+  --ds-sheet-stripe: #0F6B6B;
+  --ds-font-display: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+  --ds-heading-track: -0.022em;
+  --ds-heading-transform: none;
+  --ds-radius-xs: 2px;
+  --ds-radius-sm: 2px;
+  --ds-radius-md: 4px;
+}
+
+html[data-theme="dark"][data-skin="neutral"],
+[data-theme="dark"] [data-skin="neutral"] {
+  --ds-desk: #0E0E0D;
+  --ds-grid-dot: rgba(242, 239, 234, 0.08);
+  --ds-paper: #161615;
+  --ds-paper-soft: #1D1D1B;
+  --ds-paper-tint: #262623;
+  --ds-ink: #F4F2ED;
+  --ds-ink-2: #C2BFB8;
+  --ds-ink-3: #89867F;
+  --ds-rule: #2B2B28;
+  --ds-rule-strong: #43433E;
+  --ds-accent: #54C7C0;
+  --ds-accent-deep: #89E0DA;
+  --ds-accent-bright: #54C7C0;
+  --ds-accent-highlight: rgba(84, 199, 192, 0.22);
+  --ds-accent-soft: rgba(84, 199, 192, 0.14);
+  --ds-accent-line: rgba(84, 199, 192, 0.36);
+  --ds-accent-on: #0E1716;
+  --ds-action-bg: #54C7C0;
+  --ds-action-hover: #89E0DA;
+  --ds-action-fg: #0E1716;
+  --ds-topbar-bg: rgba(20, 20, 19, 0.92);
+  --ds-rail-bg: #0A0A09;
+  --ds-sheet-stripe: #54C7C0;
+}
+
+/* ==========================================================================
+   SKIN 1: BCPP — Beauty Content Partnership Program
+   Authentic Official Palette: Sky #63C7FA · Ocean #135D83 · Powder #B5D9F2 · Sun #F9EC00 · Navy Ink #182B3A
+   Used by: BCPP Knowledge Handbook, BCPP Brand Image Studio
+   ========================================================================== */
+[data-skin="bcpp"] {
+  --ds-desk: #EDF5FA;
+  --ds-grid-dot: rgba(19, 93, 131, 0.13);
+  --ds-paper: #FFFFFF;
+  --ds-paper-soft: #F4F9FC;
+  --ds-paper-tint: #E4F1F9;
+
+  --ds-ink: #182B3A;
+  --ds-ink-2: #3F586A;
+  --ds-ink-3: #688194;
+
+  --ds-rule: #D3E2EC;
+  --ds-rule-strong: #AECAE0;
+
+  --ds-accent: #135D83;
+  --ds-accent-deep: #0C4360;
+  --ds-accent-bright: #63C7FA;
+  --ds-accent-highlight: #F9EC00;
+  --ds-accent-soft: #E9F6FD;
+  --ds-accent-line: #9ACCEB;
+  --ds-accent-on: #FFFFFF;
+
+  --ds-action-bg: #135D83;
+  --ds-action-hover: #0C4360;
+  --ds-action-fg: #FFFFFF;
+
+  --ds-topbar-bg: rgba(255, 255, 255, 0.93);
+  --ds-rail-bg: #12222F;
+  --ds-rail-fg: #ECF5FA;
+  --ds-rail-muted: #8AA6BA;
+  --ds-sheet-stripe: #63C7FA;
+
+  --ds-font-display: 'Newsreader Variable', Georgia, serif;
+  --ds-heading-track: -0.015em;
+  --ds-heading-transform: none;
+  --ds-radius-sm: 3px;
+  --ds-radius-md: 6px;
+}
+
+html[data-theme="dark"][data-skin="bcpp"],
+[data-theme="dark"] [data-skin="bcpp"] {
+  --ds-desk: #0A1218;
+  --ds-grid-dot: rgba(99, 199, 250, 0.11);
+  --ds-paper: #101B24;
+  --ds-paper-soft: #15232F;
+  --ds-paper-tint: #1D3040;
+
+  --ds-ink: #EFF7FC;
+  --ds-ink-2: #B8CEDD;
+  --ds-ink-3: #7A96AA;
+
+  --ds-rule: #213647;
+  --ds-rule-strong: #325068;
+
+  --ds-accent: #63C7FA;
+  --ds-accent-deep: #98DCFC;
+  --ds-accent-bright: #63C7FA;
+  --ds-accent-highlight: #F9EC00;
+  --ds-accent-soft: rgba(99, 199, 250, 0.14);
+  --ds-accent-line: rgba(99, 199, 250, 0.38);
+  --ds-accent-on: #091620;
+
+  --ds-action-bg: #63C7FA;
+  --ds-action-hover: #98DCFC;
+  --ds-action-fg: #091620;
+
+  --ds-topbar-bg: rgba(16, 27, 36, 0.93);
+  --ds-rail-bg: #070E13;
+  --ds-sheet-stripe: #63C7FA;
+}
+
+/* ==========================================================================
+   SKIN 2: hince — Narrative Beauty Editorial Console
+   Official Palette: hince Pink #A36D6A · Warm Gray #CFC7C0 · Ivory Paper
+   Used by: KV Archive -> hince
+   ========================================================================== */
+[data-skin="hince"] {
+  --ds-desk: #F6EEEC;
+  --ds-grid-dot: rgba(163, 109, 106, 0.13);
+  --ds-paper: #FFFCFB;
+  --ds-paper-soft: #FAF3F1;
+  --ds-paper-tint: #F3E6E4;
+
+  --ds-ink: #291F1F;
+  --ds-ink-2: #5D4C4B;
+  --ds-ink-3: #8F7C7B;
+
+  --ds-rule: #E8DDDA;
+  --ds-rule-strong: #D1BBB7;
+
+  --ds-accent: #A36D6A;
+  --ds-accent-deep: #7A4A47;
+  --ds-accent-bright: #C28A87;
+  --ds-accent-highlight: #F3E3E1;
+  --ds-accent-soft: #F7EAE8;
+  --ds-accent-line: #DDC0BD;
+  --ds-accent-on: #FFFFFF;
+
+  --ds-action-bg: #A36D6A;
+  --ds-action-hover: #7A4A47;
+  --ds-action-fg: #FFFFFF;
+
+  --ds-topbar-bg: rgba(255, 252, 251, 0.93);
+  --ds-rail-bg: #291F1F;
+  --ds-rail-fg: #F5EAE8;
+  --ds-rail-muted: #B69F9D;
+  --ds-sheet-stripe: #A36D6A;
+
+  --ds-font-display: 'Constantia', 'Newsreader Variable', Georgia, serif;
+  --ds-heading-track: -0.012em;
+  --ds-heading-transform: none;
+  --ds-radius-sm: 2px;
+  --ds-radius-md: 2px;
+}
+
+html[data-theme="dark"][data-skin="hince"],
+[data-theme="dark"] [data-skin="hince"] {
+  --ds-desk: #130F0F;
+  --ds-grid-dot: rgba(217, 162, 158, 0.10);
+  --ds-paper: #1A1515;
+  --ds-paper-soft: #221B1B;
+  --ds-paper-tint: #2C2323;
+
+  --ds-ink: #F6EEEB;
+  --ds-ink-2: #CEBFBC;
+  --ds-ink-3: #968381;
+
+  --ds-rule: #312727;
+  --ds-rule-strong: #4B3C3B;
+
+  --ds-accent: #D9A29E;
+  --ds-accent-deep: #F0C4C0;
+  --ds-accent-bright: #D9A29E;
+  --ds-accent-highlight: rgba(217, 162, 158, 0.22);
+  --ds-accent-soft: rgba(217, 162, 158, 0.15);
+  --ds-accent-line: rgba(217, 162, 158, 0.38);
+  --ds-accent-on: #161111;
+
+  --ds-action-bg: #D9A29E;
+  --ds-action-hover: #F0C4C0;
+  --ds-action-fg: #161111;
+
+  --ds-topbar-bg: rgba(24, 19, 19, 0.93);
+  --ds-rail-bg: #100C0C;
+  --ds-sheet-stripe: #D9A29E;
+}
+
+/* ==========================================================================
+   SKIN 3: BBIA — Swiss Precision Pop Console
+   Official Palette: Brave Red #E44B55 · Salmon #EAA09C · Mood Pink #D6C9CA · Jet #231815
+   Used by: KV Archive -> BBIA
+   ========================================================================== */
+[data-skin="bbia"] {
+  --ds-desk: #F0EDED;
+  --ds-grid-dot: rgba(35, 24, 21, 0.095);
+  --ds-paper: #FFFFFF;
+  --ds-paper-soft: #FAF7F7;
+  --ds-paper-tint: #F7ECEC;
+
+  --ds-ink: #231815;
+  --ds-ink-2: #4E4442;
+  --ds-ink-3: #847977;
+
+  --ds-rule: #E6E0DF;
+  --ds-rule-strong: #C6BCBA;
+
+  --ds-accent: #E44B55;
+  --ds-accent-deep: #BC2D39;
+  --ds-accent-bright: #EAA09C;
+  --ds-accent-highlight: #FCE5E7;
+  --ds-accent-soft: #FDF0F1;
+  --ds-accent-line: #EFBCC0;
+  --ds-accent-on: #FFFFFF;
+
+  --ds-action-bg: #231815;
+  --ds-action-hover: #E44B55;
+  --ds-action-fg: #FFFFFF;
+
+  --ds-topbar-bg: rgba(255, 255, 255, 0.95);
+  --ds-rail-bg: #231815;
+  --ds-rail-fg: #FFFFFF;
+  --ds-rail-muted: #B8A9A7;
+  --ds-sheet-stripe: #EAA09C;
+
+  --ds-font-display: 'Be Vietnam Pro', -apple-system, sans-serif;
+  --ds-heading-track: -0.015em;
+  --ds-heading-transform: uppercase;
+  --ds-radius-xs: 0px;
+  --ds-radius-sm: 0px;
+  --ds-radius-md: 0px;
+}
+
+html[data-theme="dark"][data-skin="bbia"],
+[data-theme="dark"] [data-skin="bbia"] {
+  --ds-desk: #0E0D0D;
+  --ds-grid-dot: rgba(234, 160, 156, 0.09);
+  --ds-paper: #161414;
+  --ds-paper-soft: #1E1B1B;
+  --ds-paper-tint: #282323;
+
+  --ds-ink: #FFFFFF;
+  --ds-ink-2: #D4CBC9;
+  --ds-ink-3: #928785;
+
+  --ds-rule: #2D2828;
+  --ds-rule-strong: #494140;
+
+  --ds-accent: #F05863;
+  --ds-accent-deep: #FF828B;
+  --ds-accent-bright: #EAA09C;
+  --ds-accent-highlight: rgba(240, 88, 99, 0.24);
+  --ds-accent-soft: rgba(240, 88, 99, 0.16);
+  --ds-accent-line: rgba(240, 88, 99, 0.42);
+  --ds-accent-on: #140D0E;
+
+  --ds-action-bg: #F05863;
+  --ds-action-hover: #FF828B;
+  --ds-action-fg: #140D0E;
+
+  --ds-topbar-bg: rgba(20, 18, 18, 0.94);
+  --ds-rail-bg: #090808;
+  --ds-sheet-stripe: #EAA09C;
+}
+
+/* ==========================================================================
+   COMPATIBILITY BRIDGE — Drop-in token aliases for BCPP Brand Image Studio
+   Allows React 19 Studio components to adopt STUDIO.DS tokens incrementally.
+   ========================================================================== */
+[data-ds-bridge="bcpp-studio"] {
+  --surface-page: var(--ds-desk);
+  --surface-panel: var(--ds-paper);
+  --surface-album: var(--ds-paper-soft);
+  --surface-subtle: var(--ds-paper-tint);
+  --text-primary: var(--ds-ink);
+  --text-secondary: var(--ds-ink-2);
+  --border-subtle: var(--ds-rule);
+  --border-control: var(--ds-rule-strong);
+  --focus-ring: var(--ds-focus);
+  --action-bg: var(--ds-action-bg);
+  --action-text: var(--ds-action-fg);
+  --state-success: var(--ds-ok);
+  --state-warning: var(--ds-warn);
+  --state-error: var(--ds-err);
+  --font-display: var(--ds-font-display);
+  --font-body: var(--ds-font-body);
+  --font-label: var(--ds-font-mono);
+}

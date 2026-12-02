@@ -1,4 +1,9 @@
 ---
+import '@fontsource/jetbrains-mono/400.css';
+import '@fontsource/jetbrains-mono/600.css';
+import '@fontsource/jetbrains-mono/700.css';
+import '../vendor/studio-ds/tokens.css';
+import '../vendor/studio-ds/skins.css';
 import '../styles/app.css';
 import { BRANDS, withBase } from '../lib/brands';
 import type { BrandSlug } from '../lib/types';
@@ -13,8 +18,9 @@ interface Props {
 
 const { title, description, brandSlug, jsonLd, unitJson } = Astro.props;
 const brand = brandSlug === 'hub' ? null : BRANDS[brandSlug];
+const skinSlug = brandSlug === 'hub' ? 'neutral' : brandSlug;
 const favicon = brand?.faviconSvg ||
-  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23231815'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='15' fill='%23FFFFFF'%3EKV%3C/text%3E%3C/svg%3E";
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23181817'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='monospace' font-weight='700' font-size='14' fill='%2354C7C0'%3EKV%3C/text%3E%3C/svg%3E";
 
 const hf = (f: string) => withBase(`brands/hince/fonts/${encodeURIComponent(f)}`);
 const bf = (f: string) => withBase(`brands/bbia/fonts/${encodeURIComponent(f)}`);
@@ -44,7 +50,7 @@ function safeJson(obj: unknown): string {
 }
 ---
 <!doctype html>
-<html lang="vi" data-brand={brandSlug}>
+<html lang="vi" data-skin={skinSlug} data-brand={brandSlug}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -62,7 +68,7 @@ function safeJson(obj: unknown): string {
     <style set:html={fontCss}></style>
     <script is:inline>
       try {
-        var t = localStorage.getItem('kv_archive_theme');
+        var t = localStorage.getItem('actsone_studio_theme') || localStorage.getItem('kv_archive_theme');
         if (t === 'dark') document.documentElement.dataset.theme = 'dark';
       } catch (e) {}
     </script>

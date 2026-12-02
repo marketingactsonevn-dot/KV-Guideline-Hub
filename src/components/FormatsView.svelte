@@ -110,7 +110,7 @@
 
   <div class="spec-rail">
     <div class="spec-rail-left">
-      <span class="spec-kv">PATH: <b>~/{brandSlug}/formats</b></span>
+      <span class="spec-kv">PATH: <b>~/kv/{brandSlug}/formats</b></span>
       <span class="spec-kv hide-sm">BASELINE: <b>8PX</b></span>
       <span class="spec-kv hide-sm">COVERS: <b>{coverTpls.length} TYPES</b></span>
       <span class="spec-kv hide-sm">GIVEAWAY: <b>{giveawayTpls.length} SNS</b></span>

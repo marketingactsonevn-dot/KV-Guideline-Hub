@@ -50,7 +50,7 @@
 
   <div class="spec-rail">
     <div class="spec-rail-left">
-      <span class="spec-kv">PATH: <b>~/{brandSlug}/ai-api</b></span>
+      <span class="spec-kv">PATH: <b>~/kv/{brandSlug}/ai-api</b></span>
       <span class="spec-kv hide-sm">ENGINE: <b>find.ts == find.py</b></span>
       <span class="spec-kv hide-sm">ISOLATION: <b>BRAND-ONLY</b></span>
     </div>

@@ -1,0 +1,207 @@
+/* STUDIO.DS v1.0.0 — Layer 1: Brand-Neutral Primitives & Semantic Tokens
+ * Contract: Every color, font, space, radius, z-index and motion value in any
+ * connected app MUST resolve through these custom properties. Zero hardcoded
+ * brand hues here — brand identity plugs in cleanly via skins.css ([data-skin]).
+ */
+
+:root {
+  /* ---------- 1. Spatial Grid (strict 4 / 8 px rhythm) ---------- */
+  --ds-sp-1: 4px;
+  --ds-sp-2: 8px;
+  --ds-sp-3: 12px;
+  --ds-sp-4: 16px;
+  --ds-sp-5: 20px;
+  --ds-sp-6: 24px;
+  --ds-sp-8: 32px;
+  --ds-sp-10: 40px;
+  --ds-sp-12: 48px;
+  --ds-sp-16: 64px;
+
+  /* ---------- 2. Shell Geometry ---------- */
+  --ds-topbar-h: 56px;
+  --ds-statusbar-h: 28px;
+  --ds-sidebar-w: 268px;
+  --ds-page-max: 1180px;
+  --ds-grid-size: 24px;
+  --ds-ctl-h: 34px;
+  --ds-ctl-sm: 28px;
+  --ds-ctl-lg: 40px;
+
+  /* ---------- 3. Radii (Terminal Architectural Geometry) ---------- */
+  --ds-radius-xs: 2px;
+  --ds-radius-sm: 2px;
+  --ds-radius-md: 4px;
+  --ds-radius-pill: 999px;
+
+  /* ---------- 4. Typography (3-Voice Editorial + Terminal System) ---------- */
+  --ds-font-display: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+  --ds-font-body: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+  --ds-font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --ds-text-xs: 11px;
+  --ds-text-sm: 12.5px;
+  --ds-text-md: 14.5px;
+  --ds-text-lg: 16px;
+  --ds-text-xl: 20px;
+  --ds-text-h2: clamp(20px, 2.2vw, 26px);
+  --ds-text-h1: clamp(28px, 3vw, 40px);
+  --ds-leading-tight: 1.14;
+  --ds-leading-body: 1.62;
+  --ds-heading-track: -0.022em;
+  --ds-heading-transform: none;
+
+  /* ---------- 5. Z-Index Layer Scale ---------- */
+  --ds-z-raised: 1;
+  --ds-z-sticky: 25;
+  --ds-z-sidebar: 45;
+  --ds-z-topbar: 60;
+  --ds-z-statusbar: 75;
+  --ds-z-drawer: 80;
+  --ds-z-popover: 90;
+  --ds-z-modal: 120;
+  --ds-z-lightbox: 150;
+  --ds-z-toast: 160;
+
+  /* ---------- 6. Motion (Transform / Opacity / Color Only) ---------- */
+  --ds-dur-fast: 140ms;
+  --ds-dur-med: 220ms;
+  --ds-ease: cubic-bezier(.2, 0, 0, 1);
+
+  /* ---------- 7. Daylight Paper Palette (Brand-Neutral Studio Default) ---------- */
+  --ds-desk: #F2F1EE;
+  --ds-grid-dot: rgba(24, 24, 23, 0.09);
+  --ds-paper: #FDFDFB;
+  --ds-paper-soft: #F6F5F2;
+  --ds-paper-tint: #EBE9E4;
+
+  --ds-ink: #181817;
+  --ds-ink-2: #4A4945;
+  --ds-ink-3: #7D7B75;
+
+  --ds-rule: #E2E0DA;
+  --ds-rule-strong: #C5C2B9;
+
+  /* Neutral Core Signal Accent (Steel Teal — distinct from BCPP, hince & BBIA) */
+  --ds-accent: #0F6B6B;
+  --ds-accent-deep: #0A4E4E;
+  --ds-accent-bright: #169494;
+  --ds-accent-highlight: #D9F2F0;
+  --ds-accent-soft: #E9F5F4;
+  --ds-accent-line: #A7D4D2;
+  --ds-accent-on: #FFFFFF;
+
+  /* Primary Action Surface (defaults to ink for crisp utilitarian hierarchy) */
+  --ds-action-bg: #181817;
+  --ds-action-hover: var(--ds-accent);
+  --ds-action-fg: #FFFFFF;
+
+  /* Top Chrome & Hardware Status Rail */
+  --ds-topbar-bg: rgba(253, 253, 251, 0.92);
+  --ds-rail-bg: #171716;
+  --ds-rail-fg: #EFECE6;
+  --ds-rail-muted: #98948C;
+  --ds-rail-border: rgba(255, 255, 255, 0.09);
+  --ds-sheet-stripe: var(--ds-accent);
+
+  /* Focus Ring — always high-contrast, never faint decorative accent */
+  --ds-focus: var(--ds-ink);
+
+  /* Semantic Status Tokens (AA Verified on Light) */
+  --ds-ok: #1E6E43;
+  --ds-ok-dot: #2DA363;
+  --ds-ok-soft: #EAF6EF;
+  --ds-ok-line: #B5DFC6;
+
+  --ds-warn: #8B5712;
+  --ds-warn-dot: #D68A1F;
+  --ds-warn-soft: #FDF5E6;
+  --ds-warn-line: #ECD2A0;
+
+  --ds-err: #B02A37;
+  --ds-err-dot: #DC3E4C;
+  --ds-err-soft: #FDEEEF;
+  --ds-err-line: #F0B8BE;
+
+  --ds-info: #165B8C;
+  --ds-info-dot: #2B84C4;
+  --ds-info-soft: #ECF5FC;
+  --ds-info-line: #B6D7EE;
+
+  /* Elevation */
+  --ds-shadow-sheet: 0 1px 0 rgba(24, 24, 23, .05), 0 14px 36px rgba(24, 24, 23, .045);
+  --ds-shadow-pop: 0 20px 50px rgba(15, 15, 14, .18), 0 2px 10px rgba(15, 15, 14, .08);
+
+  /* Code & Console Surface (always darkroom terminal block) */
+  --ds-term-bg: #141413;
+  --ds-term-head: #1D1D1B;
+  --ds-term-border: #2E2E2B;
+  --ds-term-fg: #F2EFEA;
+  --ds-term-muted: #9D9991;
+}
+
+/* ---------- 8. Midnight Darkroom Mode (Neutral Studio Default) ---------- */
+html[data-theme="dark"] {
+  --ds-desk: #0E0E0D;
+  --ds-grid-dot: rgba(242, 239, 234, 0.08);
+  --ds-paper: #161615;
+  --ds-paper-soft: #1D1D1B;
+  --ds-paper-tint: #262623;
+
+  --ds-ink: #F4F2ED;
+  --ds-ink-2: #C2BFB8;
+  --ds-ink-3: #89867F;
+
+  --ds-rule: #2B2B28;
+  --ds-rule-strong: #43433E;
+
+  --ds-accent: #54C7C0;
+  --ds-accent-deep: #89E0DA;
+  --ds-accent-bright: #54C7C0;
+  --ds-accent-highlight: rgba(84, 199, 192, 0.22);
+  --ds-accent-soft: rgba(84, 199, 192, 0.14);
+  --ds-accent-line: rgba(84, 199, 192, 0.36);
+  --ds-accent-on: #0E1716;
+
+  --ds-action-bg: var(--ds-accent);
+  --ds-action-hover: var(--ds-accent-deep);
+  --ds-action-fg: var(--ds-accent-on);
+
+  --ds-topbar-bg: rgba(20, 20, 19, 0.92);
+  --ds-rail-bg: #0A0A09;
+  --ds-rail-fg: #F0EDE7;
+  --ds-rail-muted: #8B8880;
+  --ds-rail-border: rgba(255, 255, 255, 0.08);
+
+  --ds-focus: var(--ds-accent);
+
+  /* Semantic Status Tokens (AA Verified on Dark) */
+  --ds-ok: #78E0A5;
+  --ds-ok-dot: #45C97E;
+  --ds-ok-soft: rgba(69, 201, 126, 0.14);
+  --ds-ok-line: rgba(69, 201, 126, 0.38);
+
+  --ds-warn: #F4C26B;
+  --ds-warn-dot: #E5A63E;
+  --ds-warn-soft: rgba(229, 166, 62, 0.15);
+  --ds-warn-line: rgba(229, 166, 62, 0.38);
+
+  --ds-err: #FF8792;
+  --ds-err-dot: #F05866;
+  --ds-err-soft: rgba(240, 88, 102, 0.16);
+  --ds-err-line: rgba(240, 88, 102, 0.40);
+
+  --ds-info: #7CC6F8;
+  --ds-info-dot: #4CAEEB;
+  --ds-info-soft: rgba(76, 174, 235, 0.15);
+  --ds-info-line: rgba(76, 174, 235, 0.38);
+
+  --ds-shadow-sheet: 0 1px 0 rgba(255, 255, 255, .04), 0 22px 54px rgba(0, 0, 0, .52);
+  --ds-shadow-pop: 0 24px 64px rgba(0, 0, 0, .70);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ds-dur-fast: 0ms;
+    --ds-dur-med: 0ms;
+  }
+}

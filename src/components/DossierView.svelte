@@ -331,7 +331,7 @@
 
   <div class="spec-rail">
     <div class="spec-rail-left">
-      <span class="spec-kv">PATH: <b>~/{brandSlug}/{isBrand ? 'master' : d.id}</b></span>
+      <span class="spec-kv">PATH: <b>~/kv/{brandSlug}/{isBrand ? 'master' : d.id}</b></span>
       <span class="spec-kv hide-sm">TYPE: <b>{isBrand ? 'BRAND_MASTER' : (d.kind === 'collection' ? 'COLLECTION' : 'LINE')}</b></span>
       {#if shades.length}<span class="spec-kv hide-sm">SHADES: <b>{String(shades.length).padStart(2, '0')}</b></span>{/if}
       <span class="spec-kv hide-sm">GRID: <b>8PX</b></span>

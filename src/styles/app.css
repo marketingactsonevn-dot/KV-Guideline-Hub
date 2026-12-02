@@ -1,169 +1,54 @@
 /* ==========================================================================
-   KV.ARCHIVE — Creative Editorial Studio Console (v5.2 · Astro 7 + Svelte 5)
-   Authentic Brand Worlds × Daylight Paper & Midnight Darkroom Modes
+   KV.ARCHIVE — STUDIO.DS v1.0 Unified Editorial Terminal Console
+   Powered by @actsone/studio-ds tokens & skins (neutral | hince | bbia)
    ========================================================================== */
 
 :root {
-  --top-h: 58px;
-  --bar-h: 30px;
-  --side-w: 274px;
-  --page-max: 1180px;
-  --mono: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
+  --top-h: var(--ds-topbar-h);
+  --bar-h: var(--ds-statusbar-h);
+  --side-w: var(--ds-sidebar-w);
+  --page-max: var(--ds-page-max);
+  --mono: var(--ds-font-mono);
 
-  /* Hub — Daylight Architectural Studio */
-  --desk-bg: #F3EFEA;
-  --grid-dot: rgba(27, 24, 22, 0.085);
-  --paper: #FDFCFB;
-  --paper-soft: #F6F2ED;
-  --paper-tint: #EDE7E0;
-  --ink: #191614;
-  --ink-2: #4C4642;
-  --ink-3: #837A74;
-  --rule: #E2DBD3;
-  --rule-strong: #C6BCB2;
-  --accent: #A36D6A;
-  --accent-deep: #7A4B48;
-  --accent-soft: #F7ECEA;
-  --accent-line: #DEC2BF;
-  --band-bg: #191614;
-  --top-bg: rgba(253, 252, 251, .92);
-  --status-bg: #1B1816;
-  --status-fg: #E9E2DC;
-  --status-muted: #9E948C;
-  --radius: 2px;
-  --radius-btn: 2px;
-  --shadow-page: 0 1px 0 rgba(25, 22, 20, .06), 0 16px 40px rgba(25, 22, 20, .045);
-  --shadow-pop: 0 20px 50px rgba(15, 12, 10, .20), 0 2px 10px rgba(15, 12, 10, .08);
-  --f-display: 'Be Vietnam Pro', 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  --f-body: 'Be Vietnam Pro', 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  --heading-track: -0.025em;
-  --heading-transform: none;
+  /* Mapped directly to STUDIO.DS Layer 1 & Layer 2 skin tokens */
+  --desk-bg: var(--ds-desk);
+  --grid-dot: var(--ds-grid-dot);
+  --paper: var(--ds-paper);
+  --paper-soft: var(--ds-paper-soft);
+  --paper-tint: var(--ds-paper-tint);
+  --ink: var(--ds-ink);
+  --ink-2: var(--ds-ink-2);
+  --ink-3: var(--ds-ink-3);
+  --rule: var(--ds-rule);
+  --rule-strong: var(--ds-rule-strong);
+  --accent: var(--ds-accent);
+  --accent-deep: var(--ds-accent-deep);
+  --accent-soft: var(--ds-accent-soft);
+  --accent-line: var(--ds-accent-line);
+  --band-bg: var(--ds-sheet-stripe);
+  --top-bg: var(--ds-topbar-bg);
+  --status-bg: var(--ds-rail-bg);
+  --status-fg: var(--ds-rail-fg);
+  --status-muted: var(--ds-rail-muted);
+  --radius: var(--ds-radius-sm);
+  --radius-btn: var(--ds-radius-sm);
+  --shadow-page: var(--ds-shadow-sheet);
+  --shadow-pop: var(--ds-shadow-pop);
+  --f-display: var(--ds-font-display);
+  --f-body: var(--ds-font-body);
+  --heading-track: var(--ds-heading-track);
+  --heading-transform: var(--ds-heading-transform);
 }
 
-/* ---------- hince Daylight Editorial Console ---------- */
+/* Brand-specific bundled editorial display/body fonts (colors & radii come from STUDIO.DS skins.css) */
 [data-brand="hince"] {
-  --desk-bg: #F6EEEC;
-  --grid-dot: rgba(163, 109, 106, 0.13);
-  --paper: #FFFCFB;
-  --paper-soft: #FAF3F1;
-  --paper-tint: #F3E6E4;
-  --ink: #291F1F;
-  --ink-2: #5D4C4B;
-  --ink-3: #8F7C7B;
-  --rule: #E8DDDA;
-  --rule-strong: #D1BBB7;
-  --accent: #A36D6A;
-  --accent-deep: #7A4A47;
-  --accent-soft: #F7EAE8;
-  --accent-line: #DDC0BD;
-  --band-bg: #A36D6A;
-  --top-bg: rgba(255, 252, 251, .93);
-  --status-bg: #291F1F;
-  --status-fg: #F5EAE8;
-  --status-muted: #B69F9D;
-  --radius: 2px;
-  --radius-btn: 2px;
   --f-display: 'Constantia', Georgia, 'Times New Roman', serif;
   --f-body: 'Noto Sans', 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
-  --heading-track: -0.012em;
-  --heading-transform: none;
 }
 
-/* ---------- BBIA Daylight Swiss Console ---------- */
 [data-brand="bbia"] {
-  --desk-bg: #F0EDED;
-  --grid-dot: rgba(35, 24, 21, 0.095);
-  --paper: #FFFFFF;
-  --paper-soft: #FAF7F7;
-  --paper-tint: #F7ECEC;
-  --ink: #231815;
-  --ink-2: #4E4442;
-  --ink-3: #847977;
-  --rule: #E6E0DF;
-  --rule-strong: #C6BCBA;
-  --accent: #E44B55;
-  --accent-deep: #BC2D39;
-  --accent-soft: #FDF0F1;
-  --accent-line: #EFBCC0;
-  --band-bg: #EAA09C;
-  --top-bg: rgba(255, 255, 255, .95);
-  --status-bg: #231815;
-  --status-fg: #FFFFFF;
-  --status-muted: #B8A9A7;
-  --radius: 0px;
-  --radius-btn: 0px;
   --f-display: 'SVN-Univers Extended', 'Be Vietnam Pro', -apple-system, sans-serif;
   --f-body: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
-  --heading-track: -0.012em;
-  --heading-transform: uppercase;
-}
-
-/* ==========================================================================
-   MIDNIGHT DARKROOM STUDIO CONSOLE ([data-theme="dark"])
-   Luxury Warm Darkroom — Zero Cliché Hacker Neon!
-   ========================================================================== */
-html[data-theme="dark"] {
-  --desk-bg: #110F0E;
-  --grid-dot: rgba(244, 236, 230, 0.08);
-  --paper: #181514;
-  --paper-soft: #1F1B1A;
-  --paper-tint: #282321;
-  --ink: #F5EFEA;
-  --ink-2: #C8BEB7;
-  --ink-3: #8F857E;
-  --rule: #2D2725;
-  --rule-strong: #443B38;
-  --accent: #D7A19D;
-  --accent-deep: #E8BCB8;
-  --accent-soft: rgba(215, 161, 157, 0.14);
-  --accent-line: rgba(215, 161, 157, 0.36);
-  --band-bg: #D7A19D;
-  --top-bg: rgba(22, 19, 18, .92);
-  --status-bg: #0D0B0B;
-  --status-fg: #EFE7E2;
-  --status-muted: #8E837D;
-  --shadow-page: 0 1px 0 rgba(255,255,255,.04), 0 22px 54px rgba(0, 0, 0, .48);
-  --shadow-pop: 0 24px 64px rgba(0, 0, 0, .68);
-}
-
-html[data-theme="dark"][data-brand="hince"] {
-  --desk-bg: #130F0F;
-  --grid-dot: rgba(215, 161, 157, 0.10);
-  --paper: #1A1515;
-  --paper-soft: #221B1B;
-  --paper-tint: #2C2323;
-  --ink: #F6EEEB;
-  --ink-2: #CEBFBC;
-  --ink-3: #968381;
-  --rule: #312727;
-  --rule-strong: #4B3C3B;
-  --accent: #D9A29E;
-  --accent-deep: #F0C4C0;
-  --accent-soft: rgba(217, 162, 158, 0.15);
-  --accent-line: rgba(217, 162, 158, 0.38);
-  --band-bg: #D9A29E;
-  --top-bg: rgba(24, 19, 19, .93);
-  --status-bg: #100C0C;
-}
-
-html[data-theme="dark"][data-brand="bbia"] {
-  --desk-bg: #0E0D0D;
-  --grid-dot: rgba(234, 160, 156, 0.09);
-  --paper: #161414;
-  --paper-soft: #1E1B1B;
-  --paper-tint: #282323;
-  --ink: #FFFFFF;
-  --ink-2: #D4CBC9;
-  --ink-3: #928785;
-  --rule: #2D2828;
-  --rule-strong: #494140;
-  --accent: #F05863;
-  --accent-deep: #FF828B;
-  --accent-soft: rgba(240, 88, 99, 0.16);
-  --accent-line: rgba(240, 88, 99, 0.42);
-  --band-bg: #EAA09C;
-  --top-bg: rgba(20, 18, 18, .94);
-  --status-bg: #090808;
 }
 
 /* ---------- Korean typography override ---------- */
@@ -179,7 +64,7 @@ html[lang="ko"] [data-brand="bbia"] .ch-title {
   letter-spacing: -0.025em;
 }
 
-/* ---------- Base & Drafting Dot-Grid ---------- */
+/* ---------- Base & Drafting Dot-Grid (24px STUDIO.DS rhythm) ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; overflow-x: clip; -webkit-text-size-adjust: 100%; }
 body {
@@ -188,7 +73,7 @@ body {
   color: var(--ink);
   background-color: var(--desk-bg);
   background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
-  background-size: 22px 22px;
+  background-size: var(--ds-grid-size) var(--ds-grid-size);
   font-family: var(--f-body);
   font-size: 14.5px;
   line-height: 1.62;
@@ -199,7 +84,7 @@ body {
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; }
 img { max-width: 100%; height: auto; display: block; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--ds-focus); outline-offset: 2px; }
 code {
   font-family: var(--mono);
   font-size: 12px;
@@ -233,13 +118,14 @@ pre { margin: 0; font-family: var(--mono); font-size: 12px; line-height: 1.55; o
 }
 
 /* ==========================================================================
-   TOP STUDIO CONSOLE BAR + HARDWARE SVG LOGO BRAND TOGGLE
+   TOP STUDIO CONSOLE BAR (56px) + UNIFIED 5-APP SWITCHER + OFFICIAL LOGO TOGGLE
+   Exact STUDIO.DS v1.0 contract shared with BCPP Knowledge & Brand Image Studio
    ========================================================================== */
 .topbar {
   position: fixed;
   top: 0; left: 0; right: 0;
   height: var(--top-h);
-  z-index: 60;
+  z-index: var(--ds-z-topbar);
   background: var(--top-bg);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -249,33 +135,69 @@ pre { margin: 0; font-family: var(--mono); font-size: 12px; line-height: 1.55; o
   gap: 10px;
   padding: 0 16px;
 }
-[data-brand="bbia"] .topbar { border-bottom: 2px solid var(--ink); }
-html[data-theme="dark"][data-brand="bbia"] .topbar { border-bottom: 1px solid var(--band-bg); }
 
-.tb-left { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.tb-left { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 .menu-btn {
   display: none;
-  width: 34px; height: 34px;
+  width: var(--ds-ctl-h); height: var(--ds-ctl-h);
   border: 1px solid var(--rule-strong);
-  background: var(--paper);
+  background: var(--paper-soft);
   border-radius: var(--radius-btn);
   align-items: center;
   justify-content: center;
   cursor: pointer;
 }
-.menu-btn:hover { border-color: var(--accent); color: var(--accent); }
+.menu-btn:hover { border-color: var(--accent); color: var(--accent-deep); background: var(--accent-soft); }
 
-/* Tactile Hardware-Style Official Logo Switcher */
-.brand-switch {
+/* Unified Segmented Multi-App Suite Switcher (exact STUDIO.DS primitive) */
+.ds-app-switch {
   display: inline-flex;
   align-items: center;
+  gap: 2px;
+  padding: 2px;
+  height: var(--ds-ctl-h);
   background: var(--paper-soft);
   border: 1px solid var(--rule-strong);
   border-radius: var(--radius-btn);
-  padding: 3px;
-  gap: 3px;
   flex-shrink: 0;
-  box-shadow: inset 0 1px 2px rgba(0, 0, 0, .05);
+}
+.ds-app-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 9px;
+  border: none;
+  background: transparent;
+  color: var(--ink-2);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: var(--ds-radius-xs);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color var(--ds-dur-fast) var(--ds-ease), color var(--ds-dur-fast) var(--ds-ease);
+}
+.ds-app-btn:hover { background: var(--paper-tint); color: var(--ink); }
+.ds-app-btn.is-active,
+.ds-app-btn[aria-current="page"] {
+  background: var(--ds-action-bg);
+  color: var(--ds-action-fg);
+}
+.ds-app-btn[data-planned="true"] { opacity: 0.62; }
+.ds-app-btn[data-planned="true"]:hover { opacity: 0.92; }
+
+/* Tactile Hardware-Style Official Brand Logo Switcher (exact 34px optical rail) */
+.brand-switch {
+  display: inline-flex;
+  align-items: center;
+  height: var(--ds-ctl-h);
+  background: var(--paper-soft);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-btn);
+  padding: 2px;
+  gap: 2px;
+  flex-shrink: 0;
 }
 .brand-switch a {
   position: relative;
@@ -283,36 +205,21 @@ html[data-theme="dark"][data-brand="bbia"] .topbar { border-bottom: 1px solid va
   align-items: center;
   justify-content: center;
   gap: 6px;
-  height: 30px;
-  padding: 0 12px;
-  border-radius: var(--radius-btn);
-  transition: background-color .16s, opacity .16s, transform .12s;
+  height: 28px;
+  padding: 0 11px;
+  border-radius: var(--ds-radius-xs);
+  transition: background-color var(--ds-dur-fast) var(--ds-ease), opacity var(--ds-dur-fast) var(--ds-ease);
   white-space: nowrap;
-}
-.brand-switch a.bs-hub {
-  font-family: var(--mono);
-  font-size: 12px;
-  font-weight: 700;
-  padding: 0 10px;
-  color: var(--ink-3);
-  border-right: 1px solid var(--rule);
-  margin-right: 1px;
-}
-.brand-switch a.bs-hub:hover { color: var(--ink); background: var(--paper-tint); }
-.brand-switch a.bs-hub.is-active {
-  background: var(--ink);
-  color: var(--paper);
-  border-right-color: transparent;
 }
 .brand-switch a.bs-brand { opacity: 0.56; }
 .brand-switch a.bs-brand:hover { opacity: 1; background: var(--paper-tint); }
 .brand-switch a.bs-brand img { display: block; width: auto; object-fit: contain; }
-.brand-switch a.bs-hince img { height: 17px; }
-.brand-switch a.bs-bbia img { height: 13.5px; }
+.brand-switch a.bs-hince img { height: 15.5px; }
+.brand-switch a.bs-bbia img { height: 12.5px; }
 .brand-switch a.bs-hince.is-active {
   opacity: 1;
   background: #A36D6A;
-  box-shadow: 0 1px 4px rgba(163, 109, 106, .35);
+  box-shadow: 0 1px 4px rgba(163, 109, 106, .32);
 }
 .brand-switch a.bs-bbia.is-active {
   opacity: 1;
@@ -330,9 +237,9 @@ html[data-theme="dark"] .brand-switch a.bs-bbia.is-active {
   gap: 5px;
   font-family: var(--mono);
   font-size: 11.8px;
-  color: var(--ink-3);
+  color: var(--ink-2);
   padding-left: 10px;
-  border-left: 1px solid var(--rule);
+  border-left: 1px solid var(--rule-strong);
   white-space: nowrap;
   max-width: 210px;
   overflow: hidden;
@@ -341,34 +248,35 @@ html[data-theme="dark"] .brand-switch a.bs-bbia.is-active {
 .tb-path-prompt { color: var(--accent); font-weight: 700; }
 .tb-path-cur { color: var(--ink); font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
 
-.tb-search { position: relative; flex: 1 1 220px; max-width: 400px; min-width: 110px; }
+.tb-search { position: relative; flex: 1 1 200px; max-width: 400px; min-width: 110px; margin-right: auto; }
 .tb-search-btn {
   width: 100%;
-  height: 36px;
+  height: var(--ds-ctl-h);
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 0 10px 0 11px;
-  background: var(--paper);
+  padding: 0 10px;
+  background: var(--paper-soft);
   border: 1px solid var(--rule-strong);
   border-radius: var(--radius-btn);
   cursor: pointer;
-  color: var(--ink-3);
-  font-size: 12.5px;
+  color: var(--ink-2);
+  font-size: 12px;
   text-align: left;
-  transition: border-color .15s;
+  transition: border-color var(--ds-dur-fast) var(--ds-ease), background-color var(--ds-dur-fast) var(--ds-ease);
 }
-.tb-search-btn:hover { border-color: var(--accent); color: var(--ink); }
-.tb-search-prompt { font-family: var(--mono); font-weight: 700; color: var(--accent); font-size: 12.5px; flex-shrink: 0; }
+.tb-search-btn:hover { border-color: var(--accent); background: var(--paper); color: var(--ink); }
+.tb-search-prompt { font-family: var(--mono); font-weight: 700; color: var(--accent); font-size: 12px; flex-shrink: 0; }
 .tb-search-txt { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--mono); font-size: 11.8px; }
 .tb-kbd {
   font-family: var(--mono);
-  font-size: 10.8px;
-  color: var(--ink-3);
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--ink-2);
   border: 1px solid var(--rule-strong);
-  background: var(--paper-soft);
-  padding: 1px 6px;
-  border-radius: 2px;
+  background: var(--paper);
+  padding: 1px 5px;
+  border-radius: var(--ds-radius-xs);
   flex-shrink: 0;
 }
 
@@ -376,16 +284,16 @@ html[data-theme="dark"] .brand-switch a.bs-bbia.is-active {
 .tb-link {
   display: inline-flex;
   align-items: center;
-  height: 34px;
+  height: var(--ds-ctl-h);
   padding: 0 9px;
   font-family: var(--mono);
   font-size: 11.8px;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--ink-2);
   border: 1px solid transparent;
   border-radius: var(--radius-btn);
   white-space: nowrap;
-  transition: color .14s, background-color .14s, border-color .14s;
+  transition: color var(--ds-dur-fast) var(--ds-ease), background-color var(--ds-dur-fast) var(--ds-ease), border-color var(--ds-dur-fast) var(--ds-ease);
 }
 .tb-link:hover { color: var(--ink); background: var(--paper-tint); }
 .tb-link.is-active { color: var(--accent-deep); background: var(--accent-soft); border-color: var(--accent-line); font-weight: 700; }
@@ -395,14 +303,14 @@ html[data-theme="dark"] .brand-switch a.bs-bbia.is-active {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px; height: 34px;
-  background: var(--paper);
+  width: var(--ds-ctl-h); height: var(--ds-ctl-h);
+  background: var(--paper-soft);
   border: 1px solid var(--rule-strong);
   border-radius: var(--radius-btn);
   cursor: pointer;
-  color: var(--ink-2);
+  color: var(--ink);
   font-size: 14px;
-  transition: border-color .15s, color .15s, background-color .15s;
+  transition: border-color var(--ds-dur-fast) var(--ds-ease), color var(--ds-dur-fast) var(--ds-ease), background-color var(--ds-dur-fast) var(--ds-ease);
 }
 .theme-btn:hover { border-color: var(--accent); color: var(--accent-deep); background: var(--accent-soft); }
 
@@ -411,24 +319,24 @@ html[data-theme="dark"] .brand-switch a.bs-bbia.is-active {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  height: 34px;
+  height: var(--ds-ctl-h);
   padding: 0 10px;
-  background: var(--paper);
+  background: var(--paper-soft);
   border: 1px solid var(--rule-strong);
   border-radius: var(--radius-btn);
   cursor: pointer;
   font-family: var(--mono);
-  font-size: 11.8px;
+  font-size: 11.5px;
   font-weight: 700;
   color: var(--ink);
-  transition: border-color .15s, background-color .15s;
+  transition: border-color var(--ds-dur-fast) var(--ds-ease), background-color var(--ds-dur-fast) var(--ds-ease);
 }
 .lang-trigger:hover, .lang-trigger[aria-expanded="true"] {
   border-color: var(--accent);
   background: var(--accent-soft);
   color: var(--accent-deep);
 }
-.lang-caret { transition: transform .15s; }
+.lang-caret { transition: transform var(--ds-dur-fast) var(--ds-ease); }
 .lang-trigger[aria-expanded="true"] .lang-caret { transform: rotate(180deg); }
 .lang-menu {
   position: absolute;
@@ -439,7 +347,7 @@ html[data-theme="dark"] .brand-switch a.bs-bbia.is-active {
   border-radius: var(--radius-btn);
   box-shadow: var(--shadow-pop);
   padding: 5px;
-  z-index: 90;
+  z-index: var(--ds-z-popover);
 }
 .lang-opt {
   width: 100%;
@@ -464,21 +372,23 @@ html[data-theme="dark"] .brand-switch a.bs-bbia.is-active {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  height: 34px;
+  height: var(--ds-ctl-h);
   padding: 0 12px;
-  background: var(--accent);
-  color: #fff;
+  background: var(--ds-action-bg);
+  color: var(--ds-action-fg);
   font-family: var(--mono);
-  font-size: 11.6px;
+  font-size: 11.5px;
   font-weight: 700;
   border-radius: var(--radius-btn);
   white-space: nowrap;
-  transition: background-color .15s;
+  transition: background-color var(--ds-dur-fast) var(--ds-ease);
 }
-.tb-dl:hover { background: var(--accent-deep); }
-[data-brand="bbia"] .tb-dl { background: var(--ink); color: var(--paper); }
-[data-brand="bbia"] .tb-dl:hover { background: var(--accent); color: #fff; }
-html[data-theme="dark"] .tb-dl { background: var(--accent); color: #161212; }
+.tb-dl:hover { background: var(--ds-action-hover); }
+
+.sb-suite-mobile,
+.hub-mobile-suite {
+  display: none;
+}
 
 /* ==========================================================================
    SHELL LAYOUT (SIDEBAR TREE + STUDIO CONSOLE WORKSPACE)
@@ -775,12 +685,8 @@ html[data-theme="dark"] .bbia-tab { background: #E44B55; }
   transition: background-color .14s, border-color .14s, color .14s;
 }
 .btn:hover { border-color: var(--accent); color: var(--accent-deep); background: var(--accent-soft); }
-.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-.btn-primary:hover { background: var(--accent-deep); border-color: var(--accent-deep); color: #fff; }
-[data-brand="bbia"] .btn-primary { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-[data-brand="bbia"] .btn-primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
-html[data-theme="dark"] .btn-primary { background: var(--accent); border-color: var(--accent); color: #161212; }
-html[data-theme="dark"] .btn-primary:hover { background: var(--accent-deep); color: #110E0E; }
+.btn-primary { background: var(--ds-action-bg); border-color: var(--ds-action-bg); color: var(--ds-action-fg); }
+.btn-primary:hover { background: var(--ds-action-hover); border-color: var(--ds-action-hover); color: var(--ds-action-fg); }
 .btn-sm { height: 30px; padding: 0 10px; font-size: 11.4px; }
 
 .brief-wrap { position: relative; }
@@ -1149,6 +1055,7 @@ details.kv-fold[open] summary { margin-bottom: 12px; }
 .hub-mast-left {
   padding: 32px 34px 30px;
   border-right: 1px solid var(--rule);
+  min-width: 0;
 }
 .hub-mast-right {
   padding: 24px 26px;
@@ -1157,6 +1064,7 @@ details.kv-fold[open] summary { margin-bottom: 12px; }
   flex-direction: column;
   justify-content: space-between;
   gap: 16px;
+  min-width: 0;
 }
 .hub-hero-title {
   margin: 6px 0 10px;
@@ -1272,12 +1180,19 @@ details.kv-fold[open] summary { margin-bottom: 12px; }
 .hub-brand-body { padding: 18px 22px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .hub-brand-tagline { font-size: 13px; color: var(--ink-3); }
 .hub-brand-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 6px; }
-/* Brand-authentic CTA colors on Hub cards */
+/* Brand-authentic CTA colors on neutral Hub cards (hince Dusty Rose & BBIA Jet/Red) */
+.hub-brand-card.is-hince .btn-primary { background: #A36D6A; border-color: #A36D6A; color: #FFFFFF; }
+.hub-brand-card.is-hince .btn-primary:hover { background: #7A4A47; border-color: #7A4A47; color: #FFFFFF; }
+.hub-brand-card.is-hince .badge-accent { background: #F7EAE8; color: #7A4A47; border-color: #DDC0BD; }
+html[data-theme="dark"] .hub-brand-card.is-hince .btn-primary { background: #D9A29E; border-color: #D9A29E; color: #161111; }
+html[data-theme="dark"] .hub-brand-card.is-hince .btn-primary:hover { background: #F0C4C0; border-color: #F0C4C0; color: #161111; }
+html[data-theme="dark"] .hub-brand-card.is-hince .badge-accent { background: rgba(217, 162, 158, 0.15); color: #F0C4C0; border-color: rgba(217, 162, 158, 0.38); }
+
 .hub-brand-card.is-bbia .btn-primary { background: #231815; border-color: #231815; color: #FFFFFF; }
 .hub-brand-card.is-bbia .btn-primary:hover { background: #E44B55; border-color: #E44B55; color: #FFFFFF; }
 .hub-brand-card.is-bbia .badge-accent { background: #FDF0F1; color: #BC2D39; border-color: #EFBCC0; }
-html[data-theme="dark"] .hub-brand-card.is-bbia .btn-primary { background: #F05863; border-color: #F05863; color: #161212; }
-html[data-theme="dark"] .hub-brand-card.is-bbia .btn-primary:hover { background: #FF828B; border-color: #FF828B; color: #110E0E; }
+html[data-theme="dark"] .hub-brand-card.is-bbia .btn-primary { background: #F05863; border-color: #F05863; color: #140D0E; }
+html[data-theme="dark"] .hub-brand-card.is-bbia .btn-primary:hover { background: #FF828B; border-color: #FF828B; color: #140D0E; }
 html[data-theme="dark"] .hub-brand-card.is-bbia .badge-accent { background: rgba(240, 88, 99, 0.16); color: #FF828B; border-color: rgba(240, 88, 99, 0.42); }
 
 /* ==========================================================================
@@ -1372,10 +1287,10 @@ html[data-theme="dark"] .hub-brand-card.is-bbia .badge-accent { background: rgba
   position: fixed;
   left: 0; right: 0; bottom: 0;
   height: var(--bar-h);
-  z-index: 75;
+  z-index: var(--ds-z-statusbar);
   background: var(--status-bg);
   color: var(--status-fg);
-  border-top: 1px solid rgba(255,255,255,.08);
+  border-top: 1px solid var(--ds-rail-border);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1387,15 +1302,14 @@ html[data-theme="dark"] .hub-brand-card.is-bbia .badge-accent { background: rgba
 .sb-l, .sb-m, .sb-r { display: flex; align-items: center; gap: 10px; height: 100%; }
 .sb-mode {
   background: var(--accent);
-  color: #FFFFFF;
+  color: var(--ds-accent-on);
   font-weight: 700;
   padding: 0 11px;
   height: 100%;
   display: inline-flex;
   align-items: center;
-  letter-spacing: .05em;
+  letter-spacing: .06em;
 }
-html[data-theme="dark"] .sb-mode { color: #141010; }
 .sb-path { color: var(--status-fg); font-weight: 600; }
 .sb-dim { color: var(--status-muted); }
 .sb-m { color: var(--status-muted); gap: 14px; }
@@ -1410,17 +1324,20 @@ html[data-theme="dark"] .sb-mode { color: #141010; }
 }
 .sb-btn {
   background: rgba(255,255,255,.08);
-  border: 1px solid rgba(255,255,255,.15);
+  border: 1px solid rgba(255,255,255,.16);
   color: var(--status-fg);
-  padding: 2px 8px;
+  padding: 0 8px;
   font-family: var(--mono);
   font-size: 10.5px;
+  border-radius: var(--ds-radius-xs);
   cursor: pointer;
-  height: 21px;
+  height: 20px;
   display: inline-flex;
   align-items: center;
+  white-space: nowrap;
+  transition: background-color var(--ds-dur-fast) var(--ds-ease), border-color var(--ds-dur-fast) var(--ds-ease), color var(--ds-dur-fast) var(--ds-ease);
 }
-.sb-btn:hover { background: var(--accent); border-color: var(--accent); color: #161212; }
+.sb-btn:hover { background: var(--accent); border-color: var(--accent); color: var(--ds-accent-on); }
 
 /* ==========================================================================
    COMMAND PALETTE (⌘K) + LIGHTBOX + TOAST
@@ -1452,12 +1369,16 @@ html[data-theme="dark"] .sb-mode { color: #141010; }
 .toast { position: fixed; bottom: 42px; right: 20px; z-index: 160; background: var(--status-bg); color: var(--status-fg); border: 1px solid var(--accent); padding: 9px 15px; font-family: var(--mono); font-size: 12px; border-radius: var(--radius-btn); box-shadow: var(--shadow-pop); }
 
 /* ==========================================================================
-   RESPONSIVE (TABLET & 375 PX MOBILE — ZERO OVERFLOW)
+   RESPONSIVE (1320px MEDIUM DESKTOP, 1080px TABLET & 375px MOBILE — ZERO OVERFLOW)
    ========================================================================== */
+@media (max-width: 1320px) {
+  .tb-path { display: none; }
+}
+
 @media (max-width: 1080px) {
   .menu-btn { display: inline-flex; }
-  .tb-path { display: none; }
-  .sidebar { transform: translateX(-100%); transition: transform .22s ease; }
+  .hide-md { display: none !important; }
+  .sidebar { transform: translateX(-100%); transition: transform var(--ds-dur-med) var(--ds-ease); }
   .sidebar.is-open { transform: translateX(0); }
   .sb-backdrop.is-open { display: block; }
   .main { margin-left: 0; padding: 16px 12px 54px; }
@@ -1466,26 +1387,42 @@ html[data-theme="dark"] .sb-mode { color: #141010; }
   .sheet-inner { padding: 20px 18px 28px; }
   .ch-tabs { margin: 0 -18px 20px; padding: 8px 18px 0; }
   .folio { padding: 14px 18px; }
-  .cover-grid, .lay-stage, .universal-grid, .dd-grid, .hub-mast-grid, .hub-brand-grid { grid-template-columns: 1fr; }
+  .cover-grid, .lay-stage, .universal-grid, .dd-grid, .hub-mast-grid, .hub-brand-grid { grid-template-columns: minmax(0, 1fr); }
   .hub-mast-left { border-right: none; border-bottom: 1px solid var(--rule); }
 }
 
 @media (max-width: 720px) {
-  .topbar { gap: 5px; padding: 0 8px; }
+  .topbar { gap: 6px; padding: 0 8px; }
   .tb-link.hide-sm, .tb-dl.hide-sm, .tb-sep.hide-sm, .hide-sm { display: none !important; }
-  .tb-search { flex: 1 1 36px; min-width: 34px; }
+  .tb-search { flex: 0 0 auto; min-width: var(--ds-ctl-h); max-width: var(--ds-ctl-h); margin-right: 0; }
   .tb-search-txt, .tb-kbd { display: none; }
-  .tb-search-btn { justify-content: center; padding: 0 6px; }
+  .tb-search-btn { justify-content: center; width: var(--ds-ctl-h); padding: 0; }
   .brand-switch { padding: 2px; gap: 2px; }
-  .brand-switch a { padding: 0 7px; height: 28px; }
+  .brand-switch a { padding: 0 8px; height: 28px; }
   .brand-switch a.bs-hince img { height: 13.5px; }
   .brand-switch a.bs-bbia img { height: 10.5px; }
-  .brand-switch a.bs-hub { padding: 0 6px; font-size: 11px; }
   .lang-trigger { padding: 0 7px; }
-  .theme-btn { width: 32px; height: 32px; }
+  .sb-suite-mobile {
+    display: flex;
+    justify-content: center;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper-soft);
+  }
+  .sb-suite-mobile .ds-app-switch { width: 100%; justify-content: space-between; }
+  .sb-suite-mobile .ds-app-btn { flex: 1; padding: 0 4px; font-size: 10.5px; }
+  .hub-mobile-suite {
+    display: flex;
+    justify-content: center;
+    padding: calc(var(--top-h) + 10px) 10px 0;
+  }
+  .hub-mobile-suite .ds-app-switch { width: 100%; max-width: 420px; justify-content: space-between; }
+  .hub-mobile-suite .ds-app-btn { flex: 1; padding: 0 6px; font-size: 10.5px; }
+  .hub-main { padding: 10px 10px 56px; }
+  .hub-prompt-box { padding: 8px 10px; gap: 6px; font-size: 11.5px; }
+  .hub-prompt-input { min-width: 0; font-size: 12px; }
   .let-stages { grid-template-columns: 1fr; }
   .let-stage.light { border-right: none; border-bottom: 1px solid var(--rule); }
-  .hub-main { padding: calc(var(--top-h) + 14px) 10px 56px; }
   .hub-mast-left, .hub-mast-right { padding: 18px 16px; }
   .bbia-tab { right: 12px; padding: 5px 12px; }
 }

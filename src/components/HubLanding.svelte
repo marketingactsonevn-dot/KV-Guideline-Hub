@@ -4,6 +4,7 @@
   import { findUnit } from '../lib/find';
   import { i18n, studio } from '../lib/lang.svelte';
   import type { BrandIndex, BrandSlug, SearchResult, UIDict } from '../lib/types';
+  import { getStudioApps, type StudioAppEntry } from '../vendor/studio-ds/shell.js';
   import ConsoleDrawer from './ConsoleDrawer.svelte';
   import Lightbox from './Lightbox.svelte';
   import Toast from './Toast.svelte';
@@ -19,10 +20,21 @@
   let { basePath, uiDict, allIndexes, brandSamples }: Props = $props();
 
   i18n.init({ brand: 'hince', unitId: null, basePath, uiDict });
-  onMount(() => { studio.initTheme(); });
+
+  let clientReady = $state(false);
+  onMount(() => {
+    studio.initTheme();
+    clientReady = true;
+  });
 
   const bp = $derived(basePath.replace(/\/?$/, '/'));
   const langSuffix = $derived(i18n.lang === 'vi' ? '' : `?lang=${i18n.lang}`);
+  const envHubUrl = ((import.meta.env.PUBLIC_STUDIO_HUB_URL as string | undefined) || '').trim();
+
+  const suiteApps = $derived.by((): StudioAppEntry[] => {
+    void clientReady;
+    return getStudioApps({ activeId: 'kv', homeUrl: `${bp}${langSuffix}`, hubUrl: envHubUrl });
+  });
 
   let liveQ = $state('');
 
@@ -83,9 +95,35 @@
     const url = typeof location !== 'undefined' ? `${location.origin}${bp}brands.json` : '/brands.json';
     i18n.copy(`curl -s ${url}`, 'Copied curl /brands.json');
   }
+
+  function onSuiteClick(e: MouseEvent, app: StudioAppEntry) {
+    if (app.planned) {
+      e.preventDefault();
+      i18n.showToast(`${app.name} — planned`);
+    }
+  }
 </script>
 
 <TopBar brandSlug="hub" pageKind="hub" activeId="archive" {basePath} {allIndexes} />
+
+<!-- Mobile Studio Suite Strip for Hub Landing (visible <= 720px) -->
+<div class="hub-mobile-suite">
+  <nav class="ds-app-switch" aria-label="Switch studio application">
+    {#each suiteApps as app (app.id)}
+      <a
+        class="ds-app-btn"
+        class:is-active={app.id === 'kv'}
+        href={app.url}
+        data-app-id={app.id}
+        data-planned={app.planned ? 'true' : undefined}
+        aria-current={app.id === 'kv' ? 'page' : undefined}
+        onclick={(e) => onSuiteClick(e, app)}
+      >
+        {app.label}
+      </a>
+    {/each}
+  </nav>
+</div>
 
 <main class="hub-main">
   <!-- Asymmetric Studio Console Masthead -->
@@ -154,7 +192,7 @@
       <div class="hub-mast-right">
         <div style="display:flex;align-items:center;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--ink-3);">
           <span style="display:inline-flex;align-items:center;gap:7px;"><span class="live-dot"></span> SYSTEM TELEMETRY</span>
-          <span>ASTRO 7 + SVELTE 5</span>
+          <span>STUDIO.DS v1.0</span>
         </div>
 
         <div class="hub-spec-matrix">
@@ -202,7 +240,7 @@
       <article class="hub-brand-card" class:is-hince={b.slug === 'hince'} class:is-bbia={b.slug === 'bbia'}>
         <div class="hub-brand-top">
           <img src={dataUrl(b.slug, studio.theme === 'dark' ? b.logoWhiteSvg : b.logoSvg)} alt={b.name} />
-          <span class="badge badge-accent">~/{b.slug} [{lineCnt + colCnt + 1}]</span>
+          <span class="badge badge-accent">~/kv/{b.slug} [{lineCnt + colCnt + 1}]</span>
         </div>
 
         {#if thumbs.length}

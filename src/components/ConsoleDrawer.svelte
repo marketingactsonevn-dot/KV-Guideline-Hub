@@ -4,6 +4,7 @@
   import { findUnit } from '../lib/find';
   import { i18n, LANG_SHORT, lightbox, studio } from '../lib/lang.svelte';
   import type { BrandIndex, BrandSlug, FormatsSpec, IndexUnit, LangCode, UnitDossier } from '../lib/types';
+  import { getStudioApps } from '../vendor/studio-ds/shell.js';
 
   interface Props {
     brandSlug: BrandSlug | 'hub';
@@ -40,6 +41,7 @@
   const bp = $derived(basePath.replace(/\/?$/, '/'));
   const langSuffix = $derived(i18n.lang === 'vi' ? '' : `?lang=${i18n.lang}`);
   const activeBrand = $derived(brandSlug === 'hub' ? null : BRANDS[brandSlug]);
+  const envHubUrl = ((import.meta.env.PUBLIC_STUDIO_HUB_URL as string | undefined) || '').trim();
 
   interface LogEntry {
     cmd: string;
@@ -55,19 +57,19 @@
     {
       cmd: 'status',
       lines: [
-        'KV.ARCHIVE Creative Studio Console · ready.',
-        'Commands: find <query> | palette | shades | brief [9x16|4x5|1x1|16x9] | tokens | switch <hince|bbia> | theme | lang <vi|en|ko> | clear',
+        'KV.ARCHIVE Creative Studio Console · STUDIO.DS v1.0 · ready.',
+        'Commands: find <query> | palette | shades | brief [9x16|4x5|1x1|16x9] | tokens | switch <hince|bbia> | app <hub|bcpp|studio> | theme | lang <vi|en|ko> | clear',
       ],
     },
   ]);
 
   const termPath = $derived.by(() => {
-    if (brandSlug === 'hub') return '~/archive';
-    if (pageKind === 'brand') return `~/${brandSlug}/master`;
-    if (pageKind === 'catalog') return `~/${brandSlug}/catalog`;
-    if (pageKind === 'formats') return `~/${brandSlug}/formats`;
-    if (pageKind === 'ai-guide') return `~/${brandSlug}/ai-api`;
-    return `~/${brandSlug}/${activeId || 'unit'}`;
+    if (brandSlug === 'hub') return '~/kv/archive';
+    if (pageKind === 'brand') return `~/kv/${brandSlug}/master`;
+    if (pageKind === 'catalog') return `~/kv/${brandSlug}/catalog`;
+    if (pageKind === 'formats') return `~/kv/${brandSlug}/formats`;
+    if (pageKind === 'ai-guide') return `~/kv/${brandSlug}/ai-api`;
+    return `~/kv/${brandSlug}/${activeId || 'unit'}`;
   });
 
   $effect(() => {
@@ -98,14 +100,15 @@
       pushLog({
         cmd: raw,
         lines: [
-          'find <query>          Search lines, collections & shade codes (1:1 find.py)',
-          'palette               Inspect & copy HEX swatches of active dossier',
-          'shades                List catalog shade lineup of active dossier',
-          'brief [9x16|4x5|1x1|16x9]  Copy AI Design Brief for active dossier',
-          'tokens                Copy CSS custom properties for active dossier',
-          'switch <hince|bbia>   Jump to brand portal',
-          'theme                 Toggle Daylight Paper <-> Midnight Console',
-          'lang <vi|en|ko>       Switch active UI & dossier language',
+          'find <query>              Search lines, collections & shade codes (1:1 find.py)',
+          'palette                   Inspect & copy HEX swatches of active dossier',
+          'shades                    List catalog shade lineup of active dossier',
+          'brief [9x16|4x5|1x1|16x9] Copy AI Design Brief for active dossier',
+          'tokens                    Copy CSS custom properties for active dossier',
+          'switch <hince|bbia|kv>    Jump to brand portal or KV Archive root',
+          'app <hub|bcpp|studio>     Jump to another app in the STUDIO.DS suite',
+          'theme                     Toggle Daylight Paper <-> Midnight Darkroom',
+          'lang <vi|en|ko>           Switch active UI & dossier language',
         ],
       });
       return;
@@ -115,7 +118,7 @@
       if (cmd === 'dark') studio.setTheme('dark');
       else if (cmd === 'light') studio.setTheme('light');
       else studio.toggleTheme();
-      pushLog({ cmd: raw, lines: [`Studio lighting -> ${studio.theme.toUpperCase()}`] });
+      pushLog({ cmd: raw, lines: [`Studio lighting -> ${studio.theme.toUpperCase()} (synced via actsone_studio_theme)`] });
       return;
     }
 
@@ -124,16 +127,44 @@
       const mapped = (code === 'kr' ? 'ko' : code) as LangCode;
       if (mapped === 'vi' || mapped === 'en' || mapped === 'ko') {
         void i18n.setLang(mapped, true);
-        pushLog({ cmd: raw, lines: [`Language switched -> ${mapped.toUpperCase()}`] });
+        pushLog({ cmd: raw, lines: [`Language switched -> ${mapped.toUpperCase()} (synced via actsone_studio_lang)`] });
       } else {
         pushLog({ cmd: raw, lines: ['Usage: lang vi | lang en | lang ko'] });
       }
       return;
     }
 
+    if (cmd === 'app') {
+      const target = arg.toLowerCase().replace(/^~\/?/, '').replace(/\/$/, '');
+      const apps = getStudioApps({ activeId: 'kv', homeUrl: `${bp}${langSuffix}`, hubUrl: envHubUrl });
+      const aliasMap: Record<string, string> = {
+        '': 'hub',
+        hub: 'hub',
+        '~': 'hub',
+        kv: 'kv',
+        bcpp: 'bcpp-handbook',
+        handbook: 'bcpp-handbook',
+        knowledge: 'bcpp-handbook',
+        studio: 'bcpp-studio',
+        sop: 'sop',
+      };
+      const resolvedId = aliasMap[target] || target;
+      const hit = apps.find(a => a.id === resolvedId || a.label === target);
+      if (!hit) {
+        pushLog({ cmd: raw, lines: ['Usage: app hub | app kv | app bcpp | app studio | app sop'] });
+        return;
+      }
+      if (hit.planned) {
+        pushLog({ cmd: raw, lines: [`${hit.name} is planned — not live yet.`] });
+        return;
+      }
+      location.href = hit.url;
+      return;
+    }
+
     if (cmd === 'switch' || cmd === 'cd') {
-      const t = arg.toLowerCase().replace(/^~\/?/, '').replace(/\/$/, '');
-      if (t === '' || t === 'hub' || t === 'archive') {
+      const t = arg.toLowerCase().replace(/^~\/?/, '').replace(/^kv\//, '').replace(/\/$/, '');
+      if (t === '' || t === 'hub' || t === 'archive' || t === 'kv') {
         location.href = `${bp}${langSuffix}`;
         return;
       }
@@ -147,7 +178,7 @@
         location.href = `${bp}${slug}/${route}/${langSuffix}`;
         return;
       }
-      pushLog({ cmd: raw, lines: [`Unknown target "${arg}". Try: switch hince | switch bbia | switch hub`] });
+      pushLog({ cmd: raw, lines: [`Unknown target "${arg}". Try: switch hince | switch bbia | switch kv | app studio`] });
       return;
     }
 
@@ -237,7 +268,7 @@
       }
       links.push({
         href: `${bp}${h.slug}/${m.id}/${langSuffix}${langSuffix ? '&' : '?'}q=${encodeURIComponent(q)}`,
-        label: `open ~/${h.slug}/${m.id}`,
+        label: `open ~/kv/${h.slug}/${m.id}`,
       });
     }
     pushLog({ cmd: raw, lines, links });
@@ -322,7 +353,7 @@
         bind:value={cmdInput}
         class="console-input"
         type="text"
-        placeholder="find chill voyage R037 | palette | brief 9x16 | switch bbia | theme…"
+        placeholder="find chill voyage R037 | palette | brief 9x16 | app studio | theme…"
         autocomplete="off"
       />
       <button type="submit" class="console-run">RUN ↵</button>
@@ -330,17 +361,18 @@
   </section>
 {/if}
 
-<!-- Persistent Hardware-Inspired Bottom Status Rail -->
-<div class="statusbar" role="region" aria-label="Console status bar">
+<!-- Persistent Hardware-Inspired 28px Bottom Status Rail (STUDIO.DS v1.0) -->
+<footer class="statusbar ds-statusbar" role="region" aria-label="Studio status bar">
   <div class="sb-l">
-    <span class="sb-mode">{activeBrand ? activeBrand.name.toUpperCase() : 'ARCHIVE'}</span>
+    <span class="sb-mode">{activeBrand ? activeBrand.name.toUpperCase() : 'KV'}</span>
     <span class="sb-path">{termPath}</span>
     {#if pagePos}
       <span class="sb-dim hide-sm">{pagePos}</span>
     {/if}
+    <span class="sb-dim hide-md">STUDIO.DS v1.0</span>
   </div>
 
-  <div class="sb-m hide-sm">
+  <div class="sb-m hide-md">
     <span><kbd>⌘K</kbd> find</span>
     <span><kbd>`</kbd> console</span>
     <span><kbd>T</kbd> {studio.theme === 'dark' ? 'daylight' : 'midnight'}</span>
@@ -354,8 +386,10 @@
       &gt;_ console
     </button>
     <button type="button" class="sb-btn" onclick={() => studio.toggleTheme()} title="Toggle Daylight / Midnight Studio (T)">
-      {studio.theme === 'dark' ? '☀ DAY' : '☾ DARK'}
+      T · {studio.theme === 'dark' ? 'Midnight' : 'Daylight'}
     </button>
-    <span class="sb-dim">{LANG_SHORT[i18n.lang]}</span>
+    <button type="button" class="sb-btn hide-sm" onclick={() => void i18n.cycleLang()} title="Switch language (VI / EN / KR)">
+      {LANG_SHORT[i18n.lang]}
+    </button>
   </div>
-</div>
+</footer>

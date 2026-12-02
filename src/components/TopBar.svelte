@@ -1,8 +1,10 @@
 <script lang="ts">
+  import { onMount } from 'svelte';
   import { BRANDS, BRAND_LIST } from '../lib/brands';
   import { findUnit } from '../lib/find';
   import { i18n, LANG_SHORT, studio } from '../lib/lang.svelte';
   import type { BrandIndex, BrandSlug, LangCode, SearchResult } from '../lib/types';
+  import { getStudioApps, type StudioAppEntry } from '../vendor/studio-ds/shell.js';
 
   interface Props {
     brandSlug: BrandSlug | 'hub';
@@ -18,7 +20,9 @@
   const bp = $derived(basePath.replace(/\/?$/, '/'));
   const langSuffix = $derived(i18n.lang === 'vi' ? '' : `?lang=${i18n.lang}`);
   const activeBrand = $derived(brandSlug === 'hub' ? null : BRANDS[brandSlug]);
+  const envHubUrl = ((import.meta.env.PUBLIC_STUDIO_HUB_URL as string | undefined) || '').trim();
 
+  let clientReady = $state(false);
   let langOpen = $state(false);
   let cmdOpen = $state(false);
   let cmdQuery = $state('');
@@ -26,6 +30,21 @@
   let cmdSel = $state(0);
   let cmdInputEl = $state<HTMLInputElement | null>(null);
   let langWrapEl = $state<HTMLDivElement | null>(null);
+
+  onMount(() => {
+    clientReady = true;
+  });
+
+  const suiteApps = $derived.by((): StudioAppEntry[] => {
+    void clientReady;
+    return getStudioApps({
+      activeId: 'kv',
+      homeUrl: `${bp}${langSuffix}`,
+      hubUrl: envHubUrl,
+    });
+  });
+
+  const siblingSuiteApps = $derived(suiteApps.filter(a => a.id !== 'kv' && !a.planned));
 
   $effect(() => {
     cmdScope = brandSlug === 'hub' ? 'all' : 'current';
@@ -52,13 +71,25 @@
     return `${bp}brands/${slug}/${rel.replace(/^\//, '')}`;
   }
 
+  function onSuiteAppClick(e: MouseEvent, app: StudioAppEntry) {
+    if (app.planned) {
+      e.preventDefault();
+      const msg = i18n.lang === 'en'
+        ? `${app.name} is planned — coming next in Studio Hub`
+        : i18n.lang === 'ko'
+          ? `${app.name} — Studio Hub 다음 단계 예정`
+          : `${app.name} — đang lên kế hoạch tích hợp vào Studio Hub`;
+      i18n.showToast(msg);
+    }
+  }
+
   const termPath = $derived.by(() => {
-    if (brandSlug === 'hub') return '~/archive';
-    if (pageKind === 'brand') return `~/${brandSlug}/master`;
-    if (pageKind === 'catalog') return `~/${brandSlug}/catalog`;
-    if (pageKind === 'formats') return `~/${brandSlug}/formats`;
-    if (pageKind === 'ai-guide') return `~/${brandSlug}/ai-api`;
-    return `~/${brandSlug}/${activeId || 'unit'}`;
+    if (brandSlug === 'hub') return '~/kv/archive';
+    if (pageKind === 'brand') return `~/kv/${brandSlug}/master`;
+    if (pageKind === 'catalog') return `~/kv/${brandSlug}/catalog`;
+    if (pageKind === 'formats') return `~/kv/${brandSlug}/formats`;
+    if (pageKind === 'ai-guide') return `~/kv/${brandSlug}/ai-api`;
+    return `~/kv/${brandSlug}/${activeId || 'unit'}`;
   });
 
   const searchPlaceholder = $derived.by(() => {
@@ -87,18 +118,20 @@
     return [...BRANDS.hince.sampleQueries.slice(0, 3), ...BRANDS.bbia.sampleQueries.slice(0, 3)];
   });
 
+  const quickBaseCount = $derived(activeBrand ? 4 : BRAND_LIST.length);
+
   const cmdLinks = $derived.by((): string[] => {
     const q = cmdQuery.trim();
     if (!q) {
-      if (activeBrand) {
-        return [
-          `${bp}${activeBrand.slug}/${langSuffix}`,
-          `${bp}${activeBrand.slug}/catalog/${langSuffix}`,
-          `${bp}${activeBrand.slug}/formats/${langSuffix}`,
-          `${bp}${activeBrand.slug}/ai-guide/${langSuffix}`,
-        ];
-      }
-      return BRAND_LIST.map(b => `${bp}${b.slug}/${langSuffix}`);
+      const primary = activeBrand
+        ? [
+            `${bp}${activeBrand.slug}/${langSuffix}`,
+            `${bp}${activeBrand.slug}/catalog/${langSuffix}`,
+            `${bp}${activeBrand.slug}/formats/${langSuffix}`,
+            `${bp}${activeBrand.slug}/ai-guide/${langSuffix}`,
+          ]
+        : BRAND_LIST.map(b => `${bp}${b.slug}/${langSuffix}`);
+      return [...primary, ...siblingSuiteApps.map(a => a.url)];
     }
     const urls: string[] = [];
     for (const { brand, res } of cmdResults) {
@@ -178,21 +211,37 @@
 <svelte:window onkeydown={onGlobalKeydown} />
 <svelte:document onclick={onDocClick} />
 
-<header class="topbar">
-  <div class="tb-left">
+<header class="topbar ds-topbar">
+  <div class="tb-left ds-tb-left">
     {#if brandSlug !== 'hub' && onToggleMenu}
       <button type="button" class="menu-btn" aria-label={i18n.t('menu_open')} onclick={onToggleMenu}>
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
         </svg>
       </button>
     {/if}
 
-    <!-- Real Official Brand Logo Switcher Toggle -->
+    <!-- Unified STUDIO.DS 5-App Suite Switcher (matches BCPP Knowledge & Brand Image Studio) -->
+    <nav class="ds-app-switch hide-sm" data-studio-switcher="kv" aria-label="Switch studio application">
+      {#each suiteApps as app (app.id)}
+        <a
+          class="ds-app-btn"
+          class:is-active={app.id === 'kv'}
+          href={app.url}
+          data-app-id={app.id}
+          data-planned={app.planned ? 'true' : undefined}
+          aria-current={app.id === 'kv' ? 'page' : undefined}
+          aria-label={app.name}
+          title={app.planned ? `${app.name} (planned)` : app.name}
+          onclick={(e) => onSuiteAppClick(e, app)}
+        >
+          {app.label}
+        </a>
+      {/each}
+    </nav>
+
+    <!-- Official Brand Logo Switcher Toggle (hince | BBIA) -->
     <nav class="brand-switch" aria-label="Switch brand">
-      <a class="bs-hub" class:is-active={brandSlug === 'hub'} href={`${bp}${langSuffix}`} aria-label="KV.ARCHIVE Home">
-        ~/
-      </a>
       {#each BRAND_LIST as b (b.slug)}
         {@const isAct = brandSlug === b.slug}
         <a
@@ -203,6 +252,8 @@
           href={brandSwitchHref(b.slug)}
           data-brand-switch={b.slug}
           aria-label={`Switch to ${b.name}`}
+          aria-current={isAct ? 'page' : undefined}
+          title={b.name}
         >
           <img
             src={dataUrl(b.slug, (isAct || studio.theme === 'dark') ? b.logoWhiteSvg : b.logoSvg)}
@@ -212,14 +263,14 @@
       {/each}
     </nav>
 
-    <!-- Live Terminal Path Indicator -->
-    <div class="tb-path">
+    <!-- Live Terminal Path Indicator (matches $ ~/bcpp/... & $ ~/studio/...) -->
+    <div class="tb-path" title={termPath}>
       <span class="tb-path-prompt">$</span>
       <span class="tb-path-cur">{termPath}</span>
     </div>
   </div>
 
-  <!-- Prompt Command Search Bar -->
+  <!-- Prompt Command Search Bar (exact 34px STUDIO.DS height) -->
   <div class="tb-search">
     <button type="button" class="tb-search-btn" onclick={openCmd} aria-label="Search guidelines">
       <span class="tb-search-prompt">&gt;_</span>
@@ -228,34 +279,34 @@
     </button>
   </div>
 
-  <!-- Right Console Controls -->
-  <div class="tb-actions">
+  <!-- Right Console Controls — EXACT STUDIO.DS ORDER: links | Theme (☾/☀) → Lang (🌐 VI ▾) → Download (↓ kit.zip) -->
+  <div class="tb-actions ds-tb-right">
     {#if activeBrand}
-      <a class="tb-link hide-sm" class:is-active={pageKind === 'catalog'} href={`${bp}${activeBrand.slug}/catalog/${langSuffix}`}>
+      <a class="tb-link hide-md" class:is-active={pageKind === 'catalog'} href={`${bp}${activeBrand.slug}/catalog/${langSuffix}`}>
         /catalog
       </a>
-      <a class="tb-link hide-sm" class:is-active={pageKind === 'formats'} href={`${bp}${activeBrand.slug}/formats/${langSuffix}`}>
+      <a class="tb-link hide-md" class:is-active={pageKind === 'formats'} href={`${bp}${activeBrand.slug}/formats/${langSuffix}`}>
         /formats
       </a>
-      <a class="tb-link hide-sm" class:is-active={pageKind === 'ai-guide'} href={`${bp}${activeBrand.slug}/ai-guide/${langSuffix}`}>
+      <a class="tb-link hide-md" class:is-active={pageKind === 'ai-guide'} href={`${bp}${activeBrand.slug}/ai-guide/${langSuffix}`}>
         /ai-api
       </a>
-      <span class="tb-sep hide-sm" aria-hidden="true"></span>
+      <span class="tb-sep hide-md" aria-hidden="true"></span>
     {/if}
 
-    <!-- Daylight Paper <-> Midnight Studio Console Toggle -->
+    <!-- Daylight Paper <-> Midnight Darkroom Toggle (syncs actsone_studio_theme across all apps) -->
     <button
       type="button"
       class="theme-btn"
       id="theme-toggle"
-      aria-label="Toggle studio lighting"
-      title={studio.theme === 'dark' ? 'Switch to Daylight Paper (T)' : 'Switch to Midnight Console (T)'}
+      aria-label="Toggle studio lighting (T)"
+      title={studio.theme === 'dark' ? 'Switch to Daylight Paper (T)' : 'Switch to Midnight Darkroom (T)'}
       onclick={() => studio.toggleTheme()}
     >
       {studio.theme === 'dark' ? '☀' : '☾'}
     </button>
 
-    <!-- Compact Language Mode Popover -->
+    <!-- Compact Language Mode Popover (syncs actsone_studio_lang across all apps) -->
     <div class="lang-wrap" bind:this={langWrapEl}>
       <button
         type="button"
@@ -266,12 +317,12 @@
         aria-label={i18n.t('lang_aria')}
         onclick={() => { langOpen = !langOpen; }}
       >
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <circle cx="12" cy="12" r="9.5" />
           <path d="M2.5 12h19M12 2.5c2.7 2.8 4 6.1 4 9.5s-1.3 6.7-4 9.5c-2.7-2.8-4-6.1-4-9.5s1.3-6.7 4-9.5Z" />
         </svg>
         <span>{LANG_SHORT[i18n.lang]}</span>
-        <svg class="lang-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+        <svg class="lang-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
           <polyline points="6 9 12 15 18 9" />
         </svg>
       </button>
@@ -348,26 +399,36 @@
           <div class="cmd-group-lbl">// {i18n.t('sr_quick')}</div>
           {#if activeBrand}
             <a class="cmd-item" class:is-sel={cmdSel === 0} href={`${bp}${activeBrand.slug}/${langSuffix}`} onclick={closeCmd}>
-              <span>~/{activeBrand.slug}/master — {i18n.t('toc_brand_master')}</span>
+              <span>~/kv/{activeBrand.slug}/master — {i18n.t('toc_brand_master')}</span>
               <span class="badge">BRAND</span>
             </a>
             <a class="cmd-item" class:is-sel={cmdSel === 1} href={`${bp}${activeBrand.slug}/catalog/${langSuffix}`} onclick={closeCmd}>
-              <span>~/{activeBrand.slug}/catalog — {i18n.t('toc_catalog')}</span>
+              <span>~/kv/{activeBrand.slug}/catalog — {i18n.t('toc_catalog')}</span>
               <span class="badge">{allIndexes[activeBrand.slug].units.length}</span>
             </a>
             <a class="cmd-item" class:is-sel={cmdSel === 2} href={`${bp}${activeBrand.slug}/formats/${langSuffix}`} onclick={closeCmd}>
-              <span>~/{activeBrand.slug}/formats — 8px Grid · 4 Cover Types · SNS Giveaway</span>
+              <span>~/kv/{activeBrand.slug}/formats — 8px Grid · 4 Cover Types · SNS Giveaway</span>
               <span class="badge">8PX</span>
             </a>
             <a class="cmd-item" class:is-sel={cmdSel === 3} href={`${bp}${activeBrand.slug}/ai-guide/${langSuffix}`} onclick={closeCmd}>
-              <span>~/{activeBrand.slug}/ai-api — {i18n.t('toc_ai_guide')}</span>
+              <span>~/kv/{activeBrand.slug}/ai-api — {i18n.t('toc_ai_guide')}</span>
               <span class="badge">API</span>
             </a>
           {:else}
             {#each BRAND_LIST as b, bi}
               <a class="cmd-item" class:is-sel={cmdSel === bi} href={`${bp}${b.slug}/${langSuffix}`} onclick={closeCmd}>
-                <span>~/{b.slug}/ — {b.name} ({b.subtitle[i18n.lang]})</span>
+                <span>~/kv/{b.slug}/ — {b.name} ({b.subtitle[i18n.lang]})</span>
                 <span class="badge">{allIndexes[b.slug].units.length + 1}</span>
+              </a>
+            {/each}
+          {/if}
+
+          {#if siblingSuiteApps.length}
+            <div class="cmd-group-lbl">// STUDIO SUITE APPS</div>
+            {#each siblingSuiteApps as app, si (app.id)}
+              <a class="cmd-item" class:is-sel={cmdSel === quickBaseCount + si} href={app.url} onclick={closeCmd}>
+                <span>{app.label} — {app.name}</span>
+                <span class="badge">APP</span>
               </a>
             {/each}
           {/if}
@@ -419,7 +480,7 @@
 
       <div class="cmd-foot">
         <span>{i18n.t('cmd_foot_keys')}</span>
-        <span>find.ts == find.py (42/42)</span>
+        <span>STUDIO.DS v1.0 · find 42/42</span>
       </div>
     </div>
   </div>
