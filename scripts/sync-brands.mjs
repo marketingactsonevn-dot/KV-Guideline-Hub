@@ -60,7 +60,11 @@ const BRAND_DEFS = [
 
 function cpDir(src, dst) {
   if (!fs.existsSync(src)) return;
-  fs.cpSync(src, dst, { recursive: true, force: true });
+  fs.cpSync(src, dst, {
+    recursive: true,
+    force: true,
+    filter: (p) => path.basename(p) !== '.DS_Store',
+  });
 }
 
 function buildBrandLlmsFull(b, brandBaseUrl, releaseUrl, outDir, idx) {
