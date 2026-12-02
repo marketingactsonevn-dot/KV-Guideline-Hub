@@ -1,4 +1,4 @@
-/* STUDIO.DS v1.0.0 — Layer 2: Swappable App & Brand Skins
+/* actsone.production v1.0 — Layer 2: Swappable App & Brand Skins
  * Apply data-skin="<slug>" on <html> or any isolated subtree.
  * Structural layout, grid, chrome and component contracts remain 100% unified;
  * ONLY color, accent, display font and corner radius adapt per brand/app.
@@ -299,7 +299,7 @@ html[data-theme="dark"][data-skin="bbia"],
 
 /* ==========================================================================
    COMPATIBILITY BRIDGE — Drop-in token aliases for BCPP Brand Image Studio
-   Allows React 19 Studio components to adopt STUDIO.DS tokens incrementally.
+   Allows React 19 Studio components to adopt actsone.production v1.0 tokens incrementally.
    ========================================================================== */
 [data-ds-bridge="bcpp-studio"] {
   --surface-page: var(--ds-desk);

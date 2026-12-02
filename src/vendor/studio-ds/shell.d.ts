@@ -1,4 +1,4 @@
-// Types for the STUDIO.DS v1.0.0 shell runtime (shell.js).
+// Types for the actsone.production v1.0 shell runtime (shell.js).
 export const STUDIO_THEME_KEY: 'actsone_studio_theme';
 export const STUDIO_LANG_KEY: 'actsone_studio_lang';
 export const STUDIO_URLS_KEY: 'actsone_studio_hub_urls';

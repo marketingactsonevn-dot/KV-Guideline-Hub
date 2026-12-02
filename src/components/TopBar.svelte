@@ -491,7 +491,7 @@
 
       <div class="cmd-foot">
         <span>{i18n.t('cmd_foot_keys')}</span>
-        <span>STUDIO.DS v1.0 · find 42/42</span>
+        <span>actsone.production v1.0 · find 42/42</span>
       </div>
     </div>
   </div>

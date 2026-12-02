@@ -1,6 +1,6 @@
 # KV.ARCHIVE — Unified Multi-Brand KV & Design Guideline Console
 
-Official unified KV & Design Guideline console for **hince** (43 dossiers) and **BBIA** (60 dossiers) — built on **STUDIO.DS v1.0** with **Astro 7 + Svelte 5 + TypeScript** for both Art Directors and Zero-JS AI Agents.
+Official unified KV & Design Guideline console for **hince** (43 dossiers) and **BBIA** (60 dossiers) — built on **actsone.production v1.0** with **Astro 7 + Svelte 5 + TypeScript** for both Art Directors and Zero-JS AI Agents.
 
 - **Studio Hub Launcher:** https://marketingactsonevn-dot.github.io/
 - **Live Portal (GitHub Pages):** https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/
@@ -20,7 +20,7 @@ Official unified KV & Design Guideline console for **hince** (43 dossiers) and *
 - [`BBIA-KV-Guideline-Kit-v4.zip`](https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261201/BBIA-KV-Guideline-Kit-v4.zip)
 
 ## Key Features
-- **STUDIO.DS v1.0 Federated Shell**: unified `56px` topbar (`~/ | kv | bcpp | studio | sop`), `28px` hardware status rail, `268px` sidebar with **58 verified transparent mini-nukki product thumbnails** (`public/icons/{hince,bbia}/`), and cross-app `localStorage` sync (`actsone_studio_theme`, `actsone_studio_lang`).
+- **actsone.production v1.0 Federated Shell**: unified `56px` topbar (`~/ | kv | bcpp | studio | sop`), `28px` hardware status rail, `268px` sidebar with **58 verified transparent mini-nukki product thumbnails** (`public/icons/{hince,bbia}/`), and cross-app `localStorage` sync (`actsone_studio_theme`, `actsone_studio_lang`).
 - **Zero-JS Static SSR (110 pages)** with embedded JSON-LD & `<script id="unit-data-json">` per dossier.
 - **Trilingual UI & Dossiers (`VI / EN / 한국어`)** with canonical `VI` AI endpoints and Hangul-aware search (`find.ts == find.py`, 42/42 parity).
 - **8 px Design Grids**, **Universal 1-Size TikTok & Instagram Cover (`1080×1920`)** with 4 official IG archetypes per brand + live SVG Safe-Zone overlay, and **Visual-First SNS Giveaway Templates** (`3:4` & `9:16`).

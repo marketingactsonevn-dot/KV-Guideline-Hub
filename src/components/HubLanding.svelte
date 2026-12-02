@@ -192,7 +192,7 @@
       <div class="hub-mast-right">
         <div style="display:flex;align-items:center;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--ink-3);">
           <span style="display:inline-flex;align-items:center;gap:7px;"><span class="live-dot"></span> SYSTEM TELEMETRY</span>
-          <span>STUDIO.DS v1.0</span>
+          <span>actsone.production v1.0</span>
         </div>
 
         <div class="hub-spec-matrix">

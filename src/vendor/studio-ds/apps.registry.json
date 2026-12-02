@@ -1,7 +1,7 @@
 {
   "schema": "actsone-studio-registry-v1",
   "design_system": {
-    "name": "STUDIO.DS",
+    "name": "actsone.production",
     "package": "@actsone/studio-ds",
     "version": "1.0.0",
     "architecture": "federated-terminal-shell",
@@ -25,7 +25,7 @@
       "name": "Studio Hub Launcher",
       "role": "Central navigation portal, cross-app discovery and AI Agent root router",
       "skin": "neutral",
-      "stack": "Astro 7 + Svelte 5 + STUDIO.DS v1.0",
+      "stack": "Astro 7 + Svelte 5 + actsone.production v1.0",
       "status": "live",
       "url": "https://marketingactsonevn-dot.github.io/",
       "ai_entrypoint": "https://marketingactsonevn-dot.github.io/studio-registry.json",
@@ -37,7 +37,7 @@
       "name": "KV.ARCHIVE",
       "role": "Multi-brand KV & Design Guideline console (hince, BBIA, future brands)",
       "skin": "brand-dynamic (neutral | hince | bbia)",
-      "stack": "Astro 7 + Svelte 5 + STUDIO.DS v1.0",
+      "stack": "Astro 7 + Svelte 5 + actsone.production v1.0",
       "status": "live-ds-aligned",
       "url": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/",
       "ai_entrypoint": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands.json",
@@ -49,7 +49,7 @@
       "name": "BCPP Knowledge",
       "role": "Beauty Content Partnership Program production handbook & agent skills",
       "skin": "bcpp",
-      "stack": "Static HTML + STUDIO.DS v1.0",
+      "stack": "Static HTML + actsone.production v1.0",
       "status": "live-ds-aligned",
       "url": "https://marketingactsonevn-dot.github.io/BCPP-Knowledge/",
       "visibility": "public"
@@ -60,8 +60,8 @@
       "name": "BCPP Brand Image Studio",
       "role": "Light Table creative studio, Fitting Room, Look Planner, PDF & Sheets sync",
       "skin": "bcpp",
-      "stack": "React 19 + Vite + STUDIO.DS v1.0",
-      "status": "ds-lab-aligned",
+      "stack": "React 19 + Vite + actsone.production v1.0",
+      "status": "live-ds-aligned",
       "url": "https://marketingactsonevn-dot.github.io/bcpp-brand-day/",
       "visibility": "public"
     },
@@ -71,7 +71,7 @@
       "name": "Team SOP",
       "role": "Operational standard procedures, task checklists and team rules",
       "skin": "neutral",
-      "stack": "Astro 7 + Svelte 5 + STUDIO.DS v1.0",
+      "stack": "Astro 7 + Svelte 5 + actsone.production v1.0",
       "status": "live-framework",
       "url": "https://marketingactsonevn-dot.github.io/sop/",
       "visibility": "public"

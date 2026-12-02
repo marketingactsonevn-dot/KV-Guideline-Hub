@@ -1,5 +1,5 @@
 /**
- * STUDIO.DS v1.0.0 — Framework-Agnostic Shell & Sync Runtime
+ * actsone.production v1.0 — Framework-Agnostic Shell & Sync Runtime
  * Drop into ANY sub-app (React 19, Astro 7, Svelte 5, or static HTML):
  *   import { initStudioShell, getStudioApps, getStudioTheme, setStudioTheme, toggleStudioTheme } from '@actsone/studio-ds/shell.js';
  *

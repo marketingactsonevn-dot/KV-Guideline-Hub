@@ -57,7 +57,7 @@
     {
       cmd: 'status',
       lines: [
-        'KV.ARCHIVE Creative Studio Console · STUDIO.DS v1.0 · ready.',
+        'KV.ARCHIVE Creative Studio Console · actsone.production v1.0 · ready.',
         'Commands: find <query> | palette | shades | brief [9x16|4x5|1x1|16x9] | tokens | switch <hince|bbia> | app <hub|bcpp|studio> | theme | lang <vi|en|ko> | clear',
       ],
     },
@@ -106,7 +106,7 @@
           'brief [9x16|4x5|1x1|16x9] Copy AI Design Brief for active dossier',
           'tokens                    Copy CSS custom properties for active dossier',
           'switch <hince|bbia|kv>    Jump to brand portal or KV Archive root',
-          'app <hub|bcpp|studio>     Jump to another app in the STUDIO.DS suite',
+          'app <hub|bcpp|studio>     Jump to another app in the actsone.production suite',
           'theme                     Toggle Daylight Paper <-> Midnight Darkroom',
           'lang <vi|en|ko>           Switch active UI & dossier language',
         ],
@@ -361,7 +361,7 @@
   </section>
 {/if}
 
-<!-- Persistent Hardware-Inspired 28px Bottom Status Rail (STUDIO.DS v1.0) -->
+<!-- Persistent Hardware-Inspired 28px Bottom Status Rail (actsone.production v1.0) -->
 <footer class="statusbar ds-statusbar" role="region" aria-label="Studio status bar">
   <div class="sb-l">
     <span class="sb-mode">{activeBrand ? activeBrand.name.toUpperCase() : 'KV'}</span>
@@ -369,7 +369,7 @@
     {#if pagePos}
       <span class="sb-dim hide-sm">{pagePos}</span>
     {/if}
-    <span class="sb-dim hide-md">STUDIO.DS v1.0</span>
+    <span class="sb-dim hide-md">actsone.production v1.0</span>
   </div>
 
   <div class="sb-m hide-md">
