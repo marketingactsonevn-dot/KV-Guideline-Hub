@@ -934,6 +934,58 @@ html[data-theme="dark"] .badge-hq { background: rgba(53,164,106,.16); color: #7E
 .typo-role { font-weight: 700; color: var(--ink); }
 .typo-preview { line-height: 1.28; color: var(--ink); word-break: break-word; }
 
+/* Font Kit Bar, Per-Row Download Pills & Full Brand Font Directory */
+#ch-fonts { scroll-margin-top: 112px; }
+.font-kit-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  background: var(--paper-soft);
+  border: 1px solid var(--rule-strong);
+  border-left: 3px solid var(--accent);
+  min-width: 0;
+}
+.font-kit-info { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.font-kit-title { font-family: var(--mono); font-size: 11.6px; font-weight: 700; color: var(--ink); }
+.font-kit-meta { font-size: 12.2px; color: var(--ink-2); }
+.font-kit-meta b { color: var(--accent-deep); font-weight: 700; }
+.font-kit-actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; max-width: 100%; }
+.font-kit-actions .btn { white-space: normal; height: auto; min-height: 30px; padding: 5px 10px; line-height: 1.3; max-width: 100%; text-align: left; }
+
+.font-dl-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  max-width: 100%;
+  font-family: var(--mono);
+  font-size: 10.8px;
+  font-weight: 600;
+  color: var(--accent-deep);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius-btn);
+  white-space: normal;
+  word-break: break-word;
+  transition: background-color .14s, border-color .14s, color .14s;
+}
+.font-dl-pill:hover { background: var(--ds-action-bg); border-color: var(--ds-action-bg); color: var(--ds-action-fg); }
+.font-dl-pill:hover .font-dl-sz { opacity: .85; }
+.font-dl-sz { opacity: .7; font-weight: 500; }
+.font-dl-pill.is-ext { color: var(--ink-2); background: var(--paper-soft); border-color: var(--rule-strong); }
+.font-dl-pill.is-ext:hover { color: var(--accent-deep); border-color: var(--accent); background: var(--accent-soft); }
+.font-dl-pill.is-muted { color: var(--ink-3); background: var(--paper-tint); border-color: var(--rule); cursor: default; }
+
+.font-dir-fold { margin-top: 14px; }
+.font-dir-toolbar { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.font-dir-count { font-family: var(--mono); font-size: 11.2px; color: var(--ink-3); white-space: nowrap; }
+.font-dir-dl { display: inline-flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.font-dir-table code { word-break: break-all; }
+
 .lay-card { border: 1px solid var(--rule); background: var(--paper); margin-bottom: 20px; }
 .lay-head { padding: 13px 16px; border-bottom: 1px solid var(--rule); background: var(--paper-soft); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
 .lay-name { font-size: 15px; font-weight: 700; color: var(--ink); }

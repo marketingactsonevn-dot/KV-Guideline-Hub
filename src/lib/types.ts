@@ -13,8 +13,38 @@ export interface BrandConfig {
   logoWhiteSvg: string;
   zipName: string;
   releaseUrl: string;
+  fontsZipName: string;
+  fontsZipBytes: number;
+  fontsReleaseUrl: string;
+  driveAssetBrandUrl: string;
   sampleQueries: string[];
   faviconSvg: string;
+}
+
+export interface FontCatalogEntry {
+  file: string;
+  path: string;
+  family: string;
+  bytes: number;
+  missing_vn: number;
+  roles: string;
+  external_url: string | null;
+  external_label: string | null;
+}
+
+export interface BrandFontsManifest {
+  brand: string;
+  slug: BrandSlug;
+  version: string;
+  release_tag: string;
+  total_files: number;
+  total_raw_bytes: number;
+  zip_name: string;
+  zip_bytes: number;
+  zip_sha256: string;
+  zip_url: string;
+  drive_backup_url: string;
+  fonts: FontCatalogEntry[];
 }
 
 export interface IndexUnit {
@@ -101,6 +131,8 @@ export interface LetteringItem {
 export interface TypographyItem {
   role: string;
   font_kit?: string;
+  font_kit_file?: string | null;
+  font_original?: string;
   size_px_at_1080?: number | number[];
   tracking?: number | null;
   leading?: number | string;

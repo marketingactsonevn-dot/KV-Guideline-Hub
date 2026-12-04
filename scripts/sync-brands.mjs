@@ -156,15 +156,10 @@ function syncBrand(b) {
     fs.copyFileSync(path.join(kitSrc, fn), path.join(outDir, fn));
   }
 
-  // Copy UI fonts required for crisp handbook rendering + brand templates
+  // Copy ALL verified Vietnamese fonts from kit4/<brand>/fonts/ for 1-click download & rendering
   const fontsOut = path.join(outDir, 'fonts');
   fs.mkdirSync(fontsOut, { recursive: true });
-  for (const f of b.uiFonts) {
-    const sf = path.join(kitSrc, 'fonts', f);
-    if (fs.existsSync(sf)) fs.copyFileSync(sf, path.join(fontsOut, f));
-  }
-  const fmd = path.join(kitSrc, 'fonts', 'FONTS.md');
-  if (fs.existsSync(fmd)) fs.copyFileSync(fmd, path.join(fontsOut, 'FONTS.md'));
+  cpDir(path.join(kitSrc, 'fonts'), fontsOut);
 
   // Copy isolated trilingual _i18n pack and neutralize any internal label for public Hub
   cpDir(path.join(I18N_PACKS, b.i18nDir), path.join(outDir, '_i18n'));

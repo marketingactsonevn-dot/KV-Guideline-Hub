@@ -283,6 +283,7 @@
             <a class="btn" href={`${bp}${b.slug}/catalog/${langSuffix}`}>/catalog</a>
             <a class="btn" href={`${bp}${b.slug}/formats/${langSuffix}`}>/formats</a>
             <a class="btn" href={`${bp}${b.slug}/ai-guide/${langSuffix}`}>/ai-api</a>
+            <a class="btn" href={b.fontsReleaseUrl} target="_blank" rel="noopener">↓ fonts.zip</a>
           </div>
         </div>
       </article>

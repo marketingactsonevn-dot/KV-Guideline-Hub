@@ -2,7 +2,7 @@
 import BrandShell from '../../components/BrandShell.svelte';
 import HubLayout from '../../layouts/HubLayout.astro';
 import { BRANDS, BRAND_LIST, withBase } from '../../lib/brands';
-import { buildFlatOrder, loadBrandFormats, loadBrandIndex, loadUIDict, loadUnitDossier } from '../../lib/brands.server';
+import { buildFlatOrder, loadBrandFonts, loadBrandFormats, loadBrandIndex, loadUIDict, loadUnitDossier } from '../../lib/brands.server';
 import type { BrandIndex, BrandSlug } from '../../lib/types';
 
 export function getStaticPaths() {
@@ -17,6 +17,7 @@ const allIndexes: Record<BrandSlug, BrandIndex> = {
   bbia: loadBrandIndex('bbia'),
 };
 const fmt = loadBrandFormats(brandSlug);
+const brandFonts = loadBrandFonts(brandSlug);
 const uiDict = loadUIDict(brandSlug);
 const rec = loadUnitDossier(brandSlug, 'brand')!;
 const flatOrder = buildFlatOrder(brandSlug, idx);
@@ -47,6 +48,7 @@ const jsonLd = {
     {idx}
     {allIndexes}
     {fmt}
+    {brandFonts}
     {flatOrder}
     {rec}
   />

@@ -118,7 +118,7 @@
     return [...BRANDS.hince.sampleQueries.slice(0, 3), ...BRANDS.bbia.sampleQueries.slice(0, 3)];
   });
 
-  const quickBaseCount = $derived(activeBrand ? 4 : BRAND_LIST.length);
+  const quickBaseCount = $derived(activeBrand ? 5 : BRAND_LIST.length);
 
   const cmdLinks = $derived.by((): string[] => {
     const q = cmdQuery.trim();
@@ -129,6 +129,7 @@
             `${bp}${activeBrand.slug}/catalog/${langSuffix}`,
             `${bp}${activeBrand.slug}/formats/${langSuffix}`,
             `${bp}${activeBrand.slug}/ai-guide/${langSuffix}`,
+            activeBrand.fontsReleaseUrl,
           ]
         : BRAND_LIST.map(b => `${bp}${b.slug}/${langSuffix}`);
       return [...primary, ...siblingSuiteApps.map(a => a.url)];
@@ -413,6 +414,10 @@
             <a class="cmd-item" class:is-sel={cmdSel === 3} href={`${bp}${activeBrand.slug}/ai-guide/${langSuffix}`} onclick={closeCmd}>
               <span>~/kv/{activeBrand.slug}/ai-api — {i18n.t('toc_ai_guide')}</span>
               <span class="badge">API</span>
+            </a>
+            <a class="cmd-item" class:is-sel={cmdSel === 4} href={activeBrand.fontsReleaseUrl} target="_blank" rel="noopener" onclick={closeCmd}>
+              <span>↓ {activeBrand.fontsZipName} — {activeBrand.name} Fonts Kit (.zip)</span>
+              <span class="badge badge-accent">FONTS</span>
             </a>
           {:else}
             {#each BRAND_LIST as b, bi}

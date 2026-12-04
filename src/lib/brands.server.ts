@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { catGroupKey, cleanName, withBase } from './brands';
-import type { BrandIndex, BrandSlug, FormatsSpec, IndexUnit, UIDict, UnitDossier } from './types';
+import type { BrandFontsManifest, BrandIndex, BrandSlug, FormatsSpec, IndexUnit, UIDict, UnitDossier } from './types';
 
 function brandDiskDir(slug: BrandSlug): string {
   return path.resolve(process.cwd(), 'public', 'brands', slug);
@@ -17,6 +17,10 @@ export function loadBrandFormats(slug: BrandSlug): FormatsSpec {
 
 export function loadUIDict(slug: BrandSlug): UIDict {
   return JSON.parse(fs.readFileSync(path.join(brandDiskDir(slug), '_i18n', 'ui.json'), 'utf8'));
+}
+
+export function loadBrandFonts(slug: BrandSlug): BrandFontsManifest {
+  return JSON.parse(fs.readFileSync(path.join(brandDiskDir(slug), 'fonts', 'fonts.json'), 'utf8'));
 }
 
 export function loadUnitDossier(slug: BrandSlug, id: string): {

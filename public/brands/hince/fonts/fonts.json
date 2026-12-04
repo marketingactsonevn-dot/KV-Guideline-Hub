@@ -1,0 +1,345 @@
+{
+  "brand": "hince",
+  "slug": "hince",
+  "version": "v4",
+  "release_tag": "v4-20261202",
+  "total_files": 33,
+  "total_raw_bytes": 27658404,
+  "zip_name": "hince-Fonts-v4.zip",
+  "zip_bytes": 19786352,
+  "zip_sha256": "14b8da2d3748d00bc6793e93f31435145e4b134297d3ea296d75bbeda732a80e",
+  "zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/hince-Fonts-v4.zip",
+  "drive_backup_url": "https://drive.google.com/drive/folders/1rlJ6wZzeMDB_xtfU6KQYnsc8dOXSd9RH",
+  "fonts": [
+    {
+      "file": "BeVietnamPro-Bold.ttf",
+      "path": "fonts/BeVietnamPro-Bold.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 139012,
+      "missing_vn": 0,
+      "roles": "c_signature: collage vertical kicker; c_signature: collection kicker; c_the_moment: column head (product name); c_the_moment: intro title; c_the_moment: pairing title; c_the_moment: tile shade name; hmc: badge text; hmc: hashtag headline; hmc: headline VN caps; kvn: Q mark; kvn: hashtag; kvn: ingredient label; mewl_the_beginning: season pill; nb: color chart dot label; nbm: review quote mark; nbm:",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Medium.ttf",
+      "path": "fonts/BeVietnamPro-Medium.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 134668,
+      "missing_vn": 0,
+      "roles": "c_signature: hero tagline (Shaper); rgt: coat step label; rgt_26ss_chill_voyage: deck section tab; rgt_26ss_chill_voyage: fine print; sbp: tagline (on photo); sbs: headline VN in label (medium); sbs: tagline (on photo); sscc: before/after label; ssmc: band headline (white); sstb: blue panel headline; tdrb: shade band pill",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Regular.ttf",
+      "path": "fonts/BeVietnamPro-Regular.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 131660,
+      "missing_vn": 0,
+      "roles": "c_signature: body under SIGNATURE ME; c_signature: hero tagline (Pencil); c_signature: pairing sentence; c_the_moment: intro body; c_the_moment: pairing body; c_the_moment: tile code; c_the_moment: tile tone word; hmc: hero sub line; hmc: sub line / body; kvn: big body; mewl: grid tile shade name; mewl_the_beginning: shade number; nb: micro label; nbm: weight tag + size labels; nbm_nu_blur: fine p",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-SemiBold.ttf",
+      "path": "fonts/BeVietnamPro-SemiBold.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 135420,
+      "missing_vn": 0,
+      "roles": "hmc: product title; hmc: shade label on swatch; nbm_nu_blur: tab caps; rgt_26ss_chill_voyage: cushion shade label (white SKU card); rgt_26ss_chill_voyage: pill / tab label caps; tdrb: tab descriptor",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "constan.ttf",
+      "path": "fonts/constan.ttf",
+      "family": "Constantia",
+      "bytes": 448376,
+      "missing_vn": 0,
+      "roles": "arep: hero subline; arep: pink subtitle; arep: section title; arep: shade name; brand: caption ảnh; brand: deck: section title 2 tông; brand: display word + number; brand: section title (HOA); brand: sub-head (2 dòng HOA nhỏ); c_24fw: section title; c_24fw: shade name label; c_24fw: sub title; c_signature: pairing shade; cmpc: SKU shade code + name; cmpc: section title serif; hmc: POINT label; hmc",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "constanb.ttf",
+      "path": "fonts/constanb.ttf",
+      "family": "Constantia",
+      "bytes": 451824,
+      "missing_vn": 0,
+      "roles": "arep: texture title; brand: deck: contents item; brand: deck: divider; brand: headline VN HOA; brand: headline VN HOA giãn; brand: headline VN thường; brand: pill / POINT; c_24fw: shade name label; c_24fw: texture label; cmpc: SKU shade code + name; mewl: SKU shade code + name; mewl_pink_reason: map axis; nddc: shade card name; rgt: chart axis label; rgt: line title (EN display); rgt: number (big",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "constani.ttf",
+      "path": "fonts/constani.ttf",
+      "family": "Constantia",
+      "bytes": 448748,
+      "missing_vn": 0,
+      "roles": "brand: banner subtitle nhỏ; brand: collection name; brand: deck: câu italic; brand: hashtag; brand: italic label; brand: shade name lớn; brand: subtitle một câu; cmpc: accent label (italic); cmpc: oval pill label; hmc: script accent; mewl_pink_reason: section title italic; nbm_nu_blur: gift badge; nbm_nu_blur: sub-line; nddc: serif headline VN; psbp: point numeral (on oval); psbp: tab numeral; rgt",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "constanz.ttf",
+      "path": "fonts/constanz.ttf",
+      "family": "Constantia",
+      "bytes": 455564,
+      "missing_vn": 0,
+      "roles": "nbm_nu_blur: sub-line; rgt_26ss_chill_voyage: hero product title (desc 01); rgt_rose_presso: number",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN Indulge Script.otf",
+      "path": "fonts/DFVN Indulge Script.otf",
+      "family": "DFVN Indulge Script",
+      "bytes": 227696,
+      "missing_vn": 0,
+      "roles": "rgt_26ss_chill_voyage: script accent (new words only)",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN Inter-Light.otf",
+      "path": "fonts/DFVN Inter-Light.otf",
+      "family": "Inter",
+      "bytes": 265000,
+      "missing_vn": 0,
+      "roles": "",
+      "external_url": "https://fonts.google.com/specimen/Inter",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "DFVN Inter-Medium.otf",
+      "path": "fonts/DFVN Inter-Medium.otf",
+      "family": "Inter",
+      "bytes": 269692,
+      "missing_vn": 0,
+      "roles": "rgt_on_mute: badge text; rgt_on_mute: pill; rgt_on_mute: section title VN",
+      "external_url": "https://fonts.google.com/specimen/Inter",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "DFVN Inter-Regular.otf",
+      "path": "fonts/DFVN Inter-Regular.otf",
+      "family": "Inter",
+      "bytes": 258992,
+      "missing_vn": 0,
+      "roles": "rgt_on_mute: body; rgt_on_mute: body (on dark); rgt_on_mute: caption; rgt_on_mute: description; rgt_on_mute: headline VN; rgt_on_mute: headline VN (on dark); rgt_on_mute: subtitle",
+      "external_url": "https://fonts.google.com/specimen/Inter",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "DFVN Inter-SemiBold.otf",
+      "path": "fonts/DFVN Inter-SemiBold.otf",
+      "family": "Inter",
+      "bytes": 270760,
+      "missing_vn": 0,
+      "roles": "rgt_on_mute: section title; rgt_on_mute: shade code (on photo); rgt_on_mute: shade name (look heading)",
+      "external_url": "https://fonts.google.com/specimen/Inter",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "DFVN Inter-Thin.otf",
+      "path": "fonts/DFVN Inter-Thin.otf",
+      "family": "Inter",
+      "bytes": 257356,
+      "missing_vn": 0,
+      "roles": "rgt_on_mute: poem EN (texture text)",
+      "external_url": "https://fonts.google.com/specimen/Inter",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "DFVN Pecita.otf",
+      "path": "fonts/DFVN Pecita.otf",
+      "family": "Pecita",
+      "bytes": 863636,
+      "missing_vn": 0,
+      "roles": "rgt_26ss_chill_voyage: sticker handwriting (note card text, new)",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SVN-Gilroy Bold Italic.otf",
+      "path": "fonts/DFVN SVN-Gilroy Bold Italic.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 104924,
+      "missing_vn": 0,
+      "roles": "nbm: Mini pill word",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SVN-Gilroy Bold.otf",
+      "path": "fonts/DFVN SVN-Gilroy Bold.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 102104,
+      "missing_vn": 0,
+      "roles": "kvn: POINT pill; kvn: product title; kvn: section title; nb: pill text 'new'; nb: section title (EN caps); nb: section title dark (EN); nbm: typed title; vbo: title fallback",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SVN-Gilroy Light.otf",
+      "path": "fonts/DFVN SVN-Gilroy Light.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 97304,
+      "missing_vn": 0,
+      "roles": "vbo: kicker caps",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SVN-Gilroy Medium.otf",
+      "path": "fonts/DFVN SVN-Gilroy Medium.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 100732,
+      "missing_vn": 0,
+      "roles": "nb: point number (in pill); nb: shade chip label",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SVN-Gilroy SemiBold Italic.otf",
+      "path": "fonts/DFVN SVN-Gilroy SemiBold Italic.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 102660,
+      "missing_vn": 0,
+      "roles": "nb: EN tagline accent",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SVN-Gilroy SemiBold.otf",
+      "path": "fonts/DFVN SVN-Gilroy SemiBold.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 101664,
+      "missing_vn": 0,
+      "roles": "nb: EN tagline; nb: shade chip label",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "Montserrat-Medium.ttf",
+      "path": "fonts/Montserrat-Medium.ttf",
+      "family": "Montserrat",
+      "bytes": 198104,
+      "missing_vn": 0,
+      "roles": "mewl: number in badge",
+      "external_url": "https://fonts.google.com/specimen/Montserrat",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Montserrat-Regular.ttf",
+      "path": "fonts/Montserrat-Regular.ttf",
+      "family": "Montserrat",
+      "bytes": 197976,
+      "missing_vn": 0,
+      "roles": "sbp: before/after tag; sbp: section word caps; sbs: section label caps (2 lines in label); sbs: section word caps",
+      "external_url": "https://fonts.google.com/specimen/Montserrat",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSans-Bold.ttf",
+      "path": "fonts/NotoSans-Bold.ttf",
+      "family": "Noto Sans",
+      "bytes": 557380,
+      "missing_vn": 0,
+      "roles": "cmpc: hashtag pink (display); cmpc: headline + sub (2 weights); cmpc: pill text; cmpc: pink headline; cmpc: point hashtag; cmpc: tab text; kvn: bar text; mdg: emphasis; mdg: hashtag headline; mdg: tile name band; mdg: tone band label; mewl: body; mewl_the_beginning: line title; nb: headline VN caps; nbm: NEW pill word; nbm: header line big; nbm: size intro; nbm: size title; nddc: bar text on photo",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSans-BoldItalic.ttf",
+      "path": "fonts/NotoSans-BoldItalic.ttf",
+      "family": "Noto Sans",
+      "bytes": 401608,
+      "missing_vn": 0,
+      "roles": "mdg: tag; nbm: header line small; nbm: size title",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSans-Medium.ttf",
+      "path": "fonts/NotoSans-Medium.ttf",
+      "family": "Noto Sans",
+      "bytes": 555264,
+      "missing_vn": 0,
+      "roles": "arep: closing body; brand: label HOA (eyebrow); cmpc: footnote; cmpc: headline + sub (2 weights); cmpc: shade list (code + name); mdg: tone band caption; mewl: headline VN (hero); nb: caption over photo; nbm: header line big; nbm: header line small; nbm: review body; nbm: reviewer line; nbm: size intro; nbm: spec line; psbp: band kicker (on cocoa); psbp: image card header; psbp: point sub (2 lines",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSans-Regular.ttf",
+      "path": "fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans",
+      "bytes": 556216,
+      "missing_vn": 0,
+      "roles": "arep: body; arep: hero copy; arep: shade subtitle; arep: texture description; brand: body VN; brand: deck: body; cmpc: pill text; kvn: spec line; mdg: point lead-in; mewl: body; mewl_the_beginning: body; mewl_the_beginning: look caption; nb: body VN; nb: hero spec line; nddc: body; ndep: body (giới thiệu dòng); ndep: finish tag; ndep: shade code; ndep_all_about_attitude: body (trang 02); ndep_all_",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSans-SemiBold.ttf",
+      "path": "fonts/NotoSans-SemiBold.ttf",
+      "family": "Noto Sans",
+      "bytes": 556932,
+      "missing_vn": 0,
+      "roles": "brand: body nhấn VN; cmpc: hero headline VN; cmpc: hero kicker; cmpc: point kicker; cmpc: section headline VN (2 lines); kvn: ingredient label; nb: hashtag; nb: point headline hashtag (big); nb: shade row name (on photo); nb: sub-headline VN; nbm: section headline; psbp: hashtag line under title; psbp: point kicker (caps); ssgc: headline EN (cream page); ssgc: headline VN (on photo); ssgc: product",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSans.ttf",
+      "path": "fonts/NotoSans.ttf",
+      "family": "Noto Sans",
+      "bytes": 2049096,
+      "missing_vn": 0,
+      "roles": "arep: hero title",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSansCJKkr-Bold.otf",
+      "path": "fonts/NotoSansCJKkr-Bold.otf",
+      "family": "Noto Sans CJK KR",
+      "bytes": 17027920,
+      "missing_vn": 0,
+      "roles": "kvn: section title; nb: hero product name; nddc: pill text; rgt: NEW pill text; rgt_25ss_milky_soap: headline VN; rgt_25ss_milky_soap: headline VN (pop-up); rgt_25ss_milky_soap: pill (dải chữ); rgt_25ss_milky_soap: pill (dải ra mắt); rgt_blue_dive: #LilacCode band text; rgt_blue_dive: design headline (core pink caps); rgt_blue_dive: eye page headline (blue caps); rgt_blue_dive: finish headline (bl",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans+KR",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSansCJKkr-Medium.latin-vi.otf",
+      "path": "fonts/NotoSansCJKkr-Medium.latin-vi.otf",
+      "family": "Noto Sans CJK KR",
+      "bytes": 79512,
+      "missing_vn": 0,
+      "roles": "c_24fw: lead-in; rgt_25ss_milky_soap: pill (tông da); rgt_25ss_milky_soap: subtitle (mô tả shade); rgt_25ss_milky_soap: subtitle (trên pill hero); rgt_26ss_chill_voyage: deck description; rgt_blue_dive: intro line VN (grey caps); rgt_blue_dive: kicker VN (dark caps); rgt_blue_dive: line name label (caps, in white card); rgt_blue_dive: look card line; rgt_blue_dive: over-photo look copy; rgt_blue_d",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans+KR",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSansCJKkr-Regular.latin-vi.otf",
+      "path": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+      "family": "Noto Sans CJK KR",
+      "bytes": 78812,
+      "missing_vn": 0,
+      "roles": "c_24fw: body; c_24fw: photo headline; kvn: bubble text; kvn: lead question; kvn: spec line; mewl_pink_reason: body; mewl_pink_reason: shade label descriptor; mewl_pink_reason: sub-headline; mewl_the_beginning: collection label; ndep_the_narrative: texture description; rgt_25ss_milky_soap: caption (pop-up); rgt_blue_dive: MỚI tag text; rgt_blue_dive: body VN; rgt_blue_dive: gel card body (white on",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans+KR",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "SVN-HC Anas Rusty Typewriter.otf",
+      "path": "fonts/SVN-HC Anas Rusty Typewriter.otf",
+      "family": "SVN-HC",
+      "bytes": 31792,
+      "missing_vn": 0,
+      "roles": "rgt_26ss_chill_voyage: sticker typewriter (postmark text, new)",
+      "external_url": null,
+      "external_label": null
+    }
+  ]
+}

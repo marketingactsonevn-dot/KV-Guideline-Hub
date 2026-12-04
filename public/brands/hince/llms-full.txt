@@ -2,6 +2,8 @@
 Live Brand Portal: https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/
 Isolated Brand Data Root: https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/
 AI Agent Manifest: https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/agents.json
+Fonts Pack ZIP (33 files): https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/hince-Fonts-v4.zip
+Fonts Manifest JSON: https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/fonts/fonts.json
 Full Offline Kit ZIP: https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/hince-KV-Guideline-Kit-v4.zip
 ## Brand Master Rules
 - Story: hince = enhance + convince: khuếch đại khí chất riêng để mỗi người tin vào chính mình. hince là thương hiệu trang điểm Mood-Narrative, từ 2026 gọi gọn là 'Narrative Beauty' với ba trụ Mood / Tone / Attitude. Màu đậm đặc, giàu sắc độ, xếp lớp để lộ vẻ đẹp vốn có. Câu kết: 'Build Your Own Narrative. hince'.

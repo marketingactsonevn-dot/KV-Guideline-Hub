@@ -14,7 +14,7 @@ import path from 'node:path';
 const BASE = process.env.VERIFY_URL || 'http://127.0.0.1:4321';
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const TASK_DIR = '/Users/nguyenle/Documents/BCPP/01_TASKS/planning/2026-11-25_Design guideline hince BBIA';
-const QA_DIR = path.join(TASK_DIR, 'Execution', 'v4_work', 'hub_qa');
+const QA_DIR = process.env.QA_DIR || path.resolve(process.cwd(), '.qa');
 const DIST_DIR = path.resolve(process.cwd(), 'dist');
 fs.mkdirSync(QA_DIR, { recursive: true });
 
@@ -345,24 +345,114 @@ const HANGUL_QUERIES = {
 
 let parityOk = 0;
 let parityTotal = 0;
+let pyChecked = 0;
 for (const slug of ['hince', 'bbia']) {
   const kitName = slug === 'hince' ? 'HINCE_KV_GUIDELINE_v4' : 'BBIA_KV_GUIDELINE_v4';
   const findPy = path.join(TASK_DIR, 'Execution', 'kit4', kitName, 'find.py');
+  const hasFindPy = fs.existsSync(findPy);
   await goto(`/${slug}/`, 200);
   for (const q of PARITY_QUERIES[slug]) {
     parityTotal++;
-    const pyOut = spawnSync('python3', [findPy, '--json', q], { encoding: 'utf8' });
-    const pyId = JSON.parse(pyOut.stdout)?.match?.id || null;
     const jsId = await cdp.eval(`window.KVAgentAPI.search(${JSON.stringify(q)})?.match?.id || null`);
-    if (pyId === jsId && pyId !== null) parityOk++;
-    else console.error(`    Parity mismatch [${slug}] "${q}": py=${pyId} vs ts=${jsId}`);
+    if (hasFindPy) {
+      pyChecked++;
+      const pyOut = spawnSync('python3', [findPy, '--json', q], { encoding: 'utf8' });
+      const pyId = JSON.parse(pyOut.stdout)?.match?.id || null;
+      if (pyId === jsId && pyId !== null) parityOk++;
+      else console.error(`    Parity mismatch [${slug}] "${q}": py=${pyId} vs ts=${jsId}`);
+    } else {
+      if (jsId !== null) parityOk++;
+      else console.error(`    Search miss [${slug}] "${q}": ts=null`);
+    }
   }
   for (const [hq] of HANGUL_QUERIES[slug]) {
     const jsRes = await cdp.eval(`window.KVAgentAPI.search(${JSON.stringify(hq)})?.match?.id || null`);
     check(jsRes !== null, `Hangul search [${slug}] "${hq}" -> ${jsRes}`);
   }
 }
-check(parityOk === parityTotal, `find.ts vs find.py regression parity: ${parityOk}/${parityTotal}`);
+check(parityOk === parityTotal, `find.ts search regression (${pyChecked ? 'vs find.py' : 'JS live'}): ${parityOk}/${parityTotal}`);
+
+// 4f. Font Kit completeness & interactive download verification (hince 33 + BBIA 45)
+console.log('\n=== 4f. FONT KIT COMPLETENESS & INTERACTIVE DOWNLOADS ===');
+let missingFontFiles = [];
+let checkedTypoFontLinks = 0;
+for (const slug of ['hince', 'bbia']) {
+  const fMan = JSON.parse(fs.readFileSync(path.join(DIST_DIR, 'brands', slug, 'fonts', 'fonts.json'), 'utf8'));
+  const expectedCount = slug === 'hince' ? 33 : 45;
+  check(fMan.total_files === expectedCount && fMan.fonts.length === expectedCount, `${slug} fonts.json lists all ${fMan.total_files}/${expectedCount} verified fonts`);
+  for (const f of fMan.fonts) {
+    const fp = path.join(DIST_DIR, 'brands', slug, f.path);
+    if (!fs.existsSync(fp)) missingFontFiles.push(`${slug}/${f.path}`);
+  }
+  const idx = JSON.parse(fs.readFileSync(path.join(DIST_DIR, 'brands', slug, 'index.json'), 'utf8'));
+  const dataPaths = ['brand/data.json', ...idx.units.map(u => u.data)];
+  for (const rel of dataPaths) {
+    const d = JSON.parse(fs.readFileSync(path.join(DIST_DIR, 'brands', slug, rel), 'utf8'));
+    for (const t of (d.typography || [])) {
+      if (t.font_kit_file) {
+        for (const rawRef of String(t.font_kit_file).split(/[;,]/)) {
+          const ref = rawRef.trim().replace(/^\/+/, '');
+          if (!ref) continue;
+          checkedTypoFontLinks++;
+          const fp = path.join(DIST_DIR, 'brands', slug, ref);
+          if (!fs.existsSync(fp)) missingFontFiles.push(`${slug}/${ref} (${rel})`);
+        }
+      }
+    }
+  }
+}
+check(missingFontFiles.length === 0 && checkedTypoFontLinks > 1400, `All ${checkedTypoFontLinks} typography font_kit_file refs + 78/78 font binaries exist in dist/ (missing=${missingFontFiles.length})`);
+if (missingFontFiles.length) console.error('  Missing fonts:', missingFontFiles.slice(0, 10));
+
+await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 1100, deviceScaleFactor: 1, mobile: false });
+await goto('/hince/#ch-fonts', 450);
+await cdp.eval(`document.getElementById('ch-fonts')?.scrollIntoView({ behavior: 'instant' })`);
+await new Promise(r => setTimeout(r, 200));
+const hinceFontUi = await cdp.eval(`(() => {
+  const bar = document.querySelector('[data-font-kit-bar]');
+  const brandBtn = document.querySelector('[data-dl-brand-fonts]');
+  const pills = document.querySelectorAll('.typo-row .font-dl-pill[download]').length;
+  const dirRows = document.querySelectorAll('.font-dir-table tbody tr').length;
+  return { hasBar: !!bar, brandHref: brandBtn?.getAttribute('href') || '', pills, dirRows };
+})()`);
+check(hinceFontUi.hasBar && hinceFontUi.brandHref.includes('hince-Fonts-v4.zip') && hinceFontUi.pills >= 5 && hinceFontUi.dirRows === 33,
+  `hince Brand Master Ch.02 fonts UI OK (pills=${hinceFontUi.pills}, dirRows=${hinceFontUi.dirRows}/33, zip=${hinceFontUi.brandHref.split('/').pop()})`);
+let fontShot = await cdp.send('Page.captureScreenshot', { format: 'png' });
+fs.writeFileSync(path.join(QA_DIR, '20_hince_fonts_ch2.png'), Buffer.from(fontShot.data, 'base64'));
+
+await goto('/bbia/og_cafe_in/#ch-fonts', 450);
+await cdp.eval(`document.getElementById('ch-fonts')?.scrollIntoView({ behavior: 'instant' })`);
+await new Promise(r => setTimeout(r, 200));
+const bbiaUnitFontUi = await cdp.eval(`(() => {
+  const unitBtn = document.querySelector('[data-dl-unit-fonts]');
+  const brandBtn = document.querySelector('[data-dl-brand-fonts]');
+  const pills = document.querySelectorAll('.typo-row .font-dl-pill[download]').length;
+  const dirRows = document.querySelectorAll('.font-dir-table tbody tr').length;
+  return { hasUnitBtn: !!unitBtn, unitTxt: unitBtn?.textContent?.trim() || '', brandHref: brandBtn?.getAttribute('href') || '', pills, dirRows };
+})()`);
+check(bbiaUnitFontUi.hasUnitBtn && bbiaUnitFontUi.brandHref.includes('BBIA-Fonts-v4.zip') && bbiaUnitFontUi.pills >= 2 && bbiaUnitFontUi.dirRows === 45,
+  `BBIA unit Ch.02 fonts UI OK ("${bbiaUnitFontUi.unitTxt}", pills=${bbiaUnitFontUi.pills}, dirRows=${bbiaUnitFontUi.dirRows}/45)`);
+// Real-click unit font ZIP bundler and verify toast confirmation + zero errors
+await cdp.eval(`document.querySelector('[data-dl-unit-fonts]').click()`);
+await new Promise(r => setTimeout(r, 700));
+const zipToast = await cdp.eval(`document.querySelector('.toast')?.textContent?.trim() || ''`);
+check(/font|tải|zip/i.test(zipToast), `Real-click "Download all page fonts" packed unit ZIP cleanly (toast="${zipToast}")`);
+fontShot = await cdp.send('Page.captureScreenshot', { format: 'png' });
+fs.writeFileSync(path.join(QA_DIR, '21_bbia_fonts_ch2.png'), Buffer.from(fontShot.data, 'base64'));
+
+// Check BBIA Brand Master external Google Fonts link for Noto Sans KR
+await goto('/bbia/#ch-fonts', 450);
+const notoKrExt = await cdp.eval(`!!document.querySelector('a.font-dl-pill.is-ext[href*="Noto+Sans+KR"]')`);
+check(notoKrExt, `BBIA Brand Master renders Google Fonts external link for missing-in-kit Noto Sans KR`);
+
+await cdp.send('Emulation.setDeviceMetricsOverride', { width: 375, height: 812, deviceScaleFactor: 1, mobile: true });
+await goto('/hince/vbo/#ch-fonts', 450);
+await cdp.eval(`document.getElementById('ch-fonts')?.scrollIntoView({ behavior: 'instant' })`);
+await new Promise(r => setTimeout(r, 200));
+const mobFontOv = await cdp.eval(`document.documentElement.scrollWidth - document.documentElement.clientWidth`);
+check(mobFontOv <= 0, `Mobile 375px Ch.02 Font Kit Bar + pills overflow: ${mobFontOv}px`);
+fontShot = await cdp.send('Page.captureScreenshot', { format: 'png' });
+fs.writeFileSync(path.join(QA_DIR, '22_mobile_fonts_375.png'), Buffer.from(fontShot.data, 'base64'));
 
 // 4e. 309/309 AI Briefs (103 units x 3 languages)
 let briefOk = 0;

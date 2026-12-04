@@ -2,7 +2,8 @@ import type { BrandConfig, BrandSlug, IndexUnit } from './types';
 
 const GH_OWNER = import.meta.env?.PUBLIC_KV_GH_OWNER || 'marketingactsonevn-dot';
 const HUB_REPO = import.meta.env?.PUBLIC_KV_HUB_REPO || 'KV-Guideline-Hub';
-const RELEASE_TAG = import.meta.env?.PUBLIC_KV_RELEASE_TAG || 'v4-20261201';
+const RELEASE_TAG = import.meta.env?.PUBLIC_KV_RELEASE_TAG || 'v4-20261202';
+const DRIVE_ASSET_BRAND = 'https://drive.google.com/drive/folders/1rlJ6wZzeMDB_xtfU6KQYnsc8dOXSd9RH';
 const BASE_PATH = (import.meta.env?.BASE_URL || '/').replace(/\/?$/, '/');
 
 export const BRANDS: Record<BrandSlug, BrandConfig> = {
@@ -22,6 +23,10 @@ export const BRANDS: Record<BrandSlug, BrandConfig> = {
     logoWhiteSvg: 'brand/assets/brand__logo__logotype_white.svg',
     zipName: 'hince-KV-Guideline-Kit-v4.zip',
     releaseUrl: `https://github.com/${GH_OWNER}/${HUB_REPO}/releases/download/${RELEASE_TAG}/hince-KV-Guideline-Kit-v4.zip`,
+    fontsZipName: 'hince-Fonts-v4.zip',
+    fontsZipBytes: 19786352,
+    fontsReleaseUrl: `https://github.com/${GH_OWNER}/${HUB_REPO}/releases/download/${RELEASE_TAG}/hince-Fonts-v4.zip`,
+    driveAssetBrandUrl: DRIVE_ASSET_BRAND,
     sampleQueries: ['chill voyage R037', 'raw glow gel tint R003', 'blue dive', 'nu blur mini', 'rose presso', 'half moon cheek'],
     faviconSvg: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23935E59'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='21' fill='%23FFFFFF'%3Eh%3C/text%3E%3C/svg%3E",
   },
@@ -41,6 +46,10 @@ export const BRANDS: Record<BrandSlug, BrandConfig> = {
     logoWhiteSvg: 'brand/assets/bbia__logo__white.svg',
     zipName: 'BBIA-KV-Guideline-Kit-v4.zip',
     releaseUrl: `https://github.com/${GH_OWNER}/${HUB_REPO}/releases/download/${RELEASE_TAG}/BBIA-KV-Guideline-Kit-v4.zip`,
+    fontsZipName: 'BBIA-Fonts-v4.zip',
+    fontsZipBytes: 9946002,
+    fontsReleaseUrl: `https://github.com/${GH_OWNER}/${HUB_REPO}/releases/download/${RELEASE_TAG}/BBIA-Fonts-v4.zip`,
+    driveAssetBrandUrl: DRIVE_ASSET_BRAND,
     sampleQueries: ['over glaze 14 maple syrup', 'glow tint watercolor 21', 'milky juicy 09', 'never die mascara', 'downy cheek 01', 'hearting'],
     faviconSvg: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23DF3545'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='20' fill='%23FFFFFF'%3EB%3C/text%3E%3C/svg%3E",
   },

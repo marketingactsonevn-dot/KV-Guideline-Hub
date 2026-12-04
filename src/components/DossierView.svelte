@@ -3,14 +3,17 @@
   import { BRANDS, cleanName } from '../lib/brands';
   import { buildAIDesignBrief, buildCSSTokens, fmtVal } from '../lib/brief';
   import { findUnit, norm } from '../lib/find';
+  import { findCatalogFonts, formatBytes, getUnitKitFonts, resolveExternalFontLink } from '../lib/fonts';
   import { i18n, lightbox } from '../lib/lang.svelte';
-  import { asArr, type BrandIndex, type BrandSlug, type ElementItem, type FormatsSpec, type IndexUnit, type SearchResult, type TemplateItem, type UnitDossier } from '../lib/types';
+  import { asArr, type BrandFontsManifest, type BrandIndex, type BrandSlug, type ElementItem, type FormatsSpec, type IndexUnit, type SearchResult, type TemplateItem, type UnitDossier } from '../lib/types';
+  import { buildStoreZip, triggerBlobDownload } from '../lib/zip';
   import LayoutCard from './LayoutCard.svelte';
 
   interface Props {
     brandSlug: BrandSlug;
     idx: BrandIndex;
     fmt: FormatsSpec;
+    brandFonts?: BrandFontsManifest;
     rec: {
       base: string;
       md: string;
@@ -22,7 +25,7 @@
     basePath: string;
   }
 
-  let { brandSlug, idx, fmt, rec, flatOrder, basePath }: Props = $props();
+  let { brandSlug, idx, fmt, brandFonts, rec, flatOrder, basePath }: Props = $props();
 
   const bp = $derived(basePath.replace(/\/?$/, '/'));
   const brand = $derived(BRANDS[brandSlug]);
@@ -43,16 +46,23 @@
   let elStageDark = $state(false);
   let elShowAll = $state(false);
   let searchHit = $state<SearchResult | null>(null);
+  let fontDirQuery = $state('');
+  let unitFontsPacking = $state(false);
 
   const hitShadeCodes = $derived(new Set((searchHit?.shades || []).map(s => norm(s[0]))));
 
   onMount(() => {
-    // Support hash deep-links like #ch-layouts or #ch-assets
+    // Support hash deep-links like #ch-layouts, #ch-fonts or #ch-assets
     const h = location.hash.replace(/^#/, '');
-    if (h === 'ch-type') activeCh = 'type';
+    if (h === 'ch-type' || h === 'ch-fonts') activeCh = 'type';
     else if (h === 'ch-layouts') activeCh = 'layouts';
     else if (h === 'ch-assets') activeCh = 'assets';
     else if (h === 'ch-rules') activeCh = 'rules';
+    if (h === 'ch-fonts') {
+      requestAnimationFrame(() => {
+        document.getElementById('ch-fonts')?.scrollIntoView({ behavior: 'instant' });
+      });
+    }
 
     // Handle ?q= search query parameter
     const params = new URLSearchParams(location.search);
@@ -89,6 +99,12 @@
   function dataUrl(rel?: string): string {
     if (!rel) return '';
     return `${bp}brands/${brandSlug}/${rel.replace(/^\//, '')}`;
+  }
+
+  function fontFileUrl(rel?: string): string {
+    if (!rel) return '';
+    const encoded = rel.replace(/^\/+/, '').split('/').map(encodeURIComponent).join('/');
+    return `${bp}brands/${brandSlug}/${encoded}`;
   }
 
   function unitFile(rel?: string): string {
@@ -253,6 +269,127 @@
 
   /* Typography helper */
   const typoPresets = $derived(i18n.tList(brandSlug === 'hince' ? 'presets_hince' : 'presets_bbia'));
+
+  const unitKitFonts = $derived(getUnitKitFonts(typos, brandFonts));
+  const unitKitBytes = $derived(unitKitFonts.reduce((acc, f) => acc + (f.bytes || 0), 0));
+  const filteredBrandFonts = $derived.by(() => {
+    const list = brandFonts?.fonts || [];
+    const q = fontDirQuery.trim().toLowerCase();
+    if (!q) return list;
+    return list.filter(f =>
+      f.file.toLowerCase().includes(q) ||
+      f.family.toLowerCase().includes(q) ||
+      (f.roles || '').toLowerCase().includes(q)
+    );
+  });
+
+  const fontCopy = $derived(i18n.lang === 'en' ? {
+    barTitle: 'Font Kit & Downloads',
+    unitUsed: `${unitKitFonts.length} kit font${unitKitFonts.length === 1 ? '' : 's'} used on this page`,
+    brandTotal: `${brandFonts?.total_files || 0} verified Vietnamese fonts in ${brand.name} kit`,
+    dlUnit: unitFontsPacking
+      ? 'Packing fonts…'
+      : unitKitFonts.length === 1
+        ? `↓ Download page font (${formatBytes(unitKitBytes)})`
+        : `↓ Download all page fonts (${unitKitFonts.length} files · ${formatBytes(unitKitBytes)})`,
+    dlAllBrand: `↓ All ${brand.name} fonts (.zip · ${formatBytes(brand.fontsZipBytes)})`,
+    driveMirror: 'Drive ASSET_BRAND ↗',
+    dirSummary: `Full ${brand.name} Font Directory (${brandFonts?.total_files || 0} files · Vietnamese verified)`,
+    dirFilterPh: 'Filter font family, filename or unit…',
+    thFamily: 'Family',
+    thFile: 'Font file',
+    thSize: 'Size',
+    thVn: 'VN Check',
+    thDl: 'Download',
+    vnOk: '0 missing',
+    letteringBadge: 'Lettering PNG/SVG',
+    toastDone: (n: number, name: string) => `Downloaded ${n} font file${n === 1 ? '' : 's'} (${name})`,
+    toastErr: 'Could not bundle fonts — use the direct file links or All Fonts ZIP.',
+  } : i18n.lang === 'ko' ? {
+    barTitle: '폰트 키트 & 다운로드',
+    unitUsed: `이 페이지 사용 키트 폰트 ${unitKitFonts.length}개`,
+    brandTotal: `${brand.name} 베트남어 검증 폰트 ${brandFonts?.total_files || 0}개`,
+    dlUnit: unitFontsPacking
+      ? '폰트 묶는 중…'
+      : unitKitFonts.length === 1
+        ? `↓ 이 페이지 폰트 받기 (${formatBytes(unitKitBytes)})`
+        : `↓ 이 페이지 폰트 모두 받기 (${unitKitFonts.length}개 · ${formatBytes(unitKitBytes)})`,
+    dlAllBrand: `↓ ${brand.name} 전체 폰트 (.zip · ${formatBytes(brand.fontsZipBytes)})`,
+    driveMirror: 'Drive ASSET_BRAND ↗',
+    dirSummary: `${brand.name} 전체 폰트 디렉토리 (${brandFonts?.total_files || 0}개 · 베트남어 검증 완료)`,
+    dirFilterPh: '폰트명, 파일명, 용도 필터…',
+    thFamily: '패밀리',
+    thFile: '폰트 파일',
+    thSize: '용량',
+    thVn: 'VN 검증',
+    thDl: '다운로드',
+    vnOk: '누락 0',
+    letteringBadge: '레터링 PNG/SVG',
+    toastDone: (n: number, name: string) => `폰트 ${n}개 다운로드 완료 (${name})`,
+    toastErr: '폰트 ZIP 생성 실패 — 개별 링크 또는 전체 폰트 ZIP을 사용하세요.',
+  } : {
+    barTitle: 'Kho Font & Tải nhanh',
+    unitUsed: `${unitKitFonts.length} font trong kit dùng trên trang này`,
+    brandTotal: `${brandFonts?.total_files || 0} font ${brand.name} đã duyệt tiếng Việt`,
+    dlUnit: unitFontsPacking
+      ? 'Đang đóng gói font…'
+      : unitKitFonts.length === 1
+        ? `↓ Tải font trang này (${formatBytes(unitKitBytes)})`
+        : `↓ Tải tất cả font trang này (${unitKitFonts.length} file · ${formatBytes(unitKitBytes)})`,
+    dlAllBrand: `↓ Tải trọn bộ font ${brand.name} (.zip · ${formatBytes(brand.fontsZipBytes)})`,
+    driveMirror: 'Drive ASSET_BRAND ↗',
+    dirSummary: `Danh mục đầy đủ Font ${brand.name} (${brandFonts?.total_files || 0} file · 0 lỗi dấu tiếng Việt)`,
+    dirFilterPh: 'Lọc theo tên font, file hoặc dòng SP…',
+    thFamily: 'Họ font',
+    thFile: 'File font',
+    thSize: 'Dung lượng',
+    thVn: 'Tiếng Việt',
+    thDl: 'Tải về',
+    vnOk: '0 thiếu',
+    letteringBadge: 'Lettering PNG/SVG',
+    toastDone: (n: number, name: string) => `Đã tải ${n} file font (${name})`,
+    toastErr: 'Không đóng gói được ZIP font — tải từng file hoặc gói trọn bộ bên cạnh.',
+  });
+
+  async function downloadUnitFonts() {
+    if (unitFontsPacking || !unitKitFonts.length) return;
+    unitFontsPacking = true;
+    try {
+      if (unitKitFonts.length === 1) {
+        const f = unitKitFonts[0];
+        const res = await fetch(fontFileUrl(f.path));
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const blob = await res.blob();
+        triggerBlobDownload(blob, f.file);
+        i18n.showToast(fontCopy.toastDone(1, f.file));
+        return;
+      }
+      const enc = new TextEncoder();
+      const fetched = await Promise.all(
+        unitKitFonts.map(async f => {
+          const res = await fetch(fontFileUrl(f.path));
+          if (!res.ok) throw new Error(`HTTP ${res.status} (${f.file})`);
+          return { name: f.file, data: new Uint8Array(await res.arrayBuffer()) };
+        }),
+      );
+      const readmeText = [
+        `${brand.name} · ${cleanName(d.name)} — Unit Font Pack`,
+        `Files included (${unitKitFonts.length}):`,
+        ...unitKitFonts.map(f => `  - ${f.file} (${f.family}, ${formatBytes(f.bytes)})`),
+        '',
+        `Full ${brand.name} Font Kit ZIP: ${brand.fontsReleaseUrl}`,
+        `Google Drive ASSET_BRAND mirror: ${brand.driveAssetBrandUrl}`,
+      ].join('\n') + '\n';
+      const zipName = `${brandSlug}-${isBrand ? 'brand' : d.id}-fonts.zip`;
+      const blob = buildStoreZip([...fetched, { name: 'README.txt', data: enc.encode(readmeText) }]);
+      triggerBlobDownload(blob, zipName);
+      i18n.showToast(fontCopy.toastDone(unitKitFonts.length, zipName));
+    } catch {
+      i18n.showToast(fontCopy.toastErr);
+    } finally {
+      unitFontsPacking = false;
+    }
+  }
 
   function fontCss(fontKit?: string): string {
     const s = (fontKit || '').toLowerCase();
@@ -897,60 +1034,184 @@
           </div>
         {/if}
 
-        <!-- Live Typography Tester -->
-        {#if typos.length}
-          <div class="sec-block">
+        <!-- Live Typography Tester & Font Downloads -->
+        {#if typos.length || brandFonts}
+          <div class="sec-block" id="ch-fonts">
             <div class="sec-head">
               <span class="sec-kicker">{i18n.t('typo_kicker')}</span>
-              <span class="sec-hint">{i18n.t('typo_hint', { n: typos.length })}</span>
+              <span class="sec-hint">{typos.length ? i18n.t('typo_hint', { n: typos.length }) : fontCopy.brandTotal}</span>
             </div>
 
-            <div class="typo-tester">
-              <div class="typo-input-row">
-                <input
-                  bind:value={typoInput}
-                  class="typo-input"
-                  type="text"
-                  placeholder={i18n.t('typo_tester_ph')}
-                />
-                {#if typoInput}
-                  <button type="button" class="btn btn-sm" onclick={() => { typoInput = ''; }}>
-                    {i18n.t('typo_reset')}
-                  </button>
-                {/if}
+            {#if brandFonts}
+              <div class="font-kit-bar" data-font-kit-bar>
+                <div class="font-kit-info">
+                  <span class="font-kit-title">{fontCopy.barTitle}</span>
+                  <span class="font-kit-meta">
+                    {#if !isBrand && unitKitFonts.length}
+                      <b>{fontCopy.unitUsed}</b> ·
+                    {/if}
+                    {fontCopy.brandTotal}
+                  </span>
+                </div>
+                <div class="font-kit-actions">
+                  {#if !isBrand && unitKitFonts.length > 0}
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-primary"
+                      data-dl-unit-fonts
+                      disabled={unitFontsPacking}
+                      onclick={downloadUnitFonts}
+                    >
+                      {fontCopy.dlUnit}
+                    </button>
+                  {/if}
+                  <a
+                    class="btn btn-sm"
+                    class:btn-primary={isBrand || unitKitFonts.length === 0}
+                    data-dl-brand-fonts
+                    href={brand.fontsReleaseUrl}
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    {fontCopy.dlAllBrand}
+                  </a>
+                  <a
+                    class="btn btn-sm"
+                    href={brand.driveAssetBrandUrl}
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    {fontCopy.driveMirror}
+                  </a>
+                </div>
               </div>
-              <div class="typo-presets">
-                {#each typoPresets as pr}
-                  <button type="button" class="pill-btn" class:is-active={typoInput === pr} onclick={() => { typoInput = pr; }}>
-                    {pr}
-                  </button>
+            {/if}
+
+            {#if typos.length}
+              <div class="typo-tester">
+                <div class="typo-input-row">
+                  <input
+                    bind:value={typoInput}
+                    class="typo-input"
+                    type="text"
+                    placeholder={i18n.t('typo_tester_ph')}
+                  />
+                  {#if typoInput}
+                    <button type="button" class="btn btn-sm" onclick={() => { typoInput = ''; }}>
+                      {i18n.t('typo_reset')}
+                    </button>
+                  {/if}
+                </div>
+                <div class="typo-presets">
+                  {#each typoPresets as pr}
+                    <button type="button" class="pill-btn" class:is-active={typoInput === pr} onclick={() => { typoInput = pr; }}>
+                      {pr}
+                    </button>
+                  {/each}
+                </div>
+              </div>
+
+              <div class="typo-list">
+                {#each typos as t}
+                  {@const catFonts = findCatalogFonts(t.font_kit_file, brandFonts)}
+                  {@const extLink = catFonts.length === 0 ? resolveExternalFontLink(t.font_kit, t.font_original) : null}
+                  {@const firstExt = catFonts.find(f => f.external_url)}
+                  <div class="typo-row">
+                    <div class="typo-meta">
+                      <span class="typo-role">{i18n.tx(t.role)}</span>
+                      {#if t.font_kit}<code>{t.font_kit}</code>{/if}
+                      {#if catFonts.length}
+                        {#each catFonts as cf (cf.file)}
+                          <a
+                            class="font-dl-pill"
+                            href={fontFileUrl(cf.path)}
+                            download={cf.file}
+                            title={`${cf.family} · ${cf.file} (${formatBytes(cf.bytes)})`}
+                          >
+                            ↓ {cf.file} <span class="font-dl-sz">{formatBytes(cf.bytes)}</span>
+                          </a>
+                        {/each}
+                        {#if firstExt?.external_url}
+                          <a class="font-dl-pill is-ext" href={firstExt.external_url} target="_blank" rel="noopener">
+                            {firstExt.external_label || 'Google Fonts'} ↗
+                          </a>
+                        {/if}
+                      {:else if extLink}
+                        <a class="font-dl-pill is-ext" href={extLink.url} target="_blank" rel="noopener">
+                          ↓ {extLink.label} ↗
+                        </a>
+                      {:else if t.font_kit && /png only|lettering/i.test(t.font_kit)}
+                        <span class="font-dl-pill is-muted">{fontCopy.letteringBadge}</span>
+                      {/if}
+                      {#if t.size_px_at_1080}
+                        <span>size@1080: {Array.isArray(t.size_px_at_1080) ? t.size_px_at_1080.join('/') : t.size_px_at_1080} px</span>
+                      {/if}
+                      {#if t.tracking != null}<span>tracking: {t.tracking}</span>{/if}
+                      {#if t.color}<span>color: <code>{t.color}</code></span>{/if}
+                    </div>
+                    <div
+                      class="typo-preview"
+                      style:font-family={fontCss(t.font_kit)}
+                      style:font-size={`${previewPx(t.size_px_at_1080)}px`}
+                      style:font-variant-numeric={brandSlug === 'hince' ? 'lining-nums' : 'normal'}
+                    >
+                      {typoInput || i18n.tx(t.sample || `${brand.name} · ${d.name} · 0123456789`)}
+                    </div>
+                  </div>
                 {/each}
               </div>
-            </div>
+            {/if}
 
-            <div class="typo-list">
-              {#each typos as t}
-                <div class="typo-row">
-                  <div class="typo-meta">
-                    <span class="typo-role">{i18n.tx(t.role)}</span>
-                    {#if t.font_kit}<code>{t.font_kit}</code>{/if}
-                    {#if t.size_px_at_1080}
-                      <span>size@1080: {Array.isArray(t.size_px_at_1080) ? t.size_px_at_1080.join('/') : t.size_px_at_1080} px</span>
-                    {/if}
-                    {#if t.tracking != null}<span>tracking: {t.tracking}</span>{/if}
-                    {#if t.color}<span>color: <code>{t.color}</code></span>{/if}
-                  </div>
-                  <div
-                    class="typo-preview"
-                    style:font-family={fontCss(t.font_kit)}
-                    style:font-size={`${previewPx(t.size_px_at_1080)}px`}
-                    style:font-variant-numeric={brandSlug === 'hince' ? 'lining-nums' : 'normal'}
-                  >
-                    {typoInput || i18n.tx(t.sample || `${brand.name} · ${d.name} · 0123456789`)}
-                  </div>
+            {#if brandFonts?.fonts?.length}
+              <details class="kv-fold font-dir-fold" open={isBrand}>
+                <summary>{fontCopy.dirSummary}</summary>
+                <div class="font-dir-toolbar">
+                  <input
+                    bind:value={fontDirQuery}
+                    class="cat-search"
+                    type="search"
+                    placeholder={fontCopy.dirFilterPh}
+                    aria-label={fontCopy.dirFilterPh}
+                  />
+                  <span class="font-dir-count">{filteredBrandFonts.length}/{brandFonts.total_files}</span>
                 </div>
-              {/each}
-            </div>
+                <div class="table-wrap">
+                  <table class="kv-table font-dir-table">
+                    <thead>
+                      <tr>
+                        <th>{fontCopy.thFamily}</th>
+                        <th>{fontCopy.thFile}</th>
+                        <th>{fontCopy.thSize}</th>
+                        <th>{fontCopy.thVn}</th>
+                        <th>{fontCopy.thDl}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {#each filteredBrandFonts as f (f.file)}
+                        <tr>
+                          <td><strong>{f.family}</strong></td>
+                          <td><code>{f.file}</code></td>
+                          <td style="font-family:var(--mono);white-space:nowrap;">{formatBytes(f.bytes)}</td>
+                          <td><span class="badge badge-hq">✓ {fontCopy.vnOk}</span></td>
+                          <td>
+                            <div class="font-dir-dl">
+                              <a class="font-dl-pill" href={fontFileUrl(f.path)} download={f.file}>
+                                ↓ {f.file.split('.').pop()?.toLowerCase()}
+                              </a>
+                              {#if f.external_url}
+                                <a class="font-dl-pill is-ext" href={f.external_url} target="_blank" rel="noopener">
+                                  Google ↗
+                                </a>
+                              {/if}
+                            </div>
+                          </td>
+                        </tr>
+                      {/each}
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+            {/if}
           </div>
         {/if}
       </section>

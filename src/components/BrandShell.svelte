@@ -4,7 +4,7 @@
   import { buildAIDesignBrief } from '../lib/brief';
   import { findUnit } from '../lib/find';
   import { i18n, studio } from '../lib/lang.svelte';
-  import type { BrandIndex, BrandSlug, FormatsSpec, IndexUnit, LangCode, TemplateItem, UIDict, UnitDossier } from '../lib/types';
+  import type { BrandFontsManifest, BrandIndex, BrandSlug, FormatsSpec, IndexUnit, LangCode, TemplateItem, UIDict, UnitDossier } from '../lib/types';
   import AIGuideView from './AIGuideView.svelte';
   import CatalogView from './CatalogView.svelte';
   import ConsoleDrawer from './ConsoleDrawer.svelte';
@@ -24,6 +24,7 @@
     idx: BrandIndex;
     allIndexes: Record<BrandSlug, BrandIndex>;
     fmt: FormatsSpec;
+    brandFonts?: BrandFontsManifest;
     flatOrder: { id: string; href: string; label: string; kind: string }[];
     rec?: {
       base: string;
@@ -44,6 +45,7 @@
     idx,
     allIndexes,
     fmt,
+    brandFonts,
     flatOrder,
     rec,
     brandTemplates = [],
@@ -120,6 +122,9 @@
         agents: `${bp}brands/${brandSlug}/agents.json`,
         index: `${bp}brands/${brandSlug}/index.json`,
         formats: `${bp}brands/${brandSlug}/_shared/FORMATS.json`,
+        fontsManifest: `${bp}brands/${brandSlug}/fonts/fonts.json`,
+        fontsZip: brand.fontsReleaseUrl,
+        driveAssetBrand: brand.driveAssetBrandUrl,
       },
     };
   });
@@ -146,7 +151,7 @@
 
   <main class="main">
     {#if (pageKind === 'brand' || pageKind === 'unit') && rec}
-      <DossierView {brandSlug} {idx} {fmt} {rec} {flatOrder} {basePath} />
+      <DossierView {brandSlug} {idx} {fmt} {brandFonts} {rec} {flatOrder} {basePath} />
     {:else if pageKind === 'catalog'}
       <CatalogView {brandSlug} {idx} {basePath} />
     {:else if pageKind === 'formats'}
