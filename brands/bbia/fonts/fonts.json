@@ -1,0 +1,465 @@
+{
+  "brand": "BBIA",
+  "slug": "bbia",
+  "version": "v4",
+  "release_tag": "v4-20261202",
+  "total_files": 45,
+  "total_raw_bytes": 17292448,
+  "zip_name": "BBIA-Fonts-v4.zip",
+  "zip_bytes": 9946002,
+  "zip_sha256": "e884997c25b613ec739651be27f134b68674791a2d3e941b4dd78b3efbc77a29",
+  "zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/BBIA-Fonts-v4.zip",
+  "drive_backup_url": "https://drive.google.com/drive/folders/1rlJ6wZzeMDB_xtfU6KQYnsc8dOXSd9RH",
+  "fonts": [
+    {
+      "file": "arial.ttf",
+      "path": "fonts/arial.ttf",
+      "family": "Arial",
+      "bytes": 1045960,
+      "missing_vn": 0,
+      "roles": "ecpb: spec line",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "arialbd.ttf",
+      "path": "fonts/arialbd.ttf",
+      "family": "Arial",
+      "bytes": 990208,
+      "missing_vn": 0,
+      "roles": "aeg: header (collab); ecpb: point eyebrow; ecpb: point title EN; rtwep_respect: edition word",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "BeVietnamPro-Black.ttf",
+      "path": "fonts/BeVietnamPro-Black.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 141312,
+      "missing_vn": 0,
+      "roles": "ed_mlbb: headline (accent line); gt: NEW badge; gt_global: NEW pill; lcpe: how-to list; lcpe: product name block; lpp: product name block; lpp: section heading",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Bold.ttf",
+      "path": "fonts/BeVietnamPro-Bold.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 139012,
+      "missing_vn": 0,
+      "roles": "cb_chaltteok: CTA button; dc: line lockup (catalogue); dc: section headline VN; ed_choco: section title; ed_hearting: hashtag pill; ed_mlbb: chat bubble text; ed_mlbb: hashtag pill; ed_mlbb: section subtitle; ed_taro: highlight bars; ed_taro: lead VN; ed_watercolor: line name on edition page; egc: headline VN caps; emc: line name; epp: line name caps; gt: hashtag line; gt: statement display; gt_gl",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-BoldItalic.ttf",
+      "path": "fonts/BeVietnamPro-BoldItalic.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 136544,
+      "missing_vn": 0,
+      "roles": "",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-ExtraBold.ttf",
+      "path": "fonts/BeVietnamPro-ExtraBold.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 138372,
+      "missing_vn": 0,
+      "roles": "bbia: headline VN dài; cb_chaltteok: gift offer; egcm: detail title; gt: statement display; lep_ornament: edition CAPS; og_nuts_syrup: headline VN (FW_02); og_nuts_syrup: headline VN on photo; ogs: product name; ogs: shade name",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-ExtraLight.ttf",
+      "path": "fonts/BeVietnamPro-ExtraLight.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 133132,
+      "missing_vn": 0,
+      "roles": "esc: intro line; gt: hero intro; lpe: colour chart number; lpe: point number; ndbe: body on navy; ndbe: body on white; ndbe: hashtag in box; ndbe: hero kicker; ndbe: shade band label; ndbe: shade list + volume; ndm: body on white; ndm: kicker on navy",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Light.ttf",
+      "path": "fonts/BeVietnamPro-Light.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 135444,
+      "missing_vn": 0,
+      "roles": "cb: UI menu + file name; dc: lockup spec line; dc: point sub / body; dc: shade description VN (chart); dc_classy: VN description; ed_apricot: label circle numeral; ed_choco: colour map label; ed_cool_nude: label circle numeral; ed_flower_market: label circle numeral; ed_flower_market: lipstick chart label + descriptor; ed_mlbb: chat bubble text; ed_mlbb: point body; ed_mlbb: section subtitle; ed_t",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Medium.ttf",
+      "path": "fonts/BeVietnamPro-Medium.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 134668,
+      "missing_vn": 0,
+      "roles": "cb_chaltteok: terms (fine print); dc: point sub / body; ed_choco: colour map label; ed_mlbb: headline (dark line); ed_mlbb: point body; ed_taro: body VN; ed_taro: hashtag line; ed_taro: product list; ed_taro: texture caption VN; ed_watercolor: body; ed_watercolor: kicker; ed_watercolor: mood body; eep: list item; eep: look card caption; eep: look card recipe; egc: eyebrow; gt: chart label; gt: gro",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Regular.ttf",
+      "path": "fonts/BeVietnamPro-Regular.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 131660,
+      "missing_vn": 0,
+      "roles": "bbia: body; cb: UI menu + file name; dc: lockup eyebrow; ed_ai: body; ed_ai: eyebrow VN caps; ed_ai: sub / spec; ed_apricot: SKU sub line; ed_apricot: body; ed_apricot: chip pan name + descriptor; ed_apricot: section header (number + name); ed_choco: section body; ed_cool_nude: SKU sub line; ed_cool_nude: body; ed_cool_nude: chip pan name + descriptor; ed_cool_nude: section header (number + name);",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-SemiBold.ttf",
+      "path": "fonts/BeVietnamPro-SemiBold.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 135420,
+      "missing_vn": 0,
+      "roles": "cb_chaltteok: terms (fine print); dc: tone map axis + dot label; ed_ai: area label; ed_ai: headline VN; ed_ai: headline VN (point); ed_cool_nude: LAGE colour label; ed_eau: line name; ed_hearting: headline VN (caps, 2 sizes); ed_hearting: look caption; ed_mlbb: point headline (on bar); ed_mlbb: product line caps; ed_mlbb: tone badge; ed_taro: eyebrow VN; ed_taro: pill; ed_taro: window file name; e",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Thin.ttf",
+      "path": "fonts/BeVietnamPro-Thin.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 125692,
+      "missing_vn": 0,
+      "roles": "ndbe: point number",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Comfortaa-Bold.ttf",
+      "path": "fonts/Comfortaa-Bold.ttf",
+      "family": "Comfortaa",
+      "bytes": 134916,
+      "missing_vn": 0,
+      "roles": "lage: Cat or Rabbit kicker; lcpe: line title; lcpe: swatch label; lpp: line title; lpp: tab label",
+      "external_url": "https://fonts.google.com/specimen/Comfortaa",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Comfortaa-Light.ttf",
+      "path": "fonts/Comfortaa-Light.ttf",
+      "family": "Comfortaa",
+      "bytes": 135420,
+      "missing_vn": 0,
+      "roles": "lcpe: kicker; lcpe: swatch label; lpp: kicker",
+      "external_url": "https://fonts.google.com/specimen/Comfortaa",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "DFVN Berfilem.otf",
+      "path": "fonts/DFVN Berfilem.otf",
+      "family": "DFVN Berfilem",
+      "bytes": 40852,
+      "missing_vn": 0,
+      "roles": "ed_eau: VN tagline serif; ed_eau: collection title serif; egc: section title serif; emc: outro serif; epp: outro tagline VN serif; esc: section title serif; og: collection title (Over Glaze logotype); og: number (look); og: section title EN; og: swatch numbers",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN Catchy Mager.otf",
+      "path": "fonts/DFVN Catchy Mager.otf",
+      "family": "DFVN Catchy Mager",
+      "bytes": 72552,
+      "missing_vn": 0,
+      "roles": "og_nuts_syrup: layer-count label",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN Indulge Script.otf",
+      "path": "fonts/DFVN Indulge Script.otf",
+      "family": "DFVN Indulge Script",
+      "bytes": 227696,
+      "missing_vn": 0,
+      "roles": "ed_mlbb: background script; lcs: handwritten note; og: script headline VN; og_apple: cheek script accent; og_apple: script caption; og_apple: swatch script caption; og_cafe_in: footer script; og_cafe_in: look pan list; og_cafe_in: look tag script; og_cafe_in: roast level label; og_cafe_in: script caption; og_cafe_in: swatch smear caption; og_caramel_glaze: notebook shade name; og_caramel_glaze: se",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN Inter-Bold.otf",
+      "path": "fonts/DFVN Inter-Bold.otf",
+      "family": "Inter",
+      "bytes": 271436,
+      "missing_vn": 0,
+      "roles": "ecpb: shade caption (on shade card); ecpb: step label + step text",
+      "external_url": "https://fonts.google.com/specimen/Inter",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "DFVN Inter-Medium.otf",
+      "path": "fonts/DFVN Inter-Medium.otf",
+      "family": "Inter",
+      "bytes": 269692,
+      "missing_vn": 0,
+      "roles": "ecpb: hashtag key (pill); ecpb: headline VN; ecpb: section head (EN / LƯU Ý); ecpb: section title VN / product name; ecpb: shade caption (on shade card)",
+      "external_url": "https://fonts.google.com/specimen/Inter",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "DFVN Inter-Regular.otf",
+      "path": "fonts/DFVN Inter-Regular.otf",
+      "family": "Inter",
+      "bytes": 258992,
+      "missing_vn": 0,
+      "roles": "ecpb: body / hashtag description; ecpb: intro question; ecpb: point subline VN; ecpb: step label + step text",
+      "external_url": "https://fonts.google.com/specimen/Inter",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "DFVN Menata.otf",
+      "path": "fonts/DFVN Menata.otf",
+      "family": "DFVN Menata",
+      "bytes": 64012,
+      "missing_vn": 0,
+      "roles": "ed_watercolor: mood title; og: layer-count label; og: notice title; og: shade code + name (line-up); og: subtitle VN (hero)",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN Pecita.otf",
+      "path": "fonts/DFVN Pecita.otf",
+      "family": "Pecita",
+      "bytes": 863636,
+      "missing_vn": 0,
+      "roles": "aeg: brush accent (EN handwriting); aeg: caption (brush, small); aeg: number (section); aeg: shade name EN (card); aeg: tape label; aeg: vertical mood word; cb: script accent; nlp: handwritten note; nlp: handwritten sub-headline; nlp: lookbook title; nlp: recommend label; nlp: spec (7 màu / 0.5g); nlp: step label; nse: recipe list (handwritten); nse: shade code + name (handwritten); ser_nudy: hand",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SFProDisplay-Bold.otf",
+      "path": "fonts/DFVN SFProDisplay-Bold.otf",
+      "family": "SF Pro Display",
+      "bytes": 2667316,
+      "missing_vn": 0,
+      "roles": "aeg: headline VN (hero); aeg: mood title",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SFProDisplay-Medium.otf",
+      "path": "fonts/DFVN SFProDisplay-Medium.otf",
+      "family": "SF Pro Display",
+      "bytes": 2667104,
+      "missing_vn": 0,
+      "roles": "aeg: accent sentence; aeg: group header; aeg: product name; aeg: section headline; aeg: shade name VN (card); aeg: step label",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SFProDisplay-Regular.otf",
+      "path": "fonts/DFVN SFProDisplay-Regular.otf",
+      "family": "SF Pro Display",
+      "bytes": 2587376,
+      "missing_vn": 0,
+      "roles": "aeg: body; aeg: caption (footer); aeg: spec line; aeg: subtitle",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "FC-DK-Cool-Crayon.otf",
+      "path": "fonts/FC-DK-Cool-Crayon.otf",
+      "family": "FC DK Cool Crayon",
+      "bytes": 1242392,
+      "missing_vn": 0,
+      "roles": "bbia: handwriting sticker; ed_ai: handwritten note; lcpe: caption handwritten; lcpe: chain tab label; lpp: caption handwritten; lpp: chain tab label; nlp: combo title + list; nlp: hashtag on photo; nlp: lookbook title; nlp: number (spec callout); nlp: point label; nlp: polaroid caption; nlp: recommend label; nlp: script label (My First Lip Pencil); nlp: shade name (on colour band); nse: recipe lis",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "Nunito-Bold.ttf",
+      "path": "fonts/Nunito-Bold.ttf",
+      "family": "Nunito",
+      "bytes": 131672,
+      "missing_vn": 0,
+      "roles": "lcpe: compare column title; lpp: compare column title",
+      "external_url": "https://fonts.google.com/specimen/Nunito",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Nunito-ExtraBold.ttf",
+      "path": "fonts/Nunito-ExtraBold.ttf",
+      "family": "Nunito",
+      "bytes": 131624,
+      "missing_vn": 0,
+      "roles": "cb: Key Point sticker; cb: Point label + number; cb: outro lockup; cb_chaltteok: launch title; lage: CABBIT display; lcpe: pill; lpp: pill; lpp: series title",
+      "external_url": "https://fonts.google.com/specimen/Nunito",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Nunito-Regular.ttf",
+      "path": "fonts/Nunito-Regular.ttf",
+      "family": "Nunito",
+      "bytes": 131736,
+      "missing_vn": 0,
+      "roles": "lcpe: label on brush; lpp: label on brush",
+      "external_url": "https://fonts.google.com/specimen/Nunito",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Roboto-Bold.ttf",
+      "path": "fonts/Roboto-Bold.ttf",
+      "family": "Roboto",
+      "bytes": 163448,
+      "missing_vn": 0,
+      "roles": "lage: ticker; og_caramel_glaze: SHORT VER chip label",
+      "external_url": "https://fonts.google.com/specimen/Roboto",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Roboto-BoldCondensed.ttf",
+      "path": "fonts/Roboto-BoldCondensed.ttf",
+      "family": "Roboto",
+      "bytes": 161308,
+      "missing_vn": 0,
+      "roles": "lage: SKU label; lage: shade code under pencil; lages: SKU label; lb: SKU store label; ndm: SKU label; ndms: e-com lockup; ogs: before/after label; ogs: color match combo; ogs: display EN (hero); ogs: display stack (key visual 2); ogs: donut label; ogs: ghost number; ogs: look title; ogs: point headline; ogs: section label (glaze menu); ogs: shade number",
+      "external_url": "https://fonts.google.com/specimen/Roboto+Condensed",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Roboto-Condensed.ttf",
+      "path": "fonts/Roboto-Condensed.ttf",
+      "family": "Roboto",
+      "bytes": 158284,
+      "missing_vn": 0,
+      "roles": "lb: SKU store label; lb: tone dot number; ndms: e-com lockup; og_cafe_in: code dot number; ogs: before/after label; ogs: color match combo; ogs: shade list line; ogs: subtitle EN; ogs: vertical label",
+      "external_url": "https://fonts.google.com/specimen/Roboto+Condensed",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Roboto-Light.ttf",
+      "path": "fonts/Roboto-Light.ttf",
+      "family": "Roboto",
+      "bytes": 162636,
+      "missing_vn": 0,
+      "roles": "egc: subtitle",
+      "external_url": "https://fonts.google.com/specimen/Roboto",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Roboto-Medium.ttf",
+      "path": "fonts/Roboto-Medium.ttf",
+      "family": "Roboto",
+      "bytes": 160696,
+      "missing_vn": 0,
+      "roles": "egc: hashtag row; egc: line name; ogs: descriptor",
+      "external_url": "https://fonts.google.com/specimen/Roboto",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Roboto-Regular.ttf",
+      "path": "fonts/Roboto-Regular.ttf",
+      "family": "Roboto",
+      "bytes": 158604,
+      "missing_vn": 0,
+      "roles": "og: e-com shade name (Korea Swatch)",
+      "external_url": "https://fonts.google.com/specimen/Roboto",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "SFUBaskervilleBookItalic.TTF",
+      "path": "fonts/SFUBaskervilleBookItalic.TTF",
+      "family": "SFU BaskervilleBook",
+      "bytes": 114476,
+      "missing_vn": 0,
+      "roles": "ed_apricot: hero caption; ed_cool_nude: hero caption; ed_flower_market: hero caption; ed_hearting: Check Point script; ed_hearting: badge '24 s/s'; ed_mlbb: line title (mixed italic); ed_mlbb: section title (mixed italic); ed_mlbb: shade name on card; ed_watercolor: mood connector; gt: line title new; gt_global: shade name serif; gt_global: theme lettering; lb: lockup sub (italic); lvlt_black: Bes",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SFUBaskervilleBookMedium.TTF",
+      "path": "fonts/SFUBaskervilleBookMedium.TTF",
+      "family": "SFU BaskervilleBook",
+      "bytes": 115636,
+      "missing_vn": 0,
+      "roles": "ed_apricot: section header (number + name); ed_cool_nude: section header (number + name); ed_flower_market: section header (number + name); rtwep: shade header number; rtwep_nude: shade header number; rtwep_respect: shade header",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SFUBaskervilleBookMediumItalic.TTF",
+      "path": "fonts/SFUBaskervilleBookMediumItalic.TTF",
+      "family": "SFU BaskervilleBook",
+      "bytes": 114596,
+      "missing_vn": 0,
+      "roles": "ed_hearting: vertical decor words; og_nuts_syrup: section title EN (serif)",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SFUBaskervilleBookRegular.TTF",
+      "path": "fonts/SFUBaskervilleBookRegular.TTF",
+      "family": "SFU BaskervilleBook",
+      "bytes": 113700,
+      "missing_vn": 0,
+      "roles": "ed_apricot: chip pan name + descriptor; ed_apricot: hero caption; ed_choco: shade name on chip; ed_choco: shade name on tile (GT); ed_cool_nude: chip pan name + descriptor; ed_cool_nude: hero caption; ed_flower_market: chip pan name; ed_flower_market: hero caption; ed_hearting: dc section title (serif); ed_hearting: decor word 'Rosy'; ed_hearting: edition word 'Edition'; ed_hearting: family line;",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SVN-HC The Pretender.otf",
+      "path": "fonts/SVN-HC The Pretender.otf",
+      "family": "SVN-HC",
+      "bytes": 46172,
+      "missing_vn": 0,
+      "roles": "ecpb: BEST / TIP tag; ecpb: handwriting accent (EN only)",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SVN-Univers Bold.ttf",
+      "path": "fonts/SVN-Univers Bold.ttf",
+      "family": "SVN-Univers",
+      "bytes": 122960,
+      "missing_vn": 0,
+      "roles": "og_caramel_glaze: shade range number",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SVN-Univers Extended Black.ttf",
+      "path": "fonts/SVN-Univers Extended Black.ttf",
+      "family": "SVN-Univers",
+      "bytes": 98900,
+      "missing_vn": 0,
+      "roles": "bbia: display / số lớn; ed_taro: line title on photo; egcm: MINI badge text; emc: headline on dark; emc: point label; loe: photo overlay; ndbe: line title (big); ndbe: section title; ndm: Black or Brown; ndm: Power Brown title; ndm: section title; ndms: section title; og_cafe_in: material chip; ser_never_die: compare title; ser_never_die: tagline big",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SVN-Univers Extended Bold.ttf",
+      "path": "fonts/SVN-Univers Extended Bold.ttf",
+      "family": "SVN-Univers",
+      "bytes": 106548,
+      "missing_vn": 0,
+      "roles": "bbia: NEW emblem; bbia: eyebrow; bbia: hashtag; bbia: headline VN; bbia: line title (tên dòng EN); bbia: shade code + name; cb: hashtag pill text; cb: headline VN; cb: intro line (mixed); cb: key shade title; cb: notice title; cb: shade name (chart); cb: step / method pill; cb_chaltteok: intro line (banner); dc: EN claim (2 lines); dc: NEW tag; dc: line title (hero, 2 lines); dc: point headline VN",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SVN-Univers Extended Regular.ttf",
+      "path": "fonts/SVN-Univers Extended Regular.ttf",
+      "family": "SVN-Univers",
+      "bytes": 97728,
+      "missing_vn": 0,
+      "roles": "bbia: notice; bbia: shade description; bbia: slogan; bbia: spec; bbia: subtitle VN; cb: body VN; cb: intro line (mixed); cb: shade description (chart); cb: step / method pill; cb_chaltteok: intro line (banner); dc: point pill text; dc: smear label (code + name); dc_classy: edition name; dc_classy: shade label; ed_ai: AI tagline (edition); ed_ai: before / after pill; ed_ai: capsule label; ed_ai: co",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SVN-Univers Regular.ttf",
+      "path": "fonts/SVN-Univers Regular.ttf",
+      "family": "SVN-Univers",
+      "bytes": 110908,
+      "missing_vn": 0,
+      "roles": "bbia: caption / danh sách; dc: shade name (colour chart); ed_taro: EN sub; og: caption on photo (shade); og: caption small VN (Univers); og: shade label beside look; og_apple: banner product row; og_nuts_syrup: caption small VN",
+      "external_url": null,
+      "external_label": null
+    }
+  ]
+}

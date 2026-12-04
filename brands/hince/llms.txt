@@ -4,6 +4,7 @@
 > Live Brand Portal (Static HTML per dossier): https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/
 > Direct Search URL: https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/?q={query} (emits JSON to `<script id="kv-search-result">`)
 > Languages: VI (canonical for AI), EN & KO isolated in `https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/_i18n/{en,ko}/{unit_id}.json` (`?lang=en|ko`)
+> Verified Vietnamese Fonts Pack (33 files ZIP): https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/hince-Fonts-v4.zip · Manifest: `https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/fonts/fonts.json` · Drive mirror: https://drive.google.com/drive/folders/1rlJ6wZzeMDB_xtfU6KQYnsc8dOXSd9RH
 > Full Offline AI Kit (ZIP): https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/hince-KV-Guideline-Kit-v4.zip
 
 ## AI Agent Quick-Start Protocol

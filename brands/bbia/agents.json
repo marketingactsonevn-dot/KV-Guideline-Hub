@@ -18,7 +18,9 @@
   "start_here_md": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/START_HERE.md",
   "i18n_ui": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/_i18n/ui.json",
   "i18n_unit_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/_i18n/{lang}/{unit_id}.json",
-  "browser_api": "window.KVAgentAPI"
+  "browser_api": "window.KVAgentAPI",
+  "fonts_manifest": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/fonts/fonts.json",
+  "fonts_md": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/fonts/FONTS.md"
  },
  "design_workflow": [
   "1. Resolve target unit via `python3 find.py \"<brief>\" --json` (or `shade_lookup`/`alias_lookup` below, or site `?q=<brief>`).",
@@ -6863,5 +6865,7 @@
  ],
  "default_language": "vi",
  "canonical_ai_language": "vi",
- "lang_url_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/?lang={vi|en|ko}"
+ "lang_url_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/?lang={vi|en|ko}",
+ "fonts_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/BBIA-Fonts-v4.zip",
+ "drive_asset_brand_url": "https://drive.google.com/drive/folders/1rlJ6wZzeMDB_xtfU6KQYnsc8dOXSd9RH"
 }

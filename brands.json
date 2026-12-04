@@ -25,7 +25,11 @@
       "llms_full_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/llms-full.txt",
       "agents_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/agents.json",
       "index_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/index.json",
-      "release_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/hince-KV-Guideline-Kit-v4.zip"
+      "release_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/hince-KV-Guideline-Kit-v4.zip",
+      "fonts_count": 33,
+      "fonts_manifest": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/fonts/fonts.json",
+      "fonts_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/hince-Fonts-v4.zip",
+      "drive_asset_brand_url": "https://drive.google.com/drive/folders/1rlJ6wZzeMDB_xtfU6KQYnsc8dOXSd9RH"
     },
     {
       "slug": "bbia",
@@ -41,7 +45,11 @@
       "llms_full_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/llms-full.txt",
       "agents_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/agents.json",
       "index_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/index.json",
-      "release_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/BBIA-KV-Guideline-Kit-v4.zip"
+      "release_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/BBIA-KV-Guideline-Kit-v4.zip",
+      "fonts_count": 45,
+      "fonts_manifest": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/bbia/fonts/fonts.json",
+      "fonts_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/BBIA-Fonts-v4.zip",
+      "drive_asset_brand_url": "https://drive.google.com/drive/folders/1rlJ6wZzeMDB_xtfU6KQYnsc8dOXSd9RH"
     }
   ]
 }
