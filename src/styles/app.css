@@ -1397,6 +1397,12 @@ html[data-theme="dark"] .hub-brand-card.is-bbia .badge-accent { background: rgba
   font-size: 11px;
 }
 .sb-l, .sb-m, .sb-r { display: flex; align-items: center; gap: 10px; height: 100%; }
+/* studio-ds status bar contract: one line, the left group shrinks with an ellipsis (path last), hints/buttons never shrink */
+.statusbar { white-space: nowrap; }
+.sb-l { flex: 1 1 auto; min-width: 0; overflow: hidden; }
+.sb-m, .sb-r { flex: none; }
+.sb-l > * { flex: 0 4 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.sb-l > .sb-mode { flex: none; }
 .sb-mode {
   background: var(--accent);
   color: var(--ds-accent-on);
@@ -1407,7 +1413,7 @@ html[data-theme="dark"] .hub-brand-card.is-bbia .badge-accent { background: rgba
   align-items: center;
   letter-spacing: .06em;
 }
-.sb-path { color: var(--status-fg); font-weight: 600; }
+.sb-path { flex-shrink: 1; color: var(--status-fg); font-weight: 600; } /* shrink factors sum ≥ 1, or flex leaves overflow */
 .sb-dim { color: var(--status-muted); }
 .sb-m { color: var(--status-muted); gap: 14px; }
 .sb-m kbd {
@@ -1468,11 +1474,13 @@ html[data-theme="dark"] .hub-brand-card.is-bbia .badge-accent { background: rgba
 /* ==========================================================================
    RESPONSIVE (1320px MEDIUM DESKTOP, 1080px TABLET & 375px MOBILE — ZERO OVERFLOW)
    ========================================================================== */
-@media (max-width: 1320px) {
-  .tb-path { display: none; }
+
+@media (max-width: 1260px) {
+  .hide-lg { display: none !important; }
 }
 
 @media (max-width: 1080px) {
+  .tb-path { display: none; } /* like BCPP Knowledge: the path stays until the drawer takes over */
   .menu-btn { display: inline-flex; }
   .hide-md { display: none !important; }
   .sidebar { transform: translateX(-100%); transition: transform var(--ds-dur-med) var(--ds-ease); }

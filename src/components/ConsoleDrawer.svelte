@@ -372,7 +372,7 @@
     <span class="sb-dim hide-md">actsone.production v1.0</span>
   </div>
 
-  <div class="sb-m hide-md">
+  <div class="sb-m hide-lg">
     <span><kbd>⌘K</kbd> find</span>
     <span><kbd>`</kbd> console</span>
     <span><kbd>T</kbd> {studio.theme === 'dark' ? 'daylight' : 'midnight'}</span>
@@ -383,7 +383,7 @@
 
   <div class="sb-r">
     <button type="button" class="sb-btn" onclick={() => studio.toggleConsole()}>
-      &gt;_ console
+      &gt;_<span class="hide-sm">&nbsp;console</span>
     </button>
     <button type="button" class="sb-btn" onclick={() => studio.toggleTheme()} title="Toggle Daylight / Midnight Studio (T)">
       T · {studio.theme === 'dark' ? 'Midnight' : 'Daylight'}

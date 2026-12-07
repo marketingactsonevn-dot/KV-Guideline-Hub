@@ -256,16 +256,16 @@
   <!-- Right Console Controls — EXACT STUDIO.DS ORDER: links | Theme (☾/☀) → Lang (🌐 VI ▾) → Download (↓ kit.zip) -->
   <div class="tb-actions ds-tb-right">
     {#if activeBrand}
-      <a class="tb-link hide-md" class:is-active={pageKind === 'catalog'} href={`${bp}${activeBrand.slug}/catalog/${langSuffix}`}>
+      <a class="tb-link hide-lg" class:is-active={pageKind === 'catalog'} href={`${bp}${activeBrand.slug}/catalog/${langSuffix}`}>
         /catalog
       </a>
-      <a class="tb-link hide-md" class:is-active={pageKind === 'formats'} href={`${bp}${activeBrand.slug}/formats/${langSuffix}`}>
+      <a class="tb-link hide-lg" class:is-active={pageKind === 'formats'} href={`${bp}${activeBrand.slug}/formats/${langSuffix}`}>
         /formats
       </a>
-      <a class="tb-link hide-md" class:is-active={pageKind === 'ai-guide'} href={`${bp}${activeBrand.slug}/ai-guide/${langSuffix}`}>
+      <a class="tb-link hide-lg" class:is-active={pageKind === 'ai-guide'} href={`${bp}${activeBrand.slug}/ai-guide/${langSuffix}`}>
         /ai-api
       </a>
-      <span class="tb-sep hide-md" aria-hidden="true"></span>
+      <span class="tb-sep hide-lg" aria-hidden="true"></span>
     {/if}
 
     <!-- Daylight Paper <-> Midnight Darkroom Toggle (syncs actsone_studio_theme across all apps) -->
