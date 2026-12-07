@@ -4,7 +4,6 @@
   import { findUnit } from '../lib/find';
   import { i18n, studio } from '../lib/lang.svelte';
   import type { BrandIndex, BrandSlug, SearchResult, UIDict } from '../lib/types';
-  import { getStudioApps, type StudioAppEntry } from '../vendor/studio-ds/shell.js';
   import ConsoleDrawer from './ConsoleDrawer.svelte';
   import Lightbox from './Lightbox.svelte';
   import Toast from './Toast.svelte';
@@ -21,20 +20,15 @@
 
   i18n.init({ brand: 'hince', unitId: null, basePath, uiDict });
 
-  let clientReady = $state(false);
+  let menuOpen = $state(false);
   onMount(() => {
     studio.initTheme();
-    clientReady = true;
   });
 
   const bp = $derived(basePath.replace(/\/?$/, '/'));
   const langSuffix = $derived(i18n.lang === 'vi' ? '' : `?lang=${i18n.lang}`);
-  const envHubUrl = ((import.meta.env.PUBLIC_STUDIO_HUB_URL as string | undefined) || '').trim();
-
-  const suiteApps = $derived.by((): StudioAppEntry[] => {
-    void clientReady;
-    return getStudioApps({ activeId: 'kv', homeUrl: `${bp}${langSuffix}`, hubUrl: envHubUrl });
-  });
+  // Drawer rows per brand, labelled like the top bar routes.
+  const drawerPages = $derived([['', i18n.t('toc_brand_master')], ['catalog/', '/catalog'], ['formats/', '/formats'], ['ai-guide/', '/ai-api']]);
 
   let liveQ = $state('');
 
@@ -95,35 +89,27 @@
     const url = typeof location !== 'undefined' ? `${location.origin}${bp}brands.json` : '/brands.json';
     i18n.copy(`curl -s ${url}`, 'Copied curl /brands.json');
   }
-
-  function onSuiteClick(e: MouseEvent, app: StudioAppEntry) {
-    if (app.planned) {
-      e.preventDefault();
-      i18n.showToast(`${app.name} — planned`);
-    }
-  }
 </script>
 
-<TopBar brandSlug="hub" pageKind="hub" activeId="archive" {basePath} {allIndexes} />
+<TopBar brandSlug="hub" pageKind="hub" activeId="archive" {basePath} {allIndexes} onToggleMenu={() => { menuOpen = !menuOpen; }} />
 
-<!-- Mobile Studio Suite Strip for Hub Landing (visible <= 720px) -->
-<div class="hub-mobile-suite">
-  <nav class="ds-app-switch" aria-label="Switch studio application">
-    {#each suiteApps as app (app.id)}
-      <a
-        class="ds-app-btn"
-        class:is-active={app.id === 'kv'}
-        href={app.url}
-        data-app-id={app.id}
-        data-planned={app.planned ? 'true' : undefined}
-        aria-current={app.id === 'kv' ? 'page' : undefined}
-        onclick={(e) => onSuiteClick(e, app)}
-      >
-        {app.label}
-      </a>
+<!-- Phone/tablet drawer (≤1080px), opened by ☰ like every suite app; the landing has no sidebar on desktop. -->
+<!-- svelte-ignore a11y_click_events_have_key_events a11y_no_static_element_interactions -->
+<div class="sb-backdrop kv-drawer" class:is-open={menuOpen} onclick={() => { menuOpen = false; }}></div>
+<aside class="sidebar kv-drawer" class:is-open={menuOpen} aria-label="Directory tree">
+  <div class="sb-head">
+    <span>TREE // <strong>KV.ARCHIVE</strong></span>
+    <span>[{BRAND_LIST.length * drawerPages.length}]</span>
+  </div>
+  <nav class="sb-scroll">
+    {#each BRAND_LIST as b, bi (b.slug)}
+      <div class="sb-sec">0{bi} // {b.name}</div>
+      {#each drawerPages as [rel, label] (rel)}
+        <a class="sb-item" href={`${bp}${b.slug}/${rel}${langSuffix}`}><span class="sb-item-name">{label}</span></a>
+      {/each}
     {/each}
   </nav>
-</div>
+</aside>
 
 <main class="hub-main">
   <!-- Asymmetric Studio Console Masthead -->

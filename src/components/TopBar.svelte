@@ -5,6 +5,7 @@
   import { i18n, LANG_SHORT, studio } from '../lib/lang.svelte';
   import type { BrandIndex, BrandSlug, LangCode, SearchResult } from '../lib/types';
   import { getStudioApps, type StudioAppEntry } from '../vendor/studio-ds/shell.js';
+  import BrandSwitch from './BrandSwitch.svelte';
 
   interface Props {
     brandSlug: BrandSlug | 'hub';
@@ -55,13 +56,6 @@
     void cmdScope;
     cmdSel = 0;
   });
-
-  function brandSwitchHref(target: BrandSlug): string {
-    if (pageKind === 'catalog') return `${bp}${target}/catalog/${langSuffix}`;
-    if (pageKind === 'formats') return `${bp}${target}/formats/${langSuffix}`;
-    if (pageKind === 'ai-guide') return `${bp}${target}/ai-guide/${langSuffix}`;
-    return `${bp}${target}/${langSuffix}`;
-  }
 
   function unitUrl(slug: BrandSlug, id: string): string {
     return id === 'brand' ? `${bp}${slug}/${langSuffix}` : `${bp}${slug}/${id}/${langSuffix}`;
@@ -214,7 +208,7 @@
 
 <header class="topbar ds-topbar">
   <div class="tb-left ds-tb-left">
-    {#if brandSlug !== 'hub' && onToggleMenu}
+    {#if onToggleMenu}
       <button type="button" class="menu-btn" aria-label={i18n.t('menu_open')} onclick={onToggleMenu}>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
@@ -223,7 +217,7 @@
     {/if}
 
     <!-- Unified STUDIO.DS 5-App Suite Switcher (matches BCPP Knowledge & Brand Image Studio) -->
-    <nav class="ds-app-switch hide-sm" data-studio-switcher="kv" aria-label="Switch studio application">
+    <nav class="ds-app-switch" data-studio-switcher="kv" aria-label="Switch studio application">
       {#each suiteApps as app (app.id)}
         <a
           class="ds-app-btn"
@@ -241,28 +235,7 @@
       {/each}
     </nav>
 
-    <!-- Official Brand Logo Switcher Toggle (hince | BBIA) -->
-    <nav class="brand-switch" aria-label="Switch brand">
-      {#each BRAND_LIST as b (b.slug)}
-        {@const isAct = brandSlug === b.slug}
-        <a
-          class="bs-brand"
-          class:bs-hince={b.slug === 'hince'}
-          class:bs-bbia={b.slug === 'bbia'}
-          class:is-active={isAct}
-          href={brandSwitchHref(b.slug)}
-          data-brand-switch={b.slug}
-          aria-label={`Switch to ${b.name}`}
-          aria-current={isAct ? 'page' : undefined}
-          title={b.name}
-        >
-          <img
-            src={dataUrl(b.slug, (isAct || studio.theme === 'dark') ? b.logoWhiteSvg : b.logoSvg)}
-            alt={b.name}
-          />
-        </a>
-      {/each}
-    </nav>
+    <BrandSwitch {brandSlug} {pageKind} {basePath} class="ds-hide-xs" />
 
     <!-- Live Terminal Path Indicator (matches $ ~/bcpp/... & $ ~/studio/...) -->
     <div class="tb-path" title={termPath}>
@@ -318,7 +291,7 @@
         aria-label={i18n.t('lang_aria')}
         onclick={() => { langOpen = !langOpen; }}
       >
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <svg class="ds-hide-xs" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <circle cx="12" cy="12" r="9.5" />
           <path d="M2.5 12h19M12 2.5c2.7 2.8 4 6.1 4 9.5s-1.3 6.7-4 9.5c-2.7-2.8-4-6.1-4-9.5s1.3-6.7 4-9.5Z" />
         </svg>

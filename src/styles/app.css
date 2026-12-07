@@ -385,10 +385,8 @@ html[data-theme="dark"] .brand-switch a.bs-bbia.is-active {
 }
 .tb-dl:hover { background: var(--ds-action-hover); }
 
-.sb-suite-mobile,
-.hub-mobile-suite {
-  display: none;
-}
+.sb-brand-mobile { display: none; }
+@media (min-width: 1081px) { .sidebar.kv-drawer, .sb-backdrop.kv-drawer { display: none; } }
 
 /* ==========================================================================
    SHELL LAYOUT (SIDEBAR TREE + STUDIO CONSOLE WORKSPACE)
@@ -1501,27 +1499,27 @@ html[data-theme="dark"] .hub-brand-card.is-bbia .badge-accent { background: rgba
   .brand-switch a.bs-hince img { height: 13.5px; }
   .brand-switch a.bs-bbia img { height: 10.5px; }
   .lang-trigger { padding: 0 7px; }
-  .sb-suite-mobile {
-    display: flex;
-    justify-content: center;
-    padding: 8px 10px;
-    border-bottom: 1px solid var(--rule);
-    background: var(--paper-soft);
-  }
-  .sb-suite-mobile .ds-app-switch { width: 100%; justify-content: space-between; }
-  .sb-suite-mobile .ds-app-btn { flex: 1; padding: 0 4px; font-size: 10.5px; }
-  .hub-mobile-suite {
-    display: flex;
-    justify-content: center;
-    padding: calc(var(--top-h) + 10px) 10px 0;
-  }
-  .hub-mobile-suite .ds-app-switch { width: 100%; max-width: 420px; justify-content: space-between; }
-  .hub-mobile-suite .ds-app-btn { flex: 1; padding: 0 6px; font-size: 10.5px; }
-  .hub-main { padding: 10px 10px 56px; }
+  .ds-app-btn { padding: 0 7px; font-size: 10.5px; }
+  .hub-main { padding: calc(var(--top-h) + 10px) 10px 56px; }
   .hub-prompt-box { padding: 8px 10px; gap: 6px; font-size: 11.5px; }
   .hub-prompt-input { min-width: 0; font-size: 12px; }
   .let-stages { grid-template-columns: 1fr; }
   .let-stage.light { border-right: none; border-bottom: 1px solid var(--rule); }
   .hub-mast-left, .hub-mast-right { padding: 18px 16px; }
   .bbia-tab { right: 12px; padding: 5px 12px; }
+}
+
+/* Phone bar = BCPP Knowledge bar (studio-ds ≤480px): ☰ · switcher · >_ · theme · language; the brand switch moves into the drawer. */
+@media (max-width: 480px) {
+  .topbar { gap: 4px; padding: 0 6px; }
+  .tb-left, .tb-actions { gap: 4px; }
+  .ds-hide-xs { display: none !important; }
+  .ds-app-switch { height: auto; padding: 2px; gap: 1px; }
+  .ds-app-btn { padding: 0 5px; font-size: 10px; height: 26px; }
+  .menu-btn, .theme-btn, .tb-search-btn { width: 30px; height: 30px; }
+  .tb-search { min-width: 30px; max-width: 30px; }
+  .lang-trigger { height: 30px; padding: 0 6px; font-size: 10.5px; gap: 3px; }
+  .sb-brand-mobile { display: flex; padding: 8px 10px; border-bottom: 1px solid var(--rule); background: var(--paper-soft); }
+  .sb-brand-mobile .brand-switch { flex: 1; }
+  .sb-brand-mobile .bs-brand { flex: 1; justify-content: center; }
 }

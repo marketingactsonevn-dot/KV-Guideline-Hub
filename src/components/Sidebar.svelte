@@ -1,35 +1,26 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
   import { BRANDS, catGroupKey, cleanName } from '../lib/brands';
   import { i18n } from '../lib/lang.svelte';
   import type { BrandIndex, BrandSlug, IndexUnit } from '../lib/types';
-  import { getStudioApps, type StudioAppEntry } from '../vendor/studio-ds/shell.js';
+  import BrandSwitch from './BrandSwitch.svelte';
 
   interface Props {
     brandSlug: BrandSlug;
     idx: BrandIndex;
     activeId: string;
+    pageKind: string;
     basePath: string;
     open: boolean;
     onClose: () => void;
   }
 
-  let { brandSlug, idx, activeId, basePath, open, onClose }: Props = $props();
+  let { brandSlug, idx, activeId, pageKind, basePath, open, onClose }: Props = $props();
 
   const bp = $derived(basePath.replace(/\/?$/, '/'));
   const brand = $derived(BRANDS[brandSlug]);
   const langSuffix = $derived(i18n.lang === 'vi' ? '' : `?lang=${i18n.lang}`);
-  const envHubUrl = ((import.meta.env.PUBLIC_STUDIO_HUB_URL as string | undefined) || '').trim();
   const lines = $derived(idx.units.filter(u => u.kind === 'line'));
   const cols = $derived(idx.units.filter(u => u.kind === 'collection'));
-
-  let clientReady = $state(false);
-  onMount(() => { clientReady = true; });
-
-  const suiteApps = $derived.by((): StudioAppEntry[] => {
-    void clientReady;
-    return getStudioApps({ activeId: 'kv', homeUrl: `${bp}${langSuffix}`, hubUrl: envHubUrl });
-  });
 
   const catOrder = ['cat_lip', 'cat_eye', 'cat_cheek', 'cat_base', 'cat_other'] as const;
   const groupedLines = $derived.by(() => {
@@ -52,15 +43,6 @@
   function iconHref(unitId: string): string {
     return `${bp}icons/${brandSlug}/${unitId}.webp`;
   }
-
-  function onSuiteClick(e: MouseEvent, app: StudioAppEntry) {
-    if (app.planned) {
-      e.preventDefault();
-      i18n.showToast(`${app.name} — planned`);
-    } else {
-      onClose();
-    }
-  }
 </script>
 
 <!-- svelte-ignore a11y_click_events_have_key_events a11y_no_static_element_interactions -->
@@ -72,23 +54,9 @@
     <span>[{idx.units.length + 1}]</span>
   </div>
 
-  <!-- Mobile Studio Suite Strip (visible <= 720px when topbar switcher collapses) -->
-  <div class="sb-suite-mobile">
-    <nav class="ds-app-switch" aria-label="Switch studio application">
-      {#each suiteApps as app (app.id)}
-        <a
-          class="ds-app-btn"
-          class:is-active={app.id === 'kv'}
-          href={app.url}
-          data-app-id={app.id}
-          data-planned={app.planned ? 'true' : undefined}
-          aria-current={app.id === 'kv' ? 'page' : undefined}
-          onclick={(e) => onSuiteClick(e, app)}
-        >
-          {app.label}
-        </a>
-      {/each}
-    </nav>
+  <!-- Phones (≤480px): the bar hides the brand switch, so it opens the drawer -->
+  <div class="sb-brand-mobile">
+    <BrandSwitch {brandSlug} {pageKind} {basePath} />
   </div>
 
   <nav class="sb-scroll">

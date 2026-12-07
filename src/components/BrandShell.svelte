@@ -144,6 +144,7 @@
     {brandSlug}
     {idx}
     {activeId}
+    {pageKind}
     {basePath}
     open={mobileMenuOpen}
     onClose={() => { mobileMenuOpen = false; }}
