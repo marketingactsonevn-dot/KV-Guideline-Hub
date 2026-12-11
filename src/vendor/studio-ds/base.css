@@ -1,0 +1,92 @@
+/* actsone.production v1.0 — Layer 3: Base Reset, Drafting Surface & Accessibility Floor */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: clip;
+  color: var(--ds-ink);
+  background-color: var(--ds-desk);
+  background-image: radial-gradient(var(--ds-grid-dot) 1px, transparent 1px);
+  background-size: var(--ds-grid-size) var(--ds-grid-size);
+  font-family: var(--ds-font-body);
+  font-size: var(--ds-text-md);
+  line-height: var(--ds-leading-body);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+img, svg {
+  max-width: 100%;
+  display: block;
+}
+
+/* Instant high-contrast keyboard focus ring on every interactive control */
+:focus-visible {
+  outline: 2px solid var(--ds-focus);
+  outline-offset: 2px;
+}
+
+/* Lining figures for serif display headings (essential for Constantia / Newsreader) */
+[data-skin="hince"] h1,
+[data-skin="hince"] h2,
+[data-skin="bcpp"] h1,
+[data-skin="bcpp"] h2 {
+  font-variant-numeric: lining-nums;
+}
+
+/* Inline code & preformatted terminal blocks */
+code {
+  font-family: var(--ds-font-mono);
+  font-size: 0.86em;
+  padding: 1px 5px;
+  border-radius: var(--ds-radius-xs);
+  background: var(--ds-paper-tint);
+  color: var(--ds-ink);
+}
+
+pre {
+  margin: 0;
+  font-family: var(--ds-font-mono);
+  font-size: 12px;
+  line-height: 1.55;
+  overflow: auto;
+}
+
+/* Subtle blinking terminal cursor (auto-disabled under reduced motion) */
+@keyframes ds-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.ds-cursor {
+  display: inline-block;
+  width: 8px;
+  height: 0.9em;
+  margin-left: 5px;
+  vertical-align: -0.08em;
+  background: var(--ds-accent);
+  animation: ds-blink 1.05s steps(1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ds-cursor { animation: none; opacity: 1; }
+}
