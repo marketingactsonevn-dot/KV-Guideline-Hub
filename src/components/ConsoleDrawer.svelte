@@ -151,7 +151,7 @@
       const resolvedId = aliasMap[target] || target;
       const hit = apps.find(a => a.id === resolvedId || a.label === target);
       if (!hit) {
-        pushLog({ cmd: raw, lines: ['Usage: app hub | app kv | app bcpp | app studio | app sop'] });
+        pushLog({ cmd: raw, lines: [`Usage: ${apps.map(a => `app ${a.id === 'hub' ? 'hub' : a.label}`).join(' | ')}`] });
         return;
       }
       if (hit.planned) {

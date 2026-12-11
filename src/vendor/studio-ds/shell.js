@@ -18,19 +18,86 @@ export const DEFAULT_APPS = [
   { id: 'bcpp-handbook', label: 'bcpp', name: 'BCPP Knowledge', skin: 'bcpp', url: 'https://marketingactsonevn-dot.github.io/BCPP-Knowledge/', status: 'live' },
   { id: 'bcpp-studio', label: 'studio', name: 'Brand Image Studio', skin: 'bcpp', url: 'https://marketingactsonevn-dot.github.io/bcpp-brand-day/', status: 'live' },
   { id: 'sop', label: 'sop', name: 'Team SOP', skin: 'neutral', url: 'https://marketingactsonevn-dot.github.io/sop/', status: 'live' },
+  { id: '3d', label: '3d', name: '3D Library', skin: 'neutral', url: 'https://marketingactsonevn-dot.github.io/3d-library/', status: 'live' },
 ];
+
+/**
+ * Live app list: every app reads the Hub's registry when it opens, so a new app shows in every
+ * switcher after a Hub deploy only. Cached per origin so the next page renders the full list at once.
+ */
+export const STUDIO_APPS_KEY = 'actsone_studio_apps';
+export const STUDIO_REGISTRY_PATH = '/studio-registry.json';
+const PAGES_ORIGIN = 'https://marketingactsonevn-dot.github.io';
+let registryApps = null;
+let registryLoad = null;
+
+function cachedApps() {
+  try {
+    const list = JSON.parse(localStorage.getItem(STUDIO_APPS_KEY) || 'null');
+    return Array.isArray(list) && list.length ? list : null;
+  } catch {
+    return null;
+  }
+}
+
+function appsFromRegistry(json) {
+  const apps = (Array.isArray(json?.apps) ? json.apps : [])
+    .filter((a) => a && typeof a.id === 'string' && typeof a.url === 'string')
+    .map((a) => {
+      const known = DEFAULT_APPS.find((d) => d.id === a.id);
+      let url = a.url;
+      try {
+        // This origin served the registry, so the whole suite lives here (GitHub Pages or the team server): stay on it.
+        const u = new URL(a.url, location.href);
+        if (u.origin === PAGES_ORIGIN || u.origin === location.origin) url = u.pathname + u.search + u.hash;
+      } catch {}
+      return { id: a.id, label: a.short || known?.label || a.id, name: known?.name || a.name || a.id, skin: known?.skin || 'neutral', url, status: 'live' };
+    });
+  return apps.length ? apps : null;
+}
+
+/** Fetch the Hub registry once per page; resolves to the app list, or null where there is no Hub (local dev). */
+export function loadStudioApps() {
+  if (typeof window === 'undefined' || typeof fetch === 'undefined') return Promise.resolve(null);
+  registryLoad ??= fetch(STUDIO_REGISTRY_PATH, { cache: 'no-cache' })
+    .then((r) => (r.ok && /json/.test(r.headers.get('content-type') || '') ? r.json() : null))
+    .then((json) => {
+      const apps = json && appsFromRegistry(json);
+      if (!apps) return null;
+      registryApps = apps;
+      try {
+        localStorage.setItem(STUDIO_APPS_KEY, JSON.stringify(apps));
+      } catch {}
+      window.dispatchEvent(new CustomEvent('studio:apps', { detail: { apps } }));
+      return apps;
+    })
+    .catch(() => null);
+  return registryLoad;
+}
+
+/** Call back when the live app list arrives (re-render the switcher); returns an unsubscribe function. */
+export function onStudioApps(callback) {
+  if (typeof window === 'undefined') return () => {};
+  const handle = () => callback(getStudioApps());
+  window.addEventListener('studio:apps', handle);
+  loadStudioApps();
+  return () => window.removeEventListener('studio:apps', handle);
+}
 
 /**
  * Resolve studio suite apps with optional runtime/build overrides so the same
  * switcher works locally, on standalone GitHub Pages, or behind a central Studio Hub.
- * Override priority: explicit overrides > window.__STUDIO_HUB_CONFIG__.urls > localStorage actsone_studio_hub_urls > DEFAULT_APPS.
+ * Base list: Hub registry (live or cached) > DEFAULT_APPS.
+ * Override priority: explicit overrides > window.__STUDIO_HUB_CONFIG__.urls > localStorage actsone_studio_hub_urls > base list.
  */
 export function getStudioApps(options = {}) {
   const { activeId = '', homeUrl = '', hubUrl = '', urlOverrides = null } = options || {};
   let storedMap = null;
   let globalMap = null;
+  let base = DEFAULT_APPS;
 
   if (typeof window !== 'undefined') {
+    base = registryApps || cachedApps() || DEFAULT_APPS;
     try {
       const cfg = window.__STUDIO_HUB_CONFIG__;
       if (cfg && typeof cfg === 'object') {
@@ -46,7 +113,7 @@ export function getStudioApps(options = {}) {
     } catch {}
   }
 
-  return DEFAULT_APPS.map((app) => {
+  return base.map((app) => {
     let url = app.url;
     if (storedMap && typeof storedMap[app.id] === 'string' && storedMap[app.id]) url = storedMap[app.id];
     if (globalMap && typeof globalMap[app.id] === 'string' && globalMap[app.id]) url = globalMap[app.id];
@@ -171,6 +238,10 @@ if (typeof window !== 'undefined' && typeof customElements !== 'undefined' && !c
   class StudioAppSwitcher extends HTMLElement {
     connectedCallback() {
       this.render();
+      this.off = onStudioApps(() => this.render());
+    }
+    disconnectedCallback() {
+      this.off?.();
     }
     static get observedAttributes() {
       return ['active', 'home-url', 'hub-url'];

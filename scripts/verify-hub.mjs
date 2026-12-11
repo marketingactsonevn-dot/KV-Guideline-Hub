@@ -522,7 +522,7 @@ const dsShell = await cdp.eval(`(() => {
 })()`);
 check(dsShell.skin === 'neutral', `Hub landing uses STUDIO.DS neutral skin (skin=${dsShell.skin})`);
 check(dsShell.topbarH === 56 && dsShell.statusbarH === 28, `STUDIO.DS shell geometry exact: topbar=${dsShell.topbarH}px (56), statusbar=${dsShell.statusbarH}px (28)`);
-check(dsShell.apps.join('|') === '~/|kv|bcpp|studio|sop' && dsShell.activeApp === 'kv', `Unified 5-app Switcher synced (${dsShell.apps.join(' | ')}, active=${dsShell.activeApp})`);
+check(dsShell.apps.join('|') === '~/|kv|bcpp|studio|sop|3d' && dsShell.activeApp === 'kv', `Unified 6-app Switcher synced (${dsShell.apps.join(' | ')}, active=${dsShell.activeApp})`);
 
 await cdp.eval(`document.getElementById('theme-toggle').click()`);
 await new Promise(r => setTimeout(r, 250));

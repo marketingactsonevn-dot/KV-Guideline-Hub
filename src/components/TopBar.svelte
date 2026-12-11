@@ -4,7 +4,7 @@
   import { findUnit } from '../lib/find';
   import { i18n, LANG_SHORT, studio } from '../lib/lang.svelte';
   import type { BrandIndex, BrandSlug, LangCode, SearchResult } from '../lib/types';
-  import { getStudioApps, type StudioAppEntry } from '../vendor/studio-ds/shell.js';
+  import { getStudioApps, onStudioApps, type StudioAppEntry } from '../vendor/studio-ds/shell.js';
   import BrandSwitch from './BrandSwitch.svelte';
 
   interface Props {
@@ -24,6 +24,7 @@
   const envHubUrl = ((import.meta.env.PUBLIC_STUDIO_HUB_URL as string | undefined) || '').trim();
 
   let clientReady = $state(false);
+  let appsRev = $state(0); // bumps when the Hub registry (live app list) arrives
   let langOpen = $state(false);
   let cmdOpen = $state(false);
   let cmdQuery = $state('');
@@ -34,10 +35,12 @@
 
   onMount(() => {
     clientReady = true;
+    return onStudioApps(() => appsRev++);
   });
 
   const suiteApps = $derived.by((): StudioAppEntry[] => {
     void clientReady;
+    void appsRev;
     return getStudioApps({
       activeId: 'kv',
       homeUrl: `${bp}${langSuffix}`,

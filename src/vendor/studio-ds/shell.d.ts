@@ -17,6 +17,10 @@ export interface StudioAppEntry {
 }
 
 export const DEFAULT_APPS: StudioAppEntry[];
+export const STUDIO_APPS_KEY: 'actsone_studio_apps';
+export const STUDIO_REGISTRY_PATH: '/studio-registry.json';
+export function loadStudioApps(): Promise<StudioAppEntry[] | null>;
+export function onStudioApps(callback: (apps: StudioAppEntry[]) => void): () => void;
 
 export function getStudioApps(options?: {
   activeId?: string;

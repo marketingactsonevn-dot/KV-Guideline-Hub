@@ -75,6 +75,18 @@
       "status": "live-framework",
       "url": "https://marketingactsonevn-dot.github.io/sop/",
       "visibility": "public"
+    },
+    {
+      "id": "3d",
+      "short": "3d",
+      "name": "3D.LIBRARY",
+      "role": "BBIA & hince product 3D library: interactive viewer, .blend / GLB downloads, usage guide and agent skill for 3D stills & motion",
+      "skin": "neutral",
+      "stack": "Astro 7 + Svelte 5 + three.js + actsone.production v1.0",
+      "status": "live",
+      "url": "https://marketingactsonevn-dot.github.io/3d-library/",
+      "ai_entrypoint": "https://marketingactsonevn-dot.github.io/3d-library/library/catalog.json",
+      "visibility": "public"
     }
   ]
 }
