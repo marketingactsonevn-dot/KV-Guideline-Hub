@@ -12,6 +12,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const BASE = process.env.VERIFY_URL || 'http://127.0.0.1:4321';
+// '' at root, '/KV-Guideline-Hub' when VERIFY_URL points at the Pages sub-path build
+const BASE_PATH = new URL(BASE).pathname.replace(/\/$/, '');
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const TASK_DIR = '/Users/nguyenle/Documents/BCPP/01_TASKS/planning/2026-11-25_Design guideline hince BBIA';
 const QA_DIR = process.env.QA_DIR || path.resolve(process.cwd(), '.qa');
@@ -277,11 +279,11 @@ const switchedHref = await cdp.eval(`(() => {
   const a = document.querySelector('[data-brand-switch="bbia"]');
   return a ? a.getAttribute('href') : '';
 })()`);
-check(switchedHref === '/bbia/formats/', `Brand Switcher from /hince/formats/ targets ${switchedHref}`);
+check(switchedHref === `${BASE_PATH}/bbia/formats/`, `Brand Switcher from /hince/formats/ targets ${switchedHref}`);
 await cdp.eval(`document.querySelector('[data-brand-switch="bbia"]').click()`);
 await new Promise(r => setTimeout(r, 450));
 const afterSwitch = await cdp.eval(`({ path: location.pathname, brand: document.documentElement.dataset.brand })`);
-check(afterSwitch.path === '/bbia/formats/' && afterSwitch.brand === 'bbia', `Brand Switcher real-click landed on ${afterSwitch.path} [data-brand=${afterSwitch.brand}]`);
+check(afterSwitch.path === `${BASE_PATH}/bbia/formats/` && afterSwitch.brand === 'bbia', `Brand Switcher real-click landed on ${afterSwitch.path} [data-brand=${afterSwitch.brand}]`);
 
 // 4b. Language Switcher real-click (VI -> EN -> KR -> VI) on /hince/vbo/
 await goto('/hince/vbo/', 250);
@@ -317,7 +319,7 @@ const qState = await cdp.eval(`({
   hasScript: !!document.getElementById('kv-search-result'),
   hitShades: document.querySelectorAll('.shade-chip.is-hit').length
 })`);
-check(qState.path.startsWith('/bbia/og') && qState.hasScript && qState.hitShades > 0, `?q= auto-redirected to ${qState.path} (kv-search-result=${qState.hasScript}, is-hit=${qState.hitShades})`);
+check(qState.path.startsWith(`${BASE_PATH}/bbia/og`) && qState.hasScript && qState.hitShades > 0, `?q= auto-redirected to ${qState.path} (kv-search-result=${qState.hasScript}, is-hit=${qState.hitShades})`);
 
 // 4d. 42/42 Search Parity vs kit4/find.py + Hangul
 const PARITY_QUERIES = {
@@ -460,7 +462,7 @@ let briefTotal = 0;
 for (const slug of ['hince', 'bbia']) {
   await goto(`/${slug}/`, 200);
   const res = await cdp.eval(`(async () => {
-    const idx = await fetch('/brands/${slug}/index.json').then(r => r.json());
+    const idx = await fetch('${BASE_PATH}/brands/${slug}/index.json').then(r => r.json());
     const ids = ['brand', ...idx.units.map(u => u.id)];
     let ok = 0, total = 0;
     for (const id of ids) {

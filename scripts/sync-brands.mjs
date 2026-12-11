@@ -277,6 +277,18 @@ function syncBrand(b) {
   };
 }
 
+// shortcut: the BCPP kit4 source folder is gone since 11/12/2026. The committed public/ snapshot (already at the
+// Pages base, plus hand-added font fields this script does not write) is then the source: keep it untouched.
+// Restore a kit source (e.g. the v4 release ZIPs) before changing kit content.
+const missingKits = BRAND_DEFS.filter(b => !fs.existsSync(path.join(KIT4, b.kitDir)));
+if (missingKits.length) {
+  const snapshotOk = fs.existsSync(path.join(PUBLIC_DIR, 'brands.json')) &&
+    missingKits.every(b => fs.existsSync(path.join(BRANDS_OUT, b.slug, 'agents.json')));
+  if (!snapshotOk) throw new Error(`Missing kit directory and no public snapshot: ${KIT4}`);
+  console.warn(`[SYNC] kit source missing (${missingKits.map(b => b.slug).join(', ')}): keeping the committed public/ snapshot unchanged.`);
+  process.exit(0);
+}
+
 fs.mkdirSync(BRANDS_OUT, { recursive: true });
 const brandSummaries = BRAND_DEFS.map(syncBrand);
 
