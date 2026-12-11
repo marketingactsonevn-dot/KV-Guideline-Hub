@@ -119,7 +119,7 @@ pre { margin: 0; font-family: var(--mono); font-size: 12px; line-height: 1.55; o
 
 /* ==========================================================================
    TOP STUDIO CONSOLE BAR (56px) + UNIFIED 5-APP SWITCHER + OFFICIAL LOGO TOGGLE
-   Exact STUDIO.DS v1.0 contract shared with BCPP Knowledge & Brand Image Studio
+   Exact STUDIO.DS v1.0 contract shared with Actsone Production Handbook & Brand Image Studio
    ========================================================================== */
 .topbar {
   position: fixed;
@@ -1480,7 +1480,7 @@ html[data-theme="dark"] .hub-brand-card.is-bbia .badge-accent { background: rgba
 }
 
 @media (max-width: 1080px) {
-  .tb-path { display: none; } /* like BCPP Knowledge: the path stays until the drawer takes over */
+  .tb-path { display: none; } /* like Actsone Production Handbook: the path stays until the drawer takes over */
   .menu-btn { display: inline-flex; }
   .hide-md { display: none !important; }
   .sidebar { transform: translateX(-100%); transition: transform var(--ds-dur-med) var(--ds-ease); }
@@ -1517,7 +1517,7 @@ html[data-theme="dark"] .hub-brand-card.is-bbia .badge-accent { background: rgba
   .bbia-tab { right: 12px; padding: 5px 12px; }
 }
 
-/* Phone bar = BCPP Knowledge bar (studio-ds ≤480px): ☰ · switcher · >_ · theme · language; the brand switch moves into the drawer. */
+/* Phone bar = Actsone Production Handbook bar (studio-ds ≤480px): ☰ · switcher · >_ · theme · language; the brand switch moves into the drawer. */
 @media (max-width: 480px) {
   .topbar { gap: 4px; padding: 0 6px; }
   .tb-left, .tb-actions { gap: 4px; }

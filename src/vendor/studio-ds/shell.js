@@ -5,7 +5,7 @@
  *
  * Synchronizes Daylight/Midnight theme and VI/EN/KR language across all apps
  * hosted on the same origin via shared localStorage keys, and exposes a unified
- * multi-app registry ready to connect into the central Studio Hub launcher.
+ * multi-app registry ready to connect into the central Production Hub launcher.
  */
 
 export const STUDIO_THEME_KEY = 'actsone_studio_theme';
@@ -13,9 +13,9 @@ export const STUDIO_LANG_KEY = 'actsone_studio_lang';
 export const STUDIO_URLS_KEY = 'actsone_studio_hub_urls';
 
 export const DEFAULT_APPS = [
-  { id: 'hub', label: '~/', name: 'Studio Hub', skin: 'neutral', url: '/', status: 'live' },
+  { id: 'hub', label: '~/', name: 'Production Hub', skin: 'neutral', url: '/', status: 'live' },
   { id: 'kv', label: 'kv', name: 'KV Archive', skin: 'hince', url: 'https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/', status: 'live' },
-  { id: 'bcpp-handbook', label: 'bcpp', name: 'BCPP Knowledge', skin: 'bcpp', url: 'https://marketingactsonevn-dot.github.io/BCPP-Knowledge/', status: 'live' },
+  { id: 'bcpp-handbook', label: 'handbook', name: 'Actsone Production Handbook', skin: 'bcpp', url: 'https://marketingactsonevn-dot.github.io/actsone-production-handbook/', status: 'live' },
   { id: 'bcpp-studio', label: 'studio', name: 'Brand Image Studio', skin: 'bcpp', url: 'https://marketingactsonevn-dot.github.io/bcpp-brand-day/', status: 'live' },
   { id: 'sop', label: 'sop', name: 'Team SOP', skin: 'neutral', url: 'https://marketingactsonevn-dot.github.io/sop/', status: 'live' },
   { id: '3d', label: '3d', name: '3D Library', skin: 'neutral', url: 'https://marketingactsonevn-dot.github.io/3d-library/', status: 'live' },
@@ -86,7 +86,7 @@ export function onStudioApps(callback) {
 
 /**
  * Resolve studio suite apps with optional runtime/build overrides so the same
- * switcher works locally, on standalone GitHub Pages, or behind a central Studio Hub.
+ * switcher works locally, on standalone GitHub Pages, or behind a central Production Hub.
  * Base list: Hub registry (live or cached) > DEFAULT_APPS.
  * Override priority: explicit overrides > window.__STUDIO_HUB_CONFIG__.urls > localStorage actsone_studio_hub_urls > base list.
  */

@@ -1164,7 +1164,7 @@
   .ds-app-btn { padding: 0 7px; font-size: 10.5px; }
 }
 
-/* Phone bar = the BCPP Knowledge bar: ☰ · app switcher (never moved out of the bar) · >_ · theme · language.
+/* Phone bar = the Actsone Production Handbook bar: ☰ · app switcher (never moved out of the bar) · >_ · theme · language.
    Brand marks and the language globe carry .ds-hide-xs. */
 @media (max-width: 480px) {
   .ds-topbar { gap: 4px; padding: 0 6px; }

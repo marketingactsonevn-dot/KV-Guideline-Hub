@@ -2,7 +2,7 @@
 
 Official unified KV & Design Guideline console for **hince** (45 dossiers) and **BBIA** (60 dossiers) — built on **actsone.production v1.0** with **Astro 7 + Svelte 5 + TypeScript** for both Art Directors and Zero-JS AI Agents.
 
-- **Studio Hub Launcher:** https://marketingactsonevn-dot.github.io/
+- **Production Hub:** https://marketingactsonevn-dot.github.io/
 - **Live Portal (GitHub Pages):** https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/
 - **hince Portal:** https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/
 - **BBIA Portal:** https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/bbia/

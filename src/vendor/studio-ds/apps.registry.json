@@ -22,8 +22,8 @@
     {
       "id": "hub",
       "short": "~/",
-      "name": "Studio Hub Launcher",
-      "role": "Central navigation portal, cross-app discovery and AI Agent root router",
+      "name": "Production Hub",
+      "role": "Production team standard hub for work and creation: navigation, cross-app discovery and AI agent root router",
       "skin": "neutral",
       "stack": "Astro 7 + Svelte 5 + actsone.production v1.0",
       "status": "live",
@@ -45,13 +45,13 @@
     },
     {
       "id": "bcpp-handbook",
-      "short": "bcpp",
-      "name": "BCPP Knowledge",
-      "role": "Beauty Content Partnership Program production handbook & agent skills",
+      "short": "handbook",
+      "name": "Actsone Production Handbook",
+      "role": "Production team operating handbook (Production unit: BCPP program; Design unit: team-wide design) & 18 agent skills",
       "skin": "bcpp",
       "stack": "Static HTML + actsone.production v1.0",
       "status": "live-ds-aligned",
-      "url": "https://marketingactsonevn-dot.github.io/BCPP-Knowledge/",
+      "url": "https://marketingactsonevn-dot.github.io/actsone-production-handbook/",
       "visibility": "public"
     },
     {

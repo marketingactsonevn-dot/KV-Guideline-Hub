@@ -72,10 +72,10 @@
     if (app.planned) {
       e.preventDefault();
       const msg = i18n.lang === 'en'
-        ? `${app.name} is planned — coming next in Studio Hub`
+        ? `${app.name} is planned — coming next in Production Hub`
         : i18n.lang === 'ko'
-          ? `${app.name} — Studio Hub 다음 단계 예정`
-          : `${app.name} — đang lên kế hoạch tích hợp vào Studio Hub`;
+          ? `${app.name} — Production Hub 다음 단계 예정`
+          : `${app.name} — đang lên kế hoạch tích hợp vào Production Hub`;
       i18n.showToast(msg);
     }
   }
@@ -219,7 +219,7 @@
       </button>
     {/if}
 
-    <!-- Unified STUDIO.DS 5-App Suite Switcher (matches BCPP Knowledge & Brand Image Studio) -->
+    <!-- Unified STUDIO.DS 5-App Suite Switcher (matches Actsone Production Handbook & Brand Image Studio) -->
     <nav class="ds-app-switch" data-studio-switcher="kv" aria-label="Switch studio application">
       {#each suiteApps as app (app.id)}
         <a
